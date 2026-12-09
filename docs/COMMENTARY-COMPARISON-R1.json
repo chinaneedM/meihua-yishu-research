@@ -1,0 +1,119 @@
+{
+  "schema": "meihua-commentary-comparison-r1",
+  "sources": [
+    "MH-S-0029",
+    "MH-S-0030",
+    "MH-S-0004",
+    "MH-S-0006"
+  ],
+  "scope": "public historical interpretation comparisons; no endorsement of cosmological or biological claims",
+  "family_check": {
+    "line_order": "bottom_to_top",
+    "rows": [
+      {
+        "parent": "坤",
+        "insert": "1",
+        "results": [
+          "震",
+          "坎",
+          "艮"
+        ]
+      },
+      {
+        "parent": "乾",
+        "insert": "0",
+        "results": [
+          "巽",
+          "离",
+          "兑"
+        ]
+      }
+    ],
+    "inputs": 6,
+    "pass": true,
+    "source": "MH-S-0029 说卦卷九之十"
+  },
+  "comparisons": [
+    {
+      "concept": "乾为木果",
+      "source": "MH-S-0029 之十一",
+      "reason": "果实附树类比星辰附天",
+      "status": "single commentary attestation; later comparison needed"
+    },
+    {
+      "concept": "乾为马",
+      "source": "MH-S-0030 动物本象",
+      "reason": "健为主；提出鸟与龙是否更健的质疑，以运动连续性作区分",
+      "status": "historical argument; not biological proof"
+    },
+    {
+      "concept": "兑为羊",
+      "source": "MH-S-0030 动物本象",
+      "reason": "一阴在上二阳伏下解释内狠",
+      "status": "historical candidate explanation; not animal behavior evidence"
+    },
+    {
+      "concept": "坎为曳",
+      "paths": [
+        {
+          "source": "MH-S-0029 之十一",
+          "reason": "水磨地而行"
+        },
+        {
+          "source": "MH-S-0030 坎卦",
+          "reason": "坎水下行与离火上行的相交"
+        }
+      ],
+      "status": "same target, two documented interpretive routes"
+    }
+  ],
+  "rechecked_variants": [
+    "MH-V-0001",
+    "MH-V-0002",
+    "MH-V-0003"
+  ],
+  "case_calculation_checks": [
+    {
+      "id": "MH-C-0010",
+      "input": [
+        5,
+        1,
+        4
+      ],
+      "result": {
+        "upper": 5,
+        "lower": 1,
+        "moving": 4,
+        "changed_upper": 1,
+        "changed_lower": 1,
+        "mutual_upper": 3,
+        "mutual_lower": 2
+      },
+      "match": true
+    },
+    {
+      "id": "MH-C-0011",
+      "input": [
+        3,
+        2,
+        5
+      ],
+      "result": {
+        "upper": 3,
+        "lower": 2,
+        "moving": 4,
+        "changed_upper": 7,
+        "changed_lower": 2,
+        "mutual_upper": 6,
+        "mutual_lower": 3
+      },
+      "match": true
+    }
+  ],
+  "unresolved": [
+    "其他注家与实物版本",
+    "解释优先级",
+    "跨术数借用",
+    "预测验证"
+  ]
+}
