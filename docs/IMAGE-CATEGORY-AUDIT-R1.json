@@ -1,0 +1,223 @@
+{
+  "schema": "meihua-image-category-audit-r1",
+  "scope": "公开录文比较与现代形式检验；未核新古籍图像，非断法或效验批准",
+  "sources": [
+    "MH-S-0014",
+    "MH-S-0006",
+    "MH-S-0027"
+  ],
+  "source_locators": [
+    {
+      "id": "MH-S-0014",
+      "revision": "2614055",
+      "sections": "说卦七至十一章"
+    },
+    {
+      "id": "MH-S-0006",
+      "sections": "卷一 象数易理篇之二 万物属类（并为上卦）全八组；之三 万物属类乾坤部分",
+      "revision": "current page; pinned oldid access failed"
+    },
+    {
+      "id": "MH-S-0027",
+      "sections": "卷十五六书段"
+    }
+  ],
+  "line_order": "bottom_to_top",
+  "reference_rows": [
+    {
+      "trigram": "乾",
+      "lines": "111",
+      "body": "首",
+      "animal": "马",
+      "virtue": "健",
+      "complement": "坤",
+      "reverse": "乾"
+    },
+    {
+      "trigram": "坤",
+      "lines": "000",
+      "body": "腹",
+      "animal": "牛",
+      "virtue": "顺",
+      "complement": "乾",
+      "reverse": "坤"
+    },
+    {
+      "trigram": "震",
+      "lines": "100",
+      "body": "足",
+      "animal": "龙",
+      "virtue": "动",
+      "complement": "巽",
+      "reverse": "艮"
+    },
+    {
+      "trigram": "巽",
+      "lines": "011",
+      "body": "股",
+      "animal": "鸡",
+      "virtue": "入",
+      "complement": "震",
+      "reverse": "兑"
+    },
+    {
+      "trigram": "坎",
+      "lines": "010",
+      "body": "耳",
+      "animal": "豕",
+      "virtue": "陷",
+      "complement": "离",
+      "reverse": "坎"
+    },
+    {
+      "trigram": "离",
+      "lines": "101",
+      "body": "目",
+      "animal": "雉",
+      "virtue": "丽",
+      "complement": "坎",
+      "reverse": "离"
+    },
+    {
+      "trigram": "艮",
+      "lines": "001",
+      "body": "手",
+      "animal": "狗",
+      "virtue": "止",
+      "complement": "兑",
+      "reverse": "震"
+    },
+    {
+      "trigram": "兑",
+      "lines": "110",
+      "body": "口",
+      "animal": "羊",
+      "virtue": "说",
+      "complement": "艮",
+      "reverse": "巽"
+    }
+  ],
+  "formal_checks": {
+    "unique_trigrams": true,
+    "complement_involution": true,
+    "reverse_involution": true,
+    "commute": true,
+    "reverse_fixed": [
+      "乾",
+      "坤",
+      "坎",
+      "离"
+    ]
+  },
+  "semantic_examples": [
+    {
+      "concept": "腹",
+      "relations": [
+        {
+          "trigram": "坤",
+          "source": "MH-S-0014",
+          "locator": "第九章",
+          "context": "身体"
+        },
+        {
+          "trigram": "离",
+          "source": "MH-S-0014",
+          "locator": "第十一章",
+          "context": "人之大腹"
+        }
+      ],
+      "result": "限定语不能删去；非自动冲突"
+    },
+    {
+      "concept": "肺",
+      "relations": [
+        {
+          "trigram": "兑",
+          "source": "MH-S-0006",
+          "locator": "之二 万物属类",
+          "context": "物类"
+        },
+        {
+          "trigram": "乾",
+          "source": "MH-S-0006",
+          "locator": "之三 乾卦",
+          "context": "身体"
+        }
+      ],
+      "result": "同一词条跨卦；不以单一字典覆盖"
+    },
+    {
+      "concept": "狐",
+      "relations": [
+        {
+          "trigram": "坎",
+          "source": "MH-S-0006",
+          "locator": "之二 万物属类",
+          "context": "物类"
+        },
+        {
+          "trigram": "艮",
+          "source": "MH-S-0006",
+          "locator": "之二 万物属类",
+          "context": "物类"
+        }
+      ],
+      "result": "同段多值；判别语境未定"
+    }
+  ],
+  "relation_model_candidate": {
+    "fields": [
+      "source_id",
+      "witness_revision",
+      "locator",
+      "trigram",
+      "concept",
+      "qualifier",
+      "domain",
+      "relation_type",
+      "derivation",
+      "alternative",
+      "counterexample",
+      "status"
+    ],
+    "types": [
+      "direct_attestation",
+      "qualified_attestation",
+      "interpretive_derivation",
+      "modern_extension",
+      "prediction_claim"
+    ],
+    "constraints": [
+      "同名不默认同义",
+      "同物不默认独占一卦",
+      "形式变换不授权语义转移",
+      "每个候选引申须记录竞争解释与否证条件",
+      "断语及医学主张不作事实"
+    ]
+  },
+  "synthetic_counterexample": {
+    "object": "智能手表",
+    "features": [
+      {
+        "feature": "显示",
+        "candidate": "离"
+      },
+      {
+        "feature": "计时",
+        "candidate": "未裁决"
+      },
+      {
+        "feature": "腕上佩戴",
+        "candidate": "未裁决"
+      }
+    ],
+    "scope": "独立构造的教学例，仅展示特征及语境，不是古例或预测；不登记为已确认类象"
+  },
+  "unresolved": [
+    "影像版本对照",
+    "八卦全部详细条目覆盖",
+    "类象选择与优先级",
+    "历史取象解释谱系",
+    "现代扩展的前瞻验证"
+  ]
+}
