@@ -1,1 +1,5 @@
-# meihua-yishu-research
+# 梅花易数研究工程
+
+传统象数易学与梅花易数的文献、理论、确定性算法及案例研究。项目处于立项期，不宣称预测有效性。公开仓库仅保存可公开的研究资料、独立成果和项目状态，不保存未获公开授权的私人原稿。
+
+入口：[连续性协议 R1](docs/PROJECT-CONTINUITY-PROTOCOL-R1.md) · [项目章程](docs/PROJECT-CHARTER-R1.md) · [当前状态](docs/PROJECT-CURRENT-STATE-R1.json)
