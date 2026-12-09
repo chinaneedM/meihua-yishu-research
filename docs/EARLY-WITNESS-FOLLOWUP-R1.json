@@ -1,0 +1,160 @@
+{
+  "schema": "meihua-early-witness-followup-r1",
+  "baseline": "69cd0c7092b214b56ddb30e7288dc1c75caa46c8",
+  "keio": {
+    "source": "MH-S-0036",
+    "pdf_total": 41,
+    "prior_verified": 18,
+    "new_verified": [
+      21
+    ],
+    "unavailable": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+    ],
+    "cumulative": 19,
+    "access": "馆目及IIIF清单返回；PDF元数据41页；本轮23未读页截图请求，仅21返回；未检验所有IIIF单页URL。"
+  },
+  "comparison": {
+    "source_id": "MH-S-0036",
+    "physical": 21,
+    "scope": "实读庆应本先後天論一页，文明本沿用B012记录，维基卷二本轮重新读取",
+    "variants": [
+      {
+        "id": "MH-V-0004",
+        "keio": "乾應於戌亥",
+        "civilization": "乾為戌亥",
+        "transcription": "坤為戌亥",
+        "status": "early witness supports 乾 reading; not lineage or default"
+      },
+      {
+        "id": "MH-V-0005",
+        "keio": "五金（暂读）",
+        "civilization": "五金（暂读）",
+        "transcription": "申金",
+        "status": "glyph unresolved; no automatic normalization"
+      }
+    ]
+  },
+  "scope_notes": [
+    "先天少用爻辞、后天兼卦爻辞的区别可追溯至该实物见证；没有将其变成全局优先级。",
+    "先天卦气取期，后天卦数时数及行坐立卧迟速；不构建预测算法。"
+  ],
+  "dimension_sensitivity": {
+    "sources": [
+      "MH-S-0036",
+      "MH-S-0004"
+    ],
+    "evidence": "继承B022影像异文，本轮未重看两尺寸条文",
+    "domain": "尺、寸各1..6代表六个余数类，时支数1..12；仅动爻候选。整六取六是假定，未解决MH-Q-0007",
+    "formula": [
+      "(尺+寸) mod 6",
+      "(尺+寸+时数) mod 6"
+    ],
+    "rows": [
+      {
+        "hour": 1,
+        "same": 0,
+        "different": 36,
+        "zero_boundary": 12
+      },
+      {
+        "hour": 2,
+        "same": 0,
+        "different": 36,
+        "zero_boundary": 12
+      },
+      {
+        "hour": 3,
+        "same": 0,
+        "different": 36,
+        "zero_boundary": 12
+      },
+      {
+        "hour": 4,
+        "same": 0,
+        "different": 36,
+        "zero_boundary": 12
+      },
+      {
+        "hour": 5,
+        "same": 0,
+        "different": 36,
+        "zero_boundary": 12
+      },
+      {
+        "hour": 6,
+        "same": 36,
+        "different": 0,
+        "zero_boundary": 6
+      },
+      {
+        "hour": 7,
+        "same": 0,
+        "different": 36,
+        "zero_boundary": 12
+      },
+      {
+        "hour": 8,
+        "same": 0,
+        "different": 36,
+        "zero_boundary": 12
+      },
+      {
+        "hour": 9,
+        "same": 0,
+        "different": 36,
+        "zero_boundary": 12
+      },
+      {
+        "hour": 10,
+        "same": 0,
+        "different": 36,
+        "zero_boundary": 12
+      },
+      {
+        "hour": 11,
+        "same": 0,
+        "different": 36,
+        "zero_boundary": 12
+      },
+      {
+        "hour": 12,
+        "same": 36,
+        "different": 0,
+        "zero_boundary": 6
+      }
+    ],
+    "counts": {
+      "same": 72,
+      "different": 360,
+      "zero_boundary": 132
+    },
+    "identity": "两式同余当且仅当时数整除6；不依赖尺寸，限所列模型。未验证古法采用或效验。"
+  },
+  "limits": [
+    "未取得第三独立梅花正文见证",
+    "私人资料文本连续研读到末，图像补核受访问限制；细节不公开",
+    "无CI，耗时未知"
+  ]
+}
