@@ -2,16 +2,18 @@
   "schema": "meihua-project-state-r1",
   "date": "2026-12-09",
   "phase": "foundation",
-  "status": "source_registry_seeded",
+  "status": "startup_strategy_selected",
   "current_work_files": [
     "docs/PROJECT-CHARTER-R1.md",
     "docs/PROJECT-CONTINUITY-PROTOCOL-R2.md",
     "docs/SOURCE-REGISTRY-R1.json",
     "docs/OPEN-QUESTIONS-R1.json",
     "docs/RESEARCH-ROADMAP-R1.md",
-    "docs/batches/B001-SOURCE-FOUNDATION.md"
+    "docs/batches/B001-SOURCE-FOUNDATION.md",
+    "docs/RESEARCH-START-STRATEGY-R1.md",
+    "docs/batches/B002-START-STRATEGY.md"
   ],
-  "next": "定位1925本卷首、目錄、卷一葉碼；核1645/1680本影像與1454序，查季本所引說理會編及朝鮮原文；建立規則案例首批記錄及復算。",
+  "next": "先建立全局主题知识图、依赖与覆盖矩阵；并行核验1925本卷首卷目及起卦章节、早期见证与史源；选择首批可定位规则和古例，按启动策略门槛推进。",
   "joint_reading": {
     "status": "not_started"
   },
@@ -25,11 +27,16 @@
     "status": "not_configured"
   },
   "last_batch": {
-    "id": "B001",
-    "source_records": 11,
-    "open_questions": 6,
-    "image_verified": 0,
+    "id": "B002",
+    "kind": "strategy_decision",
+    "source_records_added": 0,
     "algorithm_tests": 0,
     "elapsed": "unknown"
+  },
+  "startup_strategy": {
+    "mode": "problem_driven_source_constrained_reconstruction",
+    "policy_file": "docs/RESEARCH-START-STRATEGY-R1.md",
+    "status": "selected",
+    "knowledge_map": "not_started"
   }
 }
