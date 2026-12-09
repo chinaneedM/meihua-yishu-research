@@ -1,0 +1,183 @@
+{
+  "schema": "meihua-interpretation-scope-audit-r1",
+  "sources": [
+    "MH-S-0004",
+    "MH-S-0006",
+    "MH-S-0031"
+  ],
+  "image_pages_new": [
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "image_pages_rechecked": [
+    34,
+    39,
+    52,
+    55
+  ],
+  "source_locators": {
+    "image": "volume 2 printed 1–6; physical 55–60",
+    "transcription": "volume 2 sections 心易占卜玄机 through 体用总诀; https://zh.wikisource.org/wiki/梅花易數/卷二"
+  },
+  "section_contracts": [
+    {
+      "section": "心易占卜玄机",
+      "printed": 1,
+      "scope": "同一卦不必复现相同对象；变通不是随意判定",
+      "status": "historical statement"
+    },
+    {
+      "section": "占卜总诀",
+      "printed": [
+        1,
+        2
+      ],
+      "scope": "爻辞、体用、克应及己身动静；卦主克应次；冲突须详审"
+    },
+    {
+      "section": "占卜论理诀",
+      "printed": [
+        2,
+        3
+      ],
+      "scope": "语境和事理限制取象；古代季节经验不得当作现代天气事实"
+    },
+    {
+      "section": "先天后天论",
+      "printed": [
+        3,
+        4
+      ],
+      "scope": "先天不甚用爻辞，后天兼用卦爻辞；后天加时；应期参照区分，异文未定"
+    },
+    {
+      "section": "卦断遗论",
+      "printed": [
+        4,
+        5
+      ],
+      "scope": "体用一般为主，但有不拘体用；列四古例"
+    },
+    {
+      "section": "八卦心易体用诀",
+      "printed": 5,
+      "scope": "体用生克比和的重要性；自述效验非独立验证"
+    },
+    {
+      "section": "体用总诀",
+      "printed": [
+        5,
+        6
+      ],
+      "scope": "体主用事、互中间、变终应；体势旺衰与五行关系；本轮只核至印页6"
+    }
+  ],
+  "variants": [
+    {
+      "id": "MH-V-0004",
+      "section": "先天后天论",
+      "printed": 3,
+      "physical": 57,
+      "image_reading": "乾為戌亥之日時",
+      "transcription_reading": "坤為戌亥之日時",
+      "status": "candidate_variant; no correction"
+    },
+    {
+      "id": "MH-V-0005",
+      "section": "先天后天论",
+      "printed": 3,
+      "physical": 57,
+      "image_reading": "五金之日",
+      "transcription_reading": "申金之日",
+      "status": "candidate_variant; glyph and third witness pending"
+    }
+  ],
+  "case_diagnostic": [
+    {
+      "id": "MH-C-0004",
+      "body": 8,
+      "use": 5,
+      "mutual_upper": 4,
+      "mutual_lower": 2,
+      "changed_use": 1,
+      "relationships": {
+        "use": "对方克体",
+        "mutual_upper": "对方克体",
+        "mutual_lower": "体生对方",
+        "changed_use": "体生对方"
+      },
+      "scope": "modern diagnostic candidate: compare each to fixed body, no approval for using both mutual trigrams"
+    },
+    {
+      "id": "MH-C-0005",
+      "body": 7,
+      "use": 8,
+      "mutual_upper": 8,
+      "mutual_lower": 8,
+      "changed_use": 7,
+      "relationships": {
+        "use": "比和",
+        "mutual_upper": "比和",
+        "mutual_lower": "比和",
+        "changed_use": "比和"
+      },
+      "scope": "modern diagnostic candidate: compare each to fixed body, no approval for using both mutual trigrams"
+    },
+    {
+      "id": "MH-C-0008",
+      "body": 3,
+      "use": 7,
+      "mutual_upper": 4,
+      "mutual_lower": 6,
+      "changed_use": 5,
+      "relationships": {
+        "use": "体生对方",
+        "mutual_upper": "对方生体",
+        "mutual_lower": "对方克体",
+        "changed_use": "对方生体"
+      },
+      "scope": "modern diagnostic candidate: compare each to fixed body, no approval for using both mutual trigrams"
+    },
+    {
+      "id": "MH-C-0009",
+      "body": 8,
+      "use": 6,
+      "mutual_upper": 8,
+      "mutual_lower": 4,
+      "changed_use": 5,
+      "relationships": {
+        "use": "体克对方",
+        "mutual_upper": "比和",
+        "mutual_lower": "对方克体",
+        "changed_use": "对方克体"
+      },
+      "scope": "modern diagnostic candidate: compare each to fixed body, no approval for using both mutual trigrams"
+    }
+  ],
+  "observed_plum_recalc": {
+    "case_id": "MH-C-0001",
+    "input": [
+      5,
+      12,
+      17,
+      9
+    ],
+    "upper_total": 34,
+    "total": 43,
+    "computed": {
+      "upper": 2,
+      "lower": 3,
+      "moving": 1,
+      "changed_upper": 2,
+      "changed_lower": 7,
+      "mutual_upper": 1,
+      "mutual_lower": 5
+    },
+    "match": true,
+    "scope": "prior case repeated independently; no new event evidence"
+  },
+  "conclusion": "不按章节文字强行统一为固定优先级。少年例若两互卦都与离体比较，一木生火而一水克火；牛例两互中一土比和一木克土。保留互卦参照和选择规则，不能仅为配合古例而剔除不符项。"
+}
