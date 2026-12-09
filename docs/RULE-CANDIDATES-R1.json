@@ -1,0 +1,123 @@
+{
+  "schema": "meihua-rule-candidates-r1",
+  "status": "candidate_not_product",
+  "rules": [
+    {
+      "id": "MH-R-0001",
+      "topic": "MH-T-001",
+      "loc": "卷一印页1–2 / PDF13–14",
+      "rule": "卦数1乾2兑3离4震5巽6坎7艮8坤；三爻自下而上表示（现代实现约定）",
+      "input": "1..8",
+      "output": "trigram",
+      "exceptions": "none for stated domain",
+      "source_id": "MH-S-0004",
+      "status": "image_supported_candidate",
+      "test_status": "limited_reference_recalculation"
+    },
+    {
+      "id": "MH-R-0002",
+      "topic": "MH-T-005",
+      "loc": "卷一印页2 / PDF14",
+      "rule": "positive integer n: ((n-1)%8)+1",
+      "input": "positive integer",
+      "output": "1..8",
+      "exceptions": "0 and negative excluded; multiples of 8 return 坤",
+      "source_id": "MH-S-0004",
+      "status": "image_supported_candidate",
+      "test_status": "limited_reference_recalculation"
+    },
+    {
+      "id": "MH-R-0003",
+      "topic": "MH-T-006",
+      "loc": "卷一印页2–3 / PDF14–15",
+      "rule": "positive total n: ((n-1)%6)+1 is modern candidate; flip selected line",
+      "input": "positive integer",
+      "output": "1..6 and changed lines",
+      "exceptions": "multiples of 6 not explicitly assigned sixth in printed passage; seek example. zero/negative undefined",
+      "source_id": "MH-S-0004",
+      "status": "image_supported_candidate",
+      "test_status": "limited_reference_recalculation"
+    },
+    {
+      "id": "MH-R-0004",
+      "topic": "MH-T-006",
+      "loc": "卷一印页3 / PDF15",
+      "rule": "normal mutual lower lines 2,3,4; upper 3,4,5; preserve 乾坤取变卦互 as separate candidate",
+      "input": "six lines",
+      "output": "two trigrams",
+      "exceptions": "乾坤 exception unresolved; no silent default",
+      "source_id": "MH-S-0004",
+      "status": "image_supported_candidate",
+      "test_status": "limited_reference_recalculation"
+    },
+    {
+      "id": "MH-R-0005",
+      "topic": "MH-T-005",
+      "loc": "卷一印页3 / PDF15",
+      "rule": "upper=mod8(y+m+d); lower=mod8(y+m+d+t); move=mod6(y+m+d+t)",
+      "input": "year branch ordinal 1..12, lunar month ordinal 1..12, day 1..30, hour branch ordinal 1..12",
+      "output": "upper lower moving",
+      "exceptions": "intercalary month, calendar conversion, year/day boundary unspecified",
+      "source_id": "MH-S-0004",
+      "status": "image_supported_candidate",
+      "test_status": "limited_reference_recalculation"
+    },
+    {
+      "id": "MH-R-0006",
+      "topic": "MH-T-005",
+      "loc": "卷一印页4、12–13 / PDF16,24–25",
+      "rule": "two-group sound case upper=mod8(first), lower=mod8(second), move=mod6(first+second+hour)",
+      "input": "two positive sound counts; hour 1..12",
+      "output": "upper lower moving",
+      "exceptions": "general 声音占 wording differs; no universal inference; raw vs reduced counts beyond 8 unverified",
+      "source_id": "MH-S-0004",
+      "status": "image_supported_candidate",
+      "test_status": "limited_reference_recalculation"
+    }
+  ],
+  "tests": [
+    {
+      "n": 1,
+      "mod8": 1,
+      "mod6": 1,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "mod8": 6,
+      "mod6": 6,
+      "pass": true
+    },
+    {
+      "n": 7,
+      "mod8": 7,
+      "mod6": 1,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "mod8": 8,
+      "mod6": 2,
+      "pass": true
+    },
+    {
+      "n": 12,
+      "mod8": 4,
+      "mod6": 6,
+      "pass": true
+    },
+    {
+      "n": 16,
+      "mod8": 8,
+      "mod6": 4,
+      "pass": true
+    },
+    {
+      "n": 24,
+      "mod8": 8,
+      "mod6": 6,
+      "pass": true
+    }
+  ],
+  "cases_link": "CASE-REGISTRY-R1.json"
+}

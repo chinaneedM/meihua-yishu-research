@@ -1,0 +1,254 @@
+{
+  "schema": "meihua-topic-map-r1",
+  "status": "provisional",
+  "source_basis": "public witness MH-S-0004 image and TOC, MH-S-0006 transcription comparison; topics are independent organization, not original table of contents",
+  "topics": [
+    {
+      "id": "MH-T-001",
+      "name": "阴阳八卦",
+      "layer": "foundation",
+      "depends_on": [],
+      "volume": "1",
+      "source_id": "MH-S-0004",
+      "locator": "卷一 周易卦数、八卦象例",
+      "coverage": "image_partial",
+      "rule_validation": "not_complete"
+    },
+    {
+      "id": "MH-T-002",
+      "name": "五行生克",
+      "layer": "foundation",
+      "depends_on": [],
+      "volume": "1",
+      "source_id": "MH-S-0004",
+      "locator": "卷一 五行生尅、八宫所属五行",
+      "coverage": "image_partial",
+      "rule_validation": "not_complete"
+    },
+    {
+      "id": "MH-T-003",
+      "name": "干支历法",
+      "layer": "foundation",
+      "depends_on": [],
+      "volume": "1,5",
+      "source_id": "MH-S-0004",
+      "locator": "卷一 十天干、十二地支；卷五 六十甲子歌",
+      "coverage": "image_partial",
+      "rule_validation": "not_complete"
+    },
+    {
+      "id": "MH-T-004",
+      "name": "卦气旺衰",
+      "layer": "foundation",
+      "depends_on": [
+        "MH-T-002",
+        "MH-T-003"
+      ],
+      "volume": "1,2,3,5",
+      "source_id": "MH-S-0004",
+      "locator": "卦气旺衰、衰旺论、体用衰旺之诀",
+      "coverage": "image_partial",
+      "rule_validation": "not_complete"
+    },
+    {
+      "id": "MH-T-005",
+      "name": "起卦方法",
+      "layer": "calculation",
+      "depends_on": [
+        "MH-T-001",
+        "MH-T-003"
+      ],
+      "volume": "1,2",
+      "source_id": "MH-S-0004",
+      "locator": "卦数起例、年月日時、物数、声音、字占、丈尺、尺寸、端法、起卦加数例",
+      "coverage": "image_partial",
+      "rule_validation": "not_complete"
+    },
+    {
+      "id": "MH-T-006",
+      "name": "主互变卦",
+      "layer": "calculation",
+      "depends_on": [
+        "MH-T-001",
+        "MH-T-005"
+      ],
+      "volume": "1,3",
+      "source_id": "MH-S-0004",
+      "locator": "互卦起例、爻以六除、体用互变之诀",
+      "coverage": "image_partial",
+      "rule_validation": "not_complete"
+    },
+    {
+      "id": "MH-T-007",
+      "name": "体用关系",
+      "layer": "mixed",
+      "depends_on": [
+        "MH-T-002",
+        "MH-T-006"
+      ],
+      "volume": "2,3",
+      "source_id": "MH-S-0004",
+      "locator": "体用总诀、体用互变之诀",
+      "coverage": "toc_only",
+      "rule_validation": "not_complete"
+    },
+    {
+      "id": "MH-T-008",
+      "name": "先天后天",
+      "layer": "mixed",
+      "depends_on": [
+        "MH-T-005"
+      ],
+      "volume": "1,2",
+      "source_id": "MH-S-0004",
+      "locator": "序、端法后天起卦、先天后天论",
+      "coverage": "image_partial",
+      "rule_validation": "not_complete"
+    },
+    {
+      "id": "MH-T-009",
+      "name": "万物类象",
+      "layer": "interpretation",
+      "depends_on": [
+        "MH-T-001",
+        "MH-T-002"
+      ],
+      "volume": "1,3,5",
+      "source_id": "MH-S-0004",
+      "locator": "八卦万物属类、万物赋、八卦取象",
+      "coverage": "image_partial",
+      "rule_validation": "not_complete"
+    },
+    {
+      "id": "MH-T-010",
+      "name": "卦爻辞与事理",
+      "layer": "interpretation",
+      "depends_on": [
+        "MH-T-001",
+        "MH-T-006",
+        "MH-T-009"
+      ],
+      "volume": "1,2,3",
+      "source_id": "MH-S-0004",
+      "locator": "邻夜叩门借物占、占卜论理诀、观物用易例",
+      "coverage": "image_partial",
+      "rule_validation": "not_complete"
+    },
+    {
+      "id": "MH-T-011",
+      "name": "分类占断",
+      "layer": "interpretation",
+      "depends_on": [
+        "MH-T-004",
+        "MH-T-007",
+        "MH-T-009",
+        "MH-T-010"
+      ],
+      "volume": "2",
+      "source_id": "MH-S-0004",
+      "locator": "十八类占",
+      "coverage": "toc_only",
+      "rule_validation": "not_complete"
+    },
+    {
+      "id": "MH-T-012",
+      "name": "应期",
+      "layer": "interpretation",
+      "depends_on": [
+        "MH-T-003",
+        "MH-T-004",
+        "MH-T-007",
+        "MH-T-008"
+      ],
+      "volume": "1,2,3",
+      "source_id": "MH-S-0004",
+      "locator": "观梅占、牡丹占、先天后天论、克应之诀",
+      "coverage": "image_partial",
+      "rule_validation": "not_complete"
+    },
+    {
+      "id": "MH-T-013",
+      "name": "三要十应",
+      "layer": "interpretation",
+      "depends_on": [
+        "MH-T-007",
+        "MH-T-009",
+        "MH-T-010"
+      ],
+      "volume": "2,3",
+      "source_id": "MH-S-0004",
+      "locator": "三要灵应篇、十应奥论、占卜十应诀",
+      "coverage": "toc_only",
+      "rule_validation": "not_complete"
+    },
+    {
+      "id": "MH-T-014",
+      "name": "射覆观物",
+      "layer": "interpretation",
+      "depends_on": [
+        "MH-T-006",
+        "MH-T-009",
+        "MH-T-010"
+      ],
+      "volume": "3",
+      "source_id": "MH-S-0004",
+      "locator": "占物类例、物数为体诀、观物看变爻为主、万物戏验",
+      "coverage": "toc_only",
+      "rule_validation": "not_complete"
+    },
+    {
+      "id": "MH-T-015",
+      "name": "拆字测字",
+      "layer": "scope",
+      "depends_on": [],
+      "volume": "1,4,5",
+      "source_id": "MH-S-0004",
+      "locator": "字占、相字心易、笔法筌蹄、五行全备",
+      "coverage": "toc_only",
+      "rule_validation": "not_complete"
+    },
+    {
+      "id": "MH-T-016",
+      "name": "历史源流",
+      "layer": "history",
+      "depends_on": [],
+      "volume": "preface",
+      "source_id": "MH-S-0004",
+      "locator": "序及其他见证",
+      "coverage": "image_partial",
+      "rule_validation": "not_complete"
+    },
+    {
+      "id": "MH-T-017",
+      "name": "版本流派",
+      "layer": "history",
+      "depends_on": [],
+      "volume": "all",
+      "source_id": "MH-S-0004",
+      "locator": "各版本对校",
+      "coverage": "toc_only",
+      "rule_validation": "not_complete"
+    },
+    {
+      "id": "MH-T-018",
+      "name": "案例效验",
+      "layer": "evidence",
+      "depends_on": [
+        "MH-T-005",
+        "MH-T-006",
+        "MH-T-007",
+        "MH-T-010",
+        "MH-T-011",
+        "MH-T-012",
+        "MH-T-013",
+        "MH-T-014"
+      ],
+      "volume": "all",
+      "source_id": "MH-S-0004",
+      "locator": "古例、现代独立验证资料",
+      "coverage": "image_partial",
+      "rule_validation": "not_complete"
+    }
+  ],
+  "coverage_policy": "toc_only is not text reading; image_partial means at least some linked passage viewed, not full topic. All volumes require per-section coverage later."
+}

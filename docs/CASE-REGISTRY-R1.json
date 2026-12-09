@@ -1,0 +1,123 @@
+{
+  "schema": "meihua-case-registry-r1",
+  "cases": [
+    {
+      "id": "MH-C-0001",
+      "title": "观梅占",
+      "p": [
+        23
+      ],
+      "method": "datetime",
+      "input": [
+        5,
+        12,
+        17,
+        9
+      ],
+      "expected": {
+        "upper": 2,
+        "lower": 3,
+        "moving": 1,
+        "changed_upper": 2,
+        "changed_lower": 7,
+        "mutual_upper": 1,
+        "mutual_lower": 5
+      },
+      "source_id": "MH-S-0004",
+      "pdf_pages_1based": [
+        23
+      ],
+      "computed": {
+        "upper": 2,
+        "lower": 3,
+        "moving": 1,
+        "changed_upper": 2,
+        "changed_lower": 7,
+        "mutual_upper": 1,
+        "mutual_lower": 5
+      },
+      "calculation_match": true,
+      "historical_event_verified": false,
+      "predictive_efficacy": "not_assessed"
+    },
+    {
+      "id": "MH-C-0002",
+      "title": "牡丹占",
+      "p": [
+        24
+      ],
+      "method": "datetime",
+      "input": [
+        6,
+        3,
+        16,
+        4
+      ],
+      "expected": {
+        "upper": 1,
+        "lower": 5,
+        "moving": 5,
+        "changed_upper": 3,
+        "changed_lower": 5,
+        "mutual_upper": 1,
+        "mutual_lower": 1
+      },
+      "source_id": "MH-S-0004",
+      "pdf_pages_1based": [
+        24
+      ],
+      "computed": {
+        "upper": 1,
+        "lower": 5,
+        "moving": 5,
+        "changed_upper": 3,
+        "changed_lower": 5,
+        "mutual_upper": 1,
+        "mutual_lower": 1
+      },
+      "calculation_match": true,
+      "historical_event_verified": false,
+      "predictive_efficacy": "not_assessed"
+    },
+    {
+      "id": "MH-C-0003",
+      "title": "邻夜叩门借物占",
+      "p": [
+        24,
+        25
+      ],
+      "method": "two_sound_groups",
+      "input": [
+        1,
+        5,
+        10
+      ],
+      "expected": {
+        "upper": 1,
+        "lower": 5,
+        "moving": 4,
+        "changed_upper": 5,
+        "changed_lower": 5,
+        "mutual_upper": 1,
+        "mutual_lower": 1
+      },
+      "source_id": "MH-S-0004",
+      "pdf_pages_1based": [
+        24,
+        25
+      ],
+      "computed": {
+        "upper": 1,
+        "lower": 5,
+        "moving": 4,
+        "changed_upper": 5,
+        "changed_lower": 5,
+        "mutual_upper": 1,
+        "mutual_lower": 1
+      },
+      "calculation_match": true,
+      "historical_event_verified": false,
+      "predictive_efficacy": "not_assessed"
+    }
+  ]
+}
