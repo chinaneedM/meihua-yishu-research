@@ -1,0 +1,422 @@
+{
+  "schema": "meihua-character-scope-and-sequence-audit-r1",
+  "sources": [
+    "MH-S-0004",
+    "MH-S-0006",
+    "MH-S-0033"
+  ],
+  "coverage": {
+    "new_text_physical_1based": [
+      140,
+      141,
+      142,
+      143,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159
+    ],
+    "new_nontext_physical_1based": [
+      144
+    ],
+    "rechecked": [
+      132,
+      133
+    ],
+    "volume3": "printed 38–41 text and 42 illustrated end marker; prior coverage inherited, not newly reverified",
+    "volume4": "printed 1–15 initial visual reading; page 15 continues 字体诗诀; not full volume"
+  },
+  "sections": [
+    {
+      "volume": 3,
+      "printed": "38–41",
+      "topic": "卦应",
+      "summary": "离末、艮、兑类象与按上下位置、四季、颜色、数字等扩展；网络卷三录文缺多项细目，不视同完整见证。"
+    },
+    {
+      "volume": 4,
+      "printed": "1",
+      "topic": "卷首序",
+      "summary": "以观察者为中、前后左右配离坎震兑；行坐立、刑冲与先后天论并见。前后左右框架与地理方向是否一致待考。"
+    },
+    {
+      "volume": 4,
+      "printed": "2–3",
+      "topic": "指迷赋",
+      "summary": "人的五行与笔画五行合参；笔画生克与字迹形态判断，不以成六爻卦为必需。"
+    },
+    {
+      "volume": 4,
+      "printed": "3–4",
+      "topic": "玄黄克应歌",
+      "summary": "书写时所见所闻及环境。"
+    },
+    {
+      "volume": 4,
+      "printed": "4–5",
+      "topic": "玄黄叙",
+      "summary": "文字构形、传授叙述，史实未核。"
+    },
+    {
+      "volume": 4,
+      "printed": "5–6",
+      "topic": "玄黄歌",
+      "summary": "笔墨状态、现场环境与偶发事象。"
+    },
+    {
+      "volume": 4,
+      "printed": "6–7",
+      "topic": "花押赋",
+      "summary": "花押与五行、六神、空间、字形关系。"
+    },
+    {
+      "volume": 4,
+      "printed": "7–9",
+      "topic": "探玄赋",
+      "summary": "字形与时令、类比判断。"
+    },
+    {
+      "volume": 4,
+      "printed": "9–11",
+      "topic": "齐景至理论",
+      "summary": "文字拆合、心与笔、传授叙事；传说不视为历史事实。标题暂依图。"
+    },
+    {
+      "volume": 4,
+      "printed": "11–13",
+      "topic": "字画经验",
+      "summary": "逐字实例，含一字条；不以结果叙述证验。"
+    },
+    {
+      "volume": 4,
+      "printed": "13–15",
+      "topic": "字体诗诀",
+      "summary": "逐字歌诀，未读完。"
+    }
+  ],
+  "word_scope": {
+    "branches": [
+      {
+        "type": "字占起卦",
+        "locator": "卷一 字占、一字占至十一字占",
+        "input": "文字数量、结构、笔画或历史声调",
+        "output": "卦数与起卦候选"
+      },
+      {
+        "type": "相字拆字",
+        "locator": "卷四 指迷赋、字画经验等",
+        "input": "字形结构、笔画、字迹及问事",
+        "output": "文字象义候选，不要求六爻输出"
+      },
+      {
+        "type": "书写外应",
+        "locator": "卷四 玄黄克应歌、玄黄歌",
+        "input": "书写时的情境、器物和见闻",
+        "output": "外应解释候选"
+      }
+    ],
+    "note": "同书合刊不等于同一算法或同一历史作者；卷四另有一字条，不能用卷一起卦限制排除全部相字法。"
+  },
+  "sequence": {
+    "source": "周易正义卷十序卦疏，录文级；未核底本影像",
+    "convention": "自下而上，1阳0阴；覆=六位反序；变=六位取反（非单动爻）",
+    "pairs": [
+      {
+        "a": "乾",
+        "b": "坤",
+        "a_bits": "111111",
+        "b_bits": "000000",
+        "mode": "complement",
+        "pass": true
+      },
+      {
+        "a": "屯",
+        "b": "蒙",
+        "a_bits": "100010",
+        "b_bits": "010001",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "需",
+        "b": "讼",
+        "a_bits": "111010",
+        "b_bits": "010111",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "师",
+        "b": "比",
+        "a_bits": "010000",
+        "b_bits": "000010",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "小畜",
+        "b": "履",
+        "a_bits": "111011",
+        "b_bits": "110111",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "泰",
+        "b": "否",
+        "a_bits": "111000",
+        "b_bits": "000111",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "同人",
+        "b": "大有",
+        "a_bits": "101111",
+        "b_bits": "111101",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "谦",
+        "b": "豫",
+        "a_bits": "001000",
+        "b_bits": "000100",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "随",
+        "b": "蛊",
+        "a_bits": "100110",
+        "b_bits": "011001",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "临",
+        "b": "观",
+        "a_bits": "110000",
+        "b_bits": "000011",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "噬嗑",
+        "b": "贲",
+        "a_bits": "100101",
+        "b_bits": "101001",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "剥",
+        "b": "复",
+        "a_bits": "000001",
+        "b_bits": "100000",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "无妄",
+        "b": "大畜",
+        "a_bits": "100111",
+        "b_bits": "111001",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "颐",
+        "b": "大过",
+        "a_bits": "100001",
+        "b_bits": "011110",
+        "mode": "complement",
+        "pass": true
+      },
+      {
+        "a": "坎",
+        "b": "离",
+        "a_bits": "010010",
+        "b_bits": "101101",
+        "mode": "complement",
+        "pass": true
+      },
+      {
+        "a": "咸",
+        "b": "恒",
+        "a_bits": "001110",
+        "b_bits": "011100",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "遁",
+        "b": "大壮",
+        "a_bits": "001111",
+        "b_bits": "111100",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "晋",
+        "b": "明夷",
+        "a_bits": "000101",
+        "b_bits": "101000",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "家人",
+        "b": "睽",
+        "a_bits": "101011",
+        "b_bits": "110101",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "蹇",
+        "b": "解",
+        "a_bits": "001010",
+        "b_bits": "010100",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "损",
+        "b": "益",
+        "a_bits": "110001",
+        "b_bits": "100011",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "夬",
+        "b": "姤",
+        "a_bits": "111110",
+        "b_bits": "011111",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "萃",
+        "b": "升",
+        "a_bits": "000110",
+        "b_bits": "011000",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "困",
+        "b": "井",
+        "a_bits": "010110",
+        "b_bits": "011010",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "革",
+        "b": "鼎",
+        "a_bits": "101110",
+        "b_bits": "011101",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "震",
+        "b": "艮",
+        "a_bits": "100100",
+        "b_bits": "001001",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "渐",
+        "b": "归妹",
+        "a_bits": "001011",
+        "b_bits": "110100",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "丰",
+        "b": "旅",
+        "a_bits": "101100",
+        "b_bits": "001101",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "巽",
+        "b": "兑",
+        "a_bits": "011011",
+        "b_bits": "110110",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "涣",
+        "b": "节",
+        "a_bits": "010011",
+        "b_bits": "110010",
+        "mode": "reverse",
+        "pass": true
+      },
+      {
+        "a": "中孚",
+        "b": "小过",
+        "a_bits": "110011",
+        "b_bits": "001100",
+        "mode": "complement",
+        "pass": true
+      },
+      {
+        "a": "既济",
+        "b": "未济",
+        "a_bits": "101010",
+        "b_bits": "010101",
+        "mode": "reverse",
+        "pass": true
+      }
+    ],
+    "fixed": [
+      "乾",
+      "坤",
+      "颐",
+      "大过",
+      "坎",
+      "离",
+      "中孚",
+      "小过"
+    ],
+    "counts": {
+      "pairs": 32,
+      "reverse": 28,
+      "complement": 4,
+      "pass": 32
+    },
+    "limits": "只验证通行卦序结构，不证明卦序历史作者、语义或预测效验；勿将同卦的确定性变换当独立证据。"
+  },
+  "correction": {
+    "previous": "B017 论事十大应条首暂记跌足",
+    "observed": "卷三印页31 PDF133 目验跣足；维基同。第七条影像策頭、录文裹頭，保留异文；第六券字同见。",
+    "location": "PDF132–133; preserve prior historical entry"
+  },
+  "unresolved": [
+    "卷四余篇与卷五",
+    "相字流派、来源与历史作者",
+    "方位参照",
+    "第三独立版本",
+    "观物计数"
+  ]
+}
