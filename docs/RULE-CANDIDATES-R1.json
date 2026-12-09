@@ -193,6 +193,30 @@
       "exceptions": "比较来源，梅花仅明确旺衰端点；季令选择另议；不等同八卦八节休王",
       "status": "transcription_supported_candidate",
       "test_status": "B007 bounded 25 relation cells; no implementation acceptance"
+    },
+    {
+      "id": "MH-R-0017",
+      "topic": "MH-T-007",
+      "rule": "常规单动爻：1–3爻动则上体下用、上互体互下互用互；4–6爻动则下体上用、下互体互上互用互。",
+      "input": "已确定六爻自下而上、单一动爻1..6、普通互卦",
+      "output": "体用位置及对应互卦位置",
+      "loc": "文明本卷三印页6–7 / PDF108–109；卷三体用互变之诀",
+      "source_id": "MH-S-0004",
+      "exceptions": "纯乾坤互卦特例、无动或多动以及另取体法不在本域；同段观梅例有疑文；不导出吉凶",
+      "status": "image_supported_candidate",
+      "test_status": "B013 384 formal inputs, not product acceptance"
+    },
+    {
+      "id": "MH-R-0018",
+      "topic": "MH-T-007",
+      "rule": "用、互、变分即应、中间、终应；本用较紧、互次、变再次，互内体互较紧、用互次。",
+      "input": "常规已分体用互变卦",
+      "output": "原文相对次序标签，不是数值权重",
+      "loc": "文明本卷三印页6–7 / PDF108–109；体用互变之诀；卷二印页6",
+      "source_id": "MH-S-0004",
+      "exceptions": "不等同体互唯一；少年牛例仍未解；天时占另不分体用；无确定应期或吉凶",
+      "status": "image_supported_interpretation_candidate",
+      "test_status": "B013 existing case diagnostics; not predictive validation"
     }
   ],
   "tests": [
