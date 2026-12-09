@@ -157,6 +157,42 @@
       "source_id": "MH-S-0006",
       "status": "transcription_supported_candidate",
       "test_status": "see B004 case comparisons; methods not all tested"
+    },
+    {
+      "id": "MH-R-0014",
+      "topic": "MH-T-002",
+      "rule": "八经卦五行：乾兑金、离火、震巽木、坎水、艮坤土",
+      "input": "经卦编号1..8",
+      "output": "五行类别",
+      "loc": "卷一 八宫所属五行",
+      "source_id": "MH-S-0006",
+      "exceptions": "不含强弱或吉凶判断",
+      "status": "transcription_supported_candidate",
+      "test_status": "B007 bounded 25 relation cells; no implementation acceptance"
+    },
+    {
+      "id": "MH-R-0015",
+      "topic": "MH-T-002",
+      "rule": "以木火土金水循环为形式序：同类为比，后一步为我生，后二步为我克，后三步为克我，后四步为生我",
+      "input": "两个五行及明确主体",
+      "output": "五类关系",
+      "loc": "卷一 五行生克",
+      "source_id": "MH-S-0006",
+      "exceptions": "生克为方向，不能直接赋予吉凶、强弱或量化系数",
+      "status": "transcription_supported_candidate",
+      "test_status": "B007 bounded 25 relation cells; no implementation acceptance"
+    },
+    {
+      "id": "MH-R-0016",
+      "topic": "MH-T-004",
+      "rule": "当令五行为旺，其所生为相，生其者休，克其者囚，其所克死",
+      "input": "已确定当令五行及待评五行",
+      "output": "旺相休囚死候选",
+      "loc": "论休王；论五行旺相休囚死并寄生十二宫",
+      "source_id": "MH-S-0019",
+      "exceptions": "比较来源，梅花仅明确旺衰端点；季令选择另议；不等同八卦八节休王",
+      "status": "transcription_supported_candidate",
+      "test_status": "B007 bounded 25 relation cells; no implementation acceptance"
     }
   ],
   "tests": [
