@@ -57,7 +57,7 @@
       "rule": "upper=mod8(y+m+d); lower=mod8(y+m+d+t); move=mod6(y+m+d+t)",
       "input": "year branch ordinal 1..12, lunar month ordinal 1..12, day 1..30, hour branch ordinal 1..12",
       "output": "upper lower moving",
-      "exceptions": "intercalary month, calendar conversion, year/day boundary unspecified",
+      "exceptions": "intercalary month, calendar conversion, year/day boundary unspecified B008 2025-08-08月输入6/7敏感性例表明改变月数可改变上下卦动爻；闰月及历法边界保持候选，卦气独立。",
       "source_id": "MH-S-0004",
       "status": "image_supported_candidate",
       "test_status": "limited_reference_recalculation"

@@ -1,0 +1,228 @@
+{
+  "schema": "meihua-calendar-boundary-audit-r1",
+  "sources": [
+    "MH-S-0021",
+    "MH-S-0022",
+    "MH-S-0023",
+    "MH-S-0024",
+    "MH-S-0025",
+    "MH-S-0026",
+    "MH-S-0006"
+  ],
+  "sexagenary": {
+    "sequence": [
+      "甲子",
+      "乙丑",
+      "丙寅",
+      "丁卯",
+      "戊辰",
+      "己巳",
+      "庚午",
+      "辛未",
+      "壬申",
+      "癸酉",
+      "甲戌",
+      "乙亥",
+      "丙子",
+      "丁丑",
+      "戊寅",
+      "己卯",
+      "庚辰",
+      "辛巳",
+      "壬午",
+      "癸未",
+      "甲申",
+      "乙酉",
+      "丙戌",
+      "丁亥",
+      "戊子",
+      "己丑",
+      "庚寅",
+      "辛卯",
+      "壬辰",
+      "癸巳",
+      "甲午",
+      "乙未",
+      "丙申",
+      "丁酉",
+      "戊戌",
+      "己亥",
+      "庚子",
+      "辛丑",
+      "壬寅",
+      "癸卯",
+      "甲辰",
+      "乙巳",
+      "丙午",
+      "丁未",
+      "戊申",
+      "己酉",
+      "庚戌",
+      "辛亥",
+      "壬子",
+      "癸丑",
+      "甲寅",
+      "乙卯",
+      "丙辰",
+      "丁巳",
+      "戊午",
+      "己未",
+      "庚申",
+      "辛酉",
+      "壬戌",
+      "癸亥"
+    ],
+    "unique_count": 60,
+    "parity_pass": true,
+    "scope": "formal cycle only, no epoch determination"
+  },
+  "month_mapping_candidate": [
+    {
+      "number": 1,
+      "branch": "寅",
+      "opening": "立春",
+      "dominant": "木"
+    },
+    {
+      "number": 2,
+      "branch": "卯",
+      "opening": "惊蛰",
+      "dominant": "木"
+    },
+    {
+      "number": 3,
+      "branch": "辰",
+      "opening": "清明",
+      "dominant": "土"
+    },
+    {
+      "number": 4,
+      "branch": "巳",
+      "opening": "立夏",
+      "dominant": "火"
+    },
+    {
+      "number": 5,
+      "branch": "午",
+      "opening": "芒种",
+      "dominant": "火"
+    },
+    {
+      "number": 6,
+      "branch": "未",
+      "opening": "小暑",
+      "dominant": "土"
+    },
+    {
+      "number": 7,
+      "branch": "申",
+      "opening": "立秋",
+      "dominant": "金"
+    },
+    {
+      "number": 8,
+      "branch": "酉",
+      "opening": "白露",
+      "dominant": "金"
+    },
+    {
+      "number": 9,
+      "branch": "戌",
+      "opening": "寒露",
+      "dominant": "土"
+    },
+    {
+      "number": 10,
+      "branch": "亥",
+      "opening": "立冬",
+      "dominant": "水"
+    },
+    {
+      "number": 11,
+      "branch": "子",
+      "opening": "大雪",
+      "dominant": "水"
+    },
+    {
+      "number": 12,
+      "branch": "丑",
+      "opening": "小寒",
+      "dominant": "土"
+    }
+  ],
+  "example": {
+    "date": "2025-08-08 12:00 UTC+08:00",
+    "source": "MH-S-0023",
+    "lunar": "乙巳年闰六月十五",
+    "solar_branch_month": "申",
+    "hour": "午",
+    "inputs_lunar_number": {
+      "input": {
+        "y": 6,
+        "m": 6,
+        "d": 15,
+        "t": 7
+      },
+      "upper": "离",
+      "lower": "兑",
+      "moving": 4,
+      "changed_upper": "艮",
+      "changed_lower": "兑",
+      "bits": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "changed_bits": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "inputs_month_index_seventh": {
+      "input": {
+        "y": 6,
+        "m": 7,
+        "d": 15,
+        "t": 7
+      },
+      "upper": "震",
+      "lower": "离",
+      "moving": 5,
+      "changed_upper": "兑",
+      "changed_lower": "离",
+      "bits": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "changed_bits": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    "note": "第二组仅独立改变月输入以观察敏感性，不主张节月数或闰月顺序数应代替农历月，不把节月与朔望日混合当成合法历法。土/金当令分支与起卦取数分开。"
+  },
+  "unresolved": [
+    "年界",
+    "闰月编号",
+    "日界23/0时",
+    "时区、地方时、真太阳时",
+    "卦气月界",
+    "古代历法重建"
+  ],
+  "historical_boundary": "《淮南子》正月建寅及月长/置闰说不能证明现代节令划月规则或梅花统一历法；岁名不等于干支起源；日书支禽不必然等于纪年生肖。"
+}
