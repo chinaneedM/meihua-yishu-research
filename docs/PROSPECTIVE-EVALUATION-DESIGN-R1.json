@@ -1,0 +1,225 @@
+{
+  "schema": "meihua-prospective-evaluation-design-r1",
+  "date": "2026-12-11",
+  "status": "draft_not_preregistered_not_executed",
+  "scope": "general research methodology; no private data; no prediction validity claim",
+  "sources": [
+    "MH-S-0006",
+    "MH-S-0050"
+  ],
+  "linked_questions": [
+    "MH-Q-0032",
+    "MH-Q-0039",
+    "MH-Q-0041",
+    "MH-Q-0045",
+    "MH-Q-0062"
+  ],
+  "record_contract": {
+    "enrollment": [
+      "trial_id",
+      "event_cluster_id",
+      "task_category",
+      "eligibility_before_outcome",
+      "enrolled_at",
+      "follow_up_deadline",
+      "consent_and_private_storage"
+    ],
+    "pre_reveal": [
+      "question",
+      "context_available",
+      "target_primary_outcome_definition",
+      "method_version",
+      "raw_cast_input",
+      "chart",
+      "interpretation_reference",
+      "external_observations_or_missing",
+      "primary_prediction_or_abstain",
+      "secondary_claims_and_scoring_definitions",
+      "time_origin_unit_bounds_tolerance",
+      "alternatives_ranked",
+      "optional_probability",
+      "frozen_at",
+      "immutable_commitment"
+    ],
+    "post_reveal": [
+      "outcome",
+      "evidence_and_time",
+      "resolved_pending_unverifiable_or_prespecified_exclusion",
+      "blinded_adjudication",
+      "primary_hit_miss_abstain",
+      "secondary_hits_misses_unscorable",
+      "timing_score",
+      "protocol_deviations",
+      "posthoc_review_separate"
+    ]
+  },
+  "evaluation": {
+    "primary": "primary endpoint prespecified; accuracy among resolved answered, coverage among resolved eligible, correct per resolved eligible; also all enrolled disposition and missing/outcome sensitivity, never count pending as failure or silently omit",
+    "secondary": "score predeclared details separately both all cases and main-hit stratum; report denominators, missing and number of claims, no compensating main error; compare same task and detail specificity",
+    "timing": "event-by-deadline separate from occurrence-day point prediction and closed interval; record horizon, width and coverage; event not observed by horizon is distinct from lost follow-up",
+    "probability": "optional binary Brier loss (p-y)^2, lower is better, use only genuine predeclared probabilities; no invented probability conversion",
+    "comparators": "same prespecified task/context, context-only baseline, genuine cast plus context, distribution-matched shuffled cast plus context; independent blinded interpreters/assignment where feasible, conceal outcomes, avoid carryover, cluster repeated predictions by event; freeze rules and sample-size plan before confirmatory phase",
+    "object": "closed candidate set with predeclared selection distribution or open-name task with frozen synonym rubric; top-1 separate from top-k and attributes; randomized baseline 1/K only for uniform closed-set draw",
+    "safety": "no clinical or other high-stakes decisions based on divination; consent, anonymize, do not publish private cases, no intervention effectiveness inferred from single observation"
+  },
+  "synthetic_fixtures": {
+    "disclaimer": "invented only to test arithmetic, not registered cases",
+    "records": [
+      {
+        "id": "synthetic-01",
+        "status": "resolved",
+        "prediction": "yes",
+        "actual": "yes",
+        "detail": [
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "id": "synthetic-02",
+        "status": "resolved",
+        "prediction": "yes",
+        "actual": "no",
+        "detail": [
+          false
+        ]
+      },
+      {
+        "id": "synthetic-03",
+        "status": "resolved",
+        "prediction": "no",
+        "actual": "no",
+        "detail": []
+      },
+      {
+        "id": "synthetic-04",
+        "status": "resolved",
+        "prediction": null,
+        "actual": "yes",
+        "detail": []
+      },
+      {
+        "id": "synthetic-05",
+        "status": "pending",
+        "prediction": "yes",
+        "actual": null,
+        "detail": []
+      },
+      {
+        "id": "synthetic-06",
+        "status": "unverifiable",
+        "prediction": "no",
+        "actual": null,
+        "detail": []
+      },
+      {
+        "id": "synthetic-07",
+        "status": "excluded_prespecified",
+        "prediction": "yes",
+        "actual": null,
+        "detail": []
+      },
+      {
+        "id": "synthetic-08",
+        "status": "resolved",
+        "prediction": "yes",
+        "actual": "yes",
+        "detail": [
+          true,
+          false
+        ]
+      }
+    ],
+    "expected": {
+      "enrolled": 8,
+      "resolved": 5,
+      "answered": 4,
+      "hits": 3,
+      "wrong": 1,
+      "abstain": 1,
+      "pending": 1,
+      "unverifiable": 1,
+      "excluded": 1,
+      "conditional_accuracy": 0.75,
+      "resolved_coverage": 0.8,
+      "correct_per_resolved": 0.6,
+      "details_on_main_hits": {
+        "correct": 3,
+        "scored": 5
+      },
+      "all_answered_details": {
+        "correct": 3,
+        "scored": 6
+      }
+    },
+    "windowFixtures": [
+      {
+        "label": "point",
+        "pred": [
+          5,
+          5
+        ],
+        "actual": 7,
+        "expected": false,
+        "hit": false,
+        "inclusive_width": 1
+      },
+      {
+        "label": "narrow",
+        "pred": [
+          4,
+          6
+        ],
+        "actual": 7,
+        "expected": false,
+        "hit": false,
+        "inclusive_width": 3
+      },
+      {
+        "label": "wide",
+        "pred": [
+          1,
+          10
+        ],
+        "actual": 7,
+        "expected": true,
+        "hit": true,
+        "inclusive_width": 10
+      },
+      {
+        "label": "boundary",
+        "pred": [
+          4,
+          7
+        ],
+        "actual": 7,
+        "expected": true,
+        "hit": true,
+        "inclusive_width": 4
+      }
+    ],
+    "brier": [
+      {
+        "p": 0.9,
+        "y": 1,
+        "brier": 0.009999999999999995
+      },
+      {
+        "p": 0.9,
+        "y": 0,
+        "brier": 0.81
+      },
+      {
+        "p": 0.5,
+        "y": 1,
+        "brier": 0.25
+      }
+    ]
+  },
+  "limits": [
+    "No actual trials, participants, effect size, sample size or adoption of a predictive rule.",
+    "Scoring contract and trial design are proposals; implementation, consent, blinding, preregistration, adjudicator agreement, sample-size planning and independent validation pending.",
+    "Not software development or CI acceptance."
+  ]
+}
