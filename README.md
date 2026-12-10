@@ -7,3 +7,5 @@
 ## 确定性结构参考实现（R0.1.0）
 
 [使用与范围说明](docs/STRUCTURE-REFERENCE-R0.1.md) · [结构检查记录](docs/STRUCTURE-REFERENCE-CHECKS-B054.json)。仅显式单动爻结构参考实现；非完整排卦、未发布产品。
+
+运行检查：`node tests/structure.test.mjs` 与 `node tests/structure-cli.test.mjs`。见 [B055 运行及 CI 记录](docs/STRUCTURE-RUNTIME-AND-CI-B055.json)。

@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+const cli=fileURLToPath(new URL('../scripts/structure-cli.mjs',import.meta.url));
+const request={upper:7,lower:2,moving:5,mutualPolicy:'compare',rolePolicy:'standard'};
+const run=(...args)=>spawnSync(process.execPath,[cli,...args],{encoding:'utf8'});
+const success=run(JSON.stringify(request));
+assert.equal(success.status,0);assert.equal(success.stderr,'');
+const o=JSON.parse(success.stdout);
+assert.deepEqual(o.input,request);assert.deepEqual([o.main.upper.number,o.main.lower.number],[7,2]);
+assert.deepEqual([o.changed.upper.number,o.changed.lower.number],[5,2]);
+assert.deepEqual(o.mutuals.map(m=>[m.policy,m.hexagram.upper.number,m.hexagram.lower.number]),[['ordinary',8,4],['changed_if_pure',8,4]]);
+assert.equal(o.roles.relation,'用生体');
+const pure=run(JSON.stringify({upper:1,lower:1,moving:3,mutualPolicy:'compare',rolePolicy:'none'}));
+assert.equal(pure.status,0);assert.equal(pure.stderr,'');const p=JSON.parse(pure.stdout);
+assert.deepEqual(p.mutuals.map(m=>m.basis),['main','changed']);assert.equal(p.roles,null);
+assert.notDeepEqual(p.mutuals[0].hexagram.linesBottomToTop,p.mutuals[1].hexagram.linesBottomToTop);
+const failures=[{args:[],error:'Provide exactly one JSON object argument'},{args:['{}','{}'],error:'Provide exactly one JSON object argument'},{args:['{'],error:null},{args:['null'],error:'REQUEST_FIELDS'},{args:[JSON.stringify({...request,moving:0})],error:'STRUCTURE_DOMAIN'},{args:[JSON.stringify({...request,mutualPolicy:'auto'})],error:'MUTUAL_POLICY'},{args:[JSON.stringify({...request,rolePolicy:'auto'})],error:'ROLE_POLICY'}];
+for(const {args,error} of failures){const result=run(...args);assert.equal(result.status,1);assert.equal(result.stdout,'');assert.ok(result.stderr.trim());if(error)assert.equal(result.stderr.trim(),error);}
+console.log(JSON.stringify({validCliRequests:2,invalidCliRequests:failures.length}));

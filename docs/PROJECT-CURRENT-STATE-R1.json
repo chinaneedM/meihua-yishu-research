@@ -108,9 +108,13 @@
     "docs/STRUCTURE-REFERENCE-CHECKS-B054.json",
     "src/structure.mjs",
     "tests/structure.test.mjs",
-    "scripts/structure-cli.mjs"
+    "scripts/structure-cli.mjs",
+    "docs/STRUCTURE-RUNTIME-AND-CI-B055.json",
+    "docs/batches/B055-STRUCTURE-RUNTIME-AND-CI.md",
+    "tests/structure-cli.test.mjs",
+    ".github/workflows/structure.yml"
   ],
-  "next": "在真实Node运行环境执行精确提交的持久测试及CLI入口，配置CI并核回执；之后再按独立门槛研究完整卦名表、数值方法适配器。其他起卦、历法、断法保持冻结；历史源流与证据复核并行。",
+  "next": "核精确B055提交的GitHub Actions运行及作业回执，若失败修正，若成功则进入六十四卦名称表与显式数值起卦适配器的独立准入。其他历法、断法冻结；历史考据并行。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -123,16 +127,18 @@
     "scope": "explicit single-moving-line structure only",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "tool_runtime_function_checks_passed_node_entry_pending",
-    "other_modules": "frozen"
+    "validation": "node22_module_cli_and_persistent_suite_passed_with_projected_ledger_full_checkout_ci_pending",
+    "other_modules": "frozen",
+    "cli_test_entry": "tests/structure-cli.test.mjs"
   },
   "ci": {
-    "status": "not_configured"
+    "status": "workflow_configured_run_pending_verification",
+    "workflow": ".github/workflows/structure.yml"
   },
   "last_batch": {
-    "id": "B054",
-    "kind": "minimal_structure_reference_implementation",
-    "public_audit": "docs/STRUCTURE-REFERENCE-CHECKS-B054.json",
+    "id": "B055",
+    "kind": "node_runtime_and_ci_setup",
+    "public_audit": "docs/STRUCTURE-RUNTIME-AND-CI-B055.json",
     "checks": {
       "structureInputs": 384,
       "policyRequests": 2304,
@@ -143,14 +149,17 @@
       "ledgerExpectedPartial": 4,
       "ledgerExpectedConflict": 1,
       "invalidRequests": 16,
-      "anchors": 4
+      "anchors": 4,
+      "validCliRequests": 2,
+      "invalidCliRequests": 7
     },
-    "updated_questions": 3,
+    "hash_matched_existing_program_files": 3,
+    "updated_questions": 1,
     "new_sources": 0,
-    "new_cases": 0,
     "new_rules": 0,
+    "new_cases": 0,
     "software": "narrow_reference_implementation_started",
-    "ci": "not_configured",
+    "ci": "workflow_configured_run_pending_verification",
     "elapsed": "unknown"
   },
   "startup_strategy": {
@@ -185,5 +194,6 @@
   "verification_receipt_audit_B051": "B034–B050历史批次的外部查证声明不能仅凭旧工具引用字符串认定已核证；本轮未逐项重获，均为待独立复核的历史记录。实际重获的原文、影像和检索摘要分级登记。此限制覆盖来源、规则、问题、案例及专项审计中的旧外部证据，不否定可独立复现的形式计算。 本轮仅确认庆应PDF第7页、维基卷一L241–264及卷二L652–659、现代检索摘要；14、15页失败。",
   "verification_receipt_audit_B052": "本轮实际获得维基卷一、二、三录文（详契约evidence），无古籍影像；撤回B041已核证声明，历史回执须独立重获；当前私人关联与未核叙事从问题台账泛化，历史Git保留。",
   "verification_receipt_audit_B053": "本轮实际取得卷一二三电子录文及庆应PDF7、9、21截图（turn173795view0–2），逐页观察见B053；不追认B041旧查证过程，不新增独立见证。",
-  "verification_receipt_audit_B054": "本轮未调用外部古籍检索，无新文献核证；沿用有明确边界的B053候选契约，软件检查回执为工具实际执行结果，不是Node/CI验收。"
+  "verification_receipt_audit_B054": "本轮未调用外部古籍检索，无新文献核证；沿用有明确边界的B053候选契约，软件检查回执为工具实际执行结果，不是Node/CI验收。",
+  "verification_receipt_audit_B055": "无新增古籍核证；实际Node v22.16.0执行三个哈希匹配程序文件，案例台账使用15行必要字段投影（容器DNS失败，未取得原字节）。新增CLI测试实际运行9请求；CI配置提交后需读精确运行回执。"
 }
