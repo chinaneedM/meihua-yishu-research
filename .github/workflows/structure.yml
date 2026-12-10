@@ -27,3 +27,6 @@ jobs:
         run: node tests/structure.test.mjs
       - name: CLI integration
         run: node tests/structure-cli.test.mjs
+
+      - name: Hexagram identity coverage
+        run: node tests/hexagram-names.test.mjs

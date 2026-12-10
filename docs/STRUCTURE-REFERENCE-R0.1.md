@@ -15,3 +15,7 @@ node scripts/structure-cli.mjs '{"upper":7,"lower":2,"moving":5,"mutualPolicy":"
 ## B055 运行验证补充
 
 Node.js 22.16.0 实际执行核心、原测试及 CLI，三个旧程序文件 Git blob 一致；案例使用台账必要字段投影，完整台账原字节仍由 CI 核验。新增 `node tests/structure-cli.test.mjs`，覆盖正常输出与错误退出。CI 定义于 `.github/workflows/structure.yml`，以精确提交运行回执为准。详见 [B055 审计](STRUCTURE-RUNTIME-AND-CI-B055.json)。
+
+## B056 验证及名称扩展
+
+R0.1.0 完整仓库 CI 通过，见 HEXAGRAM-IDENTITY-AND-CI-B056.json。R0.2.0 为各重卦增加 identity（通行卦序、简称、全称、Unicode卦符），先天经卦序数不变。名称表来源为同一电子页面两种排列，不是独立历史见证。新增测试 `node tests/hexagram-names.test.mjs`；以新提交CI回执为准。其他范围保持不变。

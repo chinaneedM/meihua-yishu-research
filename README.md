@@ -4,8 +4,10 @@
 
 入口：[连续性协议 R1](docs/PROJECT-CONTINUITY-PROTOCOL-R1.md) · [项目章程](docs/PROJECT-CHARTER-R1.md) · [当前状态](docs/PROJECT-CURRENT-STATE-R1.json)
 
-## 确定性结构参考实现（R0.1.0）
+## 确定性结构参考实现（R0.2.0）
 
 [使用与范围说明](docs/STRUCTURE-REFERENCE-R0.1.md) · [结构检查记录](docs/STRUCTURE-REFERENCE-CHECKS-B054.json)。仅显式单动爻结构参考实现；非完整排卦、未发布产品。
 
 运行检查：`node tests/structure.test.mjs` 与 `node tests/structure-cli.test.mjs`。见 [B055 运行及 CI 记录](docs/STRUCTURE-RUNTIME-AND-CI-B055.json)。
+
+卦名扩展及旧版CI验收：[B056](docs/HEXAGRAM-IDENTITY-AND-CI-B056.json)。新增 `node tests/hexagram-names.test.mjs`，新版本CI待核。

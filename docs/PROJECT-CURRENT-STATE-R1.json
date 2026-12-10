@@ -112,9 +112,13 @@
     "docs/STRUCTURE-RUNTIME-AND-CI-B055.json",
     "docs/batches/B055-STRUCTURE-RUNTIME-AND-CI.md",
     "tests/structure-cli.test.mjs",
-    ".github/workflows/structure.yml"
+    ".github/workflows/structure.yml",
+    "docs/HEXAGRAM-IDENTITY-AND-CI-B056.json",
+    "docs/batches/B056-HEXAGRAM-IDENTITY.md",
+    "src/hexagram-names.mjs",
+    "tests/hexagram-names.test.mjs"
   ],
-  "next": "核精确B055提交的GitHub Actions运行及作业回执，若失败修正，若成功则进入六十四卦名称表与显式数值起卦适配器的独立准入。其他历法、断法冻结；历史考据并行。",
+  "next": "核B056精确提交CI及作业日志，若失败修复；通过后再接入显式数字输入起卦适配器（余数策略与历法边界分离）。独立早期文献考据并行，其他模块冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -123,43 +127,58 @@
   },
   "software": {
     "status": "narrow_reference_implementation_started",
-    "version": "structure-r0.1.0",
+    "version": "structure-r0.2.0",
     "scope": "explicit single-moving-line structure only",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "node22_module_cli_and_persistent_suite_passed_with_projected_ledger_full_checkout_ci_pending",
+    "validation": "r0.1.0_exact_ci_passed_r0.2.0_identity_checks_tool_passed_ci_pending",
     "other_modules": "frozen",
-    "cli_test_entry": "tests/structure-cli.test.mjs"
+    "cli_test_entry": "tests/structure-cli.test.mjs",
+    "identity_entry": "src/hexagram-names.mjs"
   },
   "ci": {
-    "status": "workflow_configured_run_pending_verification",
-    "workflow": ".github/workflows/structure.yml"
+    "status": "configured_prior_revision_passed_current_pending_verification",
+    "workflow": ".github/workflows/structure.yml",
+    "last_verified": {
+      "commit": "f663887a3a0af06a83f2f870c3b14405f4266627",
+      "run_id": 48598554205,
+      "job_id": 149337970379,
+      "conclusion": "success",
+      "node": "v22.23.5",
+      "checkout_sha_logged": "f663887a3a0af06a83f2f870c3b14405f4266627",
+      "steps": [
+        "Runtime and syntax",
+        "Structure regression with full repository ledger",
+        "CLI integration"
+      ],
+      "counts": {
+        "structureInputs": 384,
+        "policyRequests": 2304,
+        "pureInputs": 12,
+        "pureDifferent": 8,
+        "ledgerRows": 15,
+        "ledgerExpectedFull": 10,
+        "ledgerExpectedPartial": 4,
+        "ledgerExpectedConflict": 1,
+        "invalidRequests": 16,
+        "anchors": 4,
+        "validCliRequests": 2,
+        "invalidCliRequests": 7
+      }
+    }
   },
   "last_batch": {
-    "id": "B055",
-    "kind": "node_runtime_and_ci_setup",
-    "public_audit": "docs/STRUCTURE-RUNTIME-AND-CI-B055.json",
-    "checks": {
-      "structureInputs": 384,
-      "policyRequests": 2304,
-      "pureInputs": 12,
-      "pureDifferent": 8,
-      "ledgerRows": 15,
-      "ledgerExpectedFull": 10,
-      "ledgerExpectedPartial": 4,
-      "ledgerExpectedConflict": 1,
-      "invalidRequests": 16,
-      "anchors": 4,
-      "validCliRequests": 2,
-      "invalidCliRequests": 7
-    },
-    "hash_matched_existing_program_files": 3,
-    "updated_questions": 1,
-    "new_sources": 0,
+    "id": "B056",
+    "kind": "hexagram_identity_and_prior_ci_acceptance",
+    "public_audit": "docs/HEXAGRAM-IDENTITY-AND-CI-B056.json",
+    "prior_ci": 48598554205,
+    "names_checked": 64,
+    "new_sources": 1,
+    "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
     "software": "narrow_reference_implementation_started",
-    "ci": "workflow_configured_run_pending_verification",
+    "ci": "configured_prior_revision_passed_current_pending_verification",
     "elapsed": "unknown"
   },
   "startup_strategy": {
