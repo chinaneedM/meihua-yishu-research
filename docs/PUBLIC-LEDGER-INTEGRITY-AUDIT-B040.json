@@ -1,0 +1,104 @@
+{
+  "schema": "meihua-public-ledger-integrity-audit-b040",
+  "date": "2026-12-10",
+  "baseline": {
+    "head": "429eee53aa789a38aa2c9c2af2ffd0ae2cae50fb",
+    "tree": "7608a2c1470263da6947e4b7e3b0fcb6ad52d822",
+    "open_pull_requests": 0,
+    "push_actions_runs": 0
+  },
+  "counts": {
+    "sources": 48,
+    "questions": 62,
+    "topics": 18,
+    "rules": 23,
+    "cases": 15
+  },
+  "integrity": {
+    "unique_ids": {
+      "sources": true,
+      "questions": true,
+      "topics": true,
+      "rules": true,
+      "cases": true
+    },
+    "duplicate_ids": {
+      "sources": [],
+      "questions": [],
+      "topics": [],
+      "rules": [],
+      "cases": []
+    },
+    "broken_references": {
+      "topicSource": [],
+      "topicDependency": [],
+      "questionSource": [],
+      "ruleSource": [],
+      "ruleTopic": [],
+      "caseSource": []
+    },
+    "topic_dependency_cycle": false
+  },
+  "questions": {
+    "status": {
+      "open": 62
+    },
+    "priority": {
+      "P0": 1,
+      "P1": 61
+    },
+    "all_open": true
+  },
+  "topics": {
+    "top_level_status": "provisional",
+    "coverage": {
+      "image_partial": 18
+    },
+    "rule_validation": {
+      "not_complete": 18
+    },
+    "dependency_graph_acyclic": true
+  },
+  "rules": {
+    "candidate_status": {
+      "image_supported_candidate": 9,
+      "transcription_supported_candidate": 11,
+      "image_supported_interpretation_candidate": 3
+    },
+    "test_status": {
+      "limited_reference_recalculation": 6,
+      "see B004 case comparisons; methods not all tested": 7,
+      "B007 bounded 25 relation cells; no implementation acceptance": 3,
+      "B013 384 formal inputs, not product acceptance": 1,
+      "B013 existing case diagnostics; not predictive validation": 1,
+      "textual scope only": 1,
+      "B016 3/3 registered candidate sums match reported numbers": 1,
+      "B017 sensitivity 384 ordinary single-line inputs, not adoption": 1,
+      "B018 32/32 pairs, 28 reverse + 4 complement": 1,
+      "B019 10 stem rows generated, 2 explicit row examples match, all rows unique; not efficacy": 1
+    },
+    "accepted_rule_count": 0
+  },
+  "cases": {
+    "count": 15,
+    "calculation_mismatches": [
+      {
+        "id": "MH-C-0012",
+        "fields": [
+          "moving"
+        ]
+      }
+    ],
+    "all_historical_event_verified_false": true,
+    "predictive_efficacy": {
+      "not_assessed": 15
+    },
+    "interpretation": "Null expected fields mean the source does not state that field; they are not calculation errors. The single recorded discrepancy is retained, not silently corrected."
+  },
+  "limits": [
+    "This audit validates structured ledgers and explicit references only; it is not a full audit of every historical free-text identifier.",
+    "No private manuscript title, excerpt, page locator, illustration, author identity, or private review finding is included.",
+    "No software or CI is configured; Actions run count zero is not a passing test."
+  ],
+  "next": "Continue private full-work synthesis and chapter-level author/pedagogy review; continue public source and rule evidence work in parallel."
+}

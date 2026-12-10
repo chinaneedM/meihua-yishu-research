@@ -74,14 +74,16 @@
     "docs/BODY-CHANGE-RELATION-SENSITIVITY-R1.json",
     "docs/batches/B038-PRIVATE-REVIEW.md",
     "docs/CROSS-METHOD-OBJECT-REVIEW-R1.json",
-    "docs/batches/B039-PRIVATE-REVIEW.md"
+    "docs/batches/B039-PRIVATE-REVIEW.md",
+    "docs/PUBLIC-LEDGER-INTEGRITY-AUDIT-B040.json",
+    "docs/batches/B040-PRIVATE-REVIEW.md"
   ],
-  "next": "阶段复审：在私人渠道归纳作者思想、教学层级、实践经验和校勘待办，核对第二轮实际覆盖与证据限制；公共台账完整性、问题优先级与研究路线复审，软件继续冻结。",
+  "next": "继续私人全书结构、教学组织、作者观点与原典证据分层、实践方法及勘误优先级综合复审；具体发现留私人渠道。并行处理公开P0底本/版本问题和原典证据，软件继续冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
   "independent_review": {
-    "status": "second_pass_text_reached_end_stage_review_pending_private_coverage_audit"
+    "status": "second_pass_text_reached_end_stage_review_in_progress"
   },
   "software": {
     "status": "not_started"
@@ -90,17 +92,22 @@
     "status": "not_configured"
   },
   "last_batch": {
-    "id": "B039",
-    "kind": "private_second_pass_reached_end_with_external_response_and_object_method_review",
-    "public_source_records_added": 2,
-    "public_questions_added": 1,
-    "public_questions_updated": 7,
-    "rule_candidates_added": 0,
-    "public_cases_added": 0,
-    "private_review": "second-pass continuous text reached end; historical coverage and page images not fully audited; detailed locations and feedback remain private",
-    "formal_recheck": {
-      "public_multiline_pairs": 2
+    "id": "B040",
+    "kind": "private_full_work_stage_review_started_and_public_ledger_integrity_audit",
+    "public_audit": "PUBLIC-LEDGER-INTEGRITY-AUDIT-B040.json",
+    "public_counts": {
+      "sources": 48,
+      "questions": 62,
+      "topics": 18,
+      "rules": 23,
+      "cases": 15
     },
+    "integrity": "unique_ids_no_broken_explicit_references_no_topic_dependency_cycle",
+    "private_review": "second-pass text reached end; phase synthesis underway; all artifact-specific findings kept private; image audit sampled only",
+    "new_rules": 0,
+    "new_cases": 0,
+    "software": "not_started",
+    "ci": "not_configured",
     "elapsed": "unknown"
   },
   "startup_strategy": {
@@ -120,5 +127,6 @@
   "verification_receipt_audit_B036": "本轮实际取得MH-S-0006卷一电子录文，见recheck_B036；通则与敲门例的声音输入分支已复核。未核古本影像，不将现行录文视为唯一版本。",
   "verification_receipt_audit_B037": "本轮现场取得卷一、二、三实际电子录文及汉典搜索摘要，明确URL、段落、行号与回执。B036的外部回执本轮未逐项独立追溯，仅以实际重获范围确认；历史古本影像仍待复核。",
   "verification_receipt_audit_B038": "本轮实际取得卷二、卷三、周易正义卷十电子录文，详见来源recheck_B038；另一录文入口失败，未核古本图像，不追认未重获的历史回执。",
-  "verification_receipt_audit_B039": "本轮实际web回执见recheck_B039；两项新来源仅检索摘要，全文打开失败（turn446849view0–2）；未核古本影像；历史未追溯回执不追认。"
+  "verification_receipt_audit_B039": "本轮实际web回执见recheck_B039；两项新来源仅检索摘要，全文打开失败（turn446849view0–2）；未核古本影像；历史未追溯回执不追认。",
+  "public_ledger_integrity_audit_B040": "48 sources, 62 questions, 18 provisional topics, 23 candidate rules, 15 cases; unique IDs, no broken explicit references, no dependency cycle; all 62 questions open; one explicit case mismatch retained; no historical verification or efficacy claims; see audit JSON."
 }
