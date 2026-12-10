@@ -1,0 +1,44 @@
+{
+  "schema": "meihua-calendar-ui-integration-b064",
+  "baseline": {
+    "head": "3c6237a69a6c07a88555bb605eba49d344ae35b6",
+    "tree": "45f32dd7236eadb607ca61a1983482e8d57e6336",
+    "openPRs": 0,
+    "ci": {
+      "run": 48608871462,
+      "conclusion": "success",
+      "jobs": {
+        "structure": 149375382075,
+        "browser": 149375380255
+      },
+      "minuteStep": "success"
+    }
+  },
+  "design": [
+    "separate explicit date form",
+    "fixed UTC+8, 2025–2026",
+    "explicit year/day/leap and three numeric policies",
+    "no casting on unresolved calendar input",
+    "lunar casting month distinct from actual jie month",
+    "both traces retained",
+    "manual numeric entry unchanged"
+  ],
+  "validation": {
+    "actualJSFunctionChecks": 33,
+    "uiScriptParse": "passed",
+    "runtime": "tool JavaScript isolate, not Node or Chromium",
+    "newNodeAndBrowserRegression": "pending exact CI"
+  },
+  "sources": "Reuse B061–B063 reference tables and rule candidates; no fresh external evidence or ancient witness verification.",
+  "timing": {
+    "t0": "not captured before first tool; do not infer pure reasoning time",
+    "checkpoint": "2026-12-10T17:56:10.703Z"
+  },
+  "limits": [
+    "Single tool call limit required reconstructing and separately saving after preflight; exact final files require CI",
+    "No day ganzhi, strength, other years/timezones or predictions",
+    "Historical policy questions open",
+    "No private material published"
+  ],
+  "next": "核B064精确CI及浏览器日志；先修复缺陷再扩展。独立研究日干支和旺衰适用域，历史考据并行。"
+}

@@ -9,9 +9,9 @@ ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
 parser.add_argument('--file-navigation', action='store_true')
 args = parser.parse_args()
-html = ROOT / 'dist/meihua-research-r0.4.html'
+html = ROOT / 'dist/meihua-research-r0.5.html'
 counts = {'methods': 0, 'renderedHexagrams': 0, 'candidateChecks': 0,
-          'invalidChecks': 0, 'viewportChecks': 0, 'staleChecks': 0}
+          'invalidChecks': 0, 'viewportChecks': 0, 'staleChecks': 0, 'calendarChecks': 0}
 with sync_playwright() as p:
     browser = p.chromium.launch(executable_path=os.getenv('MEIHUA_CHROMIUM') or None, headless=True)
     page = browser.new_page(viewport={'width': 1200, 'height': 900})
@@ -26,7 +26,7 @@ with sync_playwright() as p:
     def select(id_, value):
         page.locator('#' + id_).select_option(value)
     def submit():
-        page.locator('button[type=submit]').click()
+        page.locator('#form button[type=submit]').click()
         return json.loads(page.locator('#json').text_content())
     def setup(method, numbers=None, policy=None, residue='six', mutual='ordinary', role='standard'):
         select('method', method)
@@ -95,11 +95,11 @@ with sync_playwright() as p:
     counts['staleChecks'] += 1
     setup('object_count',[0,3],'raw')
     assert not page.locator('#form').evaluate('(f)=>f.checkValidity()')
-    page.locator('button[type=submit]').click()
+    page.locator('#form button[type=submit]').click()
     assert page.locator('#results article').count() == 0
     counts['invalidChecks'] += 1
     setup('object_count',[9007199254740991,1],'raw')
-    page.locator('button[type=submit]').click()
+    page.locator('#form button[type=submit]').click()
     assert 'SUM_OVERFLOW' in page.locator('#status').inner_text() and page.locator('#results article').count() == 0
     counts['invalidChecks'] += 1
     for width in (390,1200):
@@ -110,6 +110,34 @@ with sync_playwright() as p:
         verify_dom(output)
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         counts['viewportChecks'] += 1
+    def calendar(date, clock, year, day='midnight', leap='unresolved'):
+        page.locator('#calDate').fill(date)
+        page.locator('#calTime').fill(clock)
+        for k,v in [('calOffset','480'),('calYear',year),('calDay',day),('calLeap',leap),('calResidue','six'),('calMutual','ordinary'),('calRole','standard')]:
+            select(k,v)
+        page.locator('#calendarForm button[type=submit]').click()
+        output=json.loads(page.locator('#json').text_content())
+        assert page.locator('#calendarTrace').count() == 1
+        assert page.locator('#results article').count() == (1 if output['casting'] is None else 1+len(output['casting']['candidates']))
+        counts['calendarChecks'] += 1
+        return output
+    o=calendar('2025-02-03','22:10','lichun')
+    assert o['casting'] is None and len(o['calendar']['yearOptions']) == 2
+    o=calendar('2025-02-03','22:10','lunar_new_year')
+    assert o['casting'] is not None and len(o['calendar']['minuteReferences']['jieOptions']) == 2
+    o=calendar('2025-07-25','12:00','lunar_new_year')
+    assert o['casting'] is None and 'LEAP_MONTH_POLICY_UNRESOLVED' in o['calendar']['unresolved']
+    o=calendar('2025-07-25','12:00','lunar_new_year',leap='following')
+    assert o['calendar']['input'] == [6,7,1,7]
+    o=calendar('2025-01-28','23:00','lunar_new_year',day='late_zi')
+    assert o['calendar']['input'] == [6,1,1,1]
+    assert '2025-01-29' in page.locator('#calendarTrace').inner_text()
+    page.locator('#calTime').fill('22:59')
+    assert page.locator('#results article').count() == 0 and page.locator('#json').text_content() == ''
+    counts['staleChecks'] += 1
+    page.set_viewport_size({'width':390,'height':850})
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+    counts['viewportChecks'] += 1
     assert not errors, errors
     assert not external, external
     print(json.dumps({'browser':browser.version,'mode':'file-navigation' if args.file_navigation else 'set-content',**counts},ensure_ascii=False))

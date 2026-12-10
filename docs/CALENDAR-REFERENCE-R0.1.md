@@ -7,3 +7,6 @@
 ## B063 分钟级扩展 R0.3
 
 `resolveCalendarMinute` 来自 `src/calendar-minute-reference.mjs`，2025/26 UTC+8全部24个节月边界时刻由日本国立天文台暦要項换算，完整记录见 `JIE-PUBLISHED-TIMES-2025-2026.json`。以分钟区间而非已知秒解释输入，保守保留公布分钟及前一分钟的前后候选；这是工程约定，非历史规则或天文秒级保证。立春年界在候选窗口不生成确定起卦输入，农历年界独立。`node tests/calendar-minute-reference.test.mjs` 本地通过，新CI待核。可选的 `python scripts/audit-jie-ephemeris.py` 需另装pyswisseph，仅独立核查，不作为软件运行依赖。尚未接入UI。
+
+## B064 日期起卦接入（候选实现）
+新增显式适配器 `src/calendar-casting.mjs` 和独立UI表单，固定UTC+8、2025—2026，需主动选择年日闰、整六、互卦、体用规则。返回历法及数值排卦两层记录，年支或闰月未决不产生卦盘，节月参照未决不阻断已确定的农历取数。不自动以节月替代起卦月数；不支持日干支、自动旺衰、其他年份或时区。离线构建输出 dist/meihua-research-r0.5.html。独立适配器测试与浏览器测试待新CI确认。

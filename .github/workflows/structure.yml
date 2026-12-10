@@ -48,6 +48,9 @@ jobs:
       - name: Published minute calendar reference regression
         run: node tests/calendar-minute-reference.test.mjs
 
+      - name: Calendar casting adapter regression
+        run: node tests/calendar-casting.test.mjs
+
   browser:
     runs-on: ubuntu-24.04
     timeout-minutes: 12
