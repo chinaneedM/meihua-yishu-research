@@ -1,0 +1,112 @@
+{
+  "schema": "meihua-branch-strength-scope-b067",
+  "baseline": {
+    "head": "267ddf2257438bb43866010c6b5f7c584f1ceba3",
+    "tree": "64e82e623a5bf3d95f14e968dfc98f055bab0a84"
+  },
+  "priorCI": {
+    "commit": "267ddf2257438bb43866010c6b5f7c584f1ceba3",
+    "run": 48611502605,
+    "conclusion": "success",
+    "structure": {
+      "job": 149384784611,
+      "node": "v22.23.5",
+      "calendarCastingChecks": 33,
+      "official": 149,
+      "continuity": 730,
+      "combinations": 4379,
+      "changed": 729,
+      "rangeRejects": 1,
+      "unresolved": 2
+    },
+    "browser": {
+      "job": 149384784123,
+      "browser": "143.0.7499.4",
+      "mode": "file-navigation",
+      "methods": 11,
+      "renderedHexagrams": 76,
+      "candidateChecks": 6,
+      "invalidChecks": 2,
+      "viewportChecks": 3,
+      "staleChecks": 2,
+      "calendarChecks": 6
+    }
+  },
+  "evidence": [
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+      "receipt": "turn136867view0 L190–215",
+      "finding": "五行卦属；旺、衰对象明确，其余不明列，不补全状态。"
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "receipts": [
+        "turn136867view1 L517",
+        "turn136867view2 L577",
+        "turn136867view3 L599"
+      ],
+      "finding": "时令之应按月日支；衰旺论定性；静占提到年月日，不给全局加权算法。三段适用域保留。"
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+      "receipt": "turn136867view4 L231",
+      "finding": "体及生克体诸卦盛衰定性约束，不能等价为普适评分。"
+    },
+    {
+      "source": "MH-S-0053",
+      "url": "https://www.zinbun.kyoto-u.ac.jp/~takeda/kyoudou/gogyou/gogyoutaigi/gogyo_gogyo_02_g.html",
+      "receipts": [
+        "turn464191view0 L13",
+        "turn136867view5 L16–17"
+      ],
+      "finding": "四季十八日卜筮用与定位六月不同；五行、支干、八卦休王三种各自分列。"
+    }
+  ],
+  "design": {
+    "state": [
+      "旺",
+      "衰",
+      "未明列"
+    ],
+    "reference": "explicit branch; month and day separate",
+    "notAdopted": [
+      "five-level strength",
+      "八节八卦休王",
+      "土旺历法 choice",
+      "day/month weighting",
+      "year axis",
+      "prediction"
+    ]
+  },
+  "preflight": {
+    "cells": 96,
+    "pairs": 144,
+    "opposedPairs": 56,
+    "sameLabels": 528,
+    "differentLabels": 624,
+    "opposedCells": 88,
+    "days": 730,
+    "lunarOpposedDays": 278,
+    "solarAnyOpposedDays": 286,
+    "solarAllOpposedDays": 278,
+    "solarOptionPairs": 754,
+    "solarOpposedPairs": 290,
+    "transitionDays": 24,
+    "lunarSolarDifferentDays": 149,
+    "invalid": 10,
+    "engine": "actual tool JS execution; Node CI pending"
+  },
+  "denominators": {
+    "branchPairs": "144 ordered labels × 8 trigrams = 1152 cells; same labels not equivalent to agreeing on a true strength, unspecified pairs included",
+    "calendar": "730 civil dates actual day branch; 754 solar date-option pairs because 24 jie days have two options; lunar named month repeats leap-six; no minute weighting or late-zi shift. 149 days with at least one solar option's reference element differing from lunar named month; not the 149 HKO day-label sample. No outcome data."
+  },
+  "limits": "No new ancient images; modern transcripts not independent versions. Candidate not connected to UI or automatic interpretation; dates are conditional reference data, not measured efficacy. No claim all historical rules surveyed.",
+  "timing": {
+    "checkpoint": "2026-12-10T18:05:24.584Z",
+    "initialT0": "not captured"
+  },
+  "next": "核B067精确CI；审查旺衰参照展示契约及日月年、朔月/节月、土旺适用域；保持自动断法冻结，继续历史证据与扩年门槛。"
+}

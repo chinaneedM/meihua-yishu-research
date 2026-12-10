@@ -57,6 +57,9 @@ jobs:
       - name: Calendar day-label integration regression
         run: node tests/calendar-day-label-integration.test.mjs
 
+      - name: Explicit branch strength candidate regression
+        run: node tests/branch-strength-reference.test.mjs
+
   browser:
     runs-on: ubuntu-24.04
     timeout-minutes: 12

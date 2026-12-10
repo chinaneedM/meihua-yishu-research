@@ -159,9 +159,13 @@
     "docs/batches/B065-DAY-GANZHI-REFERENCE.md",
     "tests/calendar-day-label-integration.test.mjs",
     "docs/DAY-LABEL-INTEGRATION-B066.json",
-    "docs/batches/B066-DAY-LABEL-INTEGRATION.md"
+    "docs/batches/B066-DAY-LABEL-INTEGRATION.md",
+    "src/branch-strength-reference.mjs",
+    "tests/branch-strength-reference.test.mjs",
+    "docs/BRANCH-STRENGTH-SCOPE-B067.json",
+    "docs/batches/B067-BRANCH-STRENGTH-SCOPE.md"
   ],
-  "next": "核B066精确CI与实际日志；推进旺衰规则证据层及分列候选，保持历史研究、扩年门槛及私人复审余项。",
+  "next": "核B067精确CI；审查旺衰参照展示契约及日月年、朔月/节月、土旺适用域；保持自动断法冻结，继续历史证据与扩年门槛。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -171,10 +175,10 @@
   "software": {
     "status": "narrow_reference_implementation_started",
     "version": "web-r0.5.1",
-    "scope": "explicit numeric and bounded calendar casting; separate actual/effective civil day labels",
+    "scope": "explicit numeric and bounded calendar casting with separate day labels; independent branch strength candidate not in UI",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b065_full_ci_passed_b066_staged_preflight_gate_new_ci_pending",
+    "validation": "b066_full_ci_passed_b067_branch_strength_js_preflight_passed_ci_pending",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -191,33 +195,38 @@
     "calendar_coverage": "2025–2026 UTC+08; all 24 jie minutes, conservative two-minute ambiguity; explicit date UI candidate",
     "calendar_minute_entry": "src/calendar-minute-reference.mjs",
     "calendar_casting_entry": "src/calendar-casting.mjs",
-    "day_ganzhi_entry": "src/day-ganzhi-reference.mjs"
+    "day_ganzhi_entry": "src/day-ganzhi-reference.mjs",
+    "branch_strength_reference": "src/branch-strength-reference.mjs"
   },
   "ci": {
-    "status": "b065_full_ci_passed_b066_pending",
+    "status": "b066_full_ci_passed_b067_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "bd43f81d5e0d22050e58a5d8fd63d40c06b0c0e4",
-      "run": 48610828956,
+      "commit": "267ddf2257438bb43866010c6b5f7c584f1ceba3",
+      "run": 48611502605,
       "conclusion": "success",
       "structure": {
-        "job": 149382447270,
+        "job": 149384784611,
         "node": "v22.23.5",
+        "calendarCastingChecks": 33,
         "official": 149,
         "continuity": 730,
-        "invalid": 7,
-        "minutes": 34560,
-        "calendarCastingChecks": 33
+        "combinations": 4379,
+        "changed": 729,
+        "rangeRejects": 1,
+        "unresolved": 2
       },
       "browser": {
-        "job": 149382446436,
-        "version": "143.0.7499.4",
+        "job": 149384784123,
+        "browser": "143.0.7499.4",
         "mode": "file-navigation",
         "methods": 11,
         "renderedHexagrams": 76,
-        "calendarChecks": 5,
+        "candidateChecks": 6,
+        "invalidChecks": 2,
         "viewportChecks": 3,
-        "staleChecks": 2
+        "staleChecks": 2,
+        "calendarChecks": 6
       }
     },
     "verified_numeric_plan": {
@@ -255,16 +264,32 @@
     }
   },
   "last_batch": {
-    "id": "B066",
-    "kind": "day_label_ui_integration",
-    "public_audit": "docs/DAY-LABEL-INTEGRATION-B066.json",
-    "prior_ci": 48610828956,
+    "id": "B067",
+    "kind": "explicit_branch_strength_scope_and_sensitivity",
+    "public_audit": "docs/BRANCH-STRENGTH-SCOPE-B067.json",
+    "prior_ci": 48611502605,
     "new_sources": 0,
-    "updated_questions": 1,
+    "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "ci": "b066_pending",
-    "preflight": "required on exact staged candidate before ref advance",
+    "actual_js_checks": {
+      "cells": 96,
+      "pairs": 144,
+      "opposedPairs": 56,
+      "sameLabels": 528,
+      "differentLabels": 624,
+      "opposedCells": 88,
+      "days": 730,
+      "lunarOpposedDays": 278,
+      "solarAnyOpposedDays": 286,
+      "solarAllOpposedDays": 278,
+      "solarOptionPairs": 754,
+      "solarOpposedPairs": 290,
+      "transitionDays": 24,
+      "lunarSolarDifferentDays": 149,
+      "invalid": 10
+    },
+    "ci": "b067_pending",
     "elapsed": "initial t0 missing; checkpoint only"
   },
   "startup_strategy": {
