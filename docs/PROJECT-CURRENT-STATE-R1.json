@@ -134,9 +134,14 @@
     "tests/web-contract.test.mjs",
     "docs/WEB-BROWSER-REGRESSION-B060.json",
     "docs/batches/B060-WEB-BROWSER-REGRESSION.md",
-    "tests/browser-smoke.py"
+    "tests/browser-smoke.py",
+    "docs/CALENDAR-REFERENCE-B061.json",
+    "docs/batches/B061-CALENDAR-REFERENCE.md",
+    "docs/CALENDAR-REFERENCE-R0.1.md",
+    "src/calendar-reference.mjs",
+    "tests/calendar-reference.test.mjs"
   ],
-  "next": "核B060新增浏览器CI及实际文件导航回执；独立历法转换输入契约和证据门槛准备可并行，不启用未证历法默认或断法。",
+  "next": "核B061精确CI：Ubuntu24.04浏览器file导航、730日历法回归。成功后核可用节气精确时刻与数据覆盖范围，再设计UI显式历法选择，独立处理日干支及旺衰；不提前开启自动断卦。历史证据复审并行。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -149,8 +154,8 @@
     "scope": "explicit numeric casting and initial local web reference",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "r0.4.0_build_ci_passed_persistent_local_browser_regression_passed_remote_browser_pending",
-    "other_modules": "calendar, classification, interpretation frozen",
+    "validation": "r0.4.0_prior_full_build_ci_local_browser_pass_remote_browser_dependency_failure_calendar_reference_local_pass_pending_ci",
+    "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
     "numeric_plan": "src/numeric-plan.mjs",
@@ -160,10 +165,13 @@
     "numeric_cli": "scripts/numeric-cli.mjs",
     "numeric_version": "numeric-casting-r0.3.1",
     "ui_entry": "web/index.html",
-    "offline_builder": "scripts/build-offline.mjs"
+    "offline_builder": "scripts/build-offline.mjs",
+    "calendar_reference": "src/calendar-reference.mjs",
+    "calendar_reference_version": "calendar-reference-r0.1",
+    "calendar_coverage": "2025–2026 UTC+08 only; date precision; not exposed in UI"
   },
   "ci": {
-    "status": "r0.4.0_prior_ci_passed_browser_job_pending",
+    "status": "b060_structure_pass_browser_dependency_failure_b061_fix_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
       "commit": "df3e95bdbce7995424cd6cfdb62aa8fd8b370fdf",
@@ -194,27 +202,67 @@
         "countHour": 576,
         "unresolved": 1
       }
+    },
+    "last_browser_attempt": {
+      "run": 48604827161,
+      "commit": "db0d5ee2a1dc17d2087970ae4d7279a200b15d33",
+      "conclusion": "failure",
+      "structure": {
+        "job": 149360750413,
+        "conclusion": "success"
+      },
+      "browser": {
+        "job": 149360749524,
+        "conclusion": "failure",
+        "failedStep": "Install browser test dependencies",
+        "testStep": "skipped",
+        "log": "Playwright 1.57.0 package installed; does not support Chromium on ubuntu26.04-x64, --with-deps failed. No browser assertion executed.",
+        "fix": "Pin browser runner ubuntu-24.04; new CI required."
+      }
     }
   },
   "last_batch": {
-    "id": "B060",
-    "kind": "persistent_browser_regression_and_build_ci_acceptance",
-    "public_audit": "docs/WEB-BROWSER-REGRESSION-B060.json",
-    "prior_ci": 48603735737,
-    "local_browser_checks": {
-      "methods": 11,
-      "renderedHexagrams": 76,
-      "candidateChecks": 6,
-      "invalidChecks": 2,
-      "viewportChecks": 2,
-      "staleChecks": 1
+    "id": "B061",
+    "kind": "bounded_calendar_reference_and_browser_ci_fix",
+    "public_audit": "docs/CALENDAR-REFERENCE-B061.json",
+    "local_calendar_checks": {
+      "node": "v22.16.0",
+      "icu": "77.1",
+      "days": 730,
+      "leapDays": 29,
+      "jieDates": 24,
+      "lichunDates": 2,
+      "cases": 12,
+      "hours": 48,
+      "invalid": 9,
+      "unresolved": 2,
+      "monthReferenceChecks": 3
     },
+    "browser_prior": {
+      "run": 48604827161,
+      "commit": "db0d5ee2a1dc17d2087970ae4d7279a200b15d33",
+      "conclusion": "failure",
+      "structure": {
+        "job": 149360750413,
+        "conclusion": "success"
+      },
+      "browser": {
+        "job": 149360749524,
+        "conclusion": "failure",
+        "failedStep": "Install browser test dependencies",
+        "testStep": "skipped",
+        "log": "Playwright 1.57.0 package installed; does not support Chromium on ubuntu26.04-x64, --with-deps failed. No browser assertion executed.",
+        "fix": "Pin browser runner ubuntu-24.04; new CI required."
+      }
+    },
+    "updated_questions": 3,
+    "updated_sources": 4,
     "new_sources": 0,
     "new_rules": 0,
     "new_cases": 0,
-    "updated_questions": 1,
-    "ci": "r0.4.0_prior_ci_passed_browser_job_pending",
-    "elapsed": "wall clock checkpoints in audit, full turn unknown"
+    "software": "narrow_reference_implementation_started",
+    "ci": "b060_structure_pass_browser_dependency_failure_b061_fix_pending",
+    "elapsed": "wall checkpoints in B060/B061 audits; full turn unknown"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",

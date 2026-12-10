@@ -58,5 +58,22 @@
     "seal": "2026-12-10T17:29:26.225Z",
     "note": "Tool UTC wall clock checkpoints, not pure reasoning time; local container timing not independently joined."
   },
-  "limits": "No new ancient evidence; no calculation change; no actual server or direct file navigation locally; new browser CI pending. Calendar and interpretation remain gated."
+  "limits": "No new ancient evidence; no calculation change; no actual server or direct file navigation locally; new browser CI pending. Calendar and interpretation remain gated.",
+  "followup_B061": {
+    "run": 48604827161,
+    "commit": "db0d5ee2a1dc17d2087970ae4d7279a200b15d33",
+    "conclusion": "failure",
+    "structure": {
+      "job": 149360750413,
+      "conclusion": "success"
+    },
+    "browser": {
+      "job": 149360749524,
+      "conclusion": "failure",
+      "failedStep": "Install browser test dependencies",
+      "testStep": "skipped",
+      "log": "Playwright 1.57.0 package installed; does not support Chromium on ubuntu26.04-x64, --with-deps failed. No browser assertion executed.",
+      "fix": "Pin browser runner ubuntu-24.04; new CI required."
+    }
+  }
 }

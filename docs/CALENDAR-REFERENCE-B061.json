@@ -1,0 +1,104 @@
+{
+  "schema": "meihua-calendar-reference-b061",
+  "baseline": {
+    "head": "db0d5ee2a1dc17d2087970ae4d7279a200b15d33",
+    "tree": "fbdade139a9d2bfc1ccd1a7c23e428c1d18f5b0d"
+  },
+  "priorBrowserCI": {
+    "run": 48604827161,
+    "commit": "db0d5ee2a1dc17d2087970ae4d7279a200b15d33",
+    "conclusion": "failure",
+    "structure": {
+      "job": 149360750413,
+      "conclusion": "success"
+    },
+    "browser": {
+      "job": 149360749524,
+      "conclusion": "failure",
+      "failedStep": "Install browser test dependencies",
+      "testStep": "skipped",
+      "log": "Playwright 1.57.0 package installed; does not support Chromium on ubuntu26.04-x64, --with-deps failed. No browser assertion executed.",
+      "fix": "Pin browser runner ubuntu-24.04; new CI required."
+    }
+  },
+  "sourceReceipts": [
+    {
+      "date": "2026-12-11",
+      "english_pdf": "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2025e.pdf",
+      "pdf": "turn457717view0",
+      "image": "turn319792view2",
+      "chinese_pdf": "turn213239view0",
+      "chinese_image": "turn996341view2",
+      "text": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2025e.txt",
+      "text_refs": [
+        "turn457717view2",
+        "turn319792view0",
+        "turn319792view1"
+      ],
+      "scope": "Fresh image verification of month starts, repeated leap-six month, day-level jie dates. Jan1 lunar day2 implies preceding start Dec31, no coverage outside 2025–26. Facts only, no source image redistributed."
+    },
+    {
+      "date": "2026-12-11",
+      "english_pdf": "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2026e.pdf",
+      "pdf": "turn457717view1",
+      "image": "turn319792view3",
+      "text": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2026e.txt",
+      "text_ref": "turn457717view3",
+      "scope": "Fresh image verification of year calendar and date-level jie. No precision within day."
+    },
+    {
+      "date": "2026-12-11",
+      "url": "https://www.hko.gov.hk/en/education/astronomy-and-time/time-service/00506-what-year-is-it-today.html",
+      "ref": "turn996341view0",
+      "lines": "13–20",
+      "scope": "Official lunar year boundary and alternative folk practice; no historical Meihua policy adopted."
+    },
+    {
+      "date": "2026-12-11",
+      "url": "https://www.hko.gov.hk/en/gts/time/stemsandbranches.htm",
+      "ref": "turn996341view1",
+      "lines": "22–37",
+      "scope": "Civil shichen correspondence only; does not determine divination day boundary."
+    }
+  ],
+  "coverage": {
+    "start": "2025-01-01",
+    "end": "2026-12-31",
+    "offsetMinutes": 480,
+    "precision": "date-level",
+    "outside": "reject"
+  },
+  "design": [
+    "Research provider only; not yet exposed in UI. No timezone or location inference.",
+    "Gregorian date validation and lookup of transcribed factual month starts; day offsets computed independently. Jan1 2025 day2 implies Dec31 2024 month start. 2025 and 2026 official annual table images and text, same institution; independent check is ICU, not another historical source.",
+    "Explicit lunar_new_year vs lichun; latter preserves two possible years on actual lichun date when instant unavailable. No input fabricated on ambiguous lichun.",
+    "late_zi advances whole lunar date at 23:00; lunar_new_year then uses advanced year; lichun uses actual civil date. Independent policy combination, not historical adoption.",
+    "named/following/unresolved leap number candidates; actual month retained separately; no interpolation beyond coverage.",
+    "Month reference uses actual civil date, not shifted casting date; named lunar month and two jie candidates on transition date; four whole earth month mapping only as B048 analytical candidate. No day ganzhi or weighted strength."
+  ],
+  "local": {
+    "sourceBlob": "c758dbcd409830cae436d2cc88f7a018beba0876",
+    "testBlob": "5f50a400f522a5e7f17808d5376e41aa8450ff03",
+    "counts": {
+      "node": "v22.16.0",
+      "icu": "77.1",
+      "days": 730,
+      "leapDays": 29,
+      "jieDates": 24,
+      "lichunDates": 2,
+      "cases": 12,
+      "hours": 48,
+      "invalid": 9,
+      "unresolved": 2,
+      "monthReferenceChecks": 3
+    },
+    "oracle": "Intl.DateTimeFormat Chinese calendar Asia/Hong_Kong, local noon; 730 days full four-field comparison; separate explicit anchors from B050, 48 hour-edge inputs, unresolved and invalid checks. ICU is an independent implementation comparison, not proof of all historical calendars.",
+    "correction": "Initial hand-written expected name for 2025-01-28 late evening under midnight policy incorrectly labelled upper Kun/lower Gen as 坤山剥; corrected to 地山谦 after failure and checked B050 components. Re-ran all tests successfully."
+  },
+  "timing": {
+    "previousReadback": "2026-12-10T17:29:54.087Z",
+    "seal": "2026-12-10T17:34:48.903Z",
+    "note": "UTC wall checkpoints only; local execution clock not independently joined."
+  },
+  "limits": "Local reference tests passed. New CI and browser runner fix pending. Solar terms verified as dates only, no astronomical instant, DST, true solar time, day stem-branch, other years or locations. No historical source adoption, no new ancient image, no prediction or released UI date feature."
+}
