@@ -1,0 +1,62 @@
+{
+  "schema": "meihua-web-browser-regression-b060",
+  "baseline": {
+    "head": "df3e95bdbce7995424cd6cfdb62aa8fd8b370fdf",
+    "tree": "ece00130c6d6b86d151981e754edf88af4fab427",
+    "entries": 140,
+    "open_prs": 0
+  },
+  "priorCI": {
+    "commit": "df3e95bdbce7995424cd6cfdb62aa8fd8b370fdf",
+    "run": 48603735737,
+    "job": 149356768585,
+    "conclusion": "success",
+    "node": "v22.23.5",
+    "webProfileContract": {
+      "methodProfiles": 11,
+      "detachedCopy": true
+    },
+    "offlineBundle": "built in actual CI",
+    "fullNumericRegression": true
+  },
+  "local": {
+    "node": "v22.16.0",
+    "browser": "Chromium 144.0.7559.96",
+    "playwright": "1.57.0",
+    "builderBlob": "bd56b327b9f3117776c5070dea0ac2e66905316b",
+    "testedSourceBlobs": {
+      "src/hexagram-names.mjs": "0189873bab81a561678687f867fabf0ad83f91b9",
+      "src/structure.mjs": "6df74f19f5246ff5d549658e884c58fbb3731237",
+      "src/numeric-plan.mjs": "0044f0e7a1fbfdd2c05aec7d90552fb7af4ffa82",
+      "src/numeric-casting.mjs": "a30641c0f26057aaa391d65e8b16022bedf7874a",
+      "web/index.html": "fdd5dc2e3f59644639734181fa2e12dcef263a6c"
+    },
+    "offlineSha256": "9f041e654f5c1f7047dba84000e13dd9b7207dda49d4b4c0c38555818ed3fbd4",
+    "identicalToPriorDeliveredFile": true,
+    "testBlob": "75eb966cda98c03443cc9157577dafd96d6ba1e2",
+    "testMode": "Playwright set_content with exact builder output",
+    "counts": {
+      "methods": 11,
+      "renderedHexagrams": 76,
+      "candidateChecks": 6,
+      "invalidChecks": 2,
+      "viewportChecks": 2,
+      "staleChecks": 1
+    },
+    "externalRequests": 0,
+    "pageErrors": 0,
+    "failedAttempts": [
+      "Default Playwright browser binaries missing; system Chromium available.",
+      "file: and synthetic HTTP navigation blocked by container administrator; not claimed tested."
+    ]
+  },
+  "ciDesign": "Separate browser job with pinned test-only Playwright version; direct local-file navigation of actual built HTML. No runtime dependency. Remote job not yet executed.",
+  "timing": {
+    "t0": "2026-12-10T17:25:45.497Z",
+    "recovery": "2026-12-10T17:25:48.744Z",
+    "priorReceiptCheckpoint": "2026-12-10T17:26:07.691Z",
+    "seal": "2026-12-10T17:29:26.225Z",
+    "note": "Tool UTC wall clock checkpoints, not pure reasoning time; local container timing not independently joined."
+  },
+  "limits": "No new ancient evidence; no calculation change; no actual server or direct file navigation locally; new browser CI pending. Calendar and interpretation remain gated."
+}

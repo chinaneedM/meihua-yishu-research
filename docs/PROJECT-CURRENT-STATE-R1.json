@@ -131,9 +131,12 @@
     "docs/batches/B059-WEB-REFERENCE.md",
     "web/index.html",
     "scripts/build-offline.mjs",
-    "tests/web-contract.test.mjs"
+    "tests/web-contract.test.mjs",
+    "docs/WEB-BROWSER-REGRESSION-B060.json",
+    "docs/batches/B060-WEB-BROWSER-REGRESSION.md",
+    "tests/browser-smoke.py"
   ],
-  "next": "核B059远端CI及离线构建输出，完善浏览器持久回归、交互验收；之后准备历法输入转换与月日旺衰候选的独立门槛。历史考据并行，断法冻结。",
+  "next": "核B060新增浏览器CI及实际文件导航回执；独立历法转换输入契约和证据门槛准备可并行，不启用未证历法默认或断法。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -146,7 +149,7 @@
     "scope": "explicit numeric casting and initial local web reference",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "numeric_r0.3.1_full_CI_passed_offline_browser_smoke_passed_new_remote_ci_pending",
+    "validation": "r0.4.0_build_ci_passed_persistent_local_browser_regression_passed_remote_browser_pending",
     "other_modules": "calendar, classification, interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -160,25 +163,20 @@
     "offline_builder": "scripts/build-offline.mjs"
   },
   "ci": {
-    "status": "prior_numeric_and_integration_ci_passed_new_revision_pending",
+    "status": "r0.4.0_prior_ci_passed_browser_job_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "batch": "B058",
-      "commit": "5cbf886a5f3c9df63abf78ef925d82cdca193745",
-      "run": 48601863155,
-      "job": 149350425922,
+      "commit": "df3e95bdbce7995424cd6cfdb62aa8fd8b370fdf",
+      "run": 48603735737,
+      "job": 149356768585,
       "conclusion": "success",
       "node": "v22.23.5",
-      "counts": {
-        "ledgerRows": 15,
-        "fixtures": 11,
-        "comparisons": 5,
-        "unresolved": 1,
-        "pure": 1,
-        "soundNames": 1,
-        "cliValid": 2,
-        "cliInvalid": 3
-      }
+      "webProfileContract": {
+        "methodProfiles": 11,
+        "detachedCopy": true
+      },
+      "offlineBundle": "built in actual CI",
+      "fullNumericRegression": true
     },
     "pending_prior_run": 48601456930,
     "verified_numeric_plan": {
@@ -199,22 +197,24 @@
     }
   },
   "last_batch": {
-    "id": "B059",
-    "kind": "web_reference_and_prior_ci_acceptance",
-    "public_audit": "docs/WEB-REFERENCE-B059.json",
-    "prior_ci": [
-      48601456930,
-      48601863155
-    ],
-    "browser_methods": 11,
-    "local_browser_smoke": "pass",
+    "id": "B060",
+    "kind": "persistent_browser_regression_and_build_ci_acceptance",
+    "public_audit": "docs/WEB-BROWSER-REGRESSION-B060.json",
+    "prior_ci": 48603735737,
+    "local_browser_checks": {
+      "methods": 11,
+      "renderedHexagrams": 76,
+      "candidateChecks": 6,
+      "invalidChecks": 2,
+      "viewportChecks": 2,
+      "staleChecks": 1
+    },
     "new_sources": 0,
     "new_rules": 0,
     "new_cases": 0,
     "updated_questions": 1,
-    "software": "narrow_reference_implementation_started",
-    "ci": "prior_numeric_and_integration_ci_passed_new_revision_pending",
-    "elapsed": "unknown"
+    "ci": "r0.4.0_prior_ci_passed_browser_job_pending",
+    "elapsed": "wall clock checkpoints in audit, full turn unknown"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
