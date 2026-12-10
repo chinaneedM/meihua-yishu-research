@@ -11,3 +11,7 @@
 运行检查：`node tests/structure.test.mjs` 与 `node tests/structure-cli.test.mjs`。见 [B055 运行及 CI 记录](docs/STRUCTURE-RUNTIME-AND-CI-B055.json)。
 
 卦名扩展及旧版CI验收：[B056](docs/HEXAGRAM-IDENTITY-AND-CI-B056.json)。新增 `node tests/hexagram-names.test.mjs`，新版本CI待核。
+
+## 数字起卦参考 R0.3.1
+
+[使用说明](docs/NUMERIC-CASTING-R0.3.md) · [B058](docs/NUMERIC-INTEGRATION-B058.json)。本地验证通过，完整远端CI待验收。

@@ -33,3 +33,6 @@ jobs:
 
       - name: Numeric plan regression
         run: node tests/numeric-plan.test.mjs
+
+      - name: Numeric casting end-to-end and CLI
+        run: node tests/numeric-casting.test.mjs
