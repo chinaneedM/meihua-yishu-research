@@ -1,0 +1,248 @@
+{
+  "schema": "meihua-rule-scope-and-derived-information-audit-b042",
+  "date": "2026-12-10",
+  "source_ids": [
+    "MH-S-0006",
+    "MH-S-0036"
+  ],
+  "rule_ids": [
+    "MH-R-0004",
+    "MH-R-0013",
+    "MH-R-0014",
+    "MH-R-0015",
+    "MH-R-0017",
+    "MH-R-0021"
+  ],
+  "model": "ordinary mutual and single moving line, not a global adopted rule",
+  "line_encoding": {
+    "乾": "111",
+    "兑": "110",
+    "离": "101",
+    "震": "100",
+    "巽": "011",
+    "坎": "010",
+    "艮": "001",
+    "坤": "000"
+  },
+  "order": "bottom_to_top",
+  "mutual": {
+    "main_count": 64,
+    "distinct_pairs": 16,
+    "preimages_per_pair": 4,
+    "groups": {
+      "乾/乾": [
+        "乾/乾",
+        "乾/巽",
+        "兑/乾",
+        "兑/巽"
+      ],
+      "巽/离": [
+        "乾/兑",
+        "乾/坎",
+        "兑/兑",
+        "兑/坎"
+      ],
+      "乾/巽": [
+        "乾/离",
+        "乾/艮",
+        "兑/离",
+        "兑/艮"
+      ],
+      "巽/艮": [
+        "乾/震",
+        "乾/坤",
+        "兑/震",
+        "兑/坤"
+      ],
+      "兑/乾": [
+        "离/乾",
+        "离/巽",
+        "震/乾",
+        "震/巽"
+      ],
+      "坎/离": [
+        "离/兑",
+        "离/坎",
+        "震/兑",
+        "震/坎"
+      ],
+      "兑/巽": [
+        "离/离",
+        "离/艮",
+        "震/离",
+        "震/艮"
+      ],
+      "坎/艮": [
+        "离/震",
+        "离/坤",
+        "震/震",
+        "震/坤"
+      ],
+      "离/兑": [
+        "巽/乾",
+        "巽/巽",
+        "坎/乾",
+        "坎/巽"
+      ],
+      "艮/震": [
+        "巽/兑",
+        "巽/坎",
+        "坎/兑",
+        "坎/坎"
+      ],
+      "离/坎": [
+        "巽/离",
+        "巽/艮",
+        "坎/离",
+        "坎/艮"
+      ],
+      "艮/坤": [
+        "巽/震",
+        "巽/坤",
+        "坎/震",
+        "坎/坤"
+      ],
+      "震/兑": [
+        "艮/乾",
+        "艮/巽",
+        "坤/乾",
+        "坤/巽"
+      ],
+      "坤/震": [
+        "艮/兑",
+        "艮/坎",
+        "坤/兑",
+        "坤/坎"
+      ],
+      "震/坎": [
+        "艮/离",
+        "艮/艮",
+        "坤/离",
+        "坤/艮"
+      ],
+      "坤/坤": [
+        "艮/震",
+        "艮/坤",
+        "坤/震",
+        "坤/坤"
+      ]
+    },
+    "derivation": "ordinary lower mutual=lines2–4; upper mutual=lines3–5. Both share lines3–4; ordered pair determines middle four lines only; independent of outside two. No independent input information is added by deterministic transforms."
+  },
+  "relation": {
+    "matrix": {
+      "比和": {
+        "比和": 16,
+        "体生用": 12,
+        "体克用": 22,
+        "用克体": 22,
+        "用生体": 12
+      },
+      "体生用": {
+        "比和": 12,
+        "体生用": 12,
+        "体克用": 14,
+        "用克体": 18,
+        "用生体": 16
+      },
+      "体克用": {
+        "比和": 22,
+        "体生用": 14,
+        "体克用": 12,
+        "用克体": 12,
+        "用生体": 18
+      },
+      "用克体": {
+        "比和": 22,
+        "体生用": 18,
+        "体克用": 12,
+        "用克体": 12,
+        "用生体": 14
+      },
+      "用生体": {
+        "比和": 12,
+        "体生用": 16,
+        "体克用": 18,
+        "用克体": 14,
+        "用生体": 12
+      }
+    },
+    "initial_counts": {
+      "比和": 84,
+      "体生用": 72,
+      "体克用": 78,
+      "用克体": 78,
+      "用生体": 72
+    },
+    "total": 384,
+    "unchanged": 64,
+    "changed": 320,
+    "direct_generation_control_reversal": 28,
+    "involution_errors": 0,
+    "b038_counts_match": true
+  },
+  "scope_design": [
+    {
+      "layer": "formal_structure",
+      "contract": "fixed declared model and input determine result; preserve raw input and version; separate alternative mutual rules"
+    },
+    {
+      "layer": "conditional_method",
+      "contract": "method or witness branch selected and recorded before outcome; alternatives can be retained, not switched after feedback"
+    },
+    {
+      "layer": "interpretation",
+      "contract": "identify question, role, observation context and allowable evidence; alternative readings and unresolved conflicts retained"
+    },
+    {
+      "layer": "evaluation",
+      "contract": "record output before revelation, compare prespecified scoring and baselines; distinguish uncertain and wrong; no retrospective selection as prospective hit"
+    }
+  ],
+  "text_receipts": [
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "location": "L185–211,562–583",
+      "refs": [
+        "turn275239view0",
+        "turn275239view1"
+      ],
+      "finding": "变通、事理、一般体用与非拘体用并存；一体多用及内外参照；不得推导固定全局权重。"
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+      "location": "L218–240,388–405",
+      "refs": [
+        "turn275239view2",
+        "turn275239view3"
+      ],
+      "finding": "用互变轻重与观物卦多者为体、变卦为主属于不同任务；内卦形式生克与外应物性轻重分开。"
+    }
+  ],
+  "early_witness_access": {
+    "catalog": "https://dcollections.lib.keio.ac.jp/ja/kanseki/132x-32_4-1",
+    "catalog_receipt": "turn437155view2",
+    "pdf_receipt": "turn275239view4",
+    "pages_attempted_1based": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "failed_receipts": [
+      "turn547270view0",
+      "turn547270view1",
+      "turn547270view2",
+      "turn547270view3",
+      "turn547270view4",
+      "turn547270view5"
+    ],
+    "pages_verified": [],
+    "status": "catalog and PDF metadata accessible; screenshot failure"
+  },
+  "limits": "有限结构穷举，不是起卦概率或预测效验。确定性派生不新增独立输入信息，但不能据此判断特征是否有预测价值；乾坤例外不纳入此普通取互模型。没有采用新规则或开展预测实验。"
+}
