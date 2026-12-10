@@ -1,0 +1,210 @@
+{
+  "schema": "meihua-strength-model-scope-b049",
+  "date": "2026-12-11",
+  "status": "conditional_models_not_adopted",
+  "source_ids": [
+    "MH-S-0006",
+    "MH-S-0053",
+    "MH-S-0023",
+    "MH-S-0054"
+  ],
+  "evidence": {
+    "volume1": "turn517864view4 L190–202",
+    "volume2": "turn320263view0 L517,577,599",
+    "volume3": "turn517864view3 L231",
+    "five_phase": "turn662578view2 L13 / turn517864view0 L16–17",
+    "calendar2025": "turn947414view0",
+    "calendar2026": "turn213882view0",
+    "unavailable": [
+      "turn320263view1",
+      "turn517864view1",
+      "turn805553view1"
+    ]
+  },
+  "models": [
+    "朔月四土月",
+    "节月四土月",
+    "四立前18个民用日期",
+    "节月六月土旺"
+  ],
+  "assumptions": {
+    "domain": "2025 Hong Kong civil dates; exclude 12 jie dates as B048",
+    "lunar": "repeat named leap-six month, mapping from B048",
+    "solar": "B048 month mapping",
+    "eighteen": "18 civil dates immediately before each four-season opening date; rest assigned seasonal element. This is an analytical implementation assumption, not an exact historical boundary or astronomical instant.",
+    "sixth": "solar month 6 only earth; other months seasonal elements. A comparison variant, not a claim that Five Phase Meaning uses this exact calendar."
+  },
+  "season_openings": [
+    "2025-02-03",
+    "2025-05-05",
+    "2025-08-07",
+    "2025-11-07",
+    "2026-02-04"
+  ],
+  "boundary_data": {
+    "lunar": [
+      [
+        "2025-01-01",
+        12
+      ],
+      [
+        "2025-01-29",
+        1
+      ],
+      [
+        "2025-02-28",
+        2
+      ],
+      [
+        "2025-03-29",
+        3
+      ],
+      [
+        "2025-04-28",
+        4
+      ],
+      [
+        "2025-05-27",
+        5
+      ],
+      [
+        "2025-06-25",
+        6
+      ],
+      [
+        "2025-07-25",
+        6
+      ],
+      [
+        "2025-08-23",
+        7
+      ],
+      [
+        "2025-09-22",
+        8
+      ],
+      [
+        "2025-10-21",
+        9
+      ],
+      [
+        "2025-11-20",
+        10
+      ],
+      [
+        "2025-12-20",
+        11
+      ]
+    ],
+    "solar": [
+      [
+        "2025-01-01",
+        11
+      ],
+      [
+        "2025-01-05",
+        12
+      ],
+      [
+        "2025-02-03",
+        1
+      ],
+      [
+        "2025-03-05",
+        2
+      ],
+      [
+        "2025-04-04",
+        3
+      ],
+      [
+        "2025-05-05",
+        4
+      ],
+      [
+        "2025-06-05",
+        5
+      ],
+      [
+        "2025-07-07",
+        6
+      ],
+      [
+        "2025-08-07",
+        7
+      ],
+      [
+        "2025-09-07",
+        8
+      ],
+      [
+        "2025-10-08",
+        9
+      ],
+      [
+        "2025-11-07",
+        10
+      ],
+      [
+        "2025-12-07",
+        11
+      ]
+    ]
+  },
+  "counts": {
+    "eligible": 353,
+    "month_reference_difference": 113,
+    "earth_days": [
+      142,
+      117,
+      72,
+      30
+    ],
+    "pairwise_different_element_days": [
+      [
+        0,
+        73,
+        96,
+        124
+      ],
+      [
+        73,
+        0,
+        45,
+        87
+      ],
+      [
+        96,
+        45,
+        0,
+        66
+      ],
+      [
+        124,
+        87,
+        66,
+        0
+      ]
+    ],
+    "all_four_same": 205,
+    "any_difference": 148
+  },
+  "month_day": {
+    "domain": "all ordered pairs of 12 branch labels, not calendar occurrence",
+    "total": 144,
+    "relation": {
+      "same": 32,
+      "month_generates_day": 28,
+      "day_generates_month": 28,
+      "month_controls_day": 28,
+      "day_controls_month": 28
+    },
+    "limits": "Equal weighting is enumeration only. No rule for resolving conflicts or combining scores."
+  },
+  "checks": {
+    "b048_reproduced": true,
+    "all_rows_symmetric": true,
+    "eighteen_earth_72": true
+  },
+  "limitations": "Ancient manuscript images not obtained. No adopted strength rule, month/day priority, or predictive verdict. Current historical rechecks refer only to actual returned material."
+}
