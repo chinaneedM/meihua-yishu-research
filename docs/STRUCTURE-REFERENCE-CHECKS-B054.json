@@ -1,0 +1,34 @@
+{
+  "schema": "meihua-structure-reference-checks-b054",
+  "date": "2026-12-11",
+  "version": "structure-r0.1.0",
+  "status": "reference_implementation_tool_runtime_checked_node_entry_pending",
+  "baseline": {
+    "head": "d28ddb0ad40958f2c45a34706f8982bd76207d0c",
+    "tree": "68721685ef9b530aee4ec4e6f743f29f8e284736",
+    "open_prs": 0,
+    "push_actions": 0
+  },
+  "files": [
+    "src/structure.mjs",
+    "tests/structure.test.mjs",
+    "scripts/structure-cli.mjs"
+  ],
+  "checks": {
+    "structureInputs": 384,
+    "policyRequests": 2304,
+    "pureInputs": 12,
+    "pureDifferent": 8,
+    "ledgerRows": 15,
+    "ledgerExpectedFull": 10,
+    "ledgerExpectedPartial": 4,
+    "ledgerExpectedConflict": 1,
+    "invalidRequests": 16,
+    "anchors": 4
+  },
+  "execution": "Exact calculateStructure and runSuite function bodies executed in JavaScript tool isolate before serialization into .mjs files. Node import, filesystem loader and CLI entry point not executed in that isolate. No CI run.",
+  "oracle": "integer bit mask oracle independent of production string slicing, explicit relation table and four named-structure anchors; shared traditional mapping assumption",
+  "source_scope": "Existing B052/B053 source leads only; no new web retrieval or image claim; unresolved historical evidence remains subject to prior downgrades.",
+  "decision": "Narrow reference implementation unfreeze only; no adopted historic defaults, no production release; preserve all other module gates.",
+  "next": "Execute Node test/CLI entry points against exact committed bytes in actual Node runtime; configure CI if supported; review names and explicit method adapter separately."
+}

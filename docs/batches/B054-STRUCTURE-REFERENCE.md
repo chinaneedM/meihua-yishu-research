@@ -1,0 +1,2 @@
+# B054 最小结构参考实现启动
+起始HEAD d28ddb0ad40958f2c45a34706f8982bd76207d0c，tree 68721685ef9b530aee4ec4e6f743f29f8e284736，104项完整树，近5提交、PR0、push Actions0；按R1/R2读取章程、状态、策略、来源问题规则案例及B052/B053。仅解除显式结构参考实现冻结，未开放其他模块。新增无依赖ES模块、测试、JSON CLI与说明。实际工具运行函数测试：{"structureInputs":384,"policyRequests":2304,"pureInputs":12,"pureDifferent":8,"ledgerRows":15,"ledgerExpectedFull":10,"ledgerExpectedPartial":4,"ledgerExpectedConflict":1,"invalidRequests":16,"anchors":4}。持久化相同函数体，Node导入/文件读取及CLI尚未执行，CI未配置，不称软件验收。旧案例仅台账回归，保留王例冲突。无新增文献核证、定稿规则或案例，更新3问题，耗时未知。NEXT真实Node运行与CI回执。

@@ -3,3 +3,7 @@
 传统象数易学与梅花易数的文献、理论、确定性算法及案例研究。项目处于立项期，不宣称预测有效性。公开仓库仅保存可公开的研究资料、独立成果和项目状态，不保存未获公开授权的私人原稿。
 
 入口：[连续性协议 R1](docs/PROJECT-CONTINUITY-PROTOCOL-R1.md) · [项目章程](docs/PROJECT-CHARTER-R1.md) · [当前状态](docs/PROJECT-CURRENT-STATE-R1.json)
+
+## 确定性结构参考实现（R0.1.0）
+
+[使用与范围说明](docs/STRUCTURE-REFERENCE-R0.1.md) · [结构检查记录](docs/STRUCTURE-REFERENCE-CHECKS-B054.json)。仅显式单动爻结构参考实现；非完整排卦、未发布产品。

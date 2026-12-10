@@ -102,9 +102,15 @@
     "docs/CASTING-CONTRACT-DRAFT-R1.json",
     "docs/batches/B052-CASTING-CONTRACT.md",
     "docs/CASTING-INPUT-VALIDATION-AND-CORE-GATE-B053.json",
-    "docs/batches/B053-CASTING-VALIDATION.md"
+    "docs/batches/B053-CASTING-VALIDATION.md",
+    "docs/STRUCTURE-REFERENCE-R0.1.md",
+    "docs/batches/B054-STRUCTURE-REFERENCE.md",
+    "docs/STRUCTURE-REFERENCE-CHECKS-B054.json",
+    "src/structure.mjs",
+    "tests/structure.test.mjs",
+    "scripts/structure-cli.mjs"
   ],
-  "next": "按B053窄范围准入建议，下一轮优先准备显式上下卦动爻结构参考实现及持久独立测试方案，明确是否解除该子模块冻结；其他起卦方式、历法与断法仍保留候选，早期独立版本并行。",
+  "next": "在真实Node运行环境执行精确提交的持久测试及CLI入口，配置CI并核回执；之后再按独立门槛研究完整卦名表、数值方法适配器。其他起卦、历法、断法保持冻结；历史源流与证据复核并行。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -112,27 +118,38 @@
     "status": "second_pass_text_reached_end_initial_synthesis_complete_residual_review_open"
   },
   "software": {
-    "status": "not_started"
+    "status": "narrow_reference_implementation_started",
+    "version": "structure-r0.1.0",
+    "scope": "explicit single-moving-line structure only",
+    "entry": "src/structure.mjs",
+    "test_entry": "tests/structure.test.mjs",
+    "validation": "tool_runtime_function_checks_passed_node_entry_pending",
+    "other_modules": "frozen"
   },
   "ci": {
     "status": "not_configured"
   },
   "last_batch": {
-    "id": "B053",
-    "kind": "casting_input_validation_and_core_gate",
-    "public_audit": "docs/CASTING-INPUT-VALIDATION-AND-CORE-GATE-B053.json",
-    "method_profiles": 11,
-    "method_fixtures": 12,
-    "comparison_fixtures": 5,
-    "invalid_requests": 21,
-    "formal_structure_checks": 384,
-    "pure_mutual_inputs": 12,
-    "updated_questions": 8,
-    "ancient_images_verified": 3,
+    "id": "B054",
+    "kind": "minimal_structure_reference_implementation",
+    "public_audit": "docs/STRUCTURE-REFERENCE-CHECKS-B054.json",
+    "checks": {
+      "structureInputs": 384,
+      "policyRequests": 2304,
+      "pureInputs": 12,
+      "pureDifferent": 8,
+      "ledgerRows": 15,
+      "ledgerExpectedFull": 10,
+      "ledgerExpectedPartial": 4,
+      "ledgerExpectedConflict": 1,
+      "invalidRequests": 16,
+      "anchors": 4
+    },
+    "updated_questions": 3,
     "new_sources": 0,
-    "new_rules": 0,
     "new_cases": 0,
-    "software": "not_started",
+    "new_rules": 0,
+    "software": "narrow_reference_implementation_started",
     "ci": "not_configured",
     "elapsed": "unknown"
   },
@@ -167,5 +184,6 @@
   "verification_receipt_audit_B050": "本轮实际取得卷一二三电子录文、HKO年界及干支说明、2025/2026历表截图、史记原文及国标目录；B034–B049历史外部回执未逐项独立追溯，历史覆盖不自动追认；仅本轮明确回执作为重新确认依据。无古籍影像新增。",
   "verification_receipt_audit_B051": "B034–B050历史批次的外部查证声明不能仅凭旧工具引用字符串认定已核证；本轮未逐项重获，均为待独立复核的历史记录。实际重获的原文、影像和检索摘要分级登记。此限制覆盖来源、规则、问题、案例及专项审计中的旧外部证据，不否定可独立复现的形式计算。 本轮仅确认庆应PDF第7页、维基卷一L241–264及卷二L652–659、现代检索摘要；14、15页失败。",
   "verification_receipt_audit_B052": "本轮实际获得维基卷一、二、三录文（详契约evidence），无古籍影像；撤回B041已核证声明，历史回执须独立重获；当前私人关联与未核叙事从问题台账泛化，历史Git保留。",
-  "verification_receipt_audit_B053": "本轮实际取得卷一二三电子录文及庆应PDF7、9、21截图（turn173795view0–2），逐页观察见B053；不追认B041旧查证过程，不新增独立见证。"
+  "verification_receipt_audit_B053": "本轮实际取得卷一二三电子录文及庆应PDF7、9、21截图（turn173795view0–2），逐页观察见B053；不追认B041旧查证过程，不新增独立见证。",
+  "verification_receipt_audit_B054": "本轮未调用外部古籍检索，无新文献核证；沿用有明确边界的B053候选契约，软件检查回执为工具实际执行结果，不是Node/CI验收。"
 }
