@@ -1,0 +1,175 @@
+{
+  "schema": "meihua-casting-input-discrimination-b047",
+  "date": "2026-12-11",
+  "status": "candidate_audit",
+  "witness": {
+    "date": "2026-12-11",
+    "pdf": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+    "pdf_ref": "turn259696view1",
+    "pages": [
+      {
+        "page_1based": 7,
+        "ref": "turn329257view0",
+        "finding": "物数配时；六除取零；乾坤互变卦；中四爻及后续一二三/四五六措辞待细校。"
+      },
+      {
+        "page_1based": 8,
+        "ref": "turn758315view3",
+        "finding": "声音占加时配下卦、总数除六；单字左右计画、四字以上四声。"
+      },
+      {
+        "page_1based": 9,
+        "ref": "turn329257view1",
+        "finding": "十一字以上至百余字，奇数上少下多；丈尺、尺寸条未见加时。"
+      },
+      {
+        "page_1based": 12,
+        "ref": "turn327126view1",
+        "finding": "牡丹25+4=29五爻；叩门1、5、酉时10，总16四爻。"
+      },
+      {
+        "page_1based": 13,
+        "ref": "turn329257view2",
+        "finding": "六字8+5=13初动、互见震兑；牌额原例7+8=15三动。"
+      }
+    ],
+    "failed": [
+      {
+        "page_1based": 14,
+        "ref": "turn327126view2"
+      }
+    ]
+  },
+  "electronic": {
+    "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+    "receipts": [
+      [
+        "turn758315view1",
+        "241–367"
+      ],
+      [
+        "turn758315view2",
+        "393–468"
+      ],
+      [
+        "turn327126view0",
+        "480–501"
+      ]
+    ],
+    "finding": "物数配时、声音加时、字占分组与四声/字数分界、端法、语声/声数/物声/鸟群；改牌额原数合计17由笔画推算而非直接明载。"
+  },
+  "access_limits": [
+    [
+      "civilization PDF",
+      "turn878257view3"
+    ],
+    [
+      "eee-learning 6234",
+      "turn878257view0"
+    ],
+    [
+      "eee-learning 6226",
+      "turn878257view1"
+    ]
+  ],
+  "cases": [
+    {
+      "id": "MH-C-0001",
+      "method": "calendar",
+      "groups": [
+        34
+      ],
+      "time": 9,
+      "expected": 1,
+      "raw": 43,
+      "reduced": 11,
+      "rawMoving": 1,
+      "reducedMoving": 5,
+      "discriminating": true
+    },
+    {
+      "id": "MH-C-0002",
+      "method": "calendar",
+      "groups": [
+        25
+      ],
+      "time": 4,
+      "expected": 5,
+      "raw": 29,
+      "reduced": 5,
+      "rawMoving": 5,
+      "reducedMoving": 5,
+      "discriminating": false
+    },
+    {
+      "id": "MH-C-0003",
+      "method": "two_sound",
+      "groups": [
+        1,
+        5
+      ],
+      "time": 10,
+      "expected": 4,
+      "raw": 16,
+      "reduced": 16,
+      "rawMoving": 4,
+      "reducedMoving": 4,
+      "discriminating": false
+    },
+    {
+      "id": "MH-C-0004",
+      "method": "tone",
+      "groups": [
+        8,
+        5
+      ],
+      "time": 0,
+      "expected": 1,
+      "raw": 13,
+      "reduced": 13,
+      "rawMoving": 1,
+      "reducedMoving": 1,
+      "discriminating": false
+    },
+    {
+      "id": "MH-C-0005",
+      "method": "stroke",
+      "groups": [
+        7,
+        8
+      ],
+      "time": 0,
+      "expected": 3,
+      "raw": 15,
+      "reduced": 15,
+      "rawMoving": 3,
+      "reducedMoving": 3,
+      "discriminating": false
+    },
+    {
+      "id": "MH-C-0006",
+      "method": "stroke",
+      "groups": [
+        7,
+        10
+      ],
+      "time": 0,
+      "expected": 5,
+      "raw": 17,
+      "reduced": 9,
+      "rawMoving": 5,
+      "reducedMoving": 3,
+      "discriminating": true
+    }
+  ],
+  "case_scope": "Calendar group is year+month+day sum; reduced candidate first reduces this group. Word cases time=0 means no addition. All expected lines from electronic text; physical image verification only for listed pages. Formal alternatives not asserted historical systems.",
+  "sensitivity": {
+    "domain": "c=1..24,t=1..12, positive residue convention",
+    "total": 288,
+    "main_difference_between_direct_time_and_additive_time": 252,
+    "raw_vs_reduced_moving_difference": 192,
+    "raw_vs_reduced_moving_side_difference": 128,
+    "identity": "r8(t)=r8(c+t) iff c divisible by 8. Compares method branches, not alternative readings of every method."
+  },
+  "limits": "No new independent witness, adopted rule, software/CI or empirical case."
+}
