@@ -1,0 +1,54 @@
+{
+  "schema": "meihua-day-label-integration-b066",
+  "baseline": {
+    "head": "bd43f81d5e0d22050e58a5d8fd63d40c06b0c0e4",
+    "tree": "7cf1d016797d26a546cf615fc1a462aed13d76c1"
+  },
+  "priorCI": {
+    "commit": "bd43f81d5e0d22050e58a5d8fd63d40c06b0c0e4",
+    "run": 48610828956,
+    "conclusion": "success",
+    "structure": {
+      "job": 149382447270,
+      "node": "v22.23.5",
+      "official": 149,
+      "continuity": 730,
+      "invalid": 7,
+      "minutes": 34560,
+      "calendarCastingChecks": 33
+    },
+    "browser": {
+      "job": 149382446436,
+      "version": "143.0.7499.4",
+      "mode": "file-navigation",
+      "methods": 11,
+      "renderedHexagrams": 76,
+      "calendarChecks": 5,
+      "viewportChecks": 3,
+      "staleChecks": 2
+    }
+  },
+  "design": [
+    "day label reference distinct from calendar numerical input",
+    "actual and effective date labels both visible",
+    "no separate hidden date-boundary choice",
+    "no adoption of divination day boundary",
+    "unresolved year or leap still no numeric result",
+    "existing numeric methods unchanged"
+  ],
+  "tests": {
+    "plan": "730 dates × three time points × two day policies; one expected range rejection, two unresolved cases; verify date, ganzhi, unchanged castNumeric result; exact staged preflight required before ref advance; exact Node and Chromium CI pending",
+    "expected": {
+      "combinations": 4379,
+      "changed": 729,
+      "rangeRejects": 1,
+      "unresolved": 2
+    }
+  },
+  "limits": "B065 source tables retained; no fresh historical evidence for choosing a day boundary. No day-stem influence or automatic strength. No UI changes to traditional divination policy.",
+  "timing": {
+    "checkpoint": "2026-12-10T18:02:25.971Z",
+    "t0": "not captured"
+  },
+  "next": "核B066精确CI与实际日志；推进旺衰规则证据层及分列候选，保持历史研究、扩年门槛及私人复审余项。"
+}

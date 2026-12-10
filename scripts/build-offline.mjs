@@ -1,6 +1,6 @@
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
 import {dirname,resolve} from 'node:path';
-const parts=['hexagram-names.mjs','structure.mjs','numeric-plan.mjs','numeric-casting.mjs','calendar-reference.mjs','calendar-minute-reference.mjs','calendar-casting.mjs'].map(f=>readFileSync(new URL('../src/'+f,import.meta.url),'utf8').replace(/^import .*?;\n/gm,'').replace(/^export /gm,''));
+const parts=['hexagram-names.mjs','structure.mjs','numeric-plan.mjs','numeric-casting.mjs','calendar-reference.mjs','calendar-minute-reference.mjs','day-ganzhi-reference.mjs','calendar-casting.mjs'].map(f=>readFileSync(new URL('../src/'+f,import.meta.url),'utf8').replace(/^import .*?;\n/gm,'').replace(/^export /gm,''));
 const template=readFileSync(new URL('../web/index.html',import.meta.url),'utf8');
 const imports="import {getNumericProfiles} from '../src/numeric-plan.mjs';\nimport {castNumeric} from '../src/numeric-casting.mjs';\nimport {castCalendar} from '../src/calendar-casting.mjs';";
 if(!template.includes(imports))throw Error('OFFLINE_TEMPLATE_IMPORTS');

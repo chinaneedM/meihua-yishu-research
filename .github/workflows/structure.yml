@@ -54,6 +54,9 @@ jobs:
       - name: Independent civil day ganzhi reference regression
         run: node tests/day-ganzhi-reference.test.mjs
 
+      - name: Calendar day-label integration regression
+        run: node tests/calendar-day-label-integration.test.mjs
+
   browser:
     runs-on: ubuntu-24.04
     timeout-minutes: 12

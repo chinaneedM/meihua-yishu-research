@@ -156,9 +156,12 @@
     "tests/day-ganzhi-reference.test.mjs",
     "docs/DAY-GANZHI-OFFICIAL-FIXTURES-B065.json",
     "docs/DAY-GANZHI-AUDIT-B065.json",
-    "docs/batches/B065-DAY-GANZHI-REFERENCE.md"
+    "docs/batches/B065-DAY-GANZHI-REFERENCE.md",
+    "tests/calendar-day-label-integration.test.mjs",
+    "docs/DAY-LABEL-INTEGRATION-B066.json",
+    "docs/batches/B066-DAY-LABEL-INTEGRATION.md"
   ],
-  "next": "核B065精确CI；明确日干支与实际/有效日期的独立展示策略及晚子时边界；研究五行旺衰模型适用域，扩年与历史考据并行。",
+  "next": "核B066精确CI与实际日志；推进旺衰规则证据层及分列候选，保持历史研究、扩年门槛及私人复审余项。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -167,11 +170,11 @@
   },
   "software": {
     "status": "narrow_reference_implementation_started",
-    "version": "web-r0.5.0",
-    "scope": "explicit numeric and bounded calendar casting web reference; separate day ganzhi date-label candidate",
+    "version": "web-r0.5.1",
+    "scope": "explicit numeric and bounded calendar casting; separate actual/effective civil day labels",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b064_full_ci_passed_b065_day_ganzhi_js_preflight_passed_ci_pending",
+    "validation": "b065_full_ci_passed_b066_staged_preflight_gate_new_ci_pending",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -191,31 +194,30 @@
     "day_ganzhi_entry": "src/day-ganzhi-reference.mjs"
   },
   "ci": {
-    "status": "b064_full_ci_passed_b065_pending",
+    "status": "b065_full_ci_passed_b066_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "34bdc938becdd0ae50f93a5c46da15274754c8d2",
-      "run": 48610198229,
+      "commit": "bd43f81d5e0d22050e58a5d8fd63d40c06b0c0e4",
+      "run": 48610828956,
       "conclusion": "success",
       "structure": {
-        "job": 149380141593,
+        "job": 149382447270,
         "node": "v22.23.5",
-        "icu": "78.3",
-        "days": 730,
+        "official": 149,
+        "continuity": 730,
+        "invalid": 7,
         "minutes": 34560,
         "calendarCastingChecks": 33
       },
       "browser": {
-        "job": 149380142282,
+        "job": 149382446436,
         "version": "143.0.7499.4",
         "mode": "file-navigation",
         "methods": 11,
         "renderedHexagrams": 76,
-        "candidateChecks": 6,
-        "invalidChecks": 2,
+        "calendarChecks": 5,
         "viewportChecks": 3,
-        "staleChecks": 2,
-        "calendarChecks": 5
+        "staleChecks": 2
       }
     },
     "verified_numeric_plan": {
@@ -253,20 +255,16 @@
     }
   },
   "last_batch": {
-    "id": "B065",
-    "kind": "day_ganzhi_official_fixture_reference",
-    "public_audit": "docs/DAY-GANZHI-AUDIT-B065.json",
-    "prior_ci": 48610198229,
-    "new_sources": 4,
+    "id": "B066",
+    "kind": "day_label_ui_integration",
+    "public_audit": "docs/DAY-LABEL-INTEGRATION-B066.json",
+    "prior_ci": 48610828956,
+    "new_sources": 0,
     "updated_questions": 1,
     "new_rules": 0,
     "new_cases": 0,
-    "actual_js_checks": {
-      "official": 149,
-      "continuity": 730,
-      "invalid": 7
-    },
-    "ci": "b065_pending",
+    "ci": "b066_pending",
+    "preflight": "required on exact staged candidate before ref advance",
     "elapsed": "initial t0 missing; checkpoint only"
   },
   "startup_strategy": {

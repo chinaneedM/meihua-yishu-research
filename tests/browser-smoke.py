@@ -132,6 +132,11 @@ with sync_playwright() as p:
     o=calendar('2025-01-28','23:00','lunar_new_year',day='late_zi')
     assert o['calendar']['input'] == [6,1,1,1]
     assert '2025-01-29' in page.locator('#calendarTrace').inner_text()
+    assert o['dayReferences']['actual']['ganzhi'] == '丁酉'
+    assert o['dayReferences']['effectiveForCasting']['ganzhi'] == '戊戌'
+    assert '丁酉' in page.locator('#calendarTrace').inner_text() and '戊戌' in page.locator('#calendarTrace').inner_text()
+    o=calendar('2025-01-28','23:00','lunar_new_year',day='midnight')
+    assert o['dayReferences']['actual']['ganzhi'] == o['dayReferences']['effectiveForCasting']['ganzhi'] == '丁酉'
     page.locator('#calTime').fill('22:59')
     assert page.locator('#results article').count() == 0 and page.locator('#json').text_content() == ''
     counts['staleChecks'] += 1
