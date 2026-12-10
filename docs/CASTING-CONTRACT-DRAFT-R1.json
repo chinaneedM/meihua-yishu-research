@@ -1,0 +1,1159 @@
+{
+  "schema": "meihua-casting-contract-draft-r1",
+  "date": "2026-12-11",
+  "status": "research_draft_not_adopted_not_implementation",
+  "evidence": {
+    "date": "2026-12-11",
+    "level": "electronic transcription only",
+    "passages": [
+      {
+        "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+        "refs": [
+          "turn315685view0",
+          "turn175129view0",
+          "turn175129view1",
+          "turn175129view2",
+          "turn339113view1",
+          "turn339113view2"
+        ],
+        "lines": "176–220,245–318,351–367,397–468",
+        "scope": "trigram numbers, phase mapping, casting methods and eleven registered examples; no manuscript verification"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+        "refs": [
+          "turn175129view4",
+          "turn957302view0"
+        ],
+        "lines": "265–266,599,652–660",
+        "scope": "task exceptions and three surname cases; Wang conflict retained"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+        "refs": [
+          "turn957302view1",
+          "turn339113view0"
+        ],
+        "lines": "175–179,218–240",
+        "scope": "ordinary role allocation and interpretation boundaries; internal example inconsistency retained"
+      }
+    ]
+  },
+  "groups": [
+    {
+      "name": "formal_core_and_relations",
+      "ids": [
+        "MH-R-0001",
+        "MH-R-0002",
+        "MH-R-0003",
+        "MH-R-0004",
+        "MH-R-0013",
+        "MH-R-0014",
+        "MH-R-0015",
+        "MH-R-0017"
+      ],
+      "note": "conditional structural rules, role scope and explicit residue/mutual policies required"
+    },
+    {
+      "name": "method_specific_inputs",
+      "ids": [
+        "MH-R-0005",
+        "MH-R-0006",
+        "MH-R-0007",
+        "MH-R-0008",
+        "MH-R-0009",
+        "MH-R-0010",
+        "MH-R-0011",
+        "MH-R-0012"
+      ],
+      "note": "separate profiles, no unverified default for raw vs reduced, time or calendar"
+    },
+    {
+      "name": "interpretive_and_strength_candidates",
+      "ids": [
+        "MH-R-0016",
+        "MH-R-0018",
+        "MH-R-0019",
+        "MH-R-0020",
+        "MH-R-0021"
+      ],
+      "note": "exclude from mandatory core; no predictive scoring"
+    },
+    {
+      "name": "separate_auxiliary_systems",
+      "ids": [
+        "MH-R-0022",
+        "MH-R-0023"
+      ],
+      "note": "hexagram sequence pairing and attached six-spirit method not default core"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "datetime",
+      "input": "y,m,d,t",
+      "formula": "r8(y+m+d),r8(y+m+d+t),r6(y+m+d+t)",
+      "rule": "MH-R-0005",
+      "status": "explicit ordinal input only; calendar conversion not approved",
+      "locator": "vol1 年月日時起例 L264",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0027"
+      ]
+    },
+    {
+      "id": "object_count",
+      "input": "count,time",
+      "formula": "r8(c),r8(t),r6(c+t) or r6(r8(c)+t)",
+      "rule": "MH-R-0007",
+      "status": "raw/reduced candidate; no default",
+      "locator": "vol1 物數占例 L270",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0012",
+        "MH-Q-0013"
+      ]
+    },
+    {
+      "id": "single_sound",
+      "input": "count,time",
+      "formula": "r8(c),r8(c+t),r6(c+t) or r6(r8(c)+t)",
+      "rule": "MH-R-0007",
+      "status": "moving formula inference; no default",
+      "locator": "vol1 聲音占例 L276 and general L251",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0009",
+        "MH-Q-0012"
+      ]
+    },
+    {
+      "id": "two_sound_groups",
+      "input": "first,second,time",
+      "formula": "r8(a),r8(b),r6(a+b+t) or r6(r8(a)+r8(b)+t)",
+      "rule": "MH-R-0006",
+      "status": "only known case small counts; no default beyond evidence",
+      "locator": "vol1 鄰夜扣門 L411",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0009",
+        "MH-Q-0012"
+      ]
+    },
+    {
+      "id": "stroke_groups",
+      "input": "manually assigned two positive stroke counts",
+      "formula": "r8(a),r8(b),r6(a+b)",
+      "rule": "MH-R-0009",
+      "status": "only known grouped stroke method; no automatic glyph counting",
+      "locator": "vol1 L287–291,425–429",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0014",
+        "MH-Q-0050"
+      ]
+    },
+    {
+      "id": "tone_groups",
+      "input": "manually assigned positive group sums",
+      "formula": "r8(a),r8(b),r6(a+b)",
+      "rule": "MH-R-0008",
+      "status": "no automated historical tone inference; limited case",
+      "locator": "vol1 L293–305,418",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0014"
+      ]
+    },
+    {
+      "id": "character_count",
+      "input": "integer 11..100",
+      "formula": "r8(floor(n/2)),r8(ceil(n/2)),r6(n)",
+      "rule": "MH-R-0008",
+      "status": "combine general split and specific long-text rule; candidate",
+      "locator": "vol1 L282,307",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0014"
+      ]
+    },
+    {
+      "id": "zhang_chi",
+      "input": "positive zhang,chi",
+      "formula": "r8(a),r8(b),r6(a+b)",
+      "rule": "MH-R-0010",
+      "status": "no unit conversion or zero components; raw candidate",
+      "locator": "vol1 L313",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0013"
+      ]
+    },
+    {
+      "id": "chi_cun",
+      "input": "positive chi,cun,time",
+      "formula": "r8(a),r8(b),r6(a+b+t) or r6(a+b)",
+      "rule": "MH-R-0010",
+      "status": "electronic text adds hour; older reported variant requires new image check",
+      "locator": "vol1 L318",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0058"
+      ]
+    },
+    {
+      "id": "object_direction_hour",
+      "input": "selected trigram index 1..8, direction trigram index 1..8,time",
+      "formula": "u,l,r6(u+l+t)",
+      "rule": "MH-R-0011",
+      "status": "manual classification; no automatic unique image mapping",
+      "locator": "vol1 L367,436–464",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0016",
+        "MH-Q-0028"
+      ]
+    },
+    {
+      "id": "datetime_name",
+      "input": "y,m,d,t,manually assigned feature count",
+      "formula": "r8(y+m+d+f),r8(y+m+d+f+t),r6(y+m+d+f+t)",
+      "rule": "MH-R-0012",
+      "status": "candidate; explicit count; Wang textual conflict",
+      "locator": "vol2 L652–660",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0015"
+      ]
+    }
+  ],
+  "contract": {
+    "layers": [
+      "raw_input",
+      "explicit_method_and_policy",
+      "formal_hexagram_structure",
+      "conditional_role_and_phase_relation",
+      "interpretation_and_efficacy"
+    ],
+    "required": [
+      "method_id",
+      "raw_input",
+      "normalized_input_and_units",
+      "policy_ids",
+      "rule_version",
+      "source_ids",
+      "calculation_trace",
+      "warnings"
+    ],
+    "policies": [
+      "positive_integer_residue",
+      "multiple_of_six_policy_or_unresolved",
+      "ordinary_or_changed_mutual_policy_for_pure_hexagram",
+      "calendar_boundary_policy_when_applicable",
+      "time_addition_and_raw_or_reduced_when_applicable",
+      "manual_classification_when_required"
+    ],
+    "output": [
+      "upper",
+      "lower",
+      "moving",
+      "changed_upper",
+      "changed_lower",
+      "mutual_upper",
+      "mutual_lower",
+      "body_use_if_applicable",
+      "formal_relation_if_applicable"
+    ],
+    "domain": "All numeric components require method-specific integer ranges; reject zero/negative unless separate supported rule defined. Need explicit calendar inputs and declared manual group counts. No silent default or output on unresolved essential input.",
+    "limits": "No automatic character/phonetic or civil-calendar conversion. No prediction judgment, strength scores or time forecasts."
+  },
+  "formal_checks": {
+    "independent_array_vs_bitmask": {
+      "inputs": 384,
+      "mismatches": 0,
+      "scope": "ordinary mutual and single moving line; both share declared trigram mapping and phase mapping, relation helper"
+    },
+    "case_replay": {
+      "cases": [
+        {
+          "id": "MH-C-0001",
+          "method": "datetime",
+          "input": [
+            5,
+            12,
+            17,
+            9
+          ],
+          "actual": {
+            "total": 43,
+            "upper": 2,
+            "lower": 3,
+            "moving": 1,
+            "changed_upper": 2,
+            "changed_lower": 7,
+            "mutual_upper": 1,
+            "mutual_lower": 5,
+            "body": 2,
+            "use": 3,
+            "relation": "用克体"
+          },
+          "expected": {
+            "upper": 2,
+            "lower": 3,
+            "moving": 1,
+            "changed_upper": 2,
+            "changed_lower": 7,
+            "mutual_upper": 1,
+            "mutual_lower": 5
+          },
+          "unknown_fields": [],
+          "differences": [],
+          "ledger_differences": [],
+          "total_matches": true,
+          "evidence": "existing ledger values; not re-certified primary images"
+        },
+        {
+          "id": "MH-C-0002",
+          "method": "datetime",
+          "input": [
+            6,
+            3,
+            16,
+            4
+          ],
+          "actual": {
+            "total": 29,
+            "upper": 1,
+            "lower": 5,
+            "moving": 5,
+            "changed_upper": 3,
+            "changed_lower": 5,
+            "mutual_upper": 1,
+            "mutual_lower": 1,
+            "body": 5,
+            "use": 1,
+            "relation": "用克体"
+          },
+          "expected": {
+            "upper": 1,
+            "lower": 5,
+            "moving": 5,
+            "changed_upper": 3,
+            "changed_lower": 5,
+            "mutual_upper": 1,
+            "mutual_lower": 1
+          },
+          "unknown_fields": [],
+          "differences": [],
+          "ledger_differences": [],
+          "total_matches": true,
+          "evidence": "existing ledger values; not re-certified primary images"
+        },
+        {
+          "id": "MH-C-0003",
+          "method": "two_sound_groups",
+          "input": [
+            1,
+            5,
+            10
+          ],
+          "actual": {
+            "total": 16,
+            "upper": 1,
+            "lower": 5,
+            "moving": 4,
+            "changed_upper": 5,
+            "changed_lower": 5,
+            "mutual_upper": 1,
+            "mutual_lower": 1,
+            "body": 5,
+            "use": 1,
+            "relation": "用克体"
+          },
+          "expected": {
+            "upper": 1,
+            "lower": 5,
+            "moving": 4,
+            "changed_upper": 5,
+            "changed_lower": 5,
+            "mutual_upper": 1,
+            "mutual_lower": 1
+          },
+          "unknown_fields": [],
+          "differences": [],
+          "ledger_differences": [],
+          "total_matches": true,
+          "evidence": "existing ledger values; not re-certified primary images"
+        },
+        {
+          "id": "MH-C-0004",
+          "method": "tone_groups",
+          "input": [
+            8,
+            5
+          ],
+          "actual": {
+            "total": 13,
+            "upper": 8,
+            "lower": 5,
+            "moving": 1,
+            "changed_upper": 8,
+            "changed_lower": 1,
+            "mutual_upper": 4,
+            "mutual_lower": 2,
+            "body": 8,
+            "use": 5,
+            "relation": "用克体"
+          },
+          "expected": {
+            "upper": 8,
+            "lower": 5,
+            "moving": 1,
+            "changed_upper": 8,
+            "changed_lower": 1,
+            "mutual_upper": 4,
+            "mutual_lower": 2
+          },
+          "unknown_fields": [],
+          "differences": [],
+          "ledger_differences": [],
+          "total_matches": true,
+          "evidence": "existing ledger values; not re-certified primary images"
+        },
+        {
+          "id": "MH-C-0005",
+          "method": "stroke_groups",
+          "input": [
+            7,
+            8
+          ],
+          "actual": {
+            "total": 15,
+            "upper": 7,
+            "lower": 8,
+            "moving": 3,
+            "changed_upper": 7,
+            "changed_lower": 7,
+            "mutual_upper": 8,
+            "mutual_lower": 8,
+            "body": 7,
+            "use": 8,
+            "relation": "比和"
+          },
+          "expected": {
+            "upper": 7,
+            "lower": 8,
+            "moving": 3,
+            "changed_upper": 7,
+            "changed_lower": 7,
+            "mutual_upper": 8,
+            "mutual_lower": 8
+          },
+          "unknown_fields": [],
+          "differences": [],
+          "ledger_differences": [],
+          "total_matches": true,
+          "evidence": "existing ledger values; not re-certified primary images"
+        },
+        {
+          "id": "MH-C-0006",
+          "method": "stroke_groups",
+          "input": [
+            7,
+            10
+          ],
+          "actual": {
+            "total": 17,
+            "upper": 7,
+            "lower": 2,
+            "moving": 5,
+            "changed_upper": 5,
+            "changed_lower": 2,
+            "mutual_upper": 8,
+            "mutual_lower": 4,
+            "body": 2,
+            "use": 7,
+            "relation": "用生体"
+          },
+          "expected": {
+            "upper": 7,
+            "lower": 2,
+            "moving": 5,
+            "changed_upper": 5,
+            "changed_lower": 2,
+            "mutual_upper": 8,
+            "mutual_lower": 4
+          },
+          "unknown_fields": [],
+          "differences": [],
+          "ledger_differences": [],
+          "total_matches": true,
+          "evidence": "existing ledger values; not re-certified primary images"
+        },
+        {
+          "id": "MH-C-0007",
+          "method": "object_direction_hour",
+          "input": [
+            1,
+            5,
+            4
+          ],
+          "actual": {
+            "total": 10,
+            "upper": 1,
+            "lower": 5,
+            "moving": 4,
+            "changed_upper": 5,
+            "changed_lower": 5,
+            "mutual_upper": 1,
+            "mutual_lower": 1,
+            "body": 5,
+            "use": 1,
+            "relation": "用克体"
+          },
+          "expected": {
+            "upper": 1,
+            "lower": 5,
+            "moving": 4,
+            "changed_upper": null,
+            "changed_lower": null,
+            "mutual_upper": 1,
+            "mutual_lower": 1
+          },
+          "unknown_fields": [
+            "changed_upper",
+            "changed_lower"
+          ],
+          "differences": [],
+          "ledger_differences": [],
+          "total_matches": true,
+          "evidence": "existing ledger values; not re-certified primary images"
+        },
+        {
+          "id": "MH-C-0008",
+          "method": "object_direction_hour",
+          "input": [
+            7,
+            3,
+            7
+          ],
+          "actual": {
+            "total": 17,
+            "upper": 7,
+            "lower": 3,
+            "moving": 5,
+            "changed_upper": 5,
+            "changed_lower": 3,
+            "mutual_upper": 4,
+            "mutual_lower": 6,
+            "body": 3,
+            "use": 7,
+            "relation": "体生用"
+          },
+          "expected": {
+            "upper": 7,
+            "lower": 3,
+            "moving": 5,
+            "changed_upper": 5,
+            "changed_lower": 3,
+            "mutual_upper": 4,
+            "mutual_lower": 6
+          },
+          "unknown_fields": [],
+          "differences": [],
+          "ledger_differences": [],
+          "total_matches": true,
+          "evidence": "existing ledger values; not re-certified primary images"
+        },
+        {
+          "id": "MH-C-0009",
+          "method": "object_direction_hour",
+          "input": [
+            8,
+            6,
+            7
+          ],
+          "actual": {
+            "total": 21,
+            "upper": 8,
+            "lower": 6,
+            "moving": 3,
+            "changed_upper": 8,
+            "changed_lower": 5,
+            "mutual_upper": 8,
+            "mutual_lower": 4,
+            "body": 8,
+            "use": 6,
+            "relation": "体克用"
+          },
+          "expected": {
+            "upper": 8,
+            "lower": 6,
+            "moving": 3,
+            "changed_upper": 8,
+            "changed_lower": 5,
+            "mutual_upper": 8,
+            "mutual_lower": 4
+          },
+          "unknown_fields": [],
+          "differences": [],
+          "ledger_differences": [],
+          "total_matches": true,
+          "evidence": "existing ledger values; not re-certified primary images"
+        },
+        {
+          "id": "MH-C-0010",
+          "method": "object_direction_hour",
+          "input": [
+            5,
+            1,
+            4
+          ],
+          "actual": {
+            "total": 10,
+            "upper": 5,
+            "lower": 1,
+            "moving": 4,
+            "changed_upper": 1,
+            "changed_lower": 1,
+            "mutual_upper": 3,
+            "mutual_lower": 2,
+            "body": 1,
+            "use": 5,
+            "relation": "体克用"
+          },
+          "expected": {
+            "upper": 5,
+            "lower": 1,
+            "moving": 4,
+            "changed_upper": 1,
+            "changed_lower": 1,
+            "mutual_upper": 3,
+            "mutual_lower": 2
+          },
+          "unknown_fields": [],
+          "differences": [],
+          "ledger_differences": [],
+          "total_matches": true,
+          "evidence": "existing ledger values; not re-certified primary images"
+        },
+        {
+          "id": "MH-C-0011",
+          "method": "object_direction_hour",
+          "input": [
+            3,
+            2,
+            5
+          ],
+          "actual": {
+            "total": 10,
+            "upper": 3,
+            "lower": 2,
+            "moving": 4,
+            "changed_upper": 7,
+            "changed_lower": 2,
+            "mutual_upper": 6,
+            "mutual_lower": 3,
+            "body": 2,
+            "use": 3,
+            "relation": "用克体"
+          },
+          "expected": {
+            "upper": 3,
+            "lower": 2,
+            "moving": 4,
+            "changed_upper": 7,
+            "changed_lower": 2,
+            "mutual_upper": 6,
+            "mutual_lower": 3
+          },
+          "unknown_fields": [],
+          "differences": [],
+          "ledger_differences": [],
+          "total_matches": true,
+          "evidence": "existing ledger values; not re-certified primary images"
+        },
+        {
+          "id": "MH-C-0012",
+          "method": "datetime_name",
+          "input": [
+            3,
+            12,
+            1,
+            7,
+            4
+          ],
+          "actual": {
+            "total": 27,
+            "upper": 4,
+            "lower": 3,
+            "moving": 3,
+            "changed_upper": 4,
+            "changed_lower": 4,
+            "mutual_upper": 2,
+            "mutual_lower": 5,
+            "body": 4,
+            "use": 3,
+            "relation": "体生用"
+          },
+          "expected": {
+            "upper": 4,
+            "lower": 3,
+            "moving": 1,
+            "changed_upper": 4,
+            "changed_lower": 4,
+            "mutual_upper": 2,
+            "mutual_lower": 5
+          },
+          "unknown_fields": [],
+          "differences": [
+            "moving"
+          ],
+          "ledger_differences": [],
+          "total_matches": true,
+          "evidence": "existing ledger values; not re-certified primary images"
+        },
+        {
+          "id": "MH-C-0013",
+          "method": "datetime_name",
+          "input": [
+            3,
+            12,
+            1,
+            7,
+            6
+          ],
+          "actual": {
+            "total": 29,
+            "upper": 6,
+            "lower": 5,
+            "moving": 5,
+            "changed_upper": 8,
+            "changed_lower": 5,
+            "mutual_upper": 3,
+            "mutual_lower": 2,
+            "body": 5,
+            "use": 6,
+            "relation": "用生体"
+          },
+          "expected": {
+            "upper": 6,
+            "lower": 5,
+            "moving": null,
+            "changed_upper": 8,
+            "changed_lower": 5,
+            "mutual_upper": 3,
+            "mutual_lower": 2
+          },
+          "unknown_fields": [
+            "moving"
+          ],
+          "differences": [],
+          "ledger_differences": [],
+          "total_matches": true,
+          "evidence": "existing ledger values; not re-certified primary images"
+        },
+        {
+          "id": "MH-C-0014",
+          "method": "datetime_name",
+          "input": [
+            3,
+            12,
+            1,
+            7,
+            21
+          ],
+          "actual": {
+            "total": 44,
+            "upper": 5,
+            "lower": 4,
+            "moving": 2,
+            "changed_upper": 5,
+            "changed_lower": 2,
+            "mutual_upper": 7,
+            "mutual_lower": 8,
+            "body": 5,
+            "use": 4,
+            "relation": "比和"
+          },
+          "expected": {
+            "upper": 5,
+            "lower": 4,
+            "moving": null,
+            "changed_upper": 5,
+            "changed_lower": 2,
+            "mutual_upper": 7,
+            "mutual_lower": 8
+          },
+          "unknown_fields": [
+            "moving"
+          ],
+          "differences": [],
+          "ledger_differences": [],
+          "total_matches": true,
+          "evidence": "existing ledger values; not re-certified primary images"
+        },
+        {
+          "id": "MH-C-0015",
+          "method": "datetime",
+          "input": [
+            10,
+            8,
+            25,
+            7
+          ],
+          "actual": {
+            "total": 50,
+            "upper": 3,
+            "lower": 2,
+            "moving": 2,
+            "changed_upper": 3,
+            "changed_lower": 4,
+            "mutual_upper": 6,
+            "mutual_lower": 3,
+            "body": 3,
+            "use": 2,
+            "relation": "体克用"
+          },
+          "expected": {
+            "upper": 3,
+            "lower": 2,
+            "moving": null,
+            "changed_upper": 3,
+            "changed_lower": 4,
+            "mutual_upper": 6,
+            "mutual_lower": 3
+          },
+          "unknown_fields": [
+            "moving"
+          ],
+          "differences": [],
+          "ledger_differences": [],
+          "total_matches": true,
+          "evidence": "existing ledger values; not re-certified primary images"
+        }
+      ],
+      "full_expected_match": 10,
+      "partial_expected_match": 4,
+      "explicit_conflict": 1,
+      "ledger_calculation_match": 15
+    },
+    "fixtures": [
+      {
+        "method": "datetime",
+        "input": [
+          5,
+          12,
+          17,
+          9
+        ],
+        "policy": "raw",
+        "expected": [
+          2,
+          3,
+          1
+        ],
+        "actual": [
+          2,
+          3,
+          1
+        ]
+      },
+      {
+        "method": "object_count",
+        "input": [
+          9,
+          3
+        ],
+        "policy": "raw",
+        "expected": [
+          1,
+          3,
+          6
+        ],
+        "actual": [
+          1,
+          3,
+          6
+        ]
+      },
+      {
+        "method": "single_sound",
+        "input": [
+          9,
+          3
+        ],
+        "policy": "raw",
+        "expected": [
+          1,
+          4,
+          6
+        ],
+        "actual": [
+          1,
+          4,
+          6
+        ]
+      },
+      {
+        "method": "two_sound_groups",
+        "input": [
+          9,
+          5,
+          10
+        ],
+        "policy": "raw",
+        "expected": [
+          1,
+          5,
+          6
+        ],
+        "actual": [
+          1,
+          5,
+          6
+        ]
+      },
+      {
+        "method": "stroke_groups",
+        "input": [
+          7,
+          10
+        ],
+        "policy": "raw",
+        "expected": [
+          7,
+          2,
+          5
+        ],
+        "actual": [
+          7,
+          2,
+          5
+        ]
+      },
+      {
+        "method": "tone_groups",
+        "input": [
+          8,
+          5
+        ],
+        "policy": "raw",
+        "expected": [
+          8,
+          5,
+          1
+        ],
+        "actual": [
+          8,
+          5,
+          1
+        ]
+      },
+      {
+        "method": "character_count",
+        "input": [
+          11
+        ],
+        "policy": "raw",
+        "expected": [
+          5,
+          6,
+          5
+        ],
+        "actual": [
+          5,
+          6,
+          5
+        ]
+      },
+      {
+        "method": "zhang_chi",
+        "input": [
+          1,
+          2
+        ],
+        "policy": "raw",
+        "expected": [
+          1,
+          2,
+          3
+        ],
+        "actual": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "method": "chi_cun",
+        "input": [
+          2,
+          3,
+          4
+        ],
+        "policy": "raw",
+        "expected": [
+          2,
+          3,
+          3
+        ],
+        "actual": [
+          2,
+          3,
+          3
+        ]
+      },
+      {
+        "method": "object_direction_hour",
+        "input": [
+          1,
+          5,
+          4
+        ],
+        "policy": "raw",
+        "expected": [
+          1,
+          5,
+          4
+        ],
+        "actual": [
+          1,
+          5,
+          4
+        ]
+      },
+      {
+        "method": "datetime_name",
+        "input": [
+          3,
+          12,
+          1,
+          7,
+          4
+        ],
+        "policy": "raw",
+        "expected": [
+          4,
+          3,
+          3
+        ],
+        "actual": [
+          4,
+          3,
+          3
+        ]
+      },
+      {
+        "method": "object_count",
+        "input": [
+          9,
+          3
+        ],
+        "policy": "reduced",
+        "expected": [
+          1,
+          3,
+          4
+        ],
+        "actual": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "method": "single_sound",
+        "input": [
+          9,
+          3
+        ],
+        "policy": "reduced",
+        "expected": [
+          1,
+          4,
+          4
+        ],
+        "actual": [
+          1,
+          4,
+          4
+        ]
+      },
+      {
+        "method": "two_sound_groups",
+        "input": [
+          9,
+          5,
+          10
+        ],
+        "policy": "reduced",
+        "expected": [
+          1,
+          5,
+          4
+        ],
+        "actual": [
+          1,
+          5,
+          4
+        ]
+      },
+      {
+        "method": "chi_cun",
+        "input": [
+          2,
+          3,
+          4
+        ],
+        "policy": "no_hour",
+        "expected": [
+          2,
+          3,
+          5
+        ],
+        "actual": [
+          2,
+          3,
+          5
+        ]
+      }
+    ],
+    "invalid_residue_inputs": [
+      {
+        "input": "0",
+        "rejected": true
+      },
+      {
+        "input": "-1",
+        "rejected": true
+      },
+      {
+        "input": "1.5",
+        "rejected": true
+      },
+      {
+        "input": "NaN",
+        "rejected": true
+      },
+      {
+        "input": "Infinity",
+        "rejected": true
+      },
+      {
+        "input": "9007199254740992",
+        "rejected": true
+      }
+    ]
+  },
+  "provenance_correction": {
+    "b041": "withdraw confirmed status of B041 external retrieval claims; retain historical records, no new historical image verification",
+    "privacy": "active question ledger generalizes private-linked text and removes unverified old narrative; Git history retained"
+  },
+  "limits": [
+    "Electronic transcriptions actually retrieved; no antique image checked in this batch.",
+    "Draft method formulas are conditional, not adopted default or independent historical proof.",
+    "All 15 case comparisons against existing ledger, not complete independent primary source collation; case 15 not re-read from source.",
+    "No production software, CI or prediction trials."
+  ]
+}
