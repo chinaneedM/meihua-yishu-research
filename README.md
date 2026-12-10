@@ -15,3 +15,7 @@
 ## 数字起卦参考 R0.3.1
 
 [使用说明](docs/NUMERIC-CASTING-R0.3.md) · [B058](docs/NUMERIC-INTEGRATION-B058.json)。本地验证通过，完整远端CI待验收。
+
+## 本地排卦研究台 R0.4.0
+
+[使用说明](docs/WEB-REFERENCE-R0.4.md)。数字核心R0.3.1完整CI通过；首版离线界面本地烟测通过，新增远端CI待核。

@@ -126,9 +126,14 @@
     "docs/NUMERIC-CASTING-R0.3.md",
     "src/numeric-casting.mjs",
     "scripts/numeric-cli.mjs",
-    "tests/numeric-casting.test.mjs"
+    "tests/numeric-casting.test.mjs",
+    "docs/WEB-REFERENCE-B059.json",
+    "docs/batches/B059-WEB-REFERENCE.md",
+    "web/index.html",
+    "scripts/build-offline.mjs",
+    "tests/web-contract.test.mjs"
   ],
-  "next": "核B057与B058精确CI及完整台账日志，修复失败，确认后准备用户界面。历史考据并行，历法与断法冻结。",
+  "next": "核B059远端CI及离线构建输出，完善浏览器持久回归、交互验收；之后准备历法输入转换与月日旺衰候选的独立门槛。历史考据并行，断法冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -137,11 +142,11 @@
   },
   "software": {
     "status": "narrow_reference_implementation_started",
-    "version": "numeric-casting-r0.3.1",
-    "scope": "explicit conditional numeric input to single moving line structure",
+    "version": "web-r0.4.0",
+    "scope": "explicit numeric casting and initial local web reference",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "local_node_verified_with_projected_ledger_full_ci_pending",
+    "validation": "numeric_r0.3.1_full_CI_passed_offline_browser_smoke_passed_new_remote_ci_pending",
     "other_modules": "calendar, classification, interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -149,49 +154,66 @@
     "numeric_plan_version": "numeric-r0.3.0",
     "structure_version": "structure-r0.2.0",
     "numeric_entry": "src/numeric-casting.mjs",
-    "numeric_cli": "scripts/numeric-cli.mjs"
+    "numeric_cli": "scripts/numeric-cli.mjs",
+    "numeric_version": "numeric-casting-r0.3.1",
+    "ui_entry": "web/index.html",
+    "offline_builder": "scripts/build-offline.mjs"
   },
   "ci": {
-    "status": "numeric_plan_workflow_wired_prior_run_queued_integration_pending",
+    "status": "prior_numeric_and_integration_ci_passed_new_revision_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "121fedd7b6a6c508ad5947b9ef97d0d4e0cfa6f8",
-      "run_id": 48599332560,
-      "job_id": 149340839280,
+      "batch": "B058",
+      "commit": "5cbf886a5f3c9df63abf78ef925d82cdca193745",
+      "run": 48601863155,
+      "job": 149350425922,
       "conclusion": "success",
       "node": "v22.23.5",
       "counts": {
-        "names": 64,
-        "uniqueOrders": 64,
-        "requests": 2304,
-        "identities": 7680,
-        "invalidIdentity": 4,
-        "ledgerRows": 15
+        "ledgerRows": 15,
+        "fixtures": 11,
+        "comparisons": 5,
+        "unresolved": 1,
+        "pure": 1,
+        "soundNames": 1,
+        "cliValid": 2,
+        "cliInvalid": 3
       }
     },
-    "pending_prior_run": 48601456930
+    "pending_prior_run": 48601456930,
+    "verified_numeric_plan": {
+      "batch": "B057",
+      "commit": "f198f6734dee3a8435dfe6eea8d80bd16b6ca6a6",
+      "run": 48601456930,
+      "job": 149348899506,
+      "conclusion": "success",
+      "node": "v22.23.5",
+      "counts": {
+        "ledgerRows": 15,
+        "fixtures": 12,
+        "comparisons": 5,
+        "invalid": 11,
+        "countHour": 576,
+        "unresolved": 1
+      }
+    }
   },
   "last_batch": {
-    "id": "B058",
-    "kind": "numeric_integration_local_reference",
-    "public_audit": "docs/NUMERIC-INTEGRATION-B058.json",
-    "checks": {
-      "ledgerRows": 15,
-      "fixtures": 11,
-      "comparisons": 5,
-      "unresolved": 1,
-      "pure": 1,
-      "soundNames": 1,
-      "cliValid": 2,
-      "cliInvalid": 3
-    },
-    "prior_numeric_ci": "queued",
+    "id": "B059",
+    "kind": "web_reference_and_prior_ci_acceptance",
+    "public_audit": "docs/WEB-REFERENCE-B059.json",
+    "prior_ci": [
+      48601456930,
+      48601863155
+    ],
+    "browser_methods": 11,
+    "local_browser_smoke": "pass",
     "new_sources": 0,
     "new_rules": 0,
     "new_cases": 0,
-    "updated_questions": 2,
+    "updated_questions": 1,
     "software": "narrow_reference_implementation_started",
-    "ci": "numeric_plan_workflow_wired_prior_run_queued_integration_pending",
+    "ci": "prior_numeric_and_integration_ci_passed_new_revision_pending",
     "elapsed": "unknown"
   },
   "startup_strategy": {

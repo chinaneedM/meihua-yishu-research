@@ -269,3 +269,6 @@ export function planNumeric(req){
  });
  return {version:"numeric-r0.3.0",method,input:[...input],normalizedInput:Object.fromEntries(p.fields.map((f,i)=>[f.name,input[i]])),policies:{methodPolicy,residuePolicy,mutualPolicy,rolePolicy},status:methodPolicy==="compare"?"comparison":candidates[0].status,candidates,provenance:{ruleIds:[p.rule,"MH-R-0003"],contract:"docs/CASTING-INPUT-VALIDATION-AND-CORE-GATE-B053.json",evidenceStatus:"conditional_candidate"},limitations:["NO_CALENDAR_CONVERSION","NO_AUTOMATIC_CLASSIFICATION","NO_PREDICTION"]};
 }
+
+/** Return a detached copy of the supported numerical method contracts. */
+export function getNumericProfiles(){return JSON.parse(JSON.stringify(profiles));}

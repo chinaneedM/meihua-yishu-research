@@ -36,3 +36,8 @@ jobs:
 
       - name: Numeric casting end-to-end and CLI
         run: node tests/numeric-casting.test.mjs
+
+      - name: Web profile contract and offline bundle
+        run: |
+          node tests/web-contract.test.mjs
+          node scripts/build-offline.mjs
