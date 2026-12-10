@@ -1,0 +1,108 @@
+{
+  "schema": "meihua-day-ganzhi-reference-b065",
+  "baseline": {
+    "head": "34bdc938becdd0ae50f93a5c46da15274754c8d2",
+    "tree": "6e59d69ea9f9932b372995044955aa3410d79df2"
+  },
+  "priorCI": {
+    "commit": "34bdc938becdd0ae50f93a5c46da15274754c8d2",
+    "run": 48610198229,
+    "conclusion": "success",
+    "structure": {
+      "job": 149380141593,
+      "node": "v22.23.5",
+      "icu": "78.3",
+      "days": 730,
+      "minutes": 34560,
+      "calendarCastingChecks": 33
+    },
+    "browser": {
+      "job": 149380142282,
+      "version": "143.0.7499.4",
+      "mode": "file-navigation",
+      "methods": 11,
+      "renderedHexagrams": 76,
+      "candidateChecks": 6,
+      "invalidChecks": 2,
+      "viewportChecks": 3,
+      "staleChecks": 2,
+      "calendarChecks": 5
+    }
+  },
+  "sourceEvidence": {
+    "officialPages": [
+      {
+        "month": "2025-01",
+        "sourceId": "MH-S-0067",
+        "pdf": "turn891740view0",
+        "image": "turn684863view0",
+        "url": "https://www.hko.gov.hk/en/gts/astron2025/files/2025cal01.pdf",
+        "checkedDays": 31
+      },
+      {
+        "month": "2025-02",
+        "sourceId": "MH-S-0061",
+        "pdf": "turn343810view1",
+        "image": "turn665116view1",
+        "url": "https://www.hko.gov.hk/en/gts/astron2025/files/2025cal02.pdf",
+        "checkedDays": 28
+      },
+      {
+        "month": "2025-07",
+        "sourceId": "MH-S-0068",
+        "pdf": "turn343810view0",
+        "image": "turn665116view0",
+        "url": "https://www.hko.gov.hk/en/gts/astron2025/files/2025cal07.pdf",
+        "checkedDays": 31
+      },
+      {
+        "month": "2026-02",
+        "sourceId": "MH-S-0062",
+        "pdf": "turn343810view2",
+        "image": "turn665116view2",
+        "url": "https://www.hko.gov.hk/en/gts/astron2026/files/2026cal02.pdf",
+        "checkedDays": 28
+      },
+      {
+        "month": "2026-12",
+        "sourceId": "MH-S-0069",
+        "pdf": "turn891740view1",
+        "image": "turn684863view1",
+        "url": "https://www.hko.gov.hk/en/gts/astron2026/files/2026cal12.pdf",
+        "checkedDays": 31
+      }
+    ],
+    "formula": {
+      "sourceId": "MH-S-0070",
+      "receipt": "turn891740view2",
+      "locator": "L107–120"
+    },
+    "sequence": {
+      "sourceId": "MH-S-0058",
+      "receipt": "turn891740view3",
+      "locator": "L3–21"
+    }
+  },
+  "method": {
+    "jdn": "Proleptic Gregorian date integer noon label; not an instant or UTC timestamp.",
+    "cycle": "1+mod(JDN−11,60)",
+    "independentFormalCheck": "2025-01-01 庚午 from official page, count civil days using UTC-date labels solely to avoid host timezone."
+  },
+  "preflight": {
+    "official": 149,
+    "continuity": 730,
+    "invalid": 7,
+    "engine": "tool JavaScript isolate, actual execution of code and fixture comparison; Node CI pending"
+  },
+  "scope": [
+    "2025–2026 UTC+8 date-only reference",
+    "149 labels observed, 581 other dates formal calculation only",
+    "no inference about date change at 23:00 or midnight",
+    "no UI integration or historical rule adoption"
+  ],
+  "timing": {
+    "checkpoint": "2026-12-10T17:59:26.255Z",
+    "initialT0": "not captured"
+  },
+  "next": "核B065精确CI；明确日干支与实际/有效日期的独立展示策略及晚子时边界；研究五行旺衰模型适用域，扩年与历史考据并行。"
+}

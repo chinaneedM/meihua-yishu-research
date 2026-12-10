@@ -151,9 +151,14 @@
     "src/calendar-casting.mjs",
     "tests/calendar-casting.test.mjs",
     "docs/CALENDAR-UI-INTEGRATION-B064.json",
-    "docs/batches/B064-CALENDAR-UI-INTEGRATION.md"
+    "docs/batches/B064-CALENDAR-UI-INTEGRATION.md",
+    "src/day-ganzhi-reference.mjs",
+    "tests/day-ganzhi-reference.test.mjs",
+    "docs/DAY-GANZHI-OFFICIAL-FIXTURES-B065.json",
+    "docs/DAY-GANZHI-AUDIT-B065.json",
+    "docs/batches/B065-DAY-GANZHI-REFERENCE.md"
   ],
-  "next": "核B064精确CI及浏览器日志；先修复缺陷再扩展。独立研究日干支和旺衰适用域，历史考据并行。",
+  "next": "核B065精确CI；明确日干支与实际/有效日期的独立展示策略及晚子时边界；研究五行旺衰模型适用域，扩年与历史考据并行。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -163,10 +168,10 @@
   "software": {
     "status": "narrow_reference_implementation_started",
     "version": "web-r0.5.0",
-    "scope": "explicit numeric casting and bounded calendar casting UI candidate",
+    "scope": "explicit numeric and bounded calendar casting web reference; separate day ganzhi date-label candidate",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b063_full_ci_passed_b064_js_preflight_passed_new_ci_pending",
+    "validation": "b064_full_ci_passed_b065_day_ganzhi_js_preflight_passed_ci_pending",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -182,20 +187,35 @@
     "calendar_reference_version": "calendar-minute-reference-r0.3",
     "calendar_coverage": "2025–2026 UTC+08; all 24 jie minutes, conservative two-minute ambiguity; explicit date UI candidate",
     "calendar_minute_entry": "src/calendar-minute-reference.mjs",
-    "calendar_casting_entry": "src/calendar-casting.mjs"
+    "calendar_casting_entry": "src/calendar-casting.mjs",
+    "day_ganzhi_entry": "src/day-ganzhi-reference.mjs"
   },
   "ci": {
-    "status": "b063_full_ci_passed_b064_pending",
+    "status": "b064_full_ci_passed_b065_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "3c6237a69a6c07a88555bb605eba49d344ae35b6",
-      "run": 48608871462,
+      "commit": "34bdc938becdd0ae50f93a5c46da15274754c8d2",
+      "run": 48610198229,
       "conclusion": "success",
       "structure": {
-        "job": 149375382075
+        "job": 149380141593,
+        "node": "v22.23.5",
+        "icu": "78.3",
+        "days": 730,
+        "minutes": 34560,
+        "calendarCastingChecks": 33
       },
       "browser": {
-        "job": 149375380255
+        "job": 149380142282,
+        "version": "143.0.7499.4",
+        "mode": "file-navigation",
+        "methods": 11,
+        "renderedHexagrams": 76,
+        "candidateChecks": 6,
+        "invalidChecks": 2,
+        "viewportChecks": 3,
+        "staleChecks": 2,
+        "calendarChecks": 5
       }
     },
     "verified_numeric_plan": {
@@ -233,16 +253,20 @@
     }
   },
   "last_batch": {
-    "id": "B064",
-    "kind": "bounded_calendar_casting_ui_integration",
-    "public_audit": "docs/CALENDAR-UI-INTEGRATION-B064.json",
-    "prior_ci": 48608871462,
-    "new_sources": 0,
+    "id": "B065",
+    "kind": "day_ganzhi_official_fixture_reference",
+    "public_audit": "docs/DAY-GANZHI-AUDIT-B065.json",
+    "prior_ci": 48610198229,
+    "new_sources": 4,
     "updated_questions": 1,
     "new_rules": 0,
     "new_cases": 0,
-    "actual_js_checks": 33,
-    "ci": "b064_pending",
+    "actual_js_checks": {
+      "official": 149,
+      "continuity": 730,
+      "invalid": 7
+    },
+    "ci": "b065_pending",
     "elapsed": "initial t0 missing; checkpoint only"
   },
   "startup_strategy": {
