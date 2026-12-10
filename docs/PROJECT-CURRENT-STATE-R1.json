@@ -143,9 +143,13 @@
     "docs/CALENDAR-MINUTE-REFERENCE-B062.json",
     "docs/batches/B062-CALENDAR-MINUTE-REFERENCE.md",
     "src/calendar-minute-reference.mjs",
-    "tests/calendar-minute-reference.test.mjs"
+    "tests/calendar-minute-reference.test.mjs",
+    "docs/JIE-MINUTE-COVERAGE-B063.json",
+    "docs/batches/B063-JIE-MINUTE-COVERAGE.md",
+    "docs/JIE-PUBLISHED-TIMES-2025-2026.json",
+    "scripts/audit-jie-ephemeris.py"
   ],
-  "next": "核B062精确CI及分钟级集成测试；继续核其余20个节的分钟数据及独立天文对照，之后再接入UI，保持超域拒绝及断法冻结。",
+  "next": "核B063精确CI后推进历法与UI接入：显式选择日期转换、年日闰策略、UTC+8限定、交节保留候选；独立研究日干支及旺衰与扩年门槛。历史考据并行。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -158,7 +162,7 @@
     "scope": "explicit numeric casting and initial local web reference",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b061_exact_full_ci_passed_minute_refinement_tool_checks_passed_new_ci_pending",
+    "validation": "b062_full_ci_passed_b063_local_calendar_test_passed_new_ci_pending",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -171,29 +175,27 @@
     "ui_entry": "web/index.html",
     "offline_builder": "scripts/build-offline.mjs",
     "calendar_reference": "src/calendar-reference.mjs",
-    "calendar_reference_version": "calendar-minute-reference-r0.2",
-    "calendar_coverage": "2025–2026 UTC+08; four published jie minutes; others date only; not exposed in UI",
+    "calendar_reference_version": "calendar-minute-reference-r0.3",
+    "calendar_coverage": "2025–2026 UTC+08; all 24 jie minutes, conservative two-minute ambiguity; not exposed in UI",
     "calendar_minute_entry": "src/calendar-minute-reference.mjs"
   },
   "ci": {
-    "status": "b061_full_ci_passed_b062_pending",
+    "status": "b062_full_ci_passed_b063_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "16ed1dbe71e1a18b514b8ccf3a3d6ca58b557434",
-      "run": 48605958302,
+      "commit": "e6bed1c6f6e083e954150a26ada9f91279751e02",
+      "run": 48607625649,
       "conclusion": "success",
       "structure": {
-        "job": 149364825923,
+        "job": 149370851842,
         "node": "v22.23.5",
         "icu": "78.3",
         "days": 730,
-        "cases": 12,
-        "hours": 48,
-        "invalid": 9
+        "minutes": 5760,
+        "extraCases": 5
       },
       "browser": {
-        "job": 149364826430,
-        "image": "ubuntu-24.04",
+        "job": 149370852400,
         "version": "143.0.7499.4",
         "mode": "file-navigation",
         "methods": 11,
@@ -239,18 +241,24 @@
     }
   },
   "last_batch": {
-    "id": "B062",
-    "kind": "published_minute_reference_and_full_ci_acceptance",
-    "public_audit": "docs/CALENDAR-MINUTE-REFERENCE-B062.json",
-    "prior_ci": 48605958302,
-    "minute_boundaries": 4,
-    "tool_checks": 5760,
-    "new_sources": 4,
+    "id": "B063",
+    "kind": "complete_jie_minute_coverage_and_precision_review",
+    "public_audit": "docs/JIE-MINUTE-COVERAGE-B063.json",
+    "prior_ci": 48607625649,
+    "new_sources": 2,
     "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "ci": "b061_full_ci_passed_b062_pending",
-    "elapsed": "wall checkpoints only"
+    "local_checks": {
+      "minutes": 34560,
+      "ambiguousMonth": 48,
+      "ambiguousYear": 4,
+      "nonTransition": 706,
+      "extraCases": 5
+    },
+    "independent_ephemeris_checks": 24,
+    "ci": "b062_full_ci_passed_b063_pending",
+    "elapsed": "wall clock checkpoints only"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
