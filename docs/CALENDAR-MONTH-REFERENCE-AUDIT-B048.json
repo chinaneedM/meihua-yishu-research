@@ -1,0 +1,388 @@
+{
+  "schema": "meihua-calendar-month-reference-audit-b048",
+  "date": "2026-12-11",
+  "status": "conditional_comparison_not_adopted",
+  "source_ids": [
+    "MH-S-0006",
+    "MH-S-0020",
+    "MH-S-0022",
+    "MH-S-0023",
+    "MH-S-0053"
+  ],
+  "evidence": [
+    {
+      "ref": "turn678426view0",
+      "lines": "186–202"
+    },
+    {
+      "ref": "turn678426view1",
+      "lines": "260–264"
+    },
+    {
+      "ref": "turn350068view0",
+      "lines": "11–17"
+    },
+    {
+      "ref": "turn636672view0",
+      "lines": "252–265"
+    },
+    {
+      "ref": "turn636672view1",
+      "lines": "3–40"
+    },
+    {
+      "ref": "turn350068view3",
+      "page_1based": 1
+    }
+  ],
+  "assumptions": {
+    "timezone": "UTC+08:00",
+    "domain": "2025 civil calendar dates",
+    "lunar": "named lunar month ordinal; repeat leap-six month number; carry preceding year month 12 at Jan1",
+    "solar": "12 jie dates; carry previous solar month 11 at Jan1; omit entire 12 transition dates because day-only source not enough for exact time",
+    "mapping": [
+      {
+        "number": 1,
+        "branch": "寅",
+        "element": "木"
+      },
+      {
+        "number": 2,
+        "branch": "卯",
+        "element": "木"
+      },
+      {
+        "number": 3,
+        "branch": "辰",
+        "element": "土"
+      },
+      {
+        "number": 4,
+        "branch": "巳",
+        "element": "火"
+      },
+      {
+        "number": 5,
+        "branch": "午",
+        "element": "火"
+      },
+      {
+        "number": 6,
+        "branch": "未",
+        "element": "土"
+      },
+      {
+        "number": 7,
+        "branch": "申",
+        "element": "金"
+      },
+      {
+        "number": 8,
+        "branch": "酉",
+        "element": "金"
+      },
+      {
+        "number": 9,
+        "branch": "戌",
+        "element": "土"
+      },
+      {
+        "number": 10,
+        "branch": "亥",
+        "element": "水"
+      },
+      {
+        "number": 11,
+        "branch": "子",
+        "element": "水"
+      },
+      {
+        "number": 12,
+        "branch": "丑",
+        "element": "土"
+      }
+    ],
+    "mapping_status": "illustrative month-branch main-element mapping with four whole earth months, not adopted historical rule; does not test 18-day or seasonal summer-only models"
+  },
+  "boundary_data": {
+    "lunar": [
+      [
+        "2025-01-01",
+        12
+      ],
+      [
+        "2025-01-29",
+        1
+      ],
+      [
+        "2025-02-28",
+        2
+      ],
+      [
+        "2025-03-29",
+        3
+      ],
+      [
+        "2025-04-28",
+        4
+      ],
+      [
+        "2025-05-27",
+        5
+      ],
+      [
+        "2025-06-25",
+        6
+      ],
+      [
+        "2025-07-25",
+        6
+      ],
+      [
+        "2025-08-23",
+        7
+      ],
+      [
+        "2025-09-22",
+        8
+      ],
+      [
+        "2025-10-21",
+        9
+      ],
+      [
+        "2025-11-20",
+        10
+      ],
+      [
+        "2025-12-20",
+        11
+      ]
+    ],
+    "solar": [
+      [
+        "2025-01-01",
+        11
+      ],
+      [
+        "2025-01-05",
+        12
+      ],
+      [
+        "2025-02-03",
+        1
+      ],
+      [
+        "2025-03-05",
+        2
+      ],
+      [
+        "2025-04-04",
+        3
+      ],
+      [
+        "2025-05-05",
+        4
+      ],
+      [
+        "2025-06-05",
+        5
+      ],
+      [
+        "2025-07-07",
+        6
+      ],
+      [
+        "2025-08-07",
+        7
+      ],
+      [
+        "2025-09-07",
+        8
+      ],
+      [
+        "2025-10-08",
+        9
+      ],
+      [
+        "2025-11-07",
+        10
+      ],
+      [
+        "2025-12-07",
+        11
+      ]
+    ]
+  },
+  "counts": {
+    "calendar_days": 365,
+    "excluded": 12,
+    "eligible": 353,
+    "month_reference_difference": 113,
+    "dominant_element_difference": 73,
+    "month_difference_same_element": 40
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "days": 30,
+      "monthDiff": 7,
+      "elementDiff": 7
+    },
+    {
+      "month": 2,
+      "days": 27,
+      "monthDiff": 3,
+      "elementDiff": 2
+    },
+    {
+      "month": 3,
+      "days": 30,
+      "monthDiff": 7,
+      "elementDiff": 3
+    },
+    {
+      "month": 4,
+      "days": 29,
+      "monthDiff": 6,
+      "elementDiff": 6
+    },
+    {
+      "month": 5,
+      "days": 30,
+      "monthDiff": 9,
+      "elementDiff": 4
+    },
+    {
+      "month": 6,
+      "days": 29,
+      "monthDiff": 10,
+      "elementDiff": 6
+    },
+    {
+      "month": 7,
+      "days": 30,
+      "monthDiff": 6,
+      "elementDiff": 6
+    },
+    {
+      "month": 8,
+      "days": 30,
+      "monthDiff": 15,
+      "elementDiff": 15
+    },
+    {
+      "month": 9,
+      "days": 29,
+      "monthDiff": 14,
+      "elementDiff": 0
+    },
+    {
+      "month": 10,
+      "days": 30,
+      "monthDiff": 12,
+      "elementDiff": 12
+    },
+    {
+      "month": 11,
+      "days": 29,
+      "monthDiff": 12,
+      "elementDiff": 12
+    },
+    {
+      "month": 12,
+      "days": 30,
+      "monthDiff": 12,
+      "elementDiff": 0
+    }
+  ],
+  "element_difference_intervals": [
+    {
+      "start": "2025-01-01",
+      "end": "2025-01-04",
+      "l": "土",
+      "t": "水"
+    },
+    {
+      "start": "2025-01-29",
+      "end": "2025-02-02",
+      "l": "木",
+      "t": "土"
+    },
+    {
+      "start": "2025-03-29",
+      "end": "2025-04-03",
+      "l": "土",
+      "t": "木"
+    },
+    {
+      "start": "2025-04-28",
+      "end": "2025-05-04",
+      "l": "火",
+      "t": "土"
+    },
+    {
+      "start": "2025-06-25",
+      "end": "2025-07-06",
+      "l": "土",
+      "t": "火"
+    },
+    {
+      "start": "2025-08-08",
+      "end": "2025-08-22",
+      "l": "土",
+      "t": "金"
+    },
+    {
+      "start": "2025-10-09",
+      "end": "2025-10-20",
+      "l": "金",
+      "t": "土"
+    },
+    {
+      "start": "2025-11-08",
+      "end": "2025-11-19",
+      "l": "土",
+      "t": "水"
+    }
+  ],
+  "example": {
+    "date": "2025-08-08 12:00 UTC+08:00",
+    "lunar": "乙巳年闰六月十五",
+    "cast_input": [
+      6,
+      6,
+      15,
+      7
+    ],
+    "cast": {
+      "upper": "离",
+      "lower": "兑",
+      "moving": 4,
+      "changed_upper": "艮",
+      "changed_lower": "兑",
+      "body": "兑",
+      "use": "离"
+    },
+    "cast_policy": "illustrative repeat lunar month number 6; not adopted leap-month rule",
+    "strength": [
+      {
+        "policy": "lunar named-month mapping",
+        "branch": "未",
+        "dominant": "土",
+        "body_metal": "相",
+        "use_fire": "休"
+      },
+      {
+        "policy": "solar jie-month mapping",
+        "branch": "申",
+        "dominant": "金",
+        "body_metal": "旺",
+        "use_fire": "囚"
+      }
+    ],
+    "limits": "five-grade comparison model; not a universal Meihua scoring rule or predictive verdict"
+  },
+  "checks": "353 eligible, monthly count sum 353, difference runs 73, example cast recomputed; not a calendar engine validation",
+  "limits": "No historical images reverified; modern calendar PDF screenshot only. Ancient texts accessed as electronic transcriptions. No ruling on correct month reference, leap-month numbering, exact solar term instant, historical calendar, day/year boundaries or efficacy."
+}
