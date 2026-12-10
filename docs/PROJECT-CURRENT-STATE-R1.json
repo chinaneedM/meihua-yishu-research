@@ -100,9 +100,11 @@
     "docs/RESIDUE-AND-EVIDENCE-AUDIT-B051.json",
     "docs/batches/B051-RESIDUE-AND-EVIDENCE.md",
     "docs/CASTING-CONTRACT-DRAFT-R1.json",
-    "docs/batches/B052-CASTING-CONTRACT.md"
+    "docs/batches/B052-CASTING-CONTRACT.md",
+    "docs/CASTING-INPUT-VALIDATION-AND-CORE-GATE-B053.json",
+    "docs/batches/B053-CASTING-VALIDATION.md"
   ],
-  "next": "继续确定性契约逐法验收准备：完善输入域、异常、双候选输出与独立测试，明确最小结构子模块准入条件；同时寻可获取的独立早期正文见证，历法、断法仍分层；软件冻结。",
+  "next": "按B053窄范围准入建议，下一轮优先准备显式上下卦动爻结构参考实现及持久独立测试方案，明确是否解除该子模块冻结；其他起卦方式、历法与断法仍保留候选，早期独立版本并行。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -116,20 +118,20 @@
     "status": "not_configured"
   },
   "last_batch": {
-    "id": "B052",
-    "kind": "casting_contract_draft_and_regression_review",
-    "public_audit": "docs/CASTING-CONTRACT-DRAFT-R1.json",
-    "rule_candidates_classified": 23,
+    "id": "B053",
+    "kind": "casting_input_validation_and_core_gate",
+    "public_audit": "docs/CASTING-INPUT-VALIDATION-AND-CORE-GATE-B053.json",
     "method_profiles": 11,
-    "formal_cross_checks": 384,
-    "ledger_cases_replayed": 15,
-    "synthetic_formula_fixtures": 15,
-    "invalid_residue_checks": 6,
-    "updated_questions": 10,
+    "method_fixtures": 12,
+    "comparison_fixtures": 5,
+    "invalid_requests": 21,
+    "formal_structure_checks": 384,
+    "pure_mutual_inputs": 12,
+    "updated_questions": 8,
+    "ancient_images_verified": 3,
     "new_sources": 0,
-    "new_cases": 0,
     "new_rules": 0,
-    "ancient_images_verified": 0,
+    "new_cases": 0,
     "software": "not_started",
     "ci": "not_configured",
     "elapsed": "unknown"
@@ -164,5 +166,6 @@
   "verification_receipt_audit_B049": "本轮现场获取卷一二三及京都大学五行大义录文、HKO2025/2026历表截图；文明本PDF及维基卷五等失败，历史影像回执不追认。",
   "verification_receipt_audit_B050": "本轮实际取得卷一二三电子录文、HKO年界及干支说明、2025/2026历表截图、史记原文及国标目录；B034–B049历史外部回执未逐项独立追溯，历史覆盖不自动追认；仅本轮明确回执作为重新确认依据。无古籍影像新增。",
   "verification_receipt_audit_B051": "B034–B050历史批次的外部查证声明不能仅凭旧工具引用字符串认定已核证；本轮未逐项重获，均为待独立复核的历史记录。实际重获的原文、影像和检索摘要分级登记。此限制覆盖来源、规则、问题、案例及专项审计中的旧外部证据，不否定可独立复现的形式计算。 本轮仅确认庆应PDF第7页、维基卷一L241–264及卷二L652–659、现代检索摘要；14、15页失败。",
-  "verification_receipt_audit_B052": "本轮实际获得维基卷一、二、三录文（详契约evidence），无古籍影像；撤回B041已核证声明，历史回执须独立重获；当前私人关联与未核叙事从问题台账泛化，历史Git保留。"
+  "verification_receipt_audit_B052": "本轮实际获得维基卷一、二、三录文（详契约evidence），无古籍影像；撤回B041已核证声明，历史回执须独立重获；当前私人关联与未核叙事从问题台账泛化，历史Git保留。",
+  "verification_receipt_audit_B053": "本轮实际取得卷一二三电子录文及庆应PDF7、9、21截图（turn173795view0–2），逐页观察见B053；不追认B041旧查证过程，不新增独立见证。"
 }
