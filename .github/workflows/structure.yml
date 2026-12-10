@@ -45,6 +45,9 @@ jobs:
       - name: Date-level calendar reference regression
         run: node tests/calendar-reference.test.mjs
 
+      - name: Published minute calendar reference regression
+        run: node tests/calendar-minute-reference.test.mjs
+
   browser:
     runs-on: ubuntu-24.04
     timeout-minutes: 12

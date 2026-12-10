@@ -1,0 +1,111 @@
+{
+  "schema": "meihua-calendar-minute-reference-b062",
+  "baseline": {
+    "head": "16ed1dbe71e1a18b514b8ccf3a3d6ca58b557434",
+    "tree": "997eef3ba550c3604a4d588a9fa761644a982093",
+    "entries": 148,
+    "open_prs": 0
+  },
+  "priorCi": {
+    "commit": "16ed1dbe71e1a18b514b8ccf3a3d6ca58b557434",
+    "run": 48605958302,
+    "conclusion": "success",
+    "structure": {
+      "job": 149364825923,
+      "node": "v22.23.5",
+      "icu": "78.3",
+      "days": 730,
+      "cases": 12,
+      "hours": 48,
+      "invalid": 9
+    },
+    "browser": {
+      "job": 149364826430,
+      "image": "ubuntu-24.04",
+      "version": "143.0.7499.4",
+      "mode": "file-navigation",
+      "methods": 11,
+      "renderedHexagrams": 76,
+      "candidateChecks": 6,
+      "invalidChecks": 2,
+      "viewportChecks": 2,
+      "staleChecks": 1
+    }
+  },
+  "sourceReceipts": [
+    {
+      "id": "MH-S-0061",
+      "url": "https://www.hko.gov.hk/en/gts/astron2025/files/2025cal02.pdf",
+      "pdf": "turn518311view0",
+      "image": "turn128741view0",
+      "assessment": "2025-02-03 22:10 立春，UTC+8，公布精度为分钟；本轮实际目验影像。不作为梅花历史规则采用证据。"
+    },
+    {
+      "id": "MH-S-0062",
+      "url": "https://www.hko.gov.hk/en/gts/astron2026/files/2026cal02.pdf",
+      "pdf": "turn518311view1",
+      "image": "turn128741view1",
+      "assessment": "2026-02-04 04:02 立春，UTC+8，公布精度为分钟；本轮实际目验影像。不作为梅花历史规则采用证据。"
+    },
+    {
+      "id": "MH-S-0063",
+      "url": "https://www.hko.gov.hk/en/gts/astron2025/files/2025cal08.pdf",
+      "pdf": "turn337859view0",
+      "image": "turn468631view0",
+      "assessment": "2025-08-07 13:52 立秋，UTC+8，公布精度为分钟；本轮实际目验影像。不作为梅花历史规则采用证据。"
+    },
+    {
+      "id": "MH-S-0064",
+      "url": "https://www.hko.gov.hk/en/gts/astron2026/files/2026cal08.pdf",
+      "pdf": "turn337859view1",
+      "image": "turn468631view1",
+      "assessment": "2026-08-07 19:43 立秋，UTC+8，公布精度为分钟；本轮实际目验影像。不作为梅花历史规则采用证据。"
+    }
+  ],
+  "timeBasis": {
+    "url": "https://www.hko.gov.hk/en/gts/astronomy/Solar_Term.htm",
+    "ref": "turn847469view0",
+    "lines": "7–8",
+    "offsetMinutes": 480
+  },
+  "unavailableFullPDF": [
+    "turn852854view0",
+    "turn852854view1"
+  ],
+  "terms": {
+    "2025-02-03": {
+      "name": "立春",
+      "minute": 1330,
+      "sourceId": "MH-S-0061"
+    },
+    "2026-02-04": {
+      "name": "立春",
+      "minute": 242,
+      "sourceId": "MH-S-0062"
+    },
+    "2025-08-07": {
+      "name": "立秋",
+      "minute": 832,
+      "sourceId": "MH-S-0063"
+    },
+    "2026-08-07": {
+      "name": "立秋",
+      "minute": 1183,
+      "sourceId": "MH-S-0064"
+    }
+  },
+  "design": "Independent wrapper; keep date-level provider unchanged. Before and after published minute resolve a verified boundary under explicit strategy; the published minute itself remains ambiguous because seconds are unavailable. Lichun uses actual civil time, late zi only advances effective lunar date. Preserve actual data and other unresolved reasons. Other 20 jie dates remain date-only. No historical default, day ganzhi, strength verdict or UI connection.",
+  "checks": {
+    "executedToolPureRefinementWithSyntheticBaseRecords": 5760,
+    "persistentFullIntegrationExpected": 5760,
+    "extraCasesExpected": 5,
+    "newCi": "pending"
+  },
+  "timing": {
+    "t0": "2026-12-10T17:40:20.312Z",
+    "recovery": "2026-12-10T17:40:22.961Z",
+    "sourceAndProtocolCheckpoint": "2026-12-10T17:41:35.902Z",
+    "seal": "2026-12-10T17:43:07.884Z"
+  },
+  "limits": "Four monthly PDF screenshots only, same official institution, no independent ephemeris comparison. Full almanacs inaccessible. Tool pure refinement checks actual; Node integration not yet executed. No seconds or guarantee of astronomical instant. No private content or ancient evidence."
+}

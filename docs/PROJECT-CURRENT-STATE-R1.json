@@ -139,9 +139,13 @@
     "docs/batches/B061-CALENDAR-REFERENCE.md",
     "docs/CALENDAR-REFERENCE-R0.1.md",
     "src/calendar-reference.mjs",
-    "tests/calendar-reference.test.mjs"
+    "tests/calendar-reference.test.mjs",
+    "docs/CALENDAR-MINUTE-REFERENCE-B062.json",
+    "docs/batches/B062-CALENDAR-MINUTE-REFERENCE.md",
+    "src/calendar-minute-reference.mjs",
+    "tests/calendar-minute-reference.test.mjs"
   ],
-  "next": "核B061精确CI：Ubuntu24.04浏览器file导航、730日历法回归。成功后核可用节气精确时刻与数据覆盖范围，再设计UI显式历法选择，独立处理日干支及旺衰；不提前开启自动断卦。历史证据复审并行。",
+  "next": "核B062精确CI及分钟级集成测试；继续核其余20个节的分钟数据及独立天文对照，之后再接入UI，保持超域拒绝及断法冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -154,7 +158,7 @@
     "scope": "explicit numeric casting and initial local web reference",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "r0.4.0_prior_full_build_ci_local_browser_pass_remote_browser_dependency_failure_calendar_reference_local_pass_pending_ci",
+    "validation": "b061_exact_full_ci_passed_minute_refinement_tool_checks_passed_new_ci_pending",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -167,26 +171,39 @@
     "ui_entry": "web/index.html",
     "offline_builder": "scripts/build-offline.mjs",
     "calendar_reference": "src/calendar-reference.mjs",
-    "calendar_reference_version": "calendar-reference-r0.1",
-    "calendar_coverage": "2025–2026 UTC+08 only; date precision; not exposed in UI"
+    "calendar_reference_version": "calendar-minute-reference-r0.2",
+    "calendar_coverage": "2025–2026 UTC+08; four published jie minutes; others date only; not exposed in UI",
+    "calendar_minute_entry": "src/calendar-minute-reference.mjs"
   },
   "ci": {
-    "status": "b060_structure_pass_browser_dependency_failure_b061_fix_pending",
+    "status": "b061_full_ci_passed_b062_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "df3e95bdbce7995424cd6cfdb62aa8fd8b370fdf",
-      "run": 48603735737,
-      "job": 149356768585,
+      "commit": "16ed1dbe71e1a18b514b8ccf3a3d6ca58b557434",
+      "run": 48605958302,
       "conclusion": "success",
-      "node": "v22.23.5",
-      "webProfileContract": {
-        "methodProfiles": 11,
-        "detachedCopy": true
+      "structure": {
+        "job": 149364825923,
+        "node": "v22.23.5",
+        "icu": "78.3",
+        "days": 730,
+        "cases": 12,
+        "hours": 48,
+        "invalid": 9
       },
-      "offlineBundle": "built in actual CI",
-      "fullNumericRegression": true
+      "browser": {
+        "job": 149364826430,
+        "image": "ubuntu-24.04",
+        "version": "143.0.7499.4",
+        "mode": "file-navigation",
+        "methods": 11,
+        "renderedHexagrams": 76,
+        "candidateChecks": 6,
+        "invalidChecks": 2,
+        "viewportChecks": 2,
+        "staleChecks": 1
+      }
     },
-    "pending_prior_run": 48601456930,
     "verified_numeric_plan": {
       "batch": "B057",
       "commit": "f198f6734dee3a8435dfe6eea8d80bd16b6ca6a6",
@@ -222,47 +239,18 @@
     }
   },
   "last_batch": {
-    "id": "B061",
-    "kind": "bounded_calendar_reference_and_browser_ci_fix",
-    "public_audit": "docs/CALENDAR-REFERENCE-B061.json",
-    "local_calendar_checks": {
-      "node": "v22.16.0",
-      "icu": "77.1",
-      "days": 730,
-      "leapDays": 29,
-      "jieDates": 24,
-      "lichunDates": 2,
-      "cases": 12,
-      "hours": 48,
-      "invalid": 9,
-      "unresolved": 2,
-      "monthReferenceChecks": 3
-    },
-    "browser_prior": {
-      "run": 48604827161,
-      "commit": "db0d5ee2a1dc17d2087970ae4d7279a200b15d33",
-      "conclusion": "failure",
-      "structure": {
-        "job": 149360750413,
-        "conclusion": "success"
-      },
-      "browser": {
-        "job": 149360749524,
-        "conclusion": "failure",
-        "failedStep": "Install browser test dependencies",
-        "testStep": "skipped",
-        "log": "Playwright 1.57.0 package installed; does not support Chromium on ubuntu26.04-x64, --with-deps failed. No browser assertion executed.",
-        "fix": "Pin browser runner ubuntu-24.04; new CI required."
-      }
-    },
-    "updated_questions": 3,
-    "updated_sources": 4,
-    "new_sources": 0,
+    "id": "B062",
+    "kind": "published_minute_reference_and_full_ci_acceptance",
+    "public_audit": "docs/CALENDAR-MINUTE-REFERENCE-B062.json",
+    "prior_ci": 48605958302,
+    "minute_boundaries": 4,
+    "tool_checks": 5760,
+    "new_sources": 4,
+    "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "software": "narrow_reference_implementation_started",
-    "ci": "b060_structure_pass_browser_dependency_failure_b061_fix_pending",
-    "elapsed": "wall checkpoints in B060/B061 audits; full turn unknown"
+    "ci": "b061_full_ci_passed_b062_pending",
+    "elapsed": "wall checkpoints only"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",

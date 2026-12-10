@@ -100,5 +100,31 @@
     "seal": "2026-12-10T17:34:48.903Z",
     "note": "UTC wall checkpoints only; local execution clock not independently joined."
   },
-  "limits": "Local reference tests passed. New CI and browser runner fix pending. Solar terms verified as dates only, no astronomical instant, DST, true solar time, day stem-branch, other years or locations. No historical source adoption, no new ancient image, no prediction or released UI date feature."
+  "limits": "Local reference tests passed. New CI and browser runner fix pending. Solar terms verified as dates only, no astronomical instant, DST, true solar time, day stem-branch, other years or locations. No historical source adoption, no new ancient image, no prediction or released UI date feature.",
+  "followup_B062": {
+    "commit": "16ed1dbe71e1a18b514b8ccf3a3d6ca58b557434",
+    "run": 48605958302,
+    "conclusion": "success",
+    "structure": {
+      "job": 149364825923,
+      "node": "v22.23.5",
+      "icu": "78.3",
+      "days": 730,
+      "cases": 12,
+      "hours": 48,
+      "invalid": 9
+    },
+    "browser": {
+      "job": 149364826430,
+      "image": "ubuntu-24.04",
+      "version": "143.0.7499.4",
+      "mode": "file-navigation",
+      "methods": 11,
+      "renderedHexagrams": 76,
+      "candidateChecks": 6,
+      "invalidChecks": 2,
+      "viewportChecks": 2,
+      "staleChecks": 1
+    }
+  }
 }
