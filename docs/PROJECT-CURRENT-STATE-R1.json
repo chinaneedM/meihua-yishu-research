@@ -214,9 +214,12 @@
     "docs/batches/B083-CALENDAR-STRENGTH-VIEW.md",
     "docs/CALENDAR-2027-OFFICIAL-FIXTURES-B084.json",
     "docs/CALENDAR-EXPANSION-GATE-B084.json",
-    "docs/batches/B084-CALENDAR-2027-EVIDENCE.md"
+    "docs/batches/B084-CALENDAR-2027-EVIDENCE.md",
+    "docs/HKO-2027-DAILY-TRANSCRIPTION-B085.json",
+    "docs/CALENDAR-DAILY-AUDIT-B085.json",
+    "docs/batches/B085-CALENDAR-DAILY-AUDIT.md"
   ],
-  "next": "核B084 CI；完成2027官方365日逐行校验与依赖日期范围审计后才允许扩年；B083旺衰参考可选界面设计及浏览器验收；继续古代术者实际取时与洪宪历书查证。",
+  "next": "Stage synchronized 2027 range expansion with exact source evidence, daily/term/day-label regression, update all explicit guards and browser tests, retain 2028 rejection. Verify Node/Chromium CI before declaring accepted.",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -260,11 +263,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b084_pending",
+    "status": "b085_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "1d28d30d9b32d16051fff22487d7cac349dfbc7d",
-      "run": 48710277675,
+      "commit": "785cd40f6b291cf0b7cb52ab32f8fb3cb415fd91",
+      "run": 48710886985,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -302,26 +305,23 @@
     }
   },
   "last_batch": {
-    "id": "B084",
-    "kind": "calendar_expansion_evidence_gate",
-    "public_audit": "docs/CALENDAR-EXPANSION-GATE-B084.json",
-    "new_sources": 5,
+    "id": "B085",
+    "kind": "calendar_daily_evidence_and_range_audit",
+    "public_audit": "docs/CALENDAR-DAILY-AUDIT-B085.json",
+    "new_sources": 2,
     "new_questions": 0,
     "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
     "actual_js_checks": {
-      "monthIntervals": 13,
-      "termMatches": 24,
-      "moonMatches": 13,
-      "dayGanzhiAnchors": 24,
-      "yearDays": 365,
-      "fullDailyOfficialComparison": false
+      "calendarDays": 365,
+      "mismatches": 0,
+      "finalMonthLength": 29
     },
-    "prior_ci": 48710277675,
-    "prior_ci_status": "completed",
-    "ci": "b084_pending",
-    "seal_utc": "2026-12-11T04:07:29.126Z"
+    "prior_ci": 48710886985,
+    "ci": "b085_pending",
+    "first_tool_utc": "2026-12-11T04:15:07.539Z",
+    "seal_utc": "2026-12-11T04:17:46.642Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -364,5 +364,6 @@
   "verification_receipt_audit_B080": "本轮1764历书15页、庆应4页、宋笔记/季本录文及现代研究；其他馆目原文失败，不追认旧回执。",
   "verification_receipt_audit_B081": "明历书两册15页局部、馆目及巴县志录文；未获洪宪凡例、其他明历书失败不计目验。",
   "verification_receipt_audit_B082": "实得四张重点影像及列明录文；另一五行大义PDF截图失败。未追认其他旧回执。",
-  "verification_receipt_audit_B084": "本轮实得HKO年度表/CSV/12月历及NAOJ两表，逐月锚点复核，不声称全365日逐行对比。"
+  "verification_receipt_audit_B084": "本轮实得HKO年度表/CSV/12月历及NAOJ两表，逐月锚点复核，不声称全365日逐行对比。",
+  "verification_receipt_audit_B085": "实际重获2027/28年度表截图、CSV分段文本，原始CSV下载失败。逐日手工数字转录而非原始文件机器解析；历史录文复核另批次。"
 }

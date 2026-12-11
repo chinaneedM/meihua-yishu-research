@@ -2422,7 +2422,11 @@
       "receipt": "turn999849view2",
       "assessment": "年度表影像；PDF文字提取一处日期错位（1月31日），用影像与CSV复核。",
       "access_checked": "2026-12-11",
-      "redistribution": "attributed_numeric_facts"
+      "redistribution": "attributed_numeric_facts",
+      "recheck_B085": {
+        "receipt": "turn447884view6",
+        "scope": "重新目验年度表，全年日号与月首核查。"
+      }
     },
     {
       "id": "MH-S-0118",
@@ -2432,7 +2436,11 @@
       "receipt": "turn999849view1;turn515948view1;turn741810view1–3",
       "assessment": "365日数据入口，核月首及年度边界；未完成逐行程序比对。",
       "access_checked": "2026-12-11",
-      "redistribution": "attributed_numeric_facts"
+      "redistribution": "attributed_numeric_facts",
+      "recheck_B085": {
+        "receipt": "turn761529view0;turn481676view0;turn447884view0–5",
+        "scope": "分段读取全365行（包含重叠段），人工转录数字日及逐月年/月标签，与B084朔月表程序复核。原始CSV直接下载失败，不称原始字节自动解析。"
+      }
     },
     {
       "id": "MH-S-0119",
@@ -2461,6 +2469,26 @@
       "kind": "official_astronomy_data",
       "receipt": "turn515948view0",
       "assessment": "日本标准时UTC+9，13个朔转UTC+8；与HKO月历朔时和历月首日对比。",
+      "access_checked": "2026-12-11",
+      "redistribution": "attributed_numeric_facts"
+    },
+    {
+      "id": "MH-S-0122",
+      "title": "香港天文台2028公曆與農曆日期對照表",
+      "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/2028.pdf",
+      "kind": "official_calendar_pdf",
+      "receipt": "turn447884view7",
+      "assessment": "目验年度表影像；1月25日十二月廿九、26日正月初一；只验证末月边界，不开放2028。",
+      "access_checked": "2026-12-11",
+      "redistribution": "attributed_numeric_facts"
+    },
+    {
+      "id": "MH-S-0123",
+      "title": "香港天文台2028公曆農曆CSV",
+      "url": "https://data.weather.gov.hk/weatherAPI/hko_data/calendar/nongli_calendar_2028.csv",
+      "kind": "official_calendar_data",
+      "receipt": "turn247235view2 L1–31",
+      "assessment": "正文确认1月25日廿九、26日正月初一。仅边界。",
       "access_checked": "2026-12-11",
       "redistribution": "attributed_numeric_facts"
     }

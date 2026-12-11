@@ -1,0 +1,38 @@
+{
+  "schema": "meihua-calendar-daily-audit-b085",
+  "prior": {
+    "head": "785cd40f6b291cf0b7cb52ab32f8fb3cb415fd91",
+    "run": 48710886985,
+    "conclusion": "success"
+  },
+  "fixture": "docs/HKO-2027-DAILY-TRANSCRIPTION-B085.json",
+  "checks": {
+    "calendarDays": 365,
+    "mismatches": 0,
+    "finalMonthLength": 29
+  },
+  "rangeAudit": {
+    "runtime": [
+      "src/calendar-reference.mjs (month starts, JIE, date guard, sourceIds)",
+      "src/calendar-minute-reference.mjs (12 new Jie entries)",
+      "src/day-ganzhi-reference.mjs (shared validation and new provenance)",
+      "src/time-basis-reference.mjs (year regex and limits)",
+      "src/time-basis-casting.mjs (effective date range)",
+      "src/time-basis-window.mjs (physical date range)",
+      "web/index.html (date input and wording)"
+    ],
+    "dependent": [
+      "src/calendar-casting.mjs",
+      "src/calendar-strength-view.mjs",
+      "src/time-basis-joint-window.mjs",
+      "scripts/build-offline.mjs"
+    ],
+    "tests": "Existing tests must be individually read; broad scan exceeded tool call limit; runtime guard scan actual. Keep old 2025–26 sample denominators and move out-of-domain fixtures to 2028 only when expansion shipped."
+  },
+  "limits": [
+    "Manual transcription, no original raw CSV byte parse or checksum. Compare against B084 start-table arithmetic, not an independent astronomical calendar generator.",
+    "Daily lunar labels only; daily ganzhi prior B084 24 anchors, not all365.",
+    "No new runtime coverage in this batch."
+  ],
+  "next": "Stage synchronized 2027 range expansion with exact source evidence, daily/term/day-label regression, update all explicit guards and browser tests, retain 2028 rejection. Verify Node/Chromium CI before declaring accepted."
+}
