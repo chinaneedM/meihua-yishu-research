@@ -220,9 +220,11 @@
     "docs/batches/B085-CALENDAR-DAILY-AUDIT.md",
     "tests/calendar-2027-expansion.test.mjs",
     "docs/CALENDAR-EXPANSION-B086.json",
-    "docs/batches/B086-BOUNDED-2027-CALENDAR.md"
+    "docs/batches/B086-BOUNDED-2027-CALENDAR.md",
+    "docs/STRENGTH-TEMPORAL-SCOPE-B087.json",
+    "docs/batches/B087-STRENGTH-TEMPORAL-SCOPE.md"
   ],
-  "next": "Verify exact B086 CI logs and browser results; audit month/day strength priority and temporal scope from classical sections; resume historical witness search and optional strength display separately.",
+  "next": "Optional strength reference-only UI with explicit user toggle, labels and no combined verdict; verify B087 CI; seek third witness of 并无/并也 variant, continue Ming/Qing/Republic source history and private review.",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -235,7 +237,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; independent branch strength candidate not in UI",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b086_staged_v8_preflight_passed_ci_pending",
+    "validation": "b086_full_ci_passed_b087_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -266,11 +268,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b086_pending",
+    "status": "b087_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "dcc77c9ba606768e3e082c8b01603586f6263314",
-      "run": 48712168974,
+      "commit": "b4dc69168c6c40652e636ae5ad19ff71fcf2b5d8",
+      "run": 48712610167,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -308,31 +310,29 @@
     }
   },
   "last_batch": {
-    "id": "B086",
-    "kind": "bounded_2027_calendar_expansion",
-    "public_audit": "docs/CALENDAR-EXPANSION-B086.json",
+    "id": "B087",
+    "kind": "strength_temporal_scope_and_variant",
+    "public_audit": "docs/STRENGTH-TEMPORAL-SCOPE-B087.json",
     "new_sources": 0,
-    "new_questions": 0,
+    "new_questions": 1,
     "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
+    "observed_print_pages": 9,
+    "observed_keio_pages": 1,
     "actual_js_checks": {
-      "daily": 365,
-      "anchors": 24,
-      "continuity": 365,
-      "minutes": 17280,
-      "monthAmb": 24,
-      "yearAmb": 2,
-      "nonTransition": 353,
-      "castingChecks": 4378,
-      "solarChecks": 13134,
-      "roleChecks": 48158,
-      "edgeChecks": 7,
-      "rejected": 3
+      "days": 365,
+      "lunarOpposedDays": 145,
+      "jieAnyOpposedDays": 147,
+      "jieAllOpposedDays": 143,
+      "jieOptionPairs": 377,
+      "jieOpposedPairs": 150,
+      "monthElementDifferentDays": 42,
+      "transitionDays": 12
     },
-    "prior_ci": 48712168974,
-    "ci": "b086_pending",
-    "seal_utc": "2026-12-11T04:21:17.057Z"
+    "prior_ci": 48712610167,
+    "ci": "b087_pending",
+    "seal_utc": "2026-12-11T04:24:10.552Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -376,5 +376,6 @@
   "verification_receipt_audit_B081": "明历书两册15页局部、馆目及巴县志录文；未获洪宪凡例、其他明历书失败不计目验。",
   "verification_receipt_audit_B082": "实得四张重点影像及列明录文；另一五行大义PDF截图失败。未追认其他旧回执。",
   "verification_receipt_audit_B084": "本轮实得HKO年度表/CSV/12月历及NAOJ两表，逐月锚点复核，不声称全365日逐行对比。",
-  "verification_receipt_audit_B085": "实际重获2027/28年度表截图、CSV分段文本，原始CSV下载失败。逐日手工数字转录而非原始文件机器解析；历史录文复核另批次。"
+  "verification_receipt_audit_B085": "实际重获2027/28年度表截图、CSV分段文本，原始CSV下载失败。逐日手工数字转录而非原始文件机器解析；历史录文复核另批次。",
+  "verification_receipt_audit_B087": "实际重新核取文明本9个针对页、庆应1页及电子录文，异文未全面校勘。"
 }
