@@ -340,9 +340,11 @@
     "docs/PLAQUE-INTERPRETATION-AND-EARLY-CATALOGUES-B131.json",
     "docs/batches/B131-PLAQUE-INTERPRETATION-AND-EARLY-CATALOGUES.md",
     "docs/MUTUAL-SELECTION-COUNTEREXAMPLES-B132.json",
-    "docs/batches/B132-MUTUAL-SELECTION-COUNTEREXAMPLES.md"
+    "docs/batches/B132-MUTUAL-SELECTION-COUNTEREXAMPLES.md",
+    "docs/CONFLICT-RULE-SENSITIVITY-B133.json",
+    "docs/batches/B133-CONFLICT-RULE-SENSITIVITY.md"
   ],
-  "next": "继续互卦选择及断法：比较卷二体用间接生克、卷三占卦诀与卦断遗论适用域，建立事前限定的竞争规则；补庆应/文明/韩牛占二十/二十一日异文及相关台账；继续早期日本大字本原页、单字零侧、中原音韻何条、韩后册、星表及授权私人余项；软件冻结。",
+  "next": "继续研究：按任务限定的生克并见/阶段输出与事理例外规则，补不同案例中阻节及有救的明确叙述、对照上下文预注册验证；追早期日本大字本原页、单字零侧、中原音韻何条、韩后册、星表、授权私人余项；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -355,7 +357,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b131_exact_head_workflow_success_b132_research_only",
+    "validation": "b132_exact_head_workflow_success_b133_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -386,11 +388,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b132_pending",
+    "status": "b133_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "4141166a35a39b7aac6c5c03172721bae45bab33",
-      "run": 48763260691,
+      "commit": "12268bbc2cfbb65d22be5b724316794aae1c6947",
+      "run": 48764086124,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -428,20 +430,20 @@
     }
   },
   "last_batch": {
-    "id": "B132",
-    "kind": "mutual_selection_counterexamples",
-    "public_audit": "docs/MUTUAL-SELECTION-COUNTEREXAMPLES-B132.json",
+    "id": "B133",
+    "kind": "conflict_rule_sensitivity",
+    "public_audit": "docs/CONFLICT-RULE-SENSITIVITY-B133.json",
     "new_sources": 0,
     "new_questions": 0,
-    "updated_questions": 2,
+    "updated_questions": 6,
     "new_rules": 0,
     "new_cases": 0,
-    "updated_cases": 7,
-    "current_target_images": 10,
-    "actual_js_checks": 12,
-    "prior_ci": 48763260691,
-    "ci": "b132_pending",
-    "seal_utc": "2026-12-11T10:29:08.599Z"
+    "updated_cases": 15,
+    "current_target_images": 6,
+    "actual_js_checks": 14,
+    "prior_ci": 48764086124,
+    "ci": "b133_pending",
+    "seal_utc": "2026-12-11T11:19:05.574Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -528,5 +530,6 @@
   "verification_receipt_audit_B129": "现场12文明本目标图，卷四一字/笔形及卷五五行全备；春渚纪闻、夷坚志、程省录文直读。162期望格及13现场形式/台账检查，新增CI步骤待验收，实际模块尚未执行。",
   "verification_receipt_audit_B130": "现场9目标原页，字典4页、季本/维基录文；大字本直开失败；前批完整CI和新增研究步骤实际成功；不证牌额字形或新独立古例。",
   "verification_receipt_audit_B131": "现场三馆目录、四张既有实物原页及卷一二三录文；B130庆应中孚漏读勘误，未获新原页；三OPAC失败。独立JS十项检查通过。",
-  "verification_receipt_audit_B132": "实际10张既有原页、维基卷一二三指定录文，7例独立结构复算与12项检查；庆应牛二十/文明二十一异文，枯枝体互与原用同离，不能孤立互卦的判断贡献；不追认旧证据，未新增实物。"
+  "verification_receipt_audit_B132": "实际10张既有原页、维基卷一二三指定录文，7例独立结构复算与12项检查；庆应牛二十/文明二十一异文，枯枝体互与原用同离，不能孤立互卦的判断贡献；不追认旧证据，未新增实物。",
+  "verification_receipt_audit_B133": "现场6目标原页+1非目标、维基卷一二三指定段；韩牛二十一日内补核，双实现372及15例，14项检查。数字分值仅反事实，不采为术理。"
 }
