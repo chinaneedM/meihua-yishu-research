@@ -201,9 +201,11 @@
     "src/time-basis-joint-window.mjs",
     "tests/time-basis-joint-window.test.mjs",
     "docs/JOINT-CLOCK-ENVELOPE-B079.json",
-    "docs/batches/B079-JOINT-CLOCK-ENVELOPE.md"
+    "docs/batches/B079-JOINT-CLOCK-ENVELOPE.md",
+    "docs/DATED-ALMANAC-PEONY-NARRATIVE-B080.json",
+    "docs/batches/B080-DATED-ALMANAC-PEONY-NARRATIVE.md"
   ],
-  "next": "Verify B079 exact CI; resume source-first historical evidence (dated Shixian almanac pages, Ming/Qing Meihua witnesses) and B067 strength/coverage, keep E/DUT1 interval policy and calendar reconstruction distinct.",
+  "next": "继续比较明大统历、清及民国历书原页与洪宪历凡例；寻找可定位实际占测时间记录；B067旺衰展示契约、现代历法扩年独立推进。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -216,7 +218,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; independent branch strength candidate not in UI",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b079_isolated_preflight_passed_ci_pending",
+    "validation": "b079_full_ci_passed_b080_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -245,11 +247,11 @@
     "time_basis_joint_window_version": "time-basis-joint-window-r0.1"
   },
   "ci": {
-    "status": "b079_pending",
+    "status": "b080_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "f359275bd99412aa38cc0d1fc0453ea1ec36c56b",
-      "run": 48707368252,
+      "commit": "a65180de918413246385eb17f3be53258627673f",
+      "run": 48707624287,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -287,25 +289,21 @@
     }
   },
   "last_batch": {
-    "id": "B079",
-    "kind": "joint_clock_envelope_feasibility",
-    "public_audit": "docs/JOINT-CLOCK-ENVELOPE-B079.json",
-    "new_sources": 0,
+    "id": "B080",
+    "kind": "dated_almanac_and_peony_narrative",
+    "public_audit": "docs/DATED-ALMANAC-PEONY-NARRATIVE-B080.json",
+    "new_sources": 7,
     "new_questions": 0,
-    "updated_questions": 1,
+    "updated_questions": 4,
     "new_rules": 0,
     "new_cases": 0,
-    "actual_js_checks": {
-      "exactChecks": 121500,
-      "fixtures": 5,
-      "scenarios": 160,
-      "accepted": 800,
-      "rejected": 0
-    },
-    "prior_ci": 48707368252,
-    "prior_ci_status": "completed",
-    "ci": "b079_pending",
-    "seal_utc": "2026-12-11T03:40:56.213Z"
+    "updated_cases": 1,
+    "observed_almanac_pages": 15,
+    "reobserved_keio_pages": 4,
+    "prior_ci": 48707624287,
+    "ci": "b080_pending",
+    "first_tool_utc": "2026-12-11T03:44:21.279Z",
+    "seal_utc": "2026-12-11T03:50:08.276Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -344,5 +342,6 @@
   "verification_receipt_audit_B069": "本轮实获史书录文、国博、USNO、现代梅花实践及民国六壬目录；PDF截图失败，检索摘要独立分级，不追认未获证据。",
   "verification_receipt_audit_B072": "实际重获NAOJ四个均时差表页影像及新旧五代史、五代会要录文；五代会要原页截图失败；官方表数据仅122日。",
   "verification_receipt_audit_B076": "本轮实际重获四页NAOJ影像与IERS B461元数据和正文；历史记录其他外部回执未重新核查。",
-  "verification_receipt_audit_B078": "本轮实际取得八条所列录文/现代研究转载，未获原刊影像，历史回执不自动追认。"
+  "verification_receipt_audit_B078": "本轮实际取得八条所列录文/现代研究转载，未获原刊影像，历史回执不自动追认。",
+  "verification_receipt_audit_B080": "本轮1764历书15页、庆应4页、宋笔记/季本录文及现代研究；其他馆目原文失败，不追认旧回执。"
 }
