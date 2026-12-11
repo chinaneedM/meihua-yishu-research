@@ -1,0 +1,46 @@
+{
+  "schema": "meihua-equation-of-time-crosscheck-b071",
+  "date": "2026-12-11",
+  "prior": {
+    "head": "6242d7533feebd01bf839610387f3be4c4349be9",
+    "run": 48704304542,
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "sources": [
+    "MH-S-0083",
+    "MH-S-0084",
+    "MH-S-0085",
+    "MH-S-0086"
+  ],
+  "scope": "2025-01-01 00:00 through 2026-12-31 23:00 hourly UT1 samples, explicit Moshier SUN equatorial apparent coordinates and sidereal time versus USNO approximate formula; local Python swisseph version 2.10.03. No third-party runtime dependency added.",
+  "units": "All E and differences in seconds, longitude/RA degrees; timestamps UT1 labels without civil offset. 2052=FLG_EQUATORIAL|FLG_MOSEPH.",
+  "results": {
+    "samples": 17520,
+    "flags": [
+      2052
+    ],
+    "mean_abs": 0.946211189398989,
+    "max_abs": 2.4392283104793933,
+    "max_date": "2026-04-10T15:00:00",
+    "max_models": [
+      -76.83464820676136,
+      -74.39541989628196
+    ],
+    "min_eq": -851.3487451701803,
+    "min_date": "2025-02-11T00:00:00",
+    "max_eq": 986.8334444143056,
+    "max_eq_date": "2026-11-03T08:00:00",
+    "max_hour_step": 1.2465889190980306,
+    "max_swe_api_difference": 6.87805368215777e-12
+  },
+  "actualExecution": "Container Python actual execution, algorithm identical to optional script body; Python wrapper doc explicitly Universal Time and API numerical check matched independent Moshier reconstruction in this environment. Exact remote script not yet separately executed.",
+  "limits": [
+    "Maximum observed cross-model residual not a guaranteed error bound, no independent external ephemeris table fetched.",
+    "Hourly sampled extrema and hourly changes not continuous extrema or derivative bounds.",
+    "IERS metadata only; no actual DUT1 daily records used. B070 explicit [-1,1] interval is an illustrative conservative modern convention, no silent default.",
+    "No automatic E generation or use in casting; no historical true-solar adoption; no prediction claim.",
+    "The API documentation excerpt uses tjd_et label whereas local Python wrapper documents UT; do not mix scales. Moshier reference not JPL DE405."
+  ],
+  "next": "Verify B071 exact CI; derive and independently validate a bounded E interval generator with actual high-precision institutional sample tables and explicit input error, then integrate optional clock-day/time-branch candidates without changing default. Historical evidence and strength/calendar expansion remain parallel."
+}

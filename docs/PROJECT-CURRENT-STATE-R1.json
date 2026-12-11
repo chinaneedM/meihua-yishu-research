@@ -171,9 +171,12 @@
     "src/time-basis-reference.mjs",
     "tests/time-basis-reference.test.mjs",
     "docs/TIME-BASIS-INTERVAL-REFERENCE-B070.json",
-    "docs/batches/B070-TIME-BASIS-INTERVAL-REFERENCE.md"
+    "docs/batches/B070-TIME-BASIS-INTERVAL-REFERENCE.md",
+    "scripts/audit-equation-of-time.py",
+    "docs/EQUATION-OF-TIME-CROSSCHECK-B071.json",
+    "docs/batches/B071-EQUATION-OF-TIME-CROSSCHECK.md"
   ],
-  "next": "Verify exact B069/B070 CI; independently validate E/DUT1 input sources and range; design calendar integration avoiding solar date conflation; continue ancient and transition-era evidence, B067 strength and expansion.",
+  "next": "Verify B071 exact CI; derive and independently validate a bounded E interval generator with actual high-precision institutional sample tables and explicit input error, then integrate optional clock-day/time-branch candidates without changing default. Historical evidence and strength/calendar expansion remain parallel.",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -186,7 +189,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; independent branch strength candidate not in UI",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b070_isolated_preflight_passed_ci_pending",
+    "validation": "b070_full_ci_passed_b071_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -209,11 +212,11 @@
     "time_basis_reference_version": "time-basis-reference-r0.1"
   },
   "ci": {
-    "status": "b070_pending",
+    "status": "b071_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "3b5ff2b6ee9579d6132d521bbf9ba92aa6dc6a47",
-      "run": 48703845563,
+      "commit": "6242d7533feebd01bf839610387f3be4c4349be9",
+      "run": 48704304542,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -251,25 +254,20 @@
     }
   },
   "last_batch": {
-    "id": "B070",
-    "kind": "isolated_time_basis_interval_reference",
-    "public_audit": "docs/TIME-BASIS-INTERVAL-REFERENCE-B070.json",
-    "new_sources": 0,
+    "id": "B071",
+    "kind": "equation_of_time_sampled_crosscheck",
+    "public_audit": "docs/EQUATION-OF-TIME-CROSSCHECK-B071.json",
+    "new_sources": 4,
     "new_questions": 0,
-    "updated_questions": 2,
+    "updated_questions": 1,
     "new_rules": 0,
     "new_cases": 0,
-    "actual_js_checks": {
-      "minutes": 1440,
-      "phaseDifferences": 720,
-      "rangeSamples": 210,
-      "invalid": 13,
-      "fixtures": 15
-    },
-    "ci": "b070_pending",
-    "prior_ci": 48703845563,
+    "actual_python_samples": 17520,
+    "max_sample_difference_seconds": 2.4392283104793933,
+    "ci": "b071_pending",
+    "prior_ci": 48704304542,
     "prior_ci_status": "completed",
-    "seal_utc": "2026-12-11T03:14:29.788Z"
+    "seal_utc": "2026-12-11T03:17:00.536Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
