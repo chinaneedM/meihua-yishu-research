@@ -174,9 +174,13 @@
     "docs/batches/B070-TIME-BASIS-INTERVAL-REFERENCE.md",
     "scripts/audit-equation-of-time.py",
     "docs/EQUATION-OF-TIME-CROSSCHECK-B071.json",
-    "docs/batches/B071-EQUATION-OF-TIME-CROSSCHECK.md"
+    "docs/batches/B071-EQUATION-OF-TIME-CROSSCHECK.md",
+    "docs/NAOJ-EOT-FIXTURES-B072.json",
+    "scripts/audit-naoj-equation-of-time.py",
+    "docs/EXTERNAL-EOT-HOUR-HISTORY-B072.json",
+    "docs/batches/B072-EXTERNAL-EOT-HOUR-HISTORY.md"
   ],
-  "next": "Verify B071 exact CI; derive and independently validate a bounded E interval generator with actual high-precision institutional sample tables and explicit input error, then integrate optional clock-day/time-branch candidates without changing default. Historical evidence and strength/calendar expansion remain parallel.",
+  "next": "B073建立显式日期参照与时支候选的独立排卦对照，严格固定物理交节、不自动采用太阳时日期；保留未知及跨域候选；继续追索时制原页和扩充天文参照。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -212,11 +216,11 @@
     "time_basis_reference_version": "time-basis-reference-r0.1"
   },
   "ci": {
-    "status": "b071_pending",
+    "status": "b072_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "6242d7533feebd01bf839610387f3be4c4349be9",
-      "run": 48704304542,
+      "commit": "22fcd88a6c1a66467d3f521cee82eec34d0ad9e1",
+      "run": 48704625091,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -254,20 +258,20 @@
     }
   },
   "last_batch": {
-    "id": "B071",
-    "kind": "equation_of_time_sampled_crosscheck",
-    "public_audit": "docs/EQUATION-OF-TIME-CROSSCHECK-B071.json",
-    "new_sources": 4,
+    "id": "B072",
+    "kind": "external_eot_and_hour_history",
+    "public_audit": "docs/EXTERNAL-EOT-HOUR-HISTORY-B072.json",
+    "new_sources": 6,
     "new_questions": 0,
-    "updated_questions": 1,
+    "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "actual_python_samples": 17520,
-    "max_sample_difference_seconds": 2.4392283104793933,
-    "ci": "b071_pending",
-    "prior_ci": 48704304542,
-    "prior_ci_status": "completed",
-    "seal_utc": "2026-12-11T03:17:00.536Z"
+    "official_eot_fixtures": 122,
+    "actual_python_samples": 122,
+    "prior_ci": 48704625091,
+    "ci": "b072_pending",
+    "first_tool_utc": "2026-12-11T03:20:30.918Z",
+    "seal_utc": "2026-12-11T03:23:41.308Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -303,5 +307,6 @@
   "verification_receipt_audit_B053": "本轮实际取得卷一二三电子录文及庆应PDF7、9、21截图（turn173795view0–2），逐页观察见B053；不追认B041旧查证过程，不新增独立见证。",
   "verification_receipt_audit_B054": "本轮未调用外部古籍检索，无新文献核证；沿用有明确边界的B053候选契约，软件检查回执为工具实际执行结果，不是Node/CI验收。",
   "verification_receipt_audit_B055": "无新增古籍核证；实际Node v22.16.0执行三个哈希匹配程序文件，案例台账使用15行必要字段投影（容器DNS失败，未取得原字节）。新增CLI测试实际运行9请求；CI配置提交后需读精确运行回执。",
-  "verification_receipt_audit_B069": "本轮实获史书录文、国博、USNO、现代梅花实践及民国六壬目录；PDF截图失败，检索摘要独立分级，不追认未获证据。"
+  "verification_receipt_audit_B069": "本轮实获史书录文、国博、USNO、现代梅花实践及民国六壬目录；PDF截图失败，检索摘要独立分级，不追认未获证据。",
+  "verification_receipt_audit_B072": "实际重获NAOJ四个均时差表页影像及新旧五代史、五代会要录文；五代会要原页截图失败；官方表数据仅122日。"
 }

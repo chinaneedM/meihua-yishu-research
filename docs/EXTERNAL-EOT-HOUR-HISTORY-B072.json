@@ -1,0 +1,76 @@
+{
+  "schema": "meihua-external-eot-and-hour-history-b072",
+  "date": "2026-12-11",
+  "baseline": {
+    "h": "22fcd88a6c1a66467d3f521cee82eec34d0ad9e1",
+    "t": "4abdd2fe97487b020131f678e6214fdffc09c793",
+    "priorCI": {
+      "run": 48704625091,
+      "jobs": [
+        {
+          "id": 149712545336,
+          "conclusion": "success"
+        },
+        {
+          "id": 149712545567,
+          "conclusion": "success"
+        }
+      ],
+      "exactLogs": {
+        "minutes": 1440,
+        "phaseDifferences": 720,
+        "rangeSamples": 210,
+        "invalid": 13,
+        "fixtures": 15
+      }
+    }
+  },
+  "sources": [
+    "MH-S-0087",
+    "MH-S-0088",
+    "MH-S-0089",
+    "MH-S-0090",
+    "MH-S-0091",
+    "MH-S-0092"
+  ],
+  "astronomy": {
+    "fixture": "docs/NAOJ-EOT-FIXTURES-B072.json",
+    "imagePages": [
+      5,
+      15
+    ],
+    "receipts": [
+      "turn333349view0",
+      "turn333349view1",
+      "turn333349view2",
+      "turn333349view3"
+    ],
+    "samples": 122,
+    "actualContainerPython": {
+      "version": "Swiss Ephemeris 2.10.03",
+      "moshier": {
+        "meanAbsSeconds": 0.023513447509690148,
+        "maxAbsSeconds": 0.049910052351151535,
+        "worst": "2025-06-09"
+      },
+      "usnoApprox": {
+        "meanAbsSeconds": 0.837800854550486,
+        "maxAbsSeconds": 1.900057665086024,
+        "worst": "2026-06-06"
+      }
+    },
+    "limitation": "Four full months only, point samples at UT1 0h; table resolution 0.1s. No continuous error bound, no measured DUT1. Reproducible optional Python script, not runtime policy."
+  },
+  "history": {
+    "record": "《五代会要》卷十漏刻，晋天福三年二月奏；百刻/十二=8又1/3刻，折合现代120分钟，半时60分钟。明示日间相侵，使用水秤校验、正牌和从初报刻，获准改正。不能证明全部地方或后世执行，更不能证明术数采用何种太阳时。",
+    "variant": "旧五代史识典录文六十一分 vs 新五代史六十分 vs 五代会要六十分为一刻。后者支持60分的内部一致算术，但须查原页，不擅定原字。",
+    "related": "马重绩兼习数术、司天职务及筮例是具体历史接点，不是梅花或六壬某规则的直接传承证据。历法颁行年校勘与漏刻奏日期分开。",
+    "imageAttempt": "五代会要 PDF索引 turn211446view2 L486–491；原页截图48、49失败 turn619965view0/1，未计影像。"
+  },
+  "limits": [
+    "无完整历史见证影像；旧五代史录文底本未核。",
+    "官方均时差仅四个月，未获IERS逐日实测数据；不建立连续误差保证。",
+    "软件版本/默认规则不改，私人材料未公开。"
+  ],
+  "next": "B073建立显式日期参照与时支候选的独立排卦对照，严格固定物理交节、不自动采用太阳时日期；保留未知及跨域候选；继续追索时制原页和扩充天文参照。"
+}
