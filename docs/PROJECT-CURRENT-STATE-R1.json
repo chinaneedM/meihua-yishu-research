@@ -222,9 +222,11 @@
     "docs/CALENDAR-EXPANSION-B086.json",
     "docs/batches/B086-BOUNDED-2027-CALENDAR.md",
     "docs/STRENGTH-TEMPORAL-SCOPE-B087.json",
-    "docs/batches/B087-STRENGTH-TEMPORAL-SCOPE.md"
+    "docs/batches/B087-STRENGTH-TEMPORAL-SCOPE.md",
+    "docs/STRENGTH-REFERENCE-UI-B088.json",
+    "docs/batches/B088-STRENGTH-REFERENCE-UI.md"
   ],
-  "next": "Optional strength reference-only UI with explicit user toggle, labels and no combined verdict; verify B087 CI; seek third witness of 并无/并也 variant, continue Ming/Qing/Republic source history and private review.",
+  "next": "Verify B088 exact CI and browser logs; third witness for 并无/并也, source history and private review.",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -233,11 +235,11 @@
   },
   "software": {
     "status": "narrow_reference_implementation_started",
-    "version": "web-r0.5.2",
-    "scope": "explicit numeric and bounded calendar casting with separate day labels; independent branch strength candidate not in UI",
+    "version": "web-r0.5.3",
+    "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b086_full_ci_passed_b087_research_only",
+    "validation": "b087_full_ci_passed_b088_staged_preflight_passed_browser_pending",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -268,11 +270,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b087_pending",
+    "status": "b088_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "b4dc69168c6c40652e636ae5ad19ff71fcf2b5d8",
-      "run": 48712610167,
+      "commit": "9f0523d8074d0e796d4c4465fb9f1ed763afa189",
+      "run": 48712975747,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -310,29 +312,20 @@
     }
   },
   "last_batch": {
-    "id": "B087",
-    "kind": "strength_temporal_scope_and_variant",
-    "public_audit": "docs/STRENGTH-TEMPORAL-SCOPE-B087.json",
+    "id": "B088",
+    "kind": "optional_strength_reference_ui",
+    "public_audit": "docs/STRENGTH-REFERENCE-UI-B088.json",
     "new_sources": 0,
-    "new_questions": 1,
-    "updated_questions": 3,
+    "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
-    "observed_print_pages": 9,
-    "observed_keio_pages": 1,
     "actual_js_checks": {
-      "days": 365,
-      "lunarOpposedDays": 145,
-      "jieAnyOpposedDays": 147,
-      "jieAllOpposedDays": 143,
-      "jieOptionPairs": 377,
-      "jieOpposedPairs": 150,
-      "monthElementDifferentDays": 42,
-      "transitionDays": 12
+      "staged_syntax": 1,
+      "casting_identity": 6
     },
-    "prior_ci": 48712610167,
-    "ci": "b087_pending",
-    "seal_utc": "2026-12-11T04:24:10.552Z"
+    "prior_ci": 48712975747,
+    "ci": "b088_pending",
+    "seal_utc": "2026-12-11T04:28:31.713Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
