@@ -284,9 +284,11 @@
     "docs/batches/B111-REGIONAL-SCOPE-AND-TRIGRAM-DIRECTIONS.md",
     "scripts/audit-direction-reference-geometry.mjs",
     "docs/IMAGE-COMMENTARY-SCOPE-B112.json",
-    "docs/batches/B112-IMAGE-COMMENTARY-SCOPE.md"
+    "docs/batches/B112-IMAGE-COMMENTARY-SCOPE.md",
+    "docs/DIPPER-OBSERVATION-SCOPE-B113.json",
+    "docs/batches/B113-DIPPER-OBSERVATION-SCOPE.md"
   ],
-  "next": "继续类象与地域依赖：补核朱震离大腹、兑毁折及更早注家，比较同象多条推理链；追查斗柄观测时刻、历元、纬度与八节，分开方向、物候及实际梅花用法；庆应借物二/文明三并列，检验计数语境及抄写变异，不裁唯一口径；韩国后册原PDF仍受阻；私人余项按授权渠道续研，软件不改。",
+  "next": "继续斗柄与八节历史天文：取得独立恒星表与历元转换依据，比较汉、宋及J2000代表历元的斗柄极坐标与实际地平投影，分昏/夜半/平旦，不把天文参照直接当梅花规则；继续古注传承与梅花方位具体条文、借物计数异文、韩国后册受阻项及授权私人余项；软件不改。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -299,7 +301,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b111_full_ci_passed_b112_research_only",
+    "validation": "b112_full_ci_passed_b113_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -330,11 +332,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b112_pending",
+    "status": "b113_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "c2cc633f863adb0e04a931448c4cc217d42bbefc",
-      "run": 48743463443,
+      "commit": "5a7910dbb7a2fd6be4ca214c7d4586d23cf93890",
+      "run": 48744781308,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -372,18 +374,18 @@
     }
   },
   "last_batch": {
-    "id": "B112",
-    "kind": "image_commentary_scope",
-    "public_audit": "docs/IMAGE-COMMENTARY-SCOPE-B112.json",
-    "new_sources": 2,
+    "id": "B113",
+    "kind": "dipper_observation_scope",
+    "public_audit": "docs/DIPPER-OBSERVATION-SCOPE-B113.json",
+    "new_sources": 5,
     "new_questions": 0,
-    "updated_questions": 5,
+    "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
-    "actual_js_checks": 7,
-    "prior_ci": 48743463443,
-    "ci": "b112_pending",
-    "seal_utc": "2026-12-11T08:25:28.521Z"
+    "actual_js_checks": 13,
+    "prior_ci": 48744781308,
+    "ci": "b113_pending",
+    "seal_utc": "2026-12-11T08:30:19.981Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -450,5 +452,6 @@
   "verification_receipt_audit_B109": "现场实际取得文明本零基124–126三张；维基卷一三、舒淡卷三录文；韩国二三原文件及故宫善本网页直开失败。首脚本两组全分离假设失败未提交，修正艮坤8交集并独立复算64组。",
   "verification_receipt_audit_B110": "实际取庆应4张与文明7张；维基卷一二三正文及日本气象厅两页直接打开。借物乾数疑二另记，原五位复算保持。韩国后册未尝试。",
   "verification_receipt_audit_B111": "现场实得说卦、阮元校刻本卷九录文、朱震汉上易传录文及Cornell天文课程；无新原页。27个理想中天几何点双实现及3种方位变换验证。旧0029定位仅六子节纠正。",
-  "verification_receipt_audit_B112": "庆应零基11、12及文明24共3张实际截图；孔疏、朱震、朱熹录文核读，未获新独立实物。韩国二馆目可见原PDF失败，三未试；不追认旧影像。"
+  "verification_receipt_audit_B112": "庆应零基11、12及文明24共3张实际截图；孔疏、朱震、朱熹录文核读，未获新独立实物。韩国二馆目可见原PDF失败，三未试；不追认旧影像。",
+  "verification_receipt_audit_B113": "本轮实得鶡冠子、史记两录文、朱震专段、周易集说及三项现代几何参考，零原页。淮南子目标句仅检索摘要未取得直接正文；韩国后册未重试。"
 }
