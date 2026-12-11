@@ -298,9 +298,11 @@
     "scripts/audit-direction-reference-boundary.mjs",
     "docs/DIRECTION-PARTITION-SCOPE-B117.json",
     "docs/batches/B117-DIRECTION-PARTITION-SCOPE.md",
-    "scripts/audit-direction-partition-scope.mjs"
+    "scripts/audit-direction-partition-scope.mjs",
+    "docs/DIRECTION-WITNESS-VARIANTS-B118.json",
+    "docs/batches/B118-DIRECTION-WITNESS-VARIANTS.md"
   ],
-  "next": "继续方位与实际观测：补核早期梅花见证中的方位图原页、季本物所在与今本物来/老人往向异同，考证观测原点、方向语义及边界，不把清代三针移植梅花；另核天文九星/独立星表自行及借物异文、韩国后册、授权私人余项；冻结软件。",
+  "next": "继续方位专题的版本与测量边界：查独立早期见证老人从/往异文、方位图花甲来语义及编纂层，核风鸟声目标页与方应原文，区分来向、所在、运动、坐立、观察原点及无法识别情形；借物二三异文继续保留，韩国后册原PDF仍阻，独立星表自行与授权私人余项并行，不改软件。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -313,7 +315,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b116_full_ci_passed_b117_research_only",
+    "validation": "b117_full_ci_passed_b118_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -344,11 +346,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b117_pending",
+    "status": "b118_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "2fe0bd5ae1e2478668d77d298cddc377672e1416",
-      "run": 48747961713,
+      "commit": "12075e5df3318287c00c0ce226f52dd4a4251cfe",
+      "run": 48748265370,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -386,18 +388,20 @@
     }
   },
   "last_batch": {
-    "id": "B117",
-    "kind": "direction_partition_scope",
-    "public_audit": "docs/DIRECTION-PARTITION-SCOPE-B117.json",
-    "new_sources": 2,
+    "id": "B118",
+    "kind": "direction_witness_variants",
+    "public_audit": "docs/DIRECTION-WITNESS-VARIANTS-B118.json",
+    "new_sources": 0,
     "new_questions": 0,
     "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
-    "actual_js_checks": 12,
-    "prior_ci": 48747961713,
-    "ci": "b117_pending",
-    "seal_utc": "2026-12-11T08:48:57.484Z"
+    "updated_cases": 1,
+    "current_target_images": 21,
+    "actual_js_checks": 9,
+    "prior_ci": 48748265370,
+    "ci": "b118_pending",
+    "seal_utc": "2026-12-11T09:11:03.127Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -469,5 +473,6 @@
   "verification_receipt_audit_B114": "现场取得淮南子、宋书祖冲之、续通志引梅文鼎、孙星衍、梅花卷一三录文；Swiss文档与东京大学多项式、两套二手星表及Vondrak摘要。七VizieR原条失败、论文全文失败、沈括目标段未直接取得；无新增古籍原页。",
   "verification_receipt_audit_B115": "本轮实得梅文鼎本书卷二目标录文及现行梅花端法五例、风鸟声、方应条文；无新原页。形式复算独立字符串与位掩码一致。沈括目标段未命中，未追认未取证据。",
   "verification_receipt_audit_B116": "本轮实际取得沈括卷七维基及卷二十四识典、考工记、周礼注疏删翼及NOAA两页，梅花卷一三指定段；ctext注疏打开失败，零新增古籍原页。",
-  "verification_receipt_audit_B117": "现场实得季本、梅花卷一三、星历考原、协纪辨方书录文；无新增原页。协纪维基find未命中，识典L37–41已取得；不计新古籍实物。"
+  "verification_receipt_audit_B117": "现场实得季本、梅花卷一三、星历考原、协纪辨方书录文；无新增原页。协纪维基find未命中，识典L37–41已取得；不计新古籍实物。",
+  "verification_receipt_audit_B118": "现场21目标页（庆应6、文明7、韩国8）另1目录页；季本、维基卷一录文；韩二馆目原PDF失败，未新增独立实物或确认旧全册覆盖。"
 }
