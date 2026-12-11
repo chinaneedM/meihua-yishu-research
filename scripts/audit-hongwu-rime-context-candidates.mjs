@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+const tr=["乾","兑","离","震","巽","坎","艮","坤"],lines=[[1,1,1],[1,1,0],[1,0,1],[1,0,0],[0,1,1],[0,1,0],[0,0,1],[0,0,0]];
+const rem=(x,n)=>(x-1)%n+1;
+const lookup=(x)=>tr[lines.findIndex(y=>y.join("")===x.join(""))];
+const run=(d,j)=>{const upper=1+4+d,lower=j+1+1,total=upper+lower,moving=rem(total,6),u=rem(upper,8),l=rem(lower,8),arr=[...lines[l-1],...lines[u-1]];arr[moving-1]^=1;return {dong:d,jing:j,upper,lower,total,moving,main:[tr[u-1],tr[l-1]],changed:[lookup(arr.slice(3)),lookup(arr.slice(0,3))]}};
+const rows=[2,3].flatMap(d=>[2,3].map(j=>run(d,j)));
+assert.deepEqual(rows.map(x=>[x.upper,x.lower,x.total,x.moving,...x.main,...x.changed]),[[7,4,11,5,"艮","震","巽","震"],[7,5,12,6,"艮","巽","坤","巽"],[8,4,12,6,"坤","震","艮","震"],[8,5,13,1,"坤","巽","坤","乾"]]);
+assert.equal(new Set(rows.map(x=>x.main.join('/'))).size,4);
+assert.equal(rows.filter(x=>x.dong===3&&x.jing===3&&x.total===13&&x.moving===1).length,1);
+console.log(JSON.stringify(rows));

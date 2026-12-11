@@ -321,9 +321,12 @@
     "scripts/audit-speech-selection-candidates.mjs",
     "docs/SPEECH-TONE-AND-WITNESS-PROFILES-B125.json",
     "docs/batches/B125-SPEECH-TONE-AND-WITNESS-PROFILES.md",
-    "scripts/audit-speech-tone-profiles.mjs"
+    "scripts/audit-speech-tone-profiles.mjs",
+    "docs/HONGWU-RIME-CONTEXT-CANDIDATES-B126.json",
+    "docs/batches/B126-HONGWU-RIME-CONTEXT-CANDIDATES.md",
+    "scripts/audit-hongwu-rime-context-candidates.mjs"
   ],
-  "next": "继续历史音系与语声/字占：补广韵静正文、日及今如何条与中原音韻何、洪武正韻保留入声与动静声类；对照古例实际声类，不预断作者年代。核一至三字的笔画/字数/声调分支、语句闭窗，四至十字与十一字边界及百余范围；早期独立传本、韩后册、星表和授权私人余项并行，软件冻结。",
+  "next": "继续声韵史与字占输入：独立核广韵靜正文、今/日/如/何字条及洪武其余三字，比较不同词义语境和实际方言；核一至三字分组、笔画与语声界限、观察闭窗。早期独立传本、韩后册、天文星表及授权私人余项待推进；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -336,7 +339,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b124_full_ci_passed_b125_research_only",
+    "validation": "b125_full_ci_passed_b126_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -367,11 +370,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b125_pending",
+    "status": "b126_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "15557c5a7fe1b4871e4ec6ee009a81488e1fc40b",
-      "run": 48756271469,
+      "commit": "b8c32b06ffa2c28a73a39dc4ae73076502fe0b11",
+      "run": 48757301017,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -409,19 +412,18 @@
     }
   },
   "last_batch": {
-    "id": "B125",
-    "kind": "speech_tone_witness_profiles",
-    "public_audit": "docs/SPEECH-TONE-AND-WITNESS-PROFILES-B125.json",
-    "new_sources": 4,
+    "id": "B126",
+    "kind": "hongwu_rime_context_candidates",
+    "public_audit": "docs/HONGWU-RIME-CONTEXT-CANDIDATES-B126.json",
+    "new_sources": 6,
     "new_questions": 0,
-    "updated_questions": 4,
+    "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "current_target_images": 16,
-    "actual_js_checks": 11,
-    "prior_ci": 48756271469,
-    "ci": "b125_pending",
-    "seal_utc": "2026-12-11T09:46:27.721Z"
+    "actual_js_checks": 8,
+    "prior_ci": 48757301017,
+    "ci": "b126_pending",
+    "seal_utc": "2026-12-11T09:50:19.086Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -501,5 +503,6 @@
   "verification_receipt_audit_B122": "现场11目标页（文明9、庆应2）及维基卷二三指定段；木/水录文差异原页核对，真生真克六组约束；未新增独立实物。",
   "verification_receipt_audit_B123": "现场文明8、庆应1目标页；万物赋起段及卷二三录文，舒淡木字直接重获，易学网直开失败。无新独立实物，16合成样本非占例。",
   "verification_receipt_audit_B124": "现场14目标页（文明10、庆应2、韩2），维基卷一二三指定段。多语异文与观物成卦未决；成卦find失败直接段补获。",
-  "verification_receipt_audit_B125": "现场16目标截图，庆应4、文明6、韩国6；广韵四部丛刊动正文静韵目录、汉典两字、中原音韻动静日原文录文；四库广韵直开失败；不计新实物或独立谱系。"
+  "verification_receipt_audit_B125": "现场16目标截图，庆应4、文明6、韩国6；广韵四部丛刊动正文静韵目录、汉典两字、中原音韻动静日原文录文；四库广韵直开失败；不计新实物或独立谱系。",
+  "verification_receipt_audit_B126": "四库洪武正韻凡例及卷07/09/10/13/14数字录文直接核；不计新独立传本。四条件组合复算及8项检查通过。"
 }
