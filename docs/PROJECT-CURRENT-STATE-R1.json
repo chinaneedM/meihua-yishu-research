@@ -292,9 +292,12 @@
     "scripts/audit-dipper-epoch-sensitivity.mjs",
     "docs/DIRECTION-INPUT-SENSITIVITY-B115.json",
     "docs/batches/B115-DIRECTION-INPUT-SENSITIVITY.md",
-    "scripts/audit-direction-input-sensitivity.mjs"
+    "scripts/audit-direction-input-sensitivity.mjs",
+    "docs/DIRECTION-REFERENCE-AND-BOUNDARY-B116.json",
+    "docs/batches/B116-DIRECTION-REFERENCE-AND-BOUNDARY.md",
+    "scripts/audit-direction-reference-boundary.mjs"
   ],
-  "next": "继续方位适用域：古籍具体物来、往向、声源、坐立、地理应的观测原点与方位分区证据；核真实方向、磁北、罗盘及古方位测量史，独立追查古代斗指坐标定义、沈括直接段落、九星和星表自行，保持固定/镜像/旋转为候选且不改排盘；续借物二三异文、韩国后册、授权私人余项。",
+  "next": "继续梅花八方/干支角界史源：核卷一方位图、卷三乾居戌亥与二十四方候选，追查可直接核证的盘式/方位古籍，区分八方45度等分、十二支30度及二十四山15度等分的重合与边界，不直接移植风水；续古代斗指坐标与独立星表、借物异文、韩国后册、授权私人余项；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -307,7 +310,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b114_full_ci_passed_b115_research_only",
+    "validation": "b115_full_ci_passed_b116_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -338,11 +341,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b115_pending",
+    "status": "b116_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "10d963294d2a56148fc073c904f0c4e977a89c2e",
-      "run": 48746506749,
+      "commit": "0c31665d690d66e7cd2a10a2e95a407471f2a29e",
+      "run": 48746883529,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -380,18 +383,18 @@
     }
   },
   "last_batch": {
-    "id": "B115",
-    "kind": "direction_input_sensitivity",
-    "public_audit": "docs/DIRECTION-INPUT-SENSITIVITY-B115.json",
-    "new_sources": 1,
-    "new_questions": 1,
+    "id": "B116",
+    "kind": "direction_reference_boundary",
+    "public_audit": "docs/DIRECTION-REFERENCE-AND-BOUNDARY-B116.json",
+    "new_sources": 6,
+    "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
     "actual_js_checks": 13,
-    "prior_ci": 48746506749,
-    "ci": "b115_pending",
-    "seal_utc": "2026-12-11T08:39:57.549Z"
+    "prior_ci": 48746883529,
+    "ci": "b116_pending",
+    "seal_utc": "2026-12-11T08:46:56.331Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -461,5 +464,6 @@
   "verification_receipt_audit_B112": "庆应零基11、12及文明24共3张实际截图；孔疏、朱震、朱熹录文核读，未获新独立实物。韩国二馆目可见原PDF失败，三未试；不追认旧影像。",
   "verification_receipt_audit_B113": "本轮实得鶡冠子、史记两录文、朱震专段、周易集说及三项现代几何参考，零原页。淮南子目标句仅检索摘要未取得直接正文；韩国后册未重试。",
   "verification_receipt_audit_B114": "现场取得淮南子、宋书祖冲之、续通志引梅文鼎、孙星衍、梅花卷一三录文；Swiss文档与东京大学多项式、两套二手星表及Vondrak摘要。七VizieR原条失败、论文全文失败、沈括目标段未直接取得；无新增古籍原页。",
-  "verification_receipt_audit_B115": "本轮实得梅文鼎本书卷二目标录文及现行梅花端法五例、风鸟声、方应条文；无新原页。形式复算独立字符串与位掩码一致。沈括目标段未命中，未追认未取证据。"
+  "verification_receipt_audit_B115": "本轮实得梅文鼎本书卷二目标录文及现行梅花端法五例、风鸟声、方应条文；无新原页。形式复算独立字符串与位掩码一致。沈括目标段未命中，未追认未取证据。",
+  "verification_receipt_audit_B116": "本轮实际取得沈括卷七维基及卷二十四识典、考工记、周礼注疏删翼及NOAA两页，梅花卷一三指定段；ctext注疏打开失败，零新增古籍原页。"
 }
