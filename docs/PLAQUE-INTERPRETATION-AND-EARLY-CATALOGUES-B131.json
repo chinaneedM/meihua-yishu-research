@@ -1,0 +1,176 @@
+{
+  "schema": "meihua-plaque-interpretation-and-early-catalogues-b131",
+  "date": "2026-12-11",
+  "base": "d232dab7cd61fea5f8baa749b59e4068902daa26",
+  "priorCI": {
+    "run": 48762469464,
+    "conclusion": "success",
+    "scope": "workflow-level exact HEAD; job detail not fetched"
+  },
+  "catalogs": [
+    {
+      "sourceId": "MH-S-0220",
+      "ncid": "BA74417817",
+      "date": "1643",
+      "holder": "关西大学",
+      "receipt": "turn308720view2 L114–154",
+      "url": "https://ci.nii.ac.jp/ncid/BA74417817",
+      "scope": "catalogue_only"
+    },
+    {
+      "sourceId": "MH-S-0221",
+      "ncid": "BB19472797",
+      "date": "1668",
+      "holder": "京都大学",
+      "receipt": "turn308720view0 L114–179",
+      "url": "https://ci.nii.ac.jp/ncid/BB19472797?l=ja",
+      "scope": "catalogue_only"
+    },
+    {
+      "sourceId": "MH-S-0222",
+      "ncid": "BA74416858",
+      "date": "1670",
+      "holder": "关西大学",
+      "receipt": "turn308720view1 L114–156",
+      "url": "https://ci.nii.ac.jp/ncid/BA74416858",
+      "scope": "catalogue_only"
+    }
+  ],
+  "images": [
+    {
+      "source": "MH-S-0036",
+      "pageIndex": 13,
+      "receipt": "turn186698view0",
+      "observation": "改损后明见變中孚互見坤震；直接爻号未见。始用互俱為生體之吉卦。"
+    },
+    {
+      "source": "MH-S-0038",
+      "pageIndex": 45,
+      "receipt": "turn186698view1",
+      "observation": "小字可辨第五爻動變為及用互俱生體，余细字暂不强定。"
+    },
+    {
+      "source": "MH-S-0036",
+      "pageIndex": 7,
+      "receipt": "turn186698view2",
+      "observation": "左右阴阳笔画计数及全数取爻，附列笔形；零侧无实例。"
+    },
+    {
+      "source": "MH-S-0038",
+      "pageIndex": 34,
+      "receipt": "turn186698view3",
+      "observation": "左右笔形附例为非一般部首切分，右列四形；不强行统一笔形编码，未见零侧案例。"
+    }
+  ],
+  "transcriptions": [
+    {
+      "source": "MH-S-0006",
+      "volume": 1,
+      "receipt": "turn308720view3 L422–432",
+      "scope": "原改牌额"
+    },
+    {
+      "source": "MH-S-0006",
+      "volume": 2,
+      "receipt": "turn332740view5 L221–224,271–285",
+      "scope": "总诀及家宅屋舍"
+    },
+    {
+      "source": "MH-S-0006",
+      "volume": 3,
+      "receipt": "turn332740view4 L211–226",
+      "scope": "体互用互及内卦五行"
+    }
+  ],
+  "correction": "B131 本轮庆应PDF零基13（turn186698view0）右页明确见「變中孚互見坤震」；B130称未见明确变卦系漏读，撤回该判断；未见直接第五爻编号，依损到中孚可反推动五，不等于明载。韩国零基45（turn186698view1）小字可辨第五爻动变为及用互俱生体，细小中孚字暂不强定。",
+  "formal": {
+    "rows": [
+      {
+        "upper": "艮",
+        "lower": "坤",
+        "moving": 3,
+        "body": "艮",
+        "use": "坤",
+        "mutualUpper": "坤",
+        "mutualLower": "坤",
+        "bodyMutual": "坤",
+        "useMutual": "坤",
+        "changed": "艮",
+        "relations": {
+          "use": "比和",
+          "mutualUpper": "比和",
+          "mutualLower": "比和",
+          "changed": "比和"
+        }
+      },
+      {
+        "upper": "艮",
+        "lower": "兑",
+        "moving": 5,
+        "body": "兑",
+        "use": "艮",
+        "mutualUpper": "坤",
+        "mutualLower": "震",
+        "bodyMutual": "震",
+        "useMutual": "坤",
+        "changed": "巽",
+        "relations": {
+          "use": "生体",
+          "mutualUpper": "生体",
+          "mutualLower": "体克",
+          "changed": "体克"
+        }
+      }
+    ],
+    "checks": {
+      "originalAllHarmony": true,
+      "changedBody": true,
+      "useGenerates": true,
+      "upperMutualGenerates": true,
+      "lowerMutualControlled": true,
+      "changedControlled": true,
+      "bodyMutualControlled": true,
+      "useMutualGenerates": true,
+      "allMutualNotGenerating": true,
+      "generatingAndNoControlOfBody": true
+    },
+    "scope": "现场JS独立六位字串导出，非生产模块测试或预测验证"
+  },
+  "hypotheses": [
+    {
+      "id": "literal_all",
+      "result": "不符合改例两互逐一生体；不改五行映射。"
+    },
+    {
+      "id": "select_use_mutual",
+      "result": "艮用与上互坤均生兑体，但下互震为体互，卷三体互优先构成反证；尚无选择上互的明确证据。"
+    },
+    {
+      "id": "favorable_aggregate",
+      "result": "改例无克体，用与上互生体、下互及变为体克；可解释宽泛吉判断，不能使俱生体逐字成立。"
+    },
+    {
+      "id": "other_criterion",
+      "result": "原例体用互变四项皆土比和，文本仍以五阴剥阳与寺院性别象断凶；表明不同判断轴存在，不能单例推出优先级。寺院性别观念属历史类象，不当作事实或现代规范。"
+    },
+    {
+      "id": "different_text_or_role",
+      "result": "现有重获文字未见解决矛盾的明确异文；保留版本/体用另取候选。无论艮体或兑体，艮坤同土与震木不可能同时生同一五行。"
+    }
+  ],
+  "failures": [
+    "三馆OPAC直开分别turn332740view0/1/2失败；无新原页。",
+    "未获零侧单字实际起卦例。"
+  ],
+  "limits": [
+    "4张复核图非新独立实物，馆目与文本证据不混算。",
+    "前批文明本原页未在本批重获，保留历史观察不追认。",
+    "私人余项及软件冻结；未进行预测实证。",
+    "本轮首工具UTC缺测，仅记录写入阶段实际UTC。"
+  ],
+  "next": "继续字占：早期1643、1668、1670馆目已定位但原页未获，追国书DB/各馆数字原页及左右笔形；单字零侧成卦未决；西林寺中孚漏读已勘误，继续核用互俱生体与少年、牛例的共同选择机制、其他版本及卷二三；补中原音韻何条、韩后册、星表及授权私人余项；软件冻结。",
+  "execution": {
+    "writeStageUTC": "2026-12-11T10:23:51.412Z",
+    "sealUTC": "2026-12-11T10:23:52.012Z"
+  }
+}
