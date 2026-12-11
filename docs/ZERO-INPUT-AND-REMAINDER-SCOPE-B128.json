@@ -1,0 +1,1431 @@
+{
+  "schema": "meihua-zero-input-and-remainder-scope-b128",
+  "date": "2026-12-11",
+  "base": "a70cf34938d5ee50d191ae6ef8b73b444d8f532f",
+  "previousCI": {
+    "run": 48759354999,
+    "conclusion": "success"
+  },
+  "images": [
+    {
+      "source": "MH-S-0036",
+      "pageIndex": 5,
+      "physicalPage": 6,
+      "receipt": "turn282427view1",
+      "observation": "周易卦数及八除规则起"
+    },
+    {
+      "source": "MH-S-0036",
+      "pageIndex": 6,
+      "physicalPage": 7,
+      "receipt": "turn282427view2",
+      "observation": "整八即坤、六除取零数而未明整六；年月日时及物数"
+    },
+    {
+      "source": "MH-S-0004",
+      "pageIndex": 13,
+      "physicalPage": 14,
+      "receipt": "turn282427view3",
+      "observation": "卷一印2：以零数作卦及整八即坤、六除条起；零数是除后余数的语境，非原始零画"
+    },
+    {
+      "source": "MH-S-0004",
+      "pageIndex": 14,
+      "physicalPage": 15,
+      "receipt": "turn282427view4",
+      "observation": "卷一印3：六除及年月日时；未明原始0输入"
+    }
+  ],
+  "relatedSameTurnImages": [
+    "turn963515view0",
+    "turn963515view2",
+    "turn963515view3"
+  ],
+  "transcription": "turn282427view0 L242–252,279–294",
+  "softwareStaticAudit": {
+    "path": "src/numeric-plan.mjs",
+    "ref": "a70cf34938d5ee50d191ae6ef8b73b444d8f532f",
+    "lines": "93–109,241–252,261,267–270",
+    "finding": "两侧min1，先INPUT_DOMAIN再r8；未改变运行代码；未在当前运行时导入实际模块",
+    "contract": "docs/CASTING-INPUT-VALIDATION-AND-CORE-GATE-B053.json",
+    "caseCoverage": [
+      {
+        "id": "MH-C-0005",
+        "input": [
+          7,
+          8
+        ]
+      },
+      {
+        "id": "MH-C-0006",
+        "input": [
+          7,
+          10
+        ]
+      }
+    ],
+    "rawRetrieval": "GitHub connector源码成功；container raw 下载受限，web turn805438view0失败。未把静态检查当实际模块测试。"
+  },
+  "formal": {
+    "rows": [
+      {
+        "left": 0,
+        "right": 0,
+        "kind": "both_zero",
+        "base": null,
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 0,
+        "right": 1,
+        "kind": "one_zero",
+        "base": null,
+        "zeroAsKunKeepRaw": {
+          "main": [
+            "坤",
+            "乾"
+          ],
+          "movingSix": 1,
+          "movingUnresolved": 1
+        },
+        "replaceZeroWithEight": {
+          "main": [
+            "坤",
+            "乾"
+          ],
+          "movingSix": 3,
+          "movingUnresolved": 3
+        }
+      },
+      {
+        "left": 0,
+        "right": 2,
+        "kind": "one_zero",
+        "base": null,
+        "zeroAsKunKeepRaw": {
+          "main": [
+            "坤",
+            "兑"
+          ],
+          "movingSix": 2,
+          "movingUnresolved": 2
+        },
+        "replaceZeroWithEight": {
+          "main": [
+            "坤",
+            "兑"
+          ],
+          "movingSix": 4,
+          "movingUnresolved": 4
+        }
+      },
+      {
+        "left": 0,
+        "right": 3,
+        "kind": "one_zero",
+        "base": null,
+        "zeroAsKunKeepRaw": {
+          "main": [
+            "坤",
+            "离"
+          ],
+          "movingSix": 3,
+          "movingUnresolved": 3
+        },
+        "replaceZeroWithEight": {
+          "main": [
+            "坤",
+            "离"
+          ],
+          "movingSix": 5,
+          "movingUnresolved": 5
+        }
+      },
+      {
+        "left": 0,
+        "right": 4,
+        "kind": "one_zero",
+        "base": null,
+        "zeroAsKunKeepRaw": {
+          "main": [
+            "坤",
+            "震"
+          ],
+          "movingSix": 4,
+          "movingUnresolved": 4
+        },
+        "replaceZeroWithEight": {
+          "main": [
+            "坤",
+            "震"
+          ],
+          "movingSix": 6,
+          "movingUnresolved": null
+        }
+      },
+      {
+        "left": 0,
+        "right": 5,
+        "kind": "one_zero",
+        "base": null,
+        "zeroAsKunKeepRaw": {
+          "main": [
+            "坤",
+            "巽"
+          ],
+          "movingSix": 5,
+          "movingUnresolved": 5
+        },
+        "replaceZeroWithEight": {
+          "main": [
+            "坤",
+            "巽"
+          ],
+          "movingSix": 1,
+          "movingUnresolved": 1
+        }
+      },
+      {
+        "left": 0,
+        "right": 6,
+        "kind": "one_zero",
+        "base": null,
+        "zeroAsKunKeepRaw": {
+          "main": [
+            "坤",
+            "坎"
+          ],
+          "movingSix": 6,
+          "movingUnresolved": null
+        },
+        "replaceZeroWithEight": {
+          "main": [
+            "坤",
+            "坎"
+          ],
+          "movingSix": 2,
+          "movingUnresolved": 2
+        }
+      },
+      {
+        "left": 0,
+        "right": 7,
+        "kind": "one_zero",
+        "base": null,
+        "zeroAsKunKeepRaw": {
+          "main": [
+            "坤",
+            "艮"
+          ],
+          "movingSix": 1,
+          "movingUnresolved": 1
+        },
+        "replaceZeroWithEight": {
+          "main": [
+            "坤",
+            "艮"
+          ],
+          "movingSix": 3,
+          "movingUnresolved": 3
+        }
+      },
+      {
+        "left": 0,
+        "right": 8,
+        "kind": "one_zero",
+        "base": null,
+        "zeroAsKunKeepRaw": {
+          "main": [
+            "坤",
+            "坤"
+          ],
+          "movingSix": 2,
+          "movingUnresolved": 2
+        },
+        "replaceZeroWithEight": {
+          "main": [
+            "坤",
+            "坤"
+          ],
+          "movingSix": 4,
+          "movingUnresolved": 4
+        }
+      },
+      {
+        "left": 1,
+        "right": 0,
+        "kind": "one_zero",
+        "base": null,
+        "zeroAsKunKeepRaw": {
+          "main": [
+            "乾",
+            "坤"
+          ],
+          "movingSix": 1,
+          "movingUnresolved": 1
+        },
+        "replaceZeroWithEight": {
+          "main": [
+            "乾",
+            "坤"
+          ],
+          "movingSix": 3,
+          "movingUnresolved": 3
+        }
+      },
+      {
+        "left": 1,
+        "right": 1,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "乾",
+            "乾"
+          ],
+          "movingSix": 2,
+          "movingUnresolved": 2
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 1,
+        "right": 2,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "乾",
+            "兑"
+          ],
+          "movingSix": 3,
+          "movingUnresolved": 3
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 1,
+        "right": 3,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "乾",
+            "离"
+          ],
+          "movingSix": 4,
+          "movingUnresolved": 4
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 1,
+        "right": 4,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "乾",
+            "震"
+          ],
+          "movingSix": 5,
+          "movingUnresolved": 5
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 1,
+        "right": 5,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "乾",
+            "巽"
+          ],
+          "movingSix": 6,
+          "movingUnresolved": null
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 1,
+        "right": 6,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "乾",
+            "坎"
+          ],
+          "movingSix": 1,
+          "movingUnresolved": 1
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 1,
+        "right": 7,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "乾",
+            "艮"
+          ],
+          "movingSix": 2,
+          "movingUnresolved": 2
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 1,
+        "right": 8,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "乾",
+            "坤"
+          ],
+          "movingSix": 3,
+          "movingUnresolved": 3
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 2,
+        "right": 0,
+        "kind": "one_zero",
+        "base": null,
+        "zeroAsKunKeepRaw": {
+          "main": [
+            "兑",
+            "坤"
+          ],
+          "movingSix": 2,
+          "movingUnresolved": 2
+        },
+        "replaceZeroWithEight": {
+          "main": [
+            "兑",
+            "坤"
+          ],
+          "movingSix": 4,
+          "movingUnresolved": 4
+        }
+      },
+      {
+        "left": 2,
+        "right": 1,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "兑",
+            "乾"
+          ],
+          "movingSix": 3,
+          "movingUnresolved": 3
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 2,
+        "right": 2,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "兑",
+            "兑"
+          ],
+          "movingSix": 4,
+          "movingUnresolved": 4
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 2,
+        "right": 3,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "兑",
+            "离"
+          ],
+          "movingSix": 5,
+          "movingUnresolved": 5
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 2,
+        "right": 4,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "兑",
+            "震"
+          ],
+          "movingSix": 6,
+          "movingUnresolved": null
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 2,
+        "right": 5,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "兑",
+            "巽"
+          ],
+          "movingSix": 1,
+          "movingUnresolved": 1
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 2,
+        "right": 6,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "兑",
+            "坎"
+          ],
+          "movingSix": 2,
+          "movingUnresolved": 2
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 2,
+        "right": 7,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "兑",
+            "艮"
+          ],
+          "movingSix": 3,
+          "movingUnresolved": 3
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 2,
+        "right": 8,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "兑",
+            "坤"
+          ],
+          "movingSix": 4,
+          "movingUnresolved": 4
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 3,
+        "right": 0,
+        "kind": "one_zero",
+        "base": null,
+        "zeroAsKunKeepRaw": {
+          "main": [
+            "离",
+            "坤"
+          ],
+          "movingSix": 3,
+          "movingUnresolved": 3
+        },
+        "replaceZeroWithEight": {
+          "main": [
+            "离",
+            "坤"
+          ],
+          "movingSix": 5,
+          "movingUnresolved": 5
+        }
+      },
+      {
+        "left": 3,
+        "right": 1,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "离",
+            "乾"
+          ],
+          "movingSix": 4,
+          "movingUnresolved": 4
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 3,
+        "right": 2,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "离",
+            "兑"
+          ],
+          "movingSix": 5,
+          "movingUnresolved": 5
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 3,
+        "right": 3,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "离",
+            "离"
+          ],
+          "movingSix": 6,
+          "movingUnresolved": null
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 3,
+        "right": 4,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "离",
+            "震"
+          ],
+          "movingSix": 1,
+          "movingUnresolved": 1
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 3,
+        "right": 5,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "离",
+            "巽"
+          ],
+          "movingSix": 2,
+          "movingUnresolved": 2
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 3,
+        "right": 6,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "离",
+            "坎"
+          ],
+          "movingSix": 3,
+          "movingUnresolved": 3
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 3,
+        "right": 7,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "离",
+            "艮"
+          ],
+          "movingSix": 4,
+          "movingUnresolved": 4
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 3,
+        "right": 8,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "离",
+            "坤"
+          ],
+          "movingSix": 5,
+          "movingUnresolved": 5
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 4,
+        "right": 0,
+        "kind": "one_zero",
+        "base": null,
+        "zeroAsKunKeepRaw": {
+          "main": [
+            "震",
+            "坤"
+          ],
+          "movingSix": 4,
+          "movingUnresolved": 4
+        },
+        "replaceZeroWithEight": {
+          "main": [
+            "震",
+            "坤"
+          ],
+          "movingSix": 6,
+          "movingUnresolved": null
+        }
+      },
+      {
+        "left": 4,
+        "right": 1,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "震",
+            "乾"
+          ],
+          "movingSix": 5,
+          "movingUnresolved": 5
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 4,
+        "right": 2,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "震",
+            "兑"
+          ],
+          "movingSix": 6,
+          "movingUnresolved": null
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 4,
+        "right": 3,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "震",
+            "离"
+          ],
+          "movingSix": 1,
+          "movingUnresolved": 1
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 4,
+        "right": 4,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "震",
+            "震"
+          ],
+          "movingSix": 2,
+          "movingUnresolved": 2
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 4,
+        "right": 5,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "震",
+            "巽"
+          ],
+          "movingSix": 3,
+          "movingUnresolved": 3
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 4,
+        "right": 6,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "震",
+            "坎"
+          ],
+          "movingSix": 4,
+          "movingUnresolved": 4
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 4,
+        "right": 7,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "震",
+            "艮"
+          ],
+          "movingSix": 5,
+          "movingUnresolved": 5
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 4,
+        "right": 8,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "震",
+            "坤"
+          ],
+          "movingSix": 6,
+          "movingUnresolved": null
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 5,
+        "right": 0,
+        "kind": "one_zero",
+        "base": null,
+        "zeroAsKunKeepRaw": {
+          "main": [
+            "巽",
+            "坤"
+          ],
+          "movingSix": 5,
+          "movingUnresolved": 5
+        },
+        "replaceZeroWithEight": {
+          "main": [
+            "巽",
+            "坤"
+          ],
+          "movingSix": 1,
+          "movingUnresolved": 1
+        }
+      },
+      {
+        "left": 5,
+        "right": 1,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "巽",
+            "乾"
+          ],
+          "movingSix": 6,
+          "movingUnresolved": null
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 5,
+        "right": 2,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "巽",
+            "兑"
+          ],
+          "movingSix": 1,
+          "movingUnresolved": 1
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 5,
+        "right": 3,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "巽",
+            "离"
+          ],
+          "movingSix": 2,
+          "movingUnresolved": 2
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 5,
+        "right": 4,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "巽",
+            "震"
+          ],
+          "movingSix": 3,
+          "movingUnresolved": 3
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 5,
+        "right": 5,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "巽",
+            "巽"
+          ],
+          "movingSix": 4,
+          "movingUnresolved": 4
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 5,
+        "right": 6,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "巽",
+            "坎"
+          ],
+          "movingSix": 5,
+          "movingUnresolved": 5
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 5,
+        "right": 7,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "巽",
+            "艮"
+          ],
+          "movingSix": 6,
+          "movingUnresolved": null
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 5,
+        "right": 8,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "巽",
+            "坤"
+          ],
+          "movingSix": 1,
+          "movingUnresolved": 1
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 6,
+        "right": 0,
+        "kind": "one_zero",
+        "base": null,
+        "zeroAsKunKeepRaw": {
+          "main": [
+            "坎",
+            "坤"
+          ],
+          "movingSix": 6,
+          "movingUnresolved": null
+        },
+        "replaceZeroWithEight": {
+          "main": [
+            "坎",
+            "坤"
+          ],
+          "movingSix": 2,
+          "movingUnresolved": 2
+        }
+      },
+      {
+        "left": 6,
+        "right": 1,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "坎",
+            "乾"
+          ],
+          "movingSix": 1,
+          "movingUnresolved": 1
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 6,
+        "right": 2,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "坎",
+            "兑"
+          ],
+          "movingSix": 2,
+          "movingUnresolved": 2
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 6,
+        "right": 3,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "坎",
+            "离"
+          ],
+          "movingSix": 3,
+          "movingUnresolved": 3
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 6,
+        "right": 4,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "坎",
+            "震"
+          ],
+          "movingSix": 4,
+          "movingUnresolved": 4
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 6,
+        "right": 5,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "坎",
+            "巽"
+          ],
+          "movingSix": 5,
+          "movingUnresolved": 5
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 6,
+        "right": 6,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "坎",
+            "坎"
+          ],
+          "movingSix": 6,
+          "movingUnresolved": null
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 6,
+        "right": 7,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "坎",
+            "艮"
+          ],
+          "movingSix": 1,
+          "movingUnresolved": 1
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 6,
+        "right": 8,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "坎",
+            "坤"
+          ],
+          "movingSix": 2,
+          "movingUnresolved": 2
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 7,
+        "right": 0,
+        "kind": "one_zero",
+        "base": null,
+        "zeroAsKunKeepRaw": {
+          "main": [
+            "艮",
+            "坤"
+          ],
+          "movingSix": 1,
+          "movingUnresolved": 1
+        },
+        "replaceZeroWithEight": {
+          "main": [
+            "艮",
+            "坤"
+          ],
+          "movingSix": 3,
+          "movingUnresolved": 3
+        }
+      },
+      {
+        "left": 7,
+        "right": 1,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "艮",
+            "乾"
+          ],
+          "movingSix": 2,
+          "movingUnresolved": 2
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 7,
+        "right": 2,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "艮",
+            "兑"
+          ],
+          "movingSix": 3,
+          "movingUnresolved": 3
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 7,
+        "right": 3,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "艮",
+            "离"
+          ],
+          "movingSix": 4,
+          "movingUnresolved": 4
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 7,
+        "right": 4,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "艮",
+            "震"
+          ],
+          "movingSix": 5,
+          "movingUnresolved": 5
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 7,
+        "right": 5,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "艮",
+            "巽"
+          ],
+          "movingSix": 6,
+          "movingUnresolved": null
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 7,
+        "right": 6,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "艮",
+            "坎"
+          ],
+          "movingSix": 1,
+          "movingUnresolved": 1
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 7,
+        "right": 7,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "艮",
+            "艮"
+          ],
+          "movingSix": 2,
+          "movingUnresolved": 2
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 7,
+        "right": 8,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "艮",
+            "坤"
+          ],
+          "movingSix": 3,
+          "movingUnresolved": 3
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 8,
+        "right": 0,
+        "kind": "one_zero",
+        "base": null,
+        "zeroAsKunKeepRaw": {
+          "main": [
+            "坤",
+            "坤"
+          ],
+          "movingSix": 2,
+          "movingUnresolved": 2
+        },
+        "replaceZeroWithEight": {
+          "main": [
+            "坤",
+            "坤"
+          ],
+          "movingSix": 4,
+          "movingUnresolved": 4
+        }
+      },
+      {
+        "left": 8,
+        "right": 1,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "坤",
+            "乾"
+          ],
+          "movingSix": 3,
+          "movingUnresolved": 3
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 8,
+        "right": 2,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "坤",
+            "兑"
+          ],
+          "movingSix": 4,
+          "movingUnresolved": 4
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 8,
+        "right": 3,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "坤",
+            "离"
+          ],
+          "movingSix": 5,
+          "movingUnresolved": 5
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 8,
+        "right": 4,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "坤",
+            "震"
+          ],
+          "movingSix": 6,
+          "movingUnresolved": null
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 8,
+        "right": 5,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "坤",
+            "巽"
+          ],
+          "movingSix": 1,
+          "movingUnresolved": 1
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 8,
+        "right": 6,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "坤",
+            "坎"
+          ],
+          "movingSix": 2,
+          "movingUnresolved": 2
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 8,
+        "right": 7,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "坤",
+            "艮"
+          ],
+          "movingSix": 3,
+          "movingUnresolved": 3
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      },
+      {
+        "left": 8,
+        "right": 8,
+        "kind": "both_positive",
+        "base": {
+          "main": [
+            "坤",
+            "坤"
+          ],
+          "movingSix": 4,
+          "movingUnresolved": 4
+        },
+        "zeroAsKunKeepRaw": null,
+        "replaceZeroWithEight": null
+      }
+    ],
+    "summary": {
+      "total": 81,
+      "positive": 64,
+      "oneZero": 16,
+      "bothZero": 1,
+      "sameMain": 16,
+      "movingDifferent": 16,
+      "rawUnresolved": 2,
+      "replacementUnresolved": 2
+    },
+    "checks": {
+      "total": true,
+      "positive": true,
+      "oneZero": true,
+      "bothZero": true,
+      "sameMain": true,
+      "movingDifferent": true,
+      "rawUnresolved": true,
+      "replacementUnresolved": true,
+      "zeroNotEight": true,
+      "exampleYi": true,
+      "sourceBothMin1": true,
+      "validatorPrecedesR8": true,
+      "contractPositive": true,
+      "noZeroStrokeCase": true,
+      "images4": true,
+      "sourceLinks": true
+    },
+    "scope": "仅假设零侧映为坤，比较保留0原数与替换8的反事实；整六取六为显式候选，未决另一栏；均非批准古法。全零缺少有效输入，不计算。"
+  },
+  "newQuestion": "MH-Q-0072",
+  "limits": [
+    "4新目标影像及B127已核一字占原页联读，无新独立实物；未取得原始零侧古例。",
+    "不将零输入映坤、将零替8、整六取六当正式规则。单字实际笔形仍需具体图像。",
+    "研究脚本含实际planNumeric检查，但本轮未在CI中单独运行；当前现场为JS反事实及静态源代码/契约检查。",
+    "韩后册、独立星表及私人余项未推进；软件冻结。"
+  ],
+  "next": "继续单字占零侧与笔画归属：追查独立早期传本、实见一字例、字形左右及同书卷四笔法，区分原始零/余零/无输入，语声一字与字占二三字数值规则；补中原音韻何条和语境/方言比较；韩后册、独立星表及授权私人余项并行，软件冻结。",
+  "seal": "2026-12-11T10:02:23.455Z"
+}
