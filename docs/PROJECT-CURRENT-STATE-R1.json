@@ -312,9 +312,12 @@
     "scripts/audit-external-reference-difference.mjs",
     "docs/EXTERNAL-RELATION-AND-STRENGTH-CONSTRAINTS-B122.json",
     "docs/batches/B122-EXTERNAL-RELATION-AND-STRENGTH-CONSTRAINTS.md",
-    "scripts/audit-external-strength-constraints.mjs"
+    "scripts/audit-external-strength-constraints.mjs",
+    "docs/RESPONSE-TIME-AND-PREDICTION-FREEZE-B123.json",
+    "docs/batches/B123-RESPONSE-TIME-AND-PREDICTION-FREEZE.md",
+    "scripts/audit-response-timeline.mjs"
   ],
-  "next": "继续外应证据链：复核独立录文及早期见证木/水之气异文，核卷三坐端、克应/刻应、用互变即中终及外应动静应期的上下文，建立不同时间/强度/事件身份维度的研究记录与反例；检查旧有B097/B105多用制约成果的适用条件，不复数值凑量；韩后册、独立星表及授权私人余项仍并行，软件冻结。",
+  "next": "继续万物赋及三要十应观察时间边界：核卷三印13以后万物赋、观物克应法及卷一为人占/自己占、卷二动静/向背对成卦前后及待应的规定，区分不同篇法和可复核事前记录；外应轻重不全序，复查木/水之气早期独立见证；韩后册、星表及授权私人余项并行，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -327,7 +330,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b121_full_ci_passed_b122_research_only",
+    "validation": "b122_full_ci_passed_b123_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -358,11 +361,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b122_pending",
+    "status": "b123_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "32ed056aa8666eac4389cfbd6e685cfe71407295",
-      "run": 48754035764,
+      "commit": "d609ca5fbd4d53f7d9238edda906f062e61afabf",
+      "run": 48754563695,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -400,19 +403,19 @@
     }
   },
   "last_batch": {
-    "id": "B122",
-    "kind": "external_relation_strength_constraints",
-    "public_audit": "docs/EXTERNAL-RELATION-AND-STRENGTH-CONSTRAINTS-B122.json",
-    "new_sources": 0,
-    "new_questions": 0,
-    "updated_questions": 4,
+    "id": "B123",
+    "kind": "response_time_prediction_freeze",
+    "public_audit": "docs/RESPONSE-TIME-AND-PREDICTION-FREEZE-B123.json",
+    "new_sources": 1,
+    "new_questions": 1,
+    "updated_questions": 5,
     "new_rules": 0,
     "new_cases": 0,
-    "current_target_images": 11,
-    "actual_js_checks": 11,
-    "prior_ci": 48754035764,
-    "ci": "b122_pending",
-    "seal_utc": "2026-12-11T09:29:22.417Z"
+    "current_target_images": 9,
+    "actual_js_checks": 12,
+    "prior_ci": 48754563695,
+    "ci": "b123_pending",
+    "seal_utc": "2026-12-11T09:31:50.264Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -489,5 +492,6 @@
   "verification_receipt_audit_B119": "实际现场14目标页（庆应3、文明7、韩4）另2非目标；文明28截图失败，韩二PDF、龙谷馆页/清单、福井NDL直达失败；季本及维基录文重获，新增福井馆目线索非正文见证。",
   "verification_receipt_audit_B120": "现场17目标页（文明12、庆应5），维基卷二L181–202,470–567,572–599，find近耳目及起念未命中但原段及影像实得；无新实物、韩后册未重试。",
   "verification_receipt_audit_B121": "现场文明9目标页及卷二三录文；坐端原点明确、方卦用/方应体参照差异；无新实物及占验。",
-  "verification_receipt_audit_B122": "现场11目标页（文明9、庆应2）及维基卷二三指定段；木/水录文差异原页核对，真生真克六组约束；未新增独立实物。"
+  "verification_receipt_audit_B122": "现场11目标页（文明9、庆应2）及维基卷二三指定段；木/水录文差异原页核对，真生真克六组约束；未新增独立实物。",
+  "verification_receipt_audit_B123": "现场文明8、庆应1目标页；万物赋起段及卷二三录文，舒淡木字直接重获，易学网直开失败。无新独立实物，16合成样本非占例。"
 }
