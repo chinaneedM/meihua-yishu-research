@@ -1,0 +1,154 @@
+{
+  "schema": "meihua-qing-time-calendar-context-b078",
+  "date": "2026-12-11",
+  "prior": {
+    "head": "84f56061b7d94574dbc8e8955d96f0803f6161d5",
+    "run": 48707074661,
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "sources": [
+    "MH-S-0096",
+    "MH-S-0097",
+    "MH-S-0098",
+    "MH-S-0099",
+    "MH-S-0100",
+    "MH-S-0101",
+    "MH-S-0102",
+    "MH-S-0103"
+  ],
+  "findings": {
+    "historicalAstronomy": "历象考成上编四时差定义平时与用时（视时）及两项成因， 下编一明确交节用时和东西偏度时差，非近代才认识这些差异。上编六朔望用时同样换算。区分地心历史模型和现代物理解释。",
+    "historicalCalendar": "通用时宪书地方节气/出入时刻与官颁历日可并存。石亭纪事条目区分京师定朔和地方月大小差；不能据此说各地实际历书日期各异。王元崇转引置闰以京师为准；待追原始历书及引注。",
+    "transition": "封磊研究提供1883、1902、1918、1939及城市授时报时变迁线索；不是全国同时转变的证据。对特定民国占例须查具体城市、机构、年份及记录来源。",
+    "researchImplication": "时基、时辰边界、历日体系、节气物理时刻、占测事件各为独立轴。官历年月日+地方时支可能是历史候选，不是必然需要太阳时日期全套转换；当前日期标签替换模型不能代替独立地方朔望历。"
+  },
+  "formalArithmetic": {
+    "scope": "下编卷一录文古经度相对京师偏差，以1角秒=1/15时间秒换算，比较原文整数秒（四舍五入）；古经度非现代坐标。",
+    "rows": [
+      {
+        "name": "盛京",
+        "longitudeRelativeToCapitalArcsec": 26100,
+        "publishedSeconds": 1740,
+        "calculatedSeconds": 1740,
+        "residualSeconds": 0
+      },
+      {
+        "name": "浙江",
+        "longitudeRelativeToCapitalArcsec": 13284,
+        "publishedSeconds": 886,
+        "calculatedSeconds": 885.6,
+        "residualSeconds": 0.39999999999997726
+      },
+      {
+        "name": "福建",
+        "longitudeRelativeToCapitalArcsec": 10740,
+        "publishedSeconds": 716,
+        "calculatedSeconds": 716,
+        "residualSeconds": 0
+      },
+      {
+        "name": "江南",
+        "longitudeRelativeToCapitalArcsec": 8280,
+        "publishedSeconds": 552,
+        "calculatedSeconds": 552,
+        "residualSeconds": 0
+      },
+      {
+        "name": "山东",
+        "longitudeRelativeToCapitalArcsec": 8100,
+        "publishedSeconds": 540,
+        "calculatedSeconds": 540,
+        "residualSeconds": 0
+      },
+      {
+        "name": "江西",
+        "longitudeRelativeToCapitalArcsec": -2220,
+        "publishedSeconds": -148,
+        "calculatedSeconds": -148,
+        "residualSeconds": 0
+      },
+      {
+        "name": "河南",
+        "longitudeRelativeToCapitalArcsec": -6960,
+        "publishedSeconds": -464,
+        "calculatedSeconds": -464,
+        "residualSeconds": 0
+      },
+      {
+        "name": "湖广",
+        "longitudeRelativeToCapitalArcsec": -8220,
+        "publishedSeconds": -548,
+        "calculatedSeconds": -548,
+        "residualSeconds": 0
+      },
+      {
+        "name": "广东",
+        "longitudeRelativeToCapitalArcsec": -12795,
+        "publishedSeconds": -853,
+        "calculatedSeconds": -853,
+        "residualSeconds": 0
+      },
+      {
+        "name": "山西",
+        "longitudeRelativeToCapitalArcsec": -14262,
+        "publishedSeconds": -951,
+        "calculatedSeconds": -950.8,
+        "residualSeconds": -0.20000000000004547
+      },
+      {
+        "name": "广西",
+        "longitudeRelativeToCapitalArcsec": -22480,
+        "publishedSeconds": -1499,
+        "calculatedSeconds": -1498.6666666666667,
+        "residualSeconds": -0.33333333333325754
+      },
+      {
+        "name": "陜西",
+        "longitudeRelativeToCapitalArcsec": -27220,
+        "publishedSeconds": -1815,
+        "calculatedSeconds": -1814.6666666666667,
+        "residualSeconds": -0.33333333333325754
+      },
+      {
+        "name": "贵州",
+        "longitudeRelativeToCapitalArcsec": -35560,
+        "publishedSeconds": -2371,
+        "calculatedSeconds": -2370.6666666666665,
+        "residualSeconds": -0.3333333333334849
+      },
+      {
+        "name": "四川",
+        "longitudeRelativeToCapitalArcsec": -44160,
+        "publishedSeconds": -2944,
+        "calculatedSeconds": -2944,
+        "residualSeconds": 0
+      },
+      {
+        "name": "云南",
+        "longitudeRelativeToCapitalArcsec": -49020,
+        "publishedSeconds": -3268,
+        "calculatedSeconds": -3268,
+        "residualSeconds": 0
+      },
+      {
+        "name": "朝鲜",
+        "longitudeRelativeToCapitalArcsec": 37800,
+        "publishedSeconds": 2520,
+        "calculatedSeconds": 2520,
+        "residualSeconds": 0
+      }
+    ],
+    "checked": 16,
+    "maxAbsoluteRoundingResidualSeconds": 0.39999999999997726,
+    "actualJS": true
+  },
+  "newQuestion": "MH-Q-0066",
+  "limits": [
+    "本轮清代文献仅电子录文，无原刊/影像；现代论文为转载，未查正式刊物或引文原件。",
+    "皇朝文献通考转引历象考成，不计为独立证据。",
+    "不验证古代仪器误差或民间应用，不证明梅花采用真太阳时。",
+    "未修改软件/默认；不把研究线索当作原始传承结论。"
+  ],
+  "next": "Verify B078 exact CI and B077 logs; historical inquiry: locate dated actual Shixian almanac images and Ming/Qing Mei Hua witnesses, compare lunar-calendar authority and time-of-day terms; evaluate multi-basis joint feasibility and B067 strength/calendar extension as separate tasks."
+}
