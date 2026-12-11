@@ -233,9 +233,11 @@
     "docs/BODY-USE-STRENGTH-SENSITIVITY-B091.json",
     "docs/batches/B091-BODY-USE-STRENGTH-SENSITIVITY.md",
     "docs/NATURAL-TIME-NAMES-AND-CLOCK-B092.json",
-    "docs/batches/B092-NATURAL-TIME-NAMES-AND-CLOCK.md"
+    "docs/batches/B092-NATURAL-TIME-NAMES-AND-CLOCK.md",
+    "docs/EARTH-RULE-CALENDAR-VARIANTS-B093.json",
+    "docs/batches/B093-EARTH-RULE-CALENDAR-VARIANTS.md"
   ],
-  "next": "继续找独立有年款的占例/时基记录；查宋代计时论文全文和五行用事土王策及版本证据；不将自然时称、日出入、固定时辰混同；保持私读与公开研究分离。",
+  "next": "寻元史卷54与授时历故目标原刻，校勘土王策数字；继续区分梅花旺衰月界/日参照/具体时基及第三异文见证，历史算法不自动进入软件。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -248,7 +250,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b091_full_ci_passed_b092_research_only",
+    "validation": "b092_full_ci_passed_b093_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -279,11 +281,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b092_pending",
+    "status": "b093_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "1cf1d833a1333c7a6acc291c3315078133f9a073",
-      "run": 48715723354,
+      "commit": "c048d36de449f0220b51ea4b158a48009fdd55e5",
+      "run": 48716855317,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -321,18 +323,18 @@
     }
   },
   "last_batch": {
-    "id": "B092",
-    "kind": "historical_natural_time_names_and_clock",
-    "public_audit": "docs/NATURAL-TIME-NAMES-AND-CLOCK-B092.json",
-    "new_sources": 6,
+    "id": "B093",
+    "kind": "historical_earth_rule_calendar_variants",
+    "public_audit": "docs/EARTH-RULE-CALENDAR-VARIANTS-B093.json",
+    "new_sources": 5,
     "new_questions": 0,
-    "updated_questions": 3,
+    "updated_questions": 1,
     "new_rules": 0,
     "new_cases": 0,
-    "actual_js_checks": 5,
-    "prior_ci": 48715723354,
-    "ci": "b092_pending",
-    "seal_utc": "2026-12-11T04:55:29.179Z"
+    "actual_js_checks": 11,
+    "prior_ci": 48716855317,
+    "ci": "b093_pending",
+    "seal_utc": "2026-12-11T04:59:14.994Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -379,5 +381,6 @@
   "verification_receipt_audit_B085": "实际重获2027/28年度表截图、CSV分段文本，原始CSV下载失败。逐日手工数字转录而非原始文件机器解析；历史录文复核另批次。",
   "verification_receipt_audit_B087": "实际重新核取文明本9个针对页、庆应1页及电子录文，异文未全面校勘。",
   "verification_receipt_audit_B089": "现时影像、录文、馆目及失败逐项登记，未追认其他历史回执。",
-  "verification_receipt_audit_B092": "本轮获论衡、元史卷52/54/55录文及韩国第一文件三页影像；相关原页、第二三文件与论文全文未获；搜索摘要单列，不追认未核证据。"
+  "verification_receipt_audit_B092": "本轮获论衡、元史卷52/54/55录文及韩国第一文件三页影像；相关原页、第二三文件与论文全文未获；搜索摘要单列，不追认未核证据。",
+  "verification_receipt_audit_B093": "1917观象丛报PDF物理62页实际截图；元史、古今律历考、历算全书、集成、京都五行大义录文；其他两目标古籍截图失败，不追认原刻。"
 }

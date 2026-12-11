@@ -1,0 +1,99 @@
+{
+  "schema": "meihua-earth-rule-calendrical-variants-b093",
+  "date": "2026-12-11",
+  "base": "c048d36de449f0220b51ea4b158a48009fdd55e5",
+  "previous_ci": {
+    "run": 48716855317,
+    "conclusion": "success",
+    "jobs": [
+      {
+        "id": 149753388007,
+        "name": "browser",
+        "conclusion": "success"
+      },
+      {
+        "id": 149753388302,
+        "name": "structure",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "sources": [
+    "MH-S-0053",
+    "MH-S-0132",
+    "MH-S-0134",
+    "MH-S-0135",
+    "MH-S-0136",
+    "MH-S-0137",
+    "MH-S-0138"
+  ],
+  "evidence": {
+    "verified_image": [
+      {
+        "source": "MH-S-0138",
+        "pdf_page_1based": 62,
+        "receipt": "turn849901view1"
+      }
+    ],
+    "transcriptions": [
+      "MH-S-0134",
+      "MH-S-0135",
+      "MH-S-0136",
+      "MH-S-0137"
+    ],
+    "failed_image_attempts": [
+      {
+        "receipt": "turn253273view0",
+        "work": "授时历故"
+      },
+      {
+        "receipt": "turn849901view0",
+        "work": "古今律历考"
+      }
+    ],
+    "note": "失败图片不计目验，自动录文不替代影像。元史卷54现有两个录文及集成录文数字相同，传本关系待核。"
+  },
+  "integer_arithmetic": {
+    "unit": "10^-8 day",
+    "year": 36524250000,
+    "qi": 1521843750,
+    "each": 7304850000,
+    "earth": 1826212500,
+    "pre_mid_qi": 304368750,
+    "post_jie": 1217475000,
+    "verbatim_yuanshi_offset": 343687500,
+    "checks": {
+      "year_equals_24_qi": true,
+      "season_equals_6_qi": true,
+      "earth_equals_year_over20": true,
+      "offsets_sum_to_qi": true,
+      "pre_times4_equals_post": true,
+      "earth_times4_equals_each": true,
+      "source_1917_sum": true,
+      "source_1917_four_times": true,
+      "source_Ming_offset": true,
+      "source_Qing_reverse_offset": true,
+      "verbatim_does_not_match_earth": true
+    },
+    "results_days": {
+      "year": 365.2425,
+      "qi": 15.2184375,
+      "five_phase_each": 73.0485,
+      "earth_each_season": 18.262125,
+      "pre_mid_qi": 3.0436875,
+      "post_jie": 12.17475,
+      "verbatim_pre_mid_qi": 3.436875,
+      "verbatim_earth_period": 18.6553125,
+      "variant_difference": 0.3931875,
+      "variant_difference_hours": 9.4365
+    }
+  },
+  "interpretation": [
+    "《五行大义》十八日/七十二日属360日形式分配，与季夏定位不同。",
+    "授时历按其岁实均分五行、土分四季得到每季18.262125日；中气逆推、季月节顺推只在所述平气常数体系内等价。",
+    "元史录文3.436875日与明清注释和1917原页3.0436875日差0.3931875日；这是具体待校勘数值异文/单位差异，不认定原刻必误。",
+    "四季月整体属土、四立前18日、上述平气土王法、季夏六月及现代节月/朔月是独立候选；不得直接用现代定气节气加减这些常数冒充元历重建。",
+    "均分岁实是历史历算约定，不证明五行有实测物理强弱或占验有效。"
+  ],
+  "next": "寻元史卷54与授时历故目标原刻，校勘土王策数字；继续区分梅花旺衰月界/日参照/具体时基及第三异文见证，历史算法不自动进入软件。"
+}
