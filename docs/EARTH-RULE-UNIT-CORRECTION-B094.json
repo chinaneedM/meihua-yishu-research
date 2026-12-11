@@ -1,0 +1,123 @@
+{
+  "schema": "meihua-earth-rule-unit-correction-b094",
+  "date": "2026-12-11",
+  "base": "9e2da9192f123f430274a40ffbf55bea71707066",
+  "correction": "B094勘误：日周一万，436分=0.0436日、87.5秒=0.0000875日，三日四百三十六分八十七秒半=3.0436875日。B093误作3.436875日，其0.3931875日差是本项目换算错误，不是已知文本异文。相关错误数值与断言撤回，原批次保存历史。原刻待核。",
+  "previous_ci": {
+    "run": 48717295833,
+    "conclusion": "success",
+    "jobs": [
+      149754871293,
+      149754871540
+    ]
+  },
+  "sources": [
+    "MH-S-0132",
+    "MH-S-0134",
+    "MH-S-0136",
+    "MH-S-0137",
+    "MH-S-0138",
+    "MH-S-0139",
+    "MH-S-0140"
+  ],
+  "evidence": {
+    "transcription": [
+      {
+        "receipt": "turn803363view2",
+        "locator": "L186–200,254–272"
+      },
+      {
+        "receipt": "turn349500view0",
+        "locator": "L73–87"
+      },
+      {
+        "receipt": "turn349500view1",
+        "locator": "L322–334"
+      },
+      {
+        "receipt": "turn695886view2",
+        "locator": "L244–254"
+      }
+    ],
+    "search_only": [
+      "turn127346search2",
+      "turn349500search2"
+    ],
+    "pdf_text_only": [
+      "turn695886view0",
+      "turn695886view1"
+    ],
+    "failed_screenshots": [
+      "turn634699view0",
+      "turn634699view1",
+      "turn634699view2"
+    ],
+    "new_verified_images": 0,
+    "notes": "B093所报1917影像未本轮重获，不将PDF抽取文本当影像；不确认明刻或清刻原页。"
+  },
+  "arithmetic": {
+    "unit": "1e-8 day",
+    "formula": "days*100000000 + fen*10000 + twiceMiao*50 (100 miao per fen)",
+    "inputs": {
+      "year": [
+        365,
+        2425,
+        0
+      ],
+      "qi": [
+        15,
+        2184,
+        75
+      ],
+      "pre": [
+        3,
+        436,
+        175
+      ],
+      "post": [
+        12,
+        1747,
+        100
+      ],
+      "lunar": [
+        29,
+        5305,
+        186
+      ]
+    },
+    "results": {
+      "year": 36524250000,
+      "qi": 1521843750,
+      "pre": 304368750,
+      "post": 1217475000,
+      "earth": 1826212500,
+      "each": 7304850000,
+      "variant_delta": 0
+    },
+    "checks": {
+      "year_from_text": true,
+      "qi_from_text": true,
+      "pre_from_text": true,
+      "post_from_text": true,
+      "year_24qi": true,
+      "earth_pre_plus_qi": true,
+      "earth_post_complement": true,
+      "pre_plus_post": true,
+      "post_four_pre": true,
+      "earth_four": true,
+      "source_1917_100ke": true,
+      "old_wrong_scale_rejected": true,
+      "old_reported_delta": true,
+      "parse_adjacent_lunar": true,
+      "parse_adjacent_year_total": true
+    },
+    "executed": "JS exact safe integer checks; first draft complement assertion mistakenly used 3 qi, corrected to 2 qi and all checks rerun; no new Node or CI test claimed"
+  },
+  "scope": [
+    "古籍录文数学一致，不裁决原刻全部异文。",
+    "实际梅花是否采用平气土王未决。",
+    "历算规则不是实证旺衰或预测有效性。",
+    "不更动软件。"
+  ],
+  "next": "继续核元史卷54、授时历故目标原刻（仅版本核验，不再追查已撤回的假异文）；对照梅花卷二、三月日旺衰及第三异文见证，区分朔节月界、土王平气与占时参照；不改变软件默认。"
+}
