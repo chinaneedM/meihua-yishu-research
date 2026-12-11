@@ -260,9 +260,11 @@
     "docs/batches/B102-KOREAN-FIRST-VOLUME-INDEX-AND-MUTUAL-COUNTEREXAMPLES.md",
     "docs/ROLE-TASK-SCOPE-AND-TRANSCRIPTION-B103.json",
     "docs/batches/B103-ROLE-TASK-SCOPE-AND-TRANSCRIPTION.md",
-    "scripts/audit-mutual-role-divergence.mjs"
+    "scripts/audit-mutual-role-divergence.mjs",
+    "docs/CASE-INTERPRETATION-ANNOTATION-B104.json",
+    "docs/batches/B104-CASE-INTERPRETATION-ANNOTATION.md"
   ],
-  "next": "优先按断法任务分层建立可复核案例标注（占事、起卦输入、取象、吉凶、阶段、应期、外应与事理）；对照先后天爻辞与占卜总诀、物数另取体的适用范围；韩国后册及缺页作为并行受阻项，继续合法原页定位，不据残缺录文改默认。",
+  "next": "按15条古例标注深化事前/事后、应期与独立外应证据，针对田王间接生克、买香变互与观物特殊规则作条文适用域复查；继续韩国后册并行原页定位；不采纳预测权重或改软件。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -275,7 +277,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b102_full_ci_passed_b103_research_only",
+    "validation": "b103_full_ci_passed_b104_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -306,11 +308,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b103_pending",
+    "status": "b104_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "aecd782885c78d8119360db81a109783ea42a02e",
-      "run": 48731183625,
+      "commit": "d837fe523d04947ad4ab67c52570059e35a0db67",
+      "run": 48731916085,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -348,18 +350,18 @@
     }
   },
   "last_batch": {
-    "id": "B103",
-    "kind": "role_task_scope_and_transcription",
-    "public_audit": "docs/ROLE-TASK-SCOPE-AND-TRANSCRIPTION-B103.json",
-    "new_sources": 2,
+    "id": "B104",
+    "kind": "case_interpretation_annotation",
+    "public_audit": "docs/CASE-INTERPRETATION-ANNOTATION-B104.json",
+    "new_sources": 0,
     "new_questions": 0,
     "updated_questions": 6,
     "new_rules": 0,
     "new_cases": 0,
-    "actual_js_checks": 5,
-    "prior_ci": 48731183625,
-    "ci": "b103_pending",
-    "seal_utc": "2026-12-11T06:53:43.954Z"
+    "actual_js_checks": 10,
+    "prior_ci": 48731916085,
+    "ci": "b104_pending",
+    "seal_utc": "2026-12-11T06:59:36.498Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -417,5 +419,6 @@
   "verification_receipt_audit_B100": "现场实获庆应1–14、33、36–38共18张，联合B099建立41张索引；旧后段未逐张重取。四处馆目重新定位，新增东北大学及大仓两馆目，龙谷manifest、韩国PDF及平台直开失败。",
   "verification_receipt_audit_B101": "现场实获韩国第一文件22张图像、卷一内题末题及目标正文；物理71截图失败，第二三PDF及龙谷manifest失败。第三不同实物正文见证，谱系独立未证；15案例角色复算并对照旧14例。",
   "verification_receipt_audit_B102": "现场韩国第一册61张（55补核+6复核），累计77/78索引，53两次失败；第二三册原PDF失败。目录和题名序页可见；正文两互及老人、枯枝异文复核。",
-  "verification_receipt_audit_B103": "韩国缺页后册失败，零新增影像；识典卷二三五残缺录文与维基卷一二三实获。首次对称假设断言失败，独立位运算复核全部372组。"
+  "verification_receipt_audit_B103": "韩国缺页后册失败，零新增影像；识典卷二三五残缺录文与维基卷一二三实获。首次对称假设断言失败，独立位运算复核全部372组。",
+  "verification_receipt_audit_B104": "现场重获卷一二14条古例及卷二三条文，文明本物理199买香、200相邻页截图；卷五维基及两站直开失败。无新增实物，韩国后册本轮未重试。"
 }

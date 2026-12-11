@@ -1,0 +1,1043 @@
+{
+  "schema": "meihua-case-interpretation-annotation-b104",
+  "date": "2026-12-11",
+  "base": "d837fe523d04947ad4ab67c52570059e35a0db67",
+  "previousCI": {
+    "run": 48731916085,
+    "conclusion": "success",
+    "jobs": [
+      149803041363,
+      149803041763
+    ]
+  },
+  "sourceIds": [
+    "MH-S-0006",
+    "MH-S-0004"
+  ],
+  "evidence": {
+    "currentText": [
+      "turn502130view0",
+      "turn149900view0",
+      "turn502130view2",
+      "turn149900view1",
+      "turn502130view4",
+      "turn149900view2",
+      "turn450439view0",
+      "turn453724view2"
+    ],
+    "currentImages": [
+      "turn450439view1",
+      "turn450439view2"
+    ],
+    "failed": [
+      "turn572904view2",
+      "turn502130view5",
+      "turn453724view1"
+    ],
+    "notes": "实际重获14条古例录文、买香原页和相邻页；未取韩国后册。"
+  },
+  "recordContract": {
+    "explicitTechniques": "only named/explicitly applied in local case text; case context and cross-section commentary separately described",
+    "qualification": "researcher annotation not original claim; not a prediction record",
+    "timeReason": "explicit computation or noted numerical correspondence separately; feedback not forecast",
+    "eventGroup": "reuse B090 groups; no independence from repeat story"
+  },
+  "rows": [
+    {
+      "id": "MH-C-0001",
+      "title": "观梅占",
+      "group": "先天卷一",
+      "trigger": "观梅异常",
+      "target": "事件、受伤部位、轻重及期限",
+      "explicitTechniques": [
+        "体用生克",
+        "间接生克",
+        "卦类象"
+      ],
+      "context": "两雀争枝坠地为起卦触发；无独立外应明示",
+      "deadline": "明晚",
+      "timeReason": "期限推导未明；花事旦夕在卷二、三另释",
+      "sourceId": "MH-S-0006",
+      "receipt": "turn502130view0",
+      "locator": "398–400",
+      "qualification": "伤股与救应由巽、乾兑、艮的关系解释；不把下一晚当作已推导数字",
+      "casting": {
+        "method": "datetime",
+        "input": [
+          5,
+          12,
+          17,
+          9
+        ],
+        "computed": {
+          "upper": 2,
+          "lower": 3,
+          "moving": 1,
+          "changed_upper": 2,
+          "changed_lower": 7,
+          "mutual_upper": 1,
+          "mutual_lower": 5
+        },
+        "discrepancies": []
+      },
+      "roles": {
+        "use": {
+          "trigram": "离",
+          "relation": "对方克体"
+        },
+        "body_mutual": {
+          "trigram": "乾",
+          "relation": "比和"
+        },
+        "use_mutual": {
+          "trigram": "巽",
+          "relation": "体克对方"
+        },
+        "changed_use": {
+          "trigram": "艮",
+          "relation": "对方生体"
+        }
+      },
+      "body": "兑",
+      "timeCategory": "four_numeric_labels",
+      "eventGroup": "MH-C-0001",
+      "independentExternalResponse": "not established from narrative",
+      "historicalEventVerified": false,
+      "predictiveEfficacy": "not established"
+    },
+    {
+      "id": "MH-C-0002",
+      "title": "牡丹占",
+      "group": "先天卷一",
+      "trigger": "观花问数",
+      "target": "花遭损、原因、时间",
+      "explicitTechniques": [
+        "体用生克",
+        "卦党",
+        "卦类象"
+      ],
+      "context": "花开盛及客问为情境",
+      "deadline": "次日午时",
+      "timeReason": "离象联系午时；次日推导未明",
+      "sourceId": "MH-S-0006",
+      "receipt": "turn502130view0",
+      "locator": "405–407",
+      "qualification": "重乾克体、乾马；无生意并非无任何其他卦",
+      "casting": {
+        "method": "datetime",
+        "input": [
+          6,
+          3,
+          16,
+          4
+        ],
+        "computed": {
+          "upper": 1,
+          "lower": 5,
+          "moving": 5,
+          "changed_upper": 3,
+          "changed_lower": 5,
+          "mutual_upper": 1,
+          "mutual_lower": 1
+        },
+        "discrepancies": []
+      },
+      "roles": {
+        "use": {
+          "trigram": "乾",
+          "relation": "对方克体"
+        },
+        "body_mutual": {
+          "trigram": "乾",
+          "relation": "对方克体"
+        },
+        "use_mutual": {
+          "trigram": "乾",
+          "relation": "对方克体"
+        },
+        "changed_use": {
+          "trigram": "离",
+          "relation": "体生对方"
+        }
+      },
+      "body": "巽",
+      "timeCategory": "four_numeric_labels",
+      "eventGroup": "MH-C-0002",
+      "independentExternalResponse": "not established from narrative",
+      "historicalEventVerified": false,
+      "predictiveEfficacy": "not established"
+    },
+    {
+      "id": "MH-C-0003",
+      "title": "邻夜叩门借物占",
+      "group": "先天卷一",
+      "trigger": "借何物",
+      "target": "物类、材质、形状、具体器物",
+      "explicitTechniques": [
+        "卦类象",
+        "数量",
+        "事理"
+      ],
+      "context": "冬夕、拥炉、叩门声音；声音为起卦输入",
+      "deadline": "无未来期限",
+      "timeReason": "当下辨物",
+      "sourceId": "MH-S-0006",
+      "receipt": "turn502130view0",
+      "locator": "412–414",
+      "qualification": "斧与锄为原文备选；事理择斧，非体用吉凶",
+      "casting": {
+        "method": "two_sound_groups",
+        "input": [
+          1,
+          5,
+          10
+        ],
+        "computed": {
+          "upper": 1,
+          "lower": 5,
+          "moving": 4,
+          "changed_upper": 5,
+          "changed_lower": 5,
+          "mutual_upper": 1,
+          "mutual_lower": 1
+        },
+        "discrepancies": []
+      },
+      "roles": {
+        "use": {
+          "trigram": "乾",
+          "relation": "对方克体"
+        },
+        "body_mutual": {
+          "trigram": "乾",
+          "relation": "对方克体"
+        },
+        "use_mutual": {
+          "trigram": "乾",
+          "relation": "对方克体"
+        },
+        "changed_use": {
+          "trigram": "巽",
+          "relation": "比和"
+        }
+      },
+      "body": "巽",
+      "timeCategory": "season_hour",
+      "eventGroup": "MH-C-0003",
+      "independentExternalResponse": "not established from narrative",
+      "historicalEventVerified": false,
+      "predictiveEfficacy": "not established"
+    },
+    {
+      "id": "MH-C-0004",
+      "title": "今日动静如何",
+      "group": "先天卷一",
+      "trigger": "今日动静",
+      "target": "是否受邀、人数、饮酒饮食",
+      "explicitTechniques": [
+        "卦名义",
+        "卦类象",
+        "卦党",
+        "缺象",
+        "生克概述"
+      ],
+      "context": "问句为起卦输入；另应未具体记录",
+      "deadline": "当日",
+      "timeReason": "提问本身限定当天",
+      "sourceId": "MH-S-0006",
+      "receipt": "turn502130view0",
+      "locator": "419–421",
+      "qualification": "两互方位、兑口坤腹；卷二另以问句口形补释",
+      "casting": {
+        "method": "tone_groups",
+        "input": [
+          8,
+          5
+        ],
+        "computed": {
+          "upper": 8,
+          "lower": 5,
+          "moving": 1,
+          "changed_upper": 8,
+          "changed_lower": 1,
+          "mutual_upper": 4,
+          "mutual_lower": 2
+        },
+        "discrepancies": []
+      },
+      "roles": {
+        "use": {
+          "trigram": "巽",
+          "relation": "对方克体"
+        },
+        "body_mutual": {
+          "trigram": "震",
+          "relation": "对方克体"
+        },
+        "use_mutual": {
+          "trigram": "兑",
+          "relation": "体生对方"
+        },
+        "changed_use": {
+          "trigram": "乾",
+          "relation": "体生对方"
+        }
+      },
+      "body": "坤",
+      "timeCategory": "no_absolute_calendar_labels",
+      "eventGroup": "MH-C-0004",
+      "independentExternalResponse": "not established from narrative",
+      "historicalEventVerified": false,
+      "predictiveEfficacy": "not established"
+    },
+    {
+      "id": "MH-C-0005",
+      "title": "西林寺牌额占（原）",
+      "group": "先天卷一",
+      "trigger": "寺额原字",
+      "target": "家寺吉凶",
+      "explicitTechniques": [
+        "阴阳爻象",
+        "卦名义",
+        "事理"
+      ],
+      "context": "字形异常为起卦触发",
+      "deadline": "无明确期限",
+      "timeReason": "询问既往情况",
+      "sourceId": "MH-S-0006",
+      "receipt": "turn149900view0",
+      "locator": "426–428",
+      "qualification": "比和四处与不吉有明示反差；原文报告询问，不是独立验证",
+      "casting": {
+        "method": "stroke_groups",
+        "input": [
+          7,
+          8
+        ],
+        "computed": {
+          "upper": 7,
+          "lower": 8,
+          "moving": 3,
+          "changed_upper": 7,
+          "changed_lower": 7,
+          "mutual_upper": 8,
+          "mutual_lower": 8
+        },
+        "discrepancies": []
+      },
+      "roles": {
+        "use": {
+          "trigram": "坤",
+          "relation": "比和"
+        },
+        "body_mutual": {
+          "trigram": "坤",
+          "relation": "比和"
+        },
+        "use_mutual": {
+          "trigram": "坤",
+          "relation": "比和"
+        },
+        "changed_use": {
+          "trigram": "艮",
+          "relation": "比和"
+        }
+      },
+      "body": "艮",
+      "timeCategory": "no_absolute_calendar_labels",
+      "eventGroup": "temple_plaque_pair",
+      "independentExternalResponse": "not established from narrative",
+      "historicalEventVerified": false,
+      "predictiveEfficacy": "not established"
+    },
+    {
+      "id": "MH-C-0006",
+      "title": "西林寺牌额占（改）",
+      "group": "先天卷一",
+      "trigger": "寺额改字",
+      "target": "改后安否",
+      "explicitTechniques": [
+        "体用生克",
+        "卦名义"
+      ],
+      "context": "原例关联，非独立事件",
+      "deadline": "无明确期限",
+      "timeReason": "改字后叙述未定观察期限",
+      "sourceId": "MH-S-0006",
+      "receipt": "turn149900view0",
+      "locator": "430–432",
+      "qualification": "用互俱生与完整两互有冲突；保留用互选择候选",
+      "casting": {
+        "method": "stroke_groups",
+        "input": [
+          7,
+          10
+        ],
+        "computed": {
+          "upper": 7,
+          "lower": 2,
+          "moving": 5,
+          "changed_upper": 5,
+          "changed_lower": 2,
+          "mutual_upper": 8,
+          "mutual_lower": 4
+        },
+        "discrepancies": []
+      },
+      "roles": {
+        "use": {
+          "trigram": "艮",
+          "relation": "对方生体"
+        },
+        "body_mutual": {
+          "trigram": "震",
+          "relation": "体克对方"
+        },
+        "use_mutual": {
+          "trigram": "坤",
+          "relation": "对方生体"
+        },
+        "changed_use": {
+          "trigram": "巽",
+          "relation": "体克对方"
+        }
+      },
+      "body": "兑",
+      "timeCategory": "no_absolute_calendar_labels",
+      "eventGroup": "temple_plaque_pair",
+      "independentExternalResponse": "not established from narrative",
+      "historicalEventVerified": false,
+      "predictiveEfficacy": "not established"
+    },
+    {
+      "id": "MH-C-0007",
+      "title": "老人有忧色占",
+      "group": "后天卷一",
+      "trigger": "老人忧色",
+      "target": "重祸及期限",
+      "explicitTechniques": [
+        "爻辞",
+        "体用生克",
+        "卦党",
+        "己身动静"
+      ],
+      "context": "忧色、来向、途中；忧色在卷二另作吉凶依据",
+      "deadline": "五日内",
+      "timeReason": "总数10折半；韩国正文五月/旁注五日为既登记异文",
+      "sourceId": "MH-S-0006",
+      "receipt": "turn149900view0",
+      "locator": "437–439",
+      "qualification": "报告第五日事件，期限命中与精确日期区分",
+      "casting": {
+        "method": "object_direction_hour",
+        "input": [
+          1,
+          5,
+          4
+        ],
+        "computed": {
+          "upper": 1,
+          "lower": 5,
+          "moving": 4,
+          "changed_upper": 5,
+          "changed_lower": 5,
+          "mutual_upper": 1,
+          "mutual_lower": 1
+        },
+        "discrepancies": []
+      },
+      "roles": {
+        "use": {
+          "trigram": "乾",
+          "relation": "对方克体"
+        },
+        "body_mutual": {
+          "trigram": "乾",
+          "relation": "对方克体"
+        },
+        "use_mutual": {
+          "trigram": "乾",
+          "relation": "对方克体"
+        },
+        "changed_use": {
+          "trigram": "巽",
+          "relation": "比和"
+        }
+      },
+      "body": "巽",
+      "timeCategory": "day_ganzhi_hour",
+      "eventGroup": "MH-C-0007",
+      "independentExternalResponse": "not established from narrative",
+      "historicalEventVerified": false,
+      "predictiveEfficacy": "not established"
+    },
+    {
+      "id": "MH-C-0008",
+      "title": "少年有喜色占",
+      "group": "后天卷一",
+      "trigger": "少年喜色",
+      "target": "订亲、期限",
+      "explicitTechniques": [
+        "爻辞",
+        "体用生克"
+      ],
+      "context": "喜色、来向；喜色在卷二另作吉凶依据",
+      "deadline": "十七日内",
+      "timeReason": "成卦数17吻合；具体映射由研究者比对",
+      "sourceId": "MH-S-0006",
+      "receipt": "turn502130view2",
+      "locator": "444",
+      "qualification": "束帛爻辞、互变俱生；用互候选保留",
+      "casting": {
+        "method": "object_direction_hour",
+        "input": [
+          7,
+          3,
+          7
+        ],
+        "computed": {
+          "upper": 7,
+          "lower": 3,
+          "moving": 5,
+          "changed_upper": 5,
+          "changed_lower": 3,
+          "mutual_upper": 4,
+          "mutual_lower": 6
+        },
+        "discrepancies": []
+      },
+      "roles": {
+        "use": {
+          "trigram": "艮",
+          "relation": "体生对方"
+        },
+        "body_mutual": {
+          "trigram": "坎",
+          "relation": "对方克体"
+        },
+        "use_mutual": {
+          "trigram": "震",
+          "relation": "对方生体"
+        },
+        "changed_use": {
+          "trigram": "巽",
+          "relation": "对方生体"
+        }
+      },
+      "body": "离",
+      "timeCategory": "day_ganzhi_hour",
+      "eventGroup": "MH-C-0008",
+      "independentExternalResponse": "not established from narrative",
+      "historicalEventVerified": false,
+      "predictiveEfficacy": "not established"
+    },
+    {
+      "id": "MH-C-0009",
+      "title": "牛哀鸣占",
+      "group": "后天卷一",
+      "trigger": "牛哀鸣",
+      "target": "遭宰杀、期限",
+      "explicitTechniques": [
+        "爻辞",
+        "体用生克"
+      ],
+      "context": "悲鸣及方位；悲鸣在卷二另作吉凶依据",
+      "deadline": "二十一日内",
+      "timeReason": "成卦数21吻合，原文报告后20日",
+      "sourceId": "MH-S-0006",
+      "receipt": "turn502130view2",
+      "locator": "450–452",
+      "qualification": "期限内与精确21日不同；互变俱克仍待选择规则",
+      "casting": {
+        "method": "object_direction_hour",
+        "input": [
+          8,
+          6,
+          7
+        ],
+        "computed": {
+          "upper": 8,
+          "lower": 6,
+          "moving": 3,
+          "changed_upper": 8,
+          "changed_lower": 5,
+          "mutual_upper": 8,
+          "mutual_lower": 4
+        },
+        "discrepancies": []
+      },
+      "roles": {
+        "use": {
+          "trigram": "坎",
+          "relation": "体克对方"
+        },
+        "body_mutual": {
+          "trigram": "坤",
+          "relation": "比和"
+        },
+        "use_mutual": {
+          "trigram": "震",
+          "relation": "对方克体"
+        },
+        "changed_use": {
+          "trigram": "巽",
+          "relation": "对方克体"
+        }
+      },
+      "body": "坤",
+      "timeCategory": "day_ganzhi_hour",
+      "eventGroup": "MH-C-0009",
+      "independentExternalResponse": "not established from narrative",
+      "historicalEventVerified": false,
+      "predictiveEfficacy": "not established"
+    },
+    {
+      "id": "MH-C-0010",
+      "title": "鸡悲鸣占",
+      "group": "后天卷一",
+      "trigger": "鸡悲鸣",
+      "target": "烹鸡、期限",
+      "explicitTechniques": [
+        "爻辞",
+        "体用生克",
+        "卦类象"
+      ],
+      "context": "悲鸣及方位",
+      "deadline": "十日",
+      "timeReason": "成卦数10吻合",
+      "sourceId": "MH-S-0006",
+      "receipt": "turn149900view1",
+      "locator": "457–459",
+      "qualification": "爻辞血象、离火及巽木；不将无咎字面当作该鸡吉凶",
+      "casting": {
+        "method": "object_direction_hour",
+        "input": [
+          5,
+          1,
+          4
+        ],
+        "computed": {
+          "upper": 5,
+          "lower": 1,
+          "moving": 4,
+          "changed_upper": 1,
+          "changed_lower": 1,
+          "mutual_upper": 3,
+          "mutual_lower": 2
+        },
+        "discrepancies": []
+      },
+      "roles": {
+        "use": {
+          "trigram": "巽",
+          "relation": "体克对方"
+        },
+        "body_mutual": {
+          "trigram": "兑",
+          "relation": "比和"
+        },
+        "use_mutual": {
+          "trigram": "离",
+          "relation": "对方克体"
+        },
+        "changed_use": {
+          "trigram": "乾",
+          "relation": "比和"
+        }
+      },
+      "body": "乾",
+      "timeCategory": "day_ganzhi_hour",
+      "eventGroup": "MH-C-0010",
+      "independentExternalResponse": "not established from narrative",
+      "historicalEventVerified": false,
+      "predictiveEfficacy": "not established"
+    },
+    {
+      "id": "MH-C-0011",
+      "title": "枯枝坠地占",
+      "group": "后天卷一",
+      "trigger": "枯枝自坠",
+      "target": "树遭砍伐、期限",
+      "explicitTechniques": [
+        "爻辞",
+        "体用生克",
+        "卦名义"
+      ],
+      "context": "无风枯枝自坠、途中",
+      "deadline": "十日",
+      "timeReason": "成卦数10；途中未折半",
+      "sourceId": "MH-S-0006",
+      "receipt": "turn149900view1",
+      "locator": "465–467",
+      "qualification": "匠字元夫只在事后反馈，不算事前预测姓名",
+      "casting": {
+        "method": "object_direction_hour",
+        "input": [
+          3,
+          2,
+          5
+        ],
+        "computed": {
+          "upper": 3,
+          "lower": 2,
+          "moving": 4,
+          "changed_upper": 7,
+          "changed_lower": 2,
+          "mutual_upper": 6,
+          "mutual_lower": 3
+        },
+        "discrepancies": []
+      },
+      "roles": {
+        "use": {
+          "trigram": "离",
+          "relation": "对方克体"
+        },
+        "body_mutual": {
+          "trigram": "离",
+          "relation": "对方克体"
+        },
+        "use_mutual": {
+          "trigram": "坎",
+          "relation": "体生对方"
+        },
+        "changed_use": {
+          "trigram": "艮",
+          "relation": "对方生体"
+        }
+      },
+      "body": "兑",
+      "timeCategory": "day_ganzhi_hour",
+      "eventGroup": "MH-C-0011",
+      "independentExternalResponse": "not established from narrative",
+      "historicalEventVerified": false,
+      "predictiveEfficacy": "not established"
+    },
+    {
+      "id": "MH-C-0012",
+      "title": "起屋加姓（王）",
+      "group": "加姓卷二",
+      "trigger": "王姓起屋",
+      "target": "屋宅吉凶、财利、灾期",
+      "explicitTechniques": [
+        "体用生克",
+        "间接生克",
+        "卦类象",
+        "未来卦气",
+        "数量"
+      ],
+      "context": "同一时段起屋，加姓是起卦输入",
+      "deadline": "二十二年及年月条件",
+      "timeReason": "六卦位置数22吻合；初爻/余三异文保留",
+      "sourceId": "MH-S-0006",
+      "receipt": "turn149900view2",
+      "locator": "659",
+      "qualification": "火制金与泄木并存；文中水年有利不要求内卦已有水",
+      "casting": {
+        "method": "datetime_name",
+        "input": [
+          3,
+          12,
+          1,
+          7,
+          4
+        ],
+        "computed": {
+          "upper": 4,
+          "lower": 3,
+          "moving": 3,
+          "changed_upper": 4,
+          "changed_lower": 4,
+          "mutual_upper": 2,
+          "mutual_lower": 5
+        },
+        "discrepancies": [
+          "moving"
+        ]
+      },
+      "roles": {
+        "use": {
+          "trigram": "离",
+          "relation": "体生对方"
+        },
+        "body_mutual": {
+          "trigram": "兑",
+          "relation": "对方克体"
+        },
+        "use_mutual": {
+          "trigram": "巽",
+          "relation": "比和"
+        },
+        "changed_use": {
+          "trigram": "震",
+          "relation": "比和"
+        }
+      },
+      "body": "震",
+      "timeCategory": "four_numeric_labels",
+      "eventGroup": "three_houses_same_time",
+      "independentExternalResponse": "not established from narrative",
+      "historicalEventVerified": false,
+      "predictiveEfficacy": "not established"
+    },
+    {
+      "id": "MH-C-0013",
+      "title": "起屋加姓（田）",
+      "group": "加姓卷二",
+      "trigger": "田姓起屋",
+      "target": "屋宅吉凶、财利、损毁期",
+      "explicitTechniques": [
+        "体用生克",
+        "间接生克",
+        "卦类象",
+        "当前旺衰",
+        "未来卦气",
+        "数量"
+      ],
+      "context": "同一时段起屋，加姓是输入",
+      "deadline": "二十九年及年月条件",
+      "timeReason": "原文明示全卦成数29",
+      "sourceId": "MH-S-0006",
+      "receipt": "turn149900view2",
+      "locator": "657",
+      "qualification": "离无气仍制兑；木近春喜坎，当前气与未来年分开",
+      "casting": {
+        "method": "datetime_name",
+        "input": [
+          3,
+          12,
+          1,
+          7,
+          6
+        ],
+        "computed": {
+          "upper": 6,
+          "lower": 5,
+          "moving": 5,
+          "changed_upper": 8,
+          "changed_lower": 5,
+          "mutual_upper": 3,
+          "mutual_lower": 2
+        },
+        "discrepancies": []
+      },
+      "roles": {
+        "use": {
+          "trigram": "坎",
+          "relation": "对方生体"
+        },
+        "body_mutual": {
+          "trigram": "兑",
+          "relation": "对方克体"
+        },
+        "use_mutual": {
+          "trigram": "离",
+          "relation": "体生对方"
+        },
+        "changed_use": {
+          "trigram": "坤",
+          "relation": "体克对方"
+        }
+      },
+      "body": "巽",
+      "timeCategory": "four_numeric_labels",
+      "eventGroup": "three_houses_same_time",
+      "independentExternalResponse": "not established from narrative",
+      "historicalEventVerified": false,
+      "predictiveEfficacy": "not established"
+    },
+    {
+      "id": "MH-C-0014",
+      "title": "起屋加姓（韩）",
+      "group": "加姓卷二",
+      "trigger": "韩姓起屋",
+      "target": "屋宅官讼、疾病、毁坏期",
+      "explicitTechniques": [
+        "体用生克",
+        "未来卦气",
+        "数量"
+      ],
+      "context": "同一时段起屋，加姓是输入",
+      "deadline": "三十一年后遇申酉年及年月条件",
+      "timeReason": "六卦位置数31吻合；另有申酉条件",
+      "sourceId": "MH-S-0006",
+      "receipt": "turn149900view2",
+      "locator": "660",
+      "qualification": "三十一年并非无条件精确年份；传统叙述非医学判断",
+      "casting": {
+        "method": "datetime_name",
+        "input": [
+          3,
+          12,
+          1,
+          7,
+          21
+        ],
+        "computed": {
+          "upper": 5,
+          "lower": 4,
+          "moving": 2,
+          "changed_upper": 5,
+          "changed_lower": 2,
+          "mutual_upper": 7,
+          "mutual_lower": 8
+        },
+        "discrepancies": []
+      },
+      "roles": {
+        "use": {
+          "trigram": "震",
+          "relation": "比和"
+        },
+        "body_mutual": {
+          "trigram": "艮",
+          "relation": "体克对方"
+        },
+        "use_mutual": {
+          "trigram": "坤",
+          "relation": "体克对方"
+        },
+        "changed_use": {
+          "trigram": "兑",
+          "relation": "对方克体"
+        }
+      },
+      "body": "巽",
+      "timeCategory": "four_numeric_labels",
+      "eventGroup": "three_houses_same_time",
+      "independentExternalResponse": "not established from narrative",
+      "historicalEventVerified": false,
+      "predictiveEfficacy": "not established"
+    },
+    {
+      "id": "MH-C-0015",
+      "title": "买香占",
+      "group": "卷五物性",
+      "trigger": "买香辨真伪",
+      "target": "香材性质及真伪",
+      "explicitTechniques": [
+        "卦类象",
+        "变互",
+        "事理"
+      ],
+      "context": "香坠地为触发；时间起卦",
+      "deadline": "无明确预测期限",
+      "timeReason": "半月后询问属叙述反馈",
+      "sourceId": "MH-S-0004",
+      "receipt": "turn450439view1",
+      "locator": "PDF物理199/印11",
+      "qualification": "本互坎离与变互坎艮均参与物性判断，未明示固定体用吉凶",
+      "casting": {
+        "method": "datetime",
+        "input": [
+          10,
+          8,
+          25,
+          7
+        ],
+        "computed": {
+          "upper": 3,
+          "lower": 2,
+          "moving": 2,
+          "changed_upper": 3,
+          "changed_lower": 4,
+          "mutual_upper": 6,
+          "mutual_lower": 3
+        },
+        "discrepancies": []
+      },
+      "roles": {
+        "use": {
+          "trigram": "兑",
+          "relation": "体克对方"
+        },
+        "body_mutual": {
+          "trigram": "坎",
+          "relation": "对方克体"
+        },
+        "use_mutual": {
+          "trigram": "离",
+          "relation": "比和"
+        },
+        "changed_use": {
+          "trigram": "震",
+          "relation": "对方生体"
+        }
+      },
+      "body": "离",
+      "timeCategory": "four_numeric_labels",
+      "eventGroup": "MH-C-0015",
+      "independentExternalResponse": "not established from narrative",
+      "historicalEventVerified": false,
+      "predictiveEfficacy": "not established"
+    }
+  ],
+  "groupCounts": {
+    "先天卷一": {
+      "rows": 6,
+      "explicitLine": 0
+    },
+    "后天卷一": {
+      "rows": 5,
+      "explicitLine": 5
+    },
+    "加姓卷二": {
+      "rows": 3,
+      "explicitLine": 0
+    },
+    "卷五物性": {
+      "rows": 1,
+      "explicitLine": 0
+    }
+  },
+  "houses": [
+    {
+      "id": "MH-C-0012",
+      "sum": 22
+    },
+    {
+      "id": "MH-C-0013",
+      "sum": 29
+    },
+    {
+      "id": "MH-C-0014",
+      "sum": 31
+    }
+  ],
+  "incense": {
+    "main": [
+      "坎",
+      "离"
+    ],
+    "changed": [
+      "坎",
+      "艮"
+    ]
+  },
+  "checks": {
+    "all15": true,
+    "earlySixNoExplicitLine": true,
+    "laterFiveExplicitLine": true,
+    "houseSums": true,
+    "incenseOriginal": true,
+    "incenseChanged": true,
+    "templePeers": true,
+    "wangDiscrepancy": true,
+    "cowDeadline": true,
+    "allNotVerified": true
+  },
+  "limits": [
+    "先天6记录含寺额原改同故事，不是6独立试验。",
+    "无引爻辞不等于实际未曾考虑爻义。",
+    "方法标注不是原文完整的唯一解释。",
+    "历史事件未独立核实，不证明占验；不新登记真实或虚构占例。",
+    "韩国后册本轮未重试，私人余项未推进，软件不变。"
+  ],
+  "next": "按15条古例标注深化事前/事后、应期与独立外应证据，针对田王间接生克、买香变互与观物特殊规则作条文适用域复查；继续韩国后册并行原页定位；不采纳预测权重或改软件。",
+  "timing": {
+    "t0": "2026-12-11T06:56:10.148Z",
+    "recovered": "2026-12-11T06:56:18.951Z",
+    "seal": "2026-12-11T06:59:36.498Z",
+    "scope": "工具UTC墙钟，非纯推理"
+  }
+}
