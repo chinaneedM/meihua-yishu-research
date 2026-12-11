@@ -352,9 +352,11 @@
     "docs/CLASSIFICATION-CROSSWALK-CHANGED-MUTUAL-B137.json",
     "docs/batches/B137-CLASSIFICATION-CROSSWALK-CHANGED-MUTUAL.md",
     "docs/MUTUAL-PROVENANCE-DISCRIMINATION-B138.json",
-    "docs/batches/B138-MUTUAL-PROVENANCE-DISCRIMINATION.md"
+    "docs/batches/B138-MUTUAL-PROVENANCE-DISCRIMINATION.md",
+    "docs/PURE-MUTUAL-AND-EIGHT-CHANGE-WITNESS-B139.json",
+    "docs/batches/B139-PURE-MUTUAL-AND-EIGHT-CHANGE-WITNESS.md"
   ],
-  "next": "继续变互和第三见证：检索其他明确本互/变互标识，独立核卷三观物用易例及八变卦式疑文；区分纯乾坤互其变卦、普通变互、阶段与物性，建立事前选择合同；追天理1668及关西1731跋等原页、韩二、早期大字本、零侧、中原音韻何、星表与授权私人余项；软件冻结。",
+  "next": "继续：优先尝试东北大学1751 IIIF画布和国书DB，明确日本注释与汉文原典分层；逐图校变卦式八则的爻图/题名/体用/互名，特别第四五八则；核早期大字本与韩二、单字零侧、中原音韻何、星表及授权私人余项；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -367,7 +369,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b137_exact_head_workflow_success_b138_research_only",
+    "validation": "b138_exact_head_workflow_success_b139_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -398,11 +400,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b138_pending",
+    "status": "b139_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "a96abee9c072b1dfb06ed397414d6b8308cbd95e",
-      "run": 48775806957,
+      "commit": "9b5f5c26bfac55adf9461106564f6df1d7e940c1",
+      "run": 48776487913,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -440,20 +442,20 @@
     }
   },
   "last_batch": {
-    "id": "B138",
-    "kind": "mutual_provenance_discrimination",
-    "public_audit": "docs/MUTUAL-PROVENANCE-DISCRIMINATION-B138.json",
-    "new_sources": 2,
+    "id": "B139",
+    "kind": "pure_mutual_eight_change_witness",
+    "public_audit": "docs/PURE-MUTUAL-AND-EIGHT-CHANGE-WITNESS-B139.json",
+    "new_sources": 1,
     "new_questions": 0,
     "updated_questions": 6,
     "new_rules": 0,
     "new_cases": 0,
-    "updated_cases": 15,
+    "updated_cases": 0,
     "current_target_images": 10,
     "actual_js_checks": 13,
-    "prior_ci": 48775806957,
-    "ci": "b138_pending",
-    "seal_utc": "2026-12-11T11:48:14.967Z"
+    "prior_ci": 48776487913,
+    "ci": "b139_pending",
+    "seal_utc": "2026-12-11T11:59:51.336Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -546,5 +548,6 @@
   "verification_receipt_audit_B135": "现场文明零基62–73、庆应27–35共21目标图，另3非目标；维基卷二十八占录文。文明85关系释义、庆应18题名和定向异文；B014官讼摘要勘误，13形式检查。未取得新独立本，庆应全关系矩阵待完成。",
   "verification_receipt_audit_B136": "实际庆应零基27–35九图及文明65/67/68/72/73五图、现录卷二指定段；85索引81明列/暂读4空，入学顿成勘误，否六爻结构13检查通过；韩二PDF、大字全文失败，不计第三原页。",
   "verification_receipt_audit_B137": "现场庆应9文明10图，80格释义首轮对校，否六爻双算法变互对照12项形式检查；韩国二PDF失败，东北大学无图馆目，未加独立原页。",
-  "verification_receipt_audit_B138": "实际文明7庆应3目标截图+文明1非目标；15例双实现，8例明文互对照、买香双源及否二变互；13检查。两馆目仅元数据；不追认旧回执。"
+  "verification_receipt_audit_B138": "实际文明7庆应3目标截图+文明1非目标；15例双实现，8例明文互对照、买香双源及否二变互；13检查。两馆目仅元数据；不追认旧回执。",
+  "verification_receipt_audit_B139": "本轮真实web回执10目标页、3非目标页、维基指定段；纯卦12及10题名候选行，13检查；东北大学1751馆目及manifest入口，无正文图。"
 }
