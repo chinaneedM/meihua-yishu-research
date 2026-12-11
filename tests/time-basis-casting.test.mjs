@@ -1,6 +1,6 @@
 import {compareTimeBasisCastings} from '../src/time-basis-casting.mjs';
 import {castCalendar} from '../src/calendar-casting.mjs';
-const base={time:{civilDate:'2025-01-29',startSecond:48600,durationSeconds:60,utcOffsetMinutes:480,longitudeArcSecondsRange:[374652,374652],ut1MinusUtcSecondsRange:[-1,1],equationOfTimeSecondsRange:[-900,-600],equationSource:'synthetic range',boundaryPolicy:'centered_equal_hours'},datePolicy:'fixed_civil_date',yearPolicy:'lunar_new_year',leapPolicy:'named',residuePolicy:'six',mutualPolicy:'ordinary',rolePolicy:'standard'};
+const base={time:{civilDate:'2025-01-29',startSecond:48600,durationSeconds:60,utcOffsetMinutes:480,longitudeArcSecondsRange:[374652,374652],ut1MinusUtcSecondsRange:[-1,1],equationOfTimeSecondsRange:[-900,-600],equationSource:'synthetic range',boundaryPolicy:'centered_equal_hours'},datePolicy:'fixed_civil_date',dayPolicy:'midnight',yearPolicy:'lunar_new_year',leapPolicy:'named',residuePolicy:'six',mutualPolicy:'ordinary',rolePolicy:'standard'};
 const run=(time={},p={})=>compareTimeBasisCastings({...base,...p,time:{...base.time,...time}});
 const inputs=o=>Object.values(o.basisResults).map(b=>b.alternatives.map(a=>a.input));
 let fixtures=0;
@@ -42,7 +42,7 @@ for(let ms=Date.UTC(2025,0,1);ms<=Date.UTC(2026,11,31);ms+=86400000){
  }days++;
 }
 let invalid=0;
-for(const [t,p] of [[{utcOffsetMinutes:540},{}],[{startSecond:46799,durationSeconds:2},{}],[{}, {datePolicy:'auto'}],[{}, {yearPolicy:'bad'}],[{}, {leapPolicy:'bad'}],[{}, {residuePolicy:'bad'}],[{}, {mutualPolicy:'bad'}],[{}, {rolePolicy:'bad'}],[{}, {dayPolicy:'late_zi'}]]){
+for(const [t,p] of [[{utcOffsetMinutes:540},{}],[{startSecond:46799,durationSeconds:2},{}],[{}, {datePolicy:'auto'}],[{}, {yearPolicy:'bad'}],[{}, {leapPolicy:'bad'}],[{}, {residuePolicy:'bad'}],[{}, {mutualPolicy:'bad'}],[{}, {rolePolicy:'bad'}],[{}, {dayPolicy:'bad'}]]){
  let failed=false;try{run(t,p)}catch{failed=true}if(!failed)throw Error('invalid accepted');invalid++;
 }
 console.log(JSON.stringify({days,baselineChecks,unresolved,fixtures,invalid}));

@@ -66,6 +66,9 @@ jobs:
       - name: Time basis casting comparison candidate regression
         run: node tests/time-basis-casting.test.mjs
 
+      - name: Explicit late zi date candidate regression
+        run: node tests/time-basis-late-zi.test.mjs
+
   browser:
     runs-on: ubuntu-24.04
     timeout-minutes: 12

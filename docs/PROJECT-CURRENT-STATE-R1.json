@@ -182,9 +182,12 @@
     "src/time-basis-casting.mjs",
     "tests/time-basis-casting.test.mjs",
     "docs/TIME-BASIS-CASTING-COMPARISON-B073.json",
-    "docs/batches/B073-TIME-BASIS-CASTING-COMPARISON.md"
+    "docs/batches/B073-TIME-BASIS-CASTING-COMPARISON.md",
+    "tests/time-basis-late-zi.test.mjs",
+    "docs/TIME-BASIS-LATE-ZI-B074.json",
+    "docs/batches/B074-TIME-BASIS-LATE-ZI.md"
   ],
-  "next": "Verify B072/B073 exact CI; audit late-zi and multiminute/term joint segmentation independently; expand official E samples or interval policy only with justified bounds; retain historical and strength/calendrical work.",
+  "next": "Verify B074 precise CI and logs; review multi-minute physical/clock correlation before expansion; more official E/UT1 source checks and historical evidence; keep B067 strength/calendar expansion and residual private review parallel.",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -197,7 +200,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; independent branch strength candidate not in UI",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b073_isolated_preflight_passed_ci_pending",
+    "validation": "b074_isolated_preflight_passed_ci_pending",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -219,14 +222,14 @@
     "time_basis_reference": "src/time-basis-reference.mjs",
     "time_basis_reference_version": "time-basis-reference-r0.1",
     "time_basis_casting": "src/time-basis-casting.mjs",
-    "time_basis_casting_version": "time-basis-casting-r0.1"
+    "time_basis_casting_version": "time-basis-casting-r0.2"
   },
   "ci": {
-    "status": "b073_pending",
+    "status": "b074_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "5938d06059c488b0a2698248b9e7ee45d49279b2",
-      "run": 48705469274,
+      "commit": "140fc393a70dea20fcce92323799ea69098a3997",
+      "run": 48705891430,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -264,25 +267,34 @@
     }
   },
   "last_batch": {
-    "id": "B073",
-    "kind": "time_basis_casting_comparison",
-    "public_audit": "docs/TIME-BASIS-CASTING-COMPARISON-B073.json",
+    "id": "B074",
+    "kind": "explicit_late_zi_date_candidate",
+    "public_audit": "docs/TIME-BASIS-LATE-ZI-B074.json",
     "new_sources": 0,
     "new_questions": 0,
     "updated_questions": 1,
     "new_rules": 0,
     "new_cases": 0,
     "actual_js_checks": {
-      "days": 730,
-      "baselineChecks": 13140,
-      "unresolved": 174,
-      "fixtures": 15,
-      "invalid": 9
+      "midnight": {
+        "days": 730,
+        "baselineChecks": 13140,
+        "unresolved": 174,
+        "fixtures": 15,
+        "invalid": 9
+      },
+      "lateZi": {
+        "days": 730,
+        "baselineChecks": 13134,
+        "coverageRejected": 2,
+        "unresolved": 174,
+        "fixtures": 10
+      }
     },
-    "prior_ci": 48705469274,
+    "prior_ci": 48705891430,
     "prior_ci_status": "completed",
-    "ci": "b073_pending",
-    "seal_utc": "2026-12-11T03:27:05.753Z"
+    "ci": "b074_pending",
+    "seal_utc": "2026-12-11T03:29:17.703Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",

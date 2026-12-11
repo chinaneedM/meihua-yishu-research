@@ -1,0 +1,39 @@
+{
+  "schema": "meihua-time-basis-late-zi-b074",
+  "date": "2026-12-11",
+  "prior": {
+    "head": "140fc393a70dea20fcce92323799ea69098a3997",
+    "run": 48705891430,
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "design": {
+    "policy": "Require dayPolicy explicitly; midnight or late_zi at 23:00 in selected date reference. Fixed civil date uses civil clock; basis clock label uses candidate clock. Not an adoption of historical rule.",
+    "separation": "Raw clock date, chosen date reference label, effective calendar label, lateZiAdvanced and branch segment are independent outputs. Split corrected intervals at 23 even when branch phase remains the same. Original physical minute determines jie and lichun, never shifted.",
+    "compatibility": "Research adapter r0.1 to r0.2 explicit required dayPolicy; no existing runtime UI consumers changed."
+  },
+  "preflight": {
+    "midnightRegression": {
+      "days": 730,
+      "baselineChecks": 13140,
+      "unresolved": 174,
+      "fixtures": 15,
+      "invalid": 9
+    },
+    "lateZi": {
+      "days": 730,
+      "baselineChecks": 13134,
+      "coverageRejected": 2,
+      "unresolved": 174,
+      "fixtures": 10
+    }
+  },
+  "engine": "Actual V8 tool evaluation exact dependency modules and new code; Node CI pending",
+  "limits": [
+    "UTC+8 event contained in one civil minute; no multi-minute physical correlation.",
+    "Date labels look up HKO calendar only, not localized lunar calendars.",
+    "23 clock-label candidate independent of hour phase; not historical evidence.",
+    "No automatic E generation, no runtime UI, no default change or prediction."
+  ],
+  "next": "Verify B074 precise CI and logs; review multi-minute physical/clock correlation before expansion; more official E/UT1 source checks and historical evidence; keep B067 strength/calendar expansion and residual private review parallel."
+}
