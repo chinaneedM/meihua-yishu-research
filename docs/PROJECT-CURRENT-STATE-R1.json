@@ -274,9 +274,12 @@
     "scripts/audit-pure-mutual-object-mode.mjs",
     "docs/OBJECT-QUANTITY-NUMBER-SYSTEMS-B108.json",
     "docs/batches/B108-OBJECT-QUANTITY-NUMBER-SYSTEMS.md",
-    "scripts/audit-object-quantity-number-systems.mjs"
+    "scripts/audit-object-quantity-number-systems.mjs",
+    "docs/OBJECT-QUANTITY-DISCRIMINABILITY-B109.json",
+    "docs/batches/B109-OBJECT-QUANTITY-DISCRIMINABILITY.md",
+    "scripts/audit-object-number-discriminability.mjs"
   ],
-  "next": "以MH-Q-0068数量专题推进重卦与数系适用域，优先寻找韩国第二三册原件或独立卷三见证校重乾兑、重艮坎离；区分物数起卦、卦象重复、输出数量、方位宫数、旺衰及应期；按先天/河图/洛书预限定可区分案例，保留数量不可定及事理约束。软件不改。",
+  "next": "数量专题阶段收束：原文有明确数系用法但无可靠精确件数古例；后续以古例原文区分输出字段和证据层次，优先回归类象及事理的约束（同一卦象多候选、选择条件、现代适配）。独立卷三与韩国后册保持并行未决；不采数值权重或改软件。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -289,7 +292,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b107_full_ci_passed_b108_research_only",
+    "validation": "b108_full_ci_passed_b109_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -320,11 +323,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b108_pending",
+    "status": "b109_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "3be260ea42d5c53140788f925ac3f4321b51ae8c",
-      "run": 48736674399,
+      "commit": "3bcc35d0b0509737fb70f0b11a5d0a4aa8e83201",
+      "run": 48738050868,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -362,18 +365,18 @@
     }
   },
   "last_batch": {
-    "id": "B108",
-    "kind": "object_quantity_number_systems_and_repeat_scope",
-    "public_audit": "docs/OBJECT-QUANTITY-NUMBER-SYSTEMS-B108.json",
-    "new_sources": 2,
-    "new_questions": 1,
+    "id": "B109",
+    "kind": "object_quantity_discriminability",
+    "public_audit": "docs/OBJECT-QUANTITY-DISCRIMINABILITY-B109.json",
+    "new_sources": 0,
+    "new_questions": 0,
     "updated_questions": 5,
     "new_rules": 0,
     "new_cases": 0,
-    "actual_js_checks": 16,
-    "prior_ci": 48736674399,
-    "ci": "b108_pending",
-    "seal_utc": "2026-12-11T07:38:46.038Z"
+    "actual_js_checks": 13,
+    "prior_ci": 48738050868,
+    "ci": "b109_pending",
+    "seal_utc": "2026-12-11T07:49:18.324Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -436,5 +439,6 @@
   "verification_receipt_audit_B105": "文明本15张原书截图、维基卷二三正文实际重获，识典卷五打开失败。变互双实现372组逐组对照，火風升/鼎异文保留。韩国后册本轮未重试。",
   "verification_receipt_audit_B106": "实际目验文明本零基96、97、124–127共6张，维基卷二三；识典及韩国后册原文件失败。建立12条非规范适用域索引；372结构四计数口径与见兑两范围实际JS比较，11检查通过。",
   "verification_receipt_audit_B107": "现场实际取得庆应零基6、韩国32、文明14及125共4张截图；维基卷一三可读，韩国53与识典卷三失败。12组纯卦双实现核对，4同8异但四种众数均不辨互法；不计互仅反事实比较。",
-  "verification_receipt_audit_B108": "韩国13张、文明3张实际截图；韩国53补获，累计78/78索引；八组数目目验。维基卷一三及河图洛书比较录文，识典卷三失败。64普通互双实现及384宽范围机械比较，16条JS检查通过；审计字段命名错误提交前修正。"
+  "verification_receipt_audit_B108": "韩国13张、文明3张实际截图；韩国53补获，累计78/78索引；八组数目目验。维基卷一三及河图洛书比较录文，识典卷三失败。64普通互双实现及384宽范围机械比较，16条JS检查通过；审计字段命名错误提交前修正。",
+  "verification_receipt_audit_B109": "现场实际取得文明本零基124–126三张；维基卷一三、舒淡卷三录文；韩国二三原文件及故宫善本网页直开失败。首脚本两组全分离假设失败未提交，修正艮坤8交集并独立复算64组。"
 }
