@@ -1,0 +1,202 @@
+{
+  "schema": "meihua-japanese-commentary-layers-b141",
+  "date": "2026-12-11",
+  "base": "a17d3d60c1ecac32c7829731eee2d5f6cee01bfe",
+  "previousCI": {
+    "run": 48779109394,
+    "conclusion": "success"
+  },
+  "images": [
+    {
+      "source": "MH-S-0231",
+      "physicalPage": 1,
+      "receipt": "turn723218view0",
+      "scope": "封面，藏号194-43、内阁文库标签，非正文"
+    },
+    {
+      "source": "MH-S-0231",
+      "physicalPage": 2,
+      "receipt": "turn519176view2",
+      "scope": "序首面，聚類參考梅花心易掌中指南序，训点与印记；非完整序"
+    },
+    {
+      "source": "MH-S-0234",
+      "physicalPage": 1,
+      "receipt": "turn592929view0",
+      "scope": "残封面，题签余易評註"
+    },
+    {
+      "source": "MH-S-0234",
+      "physicalPage": 2,
+      "receipt": "turn232763view0",
+      "scope": "内题/序首，宝暦癸未新镌、星文堂藏板、新井白蛾先生著"
+    }
+  ],
+  "access": [
+    {
+      "target": "东北大学",
+      "receipts": [
+        "turn480691view0"
+      ],
+      "result": "JSON一行，无法解析画布；容器直连DNS失败"
+    },
+    {
+      "target": "奈良1697 OPAC",
+      "receipts": [
+        "turn618107view3"
+      ],
+      "result": "失败"
+    },
+    {
+      "target": "NAJ1851 PDF",
+      "receipts": [
+        "turn246688view1",
+        "turn652039view0",
+        "turn652039view1",
+        "turn652039view2",
+        "turn652039view3",
+        "turn652039view4",
+        "turn652039view5",
+        "turn519176view0",
+        "turn519176view1",
+        "turn723218view2"
+      ],
+      "result": "索引文本可见，6截图及第3/4单图失败；1/2单图成功"
+    },
+    {
+      "target": "早稻田原馆E1378",
+      "receipts": [
+        "turn455067view2"
+      ],
+      "result": "原馆访问失败，Commons1/2图成功"
+    },
+    {
+      "target": "论文",
+      "receipts": [
+        "turn246688view2",
+        "turn455067view3",
+        "turn455067view4"
+      ],
+      "result": "记录与截图失败，带页锚点提取正文成功；不作图证"
+    }
+  ],
+  "newSources": [
+    {
+      "id": "MH-S-0230",
+      "kind": "catalogue_metadata",
+      "receipt": "turn246688view0 L114–175,194–197"
+    },
+    {
+      "id": "MH-S-0231",
+      "kind": "digital_witness",
+      "receipt": "turn455067view0 L101–144; turn723218view0; turn519176view2"
+    },
+    {
+      "id": "MH-S-0232",
+      "kind": "catalogue_metadata",
+      "receipt": "turn246688view3 L121–144,163"
+    },
+    {
+      "id": "MH-S-0233",
+      "kind": "catalogue_metadata",
+      "receipt": "turn455067view1 L114–168,182–184"
+    },
+    {
+      "id": "MH-S-0234",
+      "kind": "digital_witness",
+      "receipt": "turn743989view0 L101–127,144; turn592929view0; turn232763view0"
+    },
+    {
+      "id": "MH-S-0235",
+      "kind": "modern_research",
+      "receipt": "turn568752view0 L0–4,102–112; turn702696view0 L2334–2353; turn618107view1 L2356–2368"
+    },
+    {
+      "id": "MH-S-0236",
+      "kind": "catalogue_metadata",
+      "receipt": "turn618107view2 L4–32,88–113"
+    }
+  ],
+  "secondaryText": {
+    "source": "MH-S-0235",
+    "scope": "retrieved text, not screenshots; research leads only",
+    "receipts": [
+      "turn702696view0",
+      "turn618107view1",
+      "turn568752view0"
+    ],
+    "limits": "do not infer original wording or historical practice from extracted text alone"
+  },
+  "hypotheses": [
+    {
+      "id": "J1",
+      "question": "日本注释本是否附加纳甲或断易规则？",
+      "lead": "廖娟论文提取文本讨论新井对白话注解中纳甲混用的批评；不确认被批评每一本或每条均为马场",
+      "required": [
+        "马场原页的纳甲、干支、动爻规则",
+        "新井古易精义凡例与梅花易评註原页",
+        "具体案例区分本来取象、纳甲与其他占法"
+      ]
+    },
+    {
+      "id": "J2",
+      "question": "新井是否有意识降低五行生克、互卦在其自家古易中的地位？",
+      "lead": "论文第167页提取文本讨论其方法区别及起卦批评",
+      "required": [
+        "评註五丁、十丁及相关凡例",
+        "分清评价梅花原法和他自家古易",
+        "定位实际卦例；不把评论当作准确率"
+      ]
+    },
+    {
+      "id": "J3",
+      "question": "分类篇目与卷次有无本土化重排？",
+      "lead": "论文讨论五卷组织与注评重排；待原目录定位",
+      "required": [
+        "1697、1751及1851的目录/正文",
+        "分开同名篇缺失与整书缺失",
+        "与庆应、文明按具体条文比较"
+      ]
+    },
+    {
+      "id": "J4",
+      "question": "日本著作是否提供早期汉文底本的间接引文见证？",
+      "lead": "原文引用与改写可能并存",
+      "required": [
+        "明确标明引用的句子及其上下文",
+        "识别注释、改写及引文",
+        "比较独立实物，不因相似即断定谱系"
+      ]
+    }
+  ],
+  "findings": [
+    "奈良馆目直接登记1697刊本、1696序跋，五卷六册，明确早于1751后出本；仍未见其原页。",
+    "国立公文书馆194-0043目录标1851；实际取得封面与序首面。早稻田E1378两图实见1763内题、作者与藏板；京都另一馆目为1762序，不能混为同一实物或同一刊年。",
+    "新增日文注释史研究问题：后出日文著作的纳甲、体用、互卦、起卦方法及分类结构应独立分层。论文提取文本提供新井批评纳甲与断易混杂、强调自家古易取象方法等线索，未核原论述、不采结论。",
+    "旧主要目标：东北大学manifest仍未解析，奈良OPAC及早稻田馆页失败；国立公文书馆整PDF截图失败、逐页第3/4失败，取得物理1/2；论文截图失败。无互卦、入学或交易原页新证据。",
+    "保留证据等级：4幅图均非分类占正文；不据1851或1763图判早期汉文版本，不将现代研究当作实物。"
+  ],
+  "checks": {
+    "sourceCount": true,
+    "questionCount": true,
+    "uniqueSources": true,
+    "uniqueQuestions": true,
+    "actualImagesFour": true,
+    "uniqueImageReceipts": true,
+    "imagesOnlyTwoSources": true,
+    "allNewSourcesKnown": true,
+    "hypothesisCount": true,
+    "nonTextImageScope": true
+  },
+  "limits": [
+    "4 actual thumbnail images from two Japanese physical witnesses, no new primary Chinese body text or complete Japanese substantive section.",
+    "7 new source records, including 2 partially image verified, 1 modern research extracted text, 4 metadata only. None treated as new independent Chinese lineage.",
+    "No quantitative model or predictive test, no production code change. No private source contents included."
+  ],
+  "next": "继续日本注释分流：优先获取《梅花易評註》目录、凡例、五丁与十丁、《古易精義》凡例以及掌中指南互卦/入学/交易的原页；保留汉文原典、和解、日文改编、纳甲及古易各层。继续1697/1751版关系、八则异文第三汉文见证、早期大字本、韩二、单字零侧、中原音韻何及星表；软件冻结。",
+  "execution": {
+    "t0": "2026-12-11T12:22:36.696Z",
+    "restored": "2026-12-11T12:22:40.091Z",
+    "sealUTC": "2026-12-11T12:26:56.501Z"
+  }
+}

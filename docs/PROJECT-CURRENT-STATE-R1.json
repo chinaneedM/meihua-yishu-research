@@ -356,9 +356,11 @@
     "docs/PURE-MUTUAL-AND-EIGHT-CHANGE-WITNESS-B139.json",
     "docs/batches/B139-PURE-MUTUAL-AND-EIGHT-CHANGE-WITNESS.md",
     "docs/EIGHT-CHANGE-DIAGRAMS-JAPAN-WITNESS-B140.json",
-    "docs/batches/B140-EIGHT-CHANGE-DIAGRAMS-JAPAN-WITNESS.md"
+    "docs/batches/B140-EIGHT-CHANGE-DIAGRAMS-JAPAN-WITNESS.md",
+    "docs/JAPANESE-COMMENTARY-LAYERS-B141.json",
+    "docs/batches/B141-JAPANESE-COMMENTARY-LAYERS.md"
   ],
-  "next": "继续：以早稻田逐页图、东北大学IIIF、国书DB及其他开放馆藏定位掌中指南目录与取互/入学/交易正文，核1697初刊与1751刊本关系；八则第四五八则寻第三见证并保留题图正文冲突；继续早期大字本、韩二、零侧、中原音韻何、星表和授权私人余项；软件冻结。",
+  "next": "继续日本注释分流：优先获取《梅花易評註》目录、凡例、五丁与十丁、《古易精義》凡例以及掌中指南互卦/入学/交易的原页；保留汉文原典、和解、日文改编、纳甲及古易各层。继续1697/1751版关系、八则异文第三汉文见证、早期大字本、韩二、单字零侧、中原音韻何及星表；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -371,7 +373,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b139_exact_head_workflow_success_b140_research_only",
+    "validation": "b140_exact_head_workflow_success_b141_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -402,11 +404,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b140_pending",
+    "status": "b141_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "7cc86853a6d4a904573e16a38958e938f2160fc6",
-      "run": 48778223893,
+      "commit": "a17d3d60c1ecac32c7829731eee2d5f6cee01bfe",
+      "run": 48779109394,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -444,20 +446,20 @@
     }
   },
   "last_batch": {
-    "id": "B140",
-    "kind": "eight_change_diagrams_japan_witness",
-    "public_audit": "docs/EIGHT-CHANGE-DIAGRAMS-JAPAN-WITNESS-B140.json",
-    "new_sources": 4,
-    "new_questions": 0,
-    "updated_questions": 5,
+    "id": "B141",
+    "kind": "japanese_commentary_layers",
+    "public_audit": "docs/JAPANESE-COMMENTARY-LAYERS-B141.json",
+    "new_sources": 7,
+    "new_questions": 1,
+    "updated_questions": 4,
     "new_rules": 0,
     "new_cases": 0,
     "updated_cases": 0,
-    "current_target_images": 5,
-    "actual_js_checks": 12,
-    "prior_ci": 48778223893,
-    "ci": "b140_pending",
-    "seal_utc": "2026-12-11T12:05:22.165Z"
+    "current_target_images": 4,
+    "actual_js_checks": 10,
+    "prior_ci": 48779109394,
+    "ci": "b141_pending",
+    "seal_utc": "2026-12-11T12:26:56.501Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -552,5 +554,6 @@
   "verification_receipt_audit_B137": "现场庆应9文明10图，80格释义首轮对校，否六爻双算法变互对照12项形式检查；韩国二PDF失败，东北大学无图馆目，未加独立原页。",
   "verification_receipt_audit_B138": "实际文明7庆应3目标截图+文明1非目标；15例双实现，8例明文互对照、买香双源及否二变互；13检查。两馆目仅元数据；不追认旧回执。",
   "verification_receipt_audit_B139": "本轮真实web回执10目标页、3非目标页、维基指定段；纯卦12及10题名候选行，13检查；东北大学1751馆目及manifest入口，无正文图。",
-  "verification_receipt_audit_B140": "实际文明零基104–106三图，早稻田物理1/2两图；八幅本卦图逐爻编码、12检查；4馆藏登记仅早稻田2图实见，非第三汉文原页。"
+  "verification_receipt_audit_B140": "实际文明零基104–106三图，早稻田物理1/2两图；八幅本卦图逐爻编码、12检查；4馆藏登记仅早稻田2图实见，非第三汉文原页。",
+  "verification_receipt_audit_B141": "实际原图4张（NAJ物理1/2，WUL E1378物理1/2），非分类占正文；现代论文提取文本实际返回但截图失败；7来源1新问题，10台账一致性检查，禁止认第三汉文正文。"
 }
