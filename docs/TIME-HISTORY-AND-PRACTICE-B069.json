@@ -1,0 +1,133 @@
+{
+  "schema": "meihua-time-history-and-practice-b069",
+  "date": "2026-12-11",
+  "baseline": {
+    "h": "688c37f734a21f3e884841089baca7fd262e9260",
+    "t": "8a82067ce505a55c4622c620bbc6532ba102cfb1",
+    "ci": {
+      "run": 48701438555,
+      "conclusion": "success"
+    }
+  },
+  "questions": [
+    "MH-Q-0064",
+    "MH-Q-0065"
+  ],
+  "sources": [
+    {
+      "id": "MH-S-0074",
+      "receipt": "turn791389view0 L235–239",
+      "coverage": "史书录文实读"
+    },
+    {
+      "id": "MH-S-0075",
+      "receipt": "turn996648view0 L54–72",
+      "coverage": "史书录文实读"
+    },
+    {
+      "id": "MH-S-0076",
+      "receipt": "turn241588search0; turn944335view0",
+      "coverage": "仅检索摘要，全文直开失败"
+    },
+    {
+      "id": "MH-S-0077",
+      "receipt": "turn106095view3 L48–54, 98–105,128–136",
+      "coverage": "网页实读"
+    },
+    {
+      "id": "MH-S-0078",
+      "receipt": "turn944335view2 L69–85",
+      "coverage": "网页实读"
+    },
+    {
+      "id": "MH-S-0079",
+      "receipt": "turn944335view3 L14–39",
+      "coverage": "网页实读"
+    },
+    {
+      "id": "MH-S-0080",
+      "receipt": "turn106095view2 L58",
+      "coverage": "网页转载实读"
+    },
+    {
+      "id": "MH-S-0081",
+      "receipt": "turn996648search3",
+      "coverage": "仅搜索摘要"
+    },
+    {
+      "id": "MH-S-0082",
+      "receipt": "turn212092view0 L121–157; turn212092view2 L1808–1818",
+      "coverage": "馆藏衍生目录及PDF索引文字，截图失败"
+    }
+  ],
+  "findings": {
+    "historical": "五代与宋代官制有时正/时始或报时相侵的记录；须分辨制度、测时、守时、报时、实际民用。季节更换昼夜漏箭不是十二时辰不等长的直接证据。",
+    "modern": "两梅花网站公开声明不同取时政策；不代表各派比例；无运行或效验审计。古例已记录时支，仅可验证取数而不能反推计时制度。",
+    "terminology": "六壬真时/用时与天文学真太阳时不是同一术语轴；目录实读，PDF索引文字有待原页核证。跨术数只作为比较线索。",
+    "counterargument": "古人可用日晷校准漏壶，不证明每个时刻均使用视太阳时；当地时辰估计不精确也不证明现代统一标准时更正确；日出入随纬度季节变化，不能直接把卯酉固定为日出入。"
+  },
+  "formal": {
+    "scope": "固定日期，12等长120分钟桶；相位60为现代示意、0为历史争议示意，不声称古法。",
+    "counts": [
+      {
+        "shift": -120,
+        "mismatch": 1440,
+        "denominator": 1440
+      },
+      {
+        "shift": -60,
+        "mismatch": 720,
+        "denominator": 1440
+      },
+      {
+        "shift": -30,
+        "mismatch": 360,
+        "denominator": 1440
+      },
+      {
+        "shift": 0,
+        "mismatch": 0,
+        "denominator": 1440
+      },
+      {
+        "shift": 30,
+        "mismatch": 360,
+        "denominator": 1440
+      },
+      {
+        "shift": 60,
+        "mismatch": 720,
+        "denominator": 1440
+      },
+      {
+        "shift": 120,
+        "mismatch": 1440,
+        "denominator": 1440
+      }
+    ],
+    "equivalence": 1440,
+    "combinedCancel": 1440,
+    "executedSamples": 12960,
+    "implication": "仅凭时支标签无法区分60分钟时基偏移和60分钟边界相位偏移；二者也可抵消。必须用独立原始时间证据。"
+  },
+  "researchContract": {
+    "axes": [
+      "物理时刻及不确定区间",
+      "地点及经度",
+      "民用时区含夏令时",
+      "地方平/真太阳时",
+      "时辰边界相位及历史制度",
+      "历日政策",
+      "占测事件与取时者",
+      "交节物理时刻"
+    ],
+    "gate": "算法先复原明示条件；未知不可隐式填充；固定地支古例不作为时基实证；真正历史例需要日期、地点、原始时刻记录及证据独立性。"
+  },
+  "limitations": [
+    "未核新五代史/宋史原刊影像；宋史及六壬PDF截图失败；宋代计时论文只取摘要。",
+    "未重获六壬现代原著，无付费取书，无实证。",
+    "仅梅花仓库写入通用研究方法；不替代其他项目独立考据，未改软件。",
+    "前一轮历史引用仅作线索，实际重获另记。"
+  ],
+  "next": "先建立隔离的时间候选转换与不确定区间契约，明确时基/相位不可辨识；继续追索古本及民国时制转换证据、历日与节气一致性。保持旺衰及扩年并行，软件自动解释冻结。"
+}

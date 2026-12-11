@@ -165,9 +165,11 @@
     "docs/BRANCH-STRENGTH-SCOPE-B067.json",
     "docs/batches/B067-BRANCH-STRENGTH-SCOPE.md",
     "docs/TIME-BASIS-RESEARCH-B068.json",
-    "docs/batches/B068-TIME-BASIS-RESEARCH.md"
+    "docs/batches/B068-TIME-BASIS-RESEARCH.md",
+    "docs/TIME-HISTORY-AND-PRACTICE-B069.json",
+    "docs/batches/B069-TIME-HISTORY-AND-PRACTICE.md"
   ],
-  "next": "P0 先核古代测时、守时、报时制度与传本时辰用语，建立时基转换契约及精度/跨日/交节测试；并行保留B067旺衰及扩年任务。",
+  "next": "先建立隔离的时间候选转换与不确定区间契约，明确时基/相位不可辨识；继续追索古本及民国时制转换证据、历日与节气一致性。保持旺衰及扩年并行，软件自动解释冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -201,11 +203,11 @@
     "branch_strength_reference": "src/branch-strength-reference.mjs"
   },
   "ci": {
-    "status": "b067_full_ci_passed_b068_docs_pending",
+    "status": "b068_passed_b069_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "cb816008cb839b047ba2cbc264464e4b9b92ac25",
-      "run": 48612076393,
+      "commit": "688c37f734a21f3e884841089baca7fd262e9260",
+      "run": 48701438555,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -243,17 +245,19 @@
     }
   },
   "last_batch": {
-    "id": "B068",
-    "kind": "time_basis_research_initiation",
-    "public_audit": "docs/TIME-BASIS-RESEARCH-B068.json",
-    "new_sources": 3,
+    "id": "B069",
+    "kind": "historical_hour_boundary_and_modern_practice_audit",
+    "new_sources": 9,
     "new_questions": 1,
     "updated_questions": 1,
     "new_rules": 0,
     "new_cases": 0,
     "formal_minute_samples": 12960,
-    "ci": "b068_pending",
-    "prior_ci": 48612076393
+    "public_audit": "docs/TIME-HISTORY-AND-PRACTICE-B069.json",
+    "prior_ci": 48701438555,
+    "ci": "b069_pending",
+    "first_tool_utc": "2026-12-11T03:08:02.547Z",
+    "seal_utc": "2026-12-11T03:10:43.402Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -288,5 +292,6 @@
   "verification_receipt_audit_B052": "本轮实际获得维基卷一、二、三录文（详契约evidence），无古籍影像；撤回B041已核证声明，历史回执须独立重获；当前私人关联与未核叙事从问题台账泛化，历史Git保留。",
   "verification_receipt_audit_B053": "本轮实际取得卷一二三电子录文及庆应PDF7、9、21截图（turn173795view0–2），逐页观察见B053；不追认B041旧查证过程，不新增独立见证。",
   "verification_receipt_audit_B054": "本轮未调用外部古籍检索，无新文献核证；沿用有明确边界的B053候选契约，软件检查回执为工具实际执行结果，不是Node/CI验收。",
-  "verification_receipt_audit_B055": "无新增古籍核证；实际Node v22.16.0执行三个哈希匹配程序文件，案例台账使用15行必要字段投影（容器DNS失败，未取得原字节）。新增CLI测试实际运行9请求；CI配置提交后需读精确运行回执。"
+  "verification_receipt_audit_B055": "无新增古籍核证；实际Node v22.16.0执行三个哈希匹配程序文件，案例台账使用15行必要字段投影（容器DNS失败，未取得原字节）。新增CLI测试实际运行9请求；CI配置提交后需读精确运行回执。",
+  "verification_receipt_audit_B069": "本轮实获史书录文、国博、USNO、现代梅花实践及民国六壬目录；PDF截图失败，检索摘要独立分级，不追认未获证据。"
 }
