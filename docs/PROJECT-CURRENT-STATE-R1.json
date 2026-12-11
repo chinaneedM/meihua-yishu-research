@@ -368,9 +368,11 @@
     "docs/FALLBACK-ROLE-SCOPE-DISCRIMINANTS-B145.json",
     "docs/batches/B145-FALLBACK-ROLE-SCOPE-DISCRIMINANTS.md",
     "docs/CLASSIFICATION-REFERENCE-AND-CONJUNCTION-B146.json",
-    "docs/batches/B146-CLASSIFICATION-REFERENCE-AND-CONJUNCTION.md"
+    "docs/batches/B146-CLASSIFICATION-REFERENCE-AND-CONJUNCTION.md",
+    "docs/CLASSIFICATION-TASK-REFERENCE-LOCATION-B147.json",
+    "docs/batches/B147-CLASSIFICATION-TASK-REFERENCE-LOCATION.md"
   ],
-  "next": "继续：扩展分类占的任务与参照转换（婚姻双方、行人原用、失物变卦、谒见可见与有益），核文明与庆应相应原页，建立参照/角色/终点矩阵并检验互变角色范围；求财及字两候选未决，继续第三汉文正文、26组古例、零侧、中原音韻何、星表；日本注释访问队列保留；软件冻结。",
+  "next": "继续：核失物、求名方道及卷一方位起例与卷三观物的变卦词义，寻找明确选择动侧或上下侧的原例；区分取卦、方位原点、观察坐标、距离、环境类象；建立有限候选及可弃权的前瞻检验，不用于失踪人口或安全判断；求财及字、第三汉文正文、26争议古例、零侧、中原音韻何、星表、日本注释待查；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -383,7 +385,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b145_exact_head_workflow_success_b146_research_only",
+    "validation": "b146_exact_head_workflow_success_b147_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -414,11 +416,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b146_pending",
+    "status": "b147_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "f252dd09a02de09cadb05e0e66410eeb221abfee",
-      "run": 48794588114,
+      "commit": "467a24820afd7ab363322b42f352df14ea990bb2",
+      "run": 48795565559,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -456,20 +458,20 @@
     }
   },
   "last_batch": {
-    "id": "B146",
-    "kind": "classification_reference_conjunction",
-    "public_audit": "docs/CLASSIFICATION-REFERENCE-AND-CONJUNCTION-B146.json",
+    "id": "B147",
+    "kind": "classification_task_reference_location",
+    "public_audit": "docs/CLASSIFICATION-TASK-REFERENCE-LOCATION-B147.json",
     "new_sources": 0,
     "new_questions": 0,
-    "updated_questions": 6,
+    "updated_questions": 5,
     "new_rules": 0,
     "new_cases": 0,
     "updated_cases": 0,
-    "current_target_images": 4,
-    "actual_js_checks": 16,
-    "prior_ci": 48794588114,
-    "ci": "b146_pending",
-    "seal_utc": "2026-12-11T13:47:25.059Z"
+    "current_target_images": 12,
+    "actual_js_checks": 13,
+    "prior_ci": 48795565559,
+    "ci": "b147_pending",
+    "seal_utc": "2026-12-11T13:58:22.978Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -570,5 +572,6 @@
   "verification_receipt_audit_B143": "现场封面1复核、新增原典正文0；5馆目、同一现代文章7项二手分析，8台账/范围检查；访问失败如实登记。",
   "verification_receipt_audit_B144": "现场文明7页、庆应4页目标及2非目标；卷二现录指定段；372结构15古例13形式检查。庆应条文细字暂读，不追认旧图，不采新断法。",
   "verification_receipt_audit_B145": "实际文明8庆应1图，电子卷二三指定段；372结构、26争议、6范围、15古例复算、15形式检查；追加B140第六则体用图标冲突，未获第三见证或可辨A/B新古例。",
-  "verification_receipt_audit_B146": "文明2庆应2实际目标图、韩一2非目标图；维基指定段，韩二失败；372结构双爻提取核对、26争议、15既有古例，16检查；不采新规则。"
+  "verification_receipt_audit_B146": "文明2庆应2实际目标图、韩一2非目标图；维基指定段，韩二失败；372结构双爻提取核对、26争议、15既有古例，16检查；不采新规则。",
+  "verification_receipt_audit_B147": "本轮真实web截图文明6庆应6，维基指定段；14任务矩阵，372结构及15古例位置候选、13形式检查。无新版本或实证。"
 }
