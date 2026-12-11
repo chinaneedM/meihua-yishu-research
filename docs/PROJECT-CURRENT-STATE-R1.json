@@ -247,9 +247,12 @@
     "scripts/audit-strength-clause-constraints.mjs",
     "docs/STRENGTH-MODEL-DISCRIMINATION-B098.json",
     "docs/batches/B098-STRENGTH-MODEL-DISCRIMINATION.md",
-    "scripts/audit-strength-model-discrimination.mjs"
+    "scripts/audit-strength-model-discrimination.mjs",
+    "docs/EARLY-WITNESS-STRENGTH-AND-CLASSIFICATION-B099.json",
+    "docs/batches/B099-EARLY-WITNESS-STRENGTH-AND-CLASSIFICATION.md",
+    "scripts/audit-early-strength-witnesses.mjs"
   ],
-  "next": "以已见旺相证据追溯早期传本及诸事响应歌编纂层次；分层研究旺相/得令/得生、时令与方位，继续比较实际古例角色顺序和独立验证方案。原刻宋历与第三梅花古本并行未决；不采用完整五级或合成权重。",
+  "next": "复审庆应物理1–14并完成该抄本章节索引，逐字对校交易占及八级附记休废次序；以龙谷/韩国/其他独立传本核响应歌与卷五四列表，区分正文、附记、图表、编纂层次。继续古例体势与角色次序研究；不改软件默认，不将传本缺篇推成创作断代。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -262,7 +265,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b097_full_ci_passed_b098_research_only",
+    "validation": "b098_full_ci_passed_b099_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -293,11 +296,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b098_pending",
+    "status": "b099_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "f6b86811ca6762a7f89fbb6494b51ea757363671",
-      "run": 48727250499,
+      "commit": "1ea75e56897c98286c481a86cc9ceee1cf73c80f",
+      "run": 48728002650,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -335,18 +338,18 @@
     }
   },
   "last_batch": {
-    "id": "B098",
-    "kind": "strength_model_discrimination_and_wangxiang_witness",
-    "public_audit": "docs/STRENGTH-MODEL-DISCRIMINATION-B098.json",
+    "id": "B099",
+    "kind": "early_witness_strength_and_classification",
+    "public_audit": "docs/EARLY-WITNESS-STRENGTH-AND-CLASSIFICATION-B099.json",
     "new_sources": 0,
     "new_questions": 0,
-    "updated_questions": 4,
+    "updated_questions": 7,
     "new_rules": 0,
     "new_cases": 0,
-    "actual_js_checks": 14,
-    "prior_ci": 48727250499,
-    "ci": "b098_pending",
-    "seal_utc": "2026-12-11T06:23:58.540Z"
+    "actual_js_checks": 12,
+    "prior_ci": 48728002650,
+    "ci": "b099_pending",
+    "seal_utc": "2026-12-11T06:32:36.507Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -399,5 +402,6 @@
   "verification_receipt_audit_B095": "现场取得宋史四卷、四库及集成录文；历林问答集两张原书影像，新元史一张现代排印；宋史目标页截图失败，第三梅花见证访问失败；仅复算既有2027历表数据，不追认其他旧回执。",
   "verification_receipt_audit_B096": "现场实获列明宋史、集成与识典录文；廿二史考异PDF仅抽取文本，截图失败；钦定宋史PDF打开失败；无新图像；仅重获既有梅花识典单页，不计新独立见证。",
   "verification_receipt_audit_B097": "现场实获梅花卷二三录文、舒淡卷三及宋史四库卷77录文；国图宋史PDF抽取文本但截图失败，识典直开失败，数学卷3仅检索结果，零新增影像。",
-  "verification_receipt_audit_B098": "实际重获文明本PDF90、85、110、111、122、123六张影像；维基卷一二三与京都五行大义录文；易学网直开失败；搜索未命中不等于不存在。无新增独立古本。"
+  "verification_receipt_audit_B098": "实际重获文明本PDF90、85、110、111、122、123六张影像；维基卷一二三与京都五行大义录文；易学网直开失败；搜索未命中不等于不存在。无新增独立古本。",
+  "verification_receipt_audit_B099": "庆应物理15–41实获27张（37/38同一附记不同展开；39–41空白/装帧），文明69及203–205实获4张，维基卷二三及京都五行大义录文；现代易学网开失败。仅本轮定位范围，1–14历史回执未重验。"
 }
