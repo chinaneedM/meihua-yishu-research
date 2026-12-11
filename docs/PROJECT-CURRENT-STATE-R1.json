@@ -167,9 +167,13 @@
     "docs/TIME-BASIS-RESEARCH-B068.json",
     "docs/batches/B068-TIME-BASIS-RESEARCH.md",
     "docs/TIME-HISTORY-AND-PRACTICE-B069.json",
-    "docs/batches/B069-TIME-HISTORY-AND-PRACTICE.md"
+    "docs/batches/B069-TIME-HISTORY-AND-PRACTICE.md",
+    "src/time-basis-reference.mjs",
+    "tests/time-basis-reference.test.mjs",
+    "docs/TIME-BASIS-INTERVAL-REFERENCE-B070.json",
+    "docs/batches/B070-TIME-BASIS-INTERVAL-REFERENCE.md"
   ],
-  "next": "先建立隔离的时间候选转换与不确定区间契约，明确时基/相位不可辨识；继续追索古本及民国时制转换证据、历日与节气一致性。保持旺衰及扩年并行，软件自动解释冻结。",
+  "next": "Verify exact B069/B070 CI; independently validate E/DUT1 input sources and range; design calendar integration avoiding solar date conflation; continue ancient and transition-era evidence, B067 strength and expansion.",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -182,7 +186,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; independent branch strength candidate not in UI",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b067_full_ci_passed_b068_research_only",
+    "validation": "b070_isolated_preflight_passed_ci_pending",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -200,14 +204,16 @@
     "calendar_minute_entry": "src/calendar-minute-reference.mjs",
     "calendar_casting_entry": "src/calendar-casting.mjs",
     "day_ganzhi_entry": "src/day-ganzhi-reference.mjs",
-    "branch_strength_reference": "src/branch-strength-reference.mjs"
+    "branch_strength_reference": "src/branch-strength-reference.mjs",
+    "time_basis_reference": "src/time-basis-reference.mjs",
+    "time_basis_reference_version": "time-basis-reference-r0.1"
   },
   "ci": {
-    "status": "b068_passed_b069_pending",
+    "status": "b070_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "688c37f734a21f3e884841089baca7fd262e9260",
-      "run": 48701438555,
+      "commit": "3b5ff2b6ee9579d6132d521bbf9ba92aa6dc6a47",
+      "run": 48703845563,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -245,19 +251,25 @@
     }
   },
   "last_batch": {
-    "id": "B069",
-    "kind": "historical_hour_boundary_and_modern_practice_audit",
-    "new_sources": 9,
-    "new_questions": 1,
-    "updated_questions": 1,
+    "id": "B070",
+    "kind": "isolated_time_basis_interval_reference",
+    "public_audit": "docs/TIME-BASIS-INTERVAL-REFERENCE-B070.json",
+    "new_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "formal_minute_samples": 12960,
-    "public_audit": "docs/TIME-HISTORY-AND-PRACTICE-B069.json",
-    "prior_ci": 48701438555,
-    "ci": "b069_pending",
-    "first_tool_utc": "2026-12-11T03:08:02.547Z",
-    "seal_utc": "2026-12-11T03:10:43.402Z"
+    "actual_js_checks": {
+      "minutes": 1440,
+      "phaseDifferences": 720,
+      "rangeSamples": 210,
+      "invalid": 13,
+      "fixtures": 15
+    },
+    "ci": "b070_pending",
+    "prior_ci": 48703845563,
+    "prior_ci_status": "completed",
+    "seal_utc": "2026-12-11T03:14:29.788Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
