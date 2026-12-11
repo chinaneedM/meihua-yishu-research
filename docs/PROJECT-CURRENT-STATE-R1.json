@@ -191,9 +191,13 @@
     "docs/batches/B075-TIME-BASIS-PROSPECTIVE-PAIRED-DESIGN.md",
     "docs/IERS-DUT1-FIXTURES-B076.json",
     "docs/ASTRONOMY-RECEIPT-DUT1-B076.json",
-    "docs/batches/B076-ASTRONOMY-RECEIPT-DUT1.md"
+    "docs/batches/B076-ASTRONOMY-RECEIPT-DUT1.md",
+    "src/time-basis-window.mjs",
+    "tests/time-basis-window.test.mjs",
+    "docs/TIME-BASIS-WINDOW-B077.json",
+    "docs/batches/B077-TIME-BASIS-WINDOW.md"
   ],
-  "next": "B077 extend time-basis casting by civil-minute partitions preserving physical provenance and no cross-slice cartesian product; no runtime change.",
+  "next": "Verify B077 exact CI; independently audit common-correction constraints before any joint cross-basis pairing, expand historical source checks, then return to B067 strength and calendar expansion as parallel work.",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -206,7 +210,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; independent branch strength candidate not in UI",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b074_full_ci_passed_b075_research_only",
+    "validation": "b077_isolated_preflight_passed_ci_pending",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -228,14 +232,16 @@
     "time_basis_reference": "src/time-basis-reference.mjs",
     "time_basis_reference_version": "time-basis-reference-r0.1",
     "time_basis_casting": "src/time-basis-casting.mjs",
-    "time_basis_casting_version": "time-basis-casting-r0.2"
+    "time_basis_casting_version": "time-basis-casting-r0.2",
+    "time_basis_window": "src/time-basis-window.mjs",
+    "time_basis_window_version": "time-basis-window-r0.1"
   },
   "ci": {
-    "status": "b076_pending",
+    "status": "b077_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "6001cfd0e3bfae7ed8e36faeda3c0d8bd832c7c1",
-      "run": 48706453814,
+      "commit": "8c5523ef393389863483f6bc8821d422ab374af5",
+      "run": 48706884978,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -273,21 +279,25 @@
     }
   },
   "last_batch": {
-    "id": "B076",
-    "kind": "astronomy_receipt_and_dut1_final_samples",
-    "public_audit": "docs/ASTRONOMY-RECEIPT-DUT1-B076.json",
-    "new_sources": 2,
+    "id": "B077",
+    "kind": "physical_window_segmentation",
+    "public_audit": "docs/TIME-BASIS-WINDOW-B077.json",
+    "new_sources": 0,
     "new_questions": 0,
     "updated_questions": 1,
     "new_rules": 0,
     "new_cases": 0,
-    "reverified_naoj": 122,
-    "new_dut1_samples": 31,
-    "prior_ci": 48706453814,
+    "actual_js_checks": {
+      "fixtures": 16,
+      "cases": 360,
+      "sliceCount": 720,
+      "supportCount": 2124,
+      "invalid": 6
+    },
+    "prior_ci": 48706884978,
     "prior_ci_status": "completed",
-    "ci": "b076_pending",
-    "first_tool_utc": "2026-12-11T03:32:46.541Z",
-    "seal_utc": "2026-12-11T03:34:58.181Z"
+    "ci": "b077_pending",
+    "seal_utc": "2026-12-11T03:36:28.721Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",

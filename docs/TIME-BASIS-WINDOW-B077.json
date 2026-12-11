@@ -1,0 +1,30 @@
+{
+  "schema": "meihua-time-basis-window-b077",
+  "date": "2026-12-11",
+  "prior": {
+    "head": "8c5523ef393389863483f6bc8821d422ab374af5",
+    "run": 48706884978,
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "design": {
+    "physical": "Partition original UTC+8 event into chronological civil-minute slices, explicit 7200-second resource cap. Each slice keeps physical UTC interval and B074 result; outside coverage retained as unresolved, not dropped.",
+    "support": "For each corrected clock segment [s,e) and caller correction envelope [lo,hi], retain marginal possible physical support intersection [s-hi,e-lo) with slice. Tick=1/15s. No joint feasibility claim or cross-basis Cartesian product. All supplied bounds must cover whole event; not estimated from a point.",
+    "term": "Same physical minute reference; published two-minute uncertainty unchanged; no solar-clock shift of terms.",
+    "compatibility": "Separate module, B074 unchanged; no runtime integration/default change."
+  },
+  "actualV8Preflight": {
+    "fixtures": 16,
+    "cases": 360,
+    "sliceCount": 720,
+    "supportCount": 2124,
+    "invalid": 6
+  },
+  "limits": [
+    "Not full joint correlation across time bases, offset variables, or term uncertainties.",
+    "UTC+8, 2025–2026 civil input only, max two hours; no historical rules or prediction.",
+    "No automatic E/DUT1 bound generation; supplied ranges are synthetic in tests.",
+    "CI pending at sealing."
+  ],
+  "next": "Verify B077 exact CI; independently audit common-correction constraints before any joint cross-basis pairing, expand historical source checks, then return to B067 strength and calendar expansion as parallel work."
+}

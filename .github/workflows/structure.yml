@@ -69,6 +69,9 @@ jobs:
       - name: Explicit late zi date candidate regression
         run: node tests/time-basis-late-zi.test.mjs
 
+      - name: Physical window segmentation regression
+        run: node tests/time-basis-window.test.mjs
+
   browser:
     runs-on: ubuntu-24.04
     timeout-minutes: 12
