@@ -228,9 +228,12 @@
     "docs/DAY-RESPONSE-VARIANT-B089.json",
     "docs/batches/B089-DAY-RESPONSE-VARIANT.md",
     "docs/CASE-TIME-EVIDENCE-B090.json",
-    "docs/batches/B090-CASE-TIME-EVIDENCE.md"
+    "docs/batches/B090-CASE-TIME-EVIDENCE.md",
+    "scripts/audit-body-use-strength-grid.mjs",
+    "docs/BODY-USE-STRENGTH-SENSITIVITY-B091.json",
+    "docs/batches/B091-BODY-USE-STRENGTH-SENSITIVITY.md"
   ],
-  "next": "Seek independently dated historical time records and primary witness for variants; keep calendar priority unresolved; consider sensitivity analysis on declared synthetic casting grid.",
+  "next": "Verify B091 exact CI; continue independently dated historical time sources and version witness; examine candidate strength mechanisms without adopting weights; maintain private study.",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -243,7 +246,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b089_full_ci_passed_b090_research_only",
+    "validation": "b090_full_ci_passed_b091_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -274,11 +277,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b090_pending",
+    "status": "b091_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "d02d7ea6fe5ee702a0ab6cd07807c1e7edde4e38",
-      "run": 48714822827,
+      "commit": "42a3f5119b0e7cdad1aa9a5a6308f828237d8240",
+      "run": 48715354545,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -316,27 +319,23 @@
     }
   },
   "last_batch": {
-    "id": "B090",
-    "kind": "case_time_evidence",
-    "public_audit": "docs/CASE-TIME-EVIDENCE-B090.json",
+    "id": "B091",
+    "kind": "body_use_strength_sensitivity",
+    "public_audit": "docs/BODY-USE-STRENGTH-SENSITIVITY-B091.json",
     "new_sources": 0,
     "new_questions": 0,
-    "updated_questions": 2,
+    "updated_questions": 1,
     "new_rules": 0,
     "new_cases": 0,
     "actual_js_checks": {
-      "caseRows": 15,
-      "counts": {
-        "four_numeric_labels": 6,
-        "day_ganzhi_hour": 5,
-        "season_hour": 1,
-        "no_absolute_calendar_labels": 3
-      },
-      "dayReferences": 5
+      "samples": 13140,
+      "boundary": 144,
+      "independentFormulaChecks": 13284,
+      "ambiguousBoundary": 72
     },
-    "prior_ci": 48714822827,
-    "ci": "b090_pending",
-    "seal_utc": "2026-12-11T04:43:13.975Z"
+    "prior_ci": 48715354545,
+    "ci": "b091_pending",
+    "seal_utc": "2026-12-11T04:46:11.467Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",

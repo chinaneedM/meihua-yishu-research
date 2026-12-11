@@ -1,0 +1,514 @@
+{
+  "schema": "meihua-body-use-strength-sensitivity-b091",
+  "date": "2026-12-11",
+  "base": "42a3f5119b0e7cdad1aa9a5a6308f828237d8240",
+  "priorCi": 48715354545,
+  "execution": "Actual JavaScript run in tool isolate with module sources loaded at exact base; stored standalone Node reproduction script; no new automated CI test claim.",
+  "source": "scripts/audit-body-use-strength-grid.mjs",
+  "result": {
+    "policy": {
+      "yearPolicy": "lunar_new_year",
+      "dayPolicy": "midnight",
+      "leapPolicy": "named",
+      "offsetMinutes": 480
+    },
+    "roles": {
+      "residuePolicy": "six",
+      "mutualPolicy": "ordinary",
+      "rolePolicy": "standard"
+    },
+    "range": "2025-01-01 through 2027-12-31, 00:00,02:00,...22:00 UTC+08 every civil day",
+    "checks": 13284,
+    "total": {
+      "samples": 13140,
+      "ambiguousJie": 0,
+      "lunarDay": {
+        "body": 1022,
+        "use": 971,
+        "either": 1820,
+        "anyOfEight": 5076
+      },
+      "jieDay": {
+        "bodyAny": 986,
+        "useAny": 933,
+        "eitherAny": 1763,
+        "bodyAll": 986,
+        "useAll": 933,
+        "eitherAll": 1763,
+        "anyOfEightAny": 5135
+      },
+      "lunarJie": {
+        "bodyAny": 250,
+        "useAny": 167,
+        "eitherAny": 382,
+        "anyOfEightAny": 1057
+      },
+      "lunarJieAnyDifference": {
+        "bodyAny": 1574,
+        "useAny": 1452,
+        "eitherAny": 1947
+      }
+    },
+    "years": {
+      "2025": {
+        "samples": 4380,
+        "ambiguousJie": 0,
+        "lunarDay": {
+          "body": 348,
+          "use": 329,
+          "either": 614,
+          "anyOfEight": 1692
+        },
+        "jieDay": {
+          "bodyAny": 313,
+          "useAny": 298,
+          "eitherAny": 565,
+          "bodyAll": 313,
+          "useAll": 298,
+          "eitherAll": 565,
+          "anyOfEightAny": 1740
+        },
+        "lunarJie": {
+          "bodyAny": 81,
+          "useAny": 44,
+          "eitherAny": 116,
+          "anyOfEightAny": 358
+        },
+        "lunarJieAnyDifference": {
+          "bodyAny": 683,
+          "useAny": 645,
+          "eitherAny": 844
+        }
+      },
+      "2026": {
+        "samples": 4380,
+        "ambiguousJie": 0,
+        "lunarDay": {
+          "body": 336,
+          "use": 318,
+          "either": 595,
+          "anyOfEight": 1644
+        },
+        "jieDay": {
+          "bodyAny": 322,
+          "useAny": 308,
+          "eitherAny": 575,
+          "bodyAll": 322,
+          "useAll": 308,
+          "eitherAll": 575,
+          "anyOfEightAny": 1644
+        },
+        "lunarJie": {
+          "bodyAny": 114,
+          "useAny": 85,
+          "eitherAny": 183,
+          "anyOfEightAny": 469
+        },
+        "lunarJieAnyDifference": {
+          "bodyAny": 548,
+          "useAny": 485,
+          "eitherAny": 683
+        }
+      },
+      "2027": {
+        "samples": 4380,
+        "ambiguousJie": 0,
+        "lunarDay": {
+          "body": 338,
+          "use": 324,
+          "either": 611,
+          "anyOfEight": 1740
+        },
+        "jieDay": {
+          "bodyAny": 351,
+          "useAny": 327,
+          "eitherAny": 623,
+          "bodyAll": 351,
+          "useAll": 327,
+          "eitherAll": 623,
+          "anyOfEightAny": 1751
+        },
+        "lunarJie": {
+          "bodyAny": 55,
+          "useAny": 38,
+          "eitherAny": 83,
+          "anyOfEightAny": 230
+        },
+        "lunarJieAnyDifference": {
+          "bodyAny": 343,
+          "useAny": 322,
+          "eitherAny": 420
+        }
+      }
+    },
+    "boundary": {
+      "description": "Separate targeted samples, not added to regular grid percentages",
+      "offsetsFromPublishedMinute": [
+        -2,
+        -1,
+        0,
+        1
+      ],
+      "terms": 36,
+      "metrics": {
+        "samples": 144,
+        "ambiguousJie": 72,
+        "lunarDay": {
+          "body": 16,
+          "use": 8,
+          "either": 24,
+          "anyOfEight": 48
+        },
+        "jieDay": {
+          "bodyAny": 16,
+          "useAny": 10,
+          "eitherAny": 26,
+          "bodyAll": 8,
+          "useAll": 6,
+          "eitherAll": 14,
+          "anyOfEightAny": 64
+        },
+        "lunarJie": {
+          "bodyAny": 6,
+          "useAny": 6,
+          "eitherAny": 12,
+          "anyOfEightAny": 36
+        },
+        "lunarJieAnyDifference": {
+          "bodyAny": 45,
+          "useAny": 51,
+          "eitherAny": 66
+        }
+      }
+    },
+    "examples": {
+      "jieDayBody": {
+        "date": "2025-01-01",
+        "hour": 0,
+        "minute": 0,
+        "input": [
+          5,
+          12,
+          2,
+          1
+        ],
+        "body": "离",
+        "use": "震",
+        "lunarBranch": "丑",
+        "dayBranch": "午",
+        "jieBranches": [
+          "子"
+        ],
+        "bodyStates": [
+          {
+            "columnId": "actual_lunar_named_month",
+            "state": "未明列"
+          },
+          {
+            "columnId": "effective_lunar_named_month",
+            "state": "未明列"
+          },
+          {
+            "columnId": "physical_jie_month_0",
+            "state": "衰"
+          },
+          {
+            "columnId": "actual_day_label",
+            "state": "旺"
+          },
+          {
+            "columnId": "effective_day_label",
+            "state": "旺"
+          }
+        ],
+        "useStates": [
+          {
+            "columnId": "actual_lunar_named_month",
+            "state": "未明列"
+          },
+          {
+            "columnId": "effective_lunar_named_month",
+            "state": "未明列"
+          },
+          {
+            "columnId": "physical_jie_month_0",
+            "state": "未明列"
+          },
+          {
+            "columnId": "actual_day_label",
+            "state": "未明列"
+          },
+          {
+            "columnId": "effective_day_label",
+            "state": "未明列"
+          }
+        ]
+      },
+      "lunarJieBody": {
+        "date": "2025-01-01",
+        "hour": 4,
+        "minute": 0,
+        "input": [
+          5,
+          12,
+          2,
+          3
+        ],
+        "body": "坎",
+        "use": "离",
+        "lunarBranch": "丑",
+        "dayBranch": "午",
+        "jieBranches": [
+          "子"
+        ],
+        "bodyStates": [
+          {
+            "columnId": "actual_lunar_named_month",
+            "state": "衰"
+          },
+          {
+            "columnId": "effective_lunar_named_month",
+            "state": "衰"
+          },
+          {
+            "columnId": "physical_jie_month_0",
+            "state": "旺"
+          },
+          {
+            "columnId": "actual_day_label",
+            "state": "未明列"
+          },
+          {
+            "columnId": "effective_day_label",
+            "state": "未明列"
+          }
+        ],
+        "useStates": [
+          {
+            "columnId": "actual_lunar_named_month",
+            "state": "未明列"
+          },
+          {
+            "columnId": "effective_lunar_named_month",
+            "state": "未明列"
+          },
+          {
+            "columnId": "physical_jie_month_0",
+            "state": "衰"
+          },
+          {
+            "columnId": "actual_day_label",
+            "state": "旺"
+          },
+          {
+            "columnId": "effective_day_label",
+            "state": "旺"
+          }
+        ]
+      },
+      "lunarDayBody": {
+        "date": "2025-01-06",
+        "hour": 10,
+        "minute": 0,
+        "input": [
+          5,
+          12,
+          7,
+          6
+        ],
+        "body": "坎",
+        "use": "坤",
+        "lunarBranch": "丑",
+        "dayBranch": "亥",
+        "jieBranches": [
+          "丑"
+        ],
+        "bodyStates": [
+          {
+            "columnId": "actual_lunar_named_month",
+            "state": "衰"
+          },
+          {
+            "columnId": "effective_lunar_named_month",
+            "state": "衰"
+          },
+          {
+            "columnId": "physical_jie_month_0",
+            "state": "衰"
+          },
+          {
+            "columnId": "actual_day_label",
+            "state": "旺"
+          },
+          {
+            "columnId": "effective_day_label",
+            "state": "旺"
+          }
+        ],
+        "useStates": [
+          {
+            "columnId": "actual_lunar_named_month",
+            "state": "旺"
+          },
+          {
+            "columnId": "effective_lunar_named_month",
+            "state": "旺"
+          },
+          {
+            "columnId": "physical_jie_month_0",
+            "state": "旺"
+          },
+          {
+            "columnId": "actual_day_label",
+            "state": "未明列"
+          },
+          {
+            "columnId": "effective_day_label",
+            "state": "未明列"
+          }
+        ]
+      },
+      "lunarDayUse": {
+        "date": "2025-01-09",
+        "hour": 6,
+        "minute": 0,
+        "input": [
+          5,
+          12,
+          10,
+          4
+        ],
+        "body": "离",
+        "use": "艮",
+        "lunarBranch": "丑",
+        "dayBranch": "寅",
+        "jieBranches": [
+          "丑"
+        ],
+        "bodyStates": [
+          {
+            "columnId": "actual_lunar_named_month",
+            "state": "未明列"
+          },
+          {
+            "columnId": "effective_lunar_named_month",
+            "state": "未明列"
+          },
+          {
+            "columnId": "physical_jie_month_0",
+            "state": "未明列"
+          },
+          {
+            "columnId": "actual_day_label",
+            "state": "未明列"
+          },
+          {
+            "columnId": "effective_day_label",
+            "state": "未明列"
+          }
+        ],
+        "useStates": [
+          {
+            "columnId": "actual_lunar_named_month",
+            "state": "旺"
+          },
+          {
+            "columnId": "effective_lunar_named_month",
+            "state": "旺"
+          },
+          {
+            "columnId": "physical_jie_month_0",
+            "state": "旺"
+          },
+          {
+            "columnId": "actual_day_label",
+            "state": "衰"
+          },
+          {
+            "columnId": "effective_day_label",
+            "state": "衰"
+          }
+        ]
+      },
+      "ambiguousJie": {
+        "date": "2025-01-05",
+        "hour": 10,
+        "minute": 32,
+        "input": [
+          5,
+          12,
+          6,
+          6
+        ],
+        "body": "巽",
+        "use": "艮",
+        "lunarBranch": "丑",
+        "dayBranch": "戌",
+        "jieBranches": [
+          "子",
+          "丑"
+        ],
+        "bodyStates": [
+          {
+            "columnId": "actual_lunar_named_month",
+            "state": "未明列"
+          },
+          {
+            "columnId": "effective_lunar_named_month",
+            "state": "未明列"
+          },
+          {
+            "columnId": "physical_jie_month_0",
+            "state": "未明列"
+          },
+          {
+            "columnId": "physical_jie_month_1",
+            "state": "未明列"
+          },
+          {
+            "columnId": "actual_day_label",
+            "state": "未明列"
+          },
+          {
+            "columnId": "effective_day_label",
+            "state": "未明列"
+          }
+        ],
+        "useStates": [
+          {
+            "columnId": "actual_lunar_named_month",
+            "state": "旺"
+          },
+          {
+            "columnId": "effective_lunar_named_month",
+            "state": "旺"
+          },
+          {
+            "columnId": "physical_jie_month_0",
+            "state": "未明列"
+          },
+          {
+            "columnId": "physical_jie_month_1",
+            "state": "旺"
+          },
+          {
+            "columnId": "actual_day_label",
+            "state": "旺"
+          },
+          {
+            "columnId": "effective_day_label",
+            "state": "旺"
+          }
+        ]
+      }
+    }
+  },
+  "limits": [
+    "Synthetic equally spaced dates and hour representatives, not real practitioner distribution.",
+    "One declared set of casting policies, not adopted historical rules.",
+    "Only actual body/use in main hexagram; no mutual/changed roles adjudication.",
+    "Only explicit 旺/衰 opposite counted as conflict; 未明列 not neutral or numeric zero.",
+    "Jie candidates retained; targeted 144 boundary samples separately counted; do not add to regular grid denominator.",
+    "No outcome data, inference of efficacy, calibration, or month/day priority."
+  ]
+}
