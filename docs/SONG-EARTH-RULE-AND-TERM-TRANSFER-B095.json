@@ -1,0 +1,297 @@
+{
+  "schema": "meihua-song-earth-rule-and-term-transfer-b095",
+  "date": "2026-12-11",
+  "base": "b26dd34049c4655c51929d9fa15b8711f67fe65d",
+  "priorCI": {
+    "run": 48723002708,
+    "conclusion": "success",
+    "jobs": [
+      149773724013,
+      149773724276
+    ]
+  },
+  "sources": [
+    "MH-S-0141",
+    "MH-S-0142",
+    "MH-S-0143",
+    "MH-S-0144",
+    "MH-S-0145",
+    "MH-S-0146",
+    "MH-S-0147",
+    "MH-S-0148"
+  ],
+  "observedImages": [
+    {
+      "ref": "turn105533view6",
+      "page": 4
+    },
+    {
+      "ref": "turn105533view7",
+      "page": 5
+    },
+    {
+      "ref": "turn103450view2",
+      "page": 134,
+      "kind": "modern_typeset"
+    }
+  ],
+  "failedImages": [
+    "turn105533view4",
+    "turn105533view5",
+    "turn604213view2",
+    "turn604213view3"
+  ],
+  "unresolvedAccess": [
+    "turn369546view1"
+  ],
+  "calendarArithmetic": [
+    {
+      "name": "崇天",
+      "D": 10590,
+      "S": 36,
+      "Y": 3867940,
+      "Q": [
+        15,
+        5314,
+        6
+      ],
+      "P": [
+        3,
+        462,
+        30
+      ],
+      "yearDays": 365.2445703493862,
+      "qiDays": 15.501809883537929,
+      "preDays": 3.0437047529115517,
+      "expectedQi": 15.218523764557759,
+      "earthDays": 18.26222851746931,
+      "qiEquality": false,
+      "preEquality": true,
+      "sourceQiYearErrorDays": 6.798866855524079
+    },
+    {
+      "name": "观天",
+      "D": 12030,
+      "S": 36,
+      "Y": 4393880,
+      "Q": [
+        15,
+        2628,
+        12
+      ],
+      "P": [
+        3,
+        525,
+        24
+      ],
+      "yearDays": 365.2435577722361,
+      "qiDays": 15.21848157384317,
+      "preDays": 3.043696314768634,
+      "expectedQi": 15.21848157384317,
+      "earthDays": 18.262177888611802,
+      "qiEquality": true,
+      "preEquality": true,
+      "sourceQiYearErrorDays": 0
+    },
+    {
+      "name": "纪元",
+      "D": 7290,
+      "S": 60,
+      "Y": 2662626,
+      "Q": [
+        15,
+        1592,
+        45
+      ],
+      "P": [
+        3,
+        318,
+        33
+      ],
+      "yearDays": 365.24362139917696,
+      "qiDays": 15.218484224965707,
+      "preDays": 3.0436968449931414,
+      "expectedQi": 15.218484224965707,
+      "earthDays": 18.26218106995885,
+      "qiEquality": true,
+      "preEquality": true,
+      "sourceQiYearErrorDays": 0
+    }
+  ],
+  "correctionCandidates": {
+    "chongQiDerived": [
+      15,
+      2314,
+      6
+    ],
+    "note": "仅按岁周、土王策及中盈分反推，不称古本字误已裁定",
+    "guanQiVariant": [
+      15,
+      2628,
+      11
+    ],
+    "note2": "集成录文11，宋史12，自洽支持12但需原页"
+  },
+  "modernTransfer": {
+    "input": "docs/CALENDAR-2027-OFFICIAL-FIXTURES-B084.json terms; UTC+8; prior data, no fresh official page retrieval",
+    "formulas": [
+      "seasonal last jie + 12.17475d",
+      "seasonal last midqi - 3.0436875d",
+      "next season start - 18.262125d"
+    ],
+    "scope": "假设性机械移植，非古历重建；分钟输入，显示截至分钟，不主张秒级观测精度",
+    "rows": [
+      {
+        "jie": "小寒",
+        "mid": "大寒",
+        "next": "立春",
+        "termMinutes": [
+          "2027-01-05 22:10",
+          "2027-01-20 15:30",
+          "2027-02-04 09:46"
+        ],
+        "startsUtcMs": [
+          1800210098400,
+          1800167225400,
+          1800127712400
+        ],
+        "startDisplayUTC8": [
+          "2027-01-18 02:21",
+          "2027-01-17 14:27",
+          "2027-01-17 03:28"
+        ],
+        "spreadHours": 22.885,
+        "earthDurationDays": [
+          17.308583333333335,
+          17.80479861111111,
+          18.262125
+        ],
+        "ABhours": 11.909166666666666,
+        "BChours": 10.975833333333334
+      },
+      {
+        "jie": "清明",
+        "mid": "谷雨",
+        "next": "立夏",
+        "termMinutes": [
+          "2027-04-05 08:17",
+          "2027-04-20 15:18",
+          "2027-05-06 01:25"
+        ],
+        "startsUtcMs": [
+          1807936118400,
+          1807942505400,
+          1807960052400
+        ],
+        "startDisplayUTC8": [
+          "2027-04-17 12:28",
+          "2027-04-17 14:15",
+          "2027-04-17 19:07"
+        ],
+        "spreadHours": 6.648333333333333,
+        "earthDurationDays": [
+          18.53913888888889,
+          18.465215277777776,
+          18.262125
+        ],
+        "ABhours": -1.7741666666666667,
+        "BChours": -4.8741666666666665
+      },
+      {
+        "jie": "小暑",
+        "mid": "大暑",
+        "next": "立秋",
+        "termMinutes": [
+          "2027-07-07 15:37",
+          "2027-07-23 09:05",
+          "2027-08-08 01:27"
+        ],
+        "startsUtcMs": [
+          1815997718400,
+          1816041725400,
+          1816081772400
+        ],
+        "startDisplayUTC8": [
+          "2027-07-19 19:48",
+          "2027-07-20 08:02",
+          "2027-07-20 19:09"
+        ],
+        "spreadHours": 23.348333333333333,
+        "earthDurationDays": [
+          19.234972222222222,
+          18.725631944444444,
+          18.262125
+        ],
+        "ABhours": -12.224166666666667,
+        "BChours": -11.124166666666667
+      },
+      {
+        "jie": "寒露",
+        "mid": "霜降",
+        "next": "立冬",
+        "termMinutes": [
+          "2027-10-08 20:17",
+          "2027-10-23 23:33",
+          "2027-11-07 23:39"
+        ],
+        "startsUtcMs": [
+          1824049718400,
+          1824042605400,
+          1824024092400
+        ],
+        "startDisplayUTC8": [
+          "2027-10-21 00:28",
+          "2027-10-20 22:30",
+          "2027-10-20 17:21"
+        ],
+        "spreadHours": 7.118333333333333,
+        "earthDurationDays": [
+          17.965527777777776,
+          18.047854166666667,
+          18.262125
+        ],
+        "ABhours": 1.9758333333333333,
+        "BChours": 5.1425
+      }
+    ]
+  },
+  "checks": {
+    "threePreEqual": true,
+    "chongQiMismatch": true,
+    "chongDerivedQiMatches": true,
+    "chongHalfQiRemainder": true,
+    "guanQiMatches": true,
+    "guanVariantMismatch": true,
+    "jiQiMatches": true,
+    "jiTaiQuarter": true,
+    "allPreSpreadUnder2Sec": true,
+    "modernFourDistinct": true,
+    "modernSummerMax": true,
+    "fixedC": true,
+    "idealEquivalence": true
+  },
+  "meihuaRecheck": [
+    {
+      "ref": "turn418301view4",
+      "lines": "517,523"
+    },
+    {
+      "ref": "turn113949view2",
+      "lines": "227–231"
+    }
+  ],
+  "limits": [
+    "原刻元史/授时历故尚未取得。",
+    "宋史目标页截图失败，PDF抽取文本不能冒充目验。",
+    "第三梅花古本未取得。",
+    "历史数理一致不代表占验有效。",
+    "不更动软件。"
+  ],
+  "next": "继续校勘崇天历气策5314/2314及观天历气策秒11/12原页，元史与授时历故原刻按可得性补核；重点寻找梅花卷三並無/並也独立古本并区分朔月、节月与土王的证据，不据历书等价式固化默认规则。",
+  "timing": {
+    "t0": "2026-12-11T05:58:10.995Z",
+    "sealUtc": "2026-12-11T06:02:03.239Z",
+    "recoveryEnd": "not separately sampled",
+    "note": "工具UTC墙钟；非纯思考耗时，外部检索与等待包含其中。"
+  }
+}
