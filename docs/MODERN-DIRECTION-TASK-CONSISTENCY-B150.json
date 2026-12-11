@@ -1,0 +1,209 @@
+{
+  "schema": "meihua-modern-direction-task-consistency-b150",
+  "date": "2026-12-11",
+  "base": "0e5542b26594b9499095719d147d2e0e176140cf",
+  "priorCI": {
+    "run": 48802713959,
+    "conclusion": "success"
+  },
+  "sourceIds": {
+    "1076": "MH-S-0265",
+    "1078": "MH-S-0266",
+    "1079": "MH-S-0251",
+    "1082": "MH-S-0252",
+    "1098": "MH-S-0256",
+    "1100": "MH-S-0257",
+    "1101": "MH-S-0258",
+    "1102": "MH-S-0259",
+    "1104": "MH-S-0260",
+    "1105": "MH-S-0261",
+    "1106": "MH-S-0262",
+    "1109": "MH-S-0263",
+    "1122": "MH-S-0264",
+    "1132": "MH-S-0254",
+    "1139": "MH-S-0253",
+    "2122": "MH-S-0255"
+  },
+  "additionalRechecks": [
+    "MH-S-0250",
+    "MH-S-0059"
+  ],
+  "rows": [
+    {
+      "trigram": "乾",
+      "traditional": 315,
+      "lost": 135,
+      "fangdao": 135,
+      "career": 135,
+      "travel": 135,
+      "source": "MH-S-0256"
+    },
+    {
+      "trigram": "坤",
+      "traditional": 225,
+      "lost": 45,
+      "fangdao": 45,
+      "career": 45,
+      "travel": 45,
+      "source": "MH-S-0257"
+    },
+    {
+      "trigram": "震",
+      "traditional": 90,
+      "lost": 270,
+      "fangdao": 90,
+      "career": 270,
+      "travel": 270,
+      "source": "MH-S-0258"
+    },
+    {
+      "trigram": "巽",
+      "traditional": 135,
+      "lost": 315,
+      "fangdao": 315,
+      "career": 315,
+      "travel": 315,
+      "source": "MH-S-0259"
+    },
+    {
+      "trigram": "坎",
+      "traditional": 0,
+      "lost": 180,
+      "fangdao": 180,
+      "career": 180,
+      "travel": 180,
+      "source": "MH-S-0260"
+    },
+    {
+      "trigram": "离",
+      "traditional": 180,
+      "lost": 0,
+      "fangdao": 180,
+      "career": 0,
+      "travel": 0,
+      "source": "MH-S-0261"
+    },
+    {
+      "trigram": "艮",
+      "traditional": 45,
+      "lost": 225,
+      "fangdao": 225,
+      "career": 225,
+      "travel": null,
+      "source": "MH-S-0262"
+    },
+    {
+      "trigram": "兑",
+      "traditional": 270,
+      "lost": 90,
+      "fangdao": 90,
+      "career": 270,
+      "travel": 270,
+      "source": "MH-S-0263"
+    }
+  ],
+  "counts": {
+    "fangdao": {
+      "same": 2,
+      "opposite": 6,
+      "missing": 0
+    },
+    "career": {
+      "same": 1,
+      "opposite": 7,
+      "missing": 0
+    },
+    "travel": {
+      "same": 1,
+      "opposite": 6,
+      "missing": 1
+    }
+  },
+  "frame": [
+    {
+      "heading": 0,
+      "reversedMatches": 8
+    },
+    {
+      "heading": 45,
+      "reversedMatches": 0
+    },
+    {
+      "heading": 90,
+      "reversedMatches": 0
+    },
+    {
+      "heading": 135,
+      "reversedMatches": 0
+    },
+    {
+      "heading": 180,
+      "reversedMatches": 0
+    },
+    {
+      "heading": 225,
+      "reversedMatches": 0
+    },
+    {
+      "heading": 270,
+      "reversedMatches": 0
+    },
+    {
+      "heading": 315,
+      "reversedMatches": 0
+    }
+  ],
+  "formalCases": {
+    "noThird": {
+      "changed": [
+        "乾",
+        "艮"
+      ],
+      "originalMoving": "坤",
+      "changedMoving": "艮",
+      "standardDirections": [
+        225,
+        45
+      ],
+      "reported": [
+        45,
+        315
+      ]
+    },
+    "familySecond": {
+      "changed": [
+        "巽",
+        "乾"
+      ],
+      "originalMoving": "离",
+      "changedMoving": "乾",
+      "opposite": [
+        0,
+        135
+      ]
+    }
+  },
+  "checks": [
+    "方道6反2正",
+    "求名7反1正",
+    "出行6反1正1缺",
+    "面北才使八方全反",
+    "南北镜像仅南北两卦等180",
+    "否三变遁",
+    "家人二变小畜",
+    "否三用坤艮标准西南东北，不是东北西北",
+    "离乾对宫为坎巽"
+  ],
+  "limitations": [
+    "全为现代网页，未重获古籍影像；舒淡录文重获turn336670view2 L212–216为传统方向，不独立古本。",
+    "同作者同网站不计独立谱系或效验；网页所示日期非历史快照。",
+    "无法确定反向标原文的底本；无前瞻效验。",
+    "部分入口失败：turn336670view3/4及turn457094view0/1，后由正确直链与目录取得目标正文。"
+  ],
+  "timing": {
+    "firstToolUtc": "2026-12-11T14:34:46.241Z",
+    "sealUtc": "2026-12-11T14:37:06.947Z",
+    "scope": "工具时钟，恢复结束单独时点缺测；非纯推理时长"
+  },
+  "next": "继续：现代注解的方道、坐向、来向、目标位及条件对宫分立；追查其反向失物标原文的早期底本（尚无）、同作者八卦方道混用及用卦条件，复核古籍求名与八卦属类方道、坐向语义，不以现代派别覆盖古法；继续预设隐藏物词表及前瞻设计、非疾病明确动侧独立古例；求财及字、第三汉文正文、26争议古例、零侧、中原音韻何、星表、日本注释待查；软件冻结。"
+}
