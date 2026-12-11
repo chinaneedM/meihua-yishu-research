@@ -300,9 +300,12 @@
     "docs/batches/B117-DIRECTION-PARTITION-SCOPE.md",
     "scripts/audit-direction-partition-scope.mjs",
     "docs/DIRECTION-WITNESS-VARIANTS-B118.json",
-    "docs/batches/B118-DIRECTION-WITNESS-VARIANTS.md"
+    "docs/batches/B118-DIRECTION-WITNESS-VARIANTS.md",
+    "docs/WIND-BIRD-SOUND-DIRECTION-B119.json",
+    "docs/batches/B119-WIND-BIRD-SOUND-DIRECTION.md",
+    "scripts/audit-observation-channel-ambiguity.mjs"
   ],
-  "next": "继续方位专题的版本与测量边界：查独立早期见证老人从/往异文、方位图花甲来语义及编纂层，核风鸟声目标页与方应原文，区分来向、所在、运动、坐立、观察原点及无法识别情形；借物二三异文继续保留，韩国后册原PDF仍阻，独立星表自行与授权私人余项并行，不改软件。",
+  "next": "继续起卦输入选择与方应独立性：核卷二动静/向背/三要十应中先见、近耳目、起念、外应缺失的规则及早期见证，建立事前记录与冲突保留候选；追查鸟占艮北及水声异文独立传本、花甲来语义；福井越国文库线索待直接馆目，源津1587/豊興堂1645与韩二册仍未取原页；独立星表及私人余项并行，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -315,7 +318,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b117_full_ci_passed_b118_research_only",
+    "validation": "b118_full_ci_passed_b119_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -346,11 +349,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b118_pending",
+    "status": "b119_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "12075e5df3318287c00c0ce226f52dd4a4251cfe",
-      "run": 48748265370,
+      "commit": "9ea98ffaa694ad23744b51e1f18dd385746570f3",
+      "run": 48751693560,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -388,20 +391,19 @@
     }
   },
   "last_batch": {
-    "id": "B118",
-    "kind": "direction_witness_variants",
-    "public_audit": "docs/DIRECTION-WITNESS-VARIANTS-B118.json",
-    "new_sources": 0,
+    "id": "B119",
+    "kind": "wind_bird_sound_direction",
+    "public_audit": "docs/WIND-BIRD-SOUND-DIRECTION-B119.json",
+    "new_sources": 1,
     "new_questions": 0,
-    "updated_questions": 3,
+    "updated_questions": 5,
     "new_rules": 0,
     "new_cases": 0,
-    "updated_cases": 1,
-    "current_target_images": 21,
-    "actual_js_checks": 9,
-    "prior_ci": 48748265370,
-    "ci": "b118_pending",
-    "seal_utc": "2026-12-11T09:11:03.127Z"
+    "current_target_images": 14,
+    "actual_js_checks": 12,
+    "prior_ci": 48751693560,
+    "ci": "b119_pending",
+    "seal_utc": "2026-12-11T09:17:25.515Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -474,5 +476,6 @@
   "verification_receipt_audit_B115": "本轮实得梅文鼎本书卷二目标录文及现行梅花端法五例、风鸟声、方应条文；无新原页。形式复算独立字符串与位掩码一致。沈括目标段未命中，未追认未取证据。",
   "verification_receipt_audit_B116": "本轮实际取得沈括卷七维基及卷二十四识典、考工记、周礼注疏删翼及NOAA两页，梅花卷一三指定段；ctext注疏打开失败，零新增古籍原页。",
   "verification_receipt_audit_B117": "现场实得季本、梅花卷一三、星历考原、协纪辨方书录文；无新增原页。协纪维基find未命中，识典L37–41已取得；不计新古籍实物。",
-  "verification_receipt_audit_B118": "现场21目标页（庆应6、文明7、韩国8）另1目录页；季本、维基卷一录文；韩二馆目原PDF失败，未新增独立实物或确认旧全册覆盖。"
+  "verification_receipt_audit_B118": "现场21目标页（庆应6、文明7、韩国8）另1目录页；季本、维基卷一录文；韩二馆目原PDF失败，未新增独立实物或确认旧全册覆盖。",
+  "verification_receipt_audit_B119": "实际现场14目标页（庆应3、文明7、韩4）另2非目标；文明28截图失败，韩二PDF、龙谷馆页/清单、福井NDL直达失败；季本及维基录文重获，新增福井馆目线索非正文见证。"
 }
