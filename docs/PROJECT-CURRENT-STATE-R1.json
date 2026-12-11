@@ -257,9 +257,12 @@
     "docs/batches/B101-KOREAN-WITNESS-AND-CASE-MUTUAL-SELECTION.md",
     "scripts/audit-case-mutual-selection.mjs",
     "docs/KOREAN-FIRST-VOLUME-INDEX-AND-MUTUAL-COUNTEREXAMPLES-B102.json",
-    "docs/batches/B102-KOREAN-FIRST-VOLUME-INDEX-AND-MUTUAL-COUNTEREXAMPLES.md"
+    "docs/batches/B102-KOREAN-FIRST-VOLUME-INDEX-AND-MUTUAL-COUNTEREXAMPLES.md",
+    "docs/ROLE-TASK-SCOPE-AND-TRANSCRIPTION-B103.json",
+    "docs/batches/B103-ROLE-TASK-SCOPE-AND-TRANSCRIPTION.md",
+    "scripts/audit-mutual-role-divergence.mjs"
   ],
-  "next": "尝试韩国第一册53目标图像及第二、三册公开原件；以17–28五卷目录作定位而非正文证据，继续对校交易、响应歌、四列表；专题区分取象、体用生克、用互变时序，比较同结构不同问事与体互选择条件；不改软件默认。",
+  "next": "优先按断法任务分层建立可复核案例标注（占事、起卦输入、取象、吉凶、阶段、应期、外应与事理）；对照先后天爻辞与占卜总诀、物数另取体的适用范围；韩国后册及缺页作为并行受阻项，继续合法原页定位，不据残缺录文改默认。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -272,7 +275,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b101_full_ci_passed_b102_research_only",
+    "validation": "b102_full_ci_passed_b103_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -303,11 +306,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b102_pending",
+    "status": "b103_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "19bdaf743b37dbb992466101e3becd7194748be1",
-      "run": 48730522649,
+      "commit": "aecd782885c78d8119360db81a109783ea42a02e",
+      "run": 48731183625,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -345,18 +348,18 @@
     }
   },
   "last_batch": {
-    "id": "B102",
-    "kind": "korean_first_volume_index_and_mutual_counterexamples",
-    "public_audit": "docs/KOREAN-FIRST-VOLUME-INDEX-AND-MUTUAL-COUNTEREXAMPLES-B102.json",
-    "new_sources": 0,
+    "id": "B103",
+    "kind": "role_task_scope_and_transcription",
+    "public_audit": "docs/ROLE-TASK-SCOPE-AND-TRANSCRIPTION-B103.json",
+    "new_sources": 2,
     "new_questions": 0,
-    "updated_questions": 8,
+    "updated_questions": 6,
     "new_rules": 0,
     "new_cases": 0,
-    "actual_js_checks": 9,
-    "prior_ci": 48730522649,
-    "ci": "b102_pending",
-    "seal_utc": "2026-12-11T06:48:09.255Z"
+    "actual_js_checks": 5,
+    "prior_ci": 48731183625,
+    "ci": "b103_pending",
+    "seal_utc": "2026-12-11T06:53:43.954Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -413,5 +416,6 @@
   "verification_receipt_audit_B099": "庆应物理15–41实获27张（37/38同一附记不同展开；39–41空白/装帧），文明69及203–205实获4张，维基卷二三及京都五行大义录文；现代易学网开失败。仅本轮定位范围，1–14历史回执未重验。",
   "verification_receipt_audit_B100": "现场实获庆应1–14、33、36–38共18张，联合B099建立41张索引；旧后段未逐张重取。四处馆目重新定位，新增东北大学及大仓两馆目，龙谷manifest、韩国PDF及平台直开失败。",
   "verification_receipt_audit_B101": "现场实获韩国第一文件22张图像、卷一内题末题及目标正文；物理71截图失败，第二三PDF及龙谷manifest失败。第三不同实物正文见证，谱系独立未证；15案例角色复算并对照旧14例。",
-  "verification_receipt_audit_B102": "现场韩国第一册61张（55补核+6复核），累计77/78索引，53两次失败；第二三册原PDF失败。目录和题名序页可见；正文两互及老人、枯枝异文复核。"
+  "verification_receipt_audit_B102": "现场韩国第一册61张（55补核+6复核），累计77/78索引，53两次失败；第二三册原PDF失败。目录和题名序页可见；正文两互及老人、枯枝异文复核。",
+  "verification_receipt_audit_B103": "韩国缺页后册失败，零新增影像；识典卷二三五残缺录文与维基卷一二三实获。首次对称假设断言失败，独立位运算复核全部372组。"
 }
