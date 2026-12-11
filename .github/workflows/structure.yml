@@ -34,6 +34,11 @@ jobs:
       - name: Numeric plan regression
         run: node tests/numeric-plan.test.mjs
 
+      - name: Research boundary audits (B128–B129)
+        run: |
+          node scripts/audit-zero-input-remainder-scope.mjs
+          node scripts/audit-single-character-input-gate.mjs
+
       - name: Numeric casting end-to-end and CLI
         run: node tests/numeric-casting.test.mjs
 

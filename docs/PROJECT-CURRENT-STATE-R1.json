@@ -330,9 +330,12 @@
     "scripts/audit-rime-dialect-input-scope.mjs",
     "docs/ZERO-INPUT-AND-REMAINDER-SCOPE-B128.json",
     "docs/batches/B128-ZERO-INPUT-AND-REMAINDER-SCOPE.md",
-    "scripts/audit-zero-input-remainder-scope.mjs"
+    "scripts/audit-zero-input-remainder-scope.mjs",
+    "docs/SINGLE-CHARACTER-METHOD-BOUNDARIES-B129.json",
+    "docs/batches/B129-SINGLE-CHARACTER-METHOD-BOUNDARIES.md",
+    "scripts/audit-single-character-input-gate.mjs"
   ],
-  "next": "继续单字占零侧与笔画归属：追查独立早期传本、实见一字例、字形左右及同书卷四笔法，区分原始零/余零/无输入，语声一字与字占二三字数值规则；补中原音韻何条和语境/方言比较；韩后册、独立星表及授权私人余项并行，软件冻结。",
+  "next": "继续单字占原始笔形与数值转换：重点查早期独立传本、可定位的一字成卦例而非拆字例；核卷四笔形阴阳与卷一归侧是否同域，字形照片记录规范、二三字取数和语声单字的未知。保留零侧未决，查B128/B129新增审计CI实际step结果；中原音韻何条、韩后册、星表及授权私人余项继续，运行软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -345,7 +348,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b127_full_ci_passed_b128_research_only",
+    "validation": "b128_full_ci_passed_b129_research_gate_pending",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -376,11 +379,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b128_pending",
+    "status": "b129_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "a70cf34938d5ee50d191ae6ef8b73b444d8f532f",
-      "run": 48759354999,
+      "commit": "ce6f329abf0a4716f288391d8ce97b00486c7c26",
+      "run": 48759834145,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -418,19 +421,19 @@
     }
   },
   "last_batch": {
-    "id": "B128",
-    "kind": "zero_input_remainder_scope",
-    "public_audit": "docs/ZERO-INPUT-AND-REMAINDER-SCOPE-B128.json",
-    "new_sources": 0,
-    "new_questions": 1,
-    "updated_questions": 3,
+    "id": "B129",
+    "kind": "single_character_method_boundaries",
+    "public_audit": "docs/SINGLE-CHARACTER-METHOD-BOUNDARIES-B129.json",
+    "new_sources": 1,
+    "new_questions": 0,
+    "updated_questions": 4,
     "new_rules": 0,
     "new_cases": 0,
-    "current_target_images": 4,
-    "actual_js_checks": 16,
-    "prior_ci": 48759354999,
-    "ci": "b128_pending",
-    "seal_utc": "2026-12-11T10:02:23.455Z"
+    "current_target_images": 12,
+    "actual_js_checks": 13,
+    "prior_ci": 48759834145,
+    "ci": "b129_pending",
+    "seal_utc": "2026-12-11T10:09:00.830Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -513,5 +516,6 @@
   "verification_receipt_audit_B125": "现场16目标截图，庆应4、文明6、韩国6；广韵四部丛刊动正文静韵目录、汉典两字、中原音韻动静日原文录文；四库广韵直开失败；不计新实物或独立谱系。",
   "verification_receipt_audit_B126": "四库洪武正韻凡例及卷07/09/10/13/14数字录文直接核；不计新独立传本。四条件组合复算及8项检查通过。",
   "verification_receipt_audit_B127": "6目标截图（庆应2文明4）；韵典广韵静等五条直接录文，洪武三个分卷目标字头，CUHK六音节及六调值九声类。失败如录；未获新独立实物。",
-  "verification_receipt_audit_B128": "现场4新目标页，联读B127一字占；源码/契约静态审查及81格形式计算，实际模块未执行，新增零输入问题；raw获取失败。"
+  "verification_receipt_audit_B128": "现场4新目标页，联读B127一字占；源码/契约静态审查及81格形式计算，实际模块未执行，新增零输入问题；raw获取失败。",
+  "verification_receipt_audit_B129": "现场12文明本目标图，卷四一字/笔形及卷五五行全备；春渚纪闻、夷坚志、程省录文直读。162期望格及13现场形式/台账检查，新增CI步骤待验收，实际模块尚未执行。"
 }
