@@ -1,0 +1,131 @@
+{
+  "schema": "meihua-time-basis-prospective-paired-design-b075",
+  "date": "2026-12-11",
+  "status": "proposal_not_preregistered_not_executed",
+  "prior": {
+    "head": "b06f6eab903fb80e41333f4d441054081d1e10a8",
+    "run": 48706155439,
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "extends": "docs/PROSPECTIVE-EVALUATION-DESIGN-R1.json",
+  "methodSource": "MH-S-0093",
+  "primary": {
+    "contrast": "local apparent solar vs civil standard; two-sided exact conditional binomial/McNemar, alpha 0.05 candidate. Local mean solar secondary; no confirmatory multi-comparison without a predeclared multiplicity plan.",
+    "unit": "One independently enrolled event cluster per primary observation; one prespecified low-stakes binary factual target and follow-up horizon. No repeated question as independent observation.",
+    "estimand": "Hit per resolved eligible event: correct=1, wrong/abstain/strategy unresolved=0. Retain coverage, conditional accuracy, missing outcomes and exclusions separately; primary measures end-to-end strategy not pure chart effect.",
+    "effect": "paired difference (b-c)/n, report paired confidence interval selected before confirmatory phase, meaningful effect threshold and independent replication; significance alone insufficient; no significance is not equivalence."
+  },
+  "protocol": {
+    "beforeOutcome": [
+      "Freeze event definition, raw timestamp/offset/uncertainty, location reference and longitude bounds; choose date/day/year/leap/phase/ephemeris and E/DUT1 policies independently of results.",
+      "Enroll before outcome, including identical input packages and unresolved candidates; distinguish chart agreement, prediction agreement and correctness agreement. Freeze target eligibility and missing/outcome rules.",
+      "Generate three arms for same event with only time-basis variable changed; keep identical context and interpretation rules; deduplicate identical full interpretation packages (including any approved calendar/strength reference), assign one prediction reused across identical packages.",
+      "Blind interpreters to basis and actual outcome; mask raw time/geo unless necessary and shared, randomize balanced interpreter allocation across distinct packages to avoid skill confounding/carryover, record leakage. Freeze prediction or abstain and immutable commitment before outcome.",
+      "Independent blinded adjudication; report all enrolled dispositions, actual evidence, pending/unverifiable, exclusions, both determinate/answered sensitivity only, with denominator. No choosing favorable chart after outcome."
+    ],
+    "controls": [
+      "Context-only and distribution-matched shuffled package baseline from existing design, independently assess whether any arm predicts better than comparator.",
+      "If evaluating more than one date/day/phase or interpreter policy, designate exploratory arms or separate preplanned experiment; do not select best variant then reuse same data for confirmation.",
+      "Participant consent, private storage, no high-stakes action or public personal cases. No historical truth inferred from prediction performance, no predictive validity from relative performance alone."
+    ]
+  },
+  "statisticalPlanning": {
+    "nGrid": [
+      100,
+      250,
+      500,
+      1000,
+      2000
+    ],
+    "q": "probability paired correctness differs, not fraction of different hexagrams",
+    "theta": "conditional probability apparent-only correct given discordant correctness",
+    "delta": "q*(2*theta-1)",
+    "formula": "D~Bin(n,q), B|D=d~Bin(d,theta); reject in symmetric tails where two-sided exact null p<=0.05. Average conditional power over D, not an unconditional exact p-value method.",
+    "results": [
+      {
+        "q": 0.1,
+        "theta": 0.7,
+        "delta": 0.04,
+        "power": [
+          0.150081,
+          0.439817,
+          0.785447,
+          0.978718,
+          0.999915
+        ],
+        "null": [
+          0.021989,
+          0.029763,
+          0.036596,
+          0.039468,
+          0.042378
+        ]
+      },
+      {
+        "q": 0.2,
+        "theta": 0.65,
+        "delta": 0.06,
+        "power": [
+          0.199944,
+          0.519047,
+          0.835071,
+          0.988326,
+          0.999977
+        ],
+        "null": [
+          0.02944,
+          0.036628,
+          0.039485,
+          0.042384,
+          0.044496
+        ]
+      },
+      {
+        "q": 0.2,
+        "theta": 0.75,
+        "delta": 0.1,
+        "power": [
+          0.544445,
+          0.942115,
+          0.999153,
+          1,
+          1
+        ],
+        "null": [
+          0.02944,
+          0.036628,
+          0.039485,
+          0.042384,
+          0.044496
+        ]
+      },
+      {
+        "q": 0.4,
+        "theta": 0.6,
+        "delta": 0.08,
+        "power": [
+          0.198185,
+          0.479211,
+          0.792019,
+          0.978054,
+          0.999891
+        ],
+        "null": [
+          0.034689,
+          0.03952,
+          0.042391,
+          0.044503,
+          0.045959
+        ]
+      }
+    ],
+    "actualContainerPython": {
+      "scipy": "1.17.0",
+      "thresholdChecks": 861,
+      "scope": "All b=0..d, d=0..40 compared with scipy.stats.binomtest; null attained sizes checked per scenario; scenario results rounded to six decimals."
+    },
+    "limits": "Hypothetical fixed independent pairs; no effect estimates or actual sample requirements. Pilot estimates of q, loss, clustering and practical effect size must determine preregistered sample size. No optional stopping; no claim N grid minimum."
+  },
+  "next": "Return to B074 exact CI; refine physical interval segmentation and evidence sources. Pilot design and interpretive rule/endpoint freeze are prerequisites before any actual trial."
+}
