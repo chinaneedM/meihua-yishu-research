@@ -1,0 +1,578 @@
+{
+  "schema": "meihua-location-paired-randomization-design-b153",
+  "date": "2026-12-11",
+  "base": "6eca07f01be7adb318a59b9719fcff6c188d3cda",
+  "priorCI": {
+    "run": 48806843428,
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "scope": "B152有限词表的形式延伸，不新增古籍或占例",
+  "models": [
+    "moving",
+    "static",
+    "upper",
+    "lower",
+    "moving_reverse",
+    "both_paired",
+    "both_cross"
+  ],
+  "structureCount": 372,
+  "candidateTotals": {
+    "moving": {
+      "direction": 372,
+      "joint": 558
+    },
+    "static": {
+      "direction": 372,
+      "joint": 558
+    },
+    "upper": {
+      "direction": 372,
+      "joint": 558
+    },
+    "lower": {
+      "direction": 372,
+      "joint": 558
+    },
+    "moving_reverse": {
+      "direction": 372,
+      "joint": 558
+    },
+    "both_paired": {
+      "direction": 696,
+      "joint": 1044
+    },
+    "both_cross": {
+      "direction": 696,
+      "joint": 1896
+    }
+  },
+  "pairComparisons": [
+    {
+      "a": "moving",
+      "b": "static",
+      "directionEqual": 48,
+      "jointEqual": 48,
+      "jointOverlap": 48,
+      "aOnly": 486,
+      "bOnly": 486,
+      "both": 72,
+      "neither": 22764,
+      "equalBudget": 184,
+      "aStrictSubset": 0,
+      "bStrictSubset": 0
+    },
+    {
+      "a": "moving",
+      "b": "upper",
+      "directionEqual": 210,
+      "jointEqual": 210,
+      "jointOverlap": 210,
+      "aOnly": 243,
+      "bOnly": 243,
+      "both": 315,
+      "neither": 23007,
+      "equalBudget": 278,
+      "aStrictSubset": 0,
+      "bStrictSubset": 0
+    },
+    {
+      "a": "moving",
+      "b": "lower",
+      "directionEqual": 210,
+      "jointEqual": 210,
+      "jointOverlap": 210,
+      "aOnly": 243,
+      "bOnly": 243,
+      "both": 315,
+      "neither": 23007,
+      "equalBudget": 278,
+      "aStrictSubset": 0,
+      "bStrictSubset": 0
+    },
+    {
+      "a": "moving",
+      "b": "moving_reverse",
+      "directionEqual": 0,
+      "jointEqual": 0,
+      "jointOverlap": 0,
+      "aOnly": 558,
+      "bOnly": 558,
+      "both": 0,
+      "neither": 22692,
+      "equalBudget": 372,
+      "aStrictSubset": 0,
+      "bStrictSubset": 0
+    },
+    {
+      "a": "moving",
+      "b": "both_paired",
+      "directionEqual": 48,
+      "jointEqual": 48,
+      "jointOverlap": 372,
+      "aOnly": 0,
+      "bOnly": 486,
+      "both": 558,
+      "neither": 22764,
+      "equalBudget": 48,
+      "aStrictSubset": 324,
+      "bStrictSubset": 0
+    },
+    {
+      "a": "moving",
+      "b": "both_cross",
+      "directionEqual": 48,
+      "jointEqual": 48,
+      "jointOverlap": 372,
+      "aOnly": 0,
+      "bOnly": 1338,
+      "both": 558,
+      "neither": 21912,
+      "equalBudget": 48,
+      "aStrictSubset": 324,
+      "bStrictSubset": 0
+    },
+    {
+      "a": "static",
+      "b": "upper",
+      "directionEqual": 210,
+      "jointEqual": 210,
+      "jointOverlap": 210,
+      "aOnly": 243,
+      "bOnly": 243,
+      "both": 315,
+      "neither": 23007,
+      "equalBudget": 278,
+      "aStrictSubset": 0,
+      "bStrictSubset": 0
+    },
+    {
+      "a": "static",
+      "b": "lower",
+      "directionEqual": 210,
+      "jointEqual": 210,
+      "jointOverlap": 210,
+      "aOnly": 243,
+      "bOnly": 243,
+      "both": 315,
+      "neither": 23007,
+      "equalBudget": 278,
+      "aStrictSubset": 0,
+      "bStrictSubset": 0
+    },
+    {
+      "a": "static",
+      "b": "moving_reverse",
+      "directionEqual": 44,
+      "jointEqual": 0,
+      "jointOverlap": 0,
+      "aOnly": 558,
+      "bOnly": 558,
+      "both": 0,
+      "neither": 22692,
+      "equalBudget": 184,
+      "aStrictSubset": 0,
+      "bStrictSubset": 0
+    },
+    {
+      "a": "static",
+      "b": "both_paired",
+      "directionEqual": 48,
+      "jointEqual": 48,
+      "jointOverlap": 372,
+      "aOnly": 0,
+      "bOnly": 486,
+      "both": 558,
+      "neither": 22764,
+      "equalBudget": 48,
+      "aStrictSubset": 324,
+      "bStrictSubset": 0
+    },
+    {
+      "a": "static",
+      "b": "both_cross",
+      "directionEqual": 48,
+      "jointEqual": 48,
+      "jointOverlap": 372,
+      "aOnly": 0,
+      "bOnly": 1338,
+      "both": 558,
+      "neither": 21912,
+      "equalBudget": 48,
+      "aStrictSubset": 324,
+      "bStrictSubset": 0
+    },
+    {
+      "a": "upper",
+      "b": "lower",
+      "directionEqual": 48,
+      "jointEqual": 48,
+      "jointOverlap": 48,
+      "aOnly": 486,
+      "bOnly": 486,
+      "both": 72,
+      "neither": 22764,
+      "equalBudget": 184,
+      "aStrictSubset": 0,
+      "bStrictSubset": 0
+    },
+    {
+      "a": "upper",
+      "b": "moving_reverse",
+      "directionEqual": 22,
+      "jointEqual": 0,
+      "jointOverlap": 0,
+      "aOnly": 558,
+      "bOnly": 558,
+      "both": 0,
+      "neither": 22692,
+      "equalBudget": 278,
+      "aStrictSubset": 0,
+      "bStrictSubset": 0
+    },
+    {
+      "a": "upper",
+      "b": "both_paired",
+      "directionEqual": 48,
+      "jointEqual": 48,
+      "jointOverlap": 372,
+      "aOnly": 0,
+      "bOnly": 486,
+      "both": 558,
+      "neither": 22764,
+      "equalBudget": 48,
+      "aStrictSubset": 324,
+      "bStrictSubset": 0
+    },
+    {
+      "a": "upper",
+      "b": "both_cross",
+      "directionEqual": 48,
+      "jointEqual": 48,
+      "jointOverlap": 372,
+      "aOnly": 0,
+      "bOnly": 1338,
+      "both": 558,
+      "neither": 21912,
+      "equalBudget": 48,
+      "aStrictSubset": 324,
+      "bStrictSubset": 0
+    },
+    {
+      "a": "lower",
+      "b": "moving_reverse",
+      "directionEqual": 22,
+      "jointEqual": 0,
+      "jointOverlap": 0,
+      "aOnly": 558,
+      "bOnly": 558,
+      "both": 0,
+      "neither": 22692,
+      "equalBudget": 278,
+      "aStrictSubset": 0,
+      "bStrictSubset": 0
+    },
+    {
+      "a": "lower",
+      "b": "both_paired",
+      "directionEqual": 48,
+      "jointEqual": 48,
+      "jointOverlap": 372,
+      "aOnly": 0,
+      "bOnly": 486,
+      "both": 558,
+      "neither": 22764,
+      "equalBudget": 48,
+      "aStrictSubset": 324,
+      "bStrictSubset": 0
+    },
+    {
+      "a": "lower",
+      "b": "both_cross",
+      "directionEqual": 48,
+      "jointEqual": 48,
+      "jointOverlap": 372,
+      "aOnly": 0,
+      "bOnly": 1338,
+      "both": 558,
+      "neither": 21912,
+      "equalBudget": 48,
+      "aStrictSubset": 324,
+      "bStrictSubset": 0
+    },
+    {
+      "a": "moving_reverse",
+      "b": "both_paired",
+      "directionEqual": 0,
+      "jointEqual": 0,
+      "jointOverlap": 0,
+      "aOnly": 558,
+      "bOnly": 1044,
+      "both": 0,
+      "neither": 22206,
+      "equalBudget": 48,
+      "aStrictSubset": 0,
+      "bStrictSubset": 0
+    },
+    {
+      "a": "moving_reverse",
+      "b": "both_cross",
+      "directionEqual": 0,
+      "jointEqual": 0,
+      "jointOverlap": 44,
+      "aOnly": 494,
+      "bOnly": 1832,
+      "both": 64,
+      "neither": 21418,
+      "equalBudget": 48,
+      "aStrictSubset": 44,
+      "bStrictSubset": 0
+    },
+    {
+      "a": "both_paired",
+      "b": "both_cross",
+      "directionEqual": 372,
+      "jointEqual": 48,
+      "jointOverlap": 372,
+      "aOnly": 0,
+      "bOnly": 852,
+      "both": 1044,
+      "neither": 21912,
+      "equalBudget": 48,
+      "aStrictSubset": 324,
+      "bStrictSubset": 0
+    }
+  ],
+  "synthetic": {
+    "label": "invented arithmetic examples, not actual trials",
+    "fixtures": [
+      {
+        "aOnly": 1,
+        "bOnly": 2,
+        "both": 0,
+        "neither": 61
+      },
+      {
+        "aOnly": 2,
+        "bOnly": 1,
+        "both": 0,
+        "neither": 61
+      },
+      {
+        "aOnly": 0,
+        "bOnly": 2,
+        "both": 1,
+        "neither": 61
+      },
+      {
+        "aOnly": 3,
+        "bOnly": 0,
+        "both": 0,
+        "neither": 61
+      }
+    ],
+    "distribution": [
+      {
+        "difference": -4,
+        "probability": 0
+      },
+      {
+        "difference": -3,
+        "probability": 0.000014543533325195312
+      },
+      {
+        "difference": -2,
+        "probability": 0.0017822980880737305
+      },
+      {
+        "difference": -1,
+        "probability": 0.0684349536895752
+      },
+      {
+        "difference": 0,
+        "probability": 0.8446247577667236
+      },
+      {
+        "difference": 1,
+        "probability": 0.0826408863067627
+      },
+      {
+        "difference": 2,
+        "probability": 0.0024803876876831055
+      },
+      {
+        "difference": 3,
+        "probability": 0.000022172927856445312
+      },
+      {
+        "difference": 4,
+        "probability": 0
+      }
+    ],
+    "mean": 0.015625,
+    "oneSidedTailAt2": 0.0025025606155395508,
+    "structuralExamples": [
+      {
+        "structure": {
+          "u": "坤",
+          "l": "震",
+          "m": 2
+        },
+        "aOnly": 2,
+        "bOnly": 1,
+        "both": 0,
+        "neither": 61
+      },
+      {
+        "structure": {
+          "u": "坤",
+          "l": "震",
+          "m": 3
+        },
+        "aOnly": 1,
+        "bOnly": 1,
+        "both": 0,
+        "neither": 62
+      },
+      {
+        "structure": {
+          "u": "坤",
+          "l": "震",
+          "m": 5
+        },
+        "aOnly": 1,
+        "bOnly": 1,
+        "both": 0,
+        "neither": 62
+      },
+      {
+        "structure": {
+          "u": "坤",
+          "l": "震",
+          "m": 6
+        },
+        "aOnly": 2,
+        "bOnly": 1,
+        "both": 0,
+        "neither": 61
+      }
+    ]
+  },
+  "planning": {
+    "scope": "单一预设方向模型；独立均匀8方，固定样本量、全答、独立二项，单侧alpha=.05；假设真命中率仅敏感性，不是已知效应；多模型探索不可照用",
+    "rows": [
+      {
+        "n": 40,
+        "criticalHits": 10,
+        "actualAlpha": 0.022717622172091608,
+        "powerAt20": 0.26822288570851655,
+        "powerAt25": 0.560460268327467,
+        "powerAt30": 0.8040745762228796
+      },
+      {
+        "n": 60,
+        "criticalHits": 13,
+        "actualAlpha": 0.03218630156493414,
+        "powerAt20": 0.4235596985541261,
+        "powerAt25": 0.7684423663119438,
+        "powerAt30": 0.9432293179976603
+      },
+      {
+        "n": 80,
+        "criticalHits": 16,
+        "actualAlpha": 0.037633554688089335,
+        "powerAt20": 0.5445251412162094,
+        "powerAt25": 0.8792423578921075,
+        "powerAt30": 0.9839353488981832
+      },
+      {
+        "n": 100,
+        "criticalHits": 19,
+        "actualAlpha": 0.04046486765014852,
+        "powerAt20": 0.6379129161663686,
+        "powerAt25": 0.9369885827374099,
+        "powerAt30": 0.9954773607768631
+      },
+      {
+        "n": 120,
+        "criticalHits": 22,
+        "actualAlpha": 0.04162832845293019,
+        "powerAt20": 0.7104377715846542,
+        "powerAt25": 0.967014337264441,
+        "powerAt30": 0.9987263589071665
+      },
+      {
+        "n": 150,
+        "criticalHits": 27,
+        "actualAlpha": 0.03246608035039921,
+        "powerAt20": 0.7593521614434076,
+        "powerAt25": 0.9836825761490575,
+        "powerAt30": 0.9997219567134945
+      },
+      {
+        "n": 200,
+        "criticalHits": 34,
+        "actualAlpha": 0.03875823378325311,
+        "powerAt20": 0.8761045110757281,
+        "powerAt25": 0.997434542278499,
+        "powerAt30": 0.9999918014555408
+      }
+    ]
+  },
+  "preregistrationDraft": {
+    "status": "draft_not_executed",
+    "primary": "只选一个预先登记的主要模型和一个主要端点。方向单选可按8等概率；联合位置按每次集合大小/64；配对比较若作为主检验必须先固定比较对象及方向、显著性、样本量。",
+    "null": "每次真实位置按预定分布独立秘密抽取，预测在无目标信息泄漏条件下冻结，零假设下目标与预测独立。非均匀/分层/无放回/成组及自适应需按实际分配重算；不直接沿用独立卷积。",
+    "paired": "D=1(A命中B未中)-1(B命中A未中)，单次概率P(D=1)=|A\\\\B|/64、P(D=-1)=|B\\\\A|/64、其余为0；固定预测及试次独立时逐次卷积；不同预算时零均值不必为0。",
+    "records": [
+      "trial_id",
+      "layout_version",
+      "target_draw_commitment_and_reveal",
+      "observer_origin_heading_coordinate",
+      "raw_cast_and_method_version",
+      "all_candidate_sets_pre_reveal",
+      "primary_model_and_endpoint",
+      "freeze_timestamp",
+      "abstention_and_reason",
+      "target_id_post_reveal",
+      "deviations",
+      "blinding_and_context_control"
+    ],
+    "controls": [
+      "独立人员/程序选择目标并封存；预测者和评分者在规定阶段看不到目标；不泄露位置相关信息",
+      "固定每次同一场景词表与候选上限，记录自然重叠/不可判定",
+      "登记试次总数与停止规则；全部合格试次含弃权；可区分子集预揭示按集合差异确定，不按命中筛样",
+      "对照只用同等上下文不看卦、以及预先定义的盲化随机卦；同等预算，报告候选覆盖和命中",
+      "一主要比较，其余探索单列；确认性多比较需预设调整",
+      "禁止真实高风险失物或失踪人员、医学等用途；试验前独立审阅、授权及适当同意"
+    ]
+  },
+  "checks": [
+    "372普通单动",
+    "全部21模型对覆盖23808格",
+    "动静方向同48",
+    "动侧上下同210",
+    "反向同侧方向及联合全不交",
+    "双侧组合严格扩展324",
+    "B152计数复现",
+    "配对分布独立81状态精确枚举",
+    "配对分布概率归一",
+    "配对零假设均值按预算差",
+    "二项检验临界值最小",
+    "示例效应越强功效越大"
+  ],
+  "limitations": [
+    "全部为有限合成设计，未实施真实随机试验",
+    "B152词表非唯一古义；固定均匀抽样与独立性需实际验证",
+    "仅六爻普通单动，不覆盖纯乾坤特殊规则",
+    "无实测效应量，功效表不能替代正式样本量方案",
+    "B152 CI以本次实际回执为准；本批CI待验收"
+  ],
+  "timing": {
+    "firstToolUtc": "2026-12-11T14:48:38.101Z",
+    "b152ReadbackUtc": "2026-12-11T14:51:11.282Z",
+    "sealUtc": "2026-12-11T14:53:14.343Z"
+  },
+  "next": "继续：校核低风险隐藏物实际布置/盲化/信息泄漏控制及冻结记录模板；对照观物射覆与失物任务、寻找非疾病明确变侧独立例；不启动未授权实证。随后回到求财及字、第三汉文正文、26争议古例、零侧、中原音韻何、星表、日本注释等主线未决；软件冻结。"
+}
