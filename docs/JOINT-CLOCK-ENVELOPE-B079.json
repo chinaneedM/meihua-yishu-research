@@ -1,0 +1,30 @@
+{
+  "schema": "meihua-joint-clock-envelope-b079",
+  "date": "2026-12-11",
+  "prior": {
+    "head": "f359275bd99412aa38cc0d1fc0453ea1ec36c56b",
+    "run": 48707368252,
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "model": {
+    "variables": "x civil clock; y=x+k mean clock; z=y+e apparent clock. k and e supplied closed rectangular envelopes; clock alternatives half-open intervals, integral 1/15-second endpoints.",
+    "projection": "Restrict y to intersection of mean segment and [apparentStart-eHigh, apparentEnd-eLow); project onto x by subtracting closed k envelope and intersect civil segment. Empty intervals reject. Same slice only. This is exact rectangular-envelope feasibility; actual E, UT1, longitude correlation not modeled.",
+    "counterexample": "E=0 forces mean and apparent clocks equal; independent marginal possibilities on opposite sides of a branch boundary must not be combined.",
+    "separation": "Clock compatibility does not imply a chart is available; ambiguity of Lichun/leap, unsupported dates, missing E remain separately recorded."
+  },
+  "preflight": {
+    "exactChecks": 121500,
+    "fixtures": 5,
+    "scenarios": 160,
+    "accepted": 800,
+    "rejected": 0
+  },
+  "engine": "Actual V8 independent brute-force finite integral endpoint enumeration and integration checks; Node CI pending",
+  "limits": [
+    "Rectangular caller-supplied bounds not a joint physical ephemeris model; no probability or accuracy claim.",
+    "No forced choice of time basis or historical calendar; no runtime/UI change.",
+    "Term uncertainty not jointly resolved; no cross-slice Cartesian product."
+  ],
+  "next": "Verify B079 exact CI; resume source-first historical evidence (dated Shixian almanac pages, Ming/Qing Meihua witnesses) and B067 strength/coverage, keep E/DUT1 interval policy and calendar reconstruction distinct."
+}
