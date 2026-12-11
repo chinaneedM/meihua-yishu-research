@@ -241,9 +241,12 @@
     "docs/SONG-EARTH-RULE-AND-TERM-TRANSFER-B095.json",
     "docs/batches/B095-SONG-EARTH-RULE-AND-TERM-TRANSFER.md",
     "docs/SONG-CALENDAR-CROSS-CONSTRAINTS-B096.json",
-    "docs/batches/B096-SONG-CALENDAR-CROSS-CONSTRAINTS.md"
+    "docs/batches/B096-SONG-CALENDAR-CROSS-CONSTRAINTS.md",
+    "docs/STRENGTH-CLAUSE-CONSTRAINTS-B097.json",
+    "docs/batches/B097-STRENGTH-CLAUSE-CONSTRAINTS.md",
+    "scripts/audit-strength-clause-constraints.mjs"
   ],
-  "next": "继续按原页校勘崇天5314/2314及观天11/12，核宋史卷68应天乾元仪天日法、秒母与起算锚点，寻找梅花卷三第三独立古本；进一步对照月令文字与具体历法，不把内部恒等式直接作为梅花采用证据。",
+  "next": "回到梅花旺衰理论：追查旺与相、得令与得生的原典术语及版本差异，比较狭义单轴/广义强旺/多轴候选，设计角色次序与旺衰条件的可区分检验；宋历原页及第三梅花古本作为并行未决，不阻塞当前主线。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -256,7 +259,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b095_full_ci_passed_b096_research_only",
+    "validation": "b096_full_ci_passed_b097_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -287,11 +290,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b096_pending",
+    "status": "b097_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "8e946304bc8f915d86cf40cf4dcc2e6c8e9f4def",
-      "run": 48725153376,
+      "commit": "cbc32d228eb689cc57f000a03c0579ee582c7aa4",
+      "run": 48726516603,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -329,18 +332,18 @@
     }
   },
   "last_batch": {
-    "id": "B096",
-    "kind": "song_calendar_internal_constraints_and_textual_recheck",
-    "public_audit": "docs/SONG-CALENDAR-CROSS-CONSTRAINTS-B096.json",
-    "new_sources": 3,
+    "id": "B097",
+    "kind": "strength_clause_constraints_and_calendar_distinctions",
+    "public_audit": "docs/STRENGTH-CLAUSE-CONSTRAINTS-B097.json",
+    "new_sources": 4,
     "new_questions": 0,
-    "updated_questions": 2,
+    "updated_questions": 4,
     "new_rules": 0,
     "new_cases": 0,
-    "actual_js_checks": 9,
-    "prior_ci": 48725153376,
-    "ci": "b096_pending",
-    "seal_utc": "2026-12-11T06:12:32.998Z"
+    "actual_js_checks": 12,
+    "prior_ci": 48726516603,
+    "ci": "b097_pending",
+    "seal_utc": "2026-12-11T06:18:11.727Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -391,5 +394,6 @@
   "verification_receipt_audit_B093": "1917观象丛报PDF物理62页实际截图；元史、古今律历考、历算全书、集成、京都五行大义录文；其他两目标古籍截图失败，不追认原刻。",
   "verification_receipt_audit_B094": "本轮实获4处录文；两种古籍PDF抽取文本/摘要但三次截图失败，零新增影像。B093土王策错误保留历史并显式撤回，不追认旧回执。",
   "verification_receipt_audit_B095": "现场取得宋史四卷、四库及集成录文；历林问答集两张原书影像，新元史一张现代排印；宋史目标页截图失败，第三梅花见证访问失败；仅复算既有2027历表数据，不追认其他旧回执。",
-  "verification_receipt_audit_B096": "现场实获列明宋史、集成与识典录文；廿二史考异PDF仅抽取文本，截图失败；钦定宋史PDF打开失败；无新图像；仅重获既有梅花识典单页，不计新独立见证。"
+  "verification_receipt_audit_B096": "现场实获列明宋史、集成与识典录文；廿二史考异PDF仅抽取文本，截图失败；钦定宋史PDF打开失败；无新图像；仅重获既有梅花识典单页，不计新独立见证。",
+  "verification_receipt_audit_B097": "现场实获梅花卷二三录文、舒淡卷三及宋史四库卷77录文；国图宋史PDF抽取文本但截图失败，识典直开失败，数学卷3仅检索结果，零新增影像。"
 }
