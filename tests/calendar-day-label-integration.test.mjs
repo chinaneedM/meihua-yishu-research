@@ -1,6 +1,6 @@
 import {castCalendar} from '../src/calendar-casting.mjs';
 import {castNumeric} from '../src/numeric-casting.mjs';
-const anchor=Date.UTC(2025,0,1),end=Date.UTC(2026,11,31),step=86400000;
+const anchor=Date.UTC(2025,0,1),end=Date.UTC(2027,11,31),step=86400000;
 const stem='甲乙丙丁戊己庚辛壬癸',branch='子丑寅卯辰巳午未申酉戌亥';
 const date=t=>new Date(t).toISOString().slice(0,10);
 const label=t=>{const i=(6+(t-anchor)/step)%60;return stem[i%10]+branch[i%12]};

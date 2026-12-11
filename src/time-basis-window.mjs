@@ -18,7 +18,7 @@ export function compareTimeBasisWindow(request){
   const date=civil.slice(0,10),second=Number(civil.slice(11,13))*3600+Number(civil.slice(14,16))*60+Number(civil.slice(17,19));
   const next=Math.min(endEpochSecondExclusive,cursor+60-second%60);
   const physicalUTC={startEpochSecond:cursor,endEpochSecondExclusive:next};
-  if(date<'2025-01-01'||date>'2026-12-31'){
+  if(date<'2025-01-01'||date>'2027-12-31'){
    slices.push({physicalUTC,civilDate:date,status:'unresolved',reason:'PHYSICAL_DATE_OUT_OF_COVERAGE',result:null,supports:[]});
   }else{
    const result=compareTimeBasisCastings({...request,time:{...time,civilDate:date,startSecond:second,durationSeconds:next-cursor}});

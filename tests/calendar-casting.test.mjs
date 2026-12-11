@@ -37,7 +37,7 @@ for(let hour=0;hour<24;hour++){
  if(o.calendar.input.reduce((a,b)=>a+b,0)%6===0){eq(o.casting.candidates[0].moving,null,'unresolved residue');seen=true;}
 }
 check(seen,'residue reached');
-for(const [c,p,error] of [[{offsetMinutes:540},{},'OFFSET_UNSUPPORTED'],[{date:'2027-01-01'},{},'DATE_OUT_OF_COVERAGE'],[{date:'2026-12-31',hour:23,dayPolicy:'late_zi'},{},'DATE_OUT_OF_COVERAGE'],[{},{rolePolicy:'bad'},'ROLE_POLICY'],[{},{residuePolicy:'bad'},'RESIDUE_POLICY'],[{},{mutualPolicy:'bad'},'MUTUAL_POLICY']]){
+for(const [c,p,error] of [[{offsetMinutes:540},{},'OFFSET_UNSUPPORTED'],[{date:'2028-01-01'},{},'DATE_OUT_OF_COVERAGE'],[{date:'2027-12-31',hour:23,dayPolicy:'late_zi'},{},'DATE_OUT_OF_COVERAGE'],[{},{rolePolicy:'bad'},'ROLE_POLICY'],[{},{residuePolicy:'bad'},'RESIDUE_POLICY'],[{},{mutualPolicy:'bad'},'MUTUAL_POLICY']]){
  let got;try{run(c,p)}catch(e){got=e.message}eq(got,error,'reject '+error);
 }
 console.log(JSON.stringify({calendarCastingChecks:count}));

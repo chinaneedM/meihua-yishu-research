@@ -26,7 +26,7 @@ const o=run(),v=o.slices[0];
 eq(v.triplets.map(x=>x.alternativeIndices),[{civil:0,mean:0,apparent:0},{civil:0,mean:1,apparent:1}],'shared correction prevents mismatched solar branches');
 eq(v.rejected,2,'rejected impossible product');
 eq(run({equationOfTimeSecondsRange:null,equationSource:null}).slices[0].reason,'CLOCK_BASIS_UNRESOLVED','missing equation');
-const edge=run({civilDate:'2026-12-31',startSecond:86390,durationSeconds:20});
+const edge=run({civilDate:'2027-12-31',startSecond:86390,durationSeconds:20});
 eq(edge.slices[1].reason,'PHYSICAL_DATE_OUT_OF_COVERAGE','physical uncovered');
 const term=run({civilDate:'2025-02-03',startSecond:22*3600+9*60,durationSeconds:60},{yearPolicy:'lichun'});
 eq(term.slices[0].triplets.every(x=>Object.values(x.castingAvailable).every(y=>!y)),true,'clock feasible not chart availability');

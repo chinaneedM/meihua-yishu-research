@@ -78,6 +78,9 @@ jobs:
       - name: Joint clock envelope feasibility regression
         run: node tests/time-basis-joint-window.test.mjs
 
+      - name: Bounded 2027 calendar integration regression
+        run: node tests/calendar-2027-expansion.test.mjs
+
   browser:
     runs-on: ubuntu-24.04
     timeout-minutes: 12

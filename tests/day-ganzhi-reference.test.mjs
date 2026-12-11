@@ -23,7 +23,7 @@ for(let t=anchor;t<=Date.UTC(2026,11,31);t+=86400000){
  same(result.jdnAtCivilDateNoonLabel,t/86400000+2440588,'JDN');
  continuity++;
 }
-for(const date of ['2024-12-31','2027-01-01','2026-02-29','2025-04-31','2025-1-01','2025-01-01T23:00:00+08:00',null]){
+for(const date of ['2024-12-31','2028-01-01','2026-02-29','2025-04-31','2025-1-01','2025-01-01T23:00:00+08:00',null]){
  let rejected=false;try{getDayGanzhi(date)}catch{rejected=true}same(rejected,true,'invalid '+date);invalid++;
 }
 

@@ -19,7 +19,7 @@ eq(midnight.slices.map(x=>x.civilDate),['2025-01-28','2025-01-29'],'cross civil 
 eq(midnight.slices.map(x=>x.result.basisResults.civil.alternatives[0].input),[[5,12,29,1],[6,1,1,1]],'cross lunar year');
 const late=run({civilDate:'2025-01-28',startSecond:82790,durationSeconds:20},{dayPolicy:'late_zi'});
 eq(late.slices.map(x=>x.result.basisResults.civil.alternatives[0].calendarDateLabel),['2025-01-28','2025-01-29'],'late zi');
-const edge=run({civilDate:'2026-12-31',startSecond:86390,durationSeconds:20});
+const edge=run({civilDate:'2027-12-31',startSecond:86390,durationSeconds:20});
 eq(edge.status,'partial_physical_coverage','edge partial');
 eq(edge.slices[1].reason,'PHYSICAL_DATE_OUT_OF_COVERAGE','uncovered retained');
 const unknown=run({equationOfTimeSecondsRange:null,equationSource:null});

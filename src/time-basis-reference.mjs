@@ -5,7 +5,7 @@ function fields(x,k){if(!x||typeof x!=='object'||Array.isArray(x)||Object.keys(x
 function int(x,min,max,tag){if(!Number.isSafeInteger(x)||x<min||x>max)throw Error(tag);}
 function range(x,min,max,tag){if(!Array.isArray(x)||x.length!==2)throw Error(tag);int(x[0],min,max,tag);int(x[1],min,max,tag);if(x[0]>x[1])throw Error(tag);return [...x];}
 function dateStart(d){
- if(typeof d!=='string'||!/^202[56]-[0-9]{2}-[0-9]{2}$/.test(d))throw Error('DATE_COVERAGE');
+ if(typeof d!=='string'||!/^202[567]-[0-9]{2}-[0-9]{2}$/.test(d))throw Error('DATE_COVERAGE');
  const ms=Date.parse(d+'T00:00:00Z');
  if(!Number.isFinite(ms)||new Date(ms).toISOString().slice(0,10)!==d)throw Error('DATE_INVALID');
  return ms/1000;
@@ -45,7 +45,7 @@ export function compareTimeBases(request){
   const m0=c0-utcOffsetMinutes*60*T+l[0]+d[0]*T,m1=c1-utcOffsetMinutes*60*T+l[1]+d[1]*T;
   mean=enumerate(m0,m1,phase);apparent=e===null?unresolved('EQUATION_OF_TIME_UNKNOWN'):enumerate(m0+e[0]*T,m1+e[1]*T,phase);
  }
- return {version:'time-basis-reference-r0.1',civilDate,boundaryPolicy,physicalUTC,ticksPerSecond:T,candidates:{civil,mean,apparent},input:{...request,longitudeArcSecondsRange:l,ut1MinusUtcSecondsRange:d,equationOfTimeSecondsRange:e},limitations:['MODERN_2025_2026_INPUT_ONLY','CONSTANT_UTC_OFFSET_NO_LEAP_SECOND_MODEL','CALLER_SUPPLIED_RANGE_VALIDITY_NOT_ASTRONOMICALLY_VERIFIED','CLOCK_DAY_OFFSET_NOT_CALENDAR_DAY_ADOPTION','NO_HISTORICAL_POLICY_OR_CASTING_ADOPTION']};
+ return {version:'time-basis-reference-r0.2',civilDate,boundaryPolicy,physicalUTC,ticksPerSecond:T,candidates:{civil,mean,apparent},input:{...request,longitudeArcSecondsRange:l,ut1MinusUtcSecondsRange:d,equationOfTimeSecondsRange:e},limitations:['MODERN_2025_2027_INPUT_ONLY','CONSTANT_UTC_OFFSET_NO_LEAP_SECOND_MODEL','CALLER_SUPPLIED_RANGE_VALIDITY_NOT_ASTRONOMICALLY_VERIFIED','CLOCK_DAY_OFFSET_NOT_CALENDAR_DAY_ADOPTION','NO_HISTORICAL_POLICY_OR_CASTING_ADOPTION']};
 }
 /** Compare only intervals on a common physical UTC epoch-second axis. */
 export function comparePhysicalWindows(event,term){

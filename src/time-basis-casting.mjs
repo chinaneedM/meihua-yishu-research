@@ -38,7 +38,7 @@ export function compareTimeBasisCastings(req){
    const lateZiAdvanced=dayPolicy==='late_zi'&&(datePolicy==='fixed_civil_date'?time.startSecond>=82800:segment.startTick>=lateCut(segment));
    const date=dateAt(referenceOffset+(lateZiAdvanced?1:0));
    const base={segment,referenceDateLabel:dateAt(referenceOffset),clockDateLabel:dateAt(segment.dayOffset),lateZiAdvanced,calendarDateLabel:date};
-   if(date<'2025-01-01'||date>'2026-12-31')return {...base,status:'unresolved',unresolved:['DATE_LABEL_OUT_OF_COVERAGE'],input:null,casting:null};
+   if(date<'2025-01-01'||date>'2027-12-31')return {...base,status:'unresolved',unresolved:['DATE_LABEL_OUT_OF_COVERAGE'],input:null,casting:null};
    const cal=getCalendarDay(date),l=cal.lunar;
    const month=l.leap?(leapPolicy==='unresolved'?null:leapPolicy==='following'?l.month+1:l.month):l.month;
    const years=yearPolicy==='lunar_new_year'?[cal.lunarYear]:physicalCalendar.minuteReferences.lichunYearOptions;

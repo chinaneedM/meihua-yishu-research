@@ -15,11 +15,11 @@ const stateMap={木:['木','土'],火:['火','金'],土:['土','水'],金:['金'
 const elMap={乾:'金',兑:'金',离:'火',震:'木',巽:'木',坎:'水',艮:'土',坤:'土'};
 const branchMap={子:'水',丑:'土',寅:'木',卯:'木',辰:'土',巳:'火',午:'火',未:'土',申:'金',酉:'金',戌:'土',亥:'水'};
 let cases=0,cols=0,cells=0,roleRows=0,unresolved=0,coverageRejected=0;
-for(let ms=Date.UTC(2025,0,1);ms<=Date.UTC(2026,11,31);ms+=86400000){
+for(let ms=Date.UTC(2025,0,1);ms<=Date.UTC(2027,11,31);ms+=86400000){
  const date=new Date(ms).toISOString().slice(0,10);
  for(const hour of [0,12,23])for(const dayPolicy of ['midnight','late_zi']){
   const req={...base,calendar:{...base.calendar,date,hour,minute:0,dayPolicy,leapPolicy:'unresolved'}};
-  if(date==='2026-12-31'&&hour===23&&dayPolicy==='late_zi'){let rejected=false;try{compareCalendarStrength(req)}catch(e){rejected=e.message==='DATE_OUT_OF_COVERAGE'}same(rejected,true,'coverage');coverageRejected++;continue;}
+  if(date==='2027-12-31'&&hour===23&&dayPolicy==='late_zi'){let rejected=false;try{compareCalendarStrength(req)}catch(e){rejected=e.message==='DATE_OUT_OF_COVERAGE'}same(rejected,true,'coverage');coverageRejected++;continue;}
   const o=compareCalendarStrength(req);same(o.chart,castCalendar(req),'casting unchanged');cases++;
   for(const c of o.columns){same(c.referenceElement,branchMap[c.referenceBranch],'branch element');cols++;for(const v of c.states){const [w,k]=stateMap[c.referenceElement];same(v.element,elMap[v.trigram],'element');same(v.state,v.element===w?'旺':v.element===k?'衰':'未明列','state');cells++;}}
   for(const cr of o.chartRows)for(const row of cr.rows){same(row.states,o.columns.map(c=>({columnId:c.id,state:c.states.find(x=>x.trigram===row.trigram).state})),'role row exact');roleRows++;}

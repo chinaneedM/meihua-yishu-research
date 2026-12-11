@@ -1,0 +1,45 @@
+{
+  "schema": "meihua-calendar-expansion-b086",
+  "date": "2026-12-11",
+  "prior": {
+    "head": "dcc77c9ba606768e3e082c8b01603586f6263314",
+    "run": 48712168974,
+    "conclusion": "success"
+  },
+  "preflightStage": {
+    "commit": "9f4189c14e74cf5af70adb6e21b00a1223dac27e",
+    "tree": "de7e99b14065710daf91f7b329b89b96965ea786",
+    "scope": "Actual readback of 14 exact staged modules and B084/B085 fixtures; V8 preflight, not Node or Chromium CI.",
+    "stats": {
+      "daily": 365,
+      "anchors": 24,
+      "continuity": 365,
+      "minutes": 17280,
+      "monthAmb": 24,
+      "yearAmb": 2,
+      "nonTransition": 353,
+      "castingChecks": 4378,
+      "solarChecks": 13134,
+      "roleChecks": 48158,
+      "edgeChecks": 7,
+      "rejected": 3
+    }
+  },
+  "coverage": {
+    "civilDates": "2025-01-01 through 2027-12-31 inclusive",
+    "offsetMinutes": 480,
+    "dayLabels": "2027 daily arithmetic checked, 24 observed official anchors only",
+    "lunarLabels": "365 manual transcriptions matched",
+    "jie": "12 additional published minutes; conservative preceding and published minute ambiguity",
+    "timeBasis": "all date guards extended together; 2027 correction bounds remain caller-supplied, synthetic identity tests only; no astronomical E/DUT1 auto generation",
+    "ui": "web-r0.5.2; offline output path unchanged for compatibility; no strength UI/default change"
+  },
+  "testChanges": "Keep historical fixtures, extend relevant integration sample spans, move previous terminal boundary checks to 2027-12-31/2028-01-01; explicitly check old 2026/27 crossing. Three added Chromium calendar cases. Full CI pending.",
+  "limits": [
+    "No official all-365 daily Ganzhi image confirmation; only B084 24 anchors.",
+    "No raw CSV byte parse, manual transcription evidence retained.",
+    "2028 not supported; late zi effective date beyond coverage rejected/unresolved according to existing API.",
+    "No historical time-basis adoption or prediction."
+  ],
+  "next": "Verify exact B086 CI logs and browser results; audit month/day strength priority and temporal scope from classical sections; resume historical witness search and optional strength display separately."
+}

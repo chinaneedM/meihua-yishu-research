@@ -12,16 +12,16 @@ eq(inputs(split),[[[6,1,1,12]],[[6,1,1,12],[6,1,2,12]],[[6,1,1,12],[6,1,2,12]]],
 eq(split.basisResults.mean.alternatives.map(x=>x.lateZiAdvanced),[false,true],'advance trace');
 eq(split.basisResults.mean.alternatives.map(x=>x.segment.branch),['亥','亥'],'same branch split');
 eq(split.basisResults.mean.alternatives[0].segment.endTickExclusive,split.basisResults.mean.alternatives[1].segment.startTick,'contiguous');
-eq(run({civilDate:'2026-12-31',startSecond:82800}).basisResults.civil.alternatives[0].unresolved,['DATE_LABEL_OUT_OF_COVERAGE'],'coverage unresolved');
+eq(run({civilDate:'2027-12-31',startSecond:82800}).basisResults.civil.alternatives[0].unresolved,['DATE_LABEL_OUT_OF_COVERAGE'],'coverage unresolved');
 const physical=run({civilDate:'2025-02-03',startSecond:82800},{yearPolicy:'lichun'});
 eq(physical.physicalReference.minuteReferences.side,'after','term after remains physical');
 eq(inputs(physical).map(x=>x.map(y=>y[0])),[[6],[6],[6]],'physical year independent');
 let days=0,baselineChecks=0,coverageRejected=0,unresolved=0;
-for(let ms=Date.UTC(2025,0,1);ms<=Date.UTC(2026,11,31);ms+=86400000){
+for(let ms=Date.UTC(2025,0,1);ms<=Date.UTC(2027,11,31);ms+=86400000){
  const date=new Date(ms).toISOString().slice(0,10);
  for(const [hour,minute] of [[0,0],[12,0],[23,0]])for(const yearPolicy of ['lunar_new_year','lichun']){
   const z=run({civilDate:date,startSecond:hour*3600+minute*60,longitudeArcSecondsRange:[432000,432000],ut1MinusUtcSecondsRange:[0,0],equationOfTimeSecondsRange:[0,0]},{yearPolicy,leapPolicy:'unresolved'});
-  if(date==='2026-12-31'&&hour===23){for(const b of Object.values(z.basisResults))same(b.alternatives[0].unresolved,['DATE_LABEL_OUT_OF_COVERAGE'],'edge');coverageRejected++;continue;}
+  if(date==='2027-12-31'&&hour===23){for(const b of Object.values(z.basisResults))same(b.alternatives[0].unresolved,['DATE_LABEL_OUT_OF_COVERAGE'],'edge');coverageRejected++;continue;}
   const prev=castCalendar({calendar:{date,hour,minute,offsetMinutes:480,yearPolicy,dayPolicy:'late_zi',leapPolicy:'unresolved'},residuePolicy:'six',mutualPolicy:'ordinary',rolePolicy:'standard'});
   for(const b of Object.values(z.basisResults)){same(b.alternatives.length,1,'identity segment');same(b.alternatives[0].calendarDateLabel,prev.calendar.effectiveDate,'effective date');same(b.alternatives[0].input,prev.calendar.input,'baseline input');same(b.alternatives[0].casting,prev.casting,'baseline casting');baselineChecks++;}
   same(z.physicalReference.minuteReferences,prev.calendar.minuteReferences,'term invariant');

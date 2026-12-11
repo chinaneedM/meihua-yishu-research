@@ -1,4 +1,4 @@
-/** HKO date-level research reference, limited to 2025–2026 UTC+08 civil dates. */
+/** HKO date-level research reference, limited to 2025–2027 UTC+08 civil dates. */
 const MONTH_STARTS = [
  ['2024-12-31',2024,12,false], // inferred from 2025-01-01 lunar day 2
  ['2025-01-29',2025,1,false],['2025-02-28',2025,2,false],['2025-03-29',2025,3,false],
@@ -8,11 +8,25 @@ const MONTH_STARTS = [
  ['2026-01-19',2025,12,false],['2026-02-17',2026,1,false],['2026-03-19',2026,2,false],
  ['2026-04-17',2026,3,false],['2026-05-17',2026,4,false],['2026-06-15',2026,5,false],
  ['2026-07-14',2026,6,false],['2026-08-13',2026,7,false],['2026-09-11',2026,8,false],
- ['2026-10-10',2026,9,false],['2026-11-09',2026,10,false],['2026-12-09',2026,11,false]
+ ['2026-10-10',2026,9,false],['2026-11-09',2026,10,false],['2026-12-09',2026,11,false],
+ ["2027-01-08",2026,12,false],
+ ["2027-02-06",2027,1,false],
+ ["2027-03-08",2027,2,false],
+ ["2027-04-07",2027,3,false],
+ ["2027-05-06",2027,4,false],
+ ["2027-06-05",2027,5,false],
+ ["2027-07-04",2027,6,false],
+ ["2027-08-02",2027,7,false],
+ ["2027-09-01",2027,8,false],
+ ["2027-09-30",2027,9,false],
+ ["2027-10-29",2027,10,false],
+ ["2027-11-28",2027,11,false],
+ ["2027-12-28",2027,12,false]
 ];
 const JIE = {
  2025:['2025-01-05','2025-02-03','2025-03-05','2025-04-04','2025-05-05','2025-06-05','2025-07-07','2025-08-07','2025-09-07','2025-10-08','2025-11-07','2025-12-07'],
- 2026:['2026-01-05','2026-02-04','2026-03-05','2026-04-05','2026-05-05','2026-06-05','2026-07-07','2026-08-07','2026-09-07','2026-10-08','2026-11-07','2026-12-07']
+ 2026:['2026-01-05','2026-02-04','2026-03-05','2026-04-05','2026-05-05','2026-06-05','2026-07-07','2026-08-07','2026-09-07','2026-10-08','2026-11-07','2026-12-07'],
+ 2027:["2027-01-05","2027-02-04","2027-03-06","2027-04-05","2027-05-06","2027-06-06","2027-07-07","2027-08-08","2027-09-08","2027-10-08","2027-11-07","2027-12-07"]
 };
 const BRANCHES='子丑寅卯辰巳午未申酉戌亥';
 const MONTH_BRANCHES='寅卯辰巳午未申酉戌亥子丑';
@@ -22,7 +36,7 @@ function civilMillis(date){
  if(typeof date!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(date))throw Error('CIVIL_DATE');
  const t=Date.parse(date+'T00:00:00Z');
  if(!Number.isFinite(t)||new Date(t).toISOString().slice(0,10)!==date)throw Error('CIVIL_DATE');
- if(date<'2025-01-01'||date>'2026-12-31')throw Error('DATE_OUT_OF_COVERAGE');
+ if(date<'2025-01-01'||date>'2027-12-31')throw Error('DATE_OUT_OF_COVERAGE');
  return t;
 }
 const branchNumber=year=>((year-4)%12+12)%12+1;
@@ -45,7 +59,7 @@ export function getCalendarDay(date){
  return {date,offsetMinutes:480,lunar:{year:lunarYear,month,day,leap,monthStart:start},
   lunarYear:yearOption(lunarYear),lichunYearOptions:solarYears.map(yearOption),
   monthReferences:{lunarNamed:monthOption(month),jieOptions:jieOptions.map(monthOption)},
-  precision:'civil_date_only',sourceIds:['MH-S-0023','MH-S-0054','MH-S-0055','MH-S-0058']};
+  precision:'civil_date_only',sourceIds:year===2027?['MH-S-0117','MH-S-0118','MH-S-0120']:['MH-S-0023','MH-S-0054','MH-S-0055','MH-S-0058']};
 }
 export function resolveCalendarInput(req){
  const keys=['date','hour','minute','offsetMinutes','yearPolicy','dayPolicy','leapPolicy'];
@@ -66,7 +80,7 @@ export function resolveCalendarInput(req){
  if(years.length!==1)unresolved.push('LICHUN_INSTANT_UNKNOWN');
  if(month===null)unresolved.push('LEAP_MONTH_POLICY_UNRESOLVED');
  if(month!==null&&(month<1||month>12))throw Error('MONTH_NUMBER_UNSUPPORTED');
- return {version:'calendar-reference-r0.1',status:unresolved.length?'unresolved':'conditional_reference',request:{...req},actual,effectiveDate,effectiveLunar:effective.lunar,yearOptions:years,castingMonthNumber:month,hour:{number:hourNumber,branch:BRANCHES[hourNumber-1]},
+ return {version:'calendar-reference-r0.2',status:unresolved.length?'unresolved':'conditional_reference',request:{...req},actual,effectiveDate,effectiveLunar:effective.lunar,yearOptions:years,castingMonthNumber:month,hour:{number:hourNumber,branch:BRANCHES[hourNumber-1]},
   input:unresolved.length?null:[years[0].number,month,effective.lunar.day,hourNumber],unresolved,
   limitations:['FIXED_UTC_PLUS_8_ONLY','DATE_LEVEL_SOLAR_TERMS','NO_SOLAR_TIME','NO_DAY_GANZHI','NO_STRENGTH_VERDICT','NO_HISTORICAL_POLICY_ADOPTION']};
 }
