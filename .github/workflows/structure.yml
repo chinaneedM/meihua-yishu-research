@@ -60,6 +60,9 @@ jobs:
       - name: Explicit branch strength candidate regression
         run: node tests/branch-strength-reference.test.mjs
 
+      - name: Calendar strength reference column regression
+        run: node tests/calendar-strength-view.test.mjs
+
       - name: Independent time basis interval candidate regression
         run: node tests/time-basis-reference.test.mjs
 

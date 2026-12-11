@@ -207,9 +207,13 @@
     "docs/MING-REPUBLIC-CALENDAR-WITNESS-B081.json",
     "docs/batches/B081-MING-REPUBLIC-CALENDAR-WITNESS.md",
     "docs/STRENGTH-WITNESS-COMPARISON-B082.json",
-    "docs/batches/B082-STRENGTH-WITNESS-COMPARISON.md"
+    "docs/batches/B082-STRENGTH-WITNESS-COMPARISON.md",
+    "src/calendar-strength-view.mjs",
+    "tests/calendar-strength-view.test.mjs",
+    "docs/CALENDAR-STRENGTH-VIEW-B083.json",
+    "docs/batches/B083-CALENDAR-STRENGTH-VIEW.md"
   ],
-  "next": "按原历法和卦气候选的明确显示契约做独立结构适配，日月两轴分开、年轴及全五级冻结；继续明清民初历制史源与扩年。",
+  "next": "Verify B083 CI; consider explicit optional reference-only UI display after browser review. Continue dated Ming/Qing/Republic almanac history and calendar expansion evidence; no automatic strength or interpretation.",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -222,7 +226,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; independent branch strength candidate not in UI",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b080_full_ci_passed_b081_research_only",
+    "validation": "b083_isolated_preflight_passed_ci_pending",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -248,14 +252,16 @@
     "time_basis_window": "src/time-basis-window.mjs",
     "time_basis_window_version": "time-basis-window-r0.1",
     "time_basis_joint_window": "src/time-basis-joint-window.mjs",
-    "time_basis_joint_window_version": "time-basis-joint-window-r0.1"
+    "time_basis_joint_window_version": "time-basis-joint-window-r0.1",
+    "calendar_strength_view": "src/calendar-strength-view.mjs",
+    "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b082_pending",
+    "status": "b083_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "dbeee2efbf935782ab2f81e0b921858d307877ad",
-      "run": 48709446196,
+      "commit": "7af935492c762a04e96344cef57fcf806d62a716",
+      "run": 48710066670,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -293,28 +299,27 @@
     }
   },
   "last_batch": {
-    "id": "B082",
-    "kind": "strength_primary_witness_comparison",
-    "public_audit": "docs/STRENGTH-WITNESS-COMPARISON-B082.json",
-    "new_sources": 1,
+    "id": "B083",
+    "kind": "calendar_strength_reference_columns",
+    "public_audit": "docs/CALENDAR-STRENGTH-VIEW-B083.json",
+    "new_sources": 0,
     "new_questions": 0,
-    "updated_questions": 3,
+    "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
     "actual_js_checks": {
-      "fiveLevelCells": 40,
-      "explicit": 16,
-      "consistent": 16,
-      "unlisted": 24,
-      "eightCells": 64,
-      "kingVsWeak": 1,
-      "kingVsUnlisted": 3,
-      "kingVsWang": 4
+      "fixtures": 14,
+      "cases": 4379,
+      "columns": 21895,
+      "cells": 175160,
+      "roleRows": 63075,
+      "unresolved": 174,
+      "coverageRejected": 1
     },
-    "prior_ci": 48709446196,
-    "ci": "b082_pending",
-    "first_tool_utc": "2026-12-11T03:57:39.719Z",
-    "seal_utc": "2026-12-11T04:00:50.675Z"
+    "prior_ci": 48710066670,
+    "prior_ci_status": "completed",
+    "ci": "b083_pending",
+    "seal_utc": "2026-12-11T04:02:33.635Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
