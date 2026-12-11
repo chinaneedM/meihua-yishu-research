@@ -282,9 +282,11 @@
     "docs/batches/B110-CONTEXTUAL-IMAGE-SELECTION.md",
     "docs/REGIONAL-SCOPE-AND-TRIGRAM-DIRECTIONS-B111.json",
     "docs/batches/B111-REGIONAL-SCOPE-AND-TRIGRAM-DIRECTIONS.md",
-    "scripts/audit-direction-reference-geometry.mjs"
+    "scripts/audit-direction-reference-geometry.mjs",
+    "docs/IMAGE-COMMENTARY-SCOPE-B112.json",
+    "docs/batches/B112-IMAGE-COMMENTARY-SCOPE.md"
   ],
-  "next": "继续类象注释源流与现实条件：补核乾马、震龙、坤腹离大腹、兑口毁折不同注家理由；复核庆应借物乾数疑读；新0069并行专题追查方位的斗柄/八节/地域历史与实际术数采用，保持固定、镜像、旋转、动态候选，韩国后册受阻项并行；不改软件。",
+  "next": "继续类象与地域依赖：补核朱震离大腹、兑毁折及更早注家，比较同象多条推理链；追查斗柄观测时刻、历元、纬度与八节，分开方向、物候及实际梅花用法；庆应借物二/文明三并列，检验计数语境及抄写变异，不裁唯一口径；韩国后册原PDF仍受阻；私人余项按授权渠道续研，软件不改。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -297,7 +299,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b110_full_ci_passed_b111_research_only",
+    "validation": "b111_full_ci_passed_b112_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -328,11 +330,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b111_pending",
+    "status": "b112_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "29848783b72f90c3cf8975fc90cd0954d99ef1b1",
-      "run": 48741959947,
+      "commit": "c2cc633f863adb0e04a931448c4cc217d42bbefc",
+      "run": 48743463443,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -370,18 +372,18 @@
     }
   },
   "last_batch": {
-    "id": "B111",
-    "kind": "regional_scope_and_trigram_directions",
-    "public_audit": "docs/REGIONAL-SCOPE-AND-TRIGRAM-DIRECTIONS-B111.json",
+    "id": "B112",
+    "kind": "image_commentary_scope",
+    "public_audit": "docs/IMAGE-COMMENTARY-SCOPE-B112.json",
     "new_sources": 2,
-    "new_questions": 1,
+    "new_questions": 0,
     "updated_questions": 5,
     "new_rules": 0,
     "new_cases": 0,
-    "actual_js_checks": 11,
-    "prior_ci": 48741959947,
-    "ci": "b111_pending",
-    "seal_utc": "2026-12-11T08:17:00.770Z"
+    "actual_js_checks": 7,
+    "prior_ci": 48743463443,
+    "ci": "b112_pending",
+    "seal_utc": "2026-12-11T08:25:28.521Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -447,5 +449,6 @@
   "verification_receipt_audit_B108": "韩国13张、文明3张实际截图；韩国53补获，累计78/78索引；八组数目目验。维基卷一三及河图洛书比较录文，识典卷三失败。64普通互双实现及384宽范围机械比较，16条JS检查通过；审计字段命名错误提交前修正。",
   "verification_receipt_audit_B109": "现场实际取得文明本零基124–126三张；维基卷一三、舒淡卷三录文；韩国二三原文件及故宫善本网页直开失败。首脚本两组全分离假设失败未提交，修正艮坤8交集并独立复算64组。",
   "verification_receipt_audit_B110": "实际取庆应4张与文明7张；维基卷一二三正文及日本气象厅两页直接打开。借物乾数疑二另记，原五位复算保持。韩国后册未尝试。",
-  "verification_receipt_audit_B111": "现场实得说卦、阮元校刻本卷九录文、朱震汉上易传录文及Cornell天文课程；无新原页。27个理想中天几何点双实现及3种方位变换验证。旧0029定位仅六子节纠正。"
+  "verification_receipt_audit_B111": "现场实得说卦、阮元校刻本卷九录文、朱震汉上易传录文及Cornell天文课程；无新原页。27个理想中天几何点双实现及3种方位变换验证。旧0029定位仅六子节纠正。",
+  "verification_receipt_audit_B112": "庆应零基11、12及文明24共3张实际截图；孔疏、朱震、朱熹录文核读，未获新独立实物。韩国二馆目可见原PDF失败，三未试；不追认旧影像。"
 }
