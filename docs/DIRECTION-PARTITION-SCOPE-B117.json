@@ -1,0 +1,464 @@
+{
+  "schema": "meihua-direction-partition-scope-b117",
+  "date": "2026-12-11",
+  "base": "2fe0bd5ae1e2478668d77d298cddc377672e1416",
+  "previousCI": {
+    "run": 48747961713,
+    "conclusion": "success"
+  },
+  "sources": {
+    "xing": "MH-S-0186",
+    "xie": "MH-S-0187",
+    "jiben": "MH-S-0007",
+    "meihua": "MH-S-0006"
+  },
+  "evidence": [
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn103056view2 L352,368,388–392; turn964516view3 L454,508",
+      "finding": "人介其中、物来之方与方应坐立；乾西北居戌亥；未明原点人物及测角边界。"
+    },
+    {
+      "source": "MH-S-0007",
+      "receipt": "turn103056view1 L9–24,30–35",
+      "finding": "完整八方及物所在；先天应期另用戌亥辰巳，空间与时间不是同一任务。"
+    },
+    {
+      "source": "MH-S-0186",
+      "receipt": "turn103056view0 L8",
+      "finding": "十二支不能均分八方，一方三位；四正以支代卦。"
+    },
+    {
+      "source": "MH-S-0187",
+      "receipt": "turn530951view0 L37–41",
+      "finding": "山向相反，三山属卦，正中缝针各任务且子位前后半位。"
+    }
+  ],
+  "assumptions": [
+    "八、十二、二十四方现代等角中心0°；角度以0.25°半开网格；三山分组按文献标签；比较三针相对±7.5°仅几何反事实，不当作磁偏校正。",
+    "12支标签本身丢失角度信息；最优单值映射按均匀网格的最大重合计算，不是古法或实际发生率。"
+  ],
+  "formal": {
+    "gridStepDeg": 0.25,
+    "exactGroup": [
+      {
+        "mountain": "子",
+        "center": 0,
+        "trigram": "坎"
+      },
+      {
+        "mountain": "癸",
+        "center": 15,
+        "trigram": "坎"
+      },
+      {
+        "mountain": "丑",
+        "center": 30,
+        "trigram": "艮"
+      },
+      {
+        "mountain": "艮",
+        "center": 45,
+        "trigram": "艮"
+      },
+      {
+        "mountain": "寅",
+        "center": 60,
+        "trigram": "艮"
+      },
+      {
+        "mountain": "甲",
+        "center": 75,
+        "trigram": "震"
+      },
+      {
+        "mountain": "卯",
+        "center": 90,
+        "trigram": "震"
+      },
+      {
+        "mountain": "乙",
+        "center": 105,
+        "trigram": "震"
+      },
+      {
+        "mountain": "辰",
+        "center": 120,
+        "trigram": "巽"
+      },
+      {
+        "mountain": "巽",
+        "center": 135,
+        "trigram": "巽"
+      },
+      {
+        "mountain": "巳",
+        "center": 150,
+        "trigram": "巽"
+      },
+      {
+        "mountain": "丙",
+        "center": 165,
+        "trigram": "离"
+      },
+      {
+        "mountain": "午",
+        "center": 180,
+        "trigram": "离"
+      },
+      {
+        "mountain": "丁",
+        "center": 195,
+        "trigram": "离"
+      },
+      {
+        "mountain": "未",
+        "center": 210,
+        "trigram": "坤"
+      },
+      {
+        "mountain": "坤",
+        "center": 225,
+        "trigram": "坤"
+      },
+      {
+        "mountain": "申",
+        "center": 240,
+        "trigram": "坤"
+      },
+      {
+        "mountain": "庚",
+        "center": 255,
+        "trigram": "兑"
+      },
+      {
+        "mountain": "酉",
+        "center": 270,
+        "trigram": "兑"
+      },
+      {
+        "mountain": "辛",
+        "center": 285,
+        "trigram": "兑"
+      },
+      {
+        "mountain": "戌",
+        "center": 300,
+        "trigram": "乾"
+      },
+      {
+        "mountain": "乾",
+        "center": 315,
+        "trigram": "乾"
+      },
+      {
+        "mountain": "亥",
+        "center": 330,
+        "trigram": "乾"
+      },
+      {
+        "mountain": "壬",
+        "center": 345,
+        "trigram": "坎"
+      }
+    ],
+    "branchOverlap": [
+      {
+        "name": "子",
+        "center": 0,
+        "counts": [
+          120,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "candidates": [
+          "坎"
+        ],
+        "bestSingleCount": 120
+      },
+      {
+        "name": "丑",
+        "center": 30,
+        "counts": [
+          30,
+          90,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "candidates": [
+          "坎",
+          "艮"
+        ],
+        "bestSingleCount": 90
+      },
+      {
+        "name": "寅",
+        "center": 60,
+        "counts": [
+          0,
+          90,
+          30,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "candidates": [
+          "艮",
+          "震"
+        ],
+        "bestSingleCount": 90
+      },
+      {
+        "name": "卯",
+        "center": 90,
+        "counts": [
+          0,
+          0,
+          120,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "candidates": [
+          "震"
+        ],
+        "bestSingleCount": 120
+      },
+      {
+        "name": "辰",
+        "center": 120,
+        "counts": [
+          0,
+          0,
+          30,
+          90,
+          0,
+          0,
+          0,
+          0
+        ],
+        "candidates": [
+          "震",
+          "巽"
+        ],
+        "bestSingleCount": 90
+      },
+      {
+        "name": "巳",
+        "center": 150,
+        "counts": [
+          0,
+          0,
+          0,
+          90,
+          30,
+          0,
+          0,
+          0
+        ],
+        "candidates": [
+          "巽",
+          "离"
+        ],
+        "bestSingleCount": 90
+      },
+      {
+        "name": "午",
+        "center": 180,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          120,
+          0,
+          0,
+          0
+        ],
+        "candidates": [
+          "离"
+        ],
+        "bestSingleCount": 120
+      },
+      {
+        "name": "未",
+        "center": 210,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          30,
+          90,
+          0,
+          0
+        ],
+        "candidates": [
+          "离",
+          "坤"
+        ],
+        "bestSingleCount": 90
+      },
+      {
+        "name": "申",
+        "center": 240,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          90,
+          30,
+          0
+        ],
+        "candidates": [
+          "坤",
+          "兑"
+        ],
+        "bestSingleCount": 90
+      },
+      {
+        "name": "酉",
+        "center": 270,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          120,
+          0
+        ],
+        "candidates": [
+          "兑"
+        ],
+        "bestSingleCount": 120
+      },
+      {
+        "name": "戌",
+        "center": 300,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          30,
+          90
+        ],
+        "candidates": [
+          "兑",
+          "乾"
+        ],
+        "bestSingleCount": 90
+      },
+      {
+        "name": "亥",
+        "center": 330,
+        "counts": [
+          30,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          90
+        ],
+        "candidates": [
+          "坎",
+          "乾"
+        ],
+        "bestSingleCount": 90
+      }
+    ],
+    "bestSingleBranchMapping": {
+      "correct": 1200,
+      "total": 1440,
+      "loss": 240
+    },
+    "offsets": [
+      {
+        "offset": -7.5,
+        "diff": 240,
+        "byTrigram": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      },
+      {
+        "offset": 0,
+        "diff": 0,
+        "byTrigram": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "offset": 7.5,
+        "diff": 240,
+        "byTrigram": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      }
+    ],
+    "aligned": 1440,
+    "dual": 1440,
+    "checks": {
+      "mountainCount": true,
+      "allEightGroups": true,
+      "alignedAll1440": true,
+      "independentNearest": true,
+      "branchCounts": true,
+      "cardinalFour": true,
+      "diagonalEight": true,
+      "optimalBranchLoss": true,
+      "offsetHalfMountain": true,
+      "mountainOpposites": true,
+      "sourceLinks": true,
+      "uniqueSources": true
+    }
+  },
+  "limits": [
+    "本轮只有电子录文；协纪维基find未命中，识典直接段落已取得；未核图像、原刻、古代角单位或具体罗盘。",
+    "未证梅花采用三针/15°边界；未作占验。",
+    "韩国后册、借物异文、私人余项、独立星表及自行未推进。软件冻结。"
+  ],
+  "next": "继续方位与实际观测：补核早期梅花见证中的方位图原页、季本物所在与今本物来/老人往向异同，考证观测原点、方向语义及边界，不把清代三针移植梅花；另核天文九星/独立星表自行及借物异文、韩国后册、授权私人余项；冻结软件。",
+  "seal": "2026-12-11T08:48:57.484Z"
+}
