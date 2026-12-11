@@ -1,0 +1,109 @@
+{
+  "schema": "meihua-time-basis-research-b068",
+  "date": "2026-12-11",
+  "baseline": {
+    "head": "cb816008cb839b047ba2cbc264464e4b9b92ac25",
+    "tree": "dcb839710be79dee24074804356a29ac52f2a3b9",
+    "priorCI": {
+      "run": 48612076393,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  },
+  "question": "MH-Q-0064",
+  "priority": "P0",
+  "evidence": [
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn615097view0 L261–277"
+    },
+    {
+      "source": "MH-S-0071",
+      "receipt": "turn615097view1",
+      "locator": "L39–41"
+    },
+    {
+      "source": "MH-S-0072",
+      "receipt": "turn615097view3",
+      "locator": "L55–64, L130"
+    },
+    {
+      "source": "MH-S-0073",
+      "receipt": "turn615097view2",
+      "locator": "L69–90"
+    }
+  ],
+  "hypotheses": [
+    "Civil time is an appropriate conventional time-number reference for modern practice.",
+    "Local mean solar time is an appropriate approximation for a locality-based timing convention.",
+    "Local apparent solar time is an appropriate reference for a sundial-based interpretation.",
+    "Historical time labels may reflect period-specific timekeeping and reporting conventions not identical to any of the three modern candidates."
+  ],
+  "design": {
+    "physicalInstant": "Record original civil timestamp plus offset, event location longitude, event definition, uncertainty. Convert once to a common instant; compare solar-term instant in the same physical time scale, not a location-shifted clock against an unshifted clock.",
+    "calendarDate": "Civil lunar-calendar date and casting-date/day-boundary policies remain independent. Do not blindly feed corrected solar clock date into civil calendar converter. Cross-date, lunar month/year boundary and offset/coverage cases require tests.",
+    "timeBranch": "For comparison only use 12 equal 120-minute bins centered on local midnight/noon; no historical adoption.",
+    "remote": "Record event type and candidate location (practitioner, querent, observed event); no automatic choice.",
+    "methods": "Prioritize datetime and other methods with explicit hour input; do not infer that every casting method depends on time. Separate time of casting from time used in interpretation.",
+    "historicalPrecision": "Read period-specific sources on measurement, timekeeping, reporting, subdivisions, and actual textual cases. Do not assume lack of seconds is proof of a particular time base.",
+    "evaluation": "Pre-register hypotheses and outcomes before disclosure; blind assess same event under competing bases with identical interpretation rules; retain same-hexagram cases, discordant cases, failures, and uncertainty. No retrospective selection or claim of accuracy without prospective data."
+  },
+  "formalSensitivity": {
+    "scope": "Fixed day fields; integer minute samples 0–1439; fixed offset and equal two-hour bins; not observed casting distributions or error rates. Across midnight keep date fixed only for isolating time-branch effect.",
+    "comparisons": [
+      {
+        "offsetMinutes": -120,
+        "minutes": 1440,
+        "different": 1440
+      },
+      {
+        "offsetMinutes": -64,
+        "minutes": 1440,
+        "different": 768
+      },
+      {
+        "offsetMinutes": -60,
+        "minutes": 1440,
+        "different": 720
+      },
+      {
+        "offsetMinutes": -16,
+        "minutes": 1440,
+        "different": 192
+      },
+      {
+        "offsetMinutes": 0,
+        "minutes": 1440,
+        "different": 0
+      },
+      {
+        "offsetMinutes": 16,
+        "minutes": 1440,
+        "different": 192
+      },
+      {
+        "offsetMinutes": 60,
+        "minutes": 1440,
+        "different": 720
+      },
+      {
+        "offsetMinutes": 64,
+        "minutes": 1440,
+        "different": 768
+      },
+      {
+        "offsetMinutes": 120,
+        "minutes": 1440,
+        "different": 1440
+      }
+    ],
+    "actualExecuted": true
+  },
+  "limits": [
+    "No fresh ancient image verification; current text is transcription only.",
+    "No exhaustive historical or modern literature search or originality claim.",
+    "No adjudication of historical time basis, no change to runtime/default, no prospective empirical outcome data.",
+    "No private manuscript, identity or conversation quotes published."
+  ],
+  "next": "P0 先核古代测时、守时、报时制度与传本时辰用语，建立时基转换契约及精度/跨日/交节测试；并行保留B067旺衰及扩年任务。"
+}

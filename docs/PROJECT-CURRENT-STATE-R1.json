@@ -163,9 +163,11 @@
     "src/branch-strength-reference.mjs",
     "tests/branch-strength-reference.test.mjs",
     "docs/BRANCH-STRENGTH-SCOPE-B067.json",
-    "docs/batches/B067-BRANCH-STRENGTH-SCOPE.md"
+    "docs/batches/B067-BRANCH-STRENGTH-SCOPE.md",
+    "docs/TIME-BASIS-RESEARCH-B068.json",
+    "docs/batches/B068-TIME-BASIS-RESEARCH.md"
   ],
-  "next": "核B067精确CI；审查旺衰参照展示契约及日月年、朔月/节月、土旺适用域；保持自动断法冻结，继续历史证据与扩年门槛。",
+  "next": "P0 先核古代测时、守时、报时制度与传本时辰用语，建立时基转换契约及精度/跨日/交节测试；并行保留B067旺衰及扩年任务。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -178,7 +180,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; independent branch strength candidate not in UI",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b066_full_ci_passed_b067_branch_strength_js_preflight_passed_ci_pending",
+    "validation": "b067_full_ci_passed_b068_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -199,35 +201,12 @@
     "branch_strength_reference": "src/branch-strength-reference.mjs"
   },
   "ci": {
-    "status": "b066_full_ci_passed_b067_pending",
+    "status": "b067_full_ci_passed_b068_docs_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "267ddf2257438bb43866010c6b5f7c584f1ceba3",
-      "run": 48611502605,
-      "conclusion": "success",
-      "structure": {
-        "job": 149384784611,
-        "node": "v22.23.5",
-        "calendarCastingChecks": 33,
-        "official": 149,
-        "continuity": 730,
-        "combinations": 4379,
-        "changed": 729,
-        "rangeRejects": 1,
-        "unresolved": 2
-      },
-      "browser": {
-        "job": 149384784123,
-        "browser": "143.0.7499.4",
-        "mode": "file-navigation",
-        "methods": 11,
-        "renderedHexagrams": 76,
-        "candidateChecks": 6,
-        "invalidChecks": 2,
-        "viewportChecks": 3,
-        "staleChecks": 2,
-        "calendarChecks": 6
-      }
+      "commit": "cb816008cb839b047ba2cbc264464e4b9b92ac25",
+      "run": 48612076393,
+      "conclusion": "success"
     },
     "verified_numeric_plan": {
       "batch": "B057",
@@ -264,33 +243,17 @@
     }
   },
   "last_batch": {
-    "id": "B067",
-    "kind": "explicit_branch_strength_scope_and_sensitivity",
-    "public_audit": "docs/BRANCH-STRENGTH-SCOPE-B067.json",
-    "prior_ci": 48611502605,
-    "new_sources": 0,
-    "updated_questions": 2,
+    "id": "B068",
+    "kind": "time_basis_research_initiation",
+    "public_audit": "docs/TIME-BASIS-RESEARCH-B068.json",
+    "new_sources": 3,
+    "new_questions": 1,
+    "updated_questions": 1,
     "new_rules": 0,
     "new_cases": 0,
-    "actual_js_checks": {
-      "cells": 96,
-      "pairs": 144,
-      "opposedPairs": 56,
-      "sameLabels": 528,
-      "differentLabels": 624,
-      "opposedCells": 88,
-      "days": 730,
-      "lunarOpposedDays": 278,
-      "solarAnyOpposedDays": 286,
-      "solarAllOpposedDays": 278,
-      "solarOptionPairs": 754,
-      "solarOpposedPairs": 290,
-      "transitionDays": 24,
-      "lunarSolarDifferentDays": 149,
-      "invalid": 10
-    },
-    "ci": "b067_pending",
-    "elapsed": "initial t0 missing; checkpoint only"
+    "formal_minute_samples": 12960,
+    "ci": "b068_pending",
+    "prior_ci": 48612076393
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
