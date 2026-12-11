@@ -63,6 +63,9 @@ jobs:
       - name: Independent time basis interval candidate regression
         run: node tests/time-basis-reference.test.mjs
 
+      - name: Time basis casting comparison candidate regression
+        run: node tests/time-basis-casting.test.mjs
+
   browser:
     runs-on: ubuntu-24.04
     timeout-minutes: 12

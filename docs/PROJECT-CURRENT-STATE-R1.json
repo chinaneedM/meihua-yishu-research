@@ -178,9 +178,13 @@
     "docs/NAOJ-EOT-FIXTURES-B072.json",
     "scripts/audit-naoj-equation-of-time.py",
     "docs/EXTERNAL-EOT-HOUR-HISTORY-B072.json",
-    "docs/batches/B072-EXTERNAL-EOT-HOUR-HISTORY.md"
+    "docs/batches/B072-EXTERNAL-EOT-HOUR-HISTORY.md",
+    "src/time-basis-casting.mjs",
+    "tests/time-basis-casting.test.mjs",
+    "docs/TIME-BASIS-CASTING-COMPARISON-B073.json",
+    "docs/batches/B073-TIME-BASIS-CASTING-COMPARISON.md"
   ],
-  "next": "B073建立显式日期参照与时支候选的独立排卦对照，严格固定物理交节、不自动采用太阳时日期；保留未知及跨域候选；继续追索时制原页和扩充天文参照。",
+  "next": "Verify B072/B073 exact CI; audit late-zi and multiminute/term joint segmentation independently; expand official E samples or interval policy only with justified bounds; retain historical and strength/calendrical work.",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -193,7 +197,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; independent branch strength candidate not in UI",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b070_full_ci_passed_b071_research_only",
+    "validation": "b073_isolated_preflight_passed_ci_pending",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -213,14 +217,16 @@
     "day_ganzhi_entry": "src/day-ganzhi-reference.mjs",
     "branch_strength_reference": "src/branch-strength-reference.mjs",
     "time_basis_reference": "src/time-basis-reference.mjs",
-    "time_basis_reference_version": "time-basis-reference-r0.1"
+    "time_basis_reference_version": "time-basis-reference-r0.1",
+    "time_basis_casting": "src/time-basis-casting.mjs",
+    "time_basis_casting_version": "time-basis-casting-r0.1"
   },
   "ci": {
-    "status": "b072_pending",
+    "status": "b073_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "22fcd88a6c1a66467d3f521cee82eec34d0ad9e1",
-      "run": 48704625091,
+      "commit": "5938d06059c488b0a2698248b9e7ee45d49279b2",
+      "run": 48705469274,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -258,20 +264,25 @@
     }
   },
   "last_batch": {
-    "id": "B072",
-    "kind": "external_eot_and_hour_history",
-    "public_audit": "docs/EXTERNAL-EOT-HOUR-HISTORY-B072.json",
-    "new_sources": 6,
+    "id": "B073",
+    "kind": "time_basis_casting_comparison",
+    "public_audit": "docs/TIME-BASIS-CASTING-COMPARISON-B073.json",
+    "new_sources": 0,
     "new_questions": 0,
-    "updated_questions": 2,
+    "updated_questions": 1,
     "new_rules": 0,
     "new_cases": 0,
-    "official_eot_fixtures": 122,
-    "actual_python_samples": 122,
-    "prior_ci": 48704625091,
-    "ci": "b072_pending",
-    "first_tool_utc": "2026-12-11T03:20:30.918Z",
-    "seal_utc": "2026-12-11T03:23:41.308Z"
+    "actual_js_checks": {
+      "days": 730,
+      "baselineChecks": 13140,
+      "unresolved": 174,
+      "fixtures": 15,
+      "invalid": 9
+    },
+    "prior_ci": 48705469274,
+    "prior_ci_status": "completed",
+    "ci": "b073_pending",
+    "seal_utc": "2026-12-11T03:27:05.753Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",

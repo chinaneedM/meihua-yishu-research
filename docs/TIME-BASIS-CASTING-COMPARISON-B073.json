@@ -1,0 +1,37 @@
+{
+  "schema": "meihua-time-basis-casting-b073",
+  "date": "2026-12-11",
+  "prior": {
+    "head": "5938d06059c488b0a2698248b9e7ee45d49279b2",
+    "run": 48705469274,
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "design": {
+    "event": "UTC+8 physical event interval contained in one civil minute; no rounding to corrected solar clock for terms. Full published two-minute uncertainty retained.",
+    "timeBasis": "B070 civil/mean/apparent interval candidates; all segments maintained, no probabilities.",
+    "datePolicy": [
+      "fixed_civil_date",
+      "basis_clock_date_label (hypothetical lookup in same HKO date table; not local lunar calendar)"
+    ],
+    "year": "lunar year uses selected label; lichun always uses original physical minute",
+    "day": "midnight only; late zi not silently mixed",
+    "unresolved": "unknown E/longitude/DUT1, ambiguous lichun, unresolved leap month and outside label coverage preserved; interval crossing civil minute/other offset rejected"
+  },
+  "preflight": {
+    "days": 730,
+    "baselineChecks": 13140,
+    "unresolved": 174,
+    "fixtures": 15,
+    "invalid": 9
+  },
+  "engine": "Actual isolated tool JS execution using exact fetched modules and new test; Node CI pending",
+  "failedPreflight": "First attempt test loader lacked console global; no module committed, fixed with explicit no-op logger before rerun.",
+  "limits": [
+    "No automatic E generation or adoption; fixtures synthetic.",
+    "No runtime UI, no default change.",
+    "Not a localized lunar calendar or late-zi adapter; not a full joint probabilistic uncertainty model.",
+    "No historical rule adoption or prediction."
+  ],
+  "next": "Verify B072/B073 exact CI; audit late-zi and multiminute/term joint segmentation independently; expand official E samples or interval policy only with justified bounds; retain historical and strength/calendrical work."
+}
