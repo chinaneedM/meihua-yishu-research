@@ -226,9 +226,11 @@
     "docs/STRENGTH-REFERENCE-UI-B088.json",
     "docs/batches/B088-STRENGTH-REFERENCE-UI.md",
     "docs/DAY-RESPONSE-VARIANT-B089.json",
-    "docs/batches/B089-DAY-RESPONSE-VARIANT.md"
+    "docs/batches/B089-DAY-RESPONSE-VARIANT.md",
+    "docs/CASE-TIME-EVIDENCE-B090.json",
+    "docs/batches/B090-CASE-TIME-EVIDENCE.md"
   ],
-  "next": "Continue historical source comparison and targeted theory tests; seek independent original witness of variant, keep day/month weighting unresolved; private discussion separate.",
+  "next": "Seek independently dated historical time records and primary witness for variants; keep calendar priority unresolved; consider sensitivity analysis on declared synthetic casting grid.",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -241,7 +243,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b088_full_ci_passed_b089_research_only",
+    "validation": "b089_full_ci_passed_b090_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -272,11 +274,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b089_pending",
+    "status": "b090_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "5d48d4c9bbbdc710b0c4503cfe601ff9587e0da5",
-      "run": 48713511339,
+      "commit": "d02d7ea6fe5ee702a0ab6cd07807c1e7edde4e38",
+      "run": 48714822827,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -314,28 +316,27 @@
     }
   },
   "last_batch": {
-    "id": "B089",
-    "kind": "day_response_and_variant",
-    "public_audit": "docs/DAY-RESPONSE-VARIANT-B089.json",
-    "new_sources": 4,
+    "id": "B090",
+    "kind": "case_time_evidence",
+    "public_audit": "docs/CASE-TIME-EVIDENCE-B090.json",
+    "new_sources": 0,
     "new_questions": 0,
-    "updated_questions": 3,
+    "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
     "actual_js_checks": {
-      "cells": 96,
+      "caseRows": 15,
       "counts": {
-        "未明列/体生日": 18,
-        "衰/日克体": 18,
-        "未明列/日生体": 20,
-        "旺/比和": 20,
-        "未明列/体克日": 20
-      }
+        "four_numeric_labels": 6,
+        "day_ganzhi_hour": 5,
+        "season_hour": 1,
+        "no_absolute_calendar_labels": 3
+      },
+      "dayReferences": 5
     },
-    "prior_ci": 48713511339,
-    "ci": "b089_pending",
-    "first_tool_utc": "2026-12-11T04:33:13.066Z",
-    "seal_utc": "2026-12-11T04:38:54.684Z"
+    "prior_ci": 48714822827,
+    "ci": "b090_pending",
+    "seal_utc": "2026-12-11T04:43:13.975Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
