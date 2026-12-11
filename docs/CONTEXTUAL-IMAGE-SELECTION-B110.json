@@ -1,0 +1,375 @@
+{
+  "schema": "meihua-contextual-image-selection-b110",
+  "date": "2026-12-11",
+  "base": "c85d3cb48ac531bb4fd47efe8d3fecdf56014bb1",
+  "previousCI": {
+    "run": 48739513149,
+    "conclusion": "success",
+    "jobs": [
+      149828016534,
+      149828016933
+    ]
+  },
+  "sourceIds": [
+    "MH-S-0036",
+    "MH-S-0004",
+    "MH-S-0006",
+    "MH-S-0161",
+    "MH-S-0162"
+  ],
+  "evidence": {
+    "keioPdf": "turn257761view0",
+    "civPdf": "turn257761view1",
+    "keio": [
+      {
+        "index": 11,
+        "receipt": "turn896084view0",
+        "scope": "牡丹及借物起例；借物乾金数暂读二，巽木二；字形需另复核，不作确定异文"
+      },
+      {
+        "index": 12,
+        "receipt": "turn199866view0",
+        "scope": "借物末以夜晚用斧取舍，今日动静坤独立、无坎与口腹，寺额起例"
+      },
+      {
+        "index": 18,
+        "receipt": "turn896084view1",
+        "scope": "占卜统说、三要灵应、论理诀；饮食震龙转取鱼类，天时震雷与冬月条件"
+      },
+      {
+        "index": 19,
+        "receipt": "turn199866view1",
+        "scope": "论理诀续冬月以风撼震动物声类；先后天论"
+      }
+    ],
+    "civ": [
+      {
+        "index": 23,
+        "receipt": "turn655292view2",
+        "scope": "卷一印12牡丹例乾马离午、借物起头"
+      },
+      {
+        "index": 24,
+        "receipt": "turn655292view3",
+        "scope": "卷一印13借物三乾二巽、斧锄并可而冬夕择斧；今日例起头"
+      },
+      {
+        "index": 25,
+        "receipt": "turn655292view4",
+        "scope": "卷一印14今日坤独立、无坎、口腹；寺额例"
+      },
+      {
+        "index": 28,
+        "receipt": "turn896084view3",
+        "scope": "卷一印17鸡悲鸣原文爻辞血、巽木离火，枯枝起头"
+      },
+      {
+        "index": 55,
+        "receipt": "turn896084view2",
+        "scope": "卷二印2论理诀，饮食震龙取鲤鱼类、冬月雷转风撼震动"
+      },
+      {
+        "index": 56,
+        "receipt": "turn199866view2",
+        "scope": "卷二印3先后天论；旁证起卦数与应期范围，非本轮新理论"
+      },
+      {
+        "index": 57,
+        "receipt": "turn199866view3",
+        "scope": "卷二印4卦断遗论，寺额与今日例，少年牛例引外象爻辞"
+      }
+    ],
+    "transcriptions": [
+      "turn928926view0 L190–206",
+      "turn928926view1 L211",
+      "turn928926view2 L405–428",
+      "turn928926view3 L272",
+      "turn928926view4 L405–429"
+    ],
+    "externalFact": [
+      "MH-S-0161",
+      "MH-S-0162"
+    ],
+    "notes": "11 actual screenshots: 4 Keio and 7 Civilization, no new independent object. JMA pages directly opened; distinguish detection counts and thunder days. Korean later files not attempted this batch."
+  },
+  "records": [
+    {
+      "id": "C01",
+      "type": "rule_example",
+      "title": "饮食得震",
+      "locator": "文明卷二印2；庆应物理19–20",
+      "refs": [
+        "turn896084view2",
+        "turn896084view1",
+        "turn199866view1"
+      ],
+      "input": "占饮食、得震",
+      "candidates": [
+        "龙",
+        "鱼类（文明本具体鲤鱼）"
+      ],
+      "explicitConstraint": "食用对象的现实可行性",
+      "constraintKind": "hard category eligibility for literal dragon; fish choice not unique",
+      "textSelection": "取鱼类代龙",
+      "unknown": "未列其他鱼类或料理，不能从震唯一推出鲤鱼",
+      "outcome": "无独立案例反馈"
+    },
+    {
+      "id": "C02",
+      "type": "rule_example",
+      "title": "冬月天时得震",
+      "locator": "文明卷二印2；庆应物理19–20",
+      "refs": [
+        "turn896084view2",
+        "turn896084view1",
+        "turn199866view1",
+        "turn655292view0",
+        "turn655292view1"
+      ],
+      "input": "天时占、冬月、得震；古例地区未明",
+      "candidates": [
+        "雷声",
+        "风撼震动"
+      ],
+      "explicitConstraint": "原文以冬月排雷",
+      "constraintKind": "historical empirical assumption; not universal",
+      "textSelection": "风动类",
+      "unknown": "现代官方观测冬季雷存在；不能由此确定该古例所在地或年代的雷发生率",
+      "outcome": "无独立案例反馈"
+    },
+    {
+      "id": "C03",
+      "type": "case",
+      "caseId": "MH-C-0003",
+      "title": "邻夜借物",
+      "locator": "庆应物理12–13；文明卷一印12–13",
+      "refs": [
+        "turn896084view0",
+        "turn199866view0",
+        "turn655292view2",
+        "turn655292view3"
+      ],
+      "input": "冬夕、拥炉、借物",
+      "candidates": [
+        "斧",
+        "锄"
+      ],
+      "explicitConstraint": "冬夜劈柴用途，非锄地的通常需要",
+      "constraintKind": "contextual preference not impossibility",
+      "textSelection": "斧",
+      "unknown": "夜间锄地并非逻辑不可能；未穷尽其他金属短木柄长的物件；庆应乾数疑二",
+      "outcome": "古籍叙述借斧，独立验证缺失"
+    },
+    {
+      "id": "C04",
+      "type": "case",
+      "caseId": "MH-C-0002",
+      "title": "牡丹",
+      "locator": "文明卷一印12；庆应物理12",
+      "refs": [
+        "turn655292view2",
+        "turn896084view0"
+      ],
+      "input": "盛开牡丹及客问",
+      "candidates": [
+        "乾马",
+        "其他乾金类象"
+      ],
+      "explicitConstraint": "原文明示乾马、离午及金克木；未明示排除其他乾象的条件",
+      "constraintKind": "selection rationale incomplete",
+      "textSelection": "马践花",
+      "unknown": "二马在反馈中出现；事前没有明确两匹或贵官",
+      "outcome": "古籍叙述，未独立验证"
+    },
+    {
+      "id": "C05",
+      "type": "case",
+      "caseId": "MH-C-0004",
+      "title": "今日动静",
+      "locator": "文明卷一印13–14、卷二印4；庆应物理13",
+      "refs": [
+        "turn655292view3",
+        "turn655292view4",
+        "turn199866view0",
+        "turn199866view3"
+      ],
+      "input": "六字问句及当日",
+      "candidates": [
+        "升阶",
+        "口腹",
+        "东西席",
+        "无坎"
+      ],
+      "explicitConstraint": "原文把多个类象组合成受邀、饮食及人数；卷二补释问句口字",
+      "constraintKind": "multi-feature construction; retrospective commentary separated",
+      "textSelection": "有人相请、客不多、酒不醉、鸡黍",
+      "unknown": "口腹也可指别类饮食；无坎推不醉没有独立验证；卷二当日之应未具体交代",
+      "outcome": "古籍叙述至晚果然"
+    },
+    {
+      "id": "C06",
+      "type": "case",
+      "caseId": "MH-C-0005",
+      "title": "西林寺额原字",
+      "locator": "文明卷一印14、卷二印4",
+      "refs": [
+        "turn655292view4",
+        "turn199866view3"
+      ],
+      "input": "寺额字形及寺院语境",
+      "candidates": [
+        "体用比和",
+        "群阴剥阳"
+      ],
+      "explicitConstraint": "以寺为纯阳人居、阴阳象判凶",
+      "constraintKind": "historical social/normative assumption",
+      "textSelection": "原文称阴人之祸",
+      "unknown": "不将性别、寺院居住者或阴阳象视作现实祸患因果；询问属回顾记录",
+      "outcome": "古籍叙述，未独立验证"
+    },
+    {
+      "id": "C07",
+      "type": "case",
+      "caseId": "MH-C-0010",
+      "title": "鸡悲鸣",
+      "locator": "文明卷一印17",
+      "refs": [
+        "turn896084view3"
+      ],
+      "input": "已知占问对象为鸡，声音悲鸣",
+      "candidates": [
+        "血象",
+        "木火烹饪"
+      ],
+      "explicitConstraint": "占事对象已限定，爻辞及火象组合",
+      "constraintKind": "target conditioned interpretation",
+      "textSelection": "鸡被烹",
+      "unknown": "不从巽木或离火独占一物；古例不能证明事件真实",
+      "outcome": "古籍叙述十日后烹鸡"
+    },
+    {
+      "id": "C08",
+      "type": "rule_example",
+      "title": "观物变主与趣时",
+      "locator": "卷三观物看变爻为主、趣时诀",
+      "refs": [
+        "turn928926view4"
+      ],
+      "input": "辨物性质、经卦变化及季节",
+      "candidates": [
+        "乾变巽木经金削",
+        "乾变离金经火炼",
+        "乾变兑缺损器",
+        "春花/夏声/秋成器/冬土"
+      ],
+      "explicitConstraint": "分别使用材质、加工、季节与可用性",
+      "constraintKind": "historical interpretation candidate",
+      "textSelection": "多种属性输出，非统一物名",
+      "unknown": "无独立实物验证，不将季节关联当作物理规律",
+      "outcome": "条文例示非独立样本"
+    }
+  ],
+  "borrowVariant": {
+    "status": "provisional reading of Keio numeral; not settled",
+    "keio": "turn896084view0",
+    "civilization": "turn655292view3",
+    "keioReadingCandidate": {
+      "乾": 2,
+      "巽": 2
+    },
+    "civilizationReading": {
+      "乾": 3,
+      "巽": 2
+    },
+    "variants": {
+      "five": {
+        "positions": [
+          "乾",
+          "巽",
+          "乾",
+          "乾",
+          "巽"
+        ],
+        "counts": {
+          "乾": 3,
+          "巽": 2
+        }
+      },
+      "six": {
+        "positions": [
+          "乾",
+          "巽",
+          "乾",
+          "乾",
+          "巽",
+          "巽"
+        ],
+        "counts": {
+          "乾": 3,
+          "巽": 3
+        }
+      },
+      "excludePrimaryQian": {
+        "positions": [
+          "巽",
+          "乾",
+          "乾",
+          "巽"
+        ],
+        "counts": {
+          "乾": 2,
+          "巽": 2
+        }
+      },
+      "mainAndChangedUseOnly": {
+        "positions": [
+          "乾",
+          "巽",
+          "巽"
+        ],
+        "counts": {
+          "乾": 1,
+          "巽": 2
+        }
+      }
+    },
+    "interpretation": "four-position comparator drops primary use, retained only as arithmetic possibility, not historical procedure. B108 Korean and current received 3/2 match with five roles not invalidated; earlier witness reading unresolved."
+  },
+  "checks": {
+    "recordIdsUnique": true,
+    "allCaseLinks": true,
+    "borrowFive": true,
+    "borrowSix": true,
+    "mutualDoubleQian": true,
+    "candidateTwoTwo": true,
+    "priorFiveAgreement": true,
+    "imageUnique": true
+  },
+  "contextModel": {
+    "status": "research annotation contract, not rule adoption",
+    "fields": [
+      "target and context known before result",
+      "trigram and position",
+      "literal attestation or inference",
+      "possible alternatives",
+      "constraint type: impossible / practical preference / culture-dependent / unknown",
+      "selection or abstention",
+      "evidence available before prediction",
+      "later commentary and outcome separate"
+    ],
+    "baseline": "compare context alone with context plus predeclared trigram rule on independent prospective data; no claim of added predictive value"
+  },
+  "limits": [
+    "No independent prospective cases, no empirical divination validation.",
+    "No claim about exact historic place or climate; JMA demonstrates non-universality, not the specific historical local incidence.",
+    "Keio tentative numeral needs independent collation; no silent modification of original source or B108.",
+    "No claim of modern category mapping validated, software unchanged, private manuscript remainder not advanced."
+  ],
+  "next": "继续类象与事理：对照《说卦》、孔颖达疏、宋代注家中同象异义的依据，重点震龙/雷/动、乾马/健、兑口/毁折及坤腹/离大腹；复核庆应借物乾字数量疑读，区分历史原始关系、类比、功能、现代延伸与待检预测。建立竞争类象与排除条件，保持韩国后册并行受阻、软件不改。",
+  "timing": {
+    "t0": "2026-12-11T08:03:22.735Z",
+    "recovered": "2026-12-11T08:03:26.167Z",
+    "seal": "2026-12-11T08:06:44.508Z",
+    "scope": "tool UTC wall clock, not pure reasoning"
+  }
+}
