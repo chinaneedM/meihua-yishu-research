@@ -1,0 +1,200 @@
+{
+  "schema": "meihua-ming-republic-calendar-witness-b081",
+  "date": "2026-12-11",
+  "prior": {
+    "head": "4c6937b6b2caf2c98ccbcfec0a8d789247ef45dc",
+    "tree": "76438c76486c21b21aa3513ec79c0825c7902bc6",
+    "run": 48708759994,
+    "conclusion": "success"
+  },
+  "sources": [
+    "MH-S-0111",
+    "MH-S-0112",
+    "MH-S-0113",
+    "MH-S-0114",
+    "MH-S-0115"
+  ],
+  "observations": {
+    "ming1630": {
+      "source": "MH-S-0111",
+      "pages1based": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        29,
+        30,
+        32
+      ],
+      "receipts": [
+        "turn532513view5",
+        "turn799545view3",
+        "turn799545view4",
+        "turn832525view0",
+        "turn832525view1",
+        "turn832525view2",
+        "turn832525view3",
+        "turn832525view4",
+        "turn832525view5",
+        "turn799545view5"
+      ],
+      "monthTable": {
+        "pages1based": [
+          2,
+          3
+        ],
+        "sizes": [
+          30,
+          30,
+          29,
+          30,
+          29,
+          29,
+          30,
+          29,
+          29,
+          30,
+          29,
+          30
+        ],
+        "first": [
+          "辛巳",
+          "辛亥",
+          "辛巳",
+          "庚戌",
+          "庚辰",
+          "己酉",
+          "戊寅",
+          "戊申",
+          "丁丑",
+          "丙午",
+          "丙子",
+          "乙巳"
+        ],
+        "printedYearDays": 354,
+        "sum": 354,
+        "checks": [
+          {
+            "fromMonth": 1,
+            "toMonth": 2,
+            "expected": "辛亥",
+            "printed": "辛亥"
+          },
+          {
+            "fromMonth": 2,
+            "toMonth": 3,
+            "expected": "辛巳",
+            "printed": "辛巳"
+          },
+          {
+            "fromMonth": 3,
+            "toMonth": 4,
+            "expected": "庚戌",
+            "printed": "庚戌"
+          },
+          {
+            "fromMonth": 4,
+            "toMonth": 5,
+            "expected": "庚辰",
+            "printed": "庚辰"
+          },
+          {
+            "fromMonth": 5,
+            "toMonth": 6,
+            "expected": "己酉",
+            "printed": "己酉"
+          },
+          {
+            "fromMonth": 6,
+            "toMonth": 7,
+            "expected": "戊寅",
+            "printed": "戊寅"
+          },
+          {
+            "fromMonth": 7,
+            "toMonth": 8,
+            "expected": "戊申",
+            "printed": "戊申"
+          },
+          {
+            "fromMonth": 8,
+            "toMonth": 9,
+            "expected": "丁丑",
+            "printed": "丁丑"
+          },
+          {
+            "fromMonth": 9,
+            "toMonth": 10,
+            "expected": "丙午",
+            "printed": "丙午"
+          },
+          {
+            "fromMonth": 10,
+            "toMonth": 11,
+            "expected": "丙子",
+            "printed": "丙子"
+          },
+          {
+            "fromMonth": 11,
+            "toMonth": 12,
+            "expected": "乙巳",
+            "printed": "乙巳"
+          }
+        ],
+        "pass": 11
+      },
+      "hundredKe": {
+        "page1based": 9,
+        "receipt": "turn832525view3",
+        "day": 53,
+        "night": 47,
+        "total": 100,
+        "limitation": "日历昼夜刻数记载，仅确认合百刻；不据此推算单刻实际长度或时辰边界。"
+      },
+      "monthLabels": {
+        "page1based": [
+          6,
+          8
+        ],
+        "printed": [
+          "正月建戊寅",
+          "二月建己卯"
+        ],
+        "limits": "月名、月建、节气并列不是梅花旺衰定义。"
+      }
+    },
+    "ming1543": {
+      "source": "MH-S-0112",
+      "pages1based": [
+        2,
+        3,
+        4,
+        6,
+        22
+      ],
+      "bodyPage": 6,
+      "receipt": "turn799545view1",
+      "printedYearDays": 354,
+      "limits": "一页正文可读，非全历校验；第5、7页失败。"
+    },
+    "comparison": {
+      "qingSource": "MH-S-0104",
+      "qingPage1based": 11,
+      "statement": "1764时宪书十五分一刻，1630大统历昼夜刻数合百；不同历书计时单位不能直接互换。若在额外假设一昼夜24等小时且均分下，则100刻平均14.4分钟，96刻15分钟；不声称明代初正刻实际均匀。"
+    },
+    "republic": {
+      "catalog": "MH-S-0114",
+      "localGazetteer": "MH-S-0115",
+      "finding": "1916洪宪和宣统八年异体历书馆藏并列；目录不等于内容。巴县志记地方私刻阴阳合历仍在使用。制度变更与民间采用应按地域和文本分别追查。"
+    }
+  },
+  "failures": [
+    "1560嘉靖39 PDF turn357537view0 六页截图失败 turn316411view0–5；1550嘉靖29 turn749528view1 1页失败 turn532513view4；1630另一20页本 turn357537view1 打开失败。仅为检索失败记录，不计作目验。",
+    "洪宪凡例尚未见原件；傅斯年馆藏列未数字化。",
+    "1554馆目未得影像。"
+  ],
+  "next": "以已数字化万历/康熙历书为检索入口继续比较，寻找1914—1916年历书原页、可定位占测时间记录；独立推进B067旺衰参照展示和历法扩年。现行默认规则保持不变。"
+}

@@ -203,9 +203,11 @@
     "docs/JOINT-CLOCK-ENVELOPE-B079.json",
     "docs/batches/B079-JOINT-CLOCK-ENVELOPE.md",
     "docs/DATED-ALMANAC-PEONY-NARRATIVE-B080.json",
-    "docs/batches/B080-DATED-ALMANAC-PEONY-NARRATIVE.md"
+    "docs/batches/B080-DATED-ALMANAC-PEONY-NARRATIVE.md",
+    "docs/MING-REPUBLIC-CALENDAR-WITNESS-B081.json",
+    "docs/batches/B081-MING-REPUBLIC-CALENDAR-WITNESS.md"
   ],
-  "next": "继续比较明大统历、清及民国历书原页与洪宪历凡例；寻找可定位实际占测时间记录；B067旺衰展示契约、现代历法扩年独立推进。",
+  "next": "以已数字化万历/康熙历书为检索入口继续比较，寻找1914—1916年历书原页、可定位占测时间记录；独立推进B067旺衰参照展示和历法扩年。现行默认规则保持不变。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -218,7 +220,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; independent branch strength candidate not in UI",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b079_full_ci_passed_b080_research_only",
+    "validation": "b080_full_ci_passed_b081_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -247,11 +249,11 @@
     "time_basis_joint_window_version": "time-basis-joint-window-r0.1"
   },
   "ci": {
-    "status": "b080_pending",
+    "status": "b081_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "a65180de918413246385eb17f3be53258627673f",
-      "run": 48707624287,
+      "commit": "4c6937b6b2caf2c98ccbcfec0a8d789247ef45dc",
+      "run": 48708759994,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -289,21 +291,19 @@
     }
   },
   "last_batch": {
-    "id": "B080",
-    "kind": "dated_almanac_and_peony_narrative",
-    "public_audit": "docs/DATED-ALMANAC-PEONY-NARRATIVE-B080.json",
-    "new_sources": 7,
+    "id": "B081",
+    "kind": "ming_republic_calendar_witness",
+    "public_audit": "docs/MING-REPUBLIC-CALENDAR-WITNESS-B081.json",
+    "new_sources": 5,
     "new_questions": 0,
     "updated_questions": 4,
     "new_rules": 0,
     "new_cases": 0,
-    "updated_cases": 1,
-    "observed_almanac_pages": 15,
-    "reobserved_keio_pages": 4,
-    "prior_ci": 48707624287,
-    "ci": "b080_pending",
-    "first_tool_utc": "2026-12-11T03:44:21.279Z",
-    "seal_utc": "2026-12-11T03:50:08.276Z"
+    "observed_ming_pages": 15,
+    "calendar_month_transitions": 11,
+    "prior_ci": 48708759994,
+    "ci": "b081_pending",
+    "seal_utc": "2026-12-11T03:55:46.110Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -343,5 +343,6 @@
   "verification_receipt_audit_B072": "实际重获NAOJ四个均时差表页影像及新旧五代史、五代会要录文；五代会要原页截图失败；官方表数据仅122日。",
   "verification_receipt_audit_B076": "本轮实际重获四页NAOJ影像与IERS B461元数据和正文；历史记录其他外部回执未重新核查。",
   "verification_receipt_audit_B078": "本轮实际取得八条所列录文/现代研究转载，未获原刊影像，历史回执不自动追认。",
-  "verification_receipt_audit_B080": "本轮1764历书15页、庆应4页、宋笔记/季本录文及现代研究；其他馆目原文失败，不追认旧回执。"
+  "verification_receipt_audit_B080": "本轮1764历书15页、庆应4页、宋笔记/季本录文及现代研究；其他馆目原文失败，不追认旧回执。",
+  "verification_receipt_audit_B081": "明历书两册15页局部、馆目及巴县志录文；未获洪宪凡例、其他明历书失败不计目验。"
 }
