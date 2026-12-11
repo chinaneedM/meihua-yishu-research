@@ -344,9 +344,11 @@
     "docs/CONFLICT-RULE-SENSITIVITY-B133.json",
     "docs/batches/B133-CONFLICT-RULE-SENSITIVITY.md",
     "docs/STAGE-RESCUE-ENDPOINT-AUDIT-B134.json",
-    "docs/batches/B134-STAGE-RESCUE-ENDPOINT-AUDIT.md"
+    "docs/batches/B134-STAGE-RESCUE-ENDPOINT-AUDIT.md",
+    "docs/CLASSIFICATION-ENDPOINT-MATRIX-B135.json",
+    "docs/batches/B135-CLASSIFICATION-ENDPOINT-MATRIX.md"
   ],
-  "next": "继续断法：分类占任务字段与主体/受益人区分，核卷二十八占同一体克用、体生用的语义差异与版本；比较观梅、枯枝救危边界及预注册多终点记录；早期日本大字本原页、单字零侧、中原音韻何条、韩后册、星表、授权私人余项仍开放；软件冻结。",
+  "next": "继续分类占：优先逐字校庆应入学、交易、求名、官讼及第三见证，完成庆应17篇五关系及共17题逐项对校；核疾病占否卦六动爻仅作历史结构文本，禁止医学应用；扩展主体/受益人与目标字段、预注册多终点研究；早期日本大字本原页、零侧、中原音韻何、韩后册、星表、私人余项仍开放；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -359,7 +361,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b133_exact_head_workflow_success_b134_research_only",
+    "validation": "b134_exact_head_workflow_success_b135_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -390,11 +392,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b134_pending",
+    "status": "b135_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "680a55c6bf9f2d61b47f2fb450adafec134fa789",
-      "run": 48771953204,
+      "commit": "0c10fe96fc21a834c6f4b4adad3198a9be32163f",
+      "run": 48773203060,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -432,20 +434,20 @@
     }
   },
   "last_batch": {
-    "id": "B134",
-    "kind": "stage_rescue_endpoint_audit",
-    "public_audit": "docs/STAGE-RESCUE-ENDPOINT-AUDIT-B134.json",
+    "id": "B135",
+    "kind": "classification_endpoint_matrix",
+    "public_audit": "docs/CLASSIFICATION-ENDPOINT-MATRIX-B135.json",
     "new_sources": 0,
     "new_questions": 0,
     "updated_questions": 5,
     "new_rules": 0,
     "new_cases": 0,
-    "updated_cases": 15,
-    "current_target_images": 4,
-    "actual_js_checks": 14,
-    "prior_ci": 48771953204,
-    "ci": "b134_pending",
-    "seal_utc": "2026-12-11T11:27:08.203Z"
+    "updated_cases": 0,
+    "current_target_images": 21,
+    "actual_js_checks": 13,
+    "prior_ci": 48773203060,
+    "ci": "b135_pending",
+    "seal_utc": "2026-12-11T11:32:16.115Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -534,5 +536,6 @@
   "verification_receipt_audit_B131": "现场三馆目录、四张既有实物原页及卷一二三录文；B130庆应中孚漏读勘误，未获新原页；三OPAC失败。独立JS十项检查通过。",
   "verification_receipt_audit_B132": "实际10张既有原页、维基卷一二三指定录文，7例独立结构复算与12项检查；庆应牛二十/文明二十一异文，枯枝体互与原用同离，不能孤立互卦的判断贡献；不追认旧证据，未新增实物。",
   "verification_receipt_audit_B133": "现场6目标原页+1非目标、维基卷一二三指定段；韩牛二十一日内补核，双实现372及15例，14项检查。数字分值仅反事实，不采为术理。",
-  "verification_receipt_audit_B134": "实际文明零基107/108、庆应21/12四目标页及维基卷一二三指定段；372结构机械计算、15形式行、11叙事注记、14项检查。其余旧图回执未重新取得，不追认。"
+  "verification_receipt_audit_B134": "实际文明零基107/108、庆应21/12四目标页及维基卷一二三指定段；372结构机械计算、15形式行、11叙事注记、14项检查。其余旧图回执未重新取得，不追认。",
+  "verification_receipt_audit_B135": "现场文明零基62–73、庆应27–35共21目标图，另3非目标；维基卷二十八占录文。文明85关系释义、庆应18题名和定向异文；B014官讼摘要勘误，13形式检查。未取得新独立本，庆应全关系矩阵待完成。"
 }
