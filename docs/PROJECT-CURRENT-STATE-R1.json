@@ -372,9 +372,11 @@
     "docs/CLASSIFICATION-TASK-REFERENCE-LOCATION-B147.json",
     "docs/batches/B147-CLASSIFICATION-TASK-REFERENCE-LOCATION.md",
     "docs/CHANGED-TRIGRAM-LOCATION-EVIDENCE-B148.json",
-    "docs/batches/B148-CHANGED-TRIGRAM-LOCATION-EVIDENCE.md"
+    "docs/batches/B148-CHANGED-TRIGRAM-LOCATION-EVIDENCE.md",
+    "docs/LOCATION-DIRECTION-REVERSAL-AND-SCORING-B149.json",
+    "docs/batches/B149-LOCATION-DIRECTION-REVERSAL-AND-SCORING.md"
   ],
-  "next": "继续：核失物方位语义中方向与场所的‘或’、求名方道的范围与原点；推进预先固定有限场景、方向/环境分项评分及实际可区分案例协议，寻找非疾病且明确上下变化侧的独立古例；求财及字、第三汉文正文、26争议古例、零侧、中原音韻何、星表、日本注释待查；软件冻结。",
+  "next": "继续：追查MH-S-0250反向八方的底本、同作者其他方位文及是否明示参照，区分现代改法、网页讹变与历史规则；继续失物/求名定位原点、现代环境类象可复核词表和预设隐藏物分项试验方案，寻找非疾病且明确动侧的独立古例；求财及字、第三汉文正文、26争议古例、零侧、中原音韻何、星表、日本注释待查；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -387,7 +389,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b147_exact_head_workflow_success_b148_research_only",
+    "validation": "b148_exact_head_workflow_success_b149_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -418,11 +420,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b148_pending",
+    "status": "b149_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "128b93da57bd78e7709bca1e3a0d2c091a83689f",
-      "run": 48797416495,
+      "commit": "335c190ff3239214463d4def95801f5c609caf5f",
+      "run": 48802249173,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -460,20 +462,20 @@
     }
   },
   "last_batch": {
-    "id": "B148",
-    "kind": "changed_trigram_location_evidence",
-    "public_audit": "docs/CHANGED-TRIGRAM-LOCATION-EVIDENCE-B148.json",
-    "new_sources": 0,
+    "id": "B149",
+    "kind": "location_direction_reversal_and_scoring",
+    "public_audit": "docs/LOCATION-DIRECTION-REVERSAL-AND-SCORING-B149.json",
+    "new_sources": 3,
     "new_questions": 0,
     "updated_questions": 4,
     "new_rules": 0,
     "new_cases": 0,
     "updated_cases": 0,
-    "current_target_images": 18,
-    "actual_js_checks": 10,
-    "prior_ci": 48797416495,
-    "ci": "b148_pending",
-    "seal_utc": "2026-12-11T14:25:40.729Z"
+    "current_target_images": 0,
+    "actual_js_checks": 14,
+    "prior_ci": 48802249173,
+    "ci": "b149_pending",
+    "seal_utc": "2026-12-11T14:28:20.251Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -576,5 +578,6 @@
   "verification_receipt_audit_B145": "实际文明8庆应1图，电子卷二三指定段；372结构、26争议、6范围、15古例复算、15形式检查；追加B140第六则体用图标冲突，未获第三见证或可辨A/B新古例。",
   "verification_receipt_audit_B146": "文明2庆应2实际目标图、韩一2非目标图；维基指定段，韩二失败；372结构双爻提取核对、26争议、15既有古例，16检查；不采新规则。",
   "verification_receipt_audit_B147": "本轮真实web截图文明6庆应6，维基指定段；14任务矩阵，372结构及15古例位置候选、13形式检查。无新版本或实证。",
-  "verification_receipt_audit_B148": "现场19张实际图（18目标与上下文、1非目标），卷一二三录文；两个find未命中由直接段及原页恢复；无第三见证或实际占验；独立双实现及10断言实际通过。旧回执不追认。"
+  "verification_receipt_audit_B148": "现场19张实际图（18目标与上下文、1非目标），卷一二三录文；两个find未命中由直接段及原页恢复；无第三见证或实际占验；独立双实现及10断言实际通过。旧回执不追认。",
+  "verification_receipt_audit_B149": "现场3篇现代网页正文；B148同轮原页仅复用不重复计新图。现代反向八方8/8，372结构及512合成标签格；14项实际JS断言通过；无新增独立古本、历史定位实例或实际占验。"
 }
