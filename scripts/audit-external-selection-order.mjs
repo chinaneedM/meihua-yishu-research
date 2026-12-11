@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+function calculate(){
+const profiles=Array.from({length:16},(_,i)=>Array.from({length:4},(_,j)=>(i>>j)&1));
+const dominates=(a,b)=>a.every((v,i)=>v>=b[i])&&a.some((v,i)=>v>b[i]);
+const perm=(a)=>a.length===0?[[]]:a.flatMap((x,i)=>perm(a.filter((_,j)=>i!==j)).map(p=>[x,...p]));
+const orders=perm([0,1,2,3]);const select=(a,b,order)=>{for(const i of order){if(a[i]!==b[i])return a[i]>b[i]?"A":"B"}return "tie"};
+const counts={equal:0,dominance:0,incomparable:0,prioritySensitive:0};const rows=[];
+for(let i=0;i<16;i++)for(let j=0;j<16;j++){const a=profiles[i],b=profiles[j],same=i===j,da=dominates(a,b),db=dominates(b,a),kind=same?"equal":da||db?"dominance":"incomparable",possible=[...new Set(orders.map(o=>select(a,b,o)))].sort();counts[kind]++;if(possible.length>1)counts.prioritySensitive++;rows.push({a,b,kind,pareto:da?["A"]:db?["B"]:["A","B"],possible})}
+const inputs=["observed_eligible","observed_uninterpretable","no_observation","not_recorded","observed_conflict"];
+const evidenceStates=inputs.map(state=>({state,action:state==="observed_eligible"?"retain_and_analyze":state==="no_observation"?"internal_only_if_static_conditions_met":state==="observed_conflict"?"retain_all_no_forced_resolution":"unresolved_do_not_impute"}));
+const timing=[];for(const relation of ["生体","克体","比和","体生外","体克外"])for(const direction of ["approaching","departing","stationary","unknown"]){let hint="未明确";if(relation==="生体"&&direction==="approaching")hint="吉来";if(relation==="生体"&&direction==="departing")hint="吉已过";if(relation==="克体"&&direction==="approaching")hint="祸将至";if(relation==="克体"&&direction==="departing")hint="祸散";timing.push({relation,direction,textualHint:hint})}
+const checks={allProfiles:profiles.length===16,allOrders:orders.length===24,allPairs:rows.length===256,analyticEqual:counts.equal===16,analyticDominance:counts.dominance===2*(3**4-2**4),analyticIncomparable:counts.incomparable===110,prioritySensitiveExactlyIncomparable:counts.prioritySensitive===counts.incomparable,dominanceInvariant:rows.filter(x=>x.kind==="dominance").every(x=>x.possible.length===1&&x.possible[0]===x.pareto[0]),equalNoChoice:rows.filter(x=>x.kind==="equal").every(x=>x.possible.join()==="tie"&&x.pareto.length===2),absenceNotMissing:evidenceStates.find(x=>x.state==="no_observation").action!==evidenceStates.find(x=>x.state==="not_recorded").action,timingOnlyFour:timing.filter(x=>x.textualHint!=="未明确").length===4};return {criteria:["感官近","先见","事绪分明","起念所在"],profiles,counts,rows,priorityOrders:orders,evidenceStates,timing,checks}}
+const a=JSON.parse(fs.readFileSync(new URL('../docs/EXTERNAL-SELECTION-AND-MISSINGNESS-B120.json',import.meta.url),'utf8'));const f=calculate();for(const [k,v] of Object.entries(f))if(k!=='checks')assert.deepEqual(v,a.formal[k]);for(const [k,v] of Object.entries(f.checks))assert.equal(v,true,k);console.log(JSON.stringify({counts:f.counts,checks:f.checks}));

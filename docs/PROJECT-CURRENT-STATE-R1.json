@@ -303,9 +303,12 @@
     "docs/batches/B118-DIRECTION-WITNESS-VARIANTS.md",
     "docs/WIND-BIRD-SOUND-DIRECTION-B119.json",
     "docs/batches/B119-WIND-BIRD-SOUND-DIRECTION.md",
-    "scripts/audit-observation-channel-ambiguity.mjs"
+    "scripts/audit-observation-channel-ambiguity.mjs",
+    "docs/EXTERNAL-SELECTION-AND-MISSINGNESS-B120.json",
+    "docs/batches/B120-EXTERNAL-SELECTION-AND-MISSINGNESS.md",
+    "scripts/audit-external-selection-order.mjs"
   ],
-  "next": "继续起卦输入选择与方应独立性：核卷二动静/向背/三要十应中先见、近耳目、起念、外应缺失的规则及早期见证，建立事前记录与冲突保留候选；追查鸟占艮北及水声异文独立传本、花甲来语义；福井越国文库线索待直接馆目，源津1587/豊興堂1645与韩二册仍未取原页；独立星表及私人余项并行，软件冻结。",
+  "next": "继续十应内外冲突及取象层：复核卷二言语/声音/色彩双路径及卷三体用轻重、方应体/用参照异同；将同一事件多重编码与重复计数分开，建立事前候选记录和可证伪试验，不设任意加减权重；补查独立早期见证、韩后册、鸟占艮北/水声/花甲来及星表、授权私人余项，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -318,7 +321,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b118_full_ci_passed_b119_research_only",
+    "validation": "b119_full_ci_passed_b120_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -349,11 +352,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b119_pending",
+    "status": "b120_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "9ea98ffaa694ad23744b51e1f18dd385746570f3",
-      "run": 48751693560,
+      "commit": "f2ed661b38d53ad5c128494551718f91688f4412",
+      "run": 48752697796,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -391,19 +394,19 @@
     }
   },
   "last_batch": {
-    "id": "B119",
-    "kind": "wind_bird_sound_direction",
-    "public_audit": "docs/WIND-BIRD-SOUND-DIRECTION-B119.json",
-    "new_sources": 1,
+    "id": "B120",
+    "kind": "external_selection_missingness",
+    "public_audit": "docs/EXTERNAL-SELECTION-AND-MISSINGNESS-B120.json",
+    "new_sources": 0,
     "new_questions": 0,
     "updated_questions": 5,
     "new_rules": 0,
     "new_cases": 0,
-    "current_target_images": 14,
-    "actual_js_checks": 12,
-    "prior_ci": 48751693560,
-    "ci": "b119_pending",
-    "seal_utc": "2026-12-11T09:17:25.515Z"
+    "current_target_images": 17,
+    "actual_js_checks": 13,
+    "prior_ci": 48752697796,
+    "ci": "b120_pending",
+    "seal_utc": "2026-12-11T09:24:05.210Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -477,5 +480,6 @@
   "verification_receipt_audit_B116": "本轮实际取得沈括卷七维基及卷二十四识典、考工记、周礼注疏删翼及NOAA两页，梅花卷一三指定段；ctext注疏打开失败，零新增古籍原页。",
   "verification_receipt_audit_B117": "现场实得季本、梅花卷一三、星历考原、协纪辨方书录文；无新增原页。协纪维基find未命中，识典L37–41已取得；不计新古籍实物。",
   "verification_receipt_audit_B118": "现场21目标页（庆应6、文明7、韩国8）另1目录页；季本、维基卷一录文；韩二馆目原PDF失败，未新增独立实物或确认旧全册覆盖。",
-  "verification_receipt_audit_B119": "实际现场14目标页（庆应3、文明7、韩4）另2非目标；文明28截图失败，韩二PDF、龙谷馆页/清单、福井NDL直达失败；季本及维基录文重获，新增福井馆目线索非正文见证。"
+  "verification_receipt_audit_B119": "实际现场14目标页（庆应3、文明7、韩4）另2非目标；文明28截图失败，韩二PDF、龙谷馆页/清单、福井NDL直达失败；季本及维基录文重获，新增福井馆目线索非正文见证。",
+  "verification_receipt_audit_B120": "现场17目标页（文明12、庆应5），维基卷二L181–202,470–567,572–599，find近耳目及起念未命中但原段及影像实得；无新实物、韩后册未重试。"
 }
