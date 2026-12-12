@@ -388,9 +388,11 @@
     "docs/WEALTH-CLAUSE-TIMING-LABEL-SENSITIVITY-B155.json",
     "docs/batches/B155-WEALTH-CLAUSE-TIMING-LABEL-SENSITIVITY.md",
     "docs/TRIGRAM-ELEMENT-TIMING-CROSSWALK-B156.json",
-    "docs/batches/B156-TRIGRAM-ELEMENT-TIMING-CROSSWALK.md"
+    "docs/batches/B156-TRIGRAM-ELEMENT-TIMING-CROSSWALK.md",
+    "docs/TIMING-MODEL-SET-SENSITIVITY-B157.json",
+    "docs/batches/B157-TIMING-MODEL-SET-SENSITIVITY.md"
   ],
-  "next": "继续：以B156文明八卦属类支序与B155五行日支代理，比较372结构得失应期集合交并、角色与日期尺度；核六十甲子干支同时出现如何影响可区分性，不擅定用干支的或/且。核第三汉文正文及26争议古例、零侧、中原音韻何、星表、日本注释；软件冻结。",
+  "next": "继续：对照求名/行人/牡丹等非医疗古例与先后天时序适用条件，寻找明确干支纪日的独立见证；若材料不足则阶段封存时序差异并恢复第三汉文正文、26争议古例、零侧、中原音韻何、星表、日本注释；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -403,7 +405,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b155_exact_head_success_b156_research_only",
+    "validation": "b157_research_only_no_runtime_change",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -434,11 +436,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b156_pending",
+    "status": "b157_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "85a55d361a585d2104dd696c88a47c8bea12bae9",
-      "run": 48979259784,
+      "commit": "3ddf29a1670b8515d921039ec738c48523dfca04",
+      "run": 48979915056,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -476,20 +478,20 @@
     }
   },
   "last_batch": {
-    "id": "B156",
-    "kind": "trigram_element_timing_crosswalk",
-    "public_audit": "docs/TRIGRAM-ELEMENT-TIMING-CROSSWALK-B156.json",
+    "id": "B157",
+    "kind": "timing_model_set_sensitivity",
+    "public_audit": "docs/TIMING-MODEL-SET-SENSITIVITY-B157.json",
     "new_sources": 0,
     "new_questions": 0,
     "updated_questions": 4,
     "new_rules": 0,
     "new_cases": 0,
     "updated_cases": 0,
-    "current_target_images": 16,
-    "actual_js_checks": 7,
-    "prior_ci": 48979259784,
-    "ci": "b156_pending",
-    "seal_utc": "2026-12-12T13:28:56.133Z"
+    "current_target_images": 0,
+    "actual_js_checks": 10,
+    "prior_ci": 48979915056,
+    "ci": "b157_pending",
+    "seal_utc": "2026-12-12T13:30:15.542Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -600,5 +602,6 @@
   "verification_receipt_audit_B153": "本批无新网页或原页，不重复计B152；7模型21成对与23808目标格实际复算、四合成试次81状态独立枚举、7样本量敏感性表；12项JS断言通过，非占验。",
   "verification_receipt_audit_B154": "实际3张原页、卷三录文两组、7项JS断言及容器Python合成哈希穷举/验证；无新增独立实物或实际占验。",
   "verification_receipt_audit_B155": "实际两张原页、三组录文及9项JS检查；372结构双提取，复现B146并新增时间标签代理计数。无独立新增古本、实际占验。",
-  "verification_receipt_audit_B156": "实际21截图（16目标/相关，5非目标上下文），3组录文，八卦时序全8，7项JS断言，非真实占验。"
+  "verification_receipt_audit_B156": "实际21截图（16目标/相关，5非目标上下文），3组录文，八卦时序全8，7项JS断言，非真实占验。",
+  "verification_receipt_audit_B157": "372普通单动与60干支周期枚举，10项JS检查；无新增原页或占验，不重复计B156。"
 }
