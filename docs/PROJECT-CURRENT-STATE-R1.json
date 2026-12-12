@@ -398,9 +398,11 @@
     "docs/KOREAN-VOLUME-TWO-ACCESS-AND-TIMING-B160.json",
     "docs/batches/B160-KOREAN-VOLUME-TWO-ACCESS-AND-TIMING.md",
     "docs/KOREAN-VOLUME-TWO-CLASSIFICATION-COLLATION-B161.json",
-    "docs/batches/B161-KOREAN-VOLUME-TWO-CLASSIFICATION-COLLATION.md"
+    "docs/batches/B161-KOREAN-VOLUME-TWO-CLASSIFICATION-COLLATION.md",
+    "docs/KOREAN-VOLUME-TWO-EIGHTEEN-CLOSURE-B162.json",
+    "docs/batches/B162-KOREAN-VOLUME-TWO-EIGHTEEN-CLOSURE.md"
   ],
-  "next": "继续：韩国二册从物理21下一页推进，优先失物小字、官讼、坟墓及三要十应、卷三观物/无生克应期等；回查物理16清晰图、印14人事无有克字形及印19行人在外小字。已解决第三实物存在性及求财交易两组异文支持，谱系及及字语义未裁；26争议古例、零侧、中原音韻何、星表、日本注释仍待查；软件冻结。",
+  "next": "继续：韩国二册自物理25下一页推进三要灵应篇、十应及卷三关键文本；回查物理16清晰图、印14人事疑字、印19行人小字、疾病例说及官讼异字；26争议古例、零侧、中原音韻何、星表、日本注释待查。软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -413,7 +415,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b160_exact_head_success_b161_research_only",
+    "validation": "b161_exact_head_success_b162_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -444,11 +446,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b161_pending",
+    "status": "b162_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "d5321e2ca7b6f5e6149385ea5f6282c32b52c13a",
-      "run": 48981464102,
+      "commit": "c1abab401680bf3cf9cb38a480bda7d529cefa75",
+      "run": 48982193003,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -486,20 +488,20 @@
     }
   },
   "last_batch": {
-    "id": "B161",
-    "kind": "korean_volume_two_classification_collation",
-    "public_audit": "docs/KOREAN-VOLUME-TWO-CLASSIFICATION-COLLATION-B161.json",
+    "id": "B162",
+    "kind": "korean_volume_two_eighteen_closure",
+    "public_audit": "docs/KOREAN-VOLUME-TWO-EIGHTEEN-CLOSURE-B162.json",
     "new_sources": 0,
     "new_questions": 0,
-    "updated_questions": 4,
+    "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
     "updated_cases": 0,
-    "current_target_images": 30,
-    "actual_js_checks": 6,
-    "prior_ci": 48981464102,
-    "ci": "b161_pending",
-    "seal_utc": "2026-12-12T13:53:04.031Z"
+    "current_target_images": 10,
+    "actual_js_checks": 4,
+    "prior_ci": 48982193003,
+    "ci": "b162_pending",
+    "seal_utc": "2026-12-12T13:56:10.100Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -615,5 +617,6 @@
   "verification_receipt_audit_B158": "9项JS独立复核、372×60干支格；追加B157示例缺字段勘误，原历史保留。无新影像、无占验。",
   "verification_receipt_audit_B159": "现场19张截图（16目标/相关、3上下文），4组录文，9项JS检查；无新增古本或真实占验。",
   "verification_receipt_audit_B160": "实际6张韩国二册逐页预览（5正文1封面），识典卷二片段及目录实得；4项JS检查，整PDF及目标远页失败。第三实物局部，不确认谱系。",
-  "verification_receipt_audit_B161": "15韩国连续预览（1低分辨率）及15文明/庆应原页截图，6项JS数据一致性检查；求财交易明确第三实物正文，非新独立谱系；疑字待复读。"
+  "verification_receipt_audit_B161": "15韩国连续预览（1低分辨率）及15文明/庆应原页截图，6项JS数据一致性检查；求财交易明确第三实物正文，非新独立谱系；疑字待复读。",
+  "verification_receipt_audit_B162": "4张韩国连续预览、6张文明及庆应对照实际截图；4项数据一致性检查；古代疾病内容不作医学用途，疑字待复核。"
 }
