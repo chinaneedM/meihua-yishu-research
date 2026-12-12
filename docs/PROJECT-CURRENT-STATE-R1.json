@@ -402,9 +402,11 @@
     "docs/KOREAN-VOLUME-TWO-EIGHTEEN-CLOSURE-B162.json",
     "docs/batches/B162-KOREAN-VOLUME-TWO-EIGHTEEN-CLOSURE.md",
     "docs/EXTERNAL-EXPLICIT-EXAMPLE-CROSSWALK-B163.json",
-    "docs/batches/B163-EXTERNAL-EXPLICIT-EXAMPLE-CROSSWALK.md"
+    "docs/batches/B163-EXTERNAL-EXPLICIT-EXAMPLE-CROSSWALK.md",
+    "docs/EDITION-CATALOG-LEADS-AND-IDENTITY-B164.json",
+    "docs/batches/B164-EDITION-CATALOG-LEADS-AND-IDENTITY.md"
   ],
-  "next": "继续：韩国第二册物理25之后仍待获取；优先恢复实际下一页导航或馆藏替代入口，暂不反复直开同一失败URL；核十应晴霁、岩穴、木水三处及人事无有克等疑字。并行恢复26争议古例、零侧、中原音韻何、星表、日本注释，软件冻结。",
+  "next": "继续：韩国二册自物理25之后待重新取得，优先可用馆方或实际逐页导航、识典原图与底本身份；三要十应晴霁坤兑/坤艮、岩穴坎/艮、木水之气及体用总诀疑字等待第三原页；同时沿1886校经/扫叶、1879书业堂、1645豐興堂新旧书目线索查免费馆方正文（不付费），继续26争议古例、零侧、中原音韻何、星表、日本注释；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -417,7 +419,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b162_exact_head_success_b163_research_only",
+    "validation": "b163_exact_head_success_b164_research_only",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -448,11 +450,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b163_pending",
+    "status": "b164_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "199da2ef882fbb858301f03656bf9c5b71f151a3",
-      "run": 48982477557,
+      "commit": "3137fc1951d510010c20da0f14205d00ea8e458c",
+      "run": 48983022129,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -490,20 +492,20 @@
     }
   },
   "last_batch": {
-    "id": "B163",
-    "kind": "external_explicit_example_crosswalk",
-    "public_audit": "docs/EXTERNAL-EXPLICIT-EXAMPLE-CROSSWALK-B163.json",
-    "new_sources": 0,
+    "id": "B164",
+    "kind": "edition_catalog_leads_and_identity",
+    "public_audit": "docs/EDITION-CATALOG-LEADS-AND-IDENTITY-B164.json",
+    "new_sources": 4,
     "new_questions": 0,
     "updated_questions": 4,
     "new_rules": 0,
     "new_cases": 0,
     "updated_cases": 0,
-    "current_target_images": 11,
-    "actual_js_checks": 8,
-    "prior_ci": 48982477557,
-    "ci": "b163_pending",
-    "seal_utc": "2026-12-12T14:01:47.167Z"
+    "current_target_images": 0,
+    "actual_js_checks": 4,
+    "prior_ci": 48983022129,
+    "ci": "b164_pending",
+    "seal_utc": "2026-12-12T14:05:28.697Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -621,5 +623,6 @@
   "verification_receipt_audit_B160": "实际6张韩国二册逐页预览（5正文1封面），识典卷二片段及目录实得；4项JS检查，整PDF及目标远页失败。第三实物局部，不确认谱系。",
   "verification_receipt_audit_B161": "15韩国连续预览（1低分辨率）及15文明/庆应原页截图，6项JS数据一致性检查；求财交易明确第三实物正文，非新独立谱系；疑字待复读。",
   "verification_receipt_audit_B162": "4张韩国连续预览、6张文明及庆应对照实际截图；4项数据一致性检查；古代疾病内容不作医学用途，疑字待复核。",
-  "verification_receipt_audit_B163": "实际11文明截图，韩国新页0、旧页1复得，现有两录文实读；64候选格及8项JS检查，不裁异文。"
+  "verification_receipt_audit_B163": "实际11文明截图，韩国新页0、旧页1复得，现有两录文实读；64候选格及8项JS检查，不裁异文。",
+  "verification_receipt_audit_B164": "4书目及线索来源，原页0，4项JS数据/年代检查；原页与馆藏身份未验，不增加独立正文。"
 }
