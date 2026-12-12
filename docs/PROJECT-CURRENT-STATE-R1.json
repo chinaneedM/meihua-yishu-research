@@ -408,7 +408,9 @@
     "docs/PHONETIC-ENTERING-TONE-CROSSWALK-B165.json",
     "docs/batches/B165-PHONETIC-ENTERING-TONE-CROSSWALK.md",
     "docs/PHONETIC-MING-WITNESS-B166.json",
-    "docs/batches/B166-PHONETIC-MING-WITNESS.md"
+    "docs/batches/B166-PHONETIC-MING-WITNESS.md",
+    "docs/MODERN-APPLICABILITY-ANNOTATION-R1.md",
+    "docs/batches/B167-MODERN-APPLICABILITY.md"
   ],
   "next": "继续：历史音韵六字已获明刻本原页，阶段封存归派赋值争议；优先处理零侧与笔形及26争议古例、历史星表、日本注释；韩国二册物理25后续仅有新可用入口再查，保留三要十应疑字及其他版本线索。软件冻结。",
   "joint_reading": {
@@ -454,11 +456,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b166_pending",
+    "status": "b167_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "1d2565f6e7106430e4f45599d5a74d59ed8cac99",
-      "run": 48983857896,
+      "commit": "5ac3a07037807f4a8ff55c1776cd6f06f4b24b76",
+      "run": 48984151039,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -496,20 +498,18 @@
     }
   },
   "last_batch": {
-    "id": "B166",
-    "kind": "phonetic_ming_witness",
-    "public_audit": "docs/PHONETIC-MING-WITNESS-B166.json",
-    "new_sources": 1,
+    "id": "B167",
+    "kind": "modern_applicability_annotation",
+    "public_audit": "docs/MODERN-APPLICABILITY-ANNOTATION-R1.md",
+    "new_sources": 3,
     "new_questions": 0,
-    "updated_questions": 2,
+    "updated_questions": 1,
     "new_rules": 0,
     "new_cases": 0,
-    "updated_cases": 1,
-    "current_target_images": 6,
-    "actual_js_checks": 5,
-    "prior_ci": 48983857896,
-    "ci": "b166_pending",
-    "seal_utc": "2026-12-12T14:13:24.307Z"
+    "current_target_images": 0,
+    "actual_js_checks": 1,
+    "prior_ci": 48984151039,
+    "ci": "b167_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -630,5 +630,6 @@
   "verification_receipt_audit_B163": "实际11文明截图，韩国新页0、旧页1复得，现有两录文实读；64候选格及8项JS检查，不裁异文。",
   "verification_receipt_audit_B164": "4书目及线索来源，原页0，4项JS数据/年代检查；原页与馆藏身份未验，不增加独立正文。",
   "verification_receipt_audit_B165": "实际6张梅花原页，四库中原音韵录文六字证据，8项JS检查；韩国后页0，无独立音韵影像或占验。",
-  "verification_receipt_audit_B166": "6目标及6上下文实际原页，8该PDF截图失败，另两次展览图录截图失败；5项JS一致性检查，未复数旧计算。"
+  "verification_receipt_audit_B166": "6目标及6上下文实际原页，8该PDF截图失败，另两次展览图录截图失败；5项JS一致性检查，未复数旧计算。",
+  "verification_receipt_audit_B167": "三现代网页正文实得，CUHK通讯两入口失败，图书馆正文替代。三组形式复算通过一组JS断言；未重验古籍原页，未新增效验，书稿未改。"
 }
