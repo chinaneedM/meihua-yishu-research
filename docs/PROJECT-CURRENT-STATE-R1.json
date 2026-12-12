@@ -422,9 +422,11 @@
     "docs/JAPANESE-ADAPTATION-AND-INCENSE-WITNESS-B172.json",
     "docs/batches/B172-JAPANESE-ADAPTATION-AND-INCENSE-WITNESS.md",
     "docs/JAPANESE-INDIRECT-GENERATION-AND-NAJIA-B173.json",
-    "docs/batches/B173-JAPANESE-INDIRECT-GENERATION-AND-NAJIA.md"
+    "docs/batches/B173-JAPANESE-INDIRECT-GENERATION-AND-NAJIA.md",
+    "docs/JAPANESE-1697-WITNESS-AND-GENERATION-B174.json",
+    "docs/batches/B174-JAPANESE-1697-WITNESS-AND-GENERATION.md"
   ],
-  "next": "继续：沿E1377卷五与1888三册逐页图入口，优先核江户本六十四卦纳甲表及对应图、卷五少年/牛/鸡/枯枝续文，另查1888卷三互卦例外及卷四分类适用；区分表列与实际使用、泄气解释与固定算法。早期1697/1751、1680明鉴、1686谚解及其他未决仅新证据入口续查；26差分仍无独立新古例，软件冻结。",
+  "next": "继续：E1375 1697馆目卷五2–12实得，优先核13以后及末刊记，比较江户E1377、1851与1888图表及卷四体用分类；另将一代本卦积年年龄法作为独立方法候选完整核读，不接入梅花默认。白蛾正文、1680明鉴、1686谚解、26理论差分独立古例及其他未决继续按新入口；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -468,11 +470,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b173_pending",
+    "status": "b174_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "d2c8efcb1de6767a2e347eb64d593b09f000667a",
-      "run": 49025313798,
+      "commit": "220a29b9920ebc81b33f9d11cdfa41199466c66b",
+      "run": 49026066373,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -510,18 +512,18 @@
     }
   },
   "last_batch": {
-    "id": "B173",
-    "kind": "japanese_indirect_generation_and_najia",
-    "public_audit": "docs/JAPANESE-INDIRECT-GENERATION-AND-NAJIA-B173.json",
-    "new_sources": 0,
+    "id": "B174",
+    "kind": "japanese_1697_witness_and_generation",
+    "public_audit": "docs/JAPANESE-1697-WITNESS-AND-GENERATION-B174.json",
+    "new_sources": 1,
     "new_questions": 0,
-    "updated_questions": 5,
+    "updated_questions": 6,
     "new_rules": 0,
     "new_cases": 0,
-    "current_target_images": 12,
-    "actual_js_checks": 7,
-    "prior_ci": 49025313798,
-    "ci": "b173_pending"
+    "current_target_images": 15,
+    "actual_js_checks": 6,
+    "prior_ci": 49026066373,
+    "ci": "b174_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -649,5 +651,6 @@
   "verification_receipt_audit_B170": "实际文明印4–6三目标图、卷二三指定录文；早稻田馆页失败；372普通单动复现，新增26差分同本卦动侧配对，8项实际JS检查，无新实物、历史古例或占验。",
   "verification_receipt_audit_B171": "东北2馆目正文，名古屋/古易精义/韩国清单3检索索引；奈良場正文及廖娟提取文本，论文2截图失败；古籍原图0，5项台账检查，无新占验。",
   "verification_receipt_audit_B172": "NDL760709 1888物理42–45四实际预览图；同NDL来源升级；1680及1670他书直接馆目、现代研究正文；韩国清单3行；6 JS检查，1既有案例图文见证更新，零新占验。",
-  "verification_receipt_audit_B173": "12实际正文预览幅及1封面，E1377首次正文、1888另两册原图；3旧例新图证及1教学算例，7 JS检查；江户纳甲图及白蛾原文未获，整PDF失败，无新源编号或占验。"
+  "verification_receipt_audit_B173": "12实际正文预览幅及1封面，E1377首次正文、1888另两册原图；3旧例新图证及1教学算例，7 JS检查；江户纳甲图及白蛾原文未获，整PDF失败，无新源编号或占验。",
+  "verification_receipt_audit_B174": "E1375官方检索及连续2–12图，1888卷五2/7/9、1851第二册卷四首；15正文、4封面；5旧例复算，6检查；1697刊记未读，江户E1377目标页仍失败；无效验或软件变更。"
 }
