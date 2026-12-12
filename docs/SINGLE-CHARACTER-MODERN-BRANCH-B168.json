@@ -1,0 +1,159 @@
+{
+  "schema": "meihua-single-character-modern-branch-b168",
+  "date": "2026-12-12",
+  "base": "b359267bd7c830cec3952982c05e706bc4e7433f",
+  "priorCI": [
+    {
+      "commit": "2d0bf354d4b873ec7904bb24160e1c5c31141e56",
+      "run": 48984742920,
+      "conclusion": "success"
+    },
+    {
+      "commit": "b359267bd7c830cec3952982c05e706bc4e7433f",
+      "run": 48985612671,
+      "conclusion": "success"
+    }
+  ],
+  "sourceIds": [
+    "MH-S-0006",
+    "MH-S-0265",
+    "MH-S-0275",
+    "MH-S-0276",
+    "MH-S-0277"
+  ],
+  "receipts": [
+    "turn911466view2 L242–252,288",
+    "turn924856view0 L81,89–97",
+    "turn924856view1 L94–118",
+    "turn613049view0 L19–20,25–28",
+    "turn911466view1 L4–8",
+    "turn613049view1 L145–185,215"
+  ],
+  "findings": [
+    "原典录文左右为上下，整八取坤是正数除尽的语境，未明原始零。",
+    "现代作者把独体字另行全画起纯卦并另选洛书数；同页原典讲解与自家规则方向不同，须标注分流而非混并；动爻未明。",
+    "现代笔顺规范定义现代规范字及五类主笔形，不提供古法阴阳归侧，也不还原实际字迹。"
+  ],
+  "formal": {
+    "rows": [
+      {
+        "char": "一",
+        "standardStrokes": 1,
+        "conditionalAncientSide": [
+          0,
+          1
+        ],
+        "currentPositiveDomain": "reject",
+        "candidateKeepRaw": {
+          "upper": 8,
+          "lower": 1,
+          "moving": 1
+        },
+        "candidateReplaceZero": {
+          "upper": 8,
+          "lower": 1,
+          "moving": 3
+        },
+        "modernPureLaterHeaven": {
+          "upper": "坎",
+          "lower": "坎",
+          "moving": null
+        }
+      },
+      {
+        "char": "乙",
+        "standardStrokes": 1,
+        "conditionalAncientSide": [
+          0,
+          1
+        ],
+        "currentPositiveDomain": "reject",
+        "candidateKeepRaw": {
+          "upper": 8,
+          "lower": 1,
+          "moving": 1
+        },
+        "candidateReplaceZero": {
+          "upper": 8,
+          "lower": 1,
+          "moving": 3
+        },
+        "modernPureLaterHeaven": {
+          "upper": "坎",
+          "lower": "坎",
+          "moving": null
+        }
+      },
+      {
+        "char": "二",
+        "standardStrokes": 2,
+        "conditionalAncientSide": [
+          0,
+          2
+        ],
+        "currentPositiveDomain": "reject",
+        "candidateKeepRaw": {
+          "upper": 8,
+          "lower": 2,
+          "moving": 2
+        },
+        "candidateReplaceZero": {
+          "upper": 8,
+          "lower": 2,
+          "moving": 4
+        },
+        "modernPureLaterHeaven": {
+          "upper": "坤",
+          "lower": "坤",
+          "moving": null
+        }
+      },
+      {
+        "char": "三",
+        "standardStrokes": 3,
+        "conditionalAncientSide": [
+          0,
+          3
+        ],
+        "currentPositiveDomain": "reject",
+        "candidateKeepRaw": {
+          "upper": 8,
+          "lower": 3,
+          "moving": 3
+        },
+        "candidateReplaceZero": {
+          "upper": 8,
+          "lower": 3,
+          "moving": 5
+        },
+        "modernPureLaterHeaven": {
+          "upper": "震",
+          "lower": "震",
+          "moving": null
+        }
+      }
+    ],
+    "checks": {
+      "oneAndYiDistinctCodeSameCount": true,
+      "rawCandidateLine": true,
+      "replacementDiff": true,
+      "mixedNoMoving": true,
+      "nonEmpty": true,
+      "noFalseAncientCase": true
+    },
+    "scope": "一乙二三标准楷书按古录文明确笔形归右的条件输入；前两候选采用先天卦数与整六取六假设，第三取现代作者明确纯卦及洛书数，不推测动爻。非历史占例、非效验。B128已有0/n枚举，本批只计现代分流新证据，不重复计旧计算。"
+  },
+  "failures": [
+    "turn911466view0 教育部2009独体字页直开失败（检索摘要不当正文）",
+    "turn911466view3 易学网直开失败",
+    "turn924856view2、turn265829view0 官方GF附件失败",
+    "turn378094view0/1 镜像PDF截图两次失败，实际仅提取文本"
+  ],
+  "limits": [
+    "无新古籍原页、原始零侧古例或预测证据",
+    "现代注家同作者系列非独立见证",
+    "古法左右细笔形仍未决；现代全画纯卦不作为默认规则",
+    "未改软件或正式书稿；时长缺测"
+  ],
+  "next": "继续：历史音韵六字已获明刻本原页，阶段封存归派赋值争议；零侧保留开放，新增现代独体字分流证据；有新原页再核左右笔形及零侧古例，继续26争议古例、历史星表、日本注释；韩国二册物理25后续仅有新可用入口再查，保留三要十应疑字及其他版本线索。软件冻结。"
+}
