@@ -1,0 +1,116 @@
+{
+  "schema": "meihua-japanese-adaptation-and-incense-witness-b172",
+  "date": "2026-12-13",
+  "base": "5b62bde76d86164967799d0437d3e06ea5275697",
+  "priorCI": {
+    "run": 48987913128,
+    "conclusion": "success"
+  },
+  "images": [
+    {
+      "physicalPage": 42,
+      "receipt": "turn576207view0"
+    },
+    {
+      "physicalPage": 43,
+      "receipt": "turn711302view2"
+    },
+    {
+      "physicalPage": 44,
+      "receipt": "turn973828view2"
+    },
+    {
+      "physicalPage": 45,
+      "receipt": "turn576207view1"
+    }
+  ],
+  "newSources": [
+    {
+      "id": "MH-S-0285",
+      "receipt": "turn381722view0 L114–177; turn667874view0 L133–174"
+    },
+    {
+      "id": "MH-S-0286",
+      "receipt": "turn631249view2 L1012–1031,1137–1143; turn576207view3 L1031,1143"
+    },
+    {
+      "id": "MH-S-0287",
+      "receipt": "turn442684view0 L114–168"
+    }
+  ],
+  "findings": [
+    {
+      "topic": "文字适配",
+      "pages": [
+        43,
+        44
+      ],
+      "observation": "汉字笔画阴阳分组之外列日语片假名形例；成字等具体笔形划分仍须高分辨率及独立校读。未获得原始零侧完整例，不补默认算法。",
+      "level": "1888 original scan excerpt"
+    },
+    {
+      "topic": "方法并置",
+      "pages": [
+        44,
+        45
+      ],
+      "observation": "六神起法、空亡、旺相、六十四卦分类；目录第五卷还列飞伏纳甲世应身，未见该卷正文；方法并置不证明同例混用。",
+      "level": "image for pp44-45; catalogue for vol5"
+    },
+    {
+      "topic": "买香古例",
+      "pages": [
+        42,
+        43
+      ],
+      "observation": "同一历史叙事新增后出见证；本变及两互图与既有计算一致。",
+      "computed": {
+        "upper": 3,
+        "lower": 2,
+        "moving": 2,
+        "changed_upper": 3,
+        "changed_lower": 4,
+        "mutual_upper": 6,
+        "mutual_lower": 3,
+        "changed_mutual_upper": 6,
+        "changed_mutual_lower": 7
+      },
+      "level": "image and conditional formal check"
+    },
+    {
+      "topic": "1686同版候选",
+      "evidence": [
+        "MH-S-0280",
+        "MH-S-0284",
+        "MH-S-0287"
+      ],
+      "observation": "两出版者标识可同属一书林；馆目年份标题相近但未核两目标刊记、行款、文字和藏印。不能合并实物或证明独立传本。"
+    }
+  ],
+  "checks": {
+    "uniqueSources": true,
+    "sourceRefs": true,
+    "caseMatch": true,
+    "changedMutual": true,
+    "correctTotal": true,
+    "earlyGap": true
+  },
+  "failures": [
+    "turn374789view0/turn711302view0 龙谷图入口",
+    "turn711302view1 44幅960预览",
+    "turn711302view3 整PDF直开失败（无可用PDF供截图）；已取四幅实际预览图",
+    "turn448989view0/1 独立文章URL失败，集合页成功",
+    "韩国三原始馆目检索未取得"
+  ],
+  "limits": [
+    "4幅影像同一1888后出增补本，不称1697原页",
+    "3新增来源：2馆目（其中1为出版商语境他书）及1现代文章；旧1888来源证据升级不重复计新来源",
+    "无新独立案例、占验或软件变更；未逐字转录细笔形"
+  ],
+  "execution": {
+    "firstToolUtc": "2026-12-12T20:53:26.812Z",
+    "sealUtc": "2026-12-12T20:56:45.996Z",
+    "restoreEnd": "未单独采时"
+  },
+  "next": "继续：NDL760709 1888增补本已获42–45图，优先续核同本卷一二起卦/时间、后续卷三四体用互卦及卷五纳甲实际使用，按1697/1751原本、1888增补层分证；1680明鑑、1625早刊及1686谚解待新影像入口；韩国三清单真实馆目仍待核，26差分待独立古例，保留零侧、星表及韩国后册等未决；软件冻结。"
+}
