@@ -1,0 +1,263 @@
+{
+  "schema": "meihua-phonetic-entering-tone-crosswalk-b165",
+  "date": "2026-12-12",
+  "base": "8d2a5821d56863c800a6df809462ed143afd9132",
+  "priorCI": {
+    "run": 48983376702,
+    "conclusion": "success"
+  },
+  "images": [
+    {
+      "source": "MH-S-0004",
+      "pageIndex": 16,
+      "physicalPage": 17,
+      "receipt": "turn872876view1",
+      "scope": "文明卷一印5：四字以上四声取数及四声权重"
+    },
+    {
+      "source": "MH-S-0004",
+      "pageIndex": 17,
+      "physicalPage": 18,
+      "receipt": "turn872876view2",
+      "scope": "文明印6：十一字以上字数法及边界措辞"
+    },
+    {
+      "source": "MH-S-0004",
+      "pageIndex": 24,
+      "physicalPage": 25,
+      "receipt": "turn872876view0",
+      "scope": "文明印13：六字例、互见震卦"
+    },
+    {
+      "source": "MH-S-0004",
+      "pageIndex": 25,
+      "physicalPage": 26,
+      "receipt": "turn872876view3",
+      "scope": "文明印14：断语解释互震兑"
+    },
+    {
+      "source": "MH-S-0036",
+      "pageIndex": 8,
+      "physicalPage": 9,
+      "receipt": "turn872876view5",
+      "scope": "庆应十一字及以上文字，尺寸、为人占"
+    },
+    {
+      "source": "MH-S-0036",
+      "pageIndex": 12,
+      "physicalPage": 13,
+      "receipt": "turn872876view4",
+      "scope": "庆应六字例互见震兑"
+    }
+  ],
+  "lexical": [
+    {
+      "char": "今",
+      "rhyme": "侵寻",
+      "historical": "阴平",
+      "weightRetained": 1,
+      "weightAssigned": 1,
+      "receipt": "turn845408view0 L618–623"
+    },
+    {
+      "char": "日",
+      "rhyme": "齐微",
+      "historical": "入声作去声",
+      "weightRetained": 4,
+      "weightAssigned": 3,
+      "receipt": "turn871816view1 L250–253"
+    },
+    {
+      "char": "動",
+      "rhyme": "东钟",
+      "historical": "去声",
+      "weightRetained": 3,
+      "weightAssigned": 3,
+      "receipt": "turn162345view0 L133–140; turn319269view0 L23–28"
+    },
+    {
+      "char": "靜",
+      "rhyme": "庚青",
+      "historical": "去声（录文作静）",
+      "weightRetained": 3,
+      "weightAssigned": 3,
+      "receipt": "turn871816view2 L578–584; turn845408view3 L422–424"
+    },
+    {
+      "char": "如",
+      "rhyme": "鱼模",
+      "historical": "阳平",
+      "weightRetained": 1,
+      "weightAssigned": 1,
+      "receipt": "turn871816view1 L254–265"
+    },
+    {
+      "char": "何",
+      "rhyme": "歌戈",
+      "historical": "阳平",
+      "weightRetained": 1,
+      "weightAssigned": 1,
+      "receipt": "turn459065view2 L475–484; turn845408view1 L308–316"
+    }
+  ],
+  "models": [
+    {
+      "id": "recorded",
+      "weights": [
+        1,
+        4,
+        3,
+        3,
+        1,
+        1
+      ],
+      "upperSum": 8,
+      "lowerSum": 5,
+      "total": 13,
+      "main": [
+        "坤",
+        "巽"
+      ],
+      "mainName": "地风升",
+      "moving": 1,
+      "movingIfZeroUnresolved": 1,
+      "mutual": [
+        "震",
+        "兑"
+      ],
+      "changed": [
+        "坤",
+        "乾"
+      ],
+      "changedName": "地天泰",
+      "body": "坤",
+      "changingSide": "lower"
+    },
+    {
+      "id": "zhongyuan_retained_entering",
+      "weights": [
+        1,
+        4,
+        3,
+        3,
+        1,
+        1
+      ],
+      "upperSum": 8,
+      "lowerSum": 5,
+      "total": 13,
+      "main": [
+        "坤",
+        "巽"
+      ],
+      "mainName": "地风升",
+      "moving": 1,
+      "movingIfZeroUnresolved": 1,
+      "mutual": [
+        "震",
+        "兑"
+      ],
+      "changed": [
+        "坤",
+        "乾"
+      ],
+      "changedName": "地天泰",
+      "body": "坤",
+      "changingSide": "lower"
+    },
+    {
+      "id": "zhongyuan_assigned_tone",
+      "weights": [
+        1,
+        3,
+        3,
+        3,
+        1,
+        1
+      ],
+      "upperSum": 7,
+      "lowerSum": 5,
+      "total": 12,
+      "main": [
+        "艮",
+        "巽"
+      ],
+      "mainName": "山风蛊",
+      "moving": 6,
+      "movingIfZeroUnresolved": null,
+      "mutual": [
+        "震",
+        "兑"
+      ],
+      "changed": [
+        "坤",
+        "巽"
+      ],
+      "changedName": "地风升",
+      "body": "巽",
+      "changingSide": "upper"
+    },
+    {
+      "id": "older_tone_partial_sensitivity",
+      "weights": [
+        1,
+        4,
+        2,
+        2,
+        1,
+        1
+      ],
+      "upperSum": 7,
+      "lowerSum": 4,
+      "total": 11,
+      "main": [
+        "艮",
+        "震"
+      ],
+      "mainName": "山雷颐",
+      "moving": 5,
+      "movingIfZeroUnresolved": 5,
+      "mutual": [
+        "坤",
+        "坤"
+      ],
+      "changed": [
+        "巽",
+        "震"
+      ],
+      "changedName": "风雷益",
+      "body": "震",
+      "changingSide": "upper"
+    }
+  ],
+  "access": {
+    "koreanCatalog": "turn946426view0 L101–143",
+    "page25Failed": "turn550089view0",
+    "originalPdfFailed": "turn550089view3",
+    "copyrightPortalFailed": "turn550089view2",
+    "shidianCatalogue": "turn550089view1 L145–186,243–313",
+    "scope": "已知页面25与整PDF本轮各一次失败，停止相同重试；识典目录有秣陵德聚堂题署录文，韩国底本仍未核同一；不计新增原页。"
+  },
+  "checks": [
+    "six lexical items sourced",
+    "retained historical category matches recorded",
+    "assigned day alone changes",
+    "recorded matches prior register",
+    "assigned main and body independently checked",
+    "assigned total multiple of six must keep disputed candidate",
+    "older partial scenario matches prior",
+    "three distinct computational outcomes"
+  ],
+  "limits": [
+    "6原页是梅花古例及方法重核；中原音韵仅两录文，同版本，不计独立音韵原页",
+    "何字资料缺口补齐，未证明古例依中原音韵或确切历史语音；日入声标签与归派数值为两研究候选",
+    "中古动静改上声继承旧部分敏感性，非全六字广韵新核",
+    "整六取上六只属既有计算候选，归零未决另留；无真实占验",
+    "不修改运行规则或私人材料"
+  ],
+  "timing": {
+    "firstToolUtc": "2026-12-12T14:07:15.306Z",
+    "sealUtc": "2026-12-12T14:10:24.036Z"
+  },
+  "next": "继续：韩国物理25后续及第三原页保持待取（仅有新入口时再查）；中原音韵何已核，继续零侧、一字笔形、26争议古例及历史星表、日本注释；优先核历史音韵的入声标签与归派语境、十一字临界及独立四声原页，不擅采新算法；软件冻结。"
+}
