@@ -390,9 +390,11 @@
     "docs/TRIGRAM-ELEMENT-TIMING-CROSSWALK-B156.json",
     "docs/batches/B156-TRIGRAM-ELEMENT-TIMING-CROSSWALK.md",
     "docs/TIMING-MODEL-SET-SENSITIVITY-B157.json",
-    "docs/batches/B157-TIMING-MODEL-SET-SENSITIVITY.md"
+    "docs/batches/B157-TIMING-MODEL-SET-SENSITIVITY.md",
+    "docs/TIMING-SEXAGENARY-OVERLAP-CORRECTION-B158.json",
+    "docs/batches/B158-TIMING-SEXAGENARY-OVERLAP-CORRECTION.md"
   ],
-  "next": "继续：对照求名/行人/牡丹等非医疗古例与先后天时序适用条件，寻找明确干支纪日的独立见证；若材料不足则阶段封存时序差异并恢复第三汉文正文、26争议古例、零侧、中原音韻何、星表、日本注释；软件冻结。",
+  "next": "继续：对照求名、行人及牡丹等非医疗古例中应期尺度与取法，核独立干支纪日证据；若缺乏直接条件则阶段封存，恢复第三汉文正文、26争议古例、零侧、中原音韻何、星表、日本注释；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -405,7 +407,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b157_research_only_no_runtime_change",
+    "validation": "b158_research_only_no_runtime_change",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -436,11 +438,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b157_pending",
+    "status": "b158_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "3ddf29a1670b8515d921039ec738c48523dfca04",
-      "run": 48979915056,
+      "commit": "3c13911a96b6439fb517224fd38846d1be88f8a1",
+      "run": 48980043507,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -478,9 +480,9 @@
     }
   },
   "last_batch": {
-    "id": "B157",
-    "kind": "timing_model_set_sensitivity",
-    "public_audit": "docs/TIMING-MODEL-SET-SENSITIVITY-B157.json",
+    "id": "B158",
+    "kind": "timing_sexagenary_overlap_correction",
+    "public_audit": "docs/TIMING-SEXAGENARY-OVERLAP-CORRECTION-B158.json",
     "new_sources": 0,
     "new_questions": 0,
     "updated_questions": 4,
@@ -488,10 +490,10 @@
     "new_cases": 0,
     "updated_cases": 0,
     "current_target_images": 0,
-    "actual_js_checks": 10,
-    "prior_ci": 48979915056,
-    "ci": "b157_pending",
-    "seal_utc": "2026-12-12T13:30:15.542Z"
+    "actual_js_checks": 9,
+    "prior_ci": 48980043507,
+    "ci": "b158_pending",
+    "seal_utc": "2026-12-12T13:31:35.056Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -603,5 +605,6 @@
   "verification_receipt_audit_B154": "实际3张原页、卷三录文两组、7项JS断言及容器Python合成哈希穷举/验证；无新增独立实物或实际占验。",
   "verification_receipt_audit_B155": "实际两张原页、三组录文及9项JS检查；372结构双提取，复现B146并新增时间标签代理计数。无独立新增古本、实际占验。",
   "verification_receipt_audit_B156": "实际21截图（16目标/相关，5非目标上下文），3组录文，八卦时序全8，7项JS断言，非真实占验。",
-  "verification_receipt_audit_B157": "372普通单动与60干支周期枚举，10项JS检查；无新增原页或占验，不重复计B156。"
+  "verification_receipt_audit_B157": "372普通单动与60干支周期枚举，10项JS检查；无新增原页或占验，不重复计B156。",
+  "verification_receipt_audit_B158": "9项JS独立复核、372×60干支格；追加B157示例缺字段勘误，原历史保留。无新影像、无占验。"
 }
