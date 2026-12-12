@@ -384,9 +384,11 @@
     "docs/LOCATION-PAIRED-RANDOMIZATION-DESIGN-B153.json",
     "docs/batches/B153-LOCATION-PAIRED-RANDOMIZATION-DESIGN.md",
     "docs/LOCATION-BLINDING-AND-FREEZE-AUDIT-B154.json",
-    "docs/batches/B154-LOCATION-BLINDING-AND-FREEZE-AUDIT.md"
+    "docs/batches/B154-LOCATION-BLINDING-AND-FREEZE-AUDIT.md",
+    "docs/WEALTH-CLAUSE-TIMING-LABEL-SENSITIVITY-B155.json",
+    "docs/batches/B155-WEALTH-CLAUSE-TIMING-LABEL-SENSITIVITY.md"
   ],
-  "next": "继续：恢复求财、交易两篇版本异文，重点核文明本求财追加段‘及’的并列/合取/条件范围、庆应本无该段及交易角色与迟速差异；第三汉文正文、26争议古例、零侧、中原音韻何、星表、日本注释待查。失物实验草案阶段封存，未授权实施、未裁断法；软件冻结。",
+  "next": "继续：核求财应期‘此卦气’的角色参照与日期数系，查八卦时序分类中乾戌亥、坎子等与五行日支标签的区别及条件；补第三汉文正文与26争议古例，零侧、中原音韻何、星表、日本注释待查。失物实验草案已阶段封存；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -399,7 +401,7 @@
     "scope": "explicit numeric and bounded calendar casting with separate day labels; optional independent strength reference display, no adjudication",
     "entry": "src/structure.mjs",
     "test_entry": "tests/structure.test.mjs",
-    "validation": "b153_exact_head_success_b154_research_only",
+    "validation": "b155_research_only_no_runtime_change",
     "other_modules": "unbounded calendar and auto classification/interpretation frozen",
     "cli_test_entry": "tests/structure-cli.test.mjs",
     "identity_entry": "src/hexagram-names.mjs",
@@ -430,11 +432,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b154_pending",
+    "status": "b155_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "9432209173b7ab3d0bf1302c5ed09c242d8d612d",
-      "run": 48807269424,
+      "commit": "881da768d256a59098de0c6dd81da3de93c1c171",
+      "run": 48979077878,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -472,21 +474,20 @@
     }
   },
   "last_batch": {
-    "id": "B154",
-    "kind": "location_blinding_and_freeze_audit",
-    "public_audit": "docs/LOCATION-BLINDING-AND-FREEZE-AUDIT-B154.json",
+    "id": "B155",
+    "kind": "wealth_clause_timing_label_sensitivity",
+    "public_audit": "docs/WEALTH-CLAUSE-TIMING-LABEL-SENSITIVITY-B155.json",
     "new_sources": 0,
     "new_questions": 0,
-    "updated_questions": 4,
+    "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
     "updated_cases": 0,
-    "current_target_images": 3,
-    "actual_js_checks": 7,
-    "actual_python_checks": 5,
-    "prior_ci": 48807269424,
-    "ci": "b154_pending",
-    "seal_utc": "2026-12-12T13:20:00.547Z"
+    "current_target_images": 2,
+    "actual_js_checks": 9,
+    "prior_ci": 48979077878,
+    "ci": "b155_pending",
+    "seal_utc": "2026-12-12T13:21:51.156Z"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -595,5 +596,6 @@
   "verification_receipt_audit_B151": "实际文明24张及庆应2张、卷一电子录文；卷一终页上下文1张，余25目标及上下文；8组方向及8旋转比较，6断言实际通过；不追认未重获影像。",
   "verification_receipt_audit_B152": "现场6张原页及3组录文；8标签12边及372结构23808合成目标格；12项实际JS检查通过。无新独立见证、实际占验；旧回执不追认。",
   "verification_receipt_audit_B153": "本批无新网页或原页，不重复计B152；7模型21成对与23808目标格实际复算、四合成试次81状态独立枚举、7样本量敏感性表；12项JS断言通过，非占验。",
-  "verification_receipt_audit_B154": "实际3张原页、卷三录文两组、7项JS断言及容器Python合成哈希穷举/验证；无新增独立实物或实际占验。"
+  "verification_receipt_audit_B154": "实际3张原页、卷三录文两组、7项JS断言及容器Python合成哈希穷举/验证；无新增独立实物或实际占验。",
+  "verification_receipt_audit_B155": "实际两张原页、三组录文及9项JS检查；372结构双提取，复现B146并新增时间标签代理计数。无独立新增古本、实际占验。"
 }
