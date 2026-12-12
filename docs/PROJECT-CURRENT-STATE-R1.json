@@ -1,6 +1,6 @@
 {
   "schema": "meihua-project-state-r1",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "phase": "foundation",
   "status": "topic_led_research_with_private_residual_review",
   "current_work_files": [
@@ -428,9 +428,11 @@
     "docs/JAPANESE-PREFACE-METHOD-BOUNDARY-AND-LIFE-HEXAGRAM-B175.json",
     "docs/batches/B175-JAPANESE-PREFACE-METHOD-BOUNDARY-AND-LIFE-HEXAGRAM.md",
     "docs/JAPANESE-EDITION-ATTRIBUTION-AND-DANYI-COMPARATOR-B176.json",
-    "docs/batches/B176-JAPANESE-EDITION-ATTRIBUTION-AND-DANYI-COMPARATOR.md"
+    "docs/batches/B176-JAPANESE-EDITION-ATTRIBUTION-AND-DANYI-COMPARATOR.md",
+    "docs/JAPANESE-DANYI-PREFACE-AND-1903-WITNESS-B177.json",
+    "docs/batches/B177-JAPANESE-DANYI-PREFACE-AND-1903-WITNESS.md"
   ],
-  "next": "继续：优先寻找1855序及刊记实际影像、1903聚荣堂本与1917第三版，核泉大津1751中根责任者异常。用马场1703初学擲钱抄及1895断易指南钞作为不同作品对照，仅新入口取原页，区分纳甲本法/附收；1697卷五末刊记、13以后和白蛾正文仍待新入口，优先回到已有可访问汉文及日文原页或一代本卦历元的实质核证，勿反复同URL或以馆目扩量替代正文。26差分仍待独立古例，软件冻结。",
+  "next": "继续：1903下册NDL760715已得封面、低清正文，另寻可访问刊记与可读正文；1895断易上册PID760571已见序首，优先新IIIF/国书等入口对照1703原序、目录及实际纳甲规则；1855序刊、1917三版、1751责任者异常、1697末刊记与13以后仍未决。若无新可读图，不再反复取同页，转可访问汉文与日文原页、一代本卦历元及26差分独立古例核证。软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -474,11 +476,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b176_pending",
+    "status": "b177_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "cdc9f3c0fb548b0703d06eff37f606b900adf0dd",
-      "run": 49027806731,
+      "commit": "2fa303994d5360e8f8e3ed1ff913b4f9b01b469c",
+      "run": 49028166636,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -516,18 +518,19 @@
     }
   },
   "last_batch": {
-    "id": "B176",
-    "kind": "japanese_edition_attribution_and_danyi_comparator",
-    "public_audit": "docs/JAPANESE-EDITION-ATTRIBUTION-AND-DANYI-COMPARATOR-B176.json",
-    "new_sources": 9,
+    "id": "B177",
+    "kind": "japanese_danyi_preface_and_1903_witness",
+    "public_audit": "docs/JAPANESE-DANYI-PREFACE-AND-1903-WITNESS-B177.json",
+    "new_sources": 1,
+    "updated_sources": 1,
     "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "current_target_images": 0,
-    "actual_js_checks": 7,
-    "prior_ci": 49027806731,
-    "ci": "b176_pending"
+    "current_target_images": 1,
+    "actual_js_checks": 8,
+    "prior_ci": 49028166636,
+    "ci": "b177_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -658,5 +661,6 @@
   "verification_receipt_audit_B173": "12实际正文预览幅及1封面，E1377首次正文、1888另两册原图；3旧例新图证及1教学算例，7 JS检查；江户纳甲图及白蛾原文未获，整PDF失败，无新源编号或占验。",
   "verification_receipt_audit_B174": "E1375官方检索及连续2–12图，1888卷五2/7/9、1851第二册卷四首；15正文、4封面；5旧例复算，6检查；1697刊记未读，江户E1377目标页仍失败；无效验或软件变更。",
   "verification_receipt_audit_B175": "7新增图含1低清，3旧图复核；三凡例、序年差异、一代本卦算例及384形式格；9检查，新增Q0074；无新来源/占验，1697末刊记及13以后未得。",
-  "verification_receipt_audit_B176": "3目录截图实际目验，0古籍正文；9馆目/线索、明治36纠错与1751责任者异常、1703同作者对照；7检查；无新占验。"
+  "verification_receipt_audit_B176": "3目录截图实际目验，0古籍正文；9馆目/线索、明治36纠错与1751责任者异常、1703同作者对照；7检查；无新占验。",
+  "verification_receipt_audit_B177": "实际4幅图，1序首、2封面、1低清不可可靠录文；新1903下册影像见证1，1895来源升级1，8项JS检查；整PDF及目标高清/末页失败。无新增古例、规则或效验。"
 }
