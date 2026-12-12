@@ -416,9 +416,11 @@
     "docs/DIPPER-MONTH-LABEL-AND-CONTINUITY-B169.json",
     "docs/batches/B169-DIPPER-MONTH-LABEL-AND-CONTINUITY.md",
     "docs/FALLBACK-MATCHED-STRUCTURE-CONTROLS-B170.json",
-    "docs/batches/B170-FALLBACK-MATCHED-STRUCTURE-CONTROLS.md"
+    "docs/batches/B170-FALLBACK-MATCHED-STRUCTURE-CONTROLS.md",
+    "docs/JAPANESE-EARLY-VERNACULAR-WITNESSES-B171.json",
+    "docs/batches/B171-JAPANESE-EARLY-VERNACULAR-WITNESSES.md"
   ],
-  "next": "继续：26理论差分已建立同本卦同动侧对照；优先寻找独立新古例及日本注释正文，不重复计旧影像/枚举，保留夬图角色冲突与零侧。独立星表、韩国二册物理25后续、三要十应疑字及版本线索仅新入口时再查；软件冻结。",
+  "next": "继续：优先核1686《心易梅花諺解大全》两馆关联及1642/1684/1686韩国清单线索的真实馆目、刊记和正文；以东北83图白蛾本及名古屋1697本的新入口为候选，按例核附录古易/梅花归属，谨慎复审最早注释者；没有新入口不反复访问失败URL。26理论差分仍待独立古例；零侧、独立星表、韩国二册后续、三要十应疑字保留，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -462,11 +464,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b170_pending",
+    "status": "b171_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "cf80cfffc5c011e3adcfd912365f1571504ea160",
-      "run": 48986824546,
+      "commit": "a2a26b8d60f7d8a1b8c89a54ab9521673dafd46f",
+      "run": 48987347418,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -504,18 +506,18 @@
     }
   },
   "last_batch": {
-    "id": "B170",
-    "kind": "fallback_matched_structure_controls",
-    "public_audit": "docs/FALLBACK-MATCHED-STRUCTURE-CONTROLS-B170.json",
-    "new_sources": 0,
+    "id": "B171",
+    "kind": "japanese_early_vernacular_witnesses",
+    "public_audit": "docs/JAPANESE-EARLY-VERNACULAR-WITNESSES-B171.json",
+    "new_sources": 5,
     "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "current_target_images": 3,
-    "actual_js_checks": 8,
-    "prior_ci": 48986824546,
-    "ci": "b170_pending"
+    "current_target_images": 0,
+    "actual_js_checks": 5,
+    "prior_ci": 48987347418,
+    "ci": "b171_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -640,5 +642,6 @@
   "verification_receipt_audit_B167": "三现代网页正文实得，CUHK通讯两入口失败，图书馆正文替代。三组形式复算通过一组JS断言；未重验古籍原页，未新增效验，书稿未改。",
   "verification_receipt_audit_B168": "现场原典录文、现代注家两页、官方教育通知及标准附件入口、镜像提取文本；PDF截图失败2，官方PDF直开失败2；4字条件反事实，5实质JS断言；无新古籍影像或占验。",
   "verification_receipt_audit_B169": "四部丛刊及现录、梅文鼎卷二、孙星衍长段与NASA字段正文实读；BSC5旧汇编重获；VizieR两站四目标及检索表直开失败；无新原图、星表行、计算或占验。",
-  "verification_receipt_audit_B170": "实际文明印4–6三目标图、卷二三指定录文；早稻田馆页失败；372普通单动复现，新增26差分同本卦动侧配对，8项实际JS检查，无新实物、历史古例或占验。"
+  "verification_receipt_audit_B170": "实际文明印4–6三目标图、卷二三指定录文；早稻田馆页失败；372普通单动复现，新增26差分同本卦动侧配对，8项实际JS检查，无新实物、历史古例或占验。",
+  "verification_receipt_audit_B171": "东北2馆目正文，名古屋/古易精义/韩国清单3检索索引；奈良場正文及廖娟提取文本，论文2截图失败；古籍原图0，5项台账检查，无新占验。"
 }
