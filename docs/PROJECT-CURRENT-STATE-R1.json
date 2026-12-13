@@ -496,9 +496,11 @@
     "docs/ANNOTATED-CALENDAR-AND-PEONY-EVIDENCE-B209.json",
     "docs/batches/B209-ANNOTATED-CALENDAR-AND-PEONY-EVIDENCE.md",
     "docs/STRENGTH-REFERENCE-AND-RESPONSE-CONDITIONS-B210.json",
-    "docs/batches/B210-STRENGTH-REFERENCE-AND-RESPONSE-CONDITIONS.md"
+    "docs/batches/B210-STRENGTH-REFERENCE-AND-RESPONSE-CONDITIONS.md",
+    "docs/EIGHTEEN-DOMAIN-RELATION-MATRIX-B211.json",
+    "docs/batches/B211-EIGHTEEN-DOMAIN-RELATION-MATRIX.md"
   ],
-  "next": "B210实际重获文明13页、庆应2页；识典与中华典藏录文支持并无及众，非新独立实物；八类任务分层；在B097单轴结构基础上扩展5×5×5有序月日五行候选125格，分别5格跨轴体旺生体旺，不表示古法允许择轴。下一轮定向复核卷二十八占同一体用关系在具体任务中的不同含义及例外（天时、饮食、求财交易、行人优先），从现有B104/B155等记录避免重复，并寻找庆应/韩国对应早期见证。继续月令证据只在确有明示时升级，牡丹纪年与策轨、古历原刻新证触发；六虚未决、软件冻结、私人研习独立。",
+  "next": "B211文明卷二印9–20十八占全12页、庆应零基29–35七幅及28上下文重获；17×5五关系85格，天时不适用；按篇名对齐庆应入学替代屋舍的局部编排，生产母子、交易异文、官讼非为/非惟暂读及行人两个目标。下一轮优先精校庆应入学全段、婚姻重复体克用、官讼与交易原字，追查韩国卷二第三实物同段可用入口（不重复盲试远页）；随后对比卷三诸事响应歌及十八占，重点考察求谋、谒见、失物、行人相互冲突的端点，不重复B192/B193结果计数。软件冻结、六虚未决、牡丹纪年及策轨新证触发、私人研习独立。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -542,11 +544,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b210_pending",
+    "status": "b211_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "de21219e9264f410e4a1eabbecd8f22292d1f744",
-      "run": 49115708320,
+      "commit": "b7b9f28e752ad71291e8a4f14d8233560aabc58b",
+      "run": 49116108634,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -584,19 +586,20 @@
     }
   },
   "last_batch": {
-    "id": "B210",
-    "kind": "strength_reference_and_response_conditions",
-    "public_audit": "docs/STRENGTH-REFERENCE-AND-RESPONSE-CONDITIONS-B210.json",
+    "id": "B211",
+    "kind": "eighteen_domain_relation_matrix",
+    "public_audit": "docs/EIGHTEEN-DOMAIN-RELATION-MATRIX-B211.json",
     "new_sources": 0,
-    "updated_sources": 5,
+    "updated_sources": 4,
     "updated_questions": 3,
     "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
-    "current_target_images": 15,
-    "actual_js_checks": 6,
-    "prior_ci": 49115708320,
-    "ci": "b210_pending"
+    "current_target_images": 19,
+    "context_images": 1,
+    "actual_js_checks": 7,
+    "prior_ci": 49116108634,
+    "ci": "b211_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -761,5 +764,6 @@
   "verification_receipt_audit_B207": "文明8目标原页、1922两分页预览、史籍与朔闰表录文实读；Moshier实际复算4日期窗口；1922晚出纪年无独立事件验证，宋代实历节刻未获。",
   "verification_receipt_audit_B208": "古籍录文卷71/72、集成、墓志与司马传实读，PDF原页0；JS BigInt与Python独立历算，次年冬至干支史证一致；定气单位与注历制度未裁。",
   "verification_receipt_audit_B209": "古籍录文、两篇现代历法研究PDF提取文本、宋人笔记与史传实际核读；有效目标图像0。24气中积19合5异、约余万分日复算，封存牡丹1029条件样本。",
-  "verification_receipt_audit_B210": "文明13页、庆应2页真实截图，识典/中华典藏/维基录文直接读取；并无/众复核；B097旧单轴复算及双轴125格新扩展，6检查。两库主登记定向实读，非新古籍目验。"
+  "verification_receipt_audit_B210": "文明13页、庆应2页真实截图，识典/中华典藏/维基录文直接读取；并无/众复核；B097旧单轴复算及双轴125格新扩展，6检查。两库主登记定向实读，非新古籍目验。",
+  "verification_receipt_audit_B211": "文明印9–20全18占、庆应29–35分类及28上下文真实截图，维基/识典录文核读；85关系摘要、天时不适用，7结构检查。非新古本、规则或效验。"
 }
