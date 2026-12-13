@@ -478,9 +478,11 @@
     "docs/RESPONSE-CLASSIFICATION-CE-GUI-AND-CALENDAR-B200.json",
     "docs/batches/B200-RESPONSE-CLASSIFICATION-CE-GUI-AND-CALENDAR.md",
     "docs/CE-GUI-HISTORICAL-ALGORITHM-AND-VARIANTS-B201.json",
-    "docs/batches/B201-CE-GUI-HISTORICAL-ALGORITHM-AND-VARIANTS.md"
+    "docs/batches/B201-CE-GUI-HISTORICAL-ALGORITHM-AND-VARIANTS.md",
+    "docs/CE-GUI-64-HEXAGRAM-TABLE-COLLATION-B202.json",
+    "docs/batches/B202-CE-GUI-64-HEXAGRAM-TABLE-COLLATION.md"
   ],
-  "next": "B201确认易纬稽览图、宋李复潏水集的策轨算法与梅花重卦数结构相合，离736为有古文依据的校勘候选，原印763及坤671/662异文保留。继续定向取得易纬稽览图卷下及潏水集历史影像，核表与正文的异值、64卦32对的全部原表与公式偏差，追查梅花卦应策轨实际使用及中间传承（不得将易纬推厄或历法直接移植）。同时保留类象异文、其他卷三实物与宋元历法/六壬月将支线，六虚未决，软件冻结，私人研习独立。",
+  "next": "B202完整校勘维基《易纬稽览图》32对64卦电子录文，7组分项/合计差异，另发现汇总轨41080及李复阴轨21500异值；区分28综8错及策的老少条件。继续定位文渊阁0053册卷下原页、核馆藏及其他影印本，追查七组异值与总数，区分梅花策轨用途和易纬推运；如原页仍不可得，不重复无增益检索，转回卦应类象独立版本、跨术数历法/月将支线；软件冻结，六虚未决，私人研习独立。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -524,11 +526,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b201_pending",
+    "status": "b202_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "43bbb35a8179cf6bf379ebce89c2d79750ea8a82",
-      "run": 49111242626,
+      "commit": "f706ce1617e86fae2daa47fae97bb79a8224a3de",
+      "run": 49111709504,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -566,19 +568,19 @@
     }
   },
   "last_batch": {
-    "id": "B201",
-    "kind": "ce_gui_historical_algorithm_and_variants",
-    "public_audit": "docs/CE-GUI-HISTORICAL-ALGORITHM-AND-VARIANTS-B201.json",
-    "new_sources": 4,
+    "id": "B202",
+    "kind": "ce_gui_64_hexagram_table_collation",
+    "public_audit": "docs/CE-GUI-64-HEXAGRAM-TABLE-COLLATION-B202.json",
+    "new_sources": 2,
     "updated_sources": 4,
     "updated_questions": 1,
     "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
-    "current_target_images": 8,
+    "current_target_images": 0,
     "actual_js_checks": 11,
-    "prior_ci": 49111242626,
-    "ci": "b201_pending"
+    "prior_ci": 49111709504,
+    "ci": "b202_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -734,5 +736,6 @@
   "verification_receipt_audit_B198": "现场实际截图文明卷三11页、卷一2页；京都五行大义、维基梅花卷一与五行大义局部录文；同URL不作独立证据，未新获卷三异本。天问干合段未在本轮直接核读，六虚未决。",
   "verification_receipt_audit_B199": "现场实获文明28截图、维基梅花卷一三和三命通会卷二、京都五行大义相生生死所；未重获B198全部回执、未获其他卷三实物。",
   "verification_receipt_audit_B200": "现场实得文明16图及维基梅花、中华典藏卷三、周易正义、宋史元史录文；易学网仅摘要直开失败、六壬大全直开失败；未获独立卷三实物，B199未重获范围不追认。",
-  "verification_receipt_audit_B201": "本轮实得文明8张策轨页截图、识典稽览图2录文、维基稽览图卷下、潏水集、易学象数论、新唐书、中华典藏八组策轨录文；稽览图和易学象数论古籍PDF访问失败，不计原页；其他仓库仅主登记定向题名筛查。"
+  "verification_receipt_audit_B201": "本轮实得文明8张策轨页截图、识典稽览图2录文、维基稽览图卷下、潏水集、易学象数论、新唐书、中华典藏八组策轨录文；稽览图和易学象数论古籍PDF访问失败，不计原页；其他仓库仅主登记定向题名筛查。",
+  "verification_receipt_audit_B202": "实得维基稽览图完整32对电子录文及两识典局部、潏水集正文；新增两目录；南京扫描截图失败，原页0；无新实物/效验，不追认B201旧回执。"
 }
