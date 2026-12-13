@@ -1,0 +1,139 @@
+{
+  "schema": "meihua-shao-zhu-sound-method-layers-b230",
+  "date": "2026-12-13",
+  "base": "f2576c23e910e0bb07bc457096ccf77cadf019e4",
+  "priorCI": {
+    "run": 49127123952,
+    "conclusion": "success"
+  },
+  "sources": [
+    "MH-S-0472",
+    "MH-S-0473",
+    "MH-S-0474",
+    "MH-S-0475",
+    "MH-S-0476",
+    "MH-S-0477",
+    "MH-S-0478",
+    "MH-S-0479",
+    "MH-S-0480",
+    "MH-S-0481"
+  ],
+  "claims": [
+    {
+      "finding": "墓志列皇极经世及击壤集，不列梅花；同时代记述的后世传本，不是完整作者目录。",
+      "sources": [
+        "MH-S-0472",
+        "MH-S-0473",
+        "MH-S-0360"
+      ],
+      "status": "bounded_negative"
+    },
+    {
+      "finding": "墓志在1077年，明重编标题用后赐谥号，提供题名层后改的对照反例，提醒不得由谥号直接否定正文作者。六十/六十二卷异文未裁。",
+      "sources": [
+        "MH-S-0472",
+        "MH-S-0473",
+        "MH-S-0357"
+      ],
+      "status": "layer_distinction"
+    },
+    {
+      "finding": "邵伯温卷十九明确皇极经世，记杜鹃以地气解释，非计算声音次数的古例；梅花词检索无命中仅限对应录文。",
+      "sources": [
+        "MH-S-0474"
+      ],
+      "status": "positive_and_bounded_negative"
+    },
+    {
+      "finding": "朱子语类两卷记邵雍待物动起数及年月日时；为邵学与梅花观物及时间输入的早期关联，未明本卦、动爻及余零算法。",
+      "sources": [
+        "MH-S-0478",
+        "MH-S-0479"
+      ],
+      "status": "positive_antecedent"
+    },
+    {
+      "finding": "清刘绍攽转述祝氏以平上去入配乾兑离震与音母分卦，不能直接等同梅花听声次数。",
+      "sources": [
+        "MH-S-0475"
+      ],
+      "status": "quoted_rule_candidate"
+    },
+    {
+      "finding": "祝氏求爻按引文涉及卦数余数与年月日时干支值辰、律吕加策；部分OCR疑字且未获原书，不以梅花公式替补。",
+      "sources": [
+        "MH-S-0475"
+      ],
+      "status": "quoted_rule_candidate"
+    },
+    {
+      "finding": "祝氏断例强调卦彖六爻辞、五行生克、时方日；与梅花部分规则相似但并非同一全局规则。",
+      "sources": [
+        "MH-S-0475"
+      ],
+      "status": "quoted_rule_candidate"
+    },
+    {
+      "finding": "刘绍攽凡例明示清注新增图表、卦名及干支等；王植转黄瑞节、四库转黄畿区别祝氏声数与邵子原书，需查原作。",
+      "sources": [
+        "MH-S-0476",
+        "MH-S-0477",
+        "MH-S-0481"
+      ],
+      "status": "transmission_layer"
+    },
+    {
+      "finding": "祝泌字子泾与祝氏钤十二卷/观物篇解五卷关系目前仅索引线索；直开未得，不定同书。",
+      "sources": [
+        "MH-S-0480"
+      ],
+      "status": "search_lead"
+    }
+  ],
+  "comparison": [
+    {
+      "feature": "触发",
+      "shaoyong": "朱子语类待物动",
+      "zhu": "动处起元机（清引）",
+      "meihua": "不动不占，另有主动问占等分支",
+      "limit": "不证明师承"
+    },
+    {
+      "feature": "声音取数",
+      "shaoyong": "原始操作未见",
+      "zhu": "四声及音母分卦",
+      "meihua": "声音次数或文字四声分组等",
+      "limit": "不同输入，不能自动转换"
+    },
+    {
+      "feature": "时间取数",
+      "shaoyong": "当下年月日时",
+      "zhu": "年月日时、值辰、律吕加策",
+      "meihua": "年月日时及分支加时",
+      "limit": "编码方式待分法"
+    },
+    {
+      "feature": "动爻",
+      "shaoyong": "未见",
+      "zhu": "余数再入加策后除六（清注）",
+      "meihua": "依分支总数除六",
+      "limit": "原钤未核，非同公式"
+    },
+    {
+      "feature": "断法",
+      "shaoyong": "物之旺衰及始终",
+      "zhu": "卦彖爻辞、五行及相时方日",
+      "meihua": "体用互变生克与取象及用辞",
+      "limit": "不推默认权重"
+    }
+  ],
+  "checks": {
+    "uniqueIds": true,
+    "claimsResolved": true,
+    "questionRefs": true,
+    "comparisonFeatures": true,
+    "unresolvedOriginal": true
+  },
+  "limits": "目标原图0；CTEXT墓志与观物篇解直开失败。实际读录文与检索线索分列；黄氏、祝氏原作未取；不重计古例或独立史证，不改算法。古籍年代指作品或作者层，不是所见录文实物年代。",
+  "next": "B230程颢墓志与邵伯温闻见录著作记载，朱子语类65/67待动、年月日时正向关联；清刘绍攽引祝氏声数、值辰加策、求爻与断例，王植引黄瑞节及凡例增补层。下一轮查祝泌《观物篇解》可取原文与早期序刊、经义考祝氏钤十二卷原条及祝泾甫称谓，定位黄瑞节原著、祝氏求爻值辰细字；将同一合成输入进行祝氏（原文可定位才算）与梅花分支反事实复算。继续查邵氏早期题署、季本翼传目标原页及B226五异文，管辂/火珠林实物仅新入口。软件冻结、六虚未决、韩国后册仅新入口、私人研习独立。"
+}
