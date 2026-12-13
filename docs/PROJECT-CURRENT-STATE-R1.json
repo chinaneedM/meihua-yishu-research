@@ -492,9 +492,11 @@
     "docs/HISTORICAL-CASE-MONTH-DISCRIMINATION-B207.json",
     "docs/batches/B207-HISTORICAL-CASE-MONTH-DISCRIMINATION.md",
     "docs/CHONGTIAN-TERM-AND-CASE-CHRONOLOGY-B208.json",
-    "docs/batches/B208-CHONGTIAN-TERM-AND-CASE-CHRONOLOGY.md"
+    "docs/batches/B208-CHONGTIAN-TERM-AND-CASE-CHRONOLOGY.md",
+    "docs/ANNOTATED-CALENDAR-AND-PEONY-EVIDENCE-B209.json",
+    "docs/batches/B209-ANNOTATED-CALENDAR-AND-PEONY-EVIDENCE.md"
   ],
-  "next": "B208历史崇天常气/定气候选及经朔复算，下一冬至癸亥史日相符；立夏常气儒略5/2约8.36时，定气候选4/30（盈缩单位尚待严格校定），现代定气亦4/30。牡丹三月十六卯月界候选分歧仍无独立故事/实际术法依据；后出纪年与墓志、司马家史仅部分约束。下一轮优先核崇天定气约余单位、宋代注历常气还是定气的制度证据、定朔及进朔限，追查可独立定位的邵氏年谱/司马文集，阶段性审查前批历法数据；若无法取得独立证据则封存牡丹纪年候选，转向梅花月令、克应原文及其他古例。不重复盲试原页。软件冻结、六虚未决、私人研习独立。",
+  "next": "B209明确历史注历制度与定气算法分离：现代研究支持唐至明末平气定朔、清初定气注历；卷71百分分秒支持万分日约余，立夏定气候选修正43.3536小时。24中积录文19合5异；原刻未得。宋代牡丹故事揲蓍、无日期卦盘、富弼/司马仕履与1922补纪1029不支持，封存为条件历算样本，不作月法裁决。下一轮回归梅花原文：旺衰、时序、体用、克应逐条分类，寻找明确的月令判词或新独立古例；定朔全算法及古历原刻仅新材料或主线依赖时重启。跨术数按既有机制引用平气定朔证据，软件冻结、六虚未决、私人研习独立。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -538,11 +540,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b208_pending",
+    "status": "b209_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "a67357559fc8fbefb724a15b023adb4e4f75e14b",
-      "run": 49114797942,
+      "commit": "a50ae3fde874d77ec15f0cc15f70a73ee943730e",
+      "run": 49115313532,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -580,19 +582,19 @@
     }
   },
   "last_batch": {
-    "id": "B208",
-    "kind": "chongtian_term_and_case_chronology",
-    "public_audit": "docs/CHONGTIAN-TERM-AND-CASE-CHRONOLOGY-B208.json",
-    "new_sources": 6,
-    "updated_sources": 5,
-    "updated_questions": 3,
+    "id": "B209",
+    "kind": "annotated_calendar_and_peony_evidence",
+    "public_audit": "docs/ANNOTATED-CALENDAR-AND-PEONY-EVIDENCE-B209.json",
+    "new_sources": 5,
+    "updated_sources": 8,
+    "updated_questions": 4,
     "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
     "current_target_images": 0,
-    "actual_js_checks": 8,
-    "prior_ci": 49114797942,
-    "ci": "b208_pending"
+    "actual_js_checks": 7,
+    "prior_ci": 49115313532,
+    "ci": "b209_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -755,5 +757,6 @@
   "verification_receipt_audit_B205": "文明卷三11目标截图、韩国第二文件页2卷二上下文预览1；识典卷三残录、中华典藏目标段、说卦录文实读。韩国卷三0；无新实物、效验、跨库新证或软件改变。",
   "verification_receipt_audit_B206": "古籍录文实读，素问与春秋集传纂例语义双向、梅花卷一及元史三命等；现代香港天文台PDF原表截图1，古籍原图0。六壬天问固定文件实际读取；13整日仅候选形式差异，无效验。",
   "verification_receipt_audit_B207": "文明8目标原页、1922两分页预览、史籍与朔闰表录文实读；Moshier实际复算4日期窗口；1922晚出纪年无独立事件验证，宋代实历节刻未获。",
-  "verification_receipt_audit_B208": "古籍录文卷71/72、集成、墓志与司马传实读，PDF原页0；JS BigInt与Python独立历算，次年冬至干支史证一致；定气单位与注历制度未裁。"
+  "verification_receipt_audit_B208": "古籍录文卷71/72、集成、墓志与司马传实读，PDF原页0；JS BigInt与Python独立历算，次年冬至干支史证一致；定气单位与注历制度未裁。",
+  "verification_receipt_audit_B209": "古籍录文、两篇现代历法研究PDF提取文本、宋人笔记与史传实际核读；有效目标图像0。24气中积19合5异、约余万分日复算，封存牡丹1029条件样本。"
 }
