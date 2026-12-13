@@ -488,9 +488,11 @@
     "docs/RESPONSE-POSITION-AND-CLASSICAL-LAYER-B205.json",
     "docs/batches/B205-RESPONSE-POSITION-AND-CLASSICAL-LAYER.md",
     "docs/SEASON-SEMANTICS-AND-MONTH-BOUNDARY-B206.json",
-    "docs/batches/B206-SEASON-SEMANTICS-AND-MONTH-BOUNDARY.md"
+    "docs/batches/B206-SEASON-SEMANTICS-AND-MONTH-BOUNDARY.md",
+    "docs/HISTORICAL-CASE-MONTH-DISCRIMINATION-B207.json",
+    "docs/batches/B207-HISTORICAL-CASE-MONTH-DISCRIMINATION.md"
   ],
-  "next": "B206建立春三月整季/具体纪月双语义、四正仲月内部校验与巽时序三四月对照；2025香港历表两整日窗口显示朔月与节月的土旺优先候选可能分歧。下一轮定向查梅花卷二克应、体用旺衰及具体古例能否提供独立判别（尤其闰月、朔节错位、月支明示），找可定位早期历日而非按结论倒推；另审《三命通会》司事十八日、授时历土王与梅花四土月的适用边界。韩国卷三、策轨仅新证触发；六虚未决、软件冻结、私人研习独立。",
+  "next": "B207重获1922即座考纪年及牡丹二/三月异文，史籍支持天圣七年闰二月与局部朔干支，Swiss Ephemeris Moshier现代定气条件复算三月十六逆推公历1029-05-08属巳，农历辰与节巳不同但巽木均未明列，且原例无月界判词。15旧登记案例仍无独立绝对纪年与判别效验。下轮定向查天圣崇天历平气/定朔复原、可定位史籍天象锚点、邵雍年谱与司马公身份（不以晚出故事倒推）；同时核梅花卷三体用衰旺与应期、三命通会司事及四立土王候选，不重复既有B093/B094勘误。韩国卷三与策轨新证触发，六虚未决、软件冻结、私人研习独立。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -534,11 +536,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b206_pending",
+    "status": "b207_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "fcf8557d3952a02f22013fd517f836fd149cc4e2",
-      "run": 49113799781,
+      "commit": "4080d40e62842bb186526c264fdf85e961725b37",
+      "run": 49114106820,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -576,20 +578,19 @@
     }
   },
   "last_batch": {
-    "id": "B206",
-    "kind": "season_semantics_and_month_boundary",
-    "public_audit": "docs/SEASON-SEMANTICS-AND-MONTH-BOUNDARY-B206.json",
-    "new_sources": 4,
-    "updated_sources": 4,
+    "id": "B207",
+    "kind": "historical_case_month_discrimination",
+    "public_audit": "docs/HISTORICAL-CASE-MONTH-DISCRIMINATION-B207.json",
+    "new_sources": 5,
+    "updated_sources": 3,
     "updated_questions": 3,
     "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
-    "current_target_images": 0,
-    "modern_table_images": 1,
-    "actual_js_checks": 5,
-    "prior_ci": 49113799781,
-    "ci": "b206_pending"
+    "current_target_images": 10,
+    "actual_js_checks": 6,
+    "prior_ci": 49114106820,
+    "ci": "b207_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -750,5 +751,6 @@
   "verification_receipt_audit_B203": "本轮重获稽览图及梅花部分录文，新增扫描索引1；8次目标截图失败，原页0；前批数表仅复算，不计本轮转录；原刻、传承及应用未决。",
   "verification_receipt_audit_B204": "真实截图韩国印53–77（25）+文明6目标+韩国3上下文，既有实物重获；B199/B200坎印32勘误印33；中华典藏卷一、识典卷一、维基局部实读，乾艮未重新核维基。跨库定向只读既有记录，不计原页。",
   "verification_receipt_audit_B205": "文明卷三11目标截图、韩国第二文件页2卷二上下文预览1；识典卷三残录、中华典藏目标段、说卦录文实读。韩国卷三0；无新实物、效验、跨库新证或软件改变。",
-  "verification_receipt_audit_B206": "古籍录文实读，素问与春秋集传纂例语义双向、梅花卷一及元史三命等；现代香港天文台PDF原表截图1，古籍原图0。六壬天问固定文件实际读取；13整日仅候选形式差异，无效验。"
+  "verification_receipt_audit_B206": "古籍录文实读，素问与春秋集传纂例语义双向、梅花卷一及元史三命等；现代香港天文台PDF原表截图1，古籍原图0。六壬天问固定文件实际读取；13整日仅候选形式差异，无效验。",
+  "verification_receipt_audit_B207": "文明8目标原页、1922两分页预览、史籍与朔闰表录文实读；Moshier实际复算4日期窗口；1922晚出纪年无独立事件验证，宋代实历节刻未获。"
 }
