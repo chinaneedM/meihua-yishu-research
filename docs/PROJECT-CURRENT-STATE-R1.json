@@ -526,9 +526,11 @@
     "docs/SOUND-SEGMENTATION-AND-OBSERVATION-WINDOW-B224.json",
     "docs/batches/B224-SOUND-SEGMENTATION-AND-OBSERVATION-WINDOW.md",
     "docs/SAME-HEXAGRAM-TASK-AND-RAW-INPUT-B225.json",
-    "docs/batches/B225-SAME-HEXAGRAM-TASK-AND-RAW-INPUT.md"
+    "docs/batches/B225-SAME-HEXAGRAM-TASK-AND-RAW-INPUT.md",
+    "docs/JIBEN-CASE-COLLATION-B226.json",
+    "docs/batches/B226-JIBEN-CASE-COLLATION.md"
   ],
-  "next": "B225文明庆应11目标原图，既有季本两录文重获；二乾二巽二体及缓言有旁证，老人从巽/往巽、引辞、卦名异文仍分层；同卦两例原数16/10、六结构时数碰撞及任务/断语/反馈矩阵。下一轮定向拓展季本0308梅花占验全部案例与庆应、文明逐例对照，重点题名、原始数、爻辞短引、方向、计数、事前断语与后验；核季本原页入口及明代著作关系，注意旧B217/218/223记录，不将录文当独立实物或案例。季本对附会的批判作方法背景，非史实定论。软件冻结、韩国后册仅新入口、六虚未决、私人研习及入学史独立。",
+  "next": "B226季本两录文10题11结构全面对齐，文明8目标图、庆应5目标图及1上下文；CADAL另一录文及跋实际读得，未核季本原图。下一轮定向查CADAL/ctext底本和说理会编卷十五原页，优先核观梅事前警告、牡丹十六日、老人己丑与姤辞、牛二十/二十一及人数、枯枝欲伐/已伐；比对季本自述来源及郭璞/管辂案例的编纂方式，仅作传承候选，不混用术法。继续核庆应观梅跳接，不反复计既有例。软件冻结、六虚未决、韩国后册仅新入口、私人研习独立。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -572,11 +574,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b225_pending",
+    "status": "b226_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "ad706c25f4eaa337e07b933510f7108265f429dc",
-      "run": 49124647377,
+      "commit": "11dd624b516db8fc1940f5a95c7de281169f5a50",
+      "run": 49125239109,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -614,20 +616,20 @@
     }
   },
   "last_batch": {
-    "id": "B225",
-    "kind": "same_hexagram_task_and_raw_input",
-    "public_audit": "docs/SAME-HEXAGRAM-TASK-AND-RAW-INPUT-B225.json",
-    "new_sources": 0,
-    "updated_sources": 5,
-    "updated_questions": 6,
+    "id": "B226",
+    "kind": "jiben_case_collation",
+    "public_audit": "docs/JIBEN-CASE-COLLATION-B226.json",
+    "new_sources": 2,
+    "updated_sources": 4,
+    "updated_questions": 4,
     "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
-    "updated_cases": 2,
-    "current_target_images": 11,
+    "updated_cases": 11,
+    "current_target_images": 13,
     "actual_js_checks": 13,
-    "prior_ci": 49124647377,
-    "ci": "b225_pending"
+    "prior_ci": 49125239109,
+    "ci": "b226_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -807,5 +809,6 @@
   "verification_receipt_audit_B222": "实际21图三本、卷一二三录文，12篇条阶段/输入、5异文、4合成场景、13项JS检查；障碍艮兑分本，敲击巽字暂读；无新古本或效验。",
   "verification_receipt_audit_B223": "现场三实物20图，五既有例触发/目标/输入及三反事实、七资格情境、三异文、13JS检查；庆应巽震分列，障碍艮/兑；识典缺漏，无新古本或效验。",
   "verification_receipt_audit_B224": "实际三实物19图；两例/通则/闭窗/金木计数、固定总响数分段反事实及15项JS检查；庆应疑字保留，无新独立古本或效验。",
-  "verification_receipt_audit_B225": "文明庆应11原图确实回取，季本两个既有录文实际可读，5字段异文、2旧例、5保留输入比较、12时数及13检查；无新独立古本/效验。"
+  "verification_receipt_audit_B225": "文明庆应11原图确实回取，季本两个既有录文实际可读，5字段异文、2旧例、5保留输入比较、12时数及13检查；无新独立古本/效验。",
+  "verification_receipt_audit_B226": "季本两录文10题、11结构独立复算（11行与唯一ID/明示爻辞数两项检查）；文明8目标图、庆应5目标图1上下文，2新数字录文来源；原图未核季本，不计新实物或效验。"
 }
