@@ -1,0 +1,190 @@
+{
+  "schema": "meihua-season-semantics-and-month-boundary-b206",
+  "date": "2026-12-13",
+  "base": "fcf8557d3952a02f22013fd517f836fd149cc4e2",
+  "priorCI": {
+    "run": 49113799781,
+    "conclusion": "success"
+  },
+  "reads": [
+    {
+      "source": "MH-S-0350",
+      "receipt": "turn630714view0 L40–42; turn543028view0 L43–45",
+      "scope": "四季各称三月，证明整季三个月的语法；非梅花直接传承或医学效验。"
+    },
+    {
+      "source": "MH-S-0351",
+      "receipt": "turn925846view0 L230–247",
+      "scope": "僖十二年春三月庚午及定五年春三月辛亥朔，具体纪月语义；不将周历月序等同夏正。"
+    },
+    {
+      "source": "MH-S-0352",
+      "receipt": "turn912762view0 L138–142; turn543028view1 L151–160",
+      "scope": "孟仲季目录及季春、孟夏正文，四时分类与时令，不证明梅花朔节边界。"
+    },
+    {
+      "source": "MH-S-0353",
+      "receipt": "turn875791view1 PDF p0 screenshot",
+      "scope": "2025-03-29三月初一、04-04清明、04-28四月初一、05-05立夏；香港日期口径，未读取精确交节时刻；现代演算对照非古法证据。"
+    },
+    {
+      "source": "MH-S-0348",
+      "scope": "turn630714view4 L488; turn630714view5 L428,546,606,667,727,787; turn543028view2 L368; turn912762view2 L71–81,123–125。八卦时序各栏、旺衰与年月日时起数分读。"
+    },
+    {
+      "source": "MH-S-0132",
+      "scope": "turn543028view4 L260–307; turn866125view1 L349–359。土王、节中气名、定朔无中气裁闰分立。"
+    },
+    {
+      "source": "MH-S-0020",
+      "scope": "turn773886view0 L252–256; turn866125view2 L258–264。人元司事、四时节气及旺相休囚死分章；六月土旺不等同梅花四土月。"
+    },
+    {
+      "source": "MH-S-0014",
+      "scope": "turn773886view2 L159–168。震巽方向与万物过程、兑正秋；无震二月明确条文。"
+    }
+  ],
+  "images": [
+    {
+      "source": "MH-S-0353",
+      "zero": 0,
+      "receipt": "turn875791view1",
+      "kind": "modern official table"
+    }
+  ],
+  "controls": [
+    {
+      "trigram": "震",
+      "text": "春三月（文明旧核二月）",
+      "branch": "卯",
+      "expected": 2,
+      "observed": 3,
+      "ref": "turn630714view4 L488"
+    },
+    {
+      "trigram": "离",
+      "text": "夏五月",
+      "branch": "午",
+      "expected": 5,
+      "observed": 5,
+      "ref": "turn630714view5 L667"
+    },
+    {
+      "trigram": "兑",
+      "text": "秋八月",
+      "branch": "酉",
+      "expected": 8,
+      "observed": 8,
+      "ref": "turn630714view5 L787"
+    },
+    {
+      "trigram": "坎",
+      "text": "冬十一月",
+      "branch": "子",
+      "expected": 11,
+      "observed": 11,
+      "ref": "turn630714view5 L606"
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "A",
+      "reading": "春二月",
+      "support": "B204文明原图旧记录；四正仲月一致",
+      "limit": "未重获古图；不裁版本祖本"
+    },
+    {
+      "id": "B",
+      "reading": "春三月=整个春季",
+      "support": "素问平行四季；梅花震巽春旺",
+      "limit": "时序与旺衰任务不同；其他三正卦用具体月"
+    },
+    {
+      "id": "C",
+      "reading": "春三月=具体三月",
+      "support": "春秋集传纂例具体纪月及B204韩国旧核",
+      "limit": "与卯仲月不一致，可能是并列类象而非同义；不判误字"
+    }
+  ],
+  "calendarComparison": {
+    "scope": "香港2025当地日期，整日窗口排除交节当日；仅比较假定四土月优先的两个候选，非原文唯一解释；朔月按民用初一整日而非天文朔瞬间",
+    "intervals": [
+      {
+        "start": "2025-03-29",
+        "endExclusive": "2025-04-04",
+        "lunarMonth": 3,
+        "solarBranch": "卯",
+        "lunarPriorityWang": "坤艮",
+        "solarPriorityWang": "震巽",
+        "days": 6
+      },
+      {
+        "start": "2025-04-28",
+        "endExclusive": "2025-05-05",
+        "lunarMonth": 4,
+        "solarBranch": "辰",
+        "lunarPriorityWang": "离",
+        "solarPriorityWang": "坤艮",
+        "days": 7
+      }
+    ],
+    "days": 13,
+    "otherCandidates": [
+      "四季土旺18日或历法土王策",
+      "春季木旺与土月并列而不强制覆盖"
+    ],
+    "limit": "未建立精确节气时刻、闰月政策、古例或实证"
+  },
+  "crossTradition": {
+    "liuren": {
+      "ref": "5429e252b24c5591356576b3f93b14467da9ce5a",
+      "files": [
+        "study/SESSION-1207-JINGWEI-MONTH-GENERAL-ACTUAL-TIME-R1.md",
+        "study/SESSION-1225-JINGWEI-MONTH-GENERAL-TERM-SUBPERIOD-R1.md"
+      ],
+      "finding": "实际中气换将与抽取时支分开；节换月建为候选；本轮重新读取既有文件，不重新目验六壬原本"
+    },
+    "tianwen": {
+      "ref": "61c4099f04a28ce0ddc7f124d9c7f0f63eea76e3",
+      "file": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json",
+      "ids": [
+        "EXT-CTEXT-SANMING-V2-SEASONS",
+        "EXT-WIKISOURCE-YUANSHI-V54-SHOUSHI-QICE"
+      ],
+      "finding": "节中气框架、气策累加为既有历史控制；梅花本轮实读同作品对应录文，但不视作独立实物或直接传承"
+    }
+  },
+  "checks": [
+    {
+      "name": "四正卦三项匹配且震异文二月修复形式匹配",
+      "pass": true
+    },
+    {
+      "name": "后天四正月序每隔三月",
+      "pass": true
+    },
+    {
+      "name": "两窗口6及7整日排除交节日",
+      "pass": true
+    },
+    {
+      "name": "两窗口候选旺卦均不同",
+      "pass": true
+    },
+    {
+      "name": "新来源ID无重复",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "古籍原图0，现代官方历表1页；未重获B204两古本，不重复计证。",
+    "只读公开固定提交，不改其他项目；未裁月界、震异文、土旺覆盖优先级或效验；软件冻结。",
+    "工具时钟记录首工具和后段恢复/查阅及封存，非纯推理时长。"
+  ],
+  "execution": {
+    "t0": "2026-12-13T13:12:47.289Z",
+    "checkpoint": "2026-12-13T13:13:44.843Z",
+    "sealed": "2026-12-13T13:14:45.904Z"
+  },
+  "next": "B206建立春三月整季/具体纪月双语义、四正仲月内部校验与巽时序三四月对照；2025香港历表两整日窗口显示朔月与节月的土旺优先候选可能分歧。下一轮定向查梅花卷二克应、体用旺衰及具体古例能否提供独立判别（尤其闰月、朔节错位、月支明示），找可定位早期历日而非按结论倒推；另审《三命通会》司事十八日、授时历土王与梅花四土月的适用边界。韩国卷三、策轨仅新证触发；六虚未决、软件冻结、私人研习独立。"
+}
