@@ -508,9 +508,11 @@
     "docs/HEXAGRAM-COVERAGE-AND-VOLUME-ONE-CASE-USE-B215.json",
     "docs/batches/B215-HEXAGRAM-COVERAGE-AND-VOLUME-ONE-CASE-USE.md",
     "docs/HEXAGRAM-COVERAGE-AND-CITATION-SCOPE-B216.json",
-    "docs/batches/B216-HEXAGRAM-COVERAGE-AND-CITATION-SCOPE.md"
+    "docs/batches/B216-HEXAGRAM-COVERAGE-AND-CITATION-SCOPE.md",
+    "docs/HEXAGRAM-SOURCE-CLOSURE-AND-LINE-QUOTATION-B217.json",
+    "docs/batches/B217-HEXAGRAM-SOURCE-CLOSURE-AND-LINE-QUOTATION.md"
   ],
-  "next": "B216十二卦经传录文新登记，严格逐卦来源覆盖41/64，余23。继续优先余23逐卦补齐，经/彖/象/杂卦/梅花区分；三端法引文完整性差异现场复核文明印15–17、庆应相应页（如可得），不凭录文改古本；继而卷二三案例法差异。入学社会史未推进；韩国目标原页仅新入口再查；软件冻结、六虚未决、私人研习独立。",
+  "next": "B217严格逐卦经传来源登记64/64阶段闭合（非梅花性情歌64显名、全经逐字校勘或效验）；文明4页庆应3页重获，三端法引文四层对校，庆应老人及鸡疑字待精校。下一轮按卷二王田韩屋宅及卷三观物用易既有例逐项区分明示爻辞、整体卦义、经卦取象、体用互变、时间及事后叙述，审查B104/105/214记录和原页，形成任务/来源/引用层矩阵；必要时补卷五买香，避免重复计例。入学社会史未推进，韩国目标原页仅新入口再查，软件冻结、六虚未决、私人研习独立。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -554,11 +556,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b216_pending",
+    "status": "b217_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "27526d625eb8d13fd4a99dcb6a207651b16acfc5",
-      "run": 49118770648,
+      "commit": "80f3acfb5085ac2522ff3a48b8065294b4c67fdd",
+      "run": 49119725307,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -596,19 +598,19 @@
     }
   },
   "last_batch": {
-    "id": "B216",
-    "kind": "hexagram_coverage_and_citation_scope",
-    "public_audit": "docs/HEXAGRAM-COVERAGE-AND-CITATION-SCOPE-B216.json",
-    "new_sources": 12,
-    "updated_sources": 2,
+    "id": "B217",
+    "kind": "hexagram_source_closure_and_line_quotation",
+    "public_audit": "docs/HEXAGRAM-SOURCE-CLOSURE-AND-LINE-QUOTATION-B217.json",
+    "new_sources": 23,
+    "updated_sources": 7,
     "updated_questions": 2,
     "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
-    "current_target_images": 0,
-    "actual_js_checks": 10,
-    "prior_ci": 49118770648,
-    "ci": "b216_pending"
+    "current_target_images": 7,
+    "actual_js_checks": 11,
+    "prior_ci": 49119725307,
+    "ci": "b217_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -779,5 +781,6 @@
   "verification_receipt_audit_B213": "庆应29/30、文明123/124实图；四杂卦录文来源、说卦及两梅花录文实际读；B212坎离勘误，64合成格及17组显式卦名对照，8结构检查，社会史正文未取。",
   "verification_receipt_audit_B214": "文明9幅原图、识典/中华典藏/维基实际录文、12经传/诗经入口实际目标段；6卦10爻语义、4种显名组合、2结构及7范围，9检查，无新独立古本。",
   "verification_receipt_audit_B215": "文明卷一印11–18及卷三印22真实9图；17周易卦页实际核读；11既有记录10故事、6/5方法引用分布、5爻结构复算；9检查。",
-  "verification_receipt_audit_B216": "实际十二卦经彖象子页、杂卦、梅花卷一二三录文目标段；29+12=41逐卦登记，三既有结构复算，三引文差异候选，10项JS检查，原图0，无效验。"
+  "verification_receipt_audit_B216": "实际十二卦经彖象子页、杂卦、梅花卷一二三录文目标段；29+12=41逐卦登记，三既有结构复算，三引文差异候选，10项JS检查，原图0，无效验。",
+  "verification_receipt_audit_B217": "23逐卦经传录文、杂卦及梅花卷一三，文明4及庆应3目标影像实得；严格来源64/64，三例四层、六语义反例，11项JS一致性检查；手写疑字、祖本及效验未裁。"
 }
