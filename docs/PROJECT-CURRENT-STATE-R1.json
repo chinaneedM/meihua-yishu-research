@@ -432,9 +432,11 @@
     "docs/JAPANESE-DANYI-PREFACE-AND-1903-WITNESS-B177.json",
     "docs/batches/B177-JAPANESE-DANYI-PREFACE-AND-1903-WITNESS.md",
     "docs/LIFE-HEXAGRAM-EPOCH-AND-YIWEI-COMPARISON-B178.json",
-    "docs/batches/B178-LIFE-HEXAGRAM-EPOCH-AND-YIWEI-COMPARISON.md"
+    "docs/batches/B178-LIFE-HEXAGRAM-EPOCH-AND-YIWEI-COMPARISON.md",
+    "docs/MINGQI-WITNESS-AND-MONTH-ROTATION-B179.json",
+    "docs/batches/B179-MINGQI-WITNESS-AND-MONTH-ROTATION.md"
   ],
-  "next": "继续：以MH-Q-0074优先核《周易命期略秘伝》及《周易命期经》现存馆藏/古籍原页，追查甲寅历元、年数异文、月份位及命期/一代本卦传承。E1375物理8–9待新可读图核旧暂读积年，不按猜测更改B175；795、1344差值及712除数异文保留。断易1703、1903刊记等有新入口再取，避免重复失败；可访问汉文及日文原页、26差分独立古例仍开放。软件冻结。",
+  "next": "继续：庆应110X@77@1零基14–25尚未研读，优先实际原页后段、勘申和推帝王/人命规则，核早稻田或庆应另一写本新可读入口，复查1344积年异文、795年及712除数。命期月位已得实证结构，勿并入梅花；追E1375 8–9原页以核B175年数和固定月位，仍不能访问则转主线可访问汉文古例与26差分独立证据。软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -478,11 +480,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b178_pending",
+    "status": "b179_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "758fd981171ae98c00314bf701f29e164a9c184f",
-      "run": 49028559997,
+      "commit": "1b2e09da0092d490adcc5c2fe5f77308a3fc3229",
+      "run": 49097798207,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -520,20 +522,18 @@
     }
   },
   "last_batch": {
-    "id": "B178",
-    "kind": "life_hexagram_epoch_and_yiwei_comparison",
-    "public_audit": "docs/LIFE-HEXAGRAM-EPOCH-AND-YIWEI-COMPARISON-B178.json",
+    "id": "B179",
+    "kind": "mingqi_witness_and_month_rotation",
+    "public_audit": "docs/MINGQI-WITNESS-AND-MONTH-ROTATION-B179.json",
     "new_sources": 4,
-    "updated_sources": 1,
-    "new_questions": 0,
     "updated_questions": 2,
+    "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
-    "current_target_images": 0,
-    "modern_paper_screenshots": 5,
+    "current_target_images": 12,
     "actual_js_checks": 12,
-    "prior_ci": 49028559997,
-    "ci": "b178_pending"
+    "prior_ci": 49097798207,
+    "ci": "b179_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -666,5 +666,6 @@
   "verification_receipt_audit_B175": "7新增图含1低清，3旧图复核；三凡例、序年差异、一代本卦算例及384形式格；9检查，新增Q0074；无新来源/占验，1697末刊记及13以后未得。",
   "verification_receipt_audit_B176": "3目录截图实际目验，0古籍正文；9馆目/线索、明治36纠错与1751责任者异常、1703同作者对照；7检查；无新占验。",
   "verification_receipt_audit_B177": "实际4幅图，1序首、2封面、1低清不可可靠录文；新1903下册影像见证1，1895来源升级1，8项JS检查；整PDF及目标高清/末页失败。无新增古例、规则或效验。",
-  "verification_receipt_audit_B178": "实际2古籍录文、2现代论文正文与5论文截图、1旧非目标原图；32组逐对、7积年锚点（5符合、2差异）、3072形式格、480联合余数组、12实际JS检查。E1375第8–9页失败，不追认旧读数，无新古籍独立实物或真实占验。"
+  "verification_receipt_audit_B178": "实际2古籍录文、2现代论文正文与5论文截图、1旧非目标原图；32组逐对、7积年锚点（5符合、2差异）、3072形式格、480联合余数组、12实际JS检查。E1375第8–9页失败，不追认旧读数，无新古籍独立实物或真实占验。",
+  "verification_receipt_audit_B179": "庆应新实物正文12幅及空白1幅，64初爻月抽读、384推导格、68同316异、2旧例月爻复算及12项JS检查；早稻田截图失败、藤田报告截图缺字，文本可读；无实际占验或软件变更。"
 }
