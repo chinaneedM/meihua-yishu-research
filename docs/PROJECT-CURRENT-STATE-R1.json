@@ -460,9 +460,11 @@
     "docs/NAME-SEEKING-GATE-SCOPE-AND-TASK-BOUNDARY-B191.json",
     "docs/batches/B191-NAME-SEEKING-GATE-SCOPE-AND-TASK-BOUNDARY.md",
     "docs/CLASSIFICATION-PROSE-VERSE-AND-OMISSION-B192.json",
-    "docs/batches/B192-CLASSIFICATION-PROSE-VERSE-AND-OMISSION.md"
+    "docs/batches/B192-CLASSIFICATION-PROSE-VERSE-AND-OMISSION.md",
+    "docs/FOOD-DIVINATION-ROLE-AND-ENDPOINT-SCOPE-B193.json",
+    "docs/batches/B193-FOOD-DIVINATION-ROLE-AND-ENDPOINT-SCOPE.md"
   ],
-  "next": "继续分类占及歌诀：B192已定位谒见失物四句脱接，饮食及失物迟速同本差异。优先寻可访问的不同实物卷三，或核有独立明确底本的录文；对照卷三饮食篇、观物及食物古例的具体适用域与主客/时序，区分酒食类象、取得与丰足、外应和互变；不把未明歌诀直接写入自动断卦，不重复B191求名或既有枚举。软件冻结，私人研习独立。",
+  "next": "继续分类占：饮食篇四页、角色及今日古例端点已核；优先另觅免费可访问卷三实物（韩国第三册实际始卷四，第二册远页受阻，避免重复入口），研究饮食篇与观物玄妙歌诀类象的明确适用条件、主客位置及变互时间；重点核观物玄妙歌诀七经卦段的缺漏误标（Q0060）及文明原图，择新证据不重复全量枚举。软件冻结，私人研习独立。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -506,11 +508,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b192_pending",
+    "status": "b193_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "85c9d4f9d14b6faaae7bd38bae03e4d3737a6ad4",
-      "run": 49103414788,
+      "commit": "5c6e88be8f0be9acb79565f7c93a0f958fd04fb8",
+      "run": 49104017580,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -548,19 +550,20 @@
     }
   },
   "last_batch": {
-    "id": "B192",
-    "kind": "classification_prose_verse_and_omission",
-    "public_audit": "docs/CLASSIFICATION-PROSE-VERSE-AND-OMISSION-B192.json",
-    "new_sources": 2,
-    "updated_sources": 5,
-    "updated_questions": 1,
-    "new_questions": 1,
+    "id": "B193",
+    "kind": "food_divination_role_and_endpoint_scope",
+    "public_audit": "docs/FOOD-DIVINATION-ROLE-AND-ENDPOINT-SCOPE-B193.json",
+    "new_sources": 0,
+    "updated_sources": 6,
+    "updated_questions": 3,
+    "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
-    "current_target_images": 8,
+    "updated_cases": 1,
+    "current_target_images": 11,
     "actual_js_checks": 14,
-    "prior_ci": 49103414788,
-    "ci": "b192_pending"
+    "prior_ci": 49104017580,
+    "ci": "b193_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -707,5 +710,6 @@
   "verification_receipt_audit_B189": "集成及CADAL卷二复读、卷末实读128/112导出及七总数、否四算例三合一差300；新增5来源，现代校勘与馆目分层，0新原图/占验，12检查；支线阶段收束。",
   "verification_receipt_audit_B190": "文明5庆应4既有原页现场实读、维基指定段；4合成逻辑输入7项JS检查。韩国馆目及整PDF失败，无新实物或占验，未重验旧图。",
   "verification_receipt_audit_B191": "五既有原页现场重获、卷二三指定录文、韩国目标与大字录文直开失败；三定向结构数组/位掩码对照，12项JS检查，无新增独立实物或占验。",
-  "verification_receipt_audit_B192": "实际8目标原页（文明6、庆应2）及1上下文，5组现录/注释；4句28字对齐及6合成端点、14 JS检查；易学网3入口失败，无新独立实物或占验，未重复韩国入口。"
+  "verification_receipt_audit_B192": "实际8目标原页（文明6、庆应2）及1上下文，5组现录/注释；4句28字对齐及6合成端点、14 JS检查；易学网3入口失败，无新独立实物或占验，未重复韩国入口。",
+  "verification_receipt_audit_B193": "11既有目标原页（文明10庆应1），韩国第三文件1新非目标正文及1封面；卷一二三/舒淡录文实读；5定向双提取、4合成端点、14检查；韩国卷三未获，无新增独立实物或真实占验。"
 }
