@@ -440,9 +440,11 @@
     "docs/FALLBACK-TRIGGER-AND-OUTPUT-SCOPE-B181.json",
     "docs/batches/B181-FALLBACK-TRIGGER-AND-OUTPUT-SCOPE.md",
     "docs/TASK-OUTPUT-PROJECTION-AND-1922-WITNESS-B182.json",
-    "docs/batches/B182-TASK-OUTPUT-PROJECTION-AND-1922-WITNESS.md"
+    "docs/batches/B182-TASK-OUTPUT-PROJECTION-AND-1922-WITNESS.md",
+    "docs/JAPANESE-1922-INDIRECT-RELATION-COMMENTARY-B183.json",
+    "docs/batches/B183-JAPANESE-1922-INDIRECT-RELATION-COMMENTARY.md"
   ],
-  "next": "继续：优先1922即座考第27章印104–108及第28章、下篇第50–59章实际原图，核回退本卦条、牡丹月数、少年牛鸡间接生克及六亲与梅花是否同占使用。仅后出注释，不作独立古例；26差分及第三早期见证仍未决。并继续区分任务输出、条件事件与应期冻结；软件冻结。",
+  "next": "继续：优先即座考上篇第27–28章新可读入口与第51/58章原页核提取疑字；若无新入口，回到可访问中国原典、按任务区分间接生克与本卦回退范围，建立事前限定的候选路径及反例（不设无证权重）。26差分仍未裁、独立古例仍待，命期支线保持开放。软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -486,11 +488,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b182_pending",
+    "status": "b183_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "0783bd00178f67afe590d5d4540b842d16ebfc3e",
-      "run": 49098926253,
+      "commit": "b4c7a33cd341100ccbfecda29d7411ecca0c4ffd",
+      "run": 49099563993,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -528,18 +530,19 @@
     }
   },
   "last_batch": {
-    "id": "B182",
-    "kind": "task_output_projection_and_1922_witness",
-    "public_audit": "docs/TASK-OUTPUT-PROJECTION-AND-1922-WITNESS-B182.json",
+    "id": "B183",
+    "kind": "japanese_1922_indirect_relation_commentary",
+    "public_audit": "docs/JAPANESE-1922-INDIRECT-RELATION-COMMENTARY-B183.json",
     "new_sources": 1,
-    "updated_questions": 6,
+    "updated_sources": 1,
+    "updated_questions": 4,
     "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
-    "current_target_images": 5,
+    "current_target_images": 0,
     "actual_js_checks": 12,
-    "prior_ci": 49098926253,
-    "ci": "b182_pending"
+    "prior_ci": 49099563993,
+    "ci": "b183_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -676,5 +679,6 @@
   "verification_receipt_audit_B179": "庆应新实物正文12幅及空白1幅，64初爻月抽读、384推导格、68同316异、2旧例月爻复算及12项JS检查；早稻田截图失败、藤田报告截图缺字，文本可读；无实际占验或软件变更。",
   "verification_receipt_audit_B180": "实际庆应11新增正文幅、1封底、2旧正文复查，6积年锚点、5轨数算例、64合成分布、12项JS检查；京都新馆目1，原克昭PDF失败，未改旧记录，无实际占验。",
   "verification_receipt_audit_B181": "现场维基卷二三、季本梅花数与杂集诸家占验录文；10题既有例群，无新占例/原图；372位运算重核26全字段，22异质、7仅后段、4仅变用，12项JS检查。大字本直开失败。",
-  "verification_receipt_audit_B182": "实际1922即座考原图5幅，传世卷二三录文指定段；两古例三输入复算，372/26结构五投影、6合成记录状态、12项JS检查。整PDF截图及104–105目标预览失败，无新独立古例或效验。"
+  "verification_receipt_audit_B182": "实际1922即座考原图5幅，传世卷二三录文指定段；两古例三输入复算，372/26结构五投影、6合成记录状态、12项JS检查。整PDF截图及104–105目标预览失败，无新独立古例或效验。",
+  "verification_receipt_audit_B183": "1922 PDF提取正文49–58相关段，54–57重点；0目标原图、2上下文图；2012复刻馆目1。372有向路径枚举、4既有案例、12JS检查，B182三月取三释疑，未新获占验。"
 }
