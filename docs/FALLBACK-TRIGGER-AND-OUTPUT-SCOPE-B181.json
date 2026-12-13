@@ -1,0 +1,1216 @@
+{
+  "schema": "meihua-fallback-trigger-and-output-scope-b181",
+  "date": "2026-12-13",
+  "base": "4069ccef0d71a6b35ce398dff6126b1419e56aeb",
+  "priorCI": {
+    "run": 49098627699,
+    "conclusion": "success"
+  },
+  "newSources": [
+    "MH-S-0308"
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn166566view0 L211–238; turn166566view1 L239–265; turn166566view2 L267–292; turn166566view3 L368–374; turn166566view4 L214–226",
+      "scope": "体用总诀、人事、失物、体用互变之诀等录文，非新实物"
+    },
+    {
+      "source": "MH-S-0007",
+      "receipt": "turn819853view0 L26–35",
+      "scope": "季本梅花数体用、互变及其源流看法"
+    },
+    {
+      "source": "MH-S-0308",
+      "receipt": "turn857494view1 L485–556",
+      "scope": "10题既有例群，原改西林寺分别读，不增案例"
+    }
+  ],
+  "formal": {
+    "scope": "固定本体，排纯乾坤本卦，普通单动；H比和,D体生,C体克,K克体,S生体。独立位运算重建四角色，与B170全字段对照；角色间边只指四角色间不同五行的形式生克，不含旺衰权重、时序因果或占验。",
+    "counts": {
+      "total": 372,
+      "A": 30,
+      "B": 4,
+      "disputed": 26,
+      "heterogeneous": 22,
+      "changedRelationDifferentFromUse": 22,
+      "mutualRelationDifferentFromUse": 13,
+      "originalHarmonyLaterNonHarmony": 7,
+      "changedOnly": 4,
+      "originalOnly": 4,
+      "originalAndLater": 15,
+      "CAndD": 8,
+      "allC": 4,
+      "changedTrigramDifferentFromUse": 26
+    },
+    "profiles": [
+      {
+        "u": "坤",
+        "l": "震",
+        "m": 4,
+        "b": "震",
+        "use": "坤",
+        "mu": "坤",
+        "ml": "坤",
+        "v": "震",
+        "roles": "CCCH",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 3,
+            "to": 0,
+            "relation": "克"
+          },
+          {
+            "from": 3,
+            "to": 1,
+            "relation": "克"
+          },
+          {
+            "from": 3,
+            "to": 2,
+            "relation": "克"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "坤",
+        "l": "震",
+        "m": 6,
+        "b": "震",
+        "use": "坤",
+        "mu": "坤",
+        "ml": "坤",
+        "v": "艮",
+        "roles": "CCCC",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [],
+        "lateRelationDifferentFromOriginal": false
+      },
+      {
+        "u": "震",
+        "l": "坎",
+        "m": 6,
+        "b": "坎",
+        "use": "震",
+        "mu": "坎",
+        "ml": "离",
+        "v": "离",
+        "roles": "DHCC",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 1,
+            "to": 0,
+            "relation": "生"
+          },
+          {
+            "from": 0,
+            "to": 2,
+            "relation": "生"
+          },
+          {
+            "from": 0,
+            "to": 3,
+            "relation": "生"
+          },
+          {
+            "from": 1,
+            "to": 2,
+            "relation": "克"
+          },
+          {
+            "from": 1,
+            "to": 3,
+            "relation": "克"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "震",
+        "l": "乾",
+        "m": 5,
+        "b": "乾",
+        "use": "震",
+        "mu": "兑",
+        "ml": "乾",
+        "v": "兑",
+        "roles": "CHHH",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 1,
+            "to": 0,
+            "relation": "克"
+          },
+          {
+            "from": 2,
+            "to": 0,
+            "relation": "克"
+          },
+          {
+            "from": 3,
+            "to": 0,
+            "relation": "克"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "坎",
+        "l": "坤",
+        "m": 4,
+        "b": "坤",
+        "use": "坎",
+        "mu": "艮",
+        "ml": "坤",
+        "v": "兑",
+        "roles": "CHHD",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 1,
+            "to": 0,
+            "relation": "克"
+          },
+          {
+            "from": 2,
+            "to": 0,
+            "relation": "克"
+          },
+          {
+            "from": 3,
+            "to": 0,
+            "relation": "生"
+          },
+          {
+            "from": 1,
+            "to": 3,
+            "relation": "生"
+          },
+          {
+            "from": 2,
+            "to": 3,
+            "relation": "生"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "坎",
+        "l": "坤",
+        "m": 5,
+        "b": "坤",
+        "use": "坎",
+        "mu": "艮",
+        "ml": "坤",
+        "v": "坤",
+        "roles": "CHHH",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 1,
+            "to": 0,
+            "relation": "克"
+          },
+          {
+            "from": 2,
+            "to": 0,
+            "relation": "克"
+          },
+          {
+            "from": 3,
+            "to": 0,
+            "relation": "克"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "坎",
+        "l": "离",
+        "m": 3,
+        "b": "坎",
+        "use": "离",
+        "mu": "离",
+        "ml": "坎",
+        "v": "震",
+        "roles": "CCHD",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 2,
+            "to": 0,
+            "relation": "克"
+          },
+          {
+            "from": 3,
+            "to": 0,
+            "relation": "生"
+          },
+          {
+            "from": 2,
+            "to": 1,
+            "relation": "克"
+          },
+          {
+            "from": 3,
+            "to": 1,
+            "relation": "生"
+          },
+          {
+            "from": 2,
+            "to": 3,
+            "relation": "生"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "兑",
+        "l": "巽",
+        "m": 1,
+        "b": "兑",
+        "use": "巽",
+        "mu": "乾",
+        "ml": "乾",
+        "v": "乾",
+        "roles": "CHHH",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 1,
+            "to": 0,
+            "relation": "克"
+          },
+          {
+            "from": 2,
+            "to": 0,
+            "relation": "克"
+          },
+          {
+            "from": 3,
+            "to": 0,
+            "relation": "克"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "兑",
+        "l": "巽",
+        "m": 3,
+        "b": "兑",
+        "use": "巽",
+        "mu": "乾",
+        "ml": "乾",
+        "v": "坎",
+        "roles": "CHHD",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 1,
+            "to": 0,
+            "relation": "克"
+          },
+          {
+            "from": 2,
+            "to": 0,
+            "relation": "克"
+          },
+          {
+            "from": 3,
+            "to": 0,
+            "relation": "生"
+          },
+          {
+            "from": 1,
+            "to": 3,
+            "relation": "生"
+          },
+          {
+            "from": 2,
+            "to": 3,
+            "relation": "生"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "兑",
+        "l": "乾",
+        "m": 1,
+        "b": "兑",
+        "use": "乾",
+        "mu": "乾",
+        "ml": "乾",
+        "v": "巽",
+        "roles": "HHHC",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 0,
+            "to": 3,
+            "relation": "克"
+          },
+          {
+            "from": 1,
+            "to": 3,
+            "relation": "克"
+          },
+          {
+            "from": 2,
+            "to": 3,
+            "relation": "克"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "兑",
+        "l": "乾",
+        "m": 4,
+        "b": "乾",
+        "use": "兑",
+        "mu": "乾",
+        "ml": "乾",
+        "v": "坎",
+        "roles": "HHHD",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 0,
+            "to": 3,
+            "relation": "生"
+          },
+          {
+            "from": 1,
+            "to": 3,
+            "relation": "生"
+          },
+          {
+            "from": 2,
+            "to": 3,
+            "relation": "生"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "兑",
+        "l": "乾",
+        "m": 5,
+        "b": "乾",
+        "use": "兑",
+        "mu": "乾",
+        "ml": "乾",
+        "v": "震",
+        "roles": "HHHC",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 0,
+            "to": 3,
+            "relation": "克"
+          },
+          {
+            "from": 1,
+            "to": 3,
+            "relation": "克"
+          },
+          {
+            "from": 2,
+            "to": 3,
+            "relation": "克"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "艮",
+        "l": "坤",
+        "m": 2,
+        "b": "艮",
+        "use": "坤",
+        "mu": "坤",
+        "ml": "坤",
+        "v": "坎",
+        "roles": "HHHC",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 0,
+            "to": 3,
+            "relation": "克"
+          },
+          {
+            "from": 1,
+            "to": 3,
+            "relation": "克"
+          },
+          {
+            "from": 2,
+            "to": 3,
+            "relation": "克"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "艮",
+        "l": "震",
+        "m": 4,
+        "b": "震",
+        "use": "艮",
+        "mu": "坤",
+        "ml": "坤",
+        "v": "离",
+        "roles": "CCCD",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 3,
+            "to": 0,
+            "relation": "生"
+          },
+          {
+            "from": 3,
+            "to": 1,
+            "relation": "生"
+          },
+          {
+            "from": 3,
+            "to": 2,
+            "relation": "生"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "艮",
+        "l": "震",
+        "m": 5,
+        "b": "震",
+        "use": "艮",
+        "mu": "坤",
+        "ml": "坤",
+        "v": "巽",
+        "roles": "CCCH",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 3,
+            "to": 0,
+            "relation": "克"
+          },
+          {
+            "from": 3,
+            "to": 1,
+            "relation": "克"
+          },
+          {
+            "from": 3,
+            "to": 2,
+            "relation": "克"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "艮",
+        "l": "震",
+        "m": 6,
+        "b": "震",
+        "use": "艮",
+        "mu": "坤",
+        "ml": "坤",
+        "v": "坤",
+        "roles": "CCCC",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [],
+        "lateRelationDifferentFromOriginal": false
+      },
+      {
+        "u": "离",
+        "l": "坎",
+        "m": 6,
+        "b": "坎",
+        "use": "离",
+        "mu": "坎",
+        "ml": "离",
+        "v": "震",
+        "roles": "CHCD",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 1,
+            "to": 0,
+            "relation": "克"
+          },
+          {
+            "from": 3,
+            "to": 0,
+            "relation": "生"
+          },
+          {
+            "from": 1,
+            "to": 2,
+            "relation": "克"
+          },
+          {
+            "from": 1,
+            "to": 3,
+            "relation": "生"
+          },
+          {
+            "from": 3,
+            "to": 2,
+            "relation": "生"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "离",
+        "l": "乾",
+        "m": 2,
+        "b": "离",
+        "use": "乾",
+        "mu": "兑",
+        "ml": "乾",
+        "v": "离",
+        "roles": "CCCH",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 3,
+            "to": 0,
+            "relation": "克"
+          },
+          {
+            "from": 3,
+            "to": 1,
+            "relation": "克"
+          },
+          {
+            "from": 3,
+            "to": 2,
+            "relation": "克"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "离",
+        "l": "乾",
+        "m": 3,
+        "b": "离",
+        "use": "乾",
+        "mu": "兑",
+        "ml": "乾",
+        "v": "兑",
+        "roles": "CCCC",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [],
+        "lateRelationDifferentFromOriginal": false
+      },
+      {
+        "u": "巽",
+        "l": "坤",
+        "m": 1,
+        "b": "巽",
+        "use": "坤",
+        "mu": "艮",
+        "ml": "坤",
+        "v": "震",
+        "roles": "CCCH",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 3,
+            "to": 0,
+            "relation": "克"
+          },
+          {
+            "from": 3,
+            "to": 1,
+            "relation": "克"
+          },
+          {
+            "from": 3,
+            "to": 2,
+            "relation": "克"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "巽",
+        "l": "坤",
+        "m": 3,
+        "b": "巽",
+        "use": "坤",
+        "mu": "艮",
+        "ml": "坤",
+        "v": "艮",
+        "roles": "CCCC",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [],
+        "lateRelationDifferentFromOriginal": false
+      },
+      {
+        "u": "巽",
+        "l": "震",
+        "m": 1,
+        "b": "巽",
+        "use": "震",
+        "mu": "艮",
+        "ml": "坤",
+        "v": "坤",
+        "roles": "HCCC",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 0,
+            "to": 1,
+            "relation": "克"
+          },
+          {
+            "from": 0,
+            "to": 2,
+            "relation": "克"
+          },
+          {
+            "from": 0,
+            "to": 3,
+            "relation": "克"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "巽",
+        "l": "震",
+        "m": 3,
+        "b": "巽",
+        "use": "震",
+        "mu": "艮",
+        "ml": "坤",
+        "v": "离",
+        "roles": "HCCD",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 0,
+            "to": 1,
+            "relation": "克"
+          },
+          {
+            "from": 0,
+            "to": 2,
+            "relation": "克"
+          },
+          {
+            "from": 0,
+            "to": 3,
+            "relation": "生"
+          },
+          {
+            "from": 3,
+            "to": 1,
+            "relation": "生"
+          },
+          {
+            "from": 3,
+            "to": 2,
+            "relation": "生"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "巽",
+        "l": "震",
+        "m": 5,
+        "b": "震",
+        "use": "巽",
+        "mu": "艮",
+        "ml": "坤",
+        "v": "艮",
+        "roles": "HCCC",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 0,
+            "to": 1,
+            "relation": "克"
+          },
+          {
+            "from": 0,
+            "to": 2,
+            "relation": "克"
+          },
+          {
+            "from": 0,
+            "to": 3,
+            "relation": "克"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "乾",
+        "l": "巽",
+        "m": 1,
+        "b": "乾",
+        "use": "巽",
+        "mu": "乾",
+        "ml": "乾",
+        "v": "乾",
+        "roles": "CHHH",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 1,
+            "to": 0,
+            "relation": "克"
+          },
+          {
+            "from": 2,
+            "to": 0,
+            "relation": "克"
+          },
+          {
+            "from": 3,
+            "to": 0,
+            "relation": "克"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "乾",
+        "l": "巽",
+        "m": 3,
+        "b": "乾",
+        "use": "巽",
+        "mu": "乾",
+        "ml": "乾",
+        "v": "坎",
+        "roles": "CHHD",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 1,
+            "to": 0,
+            "relation": "克"
+          },
+          {
+            "from": 2,
+            "to": 0,
+            "relation": "克"
+          },
+          {
+            "from": 3,
+            "to": 0,
+            "relation": "生"
+          },
+          {
+            "from": 1,
+            "to": 3,
+            "relation": "生"
+          },
+          {
+            "from": 2,
+            "to": 3,
+            "relation": "生"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      }
+    ],
+    "changedOnly": [
+      {
+        "u": "兑",
+        "l": "乾",
+        "m": 1,
+        "b": "兑",
+        "use": "乾",
+        "mu": "乾",
+        "ml": "乾",
+        "v": "巽",
+        "roles": "HHHC",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 0,
+            "to": 3,
+            "relation": "克"
+          },
+          {
+            "from": 1,
+            "to": 3,
+            "relation": "克"
+          },
+          {
+            "from": 2,
+            "to": 3,
+            "relation": "克"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "兑",
+        "l": "乾",
+        "m": 4,
+        "b": "乾",
+        "use": "兑",
+        "mu": "乾",
+        "ml": "乾",
+        "v": "坎",
+        "roles": "HHHD",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 0,
+            "to": 3,
+            "relation": "生"
+          },
+          {
+            "from": 1,
+            "to": 3,
+            "relation": "生"
+          },
+          {
+            "from": 2,
+            "to": 3,
+            "relation": "生"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "兑",
+        "l": "乾",
+        "m": 5,
+        "b": "乾",
+        "use": "兑",
+        "mu": "乾",
+        "ml": "乾",
+        "v": "震",
+        "roles": "HHHC",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 0,
+            "to": 3,
+            "relation": "克"
+          },
+          {
+            "from": 1,
+            "to": 3,
+            "relation": "克"
+          },
+          {
+            "from": 2,
+            "to": 3,
+            "relation": "克"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      },
+      {
+        "u": "艮",
+        "l": "坤",
+        "m": 2,
+        "b": "艮",
+        "use": "坤",
+        "mu": "坤",
+        "ml": "坤",
+        "v": "坎",
+        "roles": "HHHC",
+        "A": true,
+        "B": false,
+        "interRoleEdges": [
+          {
+            "from": 0,
+            "to": 3,
+            "relation": "克"
+          },
+          {
+            "from": 1,
+            "to": 3,
+            "relation": "克"
+          },
+          {
+            "from": 2,
+            "to": 3,
+            "relation": "克"
+          }
+        ],
+        "lateRelationDifferentFromOriginal": true
+      }
+    ],
+    "registeredCases": [
+      {
+        "id": "MH-C-0001",
+        "title": "观梅占",
+        "formal": [
+          "克体",
+          "比和",
+          "体克",
+          "生体"
+        ],
+        "A": false,
+        "B": false
+      },
+      {
+        "id": "MH-C-0002",
+        "title": "牡丹占",
+        "formal": [
+          "克体",
+          "克体",
+          "克体",
+          "体生"
+        ],
+        "A": false,
+        "B": false
+      },
+      {
+        "id": "MH-C-0003",
+        "title": "邻夜叩门借物占",
+        "formal": [
+          "克体",
+          "克体",
+          "克体",
+          "比和"
+        ],
+        "A": false,
+        "B": false
+      },
+      {
+        "id": "MH-C-0004",
+        "title": "今日动静如何",
+        "formal": [
+          "克体",
+          "克体",
+          "体生",
+          "体生"
+        ],
+        "A": false,
+        "B": false
+      },
+      {
+        "id": "MH-C-0005",
+        "title": "西林寺牌额占（原）",
+        "formal": [
+          "比和",
+          "比和",
+          "比和",
+          "比和"
+        ],
+        "A": true,
+        "B": true
+      },
+      {
+        "id": "MH-C-0006",
+        "title": "西林寺牌额占（改）",
+        "formal": [
+          "生体",
+          "生体",
+          "体克",
+          "体克"
+        ],
+        "A": false,
+        "B": false
+      },
+      {
+        "id": "MH-C-0007",
+        "title": "老人有忧色占",
+        "formal": [
+          "克体",
+          "克体",
+          "克体",
+          "比和"
+        ],
+        "A": false,
+        "B": false
+      },
+      {
+        "id": "MH-C-0008",
+        "title": "少年有喜色占",
+        "formal": [
+          "体生",
+          "生体",
+          "克体",
+          "生体"
+        ],
+        "A": false,
+        "B": false
+      },
+      {
+        "id": "MH-C-0009",
+        "title": "牛哀鸣占",
+        "formal": [
+          "体克",
+          "比和",
+          "克体",
+          "克体"
+        ],
+        "A": false,
+        "B": false
+      },
+      {
+        "id": "MH-C-0010",
+        "title": "鸡悲鸣占",
+        "formal": [
+          "体克",
+          "克体",
+          "比和",
+          "比和"
+        ],
+        "A": false,
+        "B": false
+      },
+      {
+        "id": "MH-C-0011",
+        "title": "枯枝坠地占",
+        "formal": [
+          "克体",
+          "体生",
+          "克体",
+          "生体"
+        ],
+        "A": false,
+        "B": false
+      },
+      {
+        "id": "MH-C-0012",
+        "title": "起屋加姓（王）",
+        "formal": [
+          "体生",
+          "克体",
+          "比和",
+          "比和"
+        ],
+        "A": false,
+        "B": false
+      },
+      {
+        "id": "MH-C-0013",
+        "title": "起屋加姓（田）",
+        "formal": [
+          "生体",
+          "体生",
+          "克体",
+          "体克"
+        ],
+        "A": false,
+        "B": false
+      },
+      {
+        "id": "MH-C-0014",
+        "title": "起屋加姓（韩）",
+        "formal": [
+          "比和",
+          "体克",
+          "体克",
+          "克体"
+        ],
+        "A": false,
+        "B": false
+      },
+      {
+        "id": "MH-C-0015",
+        "title": "买香占",
+        "formal": [
+          "体克",
+          "克体",
+          "比和",
+          "生体"
+        ],
+        "A": false,
+        "B": false
+      }
+    ]
+  },
+  "findings": [
+    {
+      "topic": "触发与作用范围分开",
+      "evidence": [
+        "MH-S-0006"
+      ],
+      "observation": "总诀生克不逢句位于八类克体类象末；人事前段明示互变盛衰，后段承前章生体克体类象。可提出局部停止专项类象的解释，不把它当已证原意。失物另以变卦定位，明确与吉凶不同任务；故全局删除互变不是无条件通则。此非新古例裁A/B。"
+    },
+    {
+      "topic": "五行关系信息损失",
+      "evidence": [
+        "MH-S-0006",
+        "MH-S-0007"
+      ],
+      "observation": "26差分22存在角色间生克、22变用关系不同原用、13至少一本互关系不同原用。7原用比和而后续非比和，4仅变用非比和；全停会省略这些结构描述，但是否改变预测及其准确度未验证。不能把变用五行变化直接等同于原典终应吉凶。"
+    }
+  ],
+  "checks": {
+    "total": true,
+    "A": true,
+    "B": true,
+    "allOldKeys": true,
+    "heterogeneity": true,
+    "changedRelation": true,
+    "mutualRelation": true,
+    "partition": true,
+    "changedOnly": true,
+    "noNewDiscriminatingRegistered": true,
+    "sourceRefs": true,
+    "changedIdentity": true
+  },
+  "failures": [
+    "turn857494view0/2 大字梅花心易6242直开及find失败，检索摘要非新增正文，不登记为已验实物",
+    "本轮未取得新古籍原页或独立新占例；季本同类10题不重复计数"
+  ],
+  "limits": [
+    "形式枚举与既有案例回顾不是新实际占验；不裁原典具体断句、权重及因果",
+    "本轮实际只核录文，非原页；新增来源若有为同一作品章节，不计新版本",
+    "自主优先做可判别信息结构而非重复不可访问影像；不改软件及私人原稿"
+  ],
+  "execution": {
+    "firstToolUtc": "2026-12-13T10:31:32.873Z",
+    "restoreEnd": "2026-12-13T10:31:43.023Z",
+    "sealUtc": "2026-12-13T10:33:55.718Z"
+  },
+  "next": "继续：26差分仍无独立可裁古例，先核可访问第三汉文传本/日文注释是否有独立占例或明示触发域与作用域的正文；找不到则不重复同例，按人事、失物、交易等事前区分任务，推进取象/吉凶/过程/终点与外应的具体文本约束及前瞻样本设计，优先非预测形式复核。命期支线开放但不主动扩张；软件冻结。"
+}
