@@ -444,9 +444,11 @@
     "docs/JAPANESE-1922-INDIRECT-RELATION-COMMENTARY-B183.json",
     "docs/batches/B183-JAPANESE-1922-INDIRECT-RELATION-COMMENTARY.md",
     "docs/SHARED-CONTROLLER-PATH-SEASON-SCOPE-B184.json",
-    "docs/batches/B184-SHARED-CONTROLLER-PATH-SEASON-SCOPE.md"
+    "docs/batches/B184-SHARED-CONTROLLER-PATH-SEASON-SCOPE.md",
+    "docs/PARTY-OVERLAP-AND-ROLE-MULTIPLICITY-B185.json",
+    "docs/batches/B185-PARTY-OVERLAP-AND-ROLE-MULTIPLICITY.md"
   ],
-  "next": "继续：按B184共享克体角色、静态与时间顺序候选，寻找直接制化次序原文或独立古例，尤其体党用党重叠及克体者受克规则，区分卦象重复和独立信息；优先可访问早期正文与后出注释的新入口，未取得不重复无效取图。保留42及26争议不同适用域、旺衰未明列状态及原典异文，不设无证权重；软件冻结。",
+  "next": "继续：以体用党势与旺衰冲突为入口，核古文明确党势阈值、体用比和、党势与生克方向是否分层；重点核西林寺原额及其他已登记古例的明确作用对象与异文，寻找第三早期实物或明确后出解释。若无新证据，收束权重研究，推进具体分类占及可检验的前瞻任务设计。42共享路径与26回退争议继续开放；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -490,11 +492,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b184_pending",
+    "status": "b185_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "5a1b988ddb9791138a09766118219fb43688423a",
-      "run": 49099883051,
+      "commit": "b18268f68d09a5fdc7cce3e5c84d7b2fc73f35b6",
+      "run": 49100168391,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -532,19 +534,19 @@
     }
   },
   "last_batch": {
-    "id": "B184",
-    "kind": "shared_controller_path_season_scope",
-    "public_audit": "docs/SHARED-CONTROLLER-PATH-SEASON-SCOPE-B184.json",
+    "id": "B185",
+    "kind": "party_overlap_and_role_multiplicity",
+    "public_audit": "docs/PARTY-OVERLAP-AND-ROLE-MULTIPLICITY-B185.json",
     "new_sources": 0,
-    "updated_sources": 1,
+    "updated_sources": 4,
     "updated_questions": 3,
     "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
     "current_target_images": 5,
     "actual_js_checks": 12,
-    "prior_ci": 49099883051,
-    "ci": "b184_pending"
+    "prior_ci": 49100168391,
+    "ci": "b185_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -683,5 +685,6 @@
   "verification_receipt_audit_B181": "现场维基卷二三、季本梅花数与杂集诸家占验录文；10题既有例群，无新占例/原图；372位运算重核26全字段，22异质、7仅后段、4仅变用，12项JS检查。大字本直开失败。",
   "verification_receipt_audit_B182": "实际1922即座考原图5幅，传世卷二三录文指定段；两古例三输入复算，372/26结构五投影、6合成记录状态、12项JS检查。整PDF截图及104–105目标预览失败，无新独立古例或效验。",
   "verification_receipt_audit_B183": "1922 PDF提取正文49–58相关段，54–57重点；0目标原图、2上下文图；2012复刻馆目1。372有向路径枚举、4既有案例、12JS检查，B182三月取三释疑，未新获占验。",
-  "verification_receipt_audit_B184": "文明既有五幅目标原页复核，维基卷二三录文；372独立数组重建、42共享节点、4严格顺时9非递减、210季节标签、12实际JS检查；无新来源、独立古例或占验。"
+  "verification_receipt_audit_B184": "文明既有五幅目标原页复核，维基卷二三录文；372独立数组重建、42共享节点、4严格顺时9非递减、210季节标签、12实际JS检查；无新来源、独立古例或占验。",
+  "verification_receipt_audit_B185": "文明3幅及庆应2幅既有目标图、庆应1上下文图，季本及维基录文；372角色计数，72同元素、20共有、4全共有；用党多数100组按四关系分布，202名称计数差、66去重计数差、4去重排名差；12JS检查，无新独立古例或效验。"
 }
