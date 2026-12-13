@@ -430,9 +430,11 @@
     "docs/JAPANESE-EDITION-ATTRIBUTION-AND-DANYI-COMPARATOR-B176.json",
     "docs/batches/B176-JAPANESE-EDITION-ATTRIBUTION-AND-DANYI-COMPARATOR.md",
     "docs/JAPANESE-DANYI-PREFACE-AND-1903-WITNESS-B177.json",
-    "docs/batches/B177-JAPANESE-DANYI-PREFACE-AND-1903-WITNESS.md"
+    "docs/batches/B177-JAPANESE-DANYI-PREFACE-AND-1903-WITNESS.md",
+    "docs/LIFE-HEXAGRAM-EPOCH-AND-YIWEI-COMPARISON-B178.json",
+    "docs/batches/B178-LIFE-HEXAGRAM-EPOCH-AND-YIWEI-COMPARISON.md"
   ],
-  "next": "继续：1903下册NDL760715已得封面、低清正文，另寻可访问刊记与可读正文；1895断易上册PID760571已见序首，优先新IIIF/国书等入口对照1703原序、目录及实际纳甲规则；1855序刊、1917三版、1751责任者异常、1697末刊记与13以后仍未决。若无新可读图，不再反复取同页，转可访问汉文与日文原页、一代本卦历元及26差分独立古例核证。软件冻结。",
+  "next": "继续：以MH-Q-0074优先核《周易命期略秘伝》及《周易命期经》现存馆藏/古籍原页，追查甲寅历元、年数异文、月份位及命期/一代本卦传承。E1375物理8–9待新可读图核旧暂读积年，不按猜测更改B175；795、1344差值及712除数异文保留。断易1703、1903刊记等有新入口再取，避免重复失败；可访问汉文及日文原页、26差分独立古例仍开放。软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -476,11 +478,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b177_pending",
+    "status": "b178_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "2fa303994d5360e8f8e3ed1ff913b4f9b01b469c",
-      "run": 49028166636,
+      "commit": "758fd981171ae98c00314bf701f29e164a9c184f",
+      "run": 49028559997,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -518,19 +520,20 @@
     }
   },
   "last_batch": {
-    "id": "B177",
-    "kind": "japanese_danyi_preface_and_1903_witness",
-    "public_audit": "docs/JAPANESE-DANYI-PREFACE-AND-1903-WITNESS-B177.json",
-    "new_sources": 1,
+    "id": "B178",
+    "kind": "life_hexagram_epoch_and_yiwei_comparison",
+    "public_audit": "docs/LIFE-HEXAGRAM-EPOCH-AND-YIWEI-COMPARISON-B178.json",
+    "new_sources": 4,
     "updated_sources": 1,
     "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "current_target_images": 1,
-    "actual_js_checks": 8,
-    "prior_ci": 49028166636,
-    "ci": "b177_pending"
+    "current_target_images": 0,
+    "modern_paper_screenshots": 5,
+    "actual_js_checks": 12,
+    "prior_ci": 49028559997,
+    "ci": "b178_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -662,5 +665,6 @@
   "verification_receipt_audit_B174": "E1375官方检索及连续2–12图，1888卷五2/7/9、1851第二册卷四首；15正文、4封面；5旧例复算，6检查；1697刊记未读，江户E1377目标页仍失败；无效验或软件变更。",
   "verification_receipt_audit_B175": "7新增图含1低清，3旧图复核；三凡例、序年差异、一代本卦算例及384形式格；9检查，新增Q0074；无新来源/占验，1697末刊记及13以后未得。",
   "verification_receipt_audit_B176": "3目录截图实际目验，0古籍正文；9馆目/线索、明治36纠错与1751责任者异常、1703同作者对照；7检查；无新占验。",
-  "verification_receipt_audit_B177": "实际4幅图，1序首、2封面、1低清不可可靠录文；新1903下册影像见证1，1895来源升级1，8项JS检查；整PDF及目标高清/末页失败。无新增古例、规则或效验。"
+  "verification_receipt_audit_B177": "实际4幅图，1序首、2封面、1低清不可可靠录文；新1903下册影像见证1，1895来源升级1，8项JS检查；整PDF及目标高清/末页失败。无新增古例、规则或效验。",
+  "verification_receipt_audit_B178": "实际2古籍录文、2现代论文正文与5论文截图、1旧非目标原图；32组逐对、7积年锚点（5符合、2差异）、3072形式格、480联合余数组、12实际JS检查。E1375第8–9页失败，不追认旧读数，无新古籍独立实物或真实占验。"
 }
