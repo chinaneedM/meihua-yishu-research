@@ -1,0 +1,428 @@
+{
+  "schema": "meihua-zhouyishu-casting-and-ce-number-comparison-b320",
+  "date": "2026-12-14",
+  "status": "documentary_and_arithmetic_comparison",
+  "prior": {
+    "head": "4fe448dcfc85ff62a0103eebb9891a59af553f47",
+    "tree": "33370db56372d1dde1b355b5ab20b39d53d78fdc",
+    "ci": [
+      49301203327,
+      49301203436
+    ],
+    "conclusion": "success"
+  },
+  "recovery": {
+    "job": 151693677285,
+    "bindingsMatched": 8,
+    "workPaths": 711,
+    "missing": 0,
+    "sourceCount": 642,
+    "openQuestions": 79,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "query": [
+      1014,
+      1217
+    ],
+    "fullNextRead": true,
+    "digestIndependentlyRecomputed": false,
+    "scope": "同对话未变协议章程路线及案例blob复用，状态来源问题台账和完整NEXT、P0实读，精确HEAD双CI"
+  },
+  "sources": [
+    {
+      "id": "MH-S-0643",
+      "title": "《新鐫周易數》NA06384卷一识典录文",
+      "url": "https://www.shidianguji.com/zh/book/NA06384/chapter/1m469dc1dmdqi",
+      "loc": "L218–242",
+      "receipts": [
+        "turn544455view0",
+        "turn544455view3"
+      ],
+      "scope": "观物、向背、后天轨策及历史传承自述；未核原页或刊年"
+    },
+    {
+      "id": "MH-S-0644",
+      "title": "《周易數》NCL06560A卷三识典录文",
+      "url": "https://www.shidianguji.com/zh/book/NCL06560A/chapter/1lyss5c3wxna3",
+      "loc": "L9–47,65–66,131–176",
+      "receipts": [
+        "turn544455view1",
+        "turn210186view0"
+      ],
+      "scope": "起卦、原策、演策、干支与十二月将神合；卷三枯枝命中为八卦季节类象，不是枯枝占例"
+    },
+    {
+      "id": "MH-S-0645",
+      "title": "《新鐫周易數》NA06384卷三识典录文",
+      "url": "https://www.shidianguji.com/zh/book/NA06384/chapter/1m469dh4hm13u",
+      "loc": "L10–45；十二月将标题L163",
+      "receipts": [
+        "turn544455view2",
+        "turn283459view2"
+      ],
+      "scope": "对应规则录文，两种版本身份与原刻未核"
+    },
+    {
+      "id": "MH-S-0646",
+      "title": "《周易數》NCL06560A卷二识典录文",
+      "url": "https://www.shidianguji.com/zh/book/NCL06560A/chapter/1lyss58kye4gq",
+      "loc": "L389–400,443–470",
+      "receipts": [
+        "turn283459view1"
+      ],
+      "scope": "多动爻候选、体用语义、卦爻与策数先后、理断、六虚十应；疑字保留"
+    }
+  ],
+  "priorReads": [
+    {
+      "id": "MH-S-0638",
+      "loc": "L321–375",
+      "receipts": [
+        "turn461651view4"
+      ],
+      "scope": "心易妙用与观物玄机，先后天轨策歌；B319已有平行段不重计"
+    },
+    {
+      "id": "MH-S-0006",
+      "loc": "卷一L433–469",
+      "receipts": [
+        "turn283459view0"
+      ],
+      "scope": "五古例本轮核定梅花一侧；未取得周易数完整对应段"
+    }
+  ],
+  "compare": [
+    {
+      "id": "R1",
+      "domain": "成卦八卦序",
+      "source": [
+        "MH-S-0644",
+        "MH-S-0645"
+      ],
+      "finding": "二录文明列乾一至坤八，年月日上、加时下；卷三壬午七月十五巳时风火家人",
+      "scope": "局部输入结构相近，不等同全部梅花起卦规则"
+    },
+    {
+      "id": "R2",
+      "domain": "人品与来方",
+      "source": [
+        "MH-S-0644",
+        "MH-S-0645",
+        "MH-S-0006"
+      ],
+      "finding": "卷三人品取上来方取下；NCL孝人/NA老人录文差异；梅花老人姤、少年贲用人品与方",
+      "scope": "原页未核；周易数动爻在五占例的具体输入不能据此补写"
+    },
+    {
+      "id": "R3",
+      "domain": "体用与互变",
+      "source": [
+        "MH-S-0644",
+        "MH-S-0645",
+        "MH-S-0646"
+      ],
+      "finding": "卷三静卦体动卦用，互中变后；卷二又有本爻体应爻用",
+      "scope": "卦级与爻级体用参照不同，保留局部适用条件；不统一"
+    },
+    {
+      "id": "R4",
+      "domain": "策数分层",
+      "source": [
+        "MH-S-0644",
+        "MH-S-0645"
+      ],
+      "finding": "先天每阳36阴24，后天每阳128阴112；另有28/32的度数讨论；同一卦与动爻仍须选择数系",
+      "scope": "数值来源与后天八卦方位数分开；不把36/24及128/112混用于梅花"
+    },
+    {
+      "id": "R5",
+      "domain": "演策泰卦六五",
+      "source": [
+        "MH-S-0644",
+        "MH-S-0645"
+      ],
+      "finding": "原策180，按上动5乘十，坤8乘零数单位，加入原策及上下卦动爻数；两录文末数10634相容，NA中间疑字六伯八十",
+      "scope": "从明确算式复算候选；不静改录文、不推广全部演策"
+    },
+    {
+      "id": "R6",
+      "domain": "判断顺序",
+      "source": [
+        "MH-S-0646"
+      ],
+      "finding": "卷二卦、爻辞、生克次序，另述以理为先、卦爻为佐及策数参合；各局部段落语境不同",
+      "scope": "不能直接以周易数的裁决顺序补足梅花卦断遗论"
+    },
+    {
+      "id": "R7",
+      "domain": "跨术数关联",
+      "source": [
+        "MH-S-0644",
+        "MH-S-0645",
+        "MH-S-0646"
+      ],
+      "finding": "卷三干支刑合、长生及十二月将神合，卷二并见三要四值六虚十应",
+      "scope": "给大六壬/天问留文献关联线索；不是六壬月将换将法或四柱长生规则，未改其他仓库"
+    },
+    {
+      "id": "R8",
+      "domain": "动静与应期",
+      "source": [
+        "MH-S-0644"
+      ],
+      "finding": "卷三迟逆断例列睡、行、立、坐的不同时间压缩方式；与梅花卷一行半坐倍立本存在条件差异",
+      "scope": "需实际占例核数和单位；不视为同一算法"
+    },
+    {
+      "id": "R9",
+      "domain": "文字相似与独立见证",
+      "source": [
+        "MH-S-0638",
+        "MH-S-0643",
+        "MH-S-0646"
+      ],
+      "finding": "卷一观物玄机及卷二理断有相近文本和夜借物不能取锄的表述",
+      "scope": "文献共同材料候选；不能据相似裁抄袭、年代或作者"
+    }
+  ],
+  "calc": {
+    "year": 7,
+    "month": 7,
+    "day": 15,
+    "hour": 6,
+    "upper": 5,
+    "lower": 3,
+    "upperSum": 29,
+    "total": 35,
+    "movingCandidate": 5,
+    "scope": "两录文卷三此例只明示上下卦；动五仅按NCL同段除六形式推导，不作原文明言"
+  },
+  "distribution": [
+    {
+      "yang": 0,
+      "yin": 6,
+      "prior": 144,
+      "later": 672
+    },
+    {
+      "yang": 1,
+      "yin": 5,
+      "prior": 156,
+      "later": 688
+    },
+    {
+      "yang": 2,
+      "yin": 4,
+      "prior": 168,
+      "later": 704
+    },
+    {
+      "yang": 3,
+      "yin": 3,
+      "prior": 180,
+      "later": 720
+    },
+    {
+      "yang": 4,
+      "yin": 2,
+      "prior": 192,
+      "later": 736
+    },
+    {
+      "yang": 5,
+      "yin": 1,
+      "prior": 204,
+      "later": 752
+    },
+    {
+      "yang": 6,
+      "yin": 0,
+      "prior": 216,
+      "later": 768
+    }
+  ],
+  "totals": {
+    "prior": 11520,
+    "later": 46080,
+    "scope": "64卦组合数学合计，非古籍独立结果；后天128/112与28/32讨论分层"
+  },
+  "tai": {
+    "original": 180,
+    "subtotal": 10620,
+    "total": 10634,
+    "scope": "明确示例数字复算，NA中间录文疑字未裁"
+  },
+  "meiCases": [
+    {
+      "id": "MH-C-0007",
+      "title": "老人有忧色占",
+      "meiInput": [
+        1,
+        5,
+        4
+      ],
+      "meiComputed": {
+        "upper": 1,
+        "lower": 5,
+        "moving": 4,
+        "changed_upper": 5,
+        "changed_lower": 5,
+        "mutual_upper": 1,
+        "mutual_lower": 1
+      },
+      "zhouStatus": "target_full_text_unavailable",
+      "zhouInput": null,
+      "zhouComputed": null,
+      "feedback": null
+    },
+    {
+      "id": "MH-C-0008",
+      "title": "少年有喜色占",
+      "meiInput": [
+        7,
+        3,
+        7
+      ],
+      "meiComputed": {
+        "upper": 7,
+        "lower": 3,
+        "moving": 5,
+        "changed_upper": 5,
+        "changed_lower": 3,
+        "mutual_upper": 4,
+        "mutual_lower": 6
+      },
+      "zhouStatus": "target_full_text_unavailable",
+      "zhouInput": null,
+      "zhouComputed": null,
+      "feedback": null
+    },
+    {
+      "id": "MH-C-0009",
+      "title": "牛哀鸣占",
+      "meiInput": [
+        8,
+        6,
+        7
+      ],
+      "meiComputed": {
+        "upper": 8,
+        "lower": 6,
+        "moving": 3,
+        "changed_upper": 8,
+        "changed_lower": 5,
+        "mutual_upper": 8,
+        "mutual_lower": 4
+      },
+      "zhouStatus": "target_full_text_unavailable",
+      "zhouInput": null,
+      "zhouComputed": null,
+      "feedback": null
+    },
+    {
+      "id": "MH-C-0010",
+      "title": "鸡悲鸣占",
+      "meiInput": [
+        5,
+        1,
+        4
+      ],
+      "meiComputed": {
+        "upper": 5,
+        "lower": 1,
+        "moving": 4,
+        "changed_upper": 1,
+        "changed_lower": 1,
+        "mutual_upper": 3,
+        "mutual_lower": 2
+      },
+      "zhouStatus": "target_full_text_unavailable",
+      "zhouInput": null,
+      "zhouComputed": null,
+      "feedback": null
+    },
+    {
+      "id": "MH-C-0011",
+      "title": "枯枝坠地占",
+      "meiInput": [
+        3,
+        2,
+        5
+      ],
+      "meiComputed": {
+        "upper": 3,
+        "lower": 2,
+        "moving": 4,
+        "changed_upper": 7,
+        "changed_lower": 2,
+        "mutual_upper": 6,
+        "mutual_lower": 3
+      },
+      "zhouStatus": "target_full_text_unavailable",
+      "zhouInput": null,
+      "zhouComputed": null,
+      "feedback": null
+    }
+  ],
+  "failed": [
+    {
+      "url": "https://eee-learning.com/book/6274",
+      "receipt": "turn275322view0"
+    },
+    {
+      "url": "https://www.eee-learning.com/book/6274",
+      "receipt": "turn276088view0"
+    },
+    {
+      "url": "https://www.shidianguji.com/zh/book/NCL06560A",
+      "receipt": "turn276088view1"
+    },
+    {
+      "url": "https://www.shidianguji.com/zh/book/NA06384",
+      "receipt": "turn276088view2"
+    },
+    {
+      "url": "https://www.eee-learning.com/article/6293",
+      "receipt": "turn276088view3"
+    },
+    {
+      "url": "https://www.guoxuedashi.com/shumu/51850p.html",
+      "receipt": "turn461651view0"
+    }
+  ],
+  "leads": [
+    {
+      "receipts": [
+        "turn277197search2",
+        "turn277197search5",
+        "turn277197search7",
+        "turn277197search4"
+      ],
+      "scope": "搜索片段称五例异时异法同卦；未取得完整正文，仅线索，不录为案例事实"
+    },
+    {
+      "receipts": [
+        "turn275322search12",
+        "turn275322search1",
+        "turn275322search23"
+      ],
+      "scope": "版本目录搜索片段；未取得馆方原始目录或序页，不裁版本年款"
+    }
+  ],
+  "checks": {
+    "actualJS": 25,
+    "synthetic": 0,
+    "scope": "数理计算及数据关联，不是软件测试或预测验证"
+  },
+  "limits": [
+    "四新增录文来源不等于四独立古本；无原页；NCL和NA版本身份与谱系未定。",
+    "卷四、序跋及三要灵经目标全文未获；卷三枯枝词为季节类象而非占例。重复失败入口已记录，不复跑。",
+    "数理相似不裁传承；月将干支线索不推为其他术数规则，无跨仓库写入。",
+    "未实施效验，无新案例、私人材料或软件进度。"
+  ],
+  "next": "B320实读周易数两录文卷三、NA卷一、NCL卷二及既有NCL卷一、梅花卷一；4新增录文来源，9比较条款，7阴阳数分组与64卦原策合计、泰六五复算，25项检查。五目标古例只核梅花一侧，卷四与序跋入口失败，现代检索片段不计正文；月将、长生、干支、六虚仅跨术数关联线索。下一轮优先寻06560与NA06384卷首和卷四的新合法原页/章节入口（不重复整书及易学网失败地址），核书目版本年代及占例正文。若无新入口，转既有可读周易数卷二三与皇极经世心易发微相关数系文本的具体术语对照，重点数系/轨策、元会运世、十二月将，不混用方法、不据相近字句裁传承。三要灵经、牛氏、洞玄相宅仅新可读史料重开。早本歌诀及韩国正文仅新合法入口再开；失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}
