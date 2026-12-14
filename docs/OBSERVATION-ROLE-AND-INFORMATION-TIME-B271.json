@@ -1,0 +1,375 @@
+{
+  "schema": "meihua-observation-role-and-information-time-b271",
+  "date": "2026-12-14",
+  "base": "a71b41719590bf0bbb09bb8e147d71839c174ab0",
+  "priorCI": {
+    "run": 49233511195,
+    "conclusion": "success"
+  },
+  "priorWork": [
+    "docs/RESPONSE-TIME-AND-PREDICTION-FREEZE-B123.json",
+    "docs/OBSERVATION-WINDOW-AND-SPEECH-WITNESSES-B124.json",
+    "docs/LOCATION-BLINDING-AND-FREEZE-AUDIT-B154.json",
+    "docs/CLASSICAL-INDICATOR-PROVENANCE-B270.json"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0006",
+      "section": "卷一 为人占、自己占、占动静物",
+      "receipt": "turn823132view3 L325–358",
+      "finding": "外物可直接起卦；观梅雀争为触发，牡丹问而占；触发不等同数值输入。"
+    },
+    {
+      "source": "MH-S-0006",
+      "section": "卷一 风觉、鸟占、听声音占",
+      "receipt": "turn534302view3 L480–491",
+      "finding": "风方起卦另看时色声势；鸟声可计数又判悲喜；声音计数/方位/物声起卦与悲喜助断分别。静室无所见仍可有声音。"
+    },
+    {
+      "source": "MH-S-0006",
+      "section": "卷二 动静、向背、静占",
+      "receipt": "turn823132view0 L588–599",
+      "finding": "群动取近、先见、分明、念所在；向背为传统来去象义；静占须无闻见，非仅无所见。"
+    },
+    {
+      "source": "MH-S-0006",
+      "section": "卷三 万物赋",
+      "receipt": "turn823132view1 L272",
+      "finding": "成卦前求应、后观刻应，闻见已生/未来之机；篇章谈他人家事，不明确终止时刻。"
+    },
+    {
+      "source": "MH-S-0339",
+      "section": "卷三 万物赋",
+      "receipt": "turn920491view0 L195",
+      "finding": "同样前求后观，异文已行/已生、以用断/以为断；不能据录文决定祖本。"
+    },
+    {
+      "source": "MH-S-0006",
+      "section": "卷三 观物克应法及用易例",
+      "receipt": "turn823132view2 L411–424",
+      "finding": "成卦未决时见外物取象；草木视之、玉环开视在叙事断语之后，未把揭晓当起卦输入。"
+    },
+    {
+      "source": "MH-S-0339",
+      "section": "卷三 观物克应法及用易例",
+      "receipt": "turn225112view2 L384–393",
+      "finding": "未决时及视之、开视次序相同，细字异文不影响此项。"
+    },
+    {
+      "source": "MH-S-0006",
+      "section": "卷三 体用动静及十应",
+      "receipt": "turn534302view0 L236–245; turn534302view1 L460–479",
+      "finding": "起卦动静与内外卦动静区别；刻应称占卜之顷、外应偶见、人事应偶遇；均未定义分钟数。"
+    },
+    {
+      "source": "MH-S-0339",
+      "section": "卷三 十应",
+      "receipt": "turn225112view2 L411–422",
+      "finding": "刻应、外应及人事应可重叠，同样未定关闭窗口。"
+    },
+    {
+      "source": "MH-S-0006",
+      "section": "卷一 观梅、牡丹、邻夜",
+      "receipt": "turn823132view4 L398–414",
+      "finding": "雀争、来问、叩门三个触发不同；前二使用年月日时，后者声段入数；借物先判锄再判斧，后闻确认。"
+    },
+    {
+      "source": "MH-S-0006",
+      "section": "卷一 今日动静、西林寺、老人",
+      "receipt": "turn534302view2 L419–439",
+      "finding": "问句直接入数；西林寺先断后询再改字，老人忧色触发并问无忧；后述不能入首断。"
+    }
+  ],
+  "variants": [
+    {
+      "field": "前闻见所指",
+      "wiki": "已生之事",
+      "diancang": "已行之事",
+      "impact": "都指既往解释，尚不能决定发生/完成/已知的具体边界。",
+      "status": "unresolved"
+    },
+    {
+      "field": "既成卦后",
+      "wiki": "以為斷",
+      "diancang": "以用断",
+      "impact": "同属后观判断，不能证明窗口时长。",
+      "status": "unresolved"
+    }
+  ],
+  "cases": [
+    {
+      "id": "MH-C-0001",
+      "name": "观梅",
+      "trigger": "雀争枝坠地",
+      "casting": "年月日时",
+      "aux": "无明确独立新外应",
+      "feedback": "该电子录文此例未见独立结果叙句",
+      "feedbackStatus": "not_reported_in_passage",
+      "limit": "不能将雀坠地当作女子坠地的实际反馈"
+    },
+    {
+      "id": "MH-C-0002",
+      "name": "牡丹",
+      "trigger": "客问花有数乎",
+      "casting": "年月日时",
+      "aux": "花开为事境",
+      "feedback": "次日马践毁的叙事",
+      "feedbackStatus": "narrated",
+      "limit": "问句触发不代表字声数输入"
+    },
+    {
+      "id": "MH-C-0003",
+      "name": "邻夜借物",
+      "trigger": "叩门、借物",
+      "casting": "两段叩击数加时取爻",
+      "aux": "冬夕拥炉的场景",
+      "feedback": "闻借斧",
+      "feedbackStatus": "narrated",
+      "limit": "先锄后斧，不能把揭晓当辅助"
+    },
+    {
+      "id": "MH-C-0007",
+      "name": "老人忧色",
+      "trigger": "老人忧色、问答",
+      "casting": "老人类卦、巽方、卯时",
+      "aux": "占者在途；忧色未明确二次取卦",
+      "feedback": "五日后叙事",
+      "feedbackStatus": "narrated",
+      "limit": "先知忧色不等于先知死因"
+    }
+  ],
+  "roles": [
+    {
+      "id": "T",
+      "name": "触发",
+      "definition": "促使开始研究该目标的事件，不必入起卦公式"
+    },
+    {
+      "id": "I",
+      "name": "起卦输入",
+      "definition": "决定卦结构或动爻的已选原始输入"
+    },
+    {
+      "id": "A",
+      "name": "辅助判断",
+      "definition": "在首次断语固定前且按预定范围使用的信息，可以与触发或输入同源"
+    },
+    {
+      "id": "R",
+      "name": "结果反馈",
+      "definition": "目标结果被观察或知悉、用于评估，而非同一首次断语的新输入"
+    },
+    {
+      "id": "U",
+      "name": "修订",
+      "definition": "首次断语后另存带时间的新版本，不覆盖首断"
+    }
+  ],
+  "scenario": [
+    {
+      "id": "S1",
+      "event": [
+        1,
+        1
+      ],
+      "observed": 1,
+      "recorded": 1,
+      "cast": 3,
+      "freeze": 5,
+      "target": 8,
+      "known": 9,
+      "use": 4,
+      "intended": [
+        "T",
+        "I",
+        "A"
+      ],
+      "expected": "available_before_freeze",
+      "actual": "available_before_freeze"
+    },
+    {
+      "id": "S2",
+      "event": [
+        1,
+        1
+      ],
+      "observed": 4,
+      "recorded": 4,
+      "cast": 3,
+      "freeze": 5,
+      "target": 8,
+      "known": 9,
+      "use": 4,
+      "intended": [
+        "A"
+      ],
+      "expected": "available_before_freeze",
+      "actual": "available_before_freeze"
+    },
+    {
+      "id": "S3",
+      "event": [
+        2,
+        6
+      ],
+      "observed": 2,
+      "recorded": 2,
+      "cast": 3,
+      "freeze": 5,
+      "target": 8,
+      "known": 9,
+      "use": 4,
+      "intended": [
+        "A"
+      ],
+      "expected": "partial_event_only",
+      "actual": "partial_event_only"
+    },
+    {
+      "id": "S4",
+      "event": [
+        2,
+        2
+      ],
+      "observed": 6,
+      "recorded": 6,
+      "cast": 3,
+      "freeze": 5,
+      "target": 8,
+      "known": 9,
+      "use": 6,
+      "intended": [
+        "U"
+      ],
+      "expected": "post_freeze",
+      "actual": "post_freeze"
+    },
+    {
+      "id": "S5",
+      "event": [
+        2,
+        2
+      ],
+      "observed": 2,
+      "recorded": 6,
+      "cast": 3,
+      "freeze": 5,
+      "target": 8,
+      "known": 9,
+      "use": 4,
+      "intended": [
+        "A"
+      ],
+      "expected": "before_freeze_record_late",
+      "actual": "before_freeze_record_late"
+    },
+    {
+      "id": "S6",
+      "event": [
+        8,
+        8
+      ],
+      "observed": 9,
+      "recorded": 9,
+      "cast": 3,
+      "freeze": 5,
+      "target": 8,
+      "known": 9,
+      "use": 9,
+      "intended": [
+        "R"
+      ],
+      "expected": "outcome_feedback",
+      "actual": "outcome_feedback"
+    },
+    {
+      "id": "S7",
+      "event": [
+        1,
+        1
+      ],
+      "observed": 1,
+      "recorded": 1,
+      "cast": 3,
+      "freeze": 5,
+      "target": 2,
+      "known": 9,
+      "use": 4,
+      "intended": [
+        "A"
+      ],
+      "expected": "retrodiction_not_future",
+      "actual": "retrodiction_not_future"
+    },
+    {
+      "id": "S8",
+      "event": [
+        5,
+        5
+      ],
+      "observed": 5,
+      "recorded": 5,
+      "cast": 3,
+      "freeze": 5,
+      "target": 8,
+      "known": 9,
+      "use": 5,
+      "intended": [
+        "A"
+      ],
+      "expected": "ordering_unknown_at_tie",
+      "actual": "ordering_unknown_at_tie"
+    },
+    {
+      "id": "S9",
+      "event": [
+        1,
+        1
+      ],
+      "observed": null,
+      "recorded": null,
+      "cast": 3,
+      "freeze": 5,
+      "target": 8,
+      "known": 9,
+      "use": null,
+      "intended": [],
+      "expected": "missing_observation",
+      "actual": "missing_observation"
+    }
+  ],
+  "scope": "合成时标仅相对顺序；不等同原文法则，未实施试验。发生、首次观察、记录、实际使用、定卦、断语冻结、目标发生及知悉分别记。观梅此段未见后验不等于全传本无后验。",
+  "questionIds": [
+    "MH-Q-0029",
+    "MH-Q-0032",
+    "MH-Q-0041",
+    "MH-Q-0071"
+  ],
+  "checks": {
+    "prior": true,
+    "sources": true,
+    "questions": true,
+    "cases": true,
+    "evidenceCount": true,
+    "uniqueRoles": true,
+    "uniqueScenarios": true,
+    "scenarios": true,
+    "sameEventMultiRole": true,
+    "lateObservation": true,
+    "lateRecord": true,
+    "noFutureCredit": true,
+    "tieUnknown": true,
+    "noFeedbackInput": true,
+    "missingDistinct": true,
+    "noImputedPeonyFeedback": true,
+    "variantScope": true
+  },
+  "limits": "现行录文两站，底本谱系不明，原图0，识典卷二三直接入口失败（turn372969view0/1）；未把旧图回执当本轮取图。九情境为研究记录候选，不是古法或真实占验；同刻须有更细时间/序列才能判先后，迟记不当然证明造假，但不能按已事前冻结处理。无新增独立古本、预测效验、算法改动。私人定向文字复审有推进，细节只在私人渠道。",
+  "timing": {
+    "firstToolUTC": "2026-12-14T07:16:24.400Z",
+    "recoveryUTC": "2026-12-14T07:16:26.213Z",
+    "sealingUTC": "2026-12-14T07:18:40.020Z",
+    "scope": "工具墙钟非纯推理"
+  },
+  "next": "B271两现行录文11目标组，四古例触发/输入/辅助/反馈对照及九时间情境候选，保留已生/已行异文、静室无所见与无闻见区别。下一轮优先审《万物赋》已生/已行与观梅等具体案例的过去状态、未来结果及已发生未获知三类端点；仅对新合法原页或异文推进，结合B123/B124/B154，避免重复时间枚举；检查私人余项实际可读。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}
