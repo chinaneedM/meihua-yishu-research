@@ -630,9 +630,11 @@
     "docs/WUHOU-EDITION-CATALOGUE-AND-HOLDINGS-B276.json",
     "docs/batches/B276-WUHOU-EDITION-CATALOGUE-AND-HOLDINGS.md",
     "docs/RECOVERY-FOLLOWUP-AND-TIMING-WINDOW-B277.json",
-    "docs/batches/B277-RECOVERY-FOLLOWUP-AND-TIMING-WINDOW.md"
+    "docs/batches/B277-RECOVERY-FOLLOWUP-AND-TIMING-WINDOW.md",
+    "docs/TIMING-SCOPE-AND-FRACTIONAL-DAY-B278.json",
+    "docs/batches/B278-TIMING-SCOPE-AND-FRACTIONAL-DAY.md"
   ],
-  "next": "B277实际核维基卷二三目标3组，新增现代删失方法来源1；固定期限8合成反馈及未知标签准确率边界、木体十二支候选窗口对照，区分定位/寻回与日期/动静。下一轮定向复核先后天应期篇中成卦数与全卦数、起算含当日与否及动静倍半的实际案例（优先原文新见证或明确勘误），区分不同篇章作用范围，不重复旧枚举。失物反馈设计未实施，克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。",
+  "next": "B278实获文明11图（10目标1上下文）、维基三卷及季本目标录文；复核五端法与奇数折半、起算/日期/时长、卧走不量化；原文异文及姿态反例保留。下一轮定向研究卷三观物克应法/万物赋/卦应及卷二静占的时间单位与数量边界，寻找明确数值例及原页勘误，避免重复旧数表；失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -676,11 +678,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b277_pending",
+    "status": "b278_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "16eecbccbab1afacce699d3559c04b9b7a08b3b3",
-      "run": 49238751177,
+      "commit": "e2a4812491137b3f514892116b4f9438a15be911",
+      "run": 49239478647,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -718,20 +720,20 @@
     }
   },
   "last_batch": {
-    "id": "B277",
-    "kind": "recovery_followup_timing_window",
-    "public_audit": "docs/RECOVERY-FOLLOWUP-AND-TIMING-WINDOW-B277.json",
-    "new_sources": 1,
-    "updated_sources": 1,
-    "updated_questions": 5,
+    "id": "B278",
+    "kind": "timing_scope_fractional_day",
+    "public_audit": "docs/TIMING-SCOPE-AND-FRACTIONAL-DAY-B278.json",
+    "new_sources": 0,
+    "updated_sources": 3,
+    "updated_questions": 4,
     "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
     "updated_cases": 0,
-    "current_target_images": 0,
-    "actual_js_checks": 16,
-    "prior_ci": 49238751177,
-    "ci": "b277_pending"
+    "current_target_images": 10,
+    "actual_js_checks": 15,
+    "prior_ci": 49239478647,
+    "ci": "b278_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -963,5 +965,6 @@
   "verification_receipt_audit_B274": "新增3来源记录（国图同号双录文和东洋文库馆目），1旧源4问题；6对照行11一致性检查，实际目标原图0，封面1非目标；1615目录不等同目标原文已核，保留行人日字冲突；私人本轮未推进，软件冻结。",
   "verification_receipt_audit_B275": "2新录文源2既有来源5问题，7组定向对照，11一致性检查。NA书号另列，底本实物独立未证；旧PDF目标原页仍失败，原图0。六壬明确文字关联及其他库来源entries有限检索；无规则、软件、其他仓库变化，私人本轮未推进。",
   "verification_receipt_audit_B276": "5新增来源，1旧源4问题，5馆藏/版本层级记录，11一致性检查；目录截图1、古籍目标图0，1602为二手旧目转引，NA未映射。私人未推进，无软件变化。",
-  "verification_receipt_audit_B277": "3目标录文组实际读、现代方法源1、旧源1、5问题、8合成反馈与日期窗口对照、16一致性检查；初次汇总预设错误检查拦截，逐项修正；原图0、真实效验0、软件冻结，私人定向文字复审有推进，细节不公开。"
+  "verification_receipt_audit_B277": "3目标录文组实际读、现代方法源1、旧源1、5问题、8合成反馈与日期窗口对照、16一致性检查；初次汇总预设错误检查拦截，逐项修正；原图0、真实效验0、软件冻结，私人定向文字复审有推进，细节不公开。",
+  "verification_receipt_audit_B278": "文明11图（10目标1上下文）实际取回、维基三卷及季本录文；5端法、2奇数反事实、15一致性检查；未获新独立古本/占验或软件变化，私人未推进。"
 }

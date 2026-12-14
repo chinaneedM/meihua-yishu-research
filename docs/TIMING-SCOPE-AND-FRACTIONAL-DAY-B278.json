@@ -1,0 +1,249 @@
+{
+  "schema": "meihua-timing-scope-fractional-day-b278",
+  "sources": [
+    "MH-S-0004",
+    "MH-S-0006",
+    "MH-S-0007"
+  ],
+  "prior": {
+    "head": "e2a4812491137b3f514892116b4f9438a15be911",
+    "tree": "ae1a7c48b2dc06e81b71ed19de4b61ecbe0b72b5",
+    "run": 49239478647,
+    "conclusion": "success",
+    "open_pr": 0,
+    "tree_entries": 640
+  },
+  "receipts": [
+    {
+      "source": "MH-S-0004",
+      "pdfZeroBased": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        56,
+        57,
+        111,
+        112,
+        113,
+        114
+      ],
+      "target": 10,
+      "context": 1,
+      "refs": [
+        "turn531394view0",
+        "turn531394view1",
+        "turn531394view2",
+        "turn614918view0",
+        "turn614918view1",
+        "turn531394view3",
+        "turn531394view4",
+        "turn208394view0",
+        "turn208394view1",
+        "turn208394view2",
+        "turn614918view2"
+      ],
+      "findings": "卷一印15–18五端法，卷二印3–4，卷三印10–13，印14为上下文；既有文明实物，非新增独立古本。"
+    },
+    {
+      "source": "MH-S-0006",
+      "refs": [
+        "turn140379view0 L433–469",
+        "turn159692view1 L394–407",
+        "turn140379view1 L186–206",
+        "turn159692view0 L262–265"
+      ]
+    },
+    {
+      "source": "MH-S-0007",
+      "refs": [
+        "turn881876view3 L24–31"
+      ],
+      "kind": "电子录文"
+    }
+  ],
+  "scope": [
+    {
+      "loc": "卷一老人附论，文明印15–16",
+      "input": "成卦之数（本例卦时原总数）",
+      "operation": "行半、坐倍、立原数；允许事理变通",
+      "limit": "卧与走无数值、奇数半未约定"
+    },
+    {
+      "loc": "卷二先后天论，文明印3–4",
+      "input": "先天卦气；后天卦数加时数",
+      "operation": "后天近事分姿态，远事合先后",
+      "limit": "合参没有统一算式；五金/五木及乾戌亥旧异文复现"
+    },
+    {
+      "loc": "卷三体用动静之诀，文明印10",
+      "input": "占者姿态",
+      "operation": "坐迟、行速、立半迟半速",
+      "limit": "定性排序不是新系数"
+    },
+    {
+      "loc": "卷三占卜克应之诀，文明印11–13",
+      "input": "体用互变全卦数；生克卦气；事端",
+      "operation": "寿限按年/月/日，婚姻吉凶不必刻期，墓占不计成败；花旦夕",
+      "limit": "不把寿限等同婚姻、墓葬或失物应期；短物日卦字样保留"
+    },
+    {
+      "loc": "季本梅花数 L31",
+      "input": "卦气或卦时总数",
+      "operation": "远事合先后，行坐立卧",
+      "limit": "无卧量化值，无日界明确规定"
+    }
+  ],
+  "rows": [
+    {
+      "name": "老人",
+      "start": "己丑",
+      "nums": [
+        1,
+        5,
+        4
+      ],
+      "sum": 10,
+      "moving": 4,
+      "n": 5,
+      "kind": "window",
+      "stance": "行",
+      "feedback": "5",
+      "inclusiveEndpoint": "癸巳",
+      "exclusiveEndpoint": "甲午",
+      "half": 5,
+      "standing": 10,
+      "seated": 20,
+      "explicitFeedbackDayLabel": null
+    },
+    {
+      "name": "少年",
+      "start": "壬申",
+      "nums": [
+        7,
+        3,
+        7
+      ],
+      "sum": 17,
+      "moving": 5,
+      "n": 17,
+      "kind": "window",
+      "stance": "未明",
+      "feedback": "至期",
+      "inclusiveEndpoint": "戊子",
+      "exclusiveEndpoint": "己丑",
+      "half": 8.5,
+      "standing": 17,
+      "seated": 34,
+      "explicitFeedbackDayLabel": null
+    },
+    {
+      "name": "牛",
+      "start": "癸卯",
+      "nums": [
+        8,
+        6,
+        7
+      ],
+      "sum": 21,
+      "moving": 3,
+      "n": 21,
+      "kind": "window",
+      "stance": "未明",
+      "feedback": "20",
+      "inclusiveEndpoint": "癸亥",
+      "exclusiveEndpoint": "甲子",
+      "half": 10.5,
+      "standing": 21,
+      "seated": 42,
+      "explicitFeedbackDayLabel": null
+    },
+    {
+      "name": "鸡",
+      "start": "甲申",
+      "nums": [
+        5,
+        1,
+        4
+      ],
+      "sum": 10,
+      "moving": 4,
+      "n": 10,
+      "kind": "point",
+      "stance": "未明",
+      "feedback": "10",
+      "inclusiveEndpoint": "癸巳",
+      "exclusiveEndpoint": "甲午",
+      "half": 5,
+      "standing": 10,
+      "seated": 20,
+      "explicitFeedbackDayLabel": null
+    },
+    {
+      "name": "枯枝",
+      "start": "戊子",
+      "nums": [
+        3,
+        2,
+        5
+      ],
+      "sum": 10,
+      "moving": 4,
+      "n": 10,
+      "kind": "point",
+      "stance": "行",
+      "feedback": "10",
+      "inclusiveEndpoint": "丁酉",
+      "exclusiveEndpoint": "戊戌",
+      "half": 5,
+      "standing": 10,
+      "seated": 20,
+      "explicitFeedbackDayLabel": null
+    }
+  ],
+  "oddCounterfactual": [
+    {
+      "name": "少年",
+      "total": 17,
+      "half": 8.5,
+      "floor": 8,
+      "ceil": 9,
+      "halfDayHours": 204,
+      "scope": "反事实行走；原姿态未知，24小时为现代约定，不是古法"
+    },
+    {
+      "name": "牛",
+      "total": 21,
+      "half": 10.5,
+      "floor": 10,
+      "ceil": 11,
+      "halfDayHours": 252,
+      "scope": "反事实行走；原姿态未知，24小时为现代约定，不是古法"
+    }
+  ],
+  "novel": [
+    "同为半数，奇总数导致非整数日，向上/下取整相差一天；若视为经过时长则分别204、252小时，与民用日期标签不同。不得据此补古法。",
+    "卧、走只见定性相对迟速（卷二占卜总决录文），不从行半坐倍外推1/4或4倍。",
+    "文明卷一牛反馈写后果至二十日，维基写后二十日，均缺实际干支反馈锚；不能依字面裁起算日。",
+    "观梅明晚与牡丹明日午属明确相对日期，不能反推五端法所有N日的首日。既有B159/B218已讨论两口径，本轮不计为首次发现。"
+  ],
+  "checks": {
+    "fiveRows": true,
+    "totals": true,
+    "moves": true,
+    "walkingConflict": true,
+    "oldHalf": true,
+    "branchFull": true,
+    "oddCount": true,
+    "oddHalves": true,
+    "oddRoundDifference": true,
+    "allEndpointsDistinct": true,
+    "dualEndpoint": true,
+    "noFeedbackAnchor": true,
+    "windows": true,
+    "points": true,
+    "cowWithin": true
+  },
+  "limits": "既有实物复核；原始历史反馈无独立证据；无真实预测、无算法更新、私人材料本轮未实读。首工具UTC未完整采时。易学网直开失败，不计正文。"
+}
