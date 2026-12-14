@@ -1,0 +1,404 @@
+{
+  "schema": "meihua-zhouyishu-year-table-and-ce-examples-b322",
+  "date": "2026-12-14",
+  "prior": {
+    "head": "7f4533839c5d1fd86db45bb091dc99deee8f58e1",
+    "tree": "17f0de7a5836b0b7e541eefb51450fc007a950f1",
+    "ci": [
+      49305743212,
+      49305743155
+    ],
+    "job": 151709577131,
+    "bindings": 8,
+    "paths": 715,
+    "query": [
+      1021,
+      1224
+    ],
+    "nextDigestIndependentlyRecomputed": false
+  },
+  "sources": [
+    "MH-S-0647",
+    "MH-S-0648",
+    "MH-S-0649"
+  ],
+  "reads": [
+    {
+      "locator": "L10–176,178–351,373–385,569–649,700–714,903–916,1031–1175",
+      "receipts": [
+        "turn323907view0",
+        "turn752641view0",
+        "turn752641view1",
+        "turn752641view2",
+        "turn871796view0",
+        "turn725771view0"
+      ],
+      "scope": "目标录文局部，原图0；表格布局丢失，九个局部乾坤标签及四算例，归妹算术不符"
+    },
+    {
+      "id": "MH-S-0648",
+      "kind": "primary_text_transcription",
+      "title": "《皇极经世书》NA06380卷六识典录文",
+      "url": "https://www.shidianguji.com/book/NA06380/chapter/1m57blqu1rfh7",
+      "date": "底本年代未原页核定",
+      "locator": "L8–20",
+      "assessment": "以运经世开端、周威烈王九年甲子；可与周易数卷六甲子年条交叉定位，不证直接传承",
+      "access_checked": "2026-12-14",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review",
+      "receipts": [
+        "turn871796view2"
+      ]
+    },
+    {
+      "id": "MH-S-0649",
+      "kind": "primary_text_transcription",
+      "title": "《皇极经世书解》SK1578卷三识典录文",
+      "url": "https://www.shidianguji.com/book/SK1578/chapter/1kg1vrq0ql3pl",
+      "date": "四库本录文，原页未核",
+      "locator": "L14–35,105–115",
+      "assessment": "后世解释层，以圆图六十卦轮计排除乾坤离坎，与周易数表明确出现乾坤坎离不等同；录文数值有疑，不自动纠正",
+      "access_checked": "2026-12-14",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review",
+      "receipts": [
+        "turn871796view3"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "topic": "十五元计数",
+      "evidence": "724至1624相差900，15个60年间隔，包含首尾16节点；一至十五表题与区间分配须原页核",
+      "limit": "不直接赋每卦年份"
+    },
+    {
+      "topic": "局部标签重复",
+      "rows": [
+        {
+          "label": "一元",
+          "n": 1,
+          "gan": "子",
+          "kun": "未",
+          "loc": 180
+        },
+        {
+          "label": "二元",
+          "n": 2,
+          "gan": "辰",
+          "kun": "卯",
+          "loc": 244
+        },
+        {
+          "label": "三元",
+          "n": 3,
+          "gan": "申",
+          "kun": "亥",
+          "loc": 309
+        },
+        {
+          "label": "四元",
+          "n": 4,
+          "gan": "子",
+          "kun": "未",
+          "loc": 375
+        },
+        {
+          "label": "七元",
+          "n": 7,
+          "gan": "子",
+          "kun": "未",
+          "loc": 571
+        },
+        {
+          "label": "八元",
+          "n": 8,
+          "gan": "辰",
+          "kun": "卯",
+          "loc": 641
+        },
+        {
+          "label": "九元",
+          "n": 9,
+          "gan": "申",
+          "kun": "亥",
+          "loc": 702
+        },
+        {
+          "label": "十二元",
+          "n": 12,
+          "gan": "申",
+          "kun": "亥",
+          "loc": 905
+        },
+        {
+          "label": "十五元",
+          "n": 15,
+          "gan": "申",
+          "kun": "亥",
+          "loc": 1099
+        }
+      ],
+      "limit": "三元即180年标签重复候选，只对九个实际清晰行，不推整表、年份映射、历法元或月卦算法"
+    },
+    {
+      "topic": "年卦与月卦",
+      "loc": 1158,
+      "evidence": "正文明确上/下行年卦与小字月卦区分，网页线性化破坏版式；不重建未见布局"
+    },
+    {
+      "topic": "古历元余",
+      "evidence": "2758087除4560余3847与录文吻合，不证古历历元实测准确"
+    },
+    {
+      "topic": "跨书同锚",
+      "evidence": "周易数L76威烈王九年，皇极经世NA06380 L18亦甲子；公共纪年可解释，不证直接抄袭"
+    },
+    {
+      "topic": "圆图年卦候选差异",
+      "evidence": "王植书解L14六十卦圆图轮计排四卦；周易数局部表出现乾坤坎离，表内角色未明，不认同算法"
+    },
+    {
+      "topic": "四算例",
+      "examples": [
+        {
+          "name": "杨贵妃",
+          "loc": 1162,
+          "operands": [
+            36,
+            25,
+            48
+          ],
+          "stated": 13,
+          "computed": 13
+        },
+        {
+          "name": "归妹",
+          "loc": 1164,
+          "operands": [
+            32,
+            6,
+            16
+          ],
+          "stated": 26,
+          "computed": 22
+        },
+        {
+          "name": "师",
+          "loc": 1165,
+          "operands": [
+            24,
+            15,
+            30
+          ],
+          "stated": 9,
+          "computed": 9
+        },
+        {
+          "name": "巳时得物",
+          "loc": 1171,
+          "operands": [
+            36,
+            4,
+            36
+          ],
+          "stated": 4,
+          "computed": 4
+        }
+      ],
+      "limit": "归妹38-16=22而载26；不改原字，杨例起算事件及年份口径未证，13年不能自动泛化为15年或兵起。巳例除法一致不证物件终止预测。"
+    }
+  ],
+  "checks": [
+    {
+      "label": "interval",
+      "actual": 900,
+      "expected": 900
+    },
+    {
+      "label": "complete cycles",
+      "actual": 15,
+      "expected": 15
+    },
+    {
+      "label": "inclusive nodes",
+      "actual": 16,
+      "expected": 16
+    },
+    {
+      "label": "章部元",
+      "actual": 4560,
+      "expected": 4560
+    },
+    {
+      "label": "ancient remainder",
+      "actual": 3847,
+      "expected": 3847
+    },
+    {
+      "label": "ancient quotient",
+      "actual": 604,
+      "expected": 604
+    },
+    {
+      "label": "皇极元",
+      "actual": 129600,
+      "expected": 129600
+    },
+    {
+      "label": "皇极运",
+      "actual": 360,
+      "expected": 360
+    },
+    {
+      "label": "皇极会",
+      "actual": 10800,
+      "expected": 10800
+    },
+    {
+      "label": "local row 一元",
+      "actual": [
+        "子",
+        "未"
+      ],
+      "expected": [
+        "子",
+        "未"
+      ]
+    },
+    {
+      "label": "local row 二元",
+      "actual": [
+        "辰",
+        "卯"
+      ],
+      "expected": [
+        "辰",
+        "卯"
+      ]
+    },
+    {
+      "label": "local row 三元",
+      "actual": [
+        "申",
+        "亥"
+      ],
+      "expected": [
+        "申",
+        "亥"
+      ]
+    },
+    {
+      "label": "local row 四元",
+      "actual": [
+        "子",
+        "未"
+      ],
+      "expected": [
+        "子",
+        "未"
+      ]
+    },
+    {
+      "label": "local row 七元",
+      "actual": [
+        "子",
+        "未"
+      ],
+      "expected": [
+        "子",
+        "未"
+      ]
+    },
+    {
+      "label": "local row 八元",
+      "actual": [
+        "辰",
+        "卯"
+      ],
+      "expected": [
+        "辰",
+        "卯"
+      ]
+    },
+    {
+      "label": "local row 九元",
+      "actual": [
+        "申",
+        "亥"
+      ],
+      "expected": [
+        "申",
+        "亥"
+      ]
+    },
+    {
+      "label": "local row 十二元",
+      "actual": [
+        "申",
+        "亥"
+      ],
+      "expected": [
+        "申",
+        "亥"
+      ]
+    },
+    {
+      "label": "local row 十五元",
+      "actual": [
+        "申",
+        "亥"
+      ],
+      "expected": [
+        "申",
+        "亥"
+      ]
+    },
+    {
+      "label": "four arithmetic results",
+      "actual": [
+        13,
+        22,
+        9,
+        4
+      ],
+      "expected": [
+        13,
+        22,
+        9,
+        4
+      ]
+    },
+    {
+      "label": "discrepancy",
+      "actual": [
+        "归妹"
+      ],
+      "expected": [
+        "归妹"
+      ]
+    },
+    {
+      "label": "13-year endpoints inclusive/exclusive",
+      "actual": [
+        749,
+        750
+      ],
+      "expected": [
+        749,
+        750
+      ]
+    },
+    {
+      "label": "巳时 residual",
+      "actual": 4,
+      "expected": 4
+    }
+  ],
+  "limits": [
+    "原图0；未校全表、未读私人材料；新来源为录文而非独立实物。",
+    "历史纪年不等同先验预报；后世叙事不是独立效验。",
+    "本轮无软件变化或新增正式规则。"
+  ],
+  "next": "B322核周易数卷六九个局部乾坤标签呈三元循环候选、十五个甲子间隔与16首尾节点分离；古历余3847复算、四算例中归妹38减16与26冲突；皇极经世正文年表与后世书解分层，周威烈九年甲子同锚，圆图排除四卦与周易数表不同。原图0、完整表布局与年卦月卦映射未闭合，暂停重复搜卷四及卷首。下一轮回梅花观物类象与事前约束主线，优先考物象材料、用途、形色冲突与候选排序的可检验条件；不把周易数数法直接移植。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}
