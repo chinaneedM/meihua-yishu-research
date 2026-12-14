@@ -1,0 +1,414 @@
+{
+  "schema": "meihua-qian-clause-variant-implication-b280",
+  "date": "2026-12-14",
+  "prior": {
+    "head": "077d5a1aad32c8e53c66fdf8ddb25b163a91418c",
+    "tree": "8e96616d3fa25a76870e51b2bad4fc65ca73a084",
+    "tree_entries": 644,
+    "open_pr": 0,
+    "ci": 49241780349,
+    "conclusion": "success"
+  },
+  "sources": [
+    "MH-S-0004",
+    "MH-S-0006",
+    "MH-S-0339",
+    "MH-S-0154"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0004",
+      "kind": "existing_scan",
+      "refs": [
+        "turn666586view1 p124",
+        "turn666586view2 p125",
+        "turn666586view3 p126"
+      ],
+      "finding": "文明印23重乾兌、两件，印24体乾用乾互乾三项俱有；非金非石字样、阳阴爻多取刚柔；印25两物例未明预测件数，火風升原字保留。实际影像3（2目标1上下文），非新实物。"
+    },
+    {
+      "id": "MH-S-0006",
+      "kind": "transcription",
+      "refs": [
+        "turn708949view2 L388–424"
+      ],
+      "finding": "体乾、互乾，未载用乾；互见乾兌未载重字。"
+    },
+    {
+      "id": "MH-S-0339",
+      "kind": "transcription",
+      "refs": [
+        "turn666586view0 L368–393"
+      ],
+      "finding": "体乾、用乾，未载互乾；互见重乾、兑。"
+    },
+    {
+      "id": "MH-S-0154",
+      "kind": "transcription",
+      "refs": [
+        "turn292013view0 L359–385"
+      ],
+      "finding": "体乾、用乾，未载互乾；与中华典藏该处同读，不证明独立底本。"
+    }
+  ],
+  "otherAccess": [
+    {
+      "id": "MH-S-0036",
+      "ref": "turn584761view3",
+      "status": "馆目可读；本轮未取目标正文，不作负证"
+    },
+    {
+      "id": "MH-S-0127",
+      "refs": [
+        "turn202036view2",
+        "turn259035view0"
+      ],
+      "status": "107页文件馆目可读，原PDF直开失败，目标0"
+    },
+    {
+      "url": "https://www.eee-learning.com/book/4086",
+      "refs": [
+        "turn584761search0",
+        "turn708949view1",
+        "turn202036view1"
+      ],
+      "status": "检索片段同文明全句，两入口直开失败，仅线索，不计正文或新增来源"
+    }
+  ],
+  "priorScope": "B106、B139、B220、B264、B279早已登记文明/维基用乾异文及纯卦无互矛盾；本轮新实质为对中华典藏/舒淡缺互乾的三条件对照及其蕴含，而非重复计数域枚举。旧批次回执未在本轮独立追溯，当前证据另记。",
+  "hypotheses": {
+    "A": "T乾且U乾且至少一个普通本互乾；文明例句的研究性形式化",
+    "B": "T乾且至少一个普通本互乾；维基例句研究性形式化",
+    "C": "T乾且U乾；中华典藏及舒淡例句研究性形式化",
+    "D": "T乾且两个普通本互均乾；B的更严候选",
+    "E": "T乾且U乾且两个普通本互均乾；A的更严候选"
+  },
+  "proof": "T=U=乾意味着本卦六阳，普通两互均乾，所以C=>E=>A=>C；仅在普通本互成立。乾坤无互及变互异说不移植，文本举例不是充分必要条件。",
+  "counts": {
+    "A": 6,
+    "B": 24,
+    "C": 6,
+    "D": 12,
+    "E": 6
+  },
+  "differenceHexagrams": [
+    "乾离",
+    "乾巽",
+    "乾艮",
+    "兑乾",
+    "离乾",
+    "震乾"
+  ],
+  "differenceRows": [
+    {
+      "upper": "乾",
+      "lower": "离",
+      "moving": 1,
+      "T": "乾",
+      "U": "离",
+      "M": [
+        "巽",
+        "乾"
+      ],
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    {
+      "upper": "乾",
+      "lower": "离",
+      "moving": 2,
+      "T": "乾",
+      "U": "离",
+      "M": [
+        "巽",
+        "乾"
+      ],
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    {
+      "upper": "乾",
+      "lower": "离",
+      "moving": 3,
+      "T": "乾",
+      "U": "离",
+      "M": [
+        "巽",
+        "乾"
+      ],
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    {
+      "upper": "乾",
+      "lower": "巽",
+      "moving": 1,
+      "T": "乾",
+      "U": "巽",
+      "M": [
+        "乾",
+        "乾"
+      ],
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": true,
+      "E": false
+    },
+    {
+      "upper": "乾",
+      "lower": "巽",
+      "moving": 2,
+      "T": "乾",
+      "U": "巽",
+      "M": [
+        "乾",
+        "乾"
+      ],
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": true,
+      "E": false
+    },
+    {
+      "upper": "乾",
+      "lower": "巽",
+      "moving": 3,
+      "T": "乾",
+      "U": "巽",
+      "M": [
+        "乾",
+        "乾"
+      ],
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": true,
+      "E": false
+    },
+    {
+      "upper": "乾",
+      "lower": "艮",
+      "moving": 1,
+      "T": "乾",
+      "U": "艮",
+      "M": [
+        "巽",
+        "乾"
+      ],
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    {
+      "upper": "乾",
+      "lower": "艮",
+      "moving": 2,
+      "T": "乾",
+      "U": "艮",
+      "M": [
+        "巽",
+        "乾"
+      ],
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    {
+      "upper": "乾",
+      "lower": "艮",
+      "moving": 3,
+      "T": "乾",
+      "U": "艮",
+      "M": [
+        "巽",
+        "乾"
+      ],
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    {
+      "upper": "兑",
+      "lower": "乾",
+      "moving": 4,
+      "T": "乾",
+      "U": "兑",
+      "M": [
+        "乾",
+        "乾"
+      ],
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": true,
+      "E": false
+    },
+    {
+      "upper": "兑",
+      "lower": "乾",
+      "moving": 5,
+      "T": "乾",
+      "U": "兑",
+      "M": [
+        "乾",
+        "乾"
+      ],
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": true,
+      "E": false
+    },
+    {
+      "upper": "兑",
+      "lower": "乾",
+      "moving": 6,
+      "T": "乾",
+      "U": "兑",
+      "M": [
+        "乾",
+        "乾"
+      ],
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": true,
+      "E": false
+    },
+    {
+      "upper": "离",
+      "lower": "乾",
+      "moving": 4,
+      "T": "乾",
+      "U": "离",
+      "M": [
+        "乾",
+        "兑"
+      ],
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    {
+      "upper": "离",
+      "lower": "乾",
+      "moving": 5,
+      "T": "乾",
+      "U": "离",
+      "M": [
+        "乾",
+        "兑"
+      ],
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    {
+      "upper": "离",
+      "lower": "乾",
+      "moving": 6,
+      "T": "乾",
+      "U": "离",
+      "M": [
+        "乾",
+        "兑"
+      ],
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    {
+      "upper": "震",
+      "lower": "乾",
+      "moving": 4,
+      "T": "乾",
+      "U": "震",
+      "M": [
+        "乾",
+        "兑"
+      ],
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    {
+      "upper": "震",
+      "lower": "乾",
+      "moving": 5,
+      "T": "乾",
+      "U": "震",
+      "M": [
+        "乾",
+        "兑"
+      ],
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    {
+      "upper": "震",
+      "lower": "乾",
+      "moving": 6,
+      "T": "乾",
+      "U": "震",
+      "M": [
+        "乾",
+        "兑"
+      ],
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": false,
+      "E": false
+    }
+  ],
+  "checks": {
+    "structures": true,
+    "independent": true,
+    "A6": true,
+    "B24": true,
+    "C6": true,
+    "D12": true,
+    "E6": true,
+    "equiv": true,
+    "subset": true,
+    "difference18": true,
+    "unique6": true,
+    "threePerHex": true,
+    "Donly6": true,
+    "pureQ": true
+  },
+  "quantityBoundary": [
+    "占物类例的两件、旺多衰少针对件数；物数为体诀的多乾/坤与阳阴爻多指刚柔与性状，不能把乾的出现次数自动转成件数。",
+    "非金非石原字保留；不补或金或石。两个覆物叙事不记明确数量预测，不能据揭晓单物补写。",
+    "上下互重叠，重复卦象并非独立观察；B270旧研究不重复。"
+  ],
+  "limits": "无新增独立古本、无真实效验、无规则裁决；庆应及韩国目标原页未获，不能做全传本负证；私人材料本轮未实读；首工具UTC未完整采时。"
+}
