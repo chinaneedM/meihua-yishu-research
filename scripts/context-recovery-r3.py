@@ -72,12 +72,54 @@ def receipt(head):
         "next_preview": next_text[:180], "result": "PASS",
         "scope": "PATH_IDENTITY_LEDGER_COUNTS_AND_NEXT_DIGEST_ONLY",
     }
+    return encode_receipt(result)
+
+def encode_receipt(result):
     encoded = json.dumps(result, ensure_ascii=False, separators=(",", ":"))
-    require(len(encoded.encode("utf-8")) <= 4096, "receipt exceeds byte budget")
+    require(len((encoded + "\n").encode("utf-8")) <= 4096,
+            "receipt exceeds byte budget including newline")
     return encoded
+
+def verify_byte_budget():
+    # JSON object {"x":""} has eight UTF-8 bytes before adding a payload.
+    for target in (4095, 4096, 4097, 4098):
+        payload = {"x": "a" * (target - 9)}
+        require(len((json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")) == target,
+                "invalid ASCII test fixture")
+        if target <= 4096:
+            require(len((encode_receipt(payload) + "\n").encode("utf-8")) == target,
+                    "valid ASCII line rejected")
+        else:
+            try:
+                encode_receipt(payload)
+            except ValueError as exc:
+                require(str(exc) == "receipt exceeds byte budget including newline", "wrong failure reason")
+            else:
+                raise AssertionError("oversized ASCII line accepted")
+    for extra in (0, 1):
+        payload = {"x": "梅" * 1362 + "a" * (1 + extra)}
+        target = 4096 + extra
+        require(len((json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")) == target,
+                "invalid multibyte test fixture")
+        if not extra:
+            require(len((encode_receipt(payload) + "\n").encode("utf-8")) == target,
+                    "valid multibyte line rejected")
+        else:
+            try:
+                encode_receipt(payload)
+            except ValueError as exc:
+                require(str(exc) == "receipt exceeds byte budget including newline", "wrong failure reason")
+            else:
+                raise AssertionError("oversized multibyte line accepted")
+    print("RECEIPT_BYTE_BUDGET_PASS cases=6 includes_newline=true")
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--head", required=True)
+    group = parser.add_mutually_exclusive_group(required=True)
+    group.add_argument("--head")
+    group.add_argument("--verify-byte-budget", action="store_true")
     args = parser.parse_args()
-    print(receipt(args.head))
+    if args.verify_byte_budget:
+        verify_byte_budget()
+    else:
+        print(receipt(args.head))
