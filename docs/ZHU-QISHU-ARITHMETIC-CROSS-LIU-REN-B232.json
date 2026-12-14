@@ -1,0 +1,135 @@
+{
+  "schema": "meihua-zhu-qishu-arithmetic-cross-liu-ren-b232",
+  "date": "2026-12-14",
+  "base": "071a1022954fd5c492a0510aa72160c2b183f4b5",
+  "priorCI": {
+    "run": 49127831057,
+    "conclusion": "success"
+  },
+  "sources": [
+    "MH-S-0493",
+    "MH-S-0494",
+    "MH-S-0495",
+    "MH-S-0496",
+    "MH-S-0497",
+    "MH-S-0498",
+    "MH-S-0499",
+    "MH-S-0500",
+    "MH-S-0501",
+    "MH-S-0502"
+  ],
+  "claims": [
+    {
+      "finding": "新诀署祝泌，明分易极卦名、位、爻义、占与算，并说明增作占验诀；直接反对以名称一致等同术法。",
+      "sources": [
+        "MH-S-0494",
+        "MH-S-0497"
+      ],
+      "status": "textual_distinction"
+    },
+    {
+      "finding": "NCL06426A卷首录文明确提要及后加题候选，光绪年款疑字待核；馆号与镜像相同不计新古本。",
+      "sources": [
+        "MH-S-0496",
+        "MH-S-0483",
+        "MH-S-0486"
+      ],
+      "status": "transcription_corroboration"
+    },
+    {
+      "finding": "卷一九复为乾、十百千万归一；与梅花八数循环局部相似，数域及算法非同一。",
+      "sources": [
+        "MH-S-0497"
+      ],
+      "status": "bounded_rule_comparison"
+    },
+    {
+      "finding": "起例双向112与152唱和为17024、再相乘为289816576，三式明确吻合；数理自洽非效验。",
+      "sources": [
+        "MH-S-0495"
+      ],
+      "status": "formal_match"
+    },
+    {
+      "finding": "34072两录文相同，双计34048差24；须证计数对象与排除无声/无音规则才可纠错。",
+      "sources": [
+        "MH-S-0495",
+        "MH-S-0498",
+        "MH-S-0492"
+      ],
+      "status": "open"
+    },
+    {
+      "finding": "起例元之元泰例可见外坤内乾及进退虚张候选，但中间数字残缺，未复原完整起卦。",
+      "sources": [
+        "MH-S-0495"
+      ],
+      "status": "blocked_full_calculation"
+    },
+    {
+      "finding": "辍耕录傅立条是可定位占验叙事和亲属线索，缺算法，不能据此算作梅花新例或预测验证。",
+      "sources": [
+        "MH-S-0499"
+      ],
+      "status": "narrative"
+    },
+    {
+      "finding": "阮元与府志支持祝泌跨皇极与六壬著作线索；府志六壬大全与大占题名、纪年以及宋刻影钞说均待核原书。",
+      "sources": [
+        "MH-S-0500",
+        "MH-S-0501",
+        "MH-S-0502"
+      ],
+      "status": "cross_tradition_candidate"
+    }
+  ],
+  "formalChecks": [
+    {
+      "expression": "112×152",
+      "value": 17024,
+      "stated": 17024,
+      "scope": "起例阳刚倡阴柔"
+    },
+    {
+      "expression": "152×112",
+      "value": 17024,
+      "stated": 17024,
+      "scope": "起例阴柔和阳刚"
+    },
+    {
+      "expression": "17024²",
+      "value": 289816576,
+      "stated": 289816576,
+      "scope": "起例动植通数"
+    },
+    {
+      "expression": "17024+17024",
+      "value": 34048,
+      "stated": 34072,
+      "difference": 24,
+      "scope": "卷四总数对照候选，未证计数定义同一"
+    }
+  ],
+  "crossTradition": {
+    "repo": "chinaneedM/daliuren-research",
+    "commit": "8276f763651ad2000aa4b30cb0631ecb72f9ace3",
+    "path": "docs/SOURCE-REGISTRY-R1.json",
+    "scope": "entries 102、external_witnesses 3714，对祝泌、祝氏、六壬大占、阮元指定字符串扫描无命中；并非全仓缺席；建议六壬独立核原本和版本。",
+    "refs": [
+      "MH-S-0500",
+      "MH-S-0501",
+      "MH-S-0502"
+    ],
+    "mutation": "none"
+  },
+  "limits": "本轮无目标原图、1592八卷及06428正文未得；不把录文当新实物，未完成祝氏全流程复算、史实或效验核定。旧数值不擅改。",
+  "checks": {
+    "uniqueSourceIds": true,
+    "claimRefs": true,
+    "questionRefs": true,
+    "arithmetic": true,
+    "differencePreserved": true,
+    "crossRefs": true
+  },
+  "next": "B232祝氏新诀及皇极数起例取得另一录文，易极名同位殊、作者自述增作，112×152双向及平方明确三式相合，34072仍未裁；NCL06426A卷首卷一实读未核影像，1592八卷/06428正文未得。下一轮优先定位起例元之元泰例原页（NGJ892411999021495223324附录L1001附近）及校正中间缺数，按确证规则进行分两/既济图角色卦序与梅花对照；另查祝泌六壬大占宋刻影钞及题名版本，联动六壬仅证据索引；傅立叙事不计效验。保留B231黄瑞节、季本原页等未决；软件冻结、六虚未决、韩国后册仅新入口、私人研习独立。"
+}

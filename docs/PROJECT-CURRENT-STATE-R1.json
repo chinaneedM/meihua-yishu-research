@@ -1,6 +1,6 @@
 {
   "schema": "meihua-project-state-r1",
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "phase": "foundation",
   "status": "topic_led_research_with_private_residual_review",
   "current_work_files": [
@@ -538,9 +538,11 @@
     "docs/SHAO-ZHU-SOUND-METHOD-LAYERS-B230.json",
     "docs/batches/B230-SHAO-ZHU-SOUND-METHOD-LAYERS.md",
     "docs/ZHU-QIAN-WITNESS-AND-SOUND-INPUT-B231.json",
-    "docs/batches/B231-ZHU-QIAN-WITNESS-AND-SOUND-INPUT.md"
+    "docs/batches/B231-ZHU-QIAN-WITNESS-AND-SOUND-INPUT.md",
+    "docs/ZHU-QISHU-ARITHMETIC-CROSS-LIU-REN-B232.json",
+    "docs/batches/B232-ZHU-QISHU-ARITHMETIC-CROSS-LIU-REN.md"
   ],
-  "next": "B231三件NCL06426/06427/06428馆目及首页缩图，卷首提要/封面/正文分列，PDF直开及后页失败；经义考1235序、声音韵谱1241序、四库提要及观物卷四、起数诀卷上；声音字母非敲击次数，34072/34048差24待校。下一轮优先从合法替代图像入口或可定位录文取得1592钤八卷的目录、序跋及具体起例；查06428一卷与指掌图，核值辰、律吕、求爻完整流程及34072原字，黄瑞节原著与傅立、祝氏占例为辅助；证据不足不做同输入全流程。保留B230其他未决及B226异文，仅新入口复查；软件冻结、六虚未决、韩国后册仅新入口、私人研习独立。",
+  "next": "B232祝氏新诀及皇极数起例取得另一录文，易极名同位殊、作者自述增作，112×152双向及平方明确三式相合，34072仍未裁；NCL06426A卷首卷一实读未核影像，1592八卷/06428正文未得。下一轮优先定位起例元之元泰例原页（NGJ892411999021495223324附录L1001附近）及校正中间缺数，按确证规则进行分两/既济图角色卦序与梅花对照；另查祝泌六壬大占宋刻影钞及题名版本，联动六壬仅证据索引；傅立叙事不计效验。保留B231黄瑞节、季本原页等未决；软件冻结、六虚未决、韩国后册仅新入口、私人研习独立。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -584,11 +586,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b231_pending",
+    "status": "b232_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "36e9877e98aba7e542ae72f6968988b1db1f8c73",
-      "run": 49127466120,
+      "commit": "071a1022954fd5c492a0510aa72160c2b183f4b5",
+      "run": 49127831057,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -626,21 +628,20 @@
     }
   },
   "last_batch": {
-    "id": "B231",
-    "kind": "zhu_qian_witness_and_sound_input",
-    "public_audit": "docs/ZHU-QIAN-WITNESS-AND-SOUND-INPUT-B231.json",
-    "new_sources": 11,
-    "updated_sources": 2,
-    "updated_questions": 5,
+    "id": "B232",
+    "kind": "zhu_qishu_arithmetic_cross_liu_ren",
+    "public_audit": "docs/ZHU-QISHU-ARITHMETIC-CROSS-LIU-REN-B232.json",
+    "new_sources": 10,
+    "updated_sources": 3,
+    "updated_questions": 6,
     "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
     "updated_cases": 0,
-    "current_target_images": 2,
-    "context_images": 1,
+    "current_target_images": 0,
     "actual_js_checks": 6,
-    "prior_ci": 49127466120,
-    "ci": "b231_pending"
+    "prior_ci": 49127831057,
+    "ci": "b232_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -826,5 +827,6 @@
   "verification_receipt_audit_B228": "翼传外篇两章及四库第二录文、隋晋书目、直斋、洞林辑本、说理会编第二录文及学案补遗实际取数；8组端点爻差、8命题与6结构检查，天问同卷关联；未核目标原图或翼传原序，无独立新古本、规则、案例或效验。",
   "verification_receipt_audit_B229": "文明4、庆应2目标影像现场重获，宋史及季本、懒真子录文；4假说分层、4结构检查；无新古本、作者定案或效验。未完整采时。",
   "verification_receipt_audit_B230": "实际墓志、闻见录19、朱子语类65/67、清刘绍攽卷首卷12、王植引黄瑞节及提要；10来源含2检索线索，9命题、5比较字段及5结构检查。原页0、祝黄原书未取、无新独立实物或效验。耗时未完整采集。",
-  "verification_receipt_audit_B231": "3馆目3对应首页缩图（2目标1封面），5录文来源；8命题、4形式算式、6结构检查。3原PDF及4后页缩图失败；原序和完整同输入复算未得。未改软件或裁传承/效验。耗时未完整采集。"
+  "verification_receipt_audit_B231": "3馆目3对应首页缩图（2目标1封面），5录文来源；8命题、4形式算式、6结构检查。3原PDF及4后页缩图失败；原序和完整同输入复算未得。未改软件或裁传承/效验。耗时未完整采集。",
+  "verification_receipt_audit_B232": "新诀、起例、NCL06426A两录文及阮元/府志/辍耕录实读，10来源含1检索线索，8命题、4算式（3相合1未决）、6检查，六壬固定提交限定台账检索。原页0，无新独立实物、规则或效验。耗时未完整采集。"
 }
