@@ -1,0 +1,811 @@
+{
+  "schema": "meihua-task-specific-control-weather-response-b282",
+  "date": "2026-12-14",
+  "prior": {
+    "head": "593fe4966efe167a619fe9bd0d7340130c9925fe",
+    "tree": "f488985e0fdbd1af3837c53afefb7816e1a0cd38",
+    "tree_entries": 648,
+    "open_pr": 0,
+    "ci": 49243183013,
+    "conclusion": "success"
+  },
+  "sources": [
+    "MH-S-0004",
+    "MH-S-0006",
+    "MH-S-0032"
+  ],
+  "images": [
+    {
+      "pageIndex": 62,
+      "ref": "turn973240view0",
+      "scope": "卷二9天时不分体用"
+    },
+    {
+      "pageIndex": 63,
+      "ref": "turn973240view1",
+      "scope": "卷二10坤兌之土春雨澤，另见坤艮两并；坎在艮上及兌上"
+    },
+    {
+      "pageIndex": 64,
+      "ref": "turn188843view3",
+      "scope": "卷二11久雨得艮止、久晴不雨得此亦然；季节条件"
+    },
+    {
+      "pageIndex": 66,
+      "ref": "turn973240view2",
+      "scope": "卷二13饮食开头体用"
+    },
+    {
+      "pageIndex": 67,
+      "ref": "turn973240view3",
+      "scope": "卷二14饮食有坎酒、兑食"
+    },
+    {
+      "pageIndex": 82,
+      "ref": "turn973240view5",
+      "scope": "卷二29天时外应晴霁日中坤兌为体则吉"
+    },
+    {
+      "pageIndex": 88,
+      "ref": "turn973240view4",
+      "scope": "卷二35不论体用及体用论起"
+    },
+    {
+      "pageIndex": 89,
+      "ref": "turn188843view0",
+      "scope": "卷二36五目标直接制约，天气多、饮食遇/值"
+    },
+    {
+      "pageIndex": 118,
+      "ref": "turn973240view6",
+      "scope": "卷三17饮食篇上下互和生克角色"
+    },
+    {
+      "pageIndex": 57,
+      "ref": "turn188843view1",
+      "scope": "卷二4今日动静用克体却有请，饮食不丰"
+    },
+    {
+      "pageIndex": 24,
+      "ref": "turn188843view2",
+      "scope": "卷一13今日动静卦式及有请不醉（上下文，反馈次页未取）"
+    }
+  ],
+  "transcriptions": [
+    {
+      "id": "MH-S-0006",
+      "ref": "turn275276view0",
+      "range": "L265–266"
+    },
+    {
+      "id": "MH-S-0006",
+      "ref": "turn459631view1",
+      "range": "L319–321"
+    },
+    {
+      "id": "MH-S-0006",
+      "ref": "turn275276view2",
+      "range": "L496–500"
+    },
+    {
+      "id": "MH-S-0006",
+      "ref": "turn459631view2",
+      "range": "L568–577"
+    },
+    {
+      "id": "MH-S-0006",
+      "ref": "turn810906view0",
+      "range": "L287–289"
+    },
+    {
+      "id": "MH-S-0006",
+      "ref": "turn275276view4",
+      "range": "L419–421"
+    },
+    {
+      "id": "MH-S-0006",
+      "ref": "turn810906view1",
+      "range": "L198–211"
+    },
+    {
+      "id": "MH-S-0032",
+      "ref": "turn448548view0",
+      "range": "L134–137"
+    }
+  ],
+  "priorScope": "B135十八占、B193饮食角色、B105多用制约及Q0043外应异文已登记，不重计；本轮新增两类触发词区别、独立合成计数探针、天时正文另处坤兑之土异文定位。",
+  "rules": [
+    {
+      "id": "W1",
+      "task": "天时占",
+      "signal": "巽",
+      "controllers": [
+        "乾",
+        "兑"
+      ],
+      "target": "风",
+      "word": "多"
+    },
+    {
+      "id": "W2",
+      "task": "天时占",
+      "signal": "坎",
+      "controllers": [
+        "坤",
+        "艮"
+      ],
+      "target": "雨",
+      "word": "多"
+    },
+    {
+      "id": "W3",
+      "task": "天时占",
+      "signal": "离",
+      "controllers": [
+        "坎"
+      ],
+      "target": "晴",
+      "word": "多"
+    },
+    {
+      "id": "F1",
+      "task": "饮食",
+      "signal": "坎",
+      "controllers": [
+        "坤",
+        "艮"
+      ],
+      "target": "酒",
+      "word": "遇"
+    },
+    {
+      "id": "F2",
+      "task": "饮食",
+      "signal": "兑",
+      "controllers": [
+        "离"
+      ],
+      "target": "食",
+      "word": "值"
+    }
+  ],
+  "rows": [
+    {
+      "rule": "W1",
+      "signalCount": 0,
+      "controllerCount": 0,
+      "signalPresent": false,
+      "suppressionCandidates": {
+        "encounter": false,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W1",
+      "signalCount": 0,
+      "controllerCount": 2,
+      "signalPresent": false,
+      "suppressionCandidates": {
+        "encounter": false,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W1",
+      "signalCount": 1,
+      "controllerCount": 0,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": false,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W1",
+      "signalCount": 1,
+      "controllerCount": 1,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W1",
+      "signalCount": 1,
+      "controllerCount": 2,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": true,
+        "relativeMany": true
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W1",
+      "signalCount": 2,
+      "controllerCount": 1,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W1",
+      "signalCount": 2,
+      "controllerCount": 2,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": true,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W1",
+      "signalCount": 3,
+      "controllerCount": 2,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": true,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W1",
+      "signalCount": 2,
+      "controllerCount": 3,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": true,
+        "relativeMany": true
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W2",
+      "signalCount": 0,
+      "controllerCount": 0,
+      "signalPresent": false,
+      "suppressionCandidates": {
+        "encounter": false,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W2",
+      "signalCount": 0,
+      "controllerCount": 2,
+      "signalPresent": false,
+      "suppressionCandidates": {
+        "encounter": false,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W2",
+      "signalCount": 1,
+      "controllerCount": 0,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": false,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W2",
+      "signalCount": 1,
+      "controllerCount": 1,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W2",
+      "signalCount": 1,
+      "controllerCount": 2,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": true,
+        "relativeMany": true
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W2",
+      "signalCount": 2,
+      "controllerCount": 1,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W2",
+      "signalCount": 2,
+      "controllerCount": 2,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": true,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W2",
+      "signalCount": 3,
+      "controllerCount": 2,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": true,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W2",
+      "signalCount": 2,
+      "controllerCount": 3,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": true,
+        "relativeMany": true
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W3",
+      "signalCount": 0,
+      "controllerCount": 0,
+      "signalPresent": false,
+      "suppressionCandidates": {
+        "encounter": false,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W3",
+      "signalCount": 0,
+      "controllerCount": 2,
+      "signalPresent": false,
+      "suppressionCandidates": {
+        "encounter": false,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W3",
+      "signalCount": 1,
+      "controllerCount": 0,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": false,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W3",
+      "signalCount": 1,
+      "controllerCount": 1,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W3",
+      "signalCount": 1,
+      "controllerCount": 2,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": true,
+        "relativeMany": true
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W3",
+      "signalCount": 2,
+      "controllerCount": 1,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W3",
+      "signalCount": 2,
+      "controllerCount": 2,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": true,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W3",
+      "signalCount": 3,
+      "controllerCount": 2,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": true,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "W3",
+      "signalCount": 2,
+      "controllerCount": 3,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": true,
+        "relativeMany": true
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "F1",
+      "signalCount": 0,
+      "controllerCount": 0,
+      "signalPresent": false,
+      "suppressionCandidates": {
+        "encounter": false,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "F1",
+      "signalCount": 0,
+      "controllerCount": 2,
+      "signalPresent": false,
+      "suppressionCandidates": {
+        "encounter": false,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "F1",
+      "signalCount": 1,
+      "controllerCount": 0,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": false,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "F1",
+      "signalCount": 1,
+      "controllerCount": 1,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "F1",
+      "signalCount": 1,
+      "controllerCount": 2,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": true,
+        "relativeMany": true
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "F1",
+      "signalCount": 2,
+      "controllerCount": 1,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "F1",
+      "signalCount": 2,
+      "controllerCount": 2,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": true,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "F1",
+      "signalCount": 3,
+      "controllerCount": 2,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": true,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "F1",
+      "signalCount": 2,
+      "controllerCount": 3,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": true,
+        "relativeMany": true
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "F2",
+      "signalCount": 0,
+      "controllerCount": 0,
+      "signalPresent": false,
+      "suppressionCandidates": {
+        "encounter": false,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "F2",
+      "signalCount": 0,
+      "controllerCount": 2,
+      "signalPresent": false,
+      "suppressionCandidates": {
+        "encounter": false,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "F2",
+      "signalCount": 1,
+      "controllerCount": 0,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": false,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "F2",
+      "signalCount": 1,
+      "controllerCount": 1,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "F2",
+      "signalCount": 1,
+      "controllerCount": 2,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": true,
+        "relativeMany": true
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "F2",
+      "signalCount": 2,
+      "controllerCount": 1,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": false,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "F2",
+      "signalCount": 2,
+      "controllerCount": 2,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": true,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "F2",
+      "signalCount": 3,
+      "controllerCount": 2,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": true,
+        "relativeMany": false
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    },
+    {
+      "rule": "F2",
+      "signalCount": 2,
+      "controllerCount": 3,
+      "signalPresent": true,
+      "suppressionCandidates": {
+        "encounter": true,
+        "absoluteMany": true,
+        "relativeMany": true
+      },
+      "scope": "合成计数输入，不保证可由特定卦包产生；阈值仅比较未采纳"
+    }
+  ],
+  "counts": [
+    {
+      "id": "W1",
+      "encounter": 6,
+      "absoluteMany": 4,
+      "relativeMany": 2,
+      "disagreement": 4
+    },
+    {
+      "id": "W2",
+      "encounter": 6,
+      "absoluteMany": 4,
+      "relativeMany": 2,
+      "disagreement": 4
+    },
+    {
+      "id": "W3",
+      "encounter": 6,
+      "absoluteMany": 4,
+      "relativeMany": 2,
+      "disagreement": 4
+    },
+    {
+      "id": "F1",
+      "encounter": 6,
+      "absoluteMany": 4,
+      "relativeMany": 2,
+      "disagreement": 4
+    },
+    {
+      "id": "F2",
+      "encounter": 6,
+      "absoluteMany": 4,
+      "relativeMany": 2,
+      "disagreement": 4
+    }
+  ],
+  "weatherBody": [
+    {
+      "observed": "晴明",
+      "weather": "金",
+      "body": "金",
+      "relation": "比和"
+    },
+    {
+      "observed": "晴明",
+      "weather": "金",
+      "body": "木",
+      "relation": "克体"
+    },
+    {
+      "observed": "雨雪",
+      "weather": "水",
+      "body": "木",
+      "relation": "生体"
+    },
+    {
+      "observed": "雨雪",
+      "weather": "水",
+      "body": "火",
+      "relation": "克体"
+    },
+    {
+      "observed": "日中",
+      "weather": "火",
+      "body": "土",
+      "relation": "生体"
+    },
+    {
+      "observed": "日中",
+      "weather": "火",
+      "body": "金",
+      "relation": "克体"
+    }
+  ],
+  "checks": {
+    "rules5": true,
+    "rows45": true,
+    "weather3": true,
+    "food2": true,
+    "noSignalNoClaim": true,
+    "noController": true,
+    "encounterSuperset": true,
+    "relativeSubset": true,
+    "counts": true,
+    "sameWeatherOpposite": true,
+    "sunTextConflict": true,
+    "clearRoles": true
+  },
+  "findings": [
+    "卷二天时占以天气为目标，不分体用；天时之应则以已观察天气作外应参照体卦，两者方向相反。外应相同可因体卦变化而生/克，不是预测天气。",
+    "体用论三天气制约用多，饮食两制约用遇/值；无统一多的阈值、卦位、强弱或例外优先序。合成9格各规则4格候选不一致，不推现实频率或古法采用。",
+    "文明卷二印10坤兌之土春雨澤，维基及舒淡录文坤艮之土；另印29日中坤兌为体则吉是Q0043旧异文，两处不是同一句，不按五行自洽改字。",
+    "卷二饮食章体用、酒食标记及体用论直接制约并列；今日动静用克体无饮食的通则与有请不丰叙事，邀请不等于饮食获得；非饮食专占，不裁优先序。",
+    "天时冬震取风的论理例与天时占秋冬无制亦非常雷可并列为条件语境，不认为自然界冬季无雷。卷三饮食篇上下互分角色不自动继承天气无体用。"
+  ],
+  "limits": "实际既有文明11幅（10目标1上下文），维基三卷及舒淡天时段；无新增独立古本；未验证预测或现代天气/饮食事实，不作实际建议；私人原稿未实读、首工具UTC未完整采时。"
+}
