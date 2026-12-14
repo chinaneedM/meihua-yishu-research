@@ -1,0 +1,130 @@
+{
+  "schema": "meihua-wuhou-parallel-transcription-section-boundary-b275",
+  "date": "2026-12-14",
+  "base": "dfd63a0e2b6d8a635f8b3c2ab7e4346934513d68",
+  "priorCI": {
+    "run": 49236596049,
+    "conclusion": "success"
+  },
+  "priorWork": [
+    "docs/WUHOU-TEXTUAL-WITNESS-AND-RETURN-B274.json",
+    "docs/RETURN-RECOVERY-TEMPORAL-SEMANTICS-B273.json"
+  ],
+  "newSourceIds": [
+    "MH-S-0611",
+    "MH-S-0612"
+  ],
+  "sections": [
+    {
+      "topic": "卷首",
+      "ngj": "turn956719view1 L11–31",
+      "na": "turn937376view0 L6–18; turn908428view0 L44",
+      "finding": "两录文保留胡献忠源委及署年材料；壬寅/乙卯为序文自署信息，和刻本目录年代须分开。"
+    },
+    {
+      "topic": "正文前段",
+      "ngj": "turn481252view1 L173–177; turn908428view1 L212–225",
+      "na": "turn915468view0 L6–8,248–264,497",
+      "finding": "起五符等术法后转卦象例；同一书的结构中可见不同术法并列。"
+    },
+    {
+      "topic": "体用总诀及十八章开头",
+      "ngj": "turn937376view2 L481–484",
+      "na": "turn464219view3 L1007–1070",
+      "finding": "总诀用互变阶段角色、动静宾主；NA明确天时第一、人事第二。"
+    },
+    {
+      "topic": "交易",
+      "ngj": "turn937376view3 L554–556",
+      "na": "turn464219view2 L1282–1288",
+      "finding": "两录文均用为交易之应、交易成迟；通行本异文沿原台账未裁。"
+    },
+    {
+      "topic": "行人",
+      "ngj": "turn937376view3 L561–563",
+      "na": "turn464219view2 L1304–1309",
+      "finding": "NGJ作不卽归矣，NA作不日即归矣；与B274登记的PDF转录同向，但旧PDF回执本轮未重获。"
+    },
+    {
+      "topic": "失物",
+      "ngj": "turn937376view3 L569–572",
+      "na": "turn464219view2 L1319–1357",
+      "finding": "两录文均终不失、可寻迟得；NA与NGJ都在第十五条。"
+    },
+    {
+      "topic": "收束",
+      "ngj": "turn481252view2 L578–589",
+      "na": "turn464219view0 L1415–1435",
+      "finding": "第十八条后有十八章总结，再转四季旺神；支持文本层面连续，物理装订/版心未证。"
+    }
+  ],
+  "constraints": {
+    "ngjMetadata": {
+      "receipt": "turn937376view4 L106,121–134",
+      "facts": "93页、国图、1615目录、10行21字、左右双边，卷首一卷。目录非目标原页年代鉴定。"
+    },
+    "image": {
+      "targetCount": 0,
+      "failed": [
+        "turn937376view1（PDF打开失败）",
+        "turn481252view3（PDF截图失败）"
+      ],
+      "naBookPage": "turn481252view0（书级页失败，卷首/正文可读）",
+      "physical": "两书号尚未与馆藏实物建立映射，无法判定同本、同版异印、异版、转录关系。"
+    },
+    "furtherLeads": [
+      {
+        "receipt": "turn670150search5",
+        "description": "明万历三十年刻本书目检索线索，未核原始馆目或内容，不计文献见证。"
+      },
+      {
+        "receipt": "turn670150search21",
+        "description": "林家书目对照表检索摘要列305.251、万历43序刊、2册；未核原PDF图，不计已查原始目录。"
+      },
+      {
+        "receipt": "turn670150search26",
+        "description": "蓬左文库目录检索摘要二卷二册、万历43序刊；未核原PDF图，不计已查原始目录。"
+      }
+    ],
+    "noNewPhysical": true
+  },
+  "cross": {
+    "scope": "明确文字关联，不认术法同源",
+    "source": "turn956719view1 L17; turn481252view1 L173–177; turn915468view0 L248–264",
+    "finding": "八门书的序文列大六壬，正文起五符处又明说大六壬依禄取时。仅据录文登记跨术数文献关联，未证明六壬本身采用此处规则或梅花分类由此派生。",
+    "otherRepo": {
+      "repository": "chinaneedM/daliuren-research",
+      "head": "af798f626ec00cf0c3f0398223e51cf37757de96",
+      "file": "docs/SOURCE-REGISTRY-R1.json",
+      "scope": "entries 106项检索题名等内容中的武侯八门神书、胡献忠、起五符，无匹配；未查external_witnesses和全文，不作全库无资料结论。不改其他仓库。"
+    }
+  },
+  "questionIds": [
+    "MH-Q-0001",
+    "MH-Q-0003",
+    "MH-Q-0010",
+    "MH-Q-0039",
+    "MH-Q-0071"
+  ],
+  "checks": {
+    "prior": true,
+    "newIds": true,
+    "questions": true,
+    "priorSources": true,
+    "sections": true,
+    "returnConflict": true,
+    "endMarker": true,
+    "sameBookCode": true,
+    "zeroTarget": true,
+    "physicalUnproved": true,
+    "crossReadOnly": true
+  },
+  "limits": "本轮实际核读两识典书号所涉局部录文及Commons文件元数据；并非全书逐字校勘。目标书影0，独立古籍实物0，旧B274 PDF转录仅历史登记、未重获；NA与NGJ关系未证。目录线索仅搜索摘要，不作为已查馆目。不以同书文字连续断原刻合订归属，不因异文一致裁祖本。私人材料未实际重读，不计推进；不改算法、软件或其他仓库，无新增占验。",
+  "timing": {
+    "firstToolUTC": "2026-12-14T07:40:15.866Z",
+    "recoveryUTC": "2026-12-14T07:40:17.928Z",
+    "sealingUTC": "2026-12-14T07:43:02.103Z",
+    "scope": "工具墙钟非纯推理"
+  },
+  "next": "B275实际取得NA06392卷首及正文另号录文，7组与NGJ对读，支持不日即归、终不失及十八章文本连续；NGJ PDF打开与截图失败，NA书级页失败，馆藏映射及物理版心未证。已登记六壬明确文字关联，六壬库106来源entries定向无匹配（非全库）。下一轮仅当有新合法入口时核NA06392底本馆藏/原页、国图12585目标及万历30书目原始馆目，避免重复失败；否则转回失物反馈期限与生克日期的候选记录设计，保留克应无生体比和断句未决。私人余项仅实际可读才计。现实寻人依真实调查与应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}

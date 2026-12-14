@@ -624,9 +624,11 @@
     "docs/RETURN-RECOVERY-TEMPORAL-SEMANTICS-B273.json",
     "docs/batches/B273-RETURN-RECOVERY-TEMPORAL-SEMANTICS.md",
     "docs/WUHOU-TEXTUAL-WITNESS-AND-RETURN-B274.json",
-    "docs/batches/B274-WUHOU-TEXTUAL-WITNESS-AND-RETURN.md"
+    "docs/batches/B274-WUHOU-TEXTUAL-WITNESS-AND-RETURN.md",
+    "docs/WUHOU-PARALLEL-TRANSCRIPTION-AND-SECTION-BOUNDARY-B275.json",
+    "docs/batches/B275-WUHOU-PARALLEL-TRANSCRIPTION-AND-SECTION-BOUNDARY.md"
   ],
-  "next": "B274发现国家图书馆12585《重刻校增武侯八门神书》馆目1615及第49页PDF检索转录、识典同号录文，两者均终不失而行人比和不日即归/不即归冲突，目标书影失败；东洋文库同题馆目仅线索。下一轮优先核国图12585目标原页第49页、卷首及十八章起止/版心与归属，明确1615目录与目标文字关系，并核行人日字；仅新合法可用入口，若失败则转具体失物反馈期限及生克日期的记录设计，不重复搜索或枚举。克应无生体比和断句未决；私人余项仅实际可读才计。现实寻人依真实调查与应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。",
+  "next": "B275实际取得NA06392卷首及正文另号录文，7组与NGJ对读，支持不日即归、终不失及十八章文本连续；NGJ PDF打开与截图失败，NA书级页失败，馆藏映射及物理版心未证。已登记六壬明确文字关联，六壬库106来源entries定向无匹配（非全库）。下一轮仅当有新合法入口时核NA06392底本馆藏/原页、国图12585目标及万历30书目原始馆目，避免重复失败；否则转回失物反馈期限与生克日期的候选记录设计，保留克应无生体比和断句未决。私人余项仅实际可读才计。现实寻人依真实调查与应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -670,11 +672,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b274_pending",
+    "status": "b275_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "56ab8a61e2e3a1210dfa6dec69f76a863c532652",
-      "run": 49235781587,
+      "commit": "dfd63a0e2b6d8a635f8b3c2ab7e4346934513d68",
+      "run": 49236596049,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -712,20 +714,20 @@
     }
   },
   "last_batch": {
-    "id": "B274",
-    "kind": "wuhou_textual_witness_return",
-    "public_audit": "docs/WUHOU-TEXTUAL-WITNESS-AND-RETURN-B274.json",
-    "new_sources": 3,
-    "updated_sources": 1,
-    "updated_questions": 4,
+    "id": "B275",
+    "kind": "wuhou_parallel_transcription_section_boundary",
+    "public_audit": "docs/WUHOU-PARALLEL-TRANSCRIPTION-AND-SECTION-BOUNDARY-B275.json",
+    "new_sources": 2,
+    "updated_sources": 2,
+    "updated_questions": 5,
     "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
     "updated_cases": 0,
     "current_target_images": 0,
     "actual_js_checks": 11,
-    "prior_ci": 49235781587,
-    "ci": "b274_pending"
+    "prior_ci": 49236596049,
+    "ci": "b275_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -954,5 +956,6 @@
   "verification_receipt_audit_B271": "两站既有录文11目标组、2异文、4具体案例、9合成时间情境、17一致性检查；2来源4问题4案例更新；识典两入口失败、原图0，无新占验、软件变化；私人定向文字复审有推进，细节不公开。",
   "verification_receipt_audit_B272": "三卷维基及中华典藏7目标录文组、11端点7合成反例、16一致性检查；2来源4问题3案例更新；识典两入口失败，原图0，无新增独立占验、规则或软件变化；私人定向文字复审有推进，细节不公开。",
   "verification_receipt_audit_B273": "文明6图庆应3图，7目标2上下文，3既有录文及1现代旁证；5关系5歧义、13一致性检查、4来源4问题。CTP两入口失败，无新独立古本/占验/算法；B272旧回执本轮不可独立追溯，当前实取另记。私人余项定向复审有推进，细节不公开。",
-  "verification_receipt_audit_B274": "新增3来源记录（国图同号双录文和东洋文库馆目），1旧源4问题；6对照行11一致性检查，实际目标原图0，封面1非目标；1615目录不等同目标原文已核，保留行人日字冲突；私人本轮未推进，软件冻结。"
+  "verification_receipt_audit_B274": "新增3来源记录（国图同号双录文和东洋文库馆目），1旧源4问题；6对照行11一致性检查，实际目标原图0，封面1非目标；1615目录不等同目标原文已核，保留行人日字冲突；私人本轮未推进，软件冻结。",
+  "verification_receipt_audit_B275": "2新录文源2既有来源5问题，7组定向对照，11一致性检查。NA书号另列，底本实物独立未证；旧PDF目标原页仍失败，原图0。六壬明确文字关联及其他库来源entries有限检索；无规则、软件、其他仓库变化，私人本轮未推进。"
 }
