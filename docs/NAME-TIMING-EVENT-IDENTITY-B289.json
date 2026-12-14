@@ -1,0 +1,171 @@
+{
+  "schema": "meihua-name-timing-event-identity-b289",
+  "date": "2026-12-14",
+  "prior": {
+    "head": "cd726c401e1bf3d8fbce9e9d0baaa47ece88a24e",
+    "tree": "2fa1cf75ca7b7a9e8c4773f16760db7a8c8b4397",
+    "ci": {
+      "structure": 49270548369,
+      "recovery": 49270548358
+    },
+    "conclusion": "structure success; recovery failure"
+  },
+  "fallback": {
+    "bindingsMatched": 9,
+    "workPaths": 649,
+    "missing": 0,
+    "sourceCount": 618,
+    "openQuestions": 79,
+    "cases": 15,
+    "fullNextRead": true,
+    "p0Read": true
+  },
+  "evidence": [
+    {
+      "id": "MH-S-0036",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "zero": 31,
+      "physical": 32,
+      "receipt": "turn707082view1",
+      "scope": "求名整段；无生体之卦则名无成就；用卦中时序；在任分支；求谋不劳而成",
+      "role": "target"
+    },
+    {
+      "id": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "zero": 67,
+      "physical": 68,
+      "receipt": "turn707082view2",
+      "scope": "求谋成亦有害、不谋而成；求名无剋体之卦则名易就、卦体时序",
+      "role": "target"
+    },
+    {
+      "id": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "zero": 68,
+      "physical": 69,
+      "receipt": "turn707082view3",
+      "scope": "在任惩罚段续、交易比和易成",
+      "role": "target"
+    },
+    {
+      "id": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "zero": 121,
+      "physical": 122,
+      "receipt": "turn636269view2",
+      "scope": "诸事响应歌开篇繁言难记；歌诀语境",
+      "role": "target"
+    },
+    {
+      "id": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "zero": 122,
+      "physical": 123,
+      "receipt": "turn707082view4",
+      "scope": "迟可已、名可求、交易有利必成无后虑",
+      "role": "target"
+    },
+    {
+      "id": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "zero": 69,
+      "physical": 70,
+      "receipt": "turn636269view3",
+      "scope": "后续出行、行人、谒见；非目标",
+      "role": "context"
+    },
+    {
+      "id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "receipt": "turn636269view1 L323–346",
+      "scope": "无克体与卦体时序；现行录文交易用财",
+      "role": "transcription"
+    },
+    {
+      "id": "MH-S-0328",
+      "url": "https://www.mczwl.cn/guji/meihua/mh-119",
+      "receipt": "turn636269view0 L59–64",
+      "scope": "迟可已、名可求、交易语句；现代录文非独立古本",
+      "role": "transcription"
+    },
+    {
+      "url": "https://www.shidianguji.com/zh/book/XYXKRMHYS/chapter/1mmjr2mzx338z",
+      "receipt": "turn707082view0 L215–233",
+      "scope": "求名录文仅见在任分支，无生/无克句未取到；不能以缺录裁异文，非新增古本",
+      "role": "incomplete_transcription"
+    }
+  ],
+  "priorScope": "B133、B136、B190、B191、B288已论无生无克形式并存、剥二比四可达、用卦/卦体时序与成败利害分轴；不重算372组，不重记异文。B288旧回执标识本次不能独立验证其当时工具链；本轮五张文明影像（四目标一上下文）及现代录文重新取得，补证当前观察而不追认上一轮工具调用。B288合成检查slowNotLossNecessity只测试迟且成，不足以证明迟速与财利独立；保留旧记录，本轮不据该检查推出财利结论。",
+  "analysis": [
+    {
+      "topic": "求名无生/无克",
+      "finding": "庆应与文明条件及结果方向不同，旧异文重获，未裁"
+    },
+    {
+      "topic": "应期事件身份",
+      "finding": "庆应无成就后接用卦中时序定日期，日期指向未明；不能擅释为失败日、再次求名日或成名日。文明无克易就后接卦体时序定日期；不能套用至庆应"
+    },
+    {
+      "topic": "分支",
+      "finding": "在任分支的克体日期指向其所论职务风险，不是取得职位日期；不能移植至未在任者"
+    },
+    {
+      "topic": "候选数据约束",
+      "finding": "应期记录须标事件目标、初始状态、文献分支、事件结果与日期语义；结果未明、否定或冲突时不自动输出成名日期。此为研究记录门禁候选，不是裁定古法。"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "A",
+      "initial": "not_incumbent",
+      "event": "appointment",
+      "outcome": "affirmed",
+      "date": "candidate_date",
+      "scope": "name_attainment"
+    },
+    {
+      "id": "B",
+      "initial": "not_incumbent",
+      "event": "appointment",
+      "outcome": "negated",
+      "date": "unresolved",
+      "scope": "unknown_event"
+    },
+    {
+      "id": "C",
+      "initial": "not_incumbent",
+      "event": "appointment",
+      "outcome": "unknown",
+      "date": "unresolved",
+      "scope": "unknown_event"
+    },
+    {
+      "id": "D",
+      "initial": "incumbent",
+      "event": "sanction",
+      "outcome": "candidate",
+      "date": "candidate_date",
+      "scope": "sanction_not_appointment"
+    },
+    {
+      "id": "E",
+      "initial": "not_incumbent",
+      "event": "appointment",
+      "outcome": "conflicting_witnesses",
+      "date": "unresolved",
+      "scope": "unknown_event"
+    }
+  ],
+  "checks": {
+    "unique": true,
+    "affirmedCandidate": true,
+    "negatedNoAttainmentDate": true,
+    "unknownNoAttainmentDate": true,
+    "incumbencyDifferentEvent": true,
+    "conflictNoAttainmentDate": true,
+    "noAutoDateForUnresolved": true,
+    "syntheticOnly": true
+  },
+  "limits": "无新增独立传本、早本歌诀未获；识典求名关键句缺录，不能代替原页。合成样本仅测试语义及数据记录，不是效验、概率或排盘规则。软件冻结、私人余项未推进。"
+}
