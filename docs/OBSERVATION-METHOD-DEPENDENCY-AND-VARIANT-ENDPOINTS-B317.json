@@ -1,0 +1,338 @@
+{
+  "schema": "meihua-observation-method-dependency-and-variant-endpoints-b317",
+  "date": "2026-12-14",
+  "status": "documentary_comparison_and_research_interface_candidate",
+  "prior": {
+    "head": "6c485e7f349125e1fdd1a13ac24a9958f5bab224",
+    "tree": "b76f5de16ba067a12722f3ddfd1934793091c84d",
+    "ci": [
+      49297972988,
+      49297973047
+    ],
+    "conclusion": "success"
+  },
+  "recovery": {
+    "job": 151682343361,
+    "bindingsMatched": 8,
+    "workPaths": 705,
+    "missing": 0,
+    "sourceCount": 633,
+    "openQuestions": 79,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "query": [
+      1002,
+      1202
+    ],
+    "fullNextRead": true,
+    "digestIndependentlyRecomputed": false,
+    "scope": "同对话，协议章程路线及案例blob未变，状态来源问题实际读取，完整NEXT与P0、精确HEAD双CI；B259/B262/B271/B293/B316批次定向复核。"
+  },
+  "reads": [
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "loc": "L401–422,460–495,508–512,584–647",
+      "receipts": [
+        "turn449213view0",
+        "turn449213view2",
+        "turn293331view1",
+        "turn676778view1"
+      ],
+      "scope": "三要序及正文、十应奥论与目论、动静向背静占、洞玄歌"
+    },
+    {
+      "source": "MH-S-0032",
+      "url": "https://www.ztymh.cn/book/4/218",
+      "loc": "L245–271,294–333,379–470",
+      "receipts": [
+        "turn449213view1",
+        "turn293331view3",
+        "turn293331view5"
+      ],
+      "scope": "对应章段与洞玄歌完整目标段"
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+      "loc": "L241–272",
+      "receipts": [
+        "turn350550view1"
+      ],
+      "scope": "坐端、克应诀、万物赋相关时序；作为参照而不重计B271"
+    }
+  ],
+  "failed": [
+    {
+      "source": "MH-S-0157",
+      "url": "https://www.shidianguji.com/book/XYXKRMHYS/chapter/1mmjr2mzx338z",
+      "receipt": "turn350550view0",
+      "limit": "已知失败入口本轮误复试，仍失败，下一轮不复跑；不计研究成果"
+    }
+  ],
+  "interfaces": [
+    {
+      "id": "I1",
+      "method": "洞玄歌独立入宅观察",
+      "evidence": "卷二L608–647；舒淡L391–470",
+      "cast": "not_required_by_passage",
+      "body": "not_explicitly_required",
+      "external": "observed_household_context",
+      "trigger": "入宅观察，不必预设占问",
+      "target": "现状或未来家庭变化，需分开具体目标",
+      "test": "同一观察信息的普通判断基线；现状与未来分别测量",
+      "limits": "歌首有五行，不能说绝对排除五行或卦象；家兴衰不作未经定义的单一端点"
+    },
+    {
+      "id": "I2",
+      "method": "三要直接兆义",
+      "evidence": "卷二L412–422；舒淡L247–259",
+      "cast": "not_explicit_in_local_clause",
+      "body": "not_explicit_in_local_clause",
+      "external": "ears_eyes_mind",
+      "trigger": "占决语境",
+      "target": "预定义事象或吉凶",
+      "test": "同语境直接兆义与普通判断比较",
+      "limits": "仅局部条款未明示体卦，不认定整篇不须起卦"
+    },
+    {
+      "id": "I3",
+      "method": "三要卦应参合",
+      "evidence": "卷二L470–472；舒淡L306–307",
+      "cast": "required_for_combination",
+      "body": "not_explicit_in_local_clause",
+      "external": "available_for_combination",
+      "trigger": "卦与应均有记录",
+      "target": "同端点、阶段或多端点须事前规定",
+      "test": "同事件配对比较卦单独、应单独、卦应合参",
+      "limits": "半吉半凶含义未统一，不重计B294；缺优先级不自动裁决"
+    },
+    {
+      "id": "I4",
+      "method": "十应参体路径",
+      "evidence": "卷二L489–512；舒淡L318–333",
+      "cast": "required_for_body_comparison",
+      "body": "required_for_body_comparison",
+      "external": "relevant_classified_observation",
+      "trigger": "体卦和应项已知",
+      "target": "固定主体/谓词/时窗",
+      "test": "外应直接兆义、参体结果和合断分列",
+      "limits": "十应也保留人事不分卦象五行的条款；不能全篇强制映射"
+    },
+    {
+      "id": "I5",
+      "method": "静占",
+      "evidence": "卷二L595–599；舒淡L386–388",
+      "cast": "required",
+      "body": "required",
+      "external": "explicit_no_hearing_or_seeing",
+      "trigger": "在静室无所闻见",
+      "target": "按全卦年月日旺衰及体用判断",
+      "test": "按预定静占条件作无外应比较臂",
+      "limits": "无所闻见不等于漏记、观察混乱、不想采用或结果后删除；不把未测外应编码中性五行"
+    },
+    {
+      "id": "I6",
+      "method": "万物赋成卦前后",
+      "evidence": "卷三L269–272",
+      "cast": "explicit_two_phase_casting",
+      "body": "not_universal_requirement",
+      "external": "pre_and_post_cast_observations",
+      "trigger": "有成卦时间锚",
+      "target": "该篇称成卦前已生/成卦后未来；与目标发生时序独立登记",
+      "test": "成卦、观察、首次得知结果、冻结的独立时戳",
+      "limits": "不迁移至无成卦锚的洞玄歌；既有B271不重计"
+    }
+  ],
+  "variants": [
+    {
+      "id": "V1",
+      "loc": [
+        "维基L617",
+        "舒淡L409"
+      ],
+      "a": "鬼啼婦歎",
+      "b": "儿啼妇叹",
+      "changed": [
+        "observation_subject"
+      ],
+      "meaning": "鬼啼无法按普通儿童哭声自动编码；儿啼则是可观察主体。未核原图，保留字面与疑文。"
+    },
+    {
+      "id": "V2",
+      "loc": [
+        "维基L633",
+        "舒淡L440–442"
+      ],
+      "a": "牝難司晨…人眷有災厄",
+      "b": "牝鸡早晚鸣…阴盛家消索；中堂犬吠立而啼…人眷有灾厄",
+      "changed": [
+        "observation_entity",
+        "time_condition",
+        "outcome_target",
+        "line_presence"
+      ],
+      "meaning": "维基疑字難不静改；舒淡有鸡与犬两条，鸡的时段与家庭衰落端点、犬的行为与灾厄端点需分。不可从录文差别裁定古本误并或脱句。"
+    },
+    {
+      "id": "V3",
+      "loc": [
+        "维基L634",
+        "舒淡L444"
+      ],
+      "a": "遠行人將至",
+      "b": "远信行人至",
+      "changed": [
+        "outcome_target",
+        "punctuation_candidate"
+      ],
+      "meaning": "远行者抵达，与远信/行人至（句读及并列关系未定）分开；收讯、归来分别设反馈，不把任一事件自动算命中。B316已发现差别，本轮仅结构化。"
+    }
+  ],
+  "fixtures": [
+    {
+      "input": {
+        "method": "house",
+        "cast": false,
+        "observation": "recorded"
+      },
+      "expected": "observation_only_candidate"
+    },
+    {
+      "input": {
+        "method": "house",
+        "cast": false,
+        "observation": "unrecorded"
+      },
+      "expected": "insufficient_observation"
+    },
+    {
+      "input": {
+        "method": "direct",
+        "cast": false,
+        "observation": "recorded"
+      },
+      "expected": "local_direct_candidate"
+    },
+    {
+      "input": {
+        "method": "static",
+        "cast": true,
+        "quiet": true,
+        "observation": "explicit_none"
+      },
+      "expected": "static_candidate"
+    },
+    {
+      "input": {
+        "method": "static",
+        "cast": true,
+        "quiet": true,
+        "observation": "unrecorded"
+      },
+      "expected": "static_condition_unproven"
+    },
+    {
+      "input": {
+        "method": "static",
+        "cast": true,
+        "quiet": false,
+        "observation": "explicit_none"
+      },
+      "expected": "static_condition_unproven"
+    },
+    {
+      "input": {
+        "method": "static",
+        "cast": true,
+        "quiet": true,
+        "observation": "ambiguous"
+      },
+      "expected": "static_condition_unproven"
+    },
+    {
+      "input": {
+        "method": "static",
+        "cast": false,
+        "quiet": true,
+        "observation": "explicit_none"
+      },
+      "expected": "missing_cast"
+    },
+    {
+      "input": {
+        "method": "body_external",
+        "cast": true,
+        "body": true,
+        "observation": "recorded"
+      },
+      "expected": "body_external_candidate"
+    },
+    {
+      "input": {
+        "method": "body_external",
+        "cast": true,
+        "body": false,
+        "observation": "recorded"
+      },
+      "expected": "missing_body_reference"
+    },
+    {
+      "input": {
+        "method": "body_external",
+        "cast": true,
+        "body": true,
+        "observation": "explicit_none"
+      },
+      "expected": "insufficient_observation"
+    },
+    {
+      "input": {
+        "method": "two_phase",
+        "cast": false,
+        "timeKnown": true
+      },
+      "expected": "missing_time_anchor"
+    },
+    {
+      "input": {
+        "method": "two_phase",
+        "cast": true,
+        "timeKnown": false
+      },
+      "expected": "missing_time_anchor"
+    },
+    {
+      "input": {
+        "method": "two_phase",
+        "cast": true,
+        "timeKnown": true
+      },
+      "expected": "time_partition_candidate"
+    }
+  ],
+  "checks": {
+    "actualJS": 21,
+    "synthetic": 14
+  },
+  "priorDependencies": [
+    "B259 external reference roles",
+    "B262 suppression and scope",
+    "B271 information time",
+    "B293 response classification",
+    "B294 mixed outcome dimensions",
+    "B300 task-specific baselines",
+    "B316 contextual adaptation"
+  ],
+  "limits": [
+    "两既有网站来源、三目标文本组；原图0、底本关系未核。三语义差异组为本轮端点结构化，不宣称首发现；远信及犬条已在B316记录。",
+    "接口依赖为现代研究记录门槛，非古法算法、非古人实验设计；局部无明确体卦依赖并非证明整篇可无卦。",
+    "不把缺失外应编码为比和或无影响；静占候选仅在文本条件满足时登记，不表示已证明预测能力。",
+    "对疾病、家庭灾祸等古籍内容仅作史料研究，不作现实诊断或因果归因；无真实占验、无软件或私人进度。"
+  ],
+  "next": "B317实核2既有来源3目标文本组，6方法依赖接口、3洞玄歌语义差异组、14合成门禁情境及21检查；三要局部直接兆义不等于整篇无卦、十应参体路径与不分五行人事分离、静室无闻见与漏记/不采用分离、洞玄独立观察不强加成卦时间锚；鬼/儿、牝難与牝鸡犬吠、远行人/远信行人保留录文候选。下一轮优先审洞玄歌中现状、未来事件、风险与可干预条件的端点类型及现代化适配，定向核墙缺、瓦堕、炊烟、鼠、犬鸡等实际文本，区分普通风险信息与兆义附加预测；选一个可复核非医疗非寻人任务做事前记录草案及对照，不实施试验、不推效验；不重计既有B316/B317语义异文。早本歌诀及韩国正文仅新合法入口再开，不复跑枚举。失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}
