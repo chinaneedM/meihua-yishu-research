@@ -1,0 +1,166 @@
+{
+  "schema": "meihua-transaction-name-modality-and-outcome-b288",
+  "date": "2026-12-14",
+  "prior": {
+    "head": "efa955370570b15fdf4a489a2f52b094386472c3",
+    "tree": "4d9af189ada74f0a402cfaee0562b8fa356c5dc5",
+    "ci": [
+      49269074515,
+      49269074676
+    ],
+    "conclusion": "success"
+  },
+  "recovery": {
+    "job": 151582341653,
+    "receipt": "PASS",
+    "query": "PASS",
+    "nextDigest": "52b797429fd04c591308d1232319064eaefbc817ab3f304a269d36cfa8ac597a",
+    "scope": "实际CI日志、前轮完整NEXT及本轮实读权威状态/P0；无独立摘要复算"
+  },
+  "evidence": [
+    {
+      "id": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "images": [
+        {
+          "zero": 67,
+          "physical": 68,
+          "receipt": "turn540611view0",
+          "scope": "卷二印14 求谋、求名；成亦有害、不谋而成、求名迟成及在任分支"
+        },
+        {
+          "zero": 68,
+          "physical": 69,
+          "receipt": "turn540611view1",
+          "scope": "卷二印15 求名末句、求财、交易；交易之应、体克用成迟、比和易成"
+        },
+        {
+          "zero": 121,
+          "physical": 122,
+          "receipt": "turn719178view0",
+          "scope": "卷三印20 诸事响应歌起首及婚姻饮食跨页"
+        },
+        {
+          "zero": 122,
+          "physical": 123,
+          "receipt": "turn719178view1",
+          "scope": "卷三印21 求谋、求名、求财、交易歌诀；迟可已、名可求、比和生体有利必成无后虑"
+        }
+      ],
+      "context": [
+        {
+          "zero": 69,
+          "physical": 70,
+          "receipt": "turn540611view2",
+          "scope": "卷二印16 出行行人，非新目标"
+        }
+      ]
+    },
+    {
+      "id": "MH-S-0328",
+      "url": "https://www.mczwl.cn/guji/meihua/mh-119",
+      "receipt": "turn109623view2 L59–64, L104",
+      "scope": "现代录文歌诀相应四项；注释保留可已疑义，非独立古本"
+    }
+  ],
+  "priorScope": "B015/B016/B135/B136/B192/B212/B287及Q0039既有交易异文、求谋已/以、无生/无克、成败/财利/迟速分账均不重计；本轮重点是歌诀和散文的语气强度及初始状态/后续风险的独立记录。",
+  "rows": [
+    {
+      "topic": "求谋",
+      "relation": "用克体",
+      "prose": "不成，成后亦可能有害",
+      "verse": "未专列",
+      "analysis": "条件性成后有害不是成功保证；文明与电子录文的谋亦有害异读既有，保留"
+    },
+    {
+      "topic": "求谋",
+      "relation": "体克用",
+      "prose": "可成但迟",
+      "verse": "迟可已",
+      "analysis": "已/以的字形与语义分离，文明此次目验已，不据单本排除可以或径判停止"
+    },
+    {
+      "topic": "求名",
+      "relation": "体克用",
+      "prose": "可成但迟",
+      "verse": "可求",
+      "analysis": "可求未给成事时间，不能视作即刻成功；可求是许可、可行性或行动建议候选"
+    },
+    {
+      "topic": "求名",
+      "relation": "用克体",
+      "prose": "未得名者不成；在任者另论职务损害",
+      "verse": "未专列",
+      "analysis": "初始状态是规则适用条件；不能把在任者失职与求职失败当同一端点"
+    },
+    {
+      "topic": "交易",
+      "relation": "体克用",
+      "prose": "成交迟",
+      "verse": "未专列",
+      "analysis": "无财利明示；不可从成交迟推出利润或由歌诀未列推出失败；旧Q0039不重计"
+    },
+    {
+      "topic": "交易",
+      "relation": "用生体",
+      "prose": "即时成交并有财",
+      "verse": "有利、必成、无后虑",
+      "analysis": "两段所含维度不同；即时与必成不等价，未明说后患不等于保证无后患"
+    },
+    {
+      "topic": "交易",
+      "relation": "比和",
+      "prose": "易成交",
+      "verse": "有利、必成、无后虑",
+      "analysis": "易与必量化强度不同，歌诀增加财利及后续维度；非经效验的概率"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "N1",
+      "canPursue": true,
+      "success": false,
+      "slow": null,
+      "benefit": null,
+      "afterRisk": null,
+      "incumbent": false
+    },
+    {
+      "id": "T1",
+      "canPursue": null,
+      "success": true,
+      "slow": true,
+      "benefit": false,
+      "afterRisk": null,
+      "incumbent": null
+    },
+    {
+      "id": "T2",
+      "canPursue": null,
+      "success": true,
+      "slow": false,
+      "benefit": true,
+      "afterRisk": true,
+      "incumbent": null
+    },
+    {
+      "id": "N2",
+      "canPursue": null,
+      "success": null,
+      "slow": null,
+      "benefit": null,
+      "afterRisk": true,
+      "incumbent": true
+    }
+  ],
+  "checks": {
+    "unique": true,
+    "permissionNotSuccess": true,
+    "slowNotLossNecessity": true,
+    "successNotProfit": true,
+    "profitNotRiskFree": true,
+    "unknownNotFalse": true,
+    "incumbencySeparate": true
+  },
+  "limits": "合成反例只作语义约束，不是现实预测效验或概率。原页为既有文明见证重获，非新独立版本；未获早本歌诀或庆应求名新原页，不裁异文。现代录文非底本。私人余项未推进，软件既有冻结保留。"
+}
