@@ -1,0 +1,240 @@
+{
+  "schema": "meihua-dejutang-zhuji-catalogue-and-edition-identity-b349",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "2cb9dd7795f93f79c454eab34ad9f39aa7be7f17",
+    "tree": "debffb575941aca051fce68ca926c42855d89b4a",
+    "ci": [
+      49335592454,
+      49335592201
+    ],
+    "recovery_job": 151816418690,
+    "bindings": 8,
+    "paths": 769,
+    "tree_entries": 788,
+    "missing_paths": 0,
+    "open_prs": 0,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "next_digest_reported": "74ba7450758a8d8ca9a44ddc85af8a1a3b9c690819196e060748d8c78327ee88",
+    "next_digest_independently_recomputed": false
+  },
+  "newSources": [
+    {
+      "id": "MH-S-0701",
+      "url": "https://www.dl-library.net.cn/book/519/-xiaozheng-meihuayi--518984.html",
+      "title": "大连图书馆藏（校正）梅花易數",
+      "kind": "library_catalogue",
+      "date": "清宣統二年（1910）",
+      "locator": "馆方网页L28–35",
+      "assessment": "正式馆目实际读取：五卷、题宋邵雍撰、上海鑄記書局石印、四冊一帙；无索书号或目标页链接显示。不能确认2016整理所用同一实物。",
+      "receipts": [
+        "turn221208view0"
+      ],
+      "access_checked": "2026-12-15",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-0702",
+      "url": "https://zh.wikisource.org/zh-hant/Portal:%E6%95%85%E5%AE%AE%E7%8F%8D%E6%9C%AC%E5%8F%A2%E5%88%8A",
+      "title": "故宮珍本叢刊目录第415册",
+      "kind": "secondary_collection_contents",
+      "date": "清德聚堂刊本（目录著录）",
+      "locator": "L517，415册首书",
+      "assessment": "直接取得电子丛刊目录：梅花易数五卷；同册另四书，包括金口诀与大六壬课经集，丛刊合订不表示术法传承。非故宫原始馆目或原图。",
+      "receipts": [
+        "turn357065view1",
+        "turn357065view2"
+      ],
+      "access_checked": "2026-12-15",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-0703",
+      "url": "https://www.guoxuedashi.com/shumu/gj-1075489nd.html",
+      "title": "国学大师首都图书馆藏梅花易数五卷条目检索线索",
+      "kind": "library_catalogue_search_lead",
+      "date": "1910（检索著录）",
+      "locator": "搜索节选，首都图书馆，1册",
+      "assessment": "与大连同刊坊同年五卷，册数不同；直开失败，不能据以确定实物、装订或版印差别。",
+      "receipts": [
+        "turn221208search2",
+        "turn107885view0"
+      ],
+      "access_checked": "2026-12-15",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-0704",
+      "url": "https://www.guoxuedashi.com/shumu/383086d.html",
+      "title": "国学大师梅花观梅拆字数全集铸记本条目检索线索",
+      "kind": "bibliography_search_lead",
+      "date": "1910（检索著录）",
+      "locator": "搜索节选，五卷，上海铸记书局",
+      "assessment": "异题索引；无馆藏定位、直开失败，不作为另一版本或实物。",
+      "receipts": [
+        "turn503671search3",
+        "turn107885view1"
+      ],
+      "access_checked": "2026-12-15",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    }
+  ],
+  "rows": [
+    {
+      "id": "R1",
+      "source": "MH-S-0701",
+      "level": "official_catalogue",
+      "claim": "1910上海铸记石印五卷四册一帙，题宋邵雍",
+      "limit": "无目标图、无可见索书号"
+    },
+    {
+      "id": "R2",
+      "source": "MH-S-0702",
+      "level": "secondary_contents",
+      "claim": "丛刊415册第一书清德聚堂五卷",
+      "limit": "非原始馆目、非目标原页"
+    },
+    {
+      "id": "R3",
+      "source": "MH-S-0703",
+      "level": "search_only",
+      "claim": "首图1册五卷1910铸记",
+      "limit": "直接访问失败，实物未确认"
+    },
+    {
+      "id": "R4",
+      "source": "MH-S-0704",
+      "level": "search_only",
+      "claim": "铸记五卷异题索引",
+      "limit": "无馆藏定位、直接访问失败"
+    },
+    {
+      "id": "R5",
+      "source": "MH-S-0700",
+      "level": "search_only",
+      "claim": "2016整理本堂本与校本说明",
+      "limit": "直开仍失败，不知具体实物"
+    },
+    {
+      "id": "R6",
+      "source": "MH-S-0009",
+      "level": "secondary_discussion",
+      "claim": "韩国抄本与德聚堂刻本可能对应、明末定稿说",
+      "limit": "书格L78实际读取，属转引及推断，非实物证据"
+    }
+  ],
+  "probes": [
+    {
+      "case": "同题同年同坊，四册与一册",
+      "conclusion": "候选同版，不能同物；装订差异与编目差异均未排除"
+    },
+    {
+      "case": "同一丛刊册含梅花与六壬",
+      "conclusion": "现代汇编同册不推出古代同源"
+    },
+    {
+      "case": "校注简称与现代馆目吻合",
+      "conclusion": "来源归属候选，不证明电子文本来自该整理本"
+    },
+    {
+      "case": "德聚堂同号或同名",
+      "conclusion": "不能据名确认明抄为清刊定稿或直接祖本"
+    },
+    {
+      "case": "1910刊年早于1925文明",
+      "conclusion": "可排序版本著录年代，不推出直接翻刻关系"
+    },
+    {
+      "case": "古籍原刊目标页缺失",
+      "conclusion": "三组异文维持未决"
+    }
+  ],
+  "priorVariants": [
+    {
+      "note": 14,
+      "variants": [
+        "体",
+        "火"
+      ]
+    },
+    {
+      "note": 15,
+      "variants": [
+        "司",
+        "事"
+      ]
+    },
+    {
+      "note": 16,
+      "variants": [
+        "水",
+        "木"
+      ]
+    }
+  ],
+  "target_images": 0,
+  "independent_new_text_witnesses": 0,
+  "checks": {
+    "actual_js_checks": 10,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "T1",
+        "pass": true
+      },
+      {
+        "id": "T2",
+        "pass": true
+      },
+      {
+        "id": "T3",
+        "pass": true
+      },
+      {
+        "id": "T4",
+        "pass": true
+      },
+      {
+        "id": "T5",
+        "pass": true
+      },
+      {
+        "id": "T6",
+        "pass": true
+      },
+      {
+        "id": "T7",
+        "pass": true
+      },
+      {
+        "id": "T8",
+        "pass": true
+      },
+      {
+        "id": "T9",
+        "pass": true
+      },
+      {
+        "id": "T10",
+        "pass": true
+      }
+    ],
+    "scope": "目录层级与记录一致性，不是古籍校勘或占验"
+  },
+  "limits": [
+    "两原刊目标页未得，B348图及校注未在B349独立重获，既有异文不重新计数。",
+    "2016馆目与国学大师两入口直接访问失败，书商正文空白，不作为新实物。",
+    "原刊年、题署作者、编目册数、传承分别建证，不裁定祖本或实际效验。",
+    "私人余项未推进，软件保持冻结；未改其他仓。"
+  ],
+  "next": "B349取得大连正式馆目1910上海铸记五卷四册一帙、故宫珍本丛刊415目录德聚堂五卷；首图1册及异题索引仅检索，2016整理馆目直开仍失败，书格旧源关于德聚堂对应关系为假说。两原刊十大应及体/火目标页均未获，封存待新免费合法原页，避免重复检索。下一轮转克应无生体比和断句：定向原页与录文、上下文作用域及反事实探针，不能据同形字或断句擅裁术法。未找到独立跨术数同段，日辰操作数、姿态主体未闭合，不建算法。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}
