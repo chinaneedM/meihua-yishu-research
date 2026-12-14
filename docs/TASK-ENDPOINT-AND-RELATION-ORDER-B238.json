@@ -1,0 +1,276 @@
+{
+  "schema": "meihua-task-endpoint-and-relation-order-b238",
+  "date": "2026-12-14",
+  "base": "b1fa4998c53e23590721db8261cd7db64d8a958e",
+  "priorCI": {
+    "run": 49209568739,
+    "conclusion": "success"
+  },
+  "priorWork": [
+    "docs/EIGHTEEN-DOMAIN-RELATION-MATRIX-B211.json",
+    "docs/CONFLICT-RULE-SENSITIVITY-B133.json",
+    "docs/PROSPECTIVE-EVALUATION-DESIGN-R1.json"
+  ],
+  "actualCoverage": {
+    "transcriptions": [
+      {
+        "source": "MH-S-0006",
+        "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+        "receipts": [
+          "turn763192view0",
+          "turn328479view0",
+          "turn328479view1",
+          "turn328479view2",
+          "turn763192view2",
+          "turn763192view3"
+        ]
+      },
+      {
+        "source": "MH-S-0006",
+        "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+        "receipts": [
+          "turn763192view1"
+        ]
+      },
+      {
+        "source": "MH-S-0007",
+        "url": "https://www.shidianguji.com/zh/book/7398438943139561524/chapter/1kbmc0gwj26fv",
+        "receipts": [
+          "turn458049view2"
+        ]
+      }
+    ],
+    "targetImages": 0
+  },
+  "relationNotation": {
+    "S": "用生体",
+    "H": "比和",
+    "C": "体克用"
+  },
+  "rows": [
+    {
+      "task": "天时",
+      "line": 265,
+      "relation": null,
+      "endpoint": [
+        "天气状态"
+      ],
+      "observation": "明示不分体用，不能映射固定五关系吉凶序。"
+    },
+    {
+      "task": "人事",
+      "line": 271,
+      "relation": "C",
+      "endpoint": [
+        "一般事态评价"
+      ],
+      "observation": "体克用作吉；参照一般规则，未明定五关系严格大小次序。"
+    },
+    {
+      "task": "婚姻",
+      "line": 290,
+      "relation": "C",
+      "endpoint": [
+        "是否成",
+        "成事时间"
+      ],
+      "observation": "可成而迟；历史描述，非现实婚姻建议。"
+    },
+    {
+      "task": "饮食",
+      "line": 319,
+      "relation": "C",
+      "endpoint": [
+        "阻滞"
+      ],
+      "observation": "体克用作有阻；不能与人事体克用吉直接等价。"
+    },
+    {
+      "task": "求谋",
+      "line": 327,
+      "relation": "C",
+      "endpoint": [
+        "是否成",
+        "成事时间"
+      ],
+      "observation": "可成但迟；成败与速度分别记录。"
+    },
+    {
+      "task": "行人",
+      "line": 359,
+      "relation": "S",
+      "endpoint": [
+        "是否归",
+        "归期"
+      ],
+      "observation": "即归是时间词，非明确定长窗口；在外情况为另一输出。"
+    },
+    {
+      "task": "失物",
+      "line": 372,
+      "relation": "H",
+      "endpoint": [
+        "物是否真实遗失"
+      ],
+      "observation": "原文比和物不失；不等价于已经遗失后必然找回。"
+    },
+    {
+      "task": "失物",
+      "line": 372,
+      "relation": "S",
+      "endpoint": [
+        "寻找难易"
+      ],
+      "observation": "易寻不是明确的截至日期、找回概率或保证。"
+    },
+    {
+      "task": "官讼",
+      "line": 388,
+      "relation": "H",
+      "endpoint": [
+        "争议结果",
+        "和解"
+      ],
+      "observation": "原文明确比和最吉；并提调和，与统一严格S>H排序不相容。历史语义，不作现实法律判断。"
+    }
+  ],
+  "findings": [
+    {
+      "claim": "五关系是方向标签；一般体用诀没有明确规定正向三类的统一严格全序。",
+      "refs": [
+        "MH-S-0006",
+        "MH-S-0007"
+      ],
+      "locator": "卷二L224；季本L30–31",
+      "status": "text_scope"
+    },
+    {
+      "claim": "若把一般体克用吉定义为一律无阻，会与饮食占明确有阻不相容；有阻不是绝对不成，两终点不得混同。",
+      "refs": [
+        "MH-S-0006"
+      ],
+      "locator": "L271,L319,L327",
+      "status": "conditional_counterexample"
+    },
+    {
+      "claim": "若假定用生体严格高于比和且各类通用，则官讼比和最吉至少不允许该严格次序直接作为原文规则。",
+      "refs": [
+        "MH-S-0006"
+      ],
+      "locator": "L388",
+      "status": "ordering_counterexample"
+    },
+    {
+      "claim": "失物物不失、寻找难易、找回与时间可相互区分；不得将这些古籍定性词直接转成数值概率。",
+      "refs": [
+        "MH-S-0006"
+      ],
+      "locator": "L372–374",
+      "status": "endpoint_separation"
+    },
+    {
+      "claim": "用吉变凶与用凶变吉为阶段候选；卷三变为终应与卦用最紧均需保留，不推出同一全局权重。",
+      "refs": [
+        "MH-S-0006",
+        "MH-S-0007"
+      ],
+      "locator": "卷三L218–222；季本L30–31",
+      "status": "stage_scope"
+    }
+  ],
+  "synthetic": {
+    "scope": "8人工构造的结果记录，纯评分逻辑而非占卜事件；7日为合成示例参数，无古籍依据，不采用为默认",
+    "plan": [
+      {
+        "id": "E1",
+        "task": "求谋",
+        "result": "成",
+        "days": 2,
+        "deadline": 7,
+        "windowKnown": true,
+        "eventEver": "observed_yes",
+        "byDeadline": "yes"
+      },
+      {
+        "id": "E2",
+        "task": "求谋",
+        "result": "成",
+        "days": 12,
+        "deadline": 7,
+        "windowKnown": true,
+        "eventEver": "observed_yes",
+        "byDeadline": "no"
+      },
+      {
+        "id": "E3",
+        "task": "求谋",
+        "result": "观察期内未成",
+        "days": null,
+        "deadline": 7,
+        "windowKnown": true,
+        "eventEver": "unknown",
+        "byDeadline": "no"
+      },
+      {
+        "id": "E4",
+        "task": "求谋",
+        "result": "未知",
+        "days": null,
+        "deadline": 7,
+        "windowKnown": false,
+        "eventEver": "unknown",
+        "byDeadline": "unknown"
+      }
+    ],
+    "lost": [
+      {
+        "id": "L1",
+        "knownLost": false,
+        "found": null,
+        "followupKnown": true,
+        "notLost": "yes",
+        "recovered": "not_applicable"
+      },
+      {
+        "id": "L2",
+        "knownLost": true,
+        "found": true,
+        "followupKnown": true,
+        "notLost": "no",
+        "recovered": "yes"
+      },
+      {
+        "id": "L3",
+        "knownLost": true,
+        "found": false,
+        "followupKnown": true,
+        "notLost": "no",
+        "recovered": "no_by_horizon"
+      },
+      {
+        "id": "L4",
+        "knownLost": true,
+        "found": null,
+        "followupKnown": false,
+        "notLost": "no",
+        "recovered": "unknown"
+      }
+    ]
+  },
+  "checks": {
+    "uniqueSources": true,
+    "refs": true,
+    "taskRows": true,
+    "weatherNoRelation": true,
+    "roleConflict": true,
+    "strictOrderNotUniversal": true,
+    "sameObservedDifferentDeadline": true,
+    "unknownNotFailure": true,
+    "notLostNotRecovery": true,
+    "missingFollowupSeparate": true,
+    "priorBatch": true,
+    "questionRefs": true
+  },
+  "limits": "原有B211 85格不重复计为新；本轮为定向语义和评价端点对照。无原页、新独立见证、新占验、规则采纳或软件变化；未完整采时。历史断语不用于现实法律、医疗或风险决策。",
+  "next": "B238按任务终点审计体用关系的普遍排序假说，9条定向对照、5命题、8合成记录；先辨对象、目标与阶段，未采用定量规则。下一轮继续私人研习残余复审并在私人渠道讨论，独立推进分类占的多端点、应期窗口与取象候选约束（优先求谋/谒见/失物/行人，沿B211/B212与B043不重复计证）；仅有新合法影像入口时重启季本异文。皇极除一/256、六壬四课日干/1883、黄瑞节、六虚未决、韩国后册仅新入口，软件冻结。"
+}
