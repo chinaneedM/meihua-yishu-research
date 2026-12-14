@@ -1,0 +1,205 @@
+{
+  "schema": "meihua-time-basis-calendar-projection-b247",
+  "date": "2026-12-14",
+  "base": "4967a37d421cbe19f5fffdae2f1f8bc3c713fd42",
+  "priorCI": {
+    "run": 49216747531,
+    "conclusion": "success"
+  },
+  "evidence": [
+    {
+      "id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+      "scope": "年月日時起例、物數、聲音、為人占、占動靜物，电子录文 L261–358",
+      "finding": "年/月/日取上卦，加入时数取下卦动爻；原段明列地支数，未规定现代时区、地方平/视太阳时或现代换日算法。"
+    },
+    {
+      "id": "MH-S-0075",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷076",
+      "scope": "皇祐漏刻 L155–187，电子点校录文；天问12CZ旧原图定位",
+      "finding": "一日百刻，时正4+1/6刻，交次时8+2/6刻；折合分别60和120现代分钟仅为等分单位换算。季节箭与日出时辰不是同一变量。"
+    },
+    {
+      "id": "MH-S-0096",
+      "url": "https://www.shidianguji.com/zh/book/NGJ892312001039712281115/chapter/1luiuj1iti59y",
+      "scope": "识典《御制曆象考成》上编卷四 L83–88,106–121，电子录文",
+      "finding": "平时与用时分列，两项时差；南北纬差影响昼夜长度，东西经差影响同一节气的地方钟面时刻。原录文有转录错字，未核原图。"
+    },
+    {
+      "id": "MH-S-0131",
+      "url": "https://zh.wikisource.org/wiki/元史/卷055",
+      "scope": "点校本《授时曆经下》步中星 L184–198；与四库本登记分版本",
+      "finding": "大都北极高度与冬夏昼夜数据按地点记载；夏至昼6184.08万分日折百刻61.8408，非统一所有地理位置。九服目标正文未在本轮重新定位。"
+    }
+  ],
+  "crossTradition": [
+    {
+      "repo": "chinaneedM/ziwei-bazi-model",
+      "commit": "ce5acf8d7f719ec67a99bfb69301bb38719af208",
+      "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-12-ZIWEI-SONGSHI-HUANGYOU-ARROW-THRESHOLD-DISCRETIZATION-CZ.md",
+      "scope": "本轮核读旧原页回执render009–011、014的记录；未取原图，时刻分数与箭离散化不同层"
+    },
+    {
+      "repo": "chinaneedM/ziwei-bazi-model",
+      "commit": "ce5acf8d7f719ec67a99bfb69301bb38719af208",
+      "path": "docs/FUSION-CHART-HISTORICAL-PROVENANCE-AUDIT-BATCH-12-ZIWEI-YUANSHI-V56-SHOUSHI-DAYNIGHT-FRACTION-PHYSICAL-COLLATION-CX.md",
+      "scope": "旧回执render123–124的记录实读；不足一刻留分，非丢弃分秒；未取原图"
+    },
+    {
+      "repo": "chinaneedM/daliuren-research",
+      "commit": "8831cc1beceb8349cbf5a2cf9b514c31fb445522",
+      "path": "docs/SOURCE-REGISTRY-R1.json",
+      "scope": "实际读取主台账，定向核读六壬鑰相关登记（DLR-SRC-0018）；未取古本原页、未证时基。六壬旧B233–234边界记录只作待核线索；不迁移。"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "clock": "civil_standard",
+      "date": "authority_calendar",
+      "distinguish": "同一地点不同标准时政策、同一事件原始钟面与偏移"
+    },
+    {
+      "id": "H2",
+      "clock": "local_mean_solar",
+      "date": "authority_calendar",
+      "distinguish": "经差，排除视平时差与时辰相位混淆"
+    },
+    {
+      "id": "H3",
+      "clock": "local_apparent_solar",
+      "date": "authority_calendar",
+      "distinguish": "同经度不同季节的时差，在时支边界附近与H2对照"
+    },
+    {
+      "id": "H4",
+      "clock": "local_apparent_solar",
+      "date": "basis_clock_date_label",
+      "distinguish": "午夜附近跨日，对比同一官历日期和移动后的日期标签；并非独立重算地方朔望历"
+    },
+    {
+      "id": "H5",
+      "clock": "undetermined",
+      "date": "independently_recomputed_local_lunisolar",
+      "distinguish": "另有历史历日或历书发行证据才进入比较；不在本次数值网格内"
+    }
+  ],
+  "formal": {
+    "scope": "合成固定年数5月数6日数15；每组标准钟面1440整数分钟；均时差恒定只是实验输入，不是实历或统计频率；日期标签候选15±1，不涉及跨月闰月、交节或晚子时。现代示意子时23:00至01:00，其他相位未裁。",
+    "rows": [
+      {
+        "mean": -40,
+        "eot": 12,
+        "apparent": -28,
+        "minutes": 1440,
+        "clockBranchDiff": {
+          "civilMean": 480,
+          "civilApparent": 336,
+          "meanApparent": 144
+        },
+        "civilApparentProjection": {
+          "same": 1076,
+          "hourOnly": 336,
+          "dateOnly": 28,
+          "both": 0
+        },
+        "datePolicyChartDiff": 28,
+        "upperDiffAcrossDatePolicy": 28
+      },
+      {
+        "mean": 40,
+        "eot": -12,
+        "apparent": 28,
+        "minutes": 1440,
+        "clockBranchDiff": {
+          "civilMean": 480,
+          "civilApparent": 336,
+          "meanApparent": 144
+        },
+        "civilApparentProjection": {
+          "same": 1076,
+          "hourOnly": 336,
+          "dateOnly": 28,
+          "both": 0
+        },
+        "datePolicyChartDiff": 28,
+        "upperDiffAcrossDatePolicy": 28
+      },
+      {
+        "mean": 20,
+        "eot": 15,
+        "apparent": 35,
+        "minutes": 1440,
+        "clockBranchDiff": {
+          "civilMean": 240,
+          "civilApparent": 420,
+          "meanApparent": 180
+        },
+        "civilApparentProjection": {
+          "same": 985,
+          "hourOnly": 420,
+          "dateOnly": 35,
+          "both": 0
+        },
+        "datePolicyChartDiff": 35,
+        "upperDiffAcrossDatePolicy": 35
+      },
+      {
+        "mean": -20,
+        "eot": -15,
+        "apparent": -35,
+        "minutes": 1440,
+        "clockBranchDiff": {
+          "civilMean": 240,
+          "civilApparent": 420,
+          "meanApparent": 180
+        },
+        "civilApparentProjection": {
+          "same": 985,
+          "hourOnly": 420,
+          "dateOnly": 35,
+          "both": 0
+        },
+        "datePolicyChartDiff": 35,
+        "upperDiffAcrossDatePolicy": 35
+      },
+      {
+        "mean": 0,
+        "eot": 0,
+        "apparent": 0,
+        "minutes": 1440,
+        "clockBranchDiff": {
+          "civilMean": 0,
+          "civilApparent": 0,
+          "meanApparent": 0
+        },
+        "civilApparentProjection": {
+          "same": 1440,
+          "hourOnly": 0,
+          "dateOnly": 0,
+          "both": 0
+        },
+        "datePolicyChartDiff": 0,
+        "upperDiffAcrossDatePolicy": 0
+      }
+    ],
+    "executedMinuteScenarios": 7200,
+    "branchComparisons": 21600,
+    "checks": {
+      "rowsCount": true,
+      "minuteCount": true,
+      "hourDifference": true,
+      "meanDifference": true,
+      "equationDifference": true,
+      "dateShift": true,
+      "upperShift": true,
+      "zeroControl": true,
+      "sourceResolution": true,
+      "openQuestions": true,
+      "songUnits": true,
+      "priorBatch": true
+    }
+  },
+  "limits": "实际新增古籍原图0、独立实物0、真实占验0；清代识典仅录文，CTEXT下卷一直开失败；元史九服未重定位。跨库采用B246固定历史快照并读到既有记录，不宣称外仓最新HEAD或独立原页复验。未改软件、未推进私人原稿复审，未完整采时。",
+  "next": "B247重查梅花卷一起例、宋史皇祐漏刻、历象考成上四及元史卷55大都昼夜电子录文；结合天问12CZ/12CX固定旧回执及六壬时制旁证范围，分别识别时支/日历标签/物理节气。下一轮优先追索历日跨午夜的具体官历原页、地方时刻跨日标注与梅花早本用时证据；六壬大占四课日干1883与贵人边界分别验证，不移植规则。私人研习残余独立复审。黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚仍未决；软件冻结。"
+}

@@ -568,9 +568,11 @@
     "docs/HUANG-XINGLI-COMPILATION-TRANSMISSION-B245.json",
     "docs/batches/B245-HUANG-XINGLI-COMPILATION-TRANSMISSION.md",
     "docs/CROSS-TRADITION-CHAPTER-LOCATOR-B246.json",
-    "docs/batches/B246-CROSS-TRADITION-CHAPTER-LOCATOR.md"
+    "docs/batches/B246-CROSS-TRADITION-CHAPTER-LOCATOR.md",
+    "docs/TIME-BASIS-CALENDAR-PROJECTION-B247.json",
+    "docs/batches/B247-TIME-BASIS-CALENDAR-PROJECTION.md"
   ],
-  "next": "B246三库固定提交、主台账及天问3分片26条实读，7章段关联含1负匹配；B198旧关联不重复计证，天问12CP/CZ/CX及CI原图定位可共享但未重获。下一轮优先直接复查既有梅花时辰边界、官颁历日与地方天文时间分层，结合天问已定位原页及六壬相关公开记录，明确可检验的时间基准竞争候选；不由地方昼夜漏刻推出真太阳时规则。私人研习残余独立复审。黄瑞节/祝氏钤/34072/除一256、六壬四课日干1883、季本及韩后册、Q0037、六虚仍未决；软件冻结。",
+  "next": "B247重查梅花卷一起例、宋史皇祐漏刻、历象考成上四及元史卷55大都昼夜电子录文；结合天问12CZ/12CX固定旧回执及六壬时制旁证范围，分别识别时支/日历标签/物理节气。下一轮优先追索历日跨午夜的具体官历原页、地方时刻跨日标注与梅花早本用时证据；六壬大占四课日干1883与贵人边界分别验证，不移植规则。私人研习残余独立复审。黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚仍未决；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -614,11 +616,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b246_pending",
+    "status": "b247_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "b41d9ddf33e053504627a4298a7a7ec114c390e6",
-      "run": 49216105870,
+      "commit": "4967a37d421cbe19f5fffdae2f1f8bc3c713fd42",
+      "run": 49216747531,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -656,20 +658,20 @@
     }
   },
   "last_batch": {
-    "id": "B246",
-    "kind": "cross_tradition_chapter_locator",
-    "public_audit": "docs/CROSS-TRADITION-CHAPTER-LOCATOR-B246.json",
+    "id": "B247",
+    "kind": "time_basis_calendar_projection",
+    "public_audit": "docs/TIME-BASIS-CALENDAR-PROJECTION-B247.json",
     "new_sources": 0,
     "updated_sources": 4,
-    "updated_questions": 5,
+    "updated_questions": 3,
     "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
     "updated_cases": 0,
     "current_target_images": 0,
     "actual_js_checks": 12,
-    "prior_ci": 49216105870,
-    "ci": "b246_pending"
+    "prior_ci": 49216747531,
+    "ci": "b247_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -870,5 +872,6 @@
   "verification_receipt_audit_B243": "3旧原图、2现代新来源、6旧来源、3问题；6假设单动、13一致性检查。韩及庆应目标未得，原典异文未决，软件冻结。私人独立复审细节不公开。",
   "verification_receipt_audit_B244": "8來源新增含3同書章節及3書目類、2舊來源、4問題，5命題及4既有數算術，12結構檢查；元刊目標原頁0，不計古本/術法/占驗，私人獨立不公開。",
   "verification_receipt_audit_B245": "8来源新增、3旧来源、4问题、5命题及3定向录文对照，10结构检查；目标原页0，不计新实物、术法或占验。私人余项本轮未推进，软件冻结。",
-  "verification_receipt_audit_B246": "三库固定提交、3天问分片26条、7关联含1负匹配，4来源及5问题更新，12一致性检查；旧回执非新图，未新增古籍、算法或占验；私人独立复审不公开。"
+  "verification_receipt_audit_B246": "三库固定提交、3天问分片26条、7关联含1负匹配，4来源及5问题更新，12一致性检查；旧回执非新图，未新增古籍、算法或占验；私人独立复审不公开。",
+  "verification_receipt_audit_B247": "四组电子录文、两天问旧原页回执、六壬定向台账；5合成组7200分钟、21600双实现时支对照、12一致性检查，4来源3问题更新；无新原页、实物、规则、占验或软件改动，私人余项未推进。"
 }
