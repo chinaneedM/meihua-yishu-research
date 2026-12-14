@@ -1,0 +1,362 @@
+{
+  "schema": "meihua-traveller-local-reference-and-return-b356",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "21e88be06ba3b409694e4b98fdbcada5b25ef6b7",
+    "tree": "d4c3fc2e80b55f4b5b655e833ab69111d07110a2",
+    "ci": [
+      49340426109,
+      49340425939
+    ],
+    "recovery_job": 151833862411,
+    "bindings": 8,
+    "paths": 783,
+    "query": [
+      1112,
+      1334
+    ],
+    "open_prs": 0,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "priorDependencies": [
+    "B147",
+    "B159",
+    "B273",
+    "B350",
+    "B355"
+  ],
+  "images": [
+    {
+      "source": "MH-S-0004",
+      "zero": 69,
+      "print": "卷二16",
+      "ref": "turn477613view1",
+      "scope": "出行末、行人全段、谒见"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 32,
+      "physical": 33,
+      "ref": "turn477613view2",
+      "scope": "出行、行人全段；行人之体明确，体后乘旺前一字暂不强读"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 122,
+      "print": "卷三21",
+      "ref": "turn477613view3",
+      "scope": "行人歌，咸远恒迟升不回、艮阻坎险"
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "ref": "turn607152view0",
+      "loc": "卷二L355–361"
+    },
+    {
+      "source": "MH-S-0032",
+      "ref": "turn477613view0",
+      "loc": "L203–207"
+    }
+  ],
+  "rows": [
+    {
+      "id": "R1",
+      "topic": "角色",
+      "civil": "以體為主，用為行人",
+      "keio": "以體為所占之人，用為出行之人",
+      "axis": "原始角色，非后续全局换体"
+    },
+    {
+      "id": "R2",
+      "topic": "体克用",
+      "civil": "行人歸遲",
+      "keio": "行人遲歸",
+      "axis": "归返迟速"
+    },
+    {
+      "id": "R3",
+      "topic": "用克体",
+      "civil": "行人不歸",
+      "keio": "行人不歸",
+      "axis": "否定断语，期限未明"
+    },
+    {
+      "id": "R4",
+      "topic": "体生用",
+      "civil": "行人未歸",
+      "keio": "行人未至",
+      "axis": "当前或问期内未到，不等永久不归"
+    },
+    {
+      "id": "R5",
+      "topic": "用生体",
+      "civil": "行人即歸",
+      "keio": "行人即至",
+      "axis": "即的时间尺度未明"
+    },
+    {
+      "id": "R6",
+      "topic": "比和",
+      "civil": "歸期不日矣",
+      "keio": "歸期不日至矣（至字暂读）",
+      "axis": "近期倾向，无固定时长"
+    },
+    {
+      "id": "R7",
+      "topic": "在外参照",
+      "civil": "又以用卦為行人之盈旺",
+      "keio": "又以用卦為行人之體…乘旺",
+      "wiki": "又以用卦看行人在外之情況",
+      "shudan": "又以用卦為行人之盛旺",
+      "axis": "局部观察参照，未给全局换体或重起卦指令"
+    },
+    {
+      "id": "R8",
+      "topic": "在外生克",
+      "civil": "逢生在外順快。逢衰受剋。在外災殃。",
+      "keio": "逢生在外順快，逢衰受克在外殃（殃前细字未全校）",
+      "axis": "用卦逢生与衰受克；衰受克是合取还是列举未定，不作现实安危判断"
+    },
+    {
+      "id": "R9",
+      "topic": "在外类象",
+      "civil": "震多不寧、艮多有阻、坎有險難、兌主紛爭之應也",
+      "keio": "震多不寧、艮多有阻、坎多險難、兌有紛爭",
+      "axis": "卦槽、数量及风险语义未裁，不可用于现实定位或安危"
+    },
+    {
+      "id": "R10",
+      "topic": "歌诀一般",
+      "civil": "行人剋用必來遲，生體比和人即至",
+      "axis": "原主方关系及迟速，B273既有证据不重计"
+    },
+    {
+      "id": "R11",
+      "topic": "歌诀特殊",
+      "civil": "咸遠恒遲升不回，艮阻坎險君須記",
+      "axis": "特殊卦名与经卦标签同列，独立下一轮；不裁一般体用优先级"
+    }
+  ],
+  "probes": [
+    {
+      "id": "P1",
+      "body": "金",
+      "use": "土",
+      "other": "火",
+      "returnRelation": "他生参照",
+      "bodyToUseRelation": "参照生他",
+      "externalToBody": "他克参照",
+      "externalToTraveller": "他生参照"
+    },
+    {
+      "id": "P2",
+      "body": "木",
+      "use": "金",
+      "other": "土",
+      "returnRelation": "他克参照",
+      "bodyToUseRelation": "参照克他",
+      "externalToBody": "参照克他",
+      "externalToTraveller": "他生参照"
+    },
+    {
+      "id": "P3",
+      "body": "水",
+      "use": "木",
+      "other": "火",
+      "returnRelation": "参照生他",
+      "bodyToUseRelation": "他生参照",
+      "externalToBody": "参照克他",
+      "externalToTraveller": "参照生他"
+    },
+    {
+      "id": "P4",
+      "body": "土",
+      "use": "木",
+      "other": "金",
+      "returnRelation": "他克参照",
+      "bodyToUseRelation": "参照克他",
+      "externalToBody": "参照生他",
+      "externalToTraveller": "他克参照"
+    },
+    {
+      "id": "P5",
+      "body": "木",
+      "use": "木",
+      "other": "水",
+      "returnRelation": "比和",
+      "bodyToUseRelation": "比和",
+      "externalToBody": "他生参照",
+      "externalToTraveller": "他生参照"
+    },
+    {
+      "id": "P6",
+      "body": "火",
+      "use": "金",
+      "other": "木",
+      "returnRelation": "参照克他",
+      "bodyToUseRelation": "他克参照",
+      "externalToBody": "他生参照",
+      "externalToTraveller": "参照克他"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "F1",
+      "at": "away",
+      "departed": true,
+      "returned": false,
+      "status": "ordinary",
+      "known": true
+    },
+    {
+      "id": "F2",
+      "at": "home",
+      "departed": true,
+      "returned": true,
+      "status": "ordinary",
+      "known": true
+    },
+    {
+      "id": "F3",
+      "at": "away",
+      "departed": true,
+      "returned": false,
+      "status": "delay",
+      "known": true
+    },
+    {
+      "id": "F4",
+      "at": "home",
+      "departed": false,
+      "returned": false,
+      "status": "not_applicable",
+      "known": true
+    },
+    {
+      "id": "F5",
+      "at": "unknown",
+      "departed": true,
+      "returned": null,
+      "status": "unknown",
+      "known": false
+    },
+    {
+      "id": "F6",
+      "at": "away",
+      "departed": true,
+      "returned": false,
+      "status": "unknown",
+      "known": true
+    }
+  ],
+  "scope": [
+    {
+      "id": "S1",
+      "reference": "original_body",
+      "returnCheck": true,
+      "travellerCheck": false
+    },
+    {
+      "id": "S2",
+      "reference": "original_use",
+      "returnCheck": false,
+      "travellerCheck": true
+    },
+    {
+      "id": "S3",
+      "reference": "original_use",
+      "returnCheck": true,
+      "travellerCheck": true,
+      "unsupported": true
+    }
+  ],
+  "findings": [
+    "庆应以体为所占之人、用为出行之人，后以用卦为行人之体；文明为主、行人、盈旺，维基在外情况，舒淡盛旺。原角色与局部观察对象分开，不默认重新排卦或全局交换。",
+    "方向关系的参照一改，生我可变我生，克我可变我克；第三五行对两参照的关系也可变。6探针为人为五行三元组，不是实际卦结构或占验。",
+    "在外情况与归返状态不必同轴；未离开不属于未归事件，已知在外不等已知在外具体情况，信息未知不当作负面。",
+    "衰受克的合取/列举、克来自何槽、震艮坎兑的作用位置、特殊卦名覆盖关系未裁。"
+  ],
+  "checks": {
+    "actual_js_checks": 16,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "C01",
+        "pass": true
+      },
+      {
+        "id": "C02",
+        "pass": true
+      },
+      {
+        "id": "C03",
+        "pass": true
+      },
+      {
+        "id": "C04",
+        "pass": true
+      },
+      {
+        "id": "C05",
+        "pass": true
+      },
+      {
+        "id": "C06",
+        "pass": true
+      },
+      {
+        "id": "C07",
+        "pass": true
+      },
+      {
+        "id": "C08",
+        "pass": true
+      },
+      {
+        "id": "C09",
+        "pass": true
+      },
+      {
+        "id": "C10",
+        "pass": true
+      },
+      {
+        "id": "C11",
+        "pass": true
+      },
+      {
+        "id": "C12",
+        "pass": true
+      },
+      {
+        "id": "C13",
+        "pass": true
+      },
+      {
+        "id": "C14",
+        "pass": true
+      },
+      {
+        "id": "C15",
+        "pass": true
+      },
+      {
+        "id": "C16",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "三原页皆旧见证，B147已见行人之体不作为新发现计；庆应体后乘旺前字、殃前细字及不日至的至仍暂读。",
+    "本轮六关系六状态三参照为逻辑探针，无真实对象、位置、安危或效验推断；不适用于现实失联人员搜寻。",
+    "未新增来源、规则、软件、私人进度或跨仓写入。"
+  ],
+  "next": "B356实际文明69/122及庆应32三旧原页、维基卷二舒淡卷二；11条款6有向关系6行程状态3参照探针16检查。庆应以用卦为行人之体/文明盈旺/舒淡盛旺/维基在外情况，B147旧证重获不重计；局部观察参照不推出全局换体，衰受克、其他卦槽及在外状态反馈未知仍未裁。下一轮核行人响应歌咸远恒迟升不回及艮阻坎险，核三卦名与经卦作用位置、卦义及体用一般条件间的冲突；先实际原页及录文，既有归期B159/B273/B350不重复；绝不用于现实寻人、安危或定位。德聚堂/铸记目标页封存待新入口。未找到独立跨术数同段，日辰操作数、姿态主体未闭合，不建算法。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和的时间候选域与比和日具体取期未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}
