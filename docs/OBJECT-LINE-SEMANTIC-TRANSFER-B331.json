@@ -1,0 +1,371 @@
+{
+  "schema": "meihua-object-line-semantic-transfer-b331",
+  "date": "2026-12-14",
+  "prior": {
+    "head": "8a06f9789c99c6e75c6febedc451a42401656ac5",
+    "tree": "3e29b3a6813b1d7928fb774eff33a6b4da12dc87",
+    "ci": [
+      49315004186,
+      49315004303
+    ],
+    "recovery_job": 151742486583,
+    "bindings": 8,
+    "paths": 733,
+    "queries": [
+      1047,
+      1256
+    ],
+    "next_digest_reported": "a880a08d6672b0228d58e1557fbb6062d2b9c184a2419a5bb3ca63a48eac2fb1",
+    "next_digest_independently_recomputed": false
+  },
+  "priorDependencies": [
+    "B214",
+    "B217",
+    "B330"
+  ],
+  "newSources": [
+    {
+      "id": "MH-S-0665",
+      "kind": "classical_text",
+      "title": "《周易传义附录》四库全书本卷二象占辨析",
+      "url": "https://zh.wikisource.org/zh/周易傳義附録_(四庫全書本)/卷02",
+      "locator": "L727–746",
+      "assessment": "乾初九潜龙与勿用分属象、占辞；坤六五黄裳与元吉亦分；六二与六四的象占关系并非统一机械切分。",
+      "receipts": [
+        "turn928719view0"
+      ],
+      "date": "具体电子底本年代未独立校定",
+      "access_checked": "2026-12-14",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-0666",
+      "kind": "classical_text",
+      "title": "《周易正义》乾卦王弼注及孔颖达疏",
+      "url": "https://zh.wikisource.org/wiki/周易正義/01乾",
+      "locator": "L129–141,159–163,195–214",
+      "assessment": "乾四爻的人事、天道分层；勿用与潜藏、渊与自试、亢与时极有别于物品材质、永久失效。",
+      "receipts": [
+        "turn454953view3"
+      ],
+      "date": "具体电子底本年代未独立校定",
+      "access_checked": "2026-12-14",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-0667",
+      "kind": "classical_text",
+      "title": "李鼎祚《周易集解》卷一乾卦诸注",
+      "url": "https://zh.wikisource.org/wiki/周易集解_(李鼎祚)/卷一",
+      "locator": "L119–135,286–316",
+      "assessment": "崔憬待时、马融阳气、干宝未被时用及郑玄田为地道；区别行动限制、时机、场景和对象属性。",
+      "receipts": [
+        "turn454953view4"
+      ],
+      "date": "具体电子底本年代未独立校定",
+      "access_checked": "2026-12-14",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-0668",
+      "kind": "modern_transcription",
+      "title": "《梅花易数》占物类例电子录文（getziwei）",
+      "url": "https://getziwei.com/library/meihua-yishu/68",
+      "locator": "L13–21",
+      "assessment": "成卦观爻辞、不能决察八卦；下文另有用卦有用无用与体用生克判断；未明示前段一律用爻、冲突排序或永久失效定义。电子底本不明，非新增独立古本。",
+      "receipts": [
+        "turn928719view2"
+      ],
+      "date": "具体电子底本年代未独立校定",
+      "access_checked": "2026-12-14",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    }
+  ],
+  "reads": [
+    {
+      "source": "MH-S-0664",
+      "ref": "turn454953view1",
+      "loc": "L168–174",
+      "scope": "囊作心藏知之比、慎不害"
+    },
+    {
+      "source": "MH-S-0125",
+      "ref": "turn928719view3",
+      "loc": "L1012–1016",
+      "scope": "现代白话将勿用释为眼下用不上；只作现代解释"
+    }
+  ],
+  "rows": [
+    {
+      "anchor": "乾初九",
+      "originalRole": "行动/时机",
+      "targetAxis": "用途",
+      "limit": "不可用不等于永久损坏",
+      "sources": [
+        "MH-S-0665",
+        "MH-S-0667"
+      ]
+    },
+    {
+      "anchor": "乾九二",
+      "originalRole": "显现/场景",
+      "targetAxis": "位置或来源",
+      "limit": "田中不等于田产，位置与产地需分开",
+      "sources": [
+        "MH-S-0666",
+        "MH-S-0667"
+      ]
+    },
+    {
+      "anchor": "乾九四",
+      "originalRole": "进退/试探",
+      "targetAxis": "位置或来源",
+      "limit": "水中不等于水生或水制",
+      "sources": [
+        "MH-S-0666"
+      ]
+    },
+    {
+      "anchor": "乾上九",
+      "originalRole": "过极/行动风险",
+      "targetAxis": "废弃状态",
+      "limit": "有悔不蕴含不可修复",
+      "sources": [
+        "MH-S-0666"
+      ]
+    },
+    {
+      "anchor": "坤六二",
+      "originalRole": "敬义/德行",
+      "targetAxis": "形状及尺寸",
+      "limit": "方、直、大分别记录，大需基准",
+      "sources": [
+        "MH-S-0665"
+      ]
+    },
+    {
+      "anchor": "坤六四",
+      "originalRole": "谨慎/闭藏",
+      "targetAxis": "包装状态",
+      "limit": "包裹物与包裹材料/容器分开",
+      "sources": [
+        "MH-S-0664"
+      ]
+    },
+    {
+      "anchor": "坤六五",
+      "originalRole": "象与占辞分离",
+      "targetAxis": "颜色及物类",
+      "limit": "黄色与衣物为两个可分别验证的谓词；元吉非颜色",
+      "sources": [
+        "MH-S-0665"
+      ]
+    },
+    {
+      "anchor": "坤上六",
+      "originalRole": "阴阳相伤/天地之杂",
+      "targetAxis": "颜色候选",
+      "limit": "其色/其血及石物句界沿B214/B330未决，不重计",
+      "sources": [
+        "MH-S-0664"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "完整但尚未启用",
+      "capable": true,
+      "broken": false,
+      "irreparable": false,
+      "discarded": false
+    },
+    {
+      "label": "完好但缺适配器",
+      "capable": false,
+      "broken": false,
+      "irreparable": false,
+      "discarded": false
+    },
+    {
+      "label": "故障可修",
+      "capable": false,
+      "broken": true,
+      "irreparable": false,
+      "discarded": false
+    },
+    {
+      "label": "故障不可修但保留",
+      "capable": false,
+      "broken": true,
+      "irreparable": true,
+      "discarded": false
+    },
+    {
+      "label": "仍可用但已废弃",
+      "capable": true,
+      "broken": false,
+      "irreparable": false,
+      "discarded": true
+    },
+    {
+      "label": "损坏并废弃",
+      "capable": false,
+      "broken": true,
+      "irreparable": true,
+      "discarded": true
+    }
+  ],
+  "axisCounterexamples": [
+    {
+      "id": "F",
+      "insideField": true,
+      "fieldOrigin": false
+    },
+    {
+      "id": "G",
+      "insideField": false,
+      "fieldOrigin": true
+    },
+    {
+      "id": "W",
+      "insideWater": true,
+      "aquatic": false
+    },
+    {
+      "id": "A",
+      "insideWater": false,
+      "aquatic": true
+    },
+    {
+      "id": "P",
+      "wrapped": true,
+      "isWrapper": false
+    },
+    {
+      "id": "C",
+      "wrapped": false,
+      "isWrapper": true
+    },
+    {
+      "id": "Y",
+      "yellow": true,
+      "garment": false
+    },
+    {
+      "id": "T",
+      "yellow": false,
+      "garment": true
+    }
+  ],
+  "checks": [
+    {
+      "label": "unique anchors",
+      "actual": 8,
+      "expected": 8
+    },
+    {
+      "label": "dry four and kun four",
+      "actual": [
+        4,
+        4
+      ],
+      "expected": [
+        4,
+        4
+      ]
+    },
+    {
+      "label": "registered references",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "label": "source unique IDs",
+      "actual": 668,
+      "expected": 668
+    },
+    {
+      "label": "scenario nonusable not broken",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "label": "broken not irreparable",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "label": "irreparable not discarded",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "label": "discarded but usable",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "label": "broken but retained",
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "label": "insideField not implies fieldOrigin",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "label": "fieldOrigin not implies insideField",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "label": "insideWater not implies aquatic",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "label": "aquatic not implies insideWater",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "label": "wrapped not implies isWrapper",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "label": "isWrapper not implies wrapped",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "label": "yellow not implies garment",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "label": "garment not implies yellow",
+      "actual": true,
+      "expected": true
+    }
+  ],
+  "findings": [
+    "《周易传义附录》卷二明确区分潜龙/勿用、黄裳/元吉为象与占辞，同时六二及六四象占并非总能机械切分。该区分为语义转换的比较证据，不证梅花直接承袭。",
+    "《周易集解》各注分别以等待时机、阳气潜伏、未被时用等解释勿用；《梅花》物品不可用系跨域转换，既不能以经注否定古法，也不能以古法确认物品永久失效。",
+    "《占物类例》前段说成卦观爻辞，不能决时察八卦；后段另明确用卦判断有用无用。未见前段明言只读用爻，亦未明示爻辞与生克冲突时的统一优先级。此为所查范围，非全书负证。",
+    "田、水的场景不能无条件视为物品产地或材料；直、方、大的属性可分，黄色与衣物可分；包裹状态与包裹物料可分。",
+    "合成反例仅证明谓词逻辑不等价，不是占验、性能评测、临床或真实案例。"
+  ],
+  "limits": [
+    "原图0；既有B214/B217/B330原页与定位不重计。新增电子录文入口不等于独立版本。未核新古本。",
+    "无真实前瞻性反馈，未裁爻辞优先级、作者、成书或直接传承。",
+    "没有新私人复读或软件规则改动；跨库无新增明确文献关联。",
+    "本轮首工具时间未独立记录；工具输出两次超限后改定向读取，不能宣称新对话有界稳定性通过。"
+  ],
+  "next": "B331乾坤语义转换，4新电子入口（非独立古本）、8角色对照、6功能状态和8维度合成反例、17形式检查；朱子象占区分、待时与损坏/废弃不同、位置不等产地、包装不等包装材料、黄与衣物分判。用卦用途条款非前段强制只用爻，冲突优先级未裁。B214/B217旧定位不重计，原图0，无真实效验及软件变化。下一轮沿卷三《观物看变爻为主》《观物用易例》查爻辞对象语义与用卦生克、变侧及互卦的作用范围；优先真实例中明确证据，定向核泰初升及鼎上恒既有例的语义选择和反证，不重计旧排卦，不将全书统一为单一优先级；若无增量转其他未决。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}
