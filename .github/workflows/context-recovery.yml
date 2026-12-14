@@ -19,3 +19,5 @@ jobs:
         run: python3 scripts/context-recovery-r3.py --head "$GITHUB_SHA"
       - name: Verify bounded R1 entrance and exact policy archive
         run: python3 scripts/check-context-entry-r3.py "$GITHUB_SHA"
+      - name: Verify exact-head lossless ledger selection and paging
+        run: python3 scripts/context-query-r3.py --head "$GITHUB_SHA" --verify

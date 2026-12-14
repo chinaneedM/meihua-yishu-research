@@ -18,3 +18,6 @@
 ## 2026-12-14｜R3 第一阶段：精确HEAD有界恢复回执（六壬试点适配）
 
 在固定 HEAD 下运行 `python3 scripts/context-recovery-r3.py --head <完整SHA>`；新独立工作流 `context-recovery.yml` 生成不超过4096 UTF-8字节回执。仅检查八个权威文件的绑定、全部工作文件路径存在性及去重、来源与问题ID去重、开放P0身份、最后批次路径、完整NEXT摘要及长度；不证明来源内容、术理、历史前缀或证据已经完整审阅。以精确HEAD CI和独立工具层绑定核对为准，未通过、缺失或超限时回到权威文件，不以旧回执冒充当前状态。完整NEXT及所有相关未决义务仍需读取，预览不能代替全文。工具层只输出必要字段，禁止整篇状态/台账和工具目录回显；按需定向展开。历史原文、软件冻结、学术和隐私门禁不变。现有结构CI不得被替代。试点仅此第一阶段，未迁移权威状态存储、未证明真实CHAT稳定、未完成R3全部能力。上一段“尚无该脚本或CI”为历史记录，以此新增条款及实际验收为准。
+
+## 2026-12-14｜R3 有界台账选择试点
+固定HEAD下 `python3 scripts/context-query-r3.py --head <完整SHA> --kind state|source|question|case`；非state需精确 `--id`，按需 `--field` 或 `--fields`，长值按 `next_offset` 继续，同一HEAD/选择参数拼接chunk并校验payload_sha256后JSON解码。每页含绑定、长度及偏移，≤4096 UTF-8字节（含换行）；缺页不能当完整值。现有CI增加全量值往返检查，待精确HEAD通过才称技术验收。连接器不能直接运行脚本时工具层定向选择并限幅，不声称自动执行。无数据迁移、主线仍暂停、真实CHAT观察另验；实施记录见 CONTEXT-GOVERNANCE-R3-IMPLEMENTATION.md。
