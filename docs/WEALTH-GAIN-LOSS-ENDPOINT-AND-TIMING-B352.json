@@ -1,0 +1,491 @@
+{
+  "schema": "meihua-wealth-gain-loss-endpoint-and-timing-b352",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "e25885c96d4db8f4a0233da2b656a9b4990c8bcd",
+    "tree": "b05e55144e8642a084112e78286831072f1d2d8c",
+    "ci": [
+      49338056420,
+      49338056187
+    ],
+    "recovery_job": 151825259779,
+    "bindings": 8,
+    "paths": 775,
+    "query": [
+      1108,
+      1329
+    ],
+    "open_prs": 0,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "priorDependencies": [
+    "B155",
+    "B187",
+    "B190",
+    "B339",
+    "B351"
+  ],
+  "images": [
+    {
+      "source": "MH-S-0004",
+      "zero": 68,
+      "print": "卷二15",
+      "ref": "turn968268view2",
+      "scope": "求财两段及交易"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 32,
+      "physical": 33,
+      "ref": "turn968268view3",
+      "scope": "求财首段后直接交易，未见文明第二段"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 113,
+      "print": "卷三12",
+      "ref": "turn968268view4",
+      "scope": "一般吉期、凶期及尺度"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 122,
+      "print": "卷三21",
+      "ref": "turn968268view5",
+      "scope": "求财响应歌"
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "ref": "turn289291view2",
+      "loc": "卷二L338–346"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn968268view0",
+      "loc": "卷三L265,272"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn968268view1",
+      "loc": "卷三L335–338"
+    }
+  ],
+  "rows": [
+    {
+      "id": "R1",
+      "ref": "turn968268view2",
+      "other": "turn968268view3",
+      "relation": "体克用",
+      "endpoint": "有财",
+      "date": "文明增段纳入见财日，庆应未明"
+    },
+    {
+      "id": "R2",
+      "ref": "turn968268view2",
+      "other": "turn968268view3",
+      "relation": "用克体",
+      "endpoint": "无财",
+      "date": "另以克体卦气定破财日；无财与破财不等价"
+    },
+    {
+      "id": "R3",
+      "ref": "turn968268view2",
+      "other": "turn968268view3",
+      "relation": "体生用",
+      "endpoint": "损耗之忧",
+      "date": "文明增段纳入破财日，庆应未明；忧与实损不等价"
+    },
+    {
+      "id": "R4",
+      "ref": "turn968268view2",
+      "other": "turn968268view3",
+      "relation": "用生体",
+      "endpoint": "进益之喜",
+      "date": "共同生体卦气定得财日"
+    },
+    {
+      "id": "R5",
+      "ref": "turn968268view2",
+      "other": "turn968268view3",
+      "relation": "比和",
+      "endpoint": "财利快意",
+      "date": "两本求财段未明示独立比和日期"
+    },
+    {
+      "id": "R6",
+      "ref": "turn968268view4",
+      "relation": "生体及比和",
+      "endpoint": "一般吉期",
+      "date": "年月；寻常事远年近月又近日，不能直接等同现金到账"
+    },
+    {
+      "id": "R7",
+      "ref": "turn968268view5",
+      "relation": "克用、生体、比和",
+      "endpoint": "求财歌称意/有财",
+      "date": "克用日有财字面，未给起点及日标签算法"
+    },
+    {
+      "id": "R8",
+      "ref": "turn968268view2",
+      "relation": "体克用",
+      "endpoint": "交易成迟",
+      "date": "与求财有财及维基交易有财异文分开"
+    },
+    {
+      "id": "R9",
+      "ref": "turn968268view3",
+      "relation": "用克体",
+      "endpoint": "交易即成亦有财",
+      "date": "庆应交易关系排列不同，不自动移入求财"
+    }
+  ],
+  "gates": [
+    {
+      "id": "G1",
+      "baseGain": false,
+      "controlUse": true,
+      "baseLoss": false,
+      "drain": false,
+      "bi": false,
+      "basicGain": false,
+      "basicLoss": false,
+      "orGain": true,
+      "orLoss": false,
+      "andGain": false,
+      "andLoss": false,
+      "biGeneralGood": false,
+      "biSpecificReceiptDate": null
+    },
+    {
+      "id": "G2",
+      "baseGain": true,
+      "controlUse": false,
+      "baseLoss": false,
+      "drain": true,
+      "bi": false,
+      "basicGain": true,
+      "basicLoss": false,
+      "orGain": true,
+      "orLoss": true,
+      "andGain": false,
+      "andLoss": false,
+      "biGeneralGood": false,
+      "biSpecificReceiptDate": null
+    },
+    {
+      "id": "G3",
+      "baseGain": true,
+      "controlUse": true,
+      "baseLoss": true,
+      "drain": true,
+      "bi": false,
+      "basicGain": true,
+      "basicLoss": true,
+      "orGain": true,
+      "orLoss": true,
+      "andGain": true,
+      "andLoss": true,
+      "biGeneralGood": false,
+      "biSpecificReceiptDate": null
+    },
+    {
+      "id": "G4",
+      "baseGain": false,
+      "controlUse": false,
+      "baseLoss": false,
+      "drain": false,
+      "bi": true,
+      "basicGain": false,
+      "basicLoss": false,
+      "orGain": false,
+      "orLoss": false,
+      "andGain": false,
+      "andLoss": false,
+      "biGeneralGood": true,
+      "biSpecificReceiptDate": null
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "F1",
+      "gain": [
+        {
+          "d": 2,
+          "v": 100
+        }
+      ],
+      "loss": [],
+      "targetReceived": true,
+      "note": "仅入账",
+      "G": 100,
+      "L": 0,
+      "net": 100,
+      "hasGain": true,
+      "hasLoss": false,
+      "firstGain": 2,
+      "firstLoss": null
+    },
+    {
+      "id": "F2",
+      "gain": [],
+      "loss": [],
+      "targetReceived": false,
+      "note": "未得财不等于破财",
+      "G": 0,
+      "L": 0,
+      "net": 0,
+      "hasGain": false,
+      "hasLoss": false,
+      "firstGain": null,
+      "firstLoss": null
+    },
+    {
+      "id": "F3",
+      "gain": [],
+      "loss": [
+        {
+          "d": 1,
+          "v": 100
+        }
+      ],
+      "targetReceived": false,
+      "note": "未得且损失",
+      "G": 0,
+      "L": 100,
+      "net": -100,
+      "hasGain": false,
+      "hasLoss": true,
+      "firstGain": null,
+      "firstLoss": 1
+    },
+    {
+      "id": "F4",
+      "gain": [
+        {
+          "d": 2,
+          "v": 100
+        }
+      ],
+      "loss": [
+        {
+          "d": 5,
+          "v": 40
+        }
+      ],
+      "targetReceived": true,
+      "note": "先得后损仍净正",
+      "G": 100,
+      "L": 40,
+      "net": 60,
+      "hasGain": true,
+      "hasLoss": true,
+      "firstGain": 2,
+      "firstLoss": 5
+    },
+    {
+      "id": "F5",
+      "gain": [
+        {
+          "d": 2,
+          "v": 40
+        }
+      ],
+      "loss": [
+        {
+          "d": 5,
+          "v": 100
+        }
+      ],
+      "targetReceived": true,
+      "note": "先得后损却净负",
+      "G": 40,
+      "L": 100,
+      "net": -60,
+      "hasGain": true,
+      "hasLoss": true,
+      "firstGain": 2,
+      "firstLoss": 5
+    },
+    {
+      "id": "F6",
+      "gain": [
+        {
+          "d": 2,
+          "v": 100
+        }
+      ],
+      "loss": [
+        {
+          "d": 5,
+          "v": 100
+        }
+      ],
+      "targetReceived": true,
+      "note": "有得有失净零",
+      "G": 100,
+      "L": 100,
+      "net": 0,
+      "hasGain": true,
+      "hasLoss": true,
+      "firstGain": 2,
+      "firstLoss": 5
+    },
+    {
+      "id": "F7",
+      "gain": [
+        {
+          "d": 5,
+          "v": 100
+        }
+      ],
+      "loss": [
+        {
+          "d": 2,
+          "v": 40
+        }
+      ],
+      "targetReceived": true,
+      "note": "先损后得与F4净额相同",
+      "G": 100,
+      "L": 40,
+      "net": 60,
+      "hasGain": true,
+      "hasLoss": true,
+      "firstGain": 5,
+      "firstLoss": 2
+    },
+    {
+      "id": "F8",
+      "gain": [
+        {
+          "d": 2,
+          "v": 100
+        }
+      ],
+      "loss": [
+        {
+          "d": 2,
+          "v": 40
+        }
+      ],
+      "targetReceived": true,
+      "note": "同日入账和损失可共存，非古法日期集合预测",
+      "G": 100,
+      "L": 40,
+      "net": 60,
+      "hasGain": true,
+      "hasLoss": true,
+      "firstGain": 2,
+      "firstLoss": 2
+    },
+    {
+      "id": "F9",
+      "gain": [
+        {
+          "d": 2,
+          "v": 100
+        }
+      ],
+      "loss": [],
+      "targetReceived": false,
+      "note": "其他收入不等于目标款到账",
+      "G": 100,
+      "L": 0,
+      "net": 100,
+      "hasGain": true,
+      "hasLoss": false,
+      "firstGain": 2,
+      "firstLoss": null
+    }
+  ],
+  "findings": [
+    "两本首段基本关系与生体得财/克体破财日期一致；文明第二段实际存在、庆应目标页接交易。及字列举或合取未定，不直接采并集为规则。",
+    "文明交易首关系写交易成迟，维基交易有财；非求财字面可移用，列下一批独立问题。",
+    "合成事件以入账、损失、净额、目标款及时间顺序独立；得财/破财并存不决定净收益。仅是现代评价端点设计，不是古法金额或财务预测。",
+    "比和为财利快意，克应篇一般吉期含比和，求财段具体日期未明；不得由一般吉期推实际到账。"
+  ],
+  "checks": {
+    "actual_js_checks": 16,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "T01",
+        "pass": true
+      },
+      {
+        "id": "T02",
+        "pass": true
+      },
+      {
+        "id": "T03",
+        "pass": true
+      },
+      {
+        "id": "T04",
+        "pass": true
+      },
+      {
+        "id": "T05",
+        "pass": true
+      },
+      {
+        "id": "T06",
+        "pass": true
+      },
+      {
+        "id": "T07",
+        "pass": true
+      },
+      {
+        "id": "T08",
+        "pass": true
+      },
+      {
+        "id": "T09",
+        "pass": true
+      },
+      {
+        "id": "T10",
+        "pass": true
+      },
+      {
+        "id": "T11",
+        "pass": true
+      },
+      {
+        "id": "T12",
+        "pass": true
+      },
+      {
+        "id": "T13",
+        "pass": true
+      },
+      {
+        "id": "T14",
+        "pass": true
+      },
+      {
+        "id": "T15",
+        "pass": true
+      },
+      {
+        "id": "T16",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "4幅均既有实物页，无新独立古本；B155全域372结果仅旧记录，不重跑；B351旧外部回执未独立重获。",
+    "9现金事件人为构造，无真实金额、投资决策或占验；4条件是定向探针非新全域统计，未知不等于否定。",
+    "未裁古法日期、及字作用域及候选优先级；未修改软件或私人研习。"
+  ],
+  "next": "B352实取文明68/113/122、庆应32四既有原页及维基卷二三，9条款9合成现金事件4条件探针16检查；B155全域及字歧义不重计。无财≠破财、进益/损耗忧不等于到账实损，比和一般吉期不推出特定得财日；两类事件可共存且净额符号、顺序、目标款分别未知，原文未给金额/净额或优先级。下一轮转交易占两本关系异文及交易成就与获利端点：核庆应体生用迟成、体克用难成、用克体即成有财，与文明及维基体克用交易成迟/有财异文、歌诀比较，优先原页，勿重跑B187/B190。德聚堂/铸记目标页封存待新入口。未找到独立跨术数同段，日辰操作数、姿态主体未闭合，不建算法。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和的时间候选域与比和日具体取期未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}
