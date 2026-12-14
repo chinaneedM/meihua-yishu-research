@@ -544,9 +544,11 @@
     "docs/ZHU-LIUREN-DAY-BOUNDARY-B233.json",
     "docs/batches/B233-ZHU-LIUREN-DAY-BOUNDARY.md",
     "docs/ZHU-TONGSHU-DECODE-DAY-STEM-B234.json",
-    "docs/batches/B234-ZHU-TONGSHU-DECODE-DAY-STEM.md"
+    "docs/batches/B234-ZHU-TONGSHU-DECODE-DAY-STEM.md",
+    "docs/ZHU-GUAYI-CROSS-TABLE-B235.json",
+    "docs/batches/B235-ZHU-GUAYI-CROSS-TABLE.md"
   ],
-  "next": "B234集成理数钤16表项通数实际读得，按十万/千位及九复乾16/16表内相合，72数位对负对照；原生成算法有缺字及一/二、阴阳次序异文，尚未闭合。下一轮优先找集成原版对应页影与NGJ附录原图，核289816576到289811744的中间操作，另取第二组16位/挂一图做外部检验，不以原表回代为全算法；六壬大占续核13–16与清隐目录影像，甲日夜贵未已明确，实际日出及四课取日待夜间实例；1883及何梦华旧钞仅新入口。保留黄瑞节、季本原页、B226异文，软件冻结、六虚未决、韩国后册仅新入口、私人研习独立。",
+  "next": "B235集成41识典另一录文与42挂一图两组32卦对，32/32逐爻反相、首组序16/16，非第二通数表；B234低位两项原字未核勘误，保留16位解码；除一/256争议及原始中间数字未闭合。下一轮查4017/4018合法可访问原图与NGJ附录、1592钤八卷及其他通数传本；优先核原始算例层次，若无新原图则转回梅花直接文献（季本、庆应及B226异文）与私人研习主线，不无限延伸皇极支线。保留六壬四课日干/1883、黄瑞节等未决。软件冻结、六虚未决、韩国后册仅新入口、私人研习独立。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -590,11 +592,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b234_pending",
+    "status": "b235_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "c2ad055436e09d254f75db9d63fcea4f005a7393",
-      "run": 49207364531,
+      "commit": "dd2d93cc078b275dfa19e9b45beef48d9e20c089",
+      "run": 49208304153,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -632,21 +634,20 @@
     }
   },
   "last_batch": {
-    "id": "B234",
-    "kind": "zhu_tongshu_decode_day_stem",
-    "public_audit": "docs/ZHU-TONGSHU-DECODE-DAY-STEM-B234.json",
+    "id": "B235",
+    "kind": "zhu_guayi_cross_table",
+    "public_audit": "docs/ZHU-GUAYI-CROSS-TABLE-B235.json",
     "new_sources": 5,
-    "updated_sources": 4,
+    "updated_sources": 2,
     "updated_questions": 5,
     "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
     "updated_cases": 0,
-    "current_target_images": 5,
-    "recheck_images": 2,
-    "actual_js_checks": 7,
-    "prior_ci": 49207364531,
-    "ci": "b234_pending"
+    "current_target_images": 0,
+    "actual_js_checks": 8,
+    "prior_ci": 49208304153,
+    "ci": "b235_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -835,5 +836,6 @@
   "verification_receipt_audit_B231": "3馆目3对应首页缩图（2目标1封面），5录文来源；8命题、4形式算式、6结构检查。3原PDF及4后页缩图失败；原序和完整同输入复算未得。未改软件或裁传承/效验。耗时未完整采集。",
   "verification_receipt_audit_B232": "新诀、起例、NCL06426A两录文及阮元/府志/辍耕录实读，10来源含1检索线索，8命题、4算式（3相合1未决）、6检查，六壬固定提交限定台账检索。原页0，无新独立实物、规则或效验。耗时未完整采集。",
   "verification_receipt_audit_B233": "宛委别藏实际13页，10目标3上下文；4来源含索引，3来源更新，5问题、9命题、1卦形端点核、6结构检查。固定六壬提交两研究关联，不改外仓。宋刻、1883原页、皇极起例原页未得，未完整采时。",
-  "verification_receipt_audit_B234": "五个新增目标图（四正文一目录）、两图定向复核；集成十六项通数与卦名复算16/16、72有序数位对比较、8命题、7结构检查。甲夜贵取前一日干已核原文，四课日干范围未证。原通数生成、原图、1883正文未得，未改算法或验证预测。"
+  "verification_receipt_audit_B234": "五个新增目标图（四正文一目录）、两图定向复核；集成十六项通数与卦名复算16/16、72有序数位对比较、8命题、7结构检查。甲夜贵取前一日干已核原文，四课日干范围未证。原通数生成、原图、1883正文未得，未改算法或验证预测。",
+  "verification_receipt_audit_B235": "5来源、2更新、5问题，7命题，32反相卦对（16新位置）、16同序及反序对照，2低位异文候选勘误，8检查。目标图0，第二通数表及生成步骤未得，不改软件。"
 }
