@@ -1,0 +1,314 @@
+{
+  "schema": "meihua-contextual-adaptation-and-posthoc-granularity-b316",
+  "date": "2026-12-14",
+  "status": "documentary_comparison_and_candidate_evaluation_design",
+  "prior": {
+    "head": "a5f6c8c12cca4f0c26ac19b1f07ac61cddb6547f",
+    "tree": "bad55880adf662821b17b5fc201583686956e0b4",
+    "ci": [
+      49297149044,
+      49297150853
+    ],
+    "conclusion": "success"
+  },
+  "recovery": {
+    "job": 151679462704,
+    "bindingsMatched": 8,
+    "workPaths": 703,
+    "missing": 0,
+    "sourceCount": 633,
+    "openQuestions": 79,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "query": [
+      1001,
+      1201
+    ],
+    "fullNextRead": true,
+    "digestIndependentlyRecomputed": false,
+    "scope": "同对话实际核变更台账、完整NEXT、P0、精确HEAD双CI，未变章程协议路线按blob复用；前轮批次已读回。"
+  },
+  "sources": [
+    {
+      "id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "loc": "L181–211,604–647",
+      "receipts": [
+        "turn925224view1",
+        "turn925224view2",
+        "turn925224view3",
+        "turn624664view0"
+      ],
+      "scope": "玄机、总决、论理、遗论及洞玄歌目标实读"
+    },
+    {
+      "id": "MH-S-0032",
+      "url": "https://www.ztymh.cn/book/4/218",
+      "loc": "L73–99,389–470",
+      "receipts": [
+        "turn456479view0",
+        "turn624664view3"
+      ],
+      "scope": "断卦遗论为本录文标题；洞玄歌对应段实读"
+    },
+    {
+      "id": "MH-S-0308",
+      "url": "https://www.shidianguji.com/zh/book/7398438943139561524/chapter/1kcwz9a73rea2",
+      "loc": "L13–33,43–49",
+      "receipts": [
+        "turn624664view1"
+      ],
+      "scope": "季本与胡氏批评及另例按语"
+    }
+  ],
+  "propositions": [
+    {
+      "id": "P1",
+      "source": [
+        "MH-S-0006",
+        "MH-S-0032"
+      ],
+      "section": "心易占卜玄机",
+      "finding": "原文明示同革不必再有女子折花，同姤不必再有马践；兑、乾类属非唯一。跨案例先按语境选择，不等于同一次占断反馈后扩宽。",
+      "constraint": "同一事件必须冻结主体、动作、时间和粒度；新事件可另行生成候选。"
+    },
+    {
+      "id": "P2",
+      "source": [
+        "MH-S-0006",
+        "MH-S-0032"
+      ],
+      "section": "心易占卜玄机",
+      "finding": "原文允许其他人折花、花损的解释，显示类属及具体主体的层级；并未给出预先选定其他人或具体损伤的可执行排序。",
+      "constraint": "将花损与女子折花分作粗细端点，不能在已知结果后用粗端点替代细端点的失误。"
+    },
+    {
+      "id": "P3",
+      "source": [
+        "MH-S-0006",
+        "MH-S-0032"
+      ],
+      "section": "占卜论理诀与天时占",
+      "finding": "饮食情境排龙，鲤鱼属替代候选；冬月震声的变通不是物理上绝不打雷的证据，且天时篇容许秋冬非常之雷。",
+      "constraint": "现实不可能、低频、未观测分开；现代气候地域另核，不据古文硬排雷；B241及B285已研究者不重计。"
+    },
+    {
+      "id": "P4",
+      "source": [
+        "MH-S-0006",
+        "MH-S-0032"
+      ],
+      "section": "卦断/断卦遗论：西林",
+      "finding": "以寺中人群与爻象的传统象义压过体用比和，文中未给出可普遍复用的优先级、适用对象和阈值。",
+      "constraint": "历史叙述保留；不以性别或群体身份作为现实灾害归因；本例仅作冲突与例外范围测试。"
+    },
+    {
+      "id": "P5",
+      "source": [
+        "MH-S-0006",
+        "MH-S-0032"
+      ],
+      "section": "卦断/断卦遗论：今日动静",
+      "finding": "以问句字形和当日之应补充不利的体用判断；文中推测存在当日之应不等于有可独立核验的具体外应观察。",
+      "constraint": "区分实际听见的文字、派生象义及推测但未记录的信号；后者不可作为可观测输入。"
+    },
+    {
+      "id": "P6",
+      "source": [
+        "MH-S-0006",
+        "MH-S-0032"
+      ],
+      "section": "卦断/断卦遗论：少年与牛",
+      "finding": "喜色、哀鸣属成卦前可感知现象，爻辞及互变属卦内派生信息；原文用共同指向强化结论，未提供统计独立性。",
+      "constraint": "同一观察及同一卦的派生关系绑定；用语境单独基线评估卦内信息增量。"
+    },
+    {
+      "id": "P7",
+      "source": [
+        "MH-S-0006",
+        "MH-S-0032"
+      ],
+      "section": "观物洞玄歌末",
+      "finding": "篇末明确区别占时克应与入宅观察，且容许观察后警戒趋避。此篇未必以成卦为必要前提。",
+      "constraint": "区分直接观察任务与起卦后外应任务，干预效果与预测结果独立；不要强行附加卦或移植同一计分协议。"
+    },
+    {
+      "id": "P8",
+      "source": [
+        "MH-S-0006",
+        "MH-S-0032"
+      ],
+      "section": "观物洞玄歌：宅况",
+      "finding": "墙体破损、环境气味、整洁和做饭等属于现实可见条件；传统将其关联未来兴衰，未给独立对照或机制。",
+      "constraint": "现状描述与未来事件分开；财富、维护投入、生活习惯可作共同原因候选，不宣称因果或将健康、贫困归因于征兆。"
+    },
+    {
+      "id": "P9",
+      "source": [
+        "MH-S-0006",
+        "MH-S-0032"
+      ],
+      "section": "观物洞玄歌：鹊鸣、炊烟、漏句",
+      "finding": "录文一叙远行人将至，录文二为远信行人至；犬吠条在所见维基范围未见、舒淡有列。",
+      "constraint": "远信与人员抵达不可先行合并；缺行只限录文，不判原版增删。炊烟跨现代能源环境需另验证。"
+    },
+    {
+      "id": "P10",
+      "source": [
+        "MH-S-0308"
+      ],
+      "section": "陈敬仲及毕万按语",
+      "finding": "胡氏指摘牵合及记述修饰，季本质疑后来已知历史事件而发，且在毕万例接受部分占法补充而批评其取象。",
+      "constraint": "历史作者的批评是文献证据，不证明某占例伪造；规则方法与历史叙事真实性分别审查。"
+    }
+  ],
+  "observationRows": [
+    {
+      "id": "O1",
+      "kind": "direct_context",
+      "example": "喜色、哀鸣、墙体破损",
+      "available": "pre_result_if_recorded",
+      "test": "context_only_vs_context_plus_hexagram_if_applicable"
+    },
+    {
+      "id": "O2",
+      "kind": "derived_signal",
+      "example": "互变、爻辞、问句派生口象",
+      "available": "pre_result_if_rule_fixed",
+      "test": "do_not_treat_same_origin_as_independent"
+    },
+    {
+      "id": "O3",
+      "kind": "unrecorded_hypothesis",
+      "example": "当日可能有其他应",
+      "available": "unknown",
+      "test": "do_not_fill_missing_observation"
+    },
+    {
+      "id": "O4",
+      "kind": "standalone_observation",
+      "example": "入宅环境观察",
+      "available": "pre_result_if_recorded",
+      "test": "ordinary_observation_baseline_without_forced_casting"
+    },
+    {
+      "id": "O5",
+      "kind": "feedback",
+      "example": "后知花损、历史结果",
+      "available": "post_result",
+      "test": "score_frozen_claim_only"
+    },
+    {
+      "id": "O6",
+      "kind": "intervention",
+      "example": "观察后修缮等真实行动",
+      "available": "separate_timestamp",
+      "test": "effect_not_identified_by_single_case"
+    }
+  ],
+  "scenarios": [
+    {
+      "scope": "cross_case",
+      "time": "pre_result",
+      "grain": "same_granularity",
+      "basis": true,
+      "expected": "allowed_contextual_candidate"
+    },
+    {
+      "scope": "same_case",
+      "time": "pre_result",
+      "grain": "same_granularity",
+      "basis": true,
+      "expected": "allowed_contextual_candidate"
+    },
+    {
+      "scope": "same_case",
+      "time": "post_result",
+      "grain": "same_granularity",
+      "basis": true,
+      "expected": "retrospective_only"
+    },
+    {
+      "scope": "same_case",
+      "time": "post_result",
+      "grain": "coarser",
+      "basis": true,
+      "expected": "retrospective_only"
+    },
+    {
+      "scope": "same_case",
+      "time": "pre_result",
+      "grain": "coarser",
+      "basis": true,
+      "expected": "separate_version_required"
+    },
+    {
+      "scope": "same_case",
+      "time": "pre_result",
+      "grain": "same_granularity",
+      "basis": false,
+      "expected": "unjustified_candidate"
+    },
+    {
+      "scope": "cross_case",
+      "time": "post_result",
+      "grain": "coarser",
+      "basis": true,
+      "expected": "retrospective_only"
+    },
+    {
+      "scope": "cross_case",
+      "time": "pre_result",
+      "grain": "coarser",
+      "basis": true,
+      "expected": "separate_version_required"
+    }
+  ],
+  "granularityFixture": {
+    "targets": [
+      {
+        "id": "fine",
+        "members": [
+          "woman_breaks_flower"
+        ]
+      },
+      {
+        "id": "coarse",
+        "members": [
+          "woman_breaks_flower",
+          "other_person_breaks_flower",
+          "other_damage"
+        ]
+      }
+    ],
+    "examples": [
+      "woman_breaks_flower",
+      "other_person_breaks_flower",
+      "other_damage",
+      "no_damage"
+    ],
+    "scope": "合成集合包含关系，不是花损真实发生频率或成功概率"
+  },
+  "checks": {
+    "actualJS": 17,
+    "synthetic": 8
+  },
+  "priorDependencies": [
+    "B241 candidate stopping",
+    "B269 context-only baseline",
+    "B300 task-specific blinding",
+    "B312 historical selection",
+    "B313/B314 feedback endpoints"
+  ],
+  "limits": [
+    "三既有电子录文；原图0、未裁底本或作者；维基卷三仅打开目录未用作正文证据。",
+    "古籍例外及同卦异事已有研究，本轮只登记目标粒度、观察类型及任务接口的交叉约束；不重计古例、异文首发现或新规则。",
+    "合成集合和分类检查不衡量预测成功率，未实施试验；观察相关及因果均待验证。",
+    "候选的事前依据为必要记录门槛，不等于该候选客观正确或足以证明预测增益。"
+  ],
+  "next": "B316实核3既有录文10比较命题、6观察信息角色、8合成变通情境及17检查；同卦跨事变通与同案事后放宽分离、遗论例外未给通用优先级、洞玄歌独立入宅观察与占时克应分离、现状与未来及普通观察基线、季本史料批评不是造假证明。下一轮优先核洞玄歌与三要灵应、静占、十应奥论的独立观察与起卦依赖关系，按明确事件时序及反馈目标整理可比任务接口，定向核远信/行人、鬼/儿、牝鸡与犬行等影响语义的录文差别，仅新合法原页入口重开；不重复既有B241/B269/B300或全书枚举。早本歌诀及韩国正文仅新合法入口再开。失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}
