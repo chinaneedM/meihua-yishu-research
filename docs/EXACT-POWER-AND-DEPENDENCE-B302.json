@@ -1,0 +1,416 @@
+{
+  "schema": "meihua-exact-power-and-dependence-b302",
+  "date": "2026-12-14",
+  "status": "draft_not_preregistered_not_executed",
+  "prior": {
+    "head": "106db22863f8a7fadb821eb48f5bee822a260b3f",
+    "tree": "3059135d3e4340c2ac5f39f92e2b97ce21573c73",
+    "ci": [
+      49284631783,
+      49284631738
+    ],
+    "conclusion": "success"
+  },
+  "recovery": {
+    "job": 151635977635,
+    "bindingsMatched": 8,
+    "workPaths": 675,
+    "missing": 0,
+    "sourceCount": 622,
+    "openQuestions": 79,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "fullNextRead": true,
+    "digestIndependentlyRecomputed": false,
+    "query": [
+      976,
+      1163
+    ],
+    "scope": "本轮实取R1生效顶部、R2、章程、路线、状态、来源、问题、B301与既有PROSPECTIVE设计；精确HEAD树与CI八绑定核对。案例台账同blob复用。"
+  },
+  "evidence": [
+    {
+      "source": "MH-S-0623",
+      "url": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/binom.test.html",
+      "receipt": "turn620490view0 L2–25, L35–49",
+      "scope": "精确二项、单侧备择、置信区间；实际文档核读"
+    },
+    {
+      "source": "MH-S-0624",
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.binomtest.html",
+      "receipt": "turn620490view1 L28–98, L126–148",
+      "scope": "精确二项实现说明；本轮另用Python SciPy binom与binomtest实算"
+    },
+    {
+      "source": "MH-S-0625",
+      "url": "https://academic.oup.com/ije/article/44/3/1051/632956",
+      "receipt": "turn411947search6",
+      "scope": "聚类设计效应与适用条件，搜索返回摘要及正文节选，不声称通读"
+    },
+    {
+      "source": "MH-S-0626",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3716987/",
+      "receipt": "turn633524search1",
+      "scope": "McNemar条件二项及保守性，搜索返回正文节选，不声称通读"
+    }
+  ],
+  "assumptions": {
+    "independent": "固定n、独立同分布Bernoulli、事前唯一主断且无缺失/弃答/污染，H0:p<=p0，H1:p>p0。四选一均匀独立随机目标且预测不泄漏时p0=.25；.5/.6为假设已知基线，不是估计自同批对照。",
+    "search": "逐n扫描1..450，k为满足H0上尾<=alpha的最小整数；求最先达到指定功效的n。离散功效不必随n单调，不能声称所有更大n自动达到阈值。",
+    "multiple": "alpha=.05/6仅六比较Bonferroni保守规划情境，不是Holm实际功效或整体至少一次/全部拒绝的功效；真实比较家族未定。",
+    "paired": "同一事件的真实卦与对照两种结果成对，假设各对独立同分布；D~Bin(n,d)，给定D，真卦独胜次数~Bin(D,p10/d)，H0条件概率.5；按D分布加权求功效。三个情境差固定.1、分歧率.2/.4/.6；不等同单样本与已知基线检验。",
+    "cluster": "等规模5且假设ICC，DE=1+(m-1)rho，近似乘以62并按整簇向上取整；只展示信息依赖，不保证精确二项功效、不代替配对/重复/多层聚类分析。实际ICC与效应未知。",
+    "missing": "弃答、失访、污染、候选超预算及非均匀目标须按B300/B301事前分析集处理；不可事后仅抽取命中。不把同一事件多次起卦当独立案例。"
+  },
+  "grid": [
+    {
+      "p0": 0.25,
+      "p1": 0.35,
+      "alpha": 0.05,
+      "target": 0.8,
+      "n": 129,
+      "k": 41,
+      "actualAlpha": 0.049363737193231866,
+      "power": 0.8039473220982916,
+      "scipyN": 129,
+      "lowerNExhausted": true
+    },
+    {
+      "p0": 0.25,
+      "p1": 0.35,
+      "alpha": 0.05,
+      "target": 0.9,
+      "n": 179,
+      "k": 55,
+      "actualAlpha": 0.048476187069290896,
+      "power": 0.9002070758282222,
+      "scipyN": 179,
+      "lowerNExhausted": true
+    },
+    {
+      "p0": 0.25,
+      "p1": 0.35,
+      "alpha": 0.008333333333333333,
+      "target": 0.8,
+      "n": 219,
+      "k": 71,
+      "actualAlpha": 0.008163721286244454,
+      "power": 0.8077206450978721,
+      "scipyN": 219,
+      "lowerNExhausted": true
+    },
+    {
+      "p0": 0.25,
+      "p1": 0.4,
+      "alpha": 0.05,
+      "target": 0.8,
+      "n": 62,
+      "k": 22,
+      "actualAlpha": 0.04284723311401424,
+      "power": 0.8031226304793166,
+      "scipyN": 62,
+      "lowerNExhausted": true
+    },
+    {
+      "p0": 0.25,
+      "p1": 0.4,
+      "alpha": 0.05,
+      "target": 0.9,
+      "n": 83,
+      "k": 28,
+      "actualAlpha": 0.04674156726714688,
+      "power": 0.9002351831206652,
+      "scipyN": 83,
+      "lowerNExhausted": true
+    },
+    {
+      "p0": 0.25,
+      "p1": 0.4,
+      "alpha": 0.008333333333333333,
+      "target": 0.8,
+      "n": 102,
+      "k": 37,
+      "actualAlpha": 0.007469215610051216,
+      "power": 0.8071010089510723,
+      "scipyN": 102,
+      "lowerNExhausted": true
+    },
+    {
+      "p0": 0.25,
+      "p1": 0.5,
+      "alpha": 0.05,
+      "target": 0.8,
+      "n": 26,
+      "k": 11,
+      "actualAlpha": 0.04008449962674554,
+      "power": 0.8365302085876465,
+      "scipyN": 26,
+      "lowerNExhausted": true
+    },
+    {
+      "p0": 0.25,
+      "p1": 0.5,
+      "alpha": 0.05,
+      "target": 0.9,
+      "n": 33,
+      "k": 13,
+      "actualAlpha": 0.04842106769425659,
+      "power": 0.918622171273455,
+      "scipyN": 33,
+      "lowerNExhausted": true
+    },
+    {
+      "p0": 0.25,
+      "p1": 0.5,
+      "alpha": 0.008333333333333333,
+      "target": 0.8,
+      "n": 41,
+      "k": 18,
+      "actualAlpha": 0.006378941360013947,
+      "power": 0.8255555602754612,
+      "scipyN": 41,
+      "lowerNExhausted": true
+    },
+    {
+      "p0": 0.5,
+      "p1": 0.6,
+      "alpha": 0.05,
+      "target": 0.8,
+      "n": 158,
+      "k": 90,
+      "actualAlpha": 0.04723726761096572,
+      "power": 0.8056549358366877,
+      "scipyN": 158,
+      "lowerNExhausted": true
+    },
+    {
+      "p0": 0.5,
+      "p1": 0.6,
+      "alpha": 0.05,
+      "target": 0.9,
+      "n": 213,
+      "k": 119,
+      "actualAlpha": 0.04992811274324495,
+      "power": 0.9028448271671897,
+      "scipyN": 213,
+      "lowerNExhausted": true
+    },
+    {
+      "p0": 0.5,
+      "p1": 0.6,
+      "alpha": 0.008333333333333333,
+      "target": 0.8,
+      "n": 262,
+      "k": 151,
+      "actualAlpha": 0.007907912428896727,
+      "power": 0.8012425308424226,
+      "scipyN": 262,
+      "lowerNExhausted": true
+    },
+    {
+      "p0": 0.5,
+      "p1": 0.65,
+      "alpha": 0.05,
+      "target": 0.8,
+      "n": 69,
+      "k": 42,
+      "actualAlpha": 0.045593245283505765,
+      "power": 0.8020563639664953,
+      "scipyN": 69,
+      "lowerNExhausted": true
+    },
+    {
+      "p0": 0.5,
+      "p1": 0.65,
+      "alpha": 0.05,
+      "target": 0.9,
+      "n": 93,
+      "k": 55,
+      "actualAlpha": 0.048282598648852315,
+      "power": 0.9010249303961841,
+      "scipyN": 93,
+      "lowerNExhausted": true
+    },
+    {
+      "p0": 0.5,
+      "p1": 0.65,
+      "alpha": 0.008333333333333333,
+      "target": 0.8,
+      "n": 117,
+      "k": 72,
+      "actualAlpha": 0.007932248412203184,
+      "power": 0.8116598400057383,
+      "scipyN": 117,
+      "lowerNExhausted": true
+    },
+    {
+      "p0": 0.6,
+      "p1": 0.7,
+      "alpha": 0.05,
+      "target": 0.8,
+      "n": 143,
+      "k": 96,
+      "actualAlpha": 0.04767834272698492,
+      "power": 0.8003838213345287,
+      "scipyN": 143,
+      "lowerNExhausted": true
+    },
+    {
+      "p0": 0.6,
+      "p1": 0.7,
+      "alpha": 0.05,
+      "target": 0.9,
+      "n": 197,
+      "k": 130,
+      "actualAlpha": 0.04915421961199075,
+      "power": 0.9031079158778048,
+      "scipyN": 197,
+      "lowerNExhausted": true
+    },
+    {
+      "p0": 0.6,
+      "p1": 0.7,
+      "alpha": 0.008333333333333333,
+      "target": 0.8,
+      "n": 247,
+      "k": 167,
+      "actualAlpha": 0.00816202814873614,
+      "power": 0.8134282854759546,
+      "scipyN": 247,
+      "lowerNExhausted": true
+    }
+  ],
+  "pExamples": [
+    {
+      "n": 20,
+      "k": 8,
+      "accuracy": 0.4,
+      "p0": 0.25,
+      "pValue": 0.10181185692272265
+    },
+    {
+      "n": 40,
+      "k": 16,
+      "accuracy": 0.4,
+      "p0": 0.25,
+      "pValue": 0.02624488408374292
+    },
+    {
+      "n": 100,
+      "k": 40,
+      "accuracy": 0.4,
+      "p0": 0.25,
+      "pValue": 0.000686592207962991
+    },
+    {
+      "n": 100,
+      "k": 35,
+      "accuracy": 0.35,
+      "p0": 0.25,
+      "pValue": 0.016426740673885557
+    },
+    {
+      "n": 100,
+      "k": 30,
+      "accuracy": 0.3,
+      "p0": 0.25,
+      "pValue": 0.14954104656657347
+    }
+  ],
+  "matched": [
+    {
+      "discordance": 0.2,
+      "p10": 0.15,
+      "p01": 0.05000000000000002,
+      "difference": 0.09999999999999998,
+      "n": 134,
+      "power": 0.802425419369709,
+      "scipyN": 134,
+      "alpha": 0.05,
+      "targetPower": 0.8
+    },
+    {
+      "discordance": 0.4,
+      "p10": 0.25,
+      "p01": 0.15000000000000002,
+      "difference": 0.09999999999999998,
+      "n": 263,
+      "power": 0.8002893730399243,
+      "scipyN": 263,
+      "alpha": 0.05,
+      "targetPower": 0.8
+    },
+    {
+      "discordance": 0.6,
+      "p10": 0.35,
+      "p01": 0.25,
+      "difference": 0.09999999999999998,
+      "n": 388,
+      "power": 0.8004791193191158,
+      "scipyN": 388,
+      "alpha": 0.05,
+      "targetPower": 0.8
+    }
+  ],
+  "cluster": [
+    {
+      "independentTarget": 62,
+      "clusterSize": 5,
+      "icc": 0,
+      "designEffect": 1,
+      "approxClusters": 13,
+      "approxRecords": 65
+    },
+    {
+      "independentTarget": 62,
+      "clusterSize": 5,
+      "icc": 0.1,
+      "designEffect": 1.4,
+      "approxClusters": 18,
+      "approxRecords": 90
+    },
+    {
+      "independentTarget": 62,
+      "clusterSize": 5,
+      "icc": 0.2,
+      "designEffect": 1.8,
+      "approxClusters": 23,
+      "approxRecords": 115
+    },
+    {
+      "independentTarget": 62,
+      "clusterSize": 5,
+      "icc": 0.5,
+      "designEffect": 3,
+      "approxClusters": 38,
+      "approxRecords": 190
+    }
+  ],
+  "checks": {
+    "eighteen": true,
+    "allScipy": true,
+    "criticalAlpha": true,
+    "thresholdMinimal": true,
+    "powerReached": true,
+    "allLowerFail": true,
+    "pExamplesScipy": true,
+    "pairedScipy": true,
+    "pairedDelta": true,
+    "pairedLowerFail": true,
+    "pairedPowerScipy": true,
+    "zeroDiscordance": true,
+    "clusterMonotone": true,
+    "clusterNotExact": true,
+    "pmfSum": true,
+    "bounded": true,
+    "bonferroniSeparate": true,
+    "independentRecur": true
+  },
+  "verification": "本轮Python scipy.stats.binom.isf/sf/pmf与binomtest独立实算18个n、5个p值、3配对n及功效；JS逐阶Bernoulli卷积、上尾及穷举扫描复核。18项检查为形式一致性，不是效验。",
+  "limits": "未开展实际试验或预注册；没有实测命中率、ICC、分歧率、失访比例、正式样本量或效应。四来源为现代统计方法，未获取古籍原图，不追认旧影像。聚类与McNemar论文仅搜索返回的正文节选，未通读。软件、私人书稿未变更。",
+  "next": "B302实际核R/SciPy二项文档及聚类/McNemar正文节选4现代来源；18独立样本量候选、5命中示例、3配对功效、4聚类敏感性、18一致性检查，Python SciPy与JS递推独立复核；单侧α与效应均假设，不采正式样本量。下一轮优先核既有前瞻设计及B154封存反馈，研究预定停止规则、探索/确认分离、重复检验与选择性报告；用有限合成二项路径精确计算固定终点与反复查看的I类错误风险、预设保守校正/独立复验，不执行真实试验。早本歌诀及韩国正文仅新合法入口再开，不复跑枚举。失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}
