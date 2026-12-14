@@ -1,0 +1,281 @@
+{
+  "schema": "meihua-intervention-modality-and-entity-feedback-b314",
+  "date": "2026-12-14",
+  "status": "documentary_criticism_not_predictive_validation",
+  "prior": {
+    "head": "39d34b99b75f05fca6c9e3a37f38a456acafa714",
+    "tree": "cb0ba18f8c3c36355f56e6c09a17f06278d53862",
+    "ci": [
+      49295172693,
+      49295172555
+    ],
+    "conclusion": "success"
+  },
+  "recovery": {
+    "job": 151672511863,
+    "bindingsMatched": 8,
+    "workPaths": 699,
+    "missing": 0,
+    "sourceCount": 632,
+    "openQuestions": 79,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "query": [
+      998,
+      1195
+    ],
+    "fullNextRead": true,
+    "digestIndependentlyRecomputed": false,
+    "scope": "同对话、协议章程路线blob未变且前轮实读，精确HEAD双CI及权威台账定向实读。"
+  },
+  "sources": [
+    {
+      "id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+      "loc": "L422–444,453–459",
+      "receipts": [
+        "turn494844view0"
+      ]
+    },
+    {
+      "id": "MH-S-0308",
+      "url": "https://www.shidianguji.com/zh/book/7398438943139561524/chapter/1kcwz9a73rea2",
+      "loc": "L512–531,540–546",
+      "receipts": [
+        "turn883509view0",
+        "turn883509view1"
+      ]
+    },
+    {
+      "id": "MH-S-0348",
+      "url": "https://www.diancangwang.cn/xuanxuewushu/8d9cde0f755a/1bc4bd477d7d.html",
+      "loc": "L271–289,296–300",
+      "receipts": [
+        "turn494844view2"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "MH-C-0005",
+      "event": "TEMPLE",
+      "target": "原额对应寺中阴人之祸，时段及具体事件未明",
+      "note": "同一事件前段；不能认定已发生的祸或未来祸。传统性别象义仅作文本记载，不用于现实归因。"
+    },
+    {
+      "id": "MH-C-0006",
+      "event": "TEMPLE",
+      "target": "改字后不再有原断之祸",
+      "note": "改字是实际叙述的干预；未改字反事实未知；原祸基线、随访窗口及其他因素未记录。两结构同一事件，不作两次独立命中。"
+    },
+    {
+      "id": "MH-C-0007",
+      "event": "ELDER",
+      "target": "五日内重祸；分别记录风险措辞、建议、实际行动、结果",
+      "note": "重祸可包含死亡，但具体死亡方式只见事后叙述；无预设概率及风险阈值，不能按必然性准确率评分。谨慎出入也非明确禁止赴席。不得据占断代替医疗或现实安全措施。"
+    },
+    {
+      "id": "MH-C-0008",
+      "event": "YOUTH",
+      "target": "十七日内聘币之喜；订婚语义与礼物实际交付分层",
+      "note": "聘币之喜可作婚约的习惯性表达，亦可按实际聘礼细义；前者叙事相符，后者未明，不能事后选择评分粒度；定亲非结婚完成。至期是叙述用语，未给独立日期。"
+    },
+    {
+      "id": "MH-C-0010",
+      "event": "CHICKEN",
+      "target": "所见该鸡被烹；精确第十日或十日内分别记录",
+      "note": "代词回指是文本层同一性候选而非独立追踪。客来与吃鸡属附带情节，未明事先断出；第十日与十日内兼容，不等同预测窗口。"
+    }
+  ],
+  "rows": [
+    {
+      "case": "MH-C-0005",
+      "event": "TEMPLE",
+      "source": "MH-S-0006",
+      "status": "unspecific_confirmation",
+      "detail": "通行文叙询问后总括确认，未列祸事、日期及其相对断语的时间"
+    },
+    {
+      "case": "MH-C-0005",
+      "event": "TEMPLE",
+      "source": "MH-S-0308",
+      "status": "no_initial_confirmation",
+      "detail": "季本文直接进入改字建议，未见询问及原祸确认句"
+    },
+    {
+      "case": "MH-C-0005",
+      "event": "TEMPLE",
+      "source": "MH-S-0348",
+      "status": "unspecific_confirmation",
+      "detail": "叙询问总括确认，具体祸事不明"
+    },
+    {
+      "case": "MH-C-0006",
+      "event": "TEMPLE",
+      "source": "MH-S-0006",
+      "status": "post_intervention_unspecified_window",
+      "detail": "记僧改字、寺无事，观察期未给"
+    },
+    {
+      "case": "MH-C-0006",
+      "event": "TEMPLE",
+      "source": "MH-S-0308",
+      "status": "post_intervention_unspecified_window",
+      "detail": "记僧改字、自此无事，观察期未给"
+    },
+    {
+      "case": "MH-C-0006",
+      "event": "TEMPLE",
+      "source": "MH-S-0348",
+      "status": "post_intervention_unspecified_window",
+      "detail": "记僧改字、寺无事，观察期未给"
+    },
+    {
+      "case": "MH-C-0007",
+      "event": "ELDER",
+      "source": "MH-S-0006",
+      "status": "risk_warning_severe_event",
+      "detail": "提醒谨慎出入及可能重祸；第五日赴席因鱼骨而终，未明遵从情况"
+    },
+    {
+      "case": "MH-C-0007",
+      "event": "ELDER",
+      "source": "MH-S-0308",
+      "status": "assertion_severe_event",
+      "detail": "五日内有重祸的直陈，未见通行本谨慎出入措辞；第五日赴席食鱼而终，鱼后疑字不校"
+    },
+    {
+      "case": "MH-C-0007",
+      "event": "ELDER",
+      "source": "MH-S-0348",
+      "status": "risk_warning_severe_event",
+      "detail": "提醒谨慎出入及可能重祸；第五日赴席因鱼骨而终"
+    },
+    {
+      "case": "MH-C-0008",
+      "event": "YOUTH",
+      "source": "MH-S-0006",
+      "status": "broader_event_reported",
+      "detail": "至期定亲，未叙具体聘礼或交付"
+    },
+    {
+      "case": "MH-C-0008",
+      "event": "YOUTH",
+      "source": "MH-S-0308",
+      "status": "broader_event_reported",
+      "detail": "至期定婚，未叙具体聘礼或交付"
+    },
+    {
+      "case": "MH-C-0008",
+      "event": "YOUTH",
+      "source": "MH-S-0348",
+      "status": "broader_event_reported",
+      "detail": "至期定亲，未叙具体聘礼或交付"
+    },
+    {
+      "case": "MH-C-0010",
+      "event": "CHICKEN",
+      "source": "MH-S-0006",
+      "status": "class_match_identity_unspecified",
+      "detail": "断第十日；反馈第十日客至有烹鸡，未明确同一只"
+    },
+    {
+      "case": "MH-C-0010",
+      "event": "CHICKEN",
+      "source": "MH-S-0308",
+      "status": "anaphoric_identity_narrative",
+      "detail": "断十日内；反馈第十日客至，炰而食之，代词语境支持原鸡，未有独立个体标识"
+    },
+    {
+      "case": "MH-C-0010",
+      "event": "CHICKEN",
+      "source": "MH-S-0348",
+      "status": "class_match_identity_unspecified",
+      "detail": "断第十日；反馈第十日客至有烹鸡，未明确同一只"
+    }
+  ],
+  "fixtures": [
+    {
+      "target": "causal",
+      "observation": "after_action_no_event",
+      "expected": "causal_unidentified"
+    },
+    {
+      "target": "causal",
+      "observation": "controlled_contrast",
+      "expected": "contrast_available"
+    },
+    {
+      "target": "causal",
+      "observation": "missing",
+      "expected": "unresolved"
+    },
+    {
+      "target": "literal_transfer",
+      "observation": "engagement",
+      "expected": "unresolved"
+    },
+    {
+      "target": "literal_transfer",
+      "observation": "transfer",
+      "expected": "narrative_match"
+    },
+    {
+      "target": "engagement",
+      "observation": "engagement",
+      "expected": "narrative_match"
+    },
+    {
+      "target": "engagement",
+      "observation": "transfer",
+      "expected": "unresolved"
+    },
+    {
+      "target": "same_entity",
+      "observation": "class_only",
+      "expected": "unresolved"
+    },
+    {
+      "target": "same_entity",
+      "observation": "anaphora",
+      "expected": "contextual_candidate"
+    },
+    {
+      "target": "same_entity",
+      "observation": "same_explicit",
+      "expected": "narrative_match"
+    },
+    {
+      "target": "same_entity",
+      "observation": "other_explicit",
+      "expected": "narrative_conflict"
+    },
+    {
+      "target": "same_entity",
+      "observation": "missing",
+      "expected": "unresolved"
+    }
+  ],
+  "checks": {
+    "actualJS": 30,
+    "synthetic": 12,
+    "dayBoundaryChecks": 3
+  },
+  "contract": [
+    "干预前事实、干预建议、实施、依从、干预后结果和反事实分层；单一事后叙述不识别因果。",
+    "断语模态保留警告、可能和确定性；无明确概率不得后补。",
+    "事件粗细层级和实体同一性在观察前固定；代词回指仅叙事候选，类别同一不是个体同一。",
+    "精确时间点与区间分开；反馈缺失不等于反例，明确相反结果才记叙事冲突。",
+    "同事件多个卦或多录文不可当独立试验。"
+  ],
+  "limits": [
+    "3源电子录文，未核原页或底本谱系；不证明新增古本或独立事件。",
+    "B226/B308已知干预及异文不重计；本轮新增反馈端点分层与具体录文适用。聘币语义、警告条件、回指强度保留候选。",
+    "合成分类及日界检查为工具层JS，不是软件测试或预测效验；无私人材料进度。"
+  ],
+  "next": "B314实读3既有录文、4事件5既有结构15反馈行、12合成分类情境及30实际JS检查；西林原祸询问确认句有无、改字后无事无窗无反事实、老人警告/直陈、少年婚约/聘礼、鸡类属/代词回指/个体及十日/十日内分离。B226/B308/B313不重计。下一轮优先汇合B313/B314与B226卷一十题十一结构，核15案例台账中剩余起屋加姓、买香的反馈端点与候选层，形成古例逐项证据覆盖及缺失矩阵；只在实际可读新文本或新增比较命题上计成果，不把古例命中率当效验。早本歌诀及韩国正文仅新合法入口再开，不复跑枚举。失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}
