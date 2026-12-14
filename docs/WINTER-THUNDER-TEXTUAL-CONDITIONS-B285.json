@@ -1,0 +1,185 @@
+{
+  "schema": "meihua-winter-thunder-textual-conditions-b285",
+  "date": "2026-12-14",
+  "prior": {
+    "head": "60277494f517b9da32e3ab675c236c99f65e34d4",
+    "tree": "cbc89e171ad265e4d4abb0295ce7f61b047233ac",
+    "tree_entries": 656,
+    "open_pr": 0,
+    "ci": [
+      49251135172,
+      49251135400
+    ],
+    "conclusion": "success"
+  },
+  "recovery": {
+    "job": 151521204832,
+    "receiptSchema": "MH-R3-EXACT-HEAD-RECEIPT-V1",
+    "bindingsMatched": 8,
+    "paths": 641,
+    "sourceCount": 618,
+    "questionCount": 79,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "c3554242da66a25d0b240483def396755a7eba5b2b54c9f1b0d4117b721b6dc4",
+    "scope": "CI log actual receipt; independent tree comparison 8 bindings; full NEXT and four P0 questions read; no independent digest recalculation."
+  },
+  "evidence": [
+    {
+      "id": "MH-S-0036",
+      "refs": [
+        "turn897854view2 PDF zero27 physical28",
+        "turn897854view3 zero18 physical19",
+        "turn897854view4 zero19 physical20",
+        "turn597154view4 zero31 physical32"
+      ],
+      "finding": "四幅实际截图。天时占短文：冬月震多主大风，后句震多而又尅體卦亦主有非常之雷；论理诀冬震以风撼震动物声之类；饮食篇有兌則有魚，鱼字本轮重读支持，且下文酒食俱无，不改作食。未见确切不分体用句或坤艮之土。"
+    },
+    {
+      "id": "MH-S-0006",
+      "refs": [
+        "turn797017view2 L198–202",
+        "turn897854view0 L261–266,315–321"
+      ],
+      "finding": "论理诀冬震取风，天时占秋冬震多无制亦有非常之雷；饮食有兑则有食；非独立古本。"
+    },
+    {
+      "id": "MH-S-0032",
+      "refs": [
+        "turn771302view0 L92–94",
+        "turn597154view3 L134–137,177–180"
+      ],
+      "finding": "相应论理、天气和饮食录文同类；底本未定。"
+    },
+    {
+      "id": "MH-S-0161",
+      "refs": [
+        "turn597154view0 L36–48"
+      ],
+      "finding": "日本气象厅月别雷日数统计，内陆宇都宫夏峰、金泽冬峰；图中若干地点系自动化前参考值，不与自动化后直接比较。"
+    },
+    {
+      "id": "MH-S-0162",
+      "refs": [
+        "turn597154view1 L36–43"
+      ],
+      "finding": "2021–2025放电监测，冬季日本海沿岸相对较多，冬雷由寒气经相对暖海面形成积乱云；非术数效验。"
+    }
+  ],
+  "blocked": [
+    {
+      "id": "MH-S-0004",
+      "refs": [
+        "turn897854view1",
+        "turn797017view1",
+        "turn771302view1"
+      ],
+      "scope": "catalogue available; original PDF inaccessible, no current image; prior B284 records retained"
+    },
+    {
+      "id": "MH-S-0127",
+      "scope": "no new legal access found in this batch; not retried"
+    }
+  ],
+  "findings": [
+    "B284 correction reconfirmed from actual Keio image; B283 original fields remain marked withdrawn/suspended. Keio clause 克体 is directed from 震木 to 体; received 无制 is absence of restraint on 震; not logical synonyms.",
+    "Keio 论理诀 and 天时占 distinguish ordinary winter wind and exceptional thunder, not unconditional replacement; received text also supplies exception but different condition. Exact thresholds and meaning of 制 are unresolved.",
+    "Keio drink reading 鱼 supported from image, not corrected to 食 merely because next line 酒食俱无. Old B193 tentative reading now rechecked; not a new witness.",
+    "JMA observations show winter thunder is regional and physically possible; do not attribute ancient text to a particular climate without provenance, or infer predictive accuracy. Preserve historical rule, mark regional/seasonal applicability and unresolved verification."
+  ],
+  "formal": {
+    "scope": "three targeted hypothetical structures, ordinary mutual, five slots body/use/two mutual/changed use; zhen>=2, absence of metal and wood controls earth are only proposed structural proxies, not original text's defined conditions; no forecast or prevalence",
+    "rows": [
+      {
+        "name": "地山谦",
+        "m": 4,
+        "body": "艮",
+        "use": "坤",
+        "mut": [
+          "坎",
+          "震"
+        ],
+        "changed": "震",
+        "slots": [
+          "艮",
+          "坤",
+          "坎",
+          "震",
+          "震"
+        ],
+        "zhen": 2,
+        "metal": 0,
+        "control": true,
+        "proxyKeio": true,
+        "proxyReceived": true
+      },
+      {
+        "name": "震为雷",
+        "m": 4,
+        "body": "震",
+        "use": "震",
+        "mut": [
+          "艮",
+          "坎"
+        ],
+        "changed": "坤",
+        "slots": [
+          "震",
+          "震",
+          "艮",
+          "坎",
+          "坤"
+        ],
+        "zhen": 2,
+        "metal": 0,
+        "control": false,
+        "proxyKeio": false,
+        "proxyReceived": true
+      },
+      {
+        "name": "震为雷",
+        "m": 5,
+        "body": "震",
+        "use": "震",
+        "mut": [
+          "艮",
+          "坎"
+        ],
+        "changed": "兑",
+        "slots": [
+          "震",
+          "震",
+          "艮",
+          "坎",
+          "兑"
+        ],
+        "zhen": 2,
+        "metal": 1,
+        "control": false,
+        "proxyKeio": false,
+        "proxyReceived": false
+      }
+    ],
+    "checks": {
+      "dual": true,
+      "three": true,
+      "allRepeated": true,
+      "firstBody": true,
+      "firstBoth": true,
+      "secondReceivedOnly": true,
+      "thirdNeither": true,
+      "allUnique": true
+    }
+  },
+  "limits": "4 actual Keio images; no current civil image or Korean image, no new source ID, no predictive evidence or private review, no software change. Third JMA page turn597154view2 supplementary natural science context not counted as registered source. Full t0 tool clock recorded; not pure inference time.",
+  "timing": {
+    "firstToolUtc": "2026-12-14T09:10:46.728Z",
+    "initialRecoveryUtc": "2026-12-14T09:10:49.740Z",
+    "bindingCheckUtc": "2026-12-14T09:12:22.020Z",
+    "precommitUtc": "2026-12-14T09:13:42.586Z"
+  }
+}

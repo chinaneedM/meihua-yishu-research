@@ -644,9 +644,11 @@
     "docs/WEATHER-CHAPTER-BOUNDARY-AND-TRIGRAM-COUNT-B283.json",
     "docs/batches/B283-WEATHER-CHAPTER-BOUNDARY-AND-TRIGRAM-COUNT.md",
     "docs/WEATHER-POSITION-AND-WITNESS-CORRECTION-B284.json",
-    "docs/batches/B284-WEATHER-POSITION-AND-WITNESS-CORRECTION.md"
+    "docs/batches/B284-WEATHER-POSITION-AND-WITNESS-CORRECTION.md",
+    "docs/WINTER-THUNDER-TEXTUAL-CONDITIONS-B285.json",
+    "docs/batches/B285-WINTER-THUNDER-TEXTUAL-CONDITIONS.md"
   ],
-  "next": "B284纠正B283庆应及韩国天时异文确认，庆应短文实见、韩国目标未复现；文明印10/29两异文保留。384双实现有序同阶段与跨阶段共现不同；离互艮宫未裁。下一轮优先审计相关早本天时/饮食读法的实际回执，定向复核庆应冬震克体条件、文明天时占及占卜论理诀的冬雷/季节差异；仅新合法入口追韩国目标原页。不重复全域计数。失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。",
+  "next": "B285庆应4幅实图复核冬震克体例外与通行无制、论理诀冬风及饮食兑鱼；B284勘误重现，文明PDF受阻、韩目标未新核。日本气象厅既有两源实读，地域冬雷事实不作效验；三定向结构8检查。下一轮优先定向复核早本与通行本饮食兑鱼/兑食和无坎无兑、酒食俱无的任务端点及互卦角色；寻找合法原页，勿重复全域枚举。失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -690,11 +692,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b284_pending",
+    "status": "b285_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "ab802b31517a72c2c776f224f48e49ad47829426",
-      "run": 49250723285,
+      "commit": "60277494f517b9da32e3ab675c236c99f65e34d4",
+      "run": 49251135172,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -732,9 +734,9 @@
     }
   },
   "last_batch": {
-    "id": "B284",
-    "kind": "weather_position_witness_correction",
-    "public_audit": "docs/WEATHER-POSITION-AND-WITNESS-CORRECTION-B284.json",
+    "id": "B285",
+    "kind": "winter_thunder_textual_conditions",
+    "public_audit": "docs/WINTER-THUNDER-TEXTUAL-CONDITIONS-B285.json",
     "new_sources": 0,
     "updated_sources": 5,
     "updated_questions": 4,
@@ -742,12 +744,11 @@
     "new_rules": 0,
     "new_cases": 0,
     "updated_cases": 0,
-    "current_target_images": 5,
-    "current_context_images": 1,
-    "formal_structures": 384,
-    "actual_js_checks": 16,
-    "prior_ci": 49245999597,
-    "ci": "b284_pending"
+    "current_target_images": 4,
+    "formal_structures": 3,
+    "actual_js_checks": 8,
+    "prior_ci": 49251135172,
+    "ci": "b285_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -986,5 +987,6 @@
   "verification_receipt_audit_B281": "实际文明6旧目标原页、维基三卷、中华典藏动静段；五定向例双实现15检查，五任务参照区分；无新古本/效验/算法或私人进度。",
   "verification_receipt_audit_B282": "文明11图（10目标1上下文）、维基三卷及舒淡卷二实际取回；五制约45合成格12检查；印10坤兑之土与印29旧疑分立；无新增古本/效验/算法或私人推进。",
   "verification_receipt_audit_B283": "庆应PDF zero-based27/physical28、韩国藏本物理13/14三图实读；Wikisource卷二三篇章边界复核；B282五条例子章节标签纠正，18条饮食合成阈值行撤销解释效力；384结构×6经卦位2304出现，27项一致性检查。无新来源ID、无规则定案/效验/软件或私人进度。",
-  "verification_receipt_audit_B284": "文明4图、庆应2图（1上下文）；B283庆应旧读撤回、韩国未复现暂停确认、四常量非测试；384双实现16检查；并发R3治理提交保留。"
+  "verification_receipt_audit_B284": "文明4图、庆应2图（1上下文）；B283庆应旧读撤回、韩国未复现暂停确认、四常量非测试；384双实现16检查；并发R3治理提交保留。",
+  "verification_receipt_audit_B285": "精确HEAD双CI通过，恢复回执日志及8绑定实际匹配；庆应4实际图、两录文及气象厅两既有源；3定向结构双实现8检查。文明PDF失败，韩国未重试，无新增古本或效验。"
 }
