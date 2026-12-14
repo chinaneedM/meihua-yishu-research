@@ -1,0 +1,196 @@
+{
+  "schema": "meihua-weather-position-witness-correction-b284",
+  "date": "2026-12-14",
+  "prior": {
+    "researchHead": "0dfc303ff08b8800011503906fa6c728a0b99e96",
+    "ci": 49245999597,
+    "conclusion": "success",
+    "commitParent": "ab802b31517a72c2c776f224f48e49ad47829426",
+    "tree": "5ff0006db4a1fe540e651572a985fa6edc6e2115",
+    "concurrentGovernance": "R3 stage one; preserved, parent CI runs 49250723285 and 49250723264 success"
+  },
+  "evidence": [
+    [
+      "MH-S-0036",
+      "turn858049view3 p27; turn945064view3 p28 context",
+      "short weather section, B283 correction"
+    ],
+    [
+      "MH-S-0004",
+      "turn858049view4 p63; turn858049view5 p64; turn945064view2 p89; turn612151view3 p82",
+      "two distinct variants and position/control clauses"
+    ],
+    [
+      "MH-S-0006",
+      "turn858049view0 L265–266; turn858049view1 L568–572",
+      "current transcription"
+    ],
+    [
+      "MH-S-0032",
+      "turn612151view0 L136–137",
+      "current transcription"
+    ],
+    [
+      "MH-S-0127",
+      "turn945064view0; turn612151view1; turn471780view0/1; turn858049view2",
+      "catalogue only, target blocked"
+    ]
+  ],
+  "correction": {
+    "status": "withdrawn B283 two-witness conclusion",
+    "keio": "turn858049view3 physical28: short 天时占, 正卦互卦變卦, no 坤艮之土 or exact 不分體用 clause; 冬震 clause contains 克體卦 wording, pending detailed collation. 人事占 follows same spread.",
+    "korea": "turn945064view0 catalogue; turn612151view1 PDF, turn471780view0/1 pages13/14, turn858049view2 page25 blocked. Prior reading unverified, not disproved.",
+    "civil": "turn858049view4 print10 坤兌之土, turn612151view3 print29 坤兌為體; distinct loci.",
+    "transcriptions": "turn858049view0 L265–266; turn612151view0 L136–137 坤艮之土.",
+    "checks": "B283 27 reported checks include four constant true flags, only 23 computed assertions, no independent documentary verification."
+  },
+  "position": {
+    "scope": "384 single moving, ordinary mutual, three stages upper/lower ordered; not predictive validation",
+    "pairs": [
+      {
+        "pair": [
+          "坎",
+          "艮"
+        ],
+        "original": 6,
+        "mutual": 24,
+        "changed": 6,
+        "anyOrdered": 36,
+        "reversed": 12,
+        "both": 0,
+        "unorderedSameStage": 48,
+        "anyAcross": 112,
+        "exampleAcrossOnly": {
+          "u": "乾",
+          "l": "坤",
+          "m": 2,
+          "stages": [
+            [
+              "乾",
+              "坤"
+            ],
+            [
+              "巽",
+              "艮"
+            ],
+            [
+              "乾",
+              "坎"
+            ]
+          ]
+        }
+      },
+      {
+        "pair": [
+          "坎",
+          "兑"
+        ],
+        "original": 6,
+        "mutual": 0,
+        "changed": 6,
+        "anyOrdered": 12,
+        "reversed": 12,
+        "both": 0,
+        "unorderedSameStage": 24,
+        "anyAcross": 80,
+        "exampleAcrossOnly": {
+          "u": "乾",
+          "l": "兑",
+          "m": 1,
+          "stages": [
+            [
+              "乾",
+              "兑"
+            ],
+            [
+              "巽",
+              "离"
+            ],
+            [
+              "乾",
+              "坎"
+            ]
+          ]
+        }
+      },
+      {
+        "pair": [
+          "离",
+          "艮"
+        ],
+        "original": 6,
+        "mutual": 0,
+        "changed": 6,
+        "anyOrdered": 12,
+        "reversed": 12,
+        "both": 0,
+        "unorderedSameStage": 24,
+        "anyAcross": 80,
+        "exampleAcrossOnly": {
+          "u": "乾",
+          "l": "离",
+          "m": 1,
+          "stages": [
+            [
+              "乾",
+              "离"
+            ],
+            [
+              "乾",
+              "巽"
+            ],
+            [
+              "乾",
+              "艮"
+            ]
+          ]
+        }
+      }
+    ],
+    "liMutGen": {
+      "baseContainsGenAndMutualLi": 12,
+      "baseLowerGenAndMutualLi": 12,
+      "basePureGenAndMutualLi": 0,
+      "overlapWithLiAboveGen": 0,
+      "example": {
+        "u": "巽",
+        "l": "艮",
+        "m": 1,
+        "stages": [
+          [
+            "巽",
+            "艮"
+          ],
+          [
+            "离",
+            "坎"
+          ],
+          [
+            "巽",
+            "离"
+          ]
+        ]
+      },
+      "limit": "艮宮 may refer to palace; no palace method adopted."
+    },
+    "checks": {
+      "all384": true,
+      "unique384": true,
+      "dual": true,
+      "threeStages": true,
+      "originalSix": true,
+      "changedSix": true,
+      "mutual24_0_0": true,
+      "ordered36_12_12": true,
+      "reversed12": true,
+      "union": true,
+      "acrossSuperset": true,
+      "example": true,
+      "liGen12": true,
+      "lower12": true,
+      "pure0": true,
+      "overlap0": true
+    }
+  },
+  "limits": "6 actual images (5 targets 1 context); Korean target blocked, no new physical witness, no predictive validation, no private review/software change; elapsed time not fully measured. Initial commit attempt rejected after concurrent governance update; rebase exact parent without overwriting governance."
+}
