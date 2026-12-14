@@ -1,0 +1,268 @@
+{
+  "schema": "meihua-direction-role-and-observation-dependence-b261",
+  "date": "2026-12-14",
+  "base": "a2978d763c363949d2e4325c76c08474dfc072ed",
+  "priorCI": {
+    "run": 49226818583,
+    "conclusion": "success"
+  },
+  "priorWork": [
+    "docs/DIRECTION-WITNESS-VARIANTS-B118.json",
+    "docs/WIND-BIRD-SOUND-DIRECTION-B119.json",
+    "docs/DERIVED-INDICATOR-DEPENDENCE-B240.json",
+    "docs/EXTERNAL-RESPONSE-REFERENCE-ROLES-B259.json",
+    "docs/EXTERNAL-RESPONSE-WITNESS-AND-DIRECTION-CLAUSES-B260.json"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0006",
+      "receipt": "turn893707view0 L517,523",
+      "location": "卷二时令与方卦之应",
+      "finding": "人位与用、物来方与寓卦气、气生克体分任务；末不论及克体宜受克方并存，操作顺序未明。"
+    },
+    {
+      "id": "MH-S-0006",
+      "receipt": "turn893707view1 L452–479",
+      "location": "卷三方应及外应等",
+      "finding": "来占者坐立位置参体，外物与体；不是起卦下卦的同义字段。"
+    },
+    {
+      "id": "MH-S-0006",
+      "receipt": "turn469147view2 L232–261",
+      "location": "卷三动静、坐端",
+      "finding": "方应及天时地理属静，持物而来为动；占者居中，以各方宫配家庭对象。坐端对象与求占人方位参体不可混并。"
+    },
+    {
+      "id": "MH-S-0006",
+      "receipt": "turn893707view3 L433–452; turn469147view0 L453–485",
+      "location": "卷一端法五例及风觉鸟占",
+      "finding": "方向形成下卦，五例未显式记录独立来占者坐立位置或再将同方作外应。风觉南来成家人、东来成益；再审时色声势，说明一物多维度而非必有独立外应。"
+    },
+    {
+      "id": "MH-S-0006",
+      "receipt": "turn469147view1 L588–599",
+      "location": "卷二动静、向背、静占",
+      "finding": "近耳目、先见、事绪、念所在与相关性并列；静室无所闻见不论外卦，不能由缺项强制再取。"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T1",
+      "role": "端法起卦",
+      "input": "物象及指定方位、时数",
+      "output": "下卦和动爻参与计算",
+      "scope": "方向词从/往/于须保留"
+    },
+    {
+      "id": "T2",
+      "role": "来占者方位参用",
+      "input": "来占人位置+用卦",
+      "output": "卷二显式例的倾向",
+      "scope": "其他条件不补"
+    },
+    {
+      "id": "T3",
+      "role": "外物方位与气",
+      "input": "物象卦+物来方位+体卦",
+      "output": "方气及生克体参照",
+      "scope": "先分清旺衰与最终吉凶"
+    },
+    {
+      "id": "T4",
+      "role": "来占者方位参体",
+      "input": "来占人坐立位置+体卦",
+      "output": "卷三方应倾向",
+      "scope": "与T2无证优先级"
+    },
+    {
+      "id": "T5",
+      "role": "坐端分宫",
+      "input": "占者为中心、各方向事件/物象",
+      "output": "宫位类象对象及生克",
+      "scope": "非独立方应通用加权"
+    },
+    {
+      "id": "T6",
+      "role": "向背",
+      "input": "事象相向来/相背去及观察时间",
+      "output": "传统趋近/离去时序语义",
+      "scope": "不同于绝对八方，未验证效验"
+    }
+  ],
+  "cases": [
+    {
+      "name": "老人有忧色",
+      "object": "乾",
+      "direction": "巽",
+      "hour": 4,
+      "total": 10,
+      "moving": 4,
+      "expected": 4,
+      "base": "011111",
+      "changed": "011011",
+      "body": "巽",
+      "use": "乾",
+      "directionRole": "体",
+      "reusedDirectionRelation": "比和",
+      "actualPersonPosition": null,
+      "additionalExternalDirection": null,
+      "phrase": "往巽方；B118庆应旧记录从巽方来",
+      "receipt": "turn893707view3 L437–439",
+      "scope": "已见起卦及叙事断语；未明示再独立施用方应，缺记录非未发生。"
+    },
+    {
+      "name": "少年有喜色",
+      "object": "艮",
+      "direction": "离",
+      "hour": 7,
+      "total": 17,
+      "moving": 5,
+      "expected": 5,
+      "base": "101001",
+      "changed": "101011",
+      "body": "离",
+      "use": "艮",
+      "directionRole": "体",
+      "reusedDirectionRelation": "比和",
+      "actualPersonPosition": null,
+      "additionalExternalDirection": null,
+      "phrase": "从离方来",
+      "receipt": "turn893707view3 L444",
+      "scope": "已见起卦及叙事断语；未明示再独立施用方应，缺记录非未发生。"
+    },
+    {
+      "name": "牛哀鸣",
+      "object": "坤",
+      "direction": "坎",
+      "hour": 7,
+      "total": 21,
+      "moving": 3,
+      "expected": 3,
+      "base": "010000",
+      "changed": "011000",
+      "body": "坤",
+      "use": "坎",
+      "directionRole": "用",
+      "reusedDirectionRelation": "体克外",
+      "actualPersonPosition": null,
+      "additionalExternalDirection": null,
+      "phrase": "鸣于坎方",
+      "receipt": "turn893707view3 L450–452",
+      "scope": "已见起卦及叙事断语；未明示再独立施用方应，缺记录非未发生。"
+    },
+    {
+      "name": "鸡悲鸣",
+      "object": "巽",
+      "direction": "乾",
+      "hour": 4,
+      "total": 10,
+      "moving": 4,
+      "expected": 4,
+      "base": "111011",
+      "changed": "111111",
+      "body": "乾",
+      "use": "巽",
+      "directionRole": "体",
+      "reusedDirectionRelation": "比和",
+      "actualPersonPosition": null,
+      "additionalExternalDirection": null,
+      "phrase": "鸣于乾方",
+      "receipt": "turn469147view0 L457–459",
+      "scope": "已见起卦及叙事断语；未明示再独立施用方应，缺记录非未发生。"
+    },
+    {
+      "name": "枯枝坠地",
+      "object": "离",
+      "direction": "兑",
+      "hour": 5,
+      "total": 10,
+      "moving": 4,
+      "expected": 4,
+      "base": "110101",
+      "changed": "110001",
+      "body": "兑",
+      "use": "离",
+      "directionRole": "体",
+      "reusedDirectionRelation": "比和",
+      "actualPersonPosition": null,
+      "additionalExternalDirection": null,
+      "phrase": "坠于兑方",
+      "receipt": "turn469147view0 L465–469",
+      "scope": "已见起卦及叙事断语；未明示再独立施用方应，缺记录非未发生。"
+    }
+  ],
+  "counts": {
+    "body": 4,
+    "use": 1,
+    "forcedSame": 4,
+    "missingPersonPosition": 5
+  },
+  "scenarios": [
+    {
+      "id": "S1",
+      "description": "同一物同一时刻同一方位用于下卦及方应",
+      "distinctObservations": 1,
+      "roles": [
+        "T1",
+        "T3"
+      ],
+      "researchTreatment": "共享观测ID，保留两种解释，禁止称两个独立证据；不得把物来向当来占人位置。"
+    },
+    {
+      "id": "S2",
+      "description": "来占者坐北，另一物从南来",
+      "distinctObservations": 2,
+      "roles": [
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "researchTreatment": "角色分开记录；同一人位供T2/T4共享，不自动合断或双计；两个观测也未必统计独立。"
+    },
+    {
+      "id": "S3",
+      "description": "仅见方位而无可确定人位",
+      "distinctObservations": 1,
+      "roles": [
+        "T1"
+      ],
+      "researchTreatment": "T2/T4缺输入，保留未知，不补相同方向。"
+    },
+    {
+      "id": "S4",
+      "description": "相同绝对方位的两物分别趋近和远离",
+      "distinctObservations": 2,
+      "roles": [
+        "T3",
+        "T6"
+      ],
+      "researchTreatment": "绝对方位相同而向背不同，记录运动与位置；不得由来向直接判时间结果。"
+    },
+    {
+      "id": "S5",
+      "description": "静室无外部闻见",
+      "distinctObservations": 0,
+      "roles": [],
+      "researchTreatment": "不论外卦的文本条件明确；未记录不等同无外卦。"
+    }
+  ],
+  "checks": {
+    "priorCI": true,
+    "caseCount": true,
+    "move": true,
+    "totals": true,
+    "oneChanged": true,
+    "roleCount": true,
+    "dependentSame": true,
+    "missingNotFilled": true,
+    "tasksUnique": true,
+    "scenarioLinks": true,
+    "questionIds": true
+  },
+  "limits": "仅现场电子录文，新增原图0；B118历史异文只作旧记录，不追认图像。五例原叙事并非独立效验，角色复算只论结构，同一观察可供多个解释任务而非独立数据；不声称古法禁用同方，不得自动排除；私人独立文字复审有推进，细节不公开。未改原稿、软件、规则。",
+  "timing": {
+    "firstToolUTC": "2026-12-14T06:25:57.824Z",
+    "sealingUTC": "2026-12-14T06:27:48.588Z"
+  },
+  "next": "B261卷一二三目标录文五组，五端法例按方位角色复算（4体1用），六任务及五合成观测情境分层；不把同一方位当独立外应，历史断语未证统计效验。下一轮优先核卷二方卦末不论与克体卦气宜受克方的关系，结合卷二体用论、内外论及卷三体用生克轻重的具体明示例，分别审排除/削弱/保留三候选；继续私人研习余项，不重复旧方向矩阵。早本同目标正文、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}
