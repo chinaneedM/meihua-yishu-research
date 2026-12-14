@@ -572,9 +572,11 @@
     "docs/TIME-BASIS-CALENDAR-PROJECTION-B247.json",
     "docs/batches/B247-TIME-BASIS-CALENDAR-PROJECTION.md",
     "docs/ALMANAC-MIDNIGHT-LOCAL-DATE-B248.json",
-    "docs/batches/B248-ALMANAC-MIDNIGHT-LOCAL-DATE.md"
+    "docs/batches/B248-ALMANAC-MIDNIGHT-LOCAL-DATE.md",
+    "docs/ALMANAC-PROVINCIAL-TIME-AND-TRANSCRIPTION-B249.json",
+    "docs/batches/B249-ALMANAC-PROVINCIAL-TIME-AND-TRANSCRIPTION.md"
   ],
-  "next": "B248实获1764时宪书地方节气表跨午夜日期证据及庆应早本目标页、笺释凡例/石亭/现代研究/梅花录文，明确同一节气地方日期可异而统一官历另属一层；下一轮优先另寻独立年代官历原页交叉验证、核清谷雨刻分与其他跨日格，追踪清前后早期术者实历及时间记录；六壬四课日干1883和贵人边界仍独立。私人研习残余独立复审。黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚仍未决；软件冻结。",
+  "next": "B249实际重获1764官历5页，新增1747/1800/1836/NA06367录文或提取层4来源，省城定时制度与实际地点时基分离、1836白露日期提取层冲突审计。下一轮优先取得1747/1800/1836独立官历目标原页，复核1764谷雨刻分/大寒地域行名，转向明清术者具原始历日与记时的例证；不以省城地方历书代替实际地点时钟。私人研习残余独立复审。六壬四课日干1883和贵人边界、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚仍未决；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -618,11 +620,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b248_pending",
+    "status": "b249_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "728771e42249c914351b1e6766443d72a7532261",
-      "run": 49218144801,
+      "commit": "f35196ab500365ecb45cf17ba002fb0752b810ff",
+      "run": 49218755407,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -660,20 +662,20 @@
     }
   },
   "last_batch": {
-    "id": "B248",
-    "kind": "almanac_midnight_local_date",
-    "public_audit": "docs/ALMANAC-MIDNIGHT-LOCAL-DATE-B248.json",
-    "new_sources": 0,
-    "updated_sources": 6,
+    "id": "B249",
+    "kind": "almanac_provincial_time_and_transcription",
+    "public_audit": "docs/ALMANAC-PROVINCIAL-TIME-AND-TRANSCRIPTION-B249.json",
+    "new_sources": 4,
+    "updated_sources": 3,
     "updated_questions": 4,
     "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
     "updated_cases": 0,
-    "current_target_images": 11,
+    "current_target_images": 5,
     "actual_js_checks": 13,
-    "prior_ci": 49218144801,
-    "ci": "b248_pending"
+    "prior_ci": 49218755407,
+    "ci": "b249_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -876,5 +878,6 @@
   "verification_receipt_audit_B245": "8来源新增、3旧来源、4问题、5命题及3定向录文对照，10结构检查；目标原页0，不计新实物、术法或占验。私人余项本轮未推进，软件冻结。",
   "verification_receipt_audit_B246": "三库固定提交、3天问分片26条、7关联含1负匹配，4来源及5问题更新，12一致性检查；旧回执非新图，未新增古籍、算法或占验；私人独立复审不公开。",
   "verification_receipt_audit_B247": "四组电子录文、两天问旧原页回执、六壬定向台账；5合成组7200分钟、21600双实现时支对照、12一致性检查，4来源3问题更新；无新原页、实物、规则、占验或软件改动，私人余项未推进。",
-  "verification_receipt_audit_B248": "时宪书9、庆应2旧原图现场重获；笺释凡例/石亭/王元崇/梅花四组电子录文及庆应馆目；谷雨跨日期证据与两个假设起卦、13项JS检查；6来源4问题更新，原页非新独立古本，未新增占验或软件改变。"
+  "verification_receipt_audit_B248": "时宪书9、庆应2旧原图现场重获；笺释凡例/石亭/王元崇/梅花四组电子录文及庆应馆目；谷雨跨日期证据与两个假设起卦、13项JS检查；6来源4问题更新，原页非新独立古本，未新增占验或软件改变。",
+  "verification_receipt_audit_B249": "1764五既有原页实际重获，1747/1800/NA06367录文与1836提取层4新增来源，1787/1719馆目；7×1440合成分钟、四干支一致性比较、13检查。其他年代目标原图0，不裁术法/效验，私人余项未推进。"
 }
