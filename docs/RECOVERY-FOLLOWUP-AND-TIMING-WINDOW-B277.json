@@ -1,0 +1,221 @@
+{
+  "schema": "meihua-recovery-followup-and-timing-window-b277",
+  "date": "2026-12-14",
+  "base": "16eecbccbab1afacce699d3559c04b9b7a08b3b3",
+  "priorCI": {
+    "run": 49238751177,
+    "conclusion": "success"
+  },
+  "priorWork": [
+    "docs/TARGET-TIME-AND-KNOWLEDGE-BOUNDARY-B272.json",
+    "docs/RETURN-RECOVERY-TEMPORAL-SEMANTICS-B273.json",
+    "docs/LOCATION-CANDIDATE-SPECIFICITY-B239.json",
+    "docs/CLASSICAL-TIMING-ENDPOINT-AND-DATE-AUDIT-B159.json"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn638278view0 L355–374",
+      "section": "卷二行人及失物",
+      "finding": "行人迟归、未归、不归与在外状况分列；失物可寻迟得、难易、不失及变卦位置分列，未定随访期限。"
+    },
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn734682view1 L262–265",
+      "section": "卷三占卜克应之诀",
+      "finding": "事端远近决定年/月/日尺度；行人以生体日为归期，末句无生体比和之日则归必迟，断句仍未裁。失物篇未明确给出专门生体日找回规则，不直接移植行人条。"
+    },
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn638278view2 L584–599",
+      "section": "卷二动静、向背、静占",
+      "finding": "占者自身姿态与相对迟速；向背为外应来去；静室无闻见不论外卦，非固定数值倍率。"
+    }
+  ],
+  "methodSource": "MH-S-0618",
+  "horizon": 7,
+  "data": [
+    {
+      "id": "S1",
+      "pred": true,
+      "lo": 2,
+      "hi": 2,
+      "lastFree": 0,
+      "expect": "yes",
+      "expectedScore": "correct",
+      "actual": "yes",
+      "score": "correct"
+    },
+    {
+      "id": "S2",
+      "pred": true,
+      "lo": 10,
+      "hi": 10,
+      "lastFree": 8,
+      "expect": "no",
+      "expectedScore": "incorrect",
+      "actual": "no",
+      "score": "incorrect"
+    },
+    {
+      "id": "S3",
+      "pred": true,
+      "lo": null,
+      "hi": null,
+      "lastFree": 7,
+      "expect": "no",
+      "expectedScore": "incorrect",
+      "actual": "no",
+      "score": "incorrect"
+    },
+    {
+      "id": "S4",
+      "pred": true,
+      "lo": null,
+      "hi": null,
+      "lastFree": 3,
+      "expect": "unknown",
+      "expectedScore": "unknown",
+      "actual": "unknown",
+      "score": "unknown"
+    },
+    {
+      "id": "S5",
+      "pred": false,
+      "lo": 5,
+      "hi": 9,
+      "lastFree": 4,
+      "expect": "unknown",
+      "expectedScore": "unknown",
+      "actual": "unknown",
+      "score": "unknown"
+    },
+    {
+      "id": "S6",
+      "pred": false,
+      "lo": 4,
+      "hi": 6,
+      "lastFree": 3,
+      "expect": "yes",
+      "expectedScore": "incorrect",
+      "actual": "yes",
+      "score": "incorrect"
+    },
+    {
+      "id": "S7",
+      "pred": false,
+      "lo": null,
+      "hi": null,
+      "lastFree": 9,
+      "expect": "no",
+      "expectedScore": "correct",
+      "actual": "no",
+      "score": "correct"
+    },
+    {
+      "id": "S8",
+      "pred": false,
+      "lo": null,
+      "hi": null,
+      "lastFree": null,
+      "expect": "unknown",
+      "expectedScore": "unknown",
+      "actual": "unknown",
+      "score": "unknown"
+    }
+  ],
+  "scores": {
+    "n": 8,
+    "known": 5,
+    "unknown": 3,
+    "correct": 2,
+    "knownOnly": 0.4,
+    "allCaseLower": 0.25,
+    "allCaseUpper": 0.625,
+    "scope": "假设首断二元期限内寻回且每例只一次；无样本推断或实证准确率，界为未知标签任意分配下的算术边界。实际失访可能依赖结果和搜寻行动，不能默认随机。"
+  },
+  "timing": {
+    "scope": "纯合成例，木体，十二支常用五行映射；假定一轮十二支日序，非真实日期或传统统一规则。",
+    "branches": [
+      "子",
+      "丑",
+      "寅",
+      "卯",
+      "辰",
+      "巳",
+      "午",
+      "未",
+      "申",
+      "酉",
+      "戌",
+      "亥"
+    ],
+    "elements": [
+      "水",
+      "土",
+      "木",
+      "木",
+      "土",
+      "火",
+      "火",
+      "土",
+      "金",
+      "金",
+      "土",
+      "水"
+    ],
+    "body": "木",
+    "candidateRuleA": "只计水生木",
+    "candidateRuleB": "生体或比和（一般克应候选，非已裁行人专条或失物规则）",
+    "candidateRuleC": "若同一案例无生体卦才以比和作候选（有无生体卦与日支五行分开，未裁）",
+    "scopeConditions": [
+      "先定所断事件及日期尺度，不把找到物件日等同定位时点。",
+      "先定是否允许用互变中出现的卦气以及候选日期窗，日支、日干、实际节气和起算日另列。",
+      "动静相对迟速不自动等价于日期取半/倍，除非明确选用另有原文支持的起卦法；本轮未设合成倍率。"
+    ],
+    "a": [
+      "子",
+      "亥"
+    ],
+    "b": [
+      "子",
+      "寅",
+      "卯",
+      "亥"
+    ]
+  },
+  "questionIds": [
+    "MH-Q-0035",
+    "MH-Q-0039",
+    "MH-Q-0045",
+    "MH-Q-0067",
+    "MH-Q-0071"
+  ],
+  "checks": {
+    "prior": true,
+    "sourceExists": true,
+    "questions": true,
+    "labels": true,
+    "perRowScores": true,
+    "allEight": true,
+    "knownFive": true,
+    "unknownThree": true,
+    "correctTwo": true,
+    "lower": true,
+    "upper": true,
+    "lateNotNever": true,
+    "missingNotNegative": true,
+    "aTwo": true,
+    "bFour": true,
+    "containment": true
+  },
+  "correction": "首次检查对合成数据预设相合3例，实际S1、S7仅2例；correctThree/lower/upper未通过，未创建提交。增加逐行手定预期得分交叉校验，改为2/5、2/8至5/8；复核通过。",
+  "limits": "本轮直接取得维基电子录文及现代统计文献，无古籍目标原图、无新独立古本。合成8例及日支候选是现代记录方法与反例，不是实测、古法新定论或效验。时间窗口7日只为算术例，不是传统期限；无生体比和句读不裁，不将行人条直接移植到失物。私人定向文字复审有推进，内容仅私人渠道。未重开武侯书旧失败入口，未改软件或规则。",
+  "next": "B277实际核维基卷二三目标3组，新增现代删失方法来源1；固定期限8合成反馈及未知标签准确率边界、木体十二支候选窗口对照，区分定位/寻回与日期/动静。下一轮定向复核先后天应期篇中成卦数与全卦数、起算含当日与否及动静倍半的实际案例（优先原文新见证或明确勘误），区分不同篇章作用范围，不重复旧枚举。失物反馈设计未实施，克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。",
+  "execution": {
+    "firstToolUTC": "2026-12-14T07:53:03.435Z",
+    "recoveryUTC": "2026-12-14T07:53:08.053Z",
+    "sealingUTC": "2026-12-14T07:55:50.400Z",
+    "scope": "工具墙钟非纯推理"
+  }
+}
