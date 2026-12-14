@@ -1,0 +1,205 @@
+{
+  "schema": "meihua-object-candidate-timing-and-failure-b268",
+  "date": "2026-12-14",
+  "base": "b9794fc3456f576122d8d6ffad39e70caf82b412",
+  "priorCI": {
+    "run": 49230706528,
+    "conclusion": "success"
+  },
+  "priorWork": [
+    "docs/CANDIDATE-EXCLUSION-AND-STOPPING-B241.json",
+    "docs/OBJECT-ROLE-AND-ATTRIBUTE-FEEDBACK-B264.json",
+    "docs/SHANG-OBJECT-FAILURE-AND-NUMBER-SYSTEM-B266.json"
+  ],
+  "sources": [
+    "MH-S-0006",
+    "MH-S-0048"
+  ],
+  "questionIds": [
+    "MH-Q-0028",
+    "MH-Q-0029",
+    "MH-Q-0032",
+    "MH-Q-0068"
+  ],
+  "constraints": [
+    {
+      "id": "C1",
+      "locator": "卷二 L185",
+      "receipt": "turn570373view0",
+      "scope": "同卦异事",
+      "condition": "同一卦可有不同类象，需依任务区分",
+      "limit": "未提供穷尽候选或优先级"
+    },
+    {
+      "id": "C2",
+      "locator": "卷二 L202",
+      "receipt": "turn570373view0",
+      "scope": "饮食与天时",
+      "condition": "饮食震象由龙转可食之鲤；冬震候选风动",
+      "limit": "季节经验不等于物理硬排除，不能事后任意改类"
+    },
+    {
+      "id": "C3",
+      "locator": "卷三 L388",
+      "receipt": "turn570373view1",
+      "scope": "物类",
+      "condition": "爻辞不能决时转所属八卦",
+      "limit": "不能决的阈值及选象顺序未定"
+    },
+    {
+      "id": "C4",
+      "locator": "卷三 L390–392",
+      "receipt": "turn570373view1",
+      "scope": "物性和数量",
+      "condition": "体用生克、变互数色按目标分别取用",
+      "limit": "不保证物名唯一，也无统一数系"
+    },
+    {
+      "id": "C5",
+      "locator": "卷三 L411",
+      "receipt": "turn570373view2",
+      "scope": "外应",
+      "condition": "成卦未决之际见外物可参照",
+      "limit": "必须区分揭晓前观察与揭晓后补充；外物相似不等于客观硬证据"
+    },
+    {
+      "id": "C6",
+      "locator": "卷三 L417",
+      "receipt": "turn570373view2",
+      "scope": "趣时",
+      "condition": "季节与卦象共同限定物类",
+      "limit": "不能保证所有现代季节、地点及室内物品符合"
+    }
+  ],
+  "rows": [
+    {
+      "id": "F1",
+      "case": "射烬余纸烟",
+      "locator": "卷十 L57",
+      "initial": [
+        "洋火匣",
+        "烟卷纸囊"
+      ],
+      "observed": "纸烟头",
+      "nameOutcome": "set_match",
+      "attributeOutcome": "narrative_compatible",
+      "quantityOutcome": "not_requested_or_reported",
+      "informationStage": "before_reveal_narrated",
+      "later": "承认火盒与纸烟同象，不能细分",
+      "source": "MH-S-0048",
+      "receipt": "turn227817view0"
+    },
+    {
+      "id": "F2",
+      "case": "又射残纸烟",
+      "locator": "卷十 L78",
+      "initial": [
+        "已燃爆竹筒"
+      ],
+      "observed": "残余烟卷头",
+      "nameOutcome": "wrong",
+      "attributeOutcome": "retrospective_compatible",
+      "quantityOutcome": "not_requested_or_reported",
+      "informationStage": "before_reveal_narrated",
+      "later": "揭晓后以圆筒、口、火等共同属性解释",
+      "source": "MH-S-0048",
+      "receipt": "turn227817view0"
+    },
+    {
+      "id": "F3",
+      "case": "射包烟卷锡纸球",
+      "locator": "卷十 L86",
+      "initial": [
+        "圆洋铁片"
+      ],
+      "observed": "锡纸揉成球",
+      "nameOutcome": "wrong",
+      "attributeOutcome": "retrospective_compatible",
+      "quantityOutcome": "not_requested_or_reported",
+      "informationStage": "before_reveal_narrated",
+      "later": "作者揭晓后补充揉球与解包解释；儿童质疑与作者反驳分列，不以现代材质常识补造观察",
+      "source": "MH-S-0048",
+      "receipt": "turn227817view0"
+    },
+    {
+      "id": "F4",
+      "case": "射纸烟筒内之洋铁片",
+      "locator": "卷十 L89",
+      "initial": [
+        "洋铁片"
+      ],
+      "observed": "洋铁片，叠七八片",
+      "nameOutcome": "narrative_match",
+      "attributeOutcome": "narrative_compatible",
+      "quantityOutcome": "unpredicted",
+      "informationStage": "before_reveal_narrated",
+      "later": "重离及数量为揭晓后补释",
+      "source": "MH-S-0048",
+      "receipt": "turn227817view0"
+    },
+    {
+      "id": "F5",
+      "case": "射画图规矩",
+      "locator": "卷十 L100",
+      "initial": [
+        "订书黄铜钉"
+      ],
+      "observed": "画图规矩",
+      "nameOutcome": "wrong_then_cued_revision",
+      "attributeOutcome": "narrative_compatible",
+      "quantityOutcome": "not_requested_or_reported",
+      "informationStage": "negative_feedback_before_revision",
+      "later": "收到非钉的明确否定后再推规矩；作者自己承认提示在先",
+      "source": "MH-S-0048",
+      "receipt": "turn227817view0"
+    },
+    {
+      "id": "F6",
+      "case": "射玛瑙水勺",
+      "locator": "卷十 L103",
+      "initial": [],
+      "observed": "玛瑙水勺",
+      "nameOutcome": "not_predicted",
+      "attributeOutcome": "partial_and_missed_shape_material",
+      "quantityOutcome": "not_requested_or_reported",
+      "informationStage": "reveal_then_explanation",
+      "later": "首次只说光、居盒口，揭晓后舍形论用，友人再释；不作事前物名命中",
+      "source": "MH-S-0048",
+      "receipt": "turn227817view0"
+    }
+  ],
+  "findings": [
+    "事理限制不是结果揭晓后补入的任意条件；文本没有可直接执行的唯一候选排序。",
+    "候选集合相合不等于唯一物名相合；F1与F2共享纸烟目标但首断集合和结局不同，不能合并为一次成功。",
+    "F3定名错误与事后解释相容应同时保留；材质、原始形态、当前形态是不同属性。",
+    "F4显示物名相合但数量没有给出；未断数量不是已报数量错误，也不是数量命中。",
+    "F5否定提示改变信息集；反馈后改中不回填初断。F6未定名并有形质漏断/未中，后释不作首次预测。"
+  ],
+  "proposedRecord": {
+    "status": "candidate_not_adopted",
+    "fields": [
+      "事前任务及允许信息",
+      "候选集合与首选（可弃权）",
+      "各属性和数量独立端点",
+      "否定提示及时间",
+      "揭晓后解释另存"
+    ],
+    "note": "历史叙事不追认实际冻结；前瞻设计需独立盲法及预注册，不改变古法"
+  },
+  "checks": {
+    "sixConstraints": true,
+    "sixRows": true,
+    "uniqueRows": true,
+    "uniqueConstraints": true,
+    "ambiguousSet": true,
+    "explicitWrong": true,
+    "quantityNotPredicted": true,
+    "noRetroCredit": true,
+    "noNameImputation": true,
+    "sourceIds": true,
+    "questionIds": true,
+    "priorBatch": true
+  },
+  "limits": "本轮只重获既有电子录文（梅花两卷和尚氏一卷），原页0、新独立见证0；六题为目的性选择的历史自述，非随机样本，不算准确率或新占验。事前文字仅叙事次序，冻结时间未证；不采用新规则、不改软件。私人材料本轮未重新读取，不计私人研习推进。首工具UTC未采，不推算耗时。",
+  "next": "B268卷二论理诀及卷三占物类例至戏验、尚氏卷十目标叙事实读；六种古法限定与六题分阶段反馈对照，名物、属性、数量、提示后修正及未断分开。下一轮定向复核卷一邻夜借物、卷三观物克应及卷二论理的同象候选区分，重点区分物件用途/环境与明示观察、是否具有排除证据；不重复无新证据的计数枚举，继续私人余项（须有实际可读材料才计推进）。数量数系未决。早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}
