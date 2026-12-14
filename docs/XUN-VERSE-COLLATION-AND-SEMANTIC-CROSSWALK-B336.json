@@ -1,0 +1,362 @@
+{
+  "schema": "meihua-xun-verse-collation-and-semantic-crosswalk-b336",
+  "date": "2026-12-14",
+  "prior": {
+    "head": "9ab48971e6e7a6efcd72d4b98f3fa0d9ca9b84de",
+    "tree": "9048eb4ab0b7e38f60e5c9a9dbf954836a2e7e92",
+    "ci": [
+      49319851797,
+      49319851786
+    ],
+    "recovery_job": 151759758344,
+    "bindings": 8,
+    "paths": 743,
+    "query": [
+      1066,
+      1277
+    ],
+    "next_digest_reported": "086934e6a085d8835c71648e8a3a91db15389b0c20de73492150b1af33aff7fa",
+    "next_digest_independently_recomputed": false
+  },
+  "priorDependencies": [
+    "B194",
+    "B325",
+    "B333",
+    "B335"
+  ],
+  "correction": "B336勘误：B335正文、NEXT、来源MH-S-0339及7问题progress_B335中‘中华典藏巽段未见/缺失’结论撤回；当轮L219至L222摘取漏过L221，2026-12-14实际重新展开turn206541view0 L215–226，L221确有完整巽段，文明原图turn496619view0、维基及舒淡相合。不能确定此前页面是否变化；没有独立证据支持历史缺段，不得引用旧结论。B335其他现代研究资料及语义分轴不因该勘误自动失效，T2改用B336现证。",
+  "witnesses": [
+    {
+      "id": "MH-S-0004",
+      "ref": "turn496619view0",
+      "locator": "卷三印19，PDF零基120",
+      "xun": true,
+      "layer": "original_image",
+      "independentNew": false
+    },
+    {
+      "id": "MH-S-0339",
+      "ref": "turn206541view0",
+      "locator": "L219–222，巽L221",
+      "xun": true,
+      "layer": "transcription",
+      "independentNew": false
+    },
+    {
+      "id": "MH-S-0006",
+      "ref": "turn206541view1",
+      "locator": "卷三L298–301，巽L300",
+      "xun": true,
+      "layer": "transcription",
+      "independentNew": false
+    },
+    {
+      "id": "MH-S-0154",
+      "ref": "turn206541view4",
+      "locator": "L210–213，巽L212",
+      "xun": true,
+      "layer": "transcription",
+      "independentNew": false
+    },
+    {
+      "id": "MH-S-0329",
+      "ref": "turn879011view0",
+      "locator": "L8–13，译注包含巽段",
+      "xun": true,
+      "layer": "modern_explanation",
+      "independentNew": false
+    },
+    {
+      "id": "MH-S-0679",
+      "ref": "turn136862view1",
+      "locator": "L56–64，巽L60；L81来源",
+      "xun": true,
+      "layer": "explicit_derivative",
+      "independentNew": false,
+      "dependsOn": "MH-S-0006"
+    }
+  ],
+  "newSources": [
+    {
+      "id": "MH-S-0679",
+      "url": "https://mediumslateblue-tarsier-426352.hostingersite.com/guji/meihua/ws-20260914/chapter-099/",
+      "title": "常先·易古籍书库《观物玄妙歌诀》电子参考录文",
+      "kind": "modern_transcription",
+      "locator": "L25–33,49–71,81",
+      "assessment": "七段电子录文，完整巽段；L81明确指向维基文库原文来源。衍生录文，不提供独立底本或额外传承支持。",
+      "receipts": [
+        "turn136862view1"
+      ],
+      "date": "电子整理日期未独立核定",
+      "access_checked": "2026-12-14",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    }
+  ],
+  "images": [
+    {
+      "source": "MH-S-0004",
+      "index": 120,
+      "print": "卷三19",
+      "ref": "turn496619view0",
+      "scope": "完整巽段、坎及兑段；原图巽兑两处明确"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 119,
+      "print": "卷三18",
+      "ref": "turn496619view1",
+      "scope": "乾见巽木果、震段起；上下文原图"
+    }
+  ],
+  "reads": [
+    {
+      "source": "MH-S-0014",
+      "ref": "turn136862view5",
+      "locator": "L211–245"
+    },
+    {
+      "source": "MH-S-0449",
+      "ref": "turn879011view2",
+      "locator": "L120–137"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn714719view2",
+      "locator": "卷一L710–768"
+    }
+  ],
+  "crosswalk": [
+    {
+      "id": "X1",
+      "feature": "木/草木",
+      "jing": "说卦巽木",
+      "comment": "正义以木可揉曲直解释顺",
+      "v1": "竹木等静物",
+      "v3": "草木",
+      "kind": "direct_category_plus_expansion"
+    },
+    {
+      "id": "X2",
+      "feature": "白色",
+      "jing": "巽白",
+      "comment": "风去尘而洁白",
+      "v1": "青绿碧洁白并列",
+      "v3": "白",
+      "kind": "direct_category_narrower"
+    },
+    {
+      "id": "X3",
+      "feature": "香气",
+      "jing": "巽臭（气味）",
+      "comment": "正义载王肃香臭异文，并以风传播气味解释",
+      "v1": "木香",
+      "v3": "气香",
+      "kind": "semantic_specialization_not_unique"
+    },
+    {
+      "id": "X4",
+      "feature": "长直",
+      "jing": "巽长、绳直",
+      "comment": "长取风行远；绳直喻号令齐物",
+      "v1": "长物、直物、绳",
+      "v3": "长直",
+      "kind": "physical_reapplication"
+    },
+    {
+      "id": "X5",
+      "feature": "刚柔",
+      "jing": "巽木、绳直；无对应完整刚柔条",
+      "comment": "木可揉曲直，仅解释候选",
+      "v1": "柔和属人事",
+      "v3": "为刚为柔",
+      "kind": "axis_unresolved"
+    },
+    {
+      "id": "X6",
+      "feature": "见离文书",
+      "jing": "巽工、离明/火等；未明组合文书",
+      "comment": "所核说卦末章未见该组合",
+      "v1": "巽工巧之器；离另有文职等类别",
+      "v3": "见离文书",
+      "kind": "combination_extension"
+    },
+    {
+      "id": "X7",
+      "feature": "见乾兑金刀",
+      "jing": "乾金、兑毁折",
+      "comment": "乾刚清明；兑秋物成熟毁折",
+      "v1": "巽木与金属类象分列",
+      "v3": "见乾兑不用、遇金刀",
+      "kind": "combination_extension"
+    },
+    {
+      "id": "X8",
+      "feature": "见坤艮草木",
+      "jing": "坤地、艮果蓏等",
+      "comment": "艮果蓏出山谷",
+      "v1": "草木茂秀、花果菜园",
+      "v3": "草木",
+      "kind": "combination_extension"
+    },
+    {
+      "id": "X9",
+      "feature": "见坎兑可食",
+      "jing": "坎水、兑口舌",
+      "comment": "水与口为类别旁证，不能推出可食",
+      "v1": "巽饮食蔬果等",
+      "v3": "可食",
+      "kind": "combination_extension"
+    },
+    {
+      "id": "X10",
+      "feature": "并震春生夏长",
+      "jing": "震蕃鲜、巽木；说卦有季节方位语境",
+      "comment": "正义震春时草木生育鲜明",
+      "v1": "巽春夏之交；震春",
+      "v3": "并震春生夏长，果蔬",
+      "kind": "temporal_combination_extension"
+    }
+  ],
+  "directional": [
+    {
+      "lead": "巽",
+      "other": "兑",
+      "endpoint": "不用/金刀加工或伤损",
+      "axis": "用途及加工",
+      "scope": "巽段前条"
+    },
+    {
+      "lead": "巽",
+      "other": "兑",
+      "endpoint": "可食",
+      "axis": "物类",
+      "scope": "同一巽段后条"
+    },
+    {
+      "lead": "巽",
+      "other": "坎",
+      "endpoint": "可食",
+      "axis": "物类",
+      "scope": "巽段"
+    },
+    {
+      "lead": "坎",
+      "other": "巽",
+      "endpoint": "可食；带枝叶或花",
+      "axis": "物类及形态",
+      "scope": "坎段"
+    },
+    {
+      "lead": "震",
+      "other": "坎",
+      "endpoint": "有气",
+      "axis": "气",
+      "scope": "震段"
+    },
+    {
+      "lead": "坎",
+      "other": "震",
+      "endpoint": "可食；带枝叶或花",
+      "axis": "物类及形态",
+      "scope": "坎段"
+    },
+    {
+      "lead": "乾",
+      "other": "巽",
+      "endpoint": "圆形木果",
+      "axis": "物类及形状",
+      "scope": "乾段"
+    },
+    {
+      "lead": "巽",
+      "other": "乾",
+      "endpoint": "不用/金刀加工或伤损",
+      "axis": "用途及加工",
+      "scope": "巽段"
+    },
+    {
+      "lead": "兑",
+      "other": "巽",
+      "endpoint": "剥削",
+      "axis": "加工状态",
+      "scope": "兑段；文明与维基有巽，中华典藏仅震"
+    }
+  ],
+  "checks": [
+    {
+      "label": "6 distinct source records",
+      "actual": 6,
+      "expected": 6
+    },
+    {
+      "label": "all observed Xun present",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "label": "explicit derivative count",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "label": "new independent physical witness count",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "label": "corrected diancang has Xun",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "label": "10 crosswalk rows",
+      "actual": 10,
+      "expected": 10
+    },
+    {
+      "label": "distinct Xun Dui endpoints",
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "label": "Xun Kan bidirectional edible",
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "label": "Zhen Kan reverse axes differ",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "label": "Qian Xun reverse axes differ",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "label": "source id unique",
+      "actual": 679,
+      "expected": 679
+    }
+  ],
+  "findings": [
+    "B336勘误：B335正文、NEXT、来源MH-S-0339及7问题progress_B335中‘中华典藏巽段未见/缺失’结论撤回；当轮L219至L222摘取漏过L221，2026-12-14实际重新展开turn206541view0 L215–226，L221确有完整巽段，文明原图turn496619view0、维基及舒淡相合。不能确定此前页面是否变化；没有独立证据支持历史缺段，不得引用旧结论。B335其他现代研究资料及语义分轴不因该勘误自动失效，T2改用B336现证。",
+    "《说卦》巽木白长绳直臭；正义载王肃香臭异文，并据风传播气味，不把臭限现代恶臭；梅花巽气香为义域收窄候选，非直接传承证明。",
+    "巽兑在同一段既不用/金刀又可食：当前用途、加工状态、物类不必是同轴；同对象同时间同用途的冲突仍未决，不能自设条件填补。",
+    "巽坎双向可食，但坎见巽亦有枝叶花；震坎及乾巽逆向描述不同。保留主参方向，不对全篇设对称算法。",
+    "常先电子录文L81明标维基来源，不作为新增独立古本。中华文库新入口直开失败，搜索结果不作实证。"
+  ],
+  "accessFailures": [
+    {
+      "ref": "turn136862view2",
+      "reason": "中华文库直开失败，未计源"
+    }
+  ],
+  "limits": [
+    "两原页同既有文明本；独立新古本0。未裁独立离段或古本谱系。",
+    "本轮11检查是形式记录约束，非占验；未修改软件或私人材料。",
+    "首工具UTC未采，同一对话未变R1/R2及章程、路线图、案例台账按绑定复用。"
+  ],
+  "next": "B336勘误B335中华典藏巽整段未见：现场L221完整，文明印19原图及维基/舒淡同见；1新明确衍生电子入口，2既有原页重获、6覆盖记录、10经注梅花对照、9有向条款11检查。巽兑同段不用与可食、乾巽逆向不同，臭/香义域区分，缺段假说撤回但不裁古本谱系。下一轮定向核《观物玄妙歌诀》巽兑同段两次出现的用途和可食条件，与《体用断物之妙》、兑毁折与口舌及《饮食篇》对读；优先实际文本及明确对象属性、语义冲突和句读，旧B194/B325/B333不重计，若无增量转其他未决。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}
