@@ -682,9 +682,11 @@
     "docs/EXACT-POWER-AND-DEPENDENCE-B302.json",
     "docs/batches/B302-EXACT-POWER-AND-DEPENDENCE.md",
     "docs/STOPPING-RULES-AND-SELECTIVE-REPORTING-B303.json",
-    "docs/batches/B303-STOPPING-RULES-AND-SELECTIVE-REPORTING.md"
+    "docs/batches/B303-STOPPING-RULES-AND-SELECTIVE-REPORTING.md",
+    "docs/MISSING-FEEDBACK-ABSTENTION-AND-PAIRED-BOUNDS-B304.json",
+    "docs/batches/B304-MISSING-FEEDBACK-ABSTENTION-AND-PAIRED-BOUNDS.md"
   ],
-  "next": "B303核既有前瞻设计与B154封存反馈，2新方法来源1旧源重核，27合成停止情境、66实际整数路径/交叉复算/校正检查；假设独立均匀目标，不作正式样本量、真实效验。下一轮优先研究预定随访期限、失访/不可核及弃答的不同分母、敏感性界限与选择偏差；以B277及既有前瞻设计为基线，分别计算固定期限结果与缺失最坏/最好界，区分主断、回访与应期，不执行真实试验。早本歌诀及韩国正文仅新合法入口再开，不复跑枚举。失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。",
+  "next": "B304核B277与R1前瞻设计及3现代方法来源，8分母3配对12期限合成情境、53检查；未知标签边界、弃答覆盖率、配对共享结果约束、发生与知悉分立，未做真实试验。下一轮优先复查卷二体用总诀及分类占、卷三体用之诀中吉凶目标是否可统一，结合既有体用争议及效验分层，按目标/迟速/成本/外应建立多维评价的明确反例；先核实际可达录文或新原页，不强行合并、不新增默认规则。早本歌诀及韩国正文仅新合法入口再开，不复跑枚举。失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -770,11 +772,11 @@
     }
   },
   "last_batch": {
-    "id": "B303",
-    "kind": "stopping_rules_and_selective_reporting",
-    "public_audit": "docs/STOPPING-RULES-AND-SELECTIVE-REPORTING-B303.json",
-    "new_sources": 2,
-    "updated_sources": 1,
+    "id": "B304",
+    "kind": "missing_feedback_abstention_and_paired_bounds",
+    "public_audit": "docs/MISSING-FEEDBACK-ABSTENTION-AND-PAIRED-BOUNDS-B304.json",
+    "new_sources": 3,
+    "updated_sources": 0,
     "updated_questions": 3,
     "new_questions": 0,
     "new_rules": 0,
@@ -782,10 +784,10 @@
     "updated_cases": 0,
     "current_target_images": 0,
     "context_images": 0,
-    "synthetic_scenarios": 27,
-    "actual_js_checks": 66,
-    "prior_ci": 49285445702,
-    "ci": "b303_pending"
+    "synthetic_scenarios": 23,
+    "actual_js_checks": 53,
+    "prior_ci": 49286740402,
+    "ci": "b304_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -1043,5 +1045,6 @@
   "verification_receipt_audit_B300": "B299双CI成功，8绑定；实际三录文入口及2方法文献新增；三任务隔离、16合成16检查、既有R1/B154不重计，未预注册或执行，无独立古本、效验、软件或私人进度。",
   "verification_receipt_audit_B301": "B300双CI成功，8绑定；两古录文实际核读，两现代方法来源摘要/书目/R文档；16合成评分、3评者矩阵、2多重比较例16检查；无真实占验、原图、正式规则、软件或私人进度。",
   "verification_receipt_audit_B302": "B301精确HEAD双CI成功，8绑定；4现代方法来源、18独立功效候选5命中例3配对4聚类18检查，SciPy与JS独立核算；不采正式样本量、不作效验，软件及私人进度不变。",
-  "verification_receipt_audit_B303": "B302精确HEAD双CI通过，恢复日志8绑定；2新1旧方法来源正文节选、27合成二项路径、66检查，Python SciPy与JS整数路径独立核算；无原图、真实效验、软件或私人进度。"
+  "verification_receipt_audit_B303": "B302精确HEAD双CI通过，恢复日志8绑定；2新1旧方法来源正文节选、27合成二项路径、66检查，Python SciPy与JS整数路径独立核算；无原图、真实效验、软件或私人进度。",
+  "verification_receipt_audit_B304": "B303精确HEAD双CI通过，恢复日志8绑定；3现代方法来源（1目标网页、1搜索节选直开失败、1书目摘要），8分母3配对12期限合成、53 JS检查。首次数目45误设拦截，改正53后提交；无古籍原图、真实占验、软件及私人进度。"
 }
