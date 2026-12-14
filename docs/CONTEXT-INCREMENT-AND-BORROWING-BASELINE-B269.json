@@ -1,0 +1,229 @@
+{
+  "schema": "meihua-context-increment-and-borrowing-baseline-b269",
+  "date": "2026-12-14",
+  "base": "639a9b0f6a00db8b93cc3e10d4264acd31144f2c",
+  "priorCI": {
+    "run": 49231908464,
+    "conclusion": "success"
+  },
+  "priorWork": [
+    "docs/CONTEXTUAL-IMAGE-SELECTION-B110.json",
+    "docs/SOUND-SEGMENTATION-AND-OBSERVATION-WINDOW-B224.json",
+    "docs/SAME-HEXAGRAM-TASK-AND-RAW-INPUT-B225.json",
+    "docs/OBJECT-CANDIDATE-TIMING-AND-FAILURE-B268.json"
+  ],
+  "evidence": [
+    {
+      "locator": "卷一 L412–414",
+      "receipt": "turn467248view0",
+      "finding": "冬夕酉时拥炉、借物任务、两段叩门在定名前；儿子断锄，先生断斧，后叙确认斧。劈柴是先生解释的推知用途，未明言来客独立确认此用途。",
+      "source": "MH-S-0006"
+    },
+    {
+      "locator": "卷二 L190–196",
+      "receipt": "turn467248view1",
+      "finding": "总诀分爻辞、体用、克应及自身动静；相互冲突须详审，不提供物件候选固定分数。",
+      "source": "MH-S-0006"
+    },
+    {
+      "locator": "卷二 L202",
+      "receipt": "turn467248view1",
+      "finding": "饮食震龙转鲤、冬震雷转风动属于不同任务的事理候选转换，不证明唯一性或自然不可能。",
+      "source": "MH-S-0006"
+    },
+    {
+      "locator": "卷三 L265",
+      "receipt": "turn467248view2",
+      "finding": "克应在此段指应期；根据事项、材质与远近选择年月日尺度。非邻夜物名选择的统一规则。",
+      "source": "MH-S-0006"
+    },
+    {
+      "locator": "卷三 L411",
+      "receipt": "turn467248view3",
+      "finding": "成卦未决时所见外物参其属性；与既有场景不同，亦非揭晓后的补证。",
+      "source": "MH-S-0006"
+    },
+    {
+      "locator": "卷三 L417",
+      "receipt": "turn467248view3",
+      "finding": "趣时以季节和卦象联合选择物类；适用语境须验证，非绝对物性约束。",
+      "source": "MH-S-0006"
+    }
+  ],
+  "facts": [
+    {
+      "id": "I1",
+      "content": "冬夕酉时",
+      "kind": "narrated_predecision_context",
+      "stage": "before",
+      "scope": "时间；不是来客用途的直接证明"
+    },
+    {
+      "id": "I2",
+      "content": "占者拥炉",
+      "kind": "narrated_predecision_context",
+      "stage": "before",
+      "scope": "占者所在环境；不等于来客家中炉火状况"
+    },
+    {
+      "id": "I3",
+      "content": "来客称借物",
+      "kind": "narrated_predecision_task",
+      "stage": "before",
+      "scope": "任务已知；未给具体物名"
+    },
+    {
+      "id": "I4",
+      "content": "先一声停止继五声",
+      "kind": "narrated_casting_input",
+      "stage": "before",
+      "scope": "起卦输入；不证明叩击与物件独立"
+    },
+    {
+      "id": "I5",
+      "content": "金短木长",
+      "kind": "symbolic_interpretation",
+      "stage": "inference",
+      "scope": "两候选共享；不是现场看到的器物"
+    },
+    {
+      "id": "I6",
+      "content": "可能劈柴",
+      "kind": "contextual_inference",
+      "stage": "inference",
+      "scope": "实际用途未直接确认，不能作为已知标签"
+    },
+    {
+      "id": "I7",
+      "content": "借斧",
+      "kind": "narrative_outcome",
+      "stage": "reveal",
+      "scope": "古籍后述，非独立记录"
+    }
+  ],
+  "caseId": "MH-C-0003",
+  "questionIds": [
+    "MH-Q-0028",
+    "MH-Q-0029",
+    "MH-Q-0032",
+    "MH-Q-0071"
+  ],
+  "formal": {
+    "input": [
+      1,
+      5,
+      10
+    ],
+    "moving": 4,
+    "base": "011111",
+    "changed": "011011",
+    "mutual": [
+      "111",
+      "111"
+    ],
+    "fiveSlotCounts": {
+      "乾": 3,
+      "巽": 2
+    },
+    "scope": "普通中四爻、五槽仅复核B224/B225，非新算法"
+  },
+  "counterexamples": [
+    {
+      "id": "X1",
+      "scenario": "冬夜借锄疏通排水",
+      "role": "同冬夜但可能需锄",
+      "effect": "不能以季节硬排除锄；合成反例非历史事件"
+    },
+    {
+      "id": "X2",
+      "scenario": "白日需劈柴",
+      "role": "非晚间仍可能借斧",
+      "effect": "夜晚非斧的必要条件"
+    },
+    {
+      "id": "X3",
+      "scenario": "冬夜借锤修理炉旁器具",
+      "role": "金属短部木柄长的其他器物",
+      "effect": "两项候选不保证穷尽；具体锤形须定"
+    },
+    {
+      "id": "X4",
+      "scenario": "占者拥炉而来客另有所需",
+      "role": "观察者与目标主体不同",
+      "effect": "不能把占者环境直接当作来客用途"
+    }
+  ],
+  "design": {
+    "status": "candidate_not_adopted",
+    "target": "预先定义物件身份（固定目录或开放集另设实验）、属性、数量为独立端点；本设计仅物名主端点",
+    "arms": [
+      {
+        "id": "A",
+        "context": false,
+        "hexagram": false,
+        "info": "仅任务和事前统一候选范围",
+        "measure": "任务基线"
+      },
+      {
+        "id": "B",
+        "context": true,
+        "hexagram": false,
+        "info": "加相同时间、环境及允许的明示信息",
+        "measure": "事理单独贡献"
+      },
+      {
+        "id": "C",
+        "context": false,
+        "hexagram": true,
+        "info": "加真实卦结构及预定取象材料；隐去可独立隐藏的场景",
+        "measure": "卦象单独贡献"
+      },
+      {
+        "id": "D",
+        "context": true,
+        "hexagram": true,
+        "info": "同时提供B与C的信息",
+        "measure": "联合贡献"
+      }
+    ],
+    "comparisons": [
+      "D−B：在相同场景之上提供卦象的增量",
+      "B−A：场景信息增量",
+      "C−A：在所给基线上的卦象增量",
+      "D−B−C+A：交互候选；不是必然因果或显著性"
+    ],
+    "conditions": [
+      "同一题跨组使用独立受试者或不重题的随机分配，避免泄漏及记忆；统一训练、可用词表、候选预算与时间。",
+      "目标物事先锁定；随机选物检验盲射覆，自然任务检验语境相关性，两类不混报。",
+      "若起卦依赖时间或场景，C只可遮蔽未显式暴露的场景信息；记录卦中可能编码的时间，不宣称完全独立。",
+      "各组揭晓前冻结唯一首选、候选集合、弃权和置信度；单独记录提示、揭晓、反馈后修正。",
+      "按物件类别分层，报告首选正确率、覆盖率、候选集合大小、弃权及区间；预定分析与样本量，不用单个古例估计效应。"
+    ],
+    "notExecuted": true
+  },
+  "checks": {
+    "priorBatch": true,
+    "sourceExists": true,
+    "questionsOpen": true,
+    "caseExists": true,
+    "sixSources": true,
+    "sevenFacts": true,
+    "uniqueFactIds": true,
+    "noPurposeImputation": true,
+    "outcomeSeparate": true,
+    "moving": true,
+    "changedBothXun": true,
+    "mutualBothQian": true,
+    "fiveSlotCounts": true,
+    "fourArms": true,
+    "syntheticOnly": true,
+    "notExecuted": true
+  },
+  "limits": "本轮实际重获维基卷一二三六目标段；旧庆应、文明、季本记录只作依赖，未重获原图。旧金木计数异文（文明三乾二巽、庆应及季本二乾二巽）保留，不据形式复算裁祖本。四反事实为合成假设，不是实测。四臂试验设计未实施，未取得准确率、因果结论或新独立占验。私人材料本轮未重读，未计推进。软件冻结。",
+  "timing": {
+    "firstToolUTC": "2026-12-14T07:07:12.150Z",
+    "sealingUTC": "2026-12-14T07:08:47.415Z",
+    "scope": "工具环境墙钟；恢复中间时间未采，非纯推理"
+  },
+  "next": "B269邻夜借物明示信息与推知用途、叙事先后、六目标段及四臂增量设计已登记。下一轮核卷二心易占卜玄机同卦异事与卷三万物赋/观物克应，定向研究同一属性是否被重复当成独立证据、外应观察主体和时间边界；结合B120/B259/B261/B268，优先具体原典例，不重复泛化枚举。私人余项仅实际可读时计推进。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}
