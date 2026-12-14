@@ -580,9 +580,11 @@
     "docs/LEAP-REVISION-WITNESS-LOCATORS-B251.json",
     "docs/batches/B251-LEAP-REVISION-WITNESS-LOCATORS.md",
     "docs/LEAP-CALENDAR-ADOPTION-AND-CASTING-GATE-B252.json",
-    "docs/batches/B252-LEAP-CALENDAR-ADOPTION-AND-CASTING-GATE.md"
+    "docs/batches/B252-LEAP-CALENDAR-ADOPTION-AND-CASTING-GATE.md",
+    "docs/CASTING-MONTH-AND-STRENGTH-FACTORIAL-B253.json",
+    "docs/batches/B253-CASTING-MONTH-AND-STRENGTH-FACTORIAL.md"
   ],
-  "next": "B252新增立正大学1814时宪书馆方一张低清书影及解说、朝鲜实录月序与六日期干支锚点，朝鲜纪日月序实际与改定相合；B251候选公历日六锚一致但非原历复原。封存故宫改前95–96页、国图/北大/故宫改定本和朝鲜1811原页定位，等待新增有效影像入口，避免重复无效检索。梅花庆应2原页与两电子录文重核、旧6完整年月日时例缺实际时基，闰月三个形式假设比较未采纳。下一轮转入梅花月数/闰月与卦气月令的区分、其他古本定向闰月检索和古例记时来源，优先古籍实际可达对象；私人研习余项独立复审。六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚仍未决，软件冻结。",
+  "next": "B253庆应3/文明3既有目标影像、季本/梅花/五行大义录文和HKO2025原表实核；月数与卦气参照2×2因素投影，353日×12时支，窄义旺/衰/未明列，保留节月替换月数的纯反事实边界。下一轮优先从不同古本及具体占例追踪四季之月、辰戌丑未月、按月日支及八节休旺术语，明确是否有节入或朔月明文；区分附记与正文、四土月与四季18日，不从同源五行材料移植其他术数规则。闰月/改闰原页已封存定位；私人研习余项独立复审；六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚仍未决；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -626,11 +628,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b252_pending",
+    "status": "b253_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "e19810a8e912ae96f4bd052dcb6e27f1dd123529",
-      "run": 49220797336,
+      "commit": "39513c8a242ed019093377b2f17bf2bd21f289d8",
+      "run": 49221433425,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -668,21 +670,21 @@
     }
   },
   "last_batch": {
-    "id": "B252",
-    "kind": "leap_calendar_adoption_and_casting_gate",
-    "public_audit": "docs/LEAP-CALENDAR-ADOPTION-AND-CASTING-GATE-B252.json",
-    "new_sources": 9,
-    "updated_sources": 4,
+    "id": "B253",
+    "kind": "casting_month_and_strength_factorial",
+    "public_audit": "docs/CASTING-MONTH-AND-STRENGTH-FACTORIAL-B253.json",
+    "new_sources": 0,
+    "updated_sources": 6,
     "updated_questions": 4,
     "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
     "updated_cases": 0,
-    "current_target_images": 2,
-    "context_preview_images": 1,
-    "actual_js_checks": 13,
-    "prior_ci": 49220797336,
-    "ci": "b252_pending"
+    "current_target_images": 6,
+    "modern_reference_images": 1,
+    "actual_js_checks": 14,
+    "prior_ci": 49221433425,
+    "ci": "b253_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -889,5 +891,6 @@
   "verification_receipt_audit_B249": "1764五既有原页实际重获，1747/1800/NA06367录文与1836提取层4新增来源，1787/1719馆目；7×1440合成分钟、四干支一致性比较、13检查。其他年代目标原图0，不裁术法/效验，私人余项未推进。",
   "verification_receipt_audit_B250": "1764六幅实际旧原页、1747/1800录文、1787馆目、6新增历史来源（含同书异入口与提取层），9序位假设及13检查；改闰原诏与历本原页未得，不新增占验、算法或私人研习进度。",
   "verification_receipt_audit_B251": "6新增来源、1旧源、4问题；论文、朝鲜官方录文、目录及摘要、3204合成日时、2148改变、12检查；原图0，非独立历算或效验，私人余项未推进。",
-  "verification_receipt_audit_B252": "9新增来源、4更新、4问题；立正低清书影1、庆应既有目标2幅，朝鲜月序及6干支锚；25488合成输入、13检查；改闰原页未获，软件冻结、私人余项未推进。"
+  "verification_receipt_audit_B252": "9新增来源、4更新、4问题；立正低清书影1、庆应既有目标2幅，朝鲜月序及6干支锚；25488合成输入、13检查；改闰原页未获，软件冻结、私人余项未推进。",
+  "verification_receipt_audit_B253": "6既有目标原图、1现代历表原图及3类录文；4因素组合、4236合成日时、14检查；4问题6来源更新，不计新古本/占验或软件变化，私人余项未推进。"
 }
