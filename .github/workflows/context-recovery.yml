@@ -15,11 +15,30 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+          fetch-depth: 2
       - name: Emit exact-head bounded recovery receipt
         run: python3 scripts/context-recovery-r3.py --head "$GITHUB_SHA"
       - name: Verify recovery receipt byte boundary including newline
         run: python3 scripts/context-recovery-r3.py --verify-byte-budget
-      - name: Verify bounded R1 entrance and exact policy archive
-        run: python3 scripts/check-context-entry-r3.py "$GITHUB_SHA"
+      - name: Verify bounded R1 entrance, exact archive and append-only governance history
+        env:
+          EVENT_BASE: ${{ github.event.before || github.event.pull_request.base.sha || '' }}
+        run: |
+          set -eu
+          base="$EVENT_BASE"
+          if [ -z "$base" ]; then
+            base="$(git rev-parse "$GITHUB_SHA^1")"
+          fi
+          if ! printf '%s\n' "$base" | grep -Eq '^[0-9a-f]{40}
+      - name: Verify exact-head lossless ledger selection and paging
+        run: python3 scripts/context-query-r3.py --head "$GITHUB_SHA" --verify
+; then
+            echo "Invalid comparison SHA" >&2
+            exit 1
+          fi
+          if ! git cat-file -e "$base^{commit}" 2>/dev/null; then
+            git fetch --no-tags --depth=1 origin "$base"
+          fi
+          python3 scripts/check-context-entry-r3.py "$GITHUB_SHA" --base "$base"
       - name: Verify exact-head lossless ledger selection and paging
         run: python3 scripts/context-query-r3.py --head "$GITHUB_SHA" --verify
