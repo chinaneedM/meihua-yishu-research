@@ -548,9 +548,11 @@
     "docs/ZHU-GUAYI-CROSS-TABLE-B235.json",
     "docs/batches/B235-ZHU-GUAYI-CROSS-TABLE.md",
     "docs/JIBEN-EDITION-PROVENANCE-B236.json",
-    "docs/batches/B236-JIBEN-EDITION-PROVENANCE.md"
+    "docs/batches/B236-JIBEN-EDITION-PROVENANCE.md",
+    "docs/JIBEN-SCAN-ACCESS-B237.json",
+    "docs/batches/B237-JIBEN-SCAN-ACCESS.md"
   ],
-  "next": "B236完成1561版书目定位及证据层隔离，官方名录只列正书8卷，存目丛书经部3册目录列别录4卷与北大天津馆藏；未得目标原图。下一轮按经部3册、天津/北师大馆目及CADAL分册定向查卷四占例/卷二梅花数原页，优先观梅警告、牡丹日期、老人卦名、牛人数、枯枝欲伐及庆应跳接；无新可用原页则转私人研习残余问题及已授权讨论，不重复检索。皇极原生成除一/256、六壬四课日干/1883、黄瑞节保留未决；软件冻结、六虚未决、韩国后册仅新入口、私人研习独立。",
+  "next": "B237完成北大扫描两组与影印具体定位，目标正文仍0，封面3非正文。下一轮按既定主线优先开展私人研习残余复审并在私人渠道讨论；仅有新合法影像入口时重启季本异文（观梅、牡丹、老人、牛、枯枝及庆应跳接），不重复下载失败或用乱码OCR裁决。保留皇极除一/256、六壬四课日干/1883、黄瑞节、六虚未决、韩国后册仅新入口，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -594,11 +596,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b236_pending",
+    "status": "b237_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "c78eaa5008d0f79d263bd1180cff3222eeaa1d47",
-      "run": 49208739552,
+      "commit": "829a913f9e0e80562c3d663c5c54efe0beca1a54",
+      "run": 49209258162,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -636,20 +638,20 @@
     }
   },
   "last_batch": {
-    "id": "B236",
-    "kind": "jiben_edition_provenance",
-    "public_audit": "docs/JIBEN-EDITION-PROVENANCE-B236.json",
-    "new_sources": 6,
-    "updated_sources": 3,
+    "id": "B237",
+    "kind": "jiben_scan_access",
+    "public_audit": "docs/JIBEN-SCAN-ACCESS-B237.json",
+    "new_sources": 7,
+    "updated_sources": 1,
     "updated_questions": 2,
     "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
     "updated_cases": 0,
     "current_target_images": 0,
-    "actual_js_checks": 8,
-    "prior_ci": 49208739552,
-    "ci": "b236_pending"
+    "actual_js_checks": 9,
+    "prior_ci": 49209258162,
+    "ci": "b237_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -840,5 +842,6 @@
   "verification_receipt_audit_B233": "宛委别藏实际13页，10目标3上下文；4来源含索引，3来源更新，5问题、9命题、1卦形端点核、6结构检查。固定六壬提交两研究关联，不改外仓。宋刻、1883原页、皇极起例原页未得，未完整采时。",
   "verification_receipt_audit_B234": "五个新增目标图（四正文一目录）、两图定向复核；集成十六项通数与卦名复算16/16、72有序数位对比较、8命题、7结构检查。甲夜贵取前一日干已核原文，四课日干范围未证。原通数生成、原图、1883正文未得，未改算法或验证预测。",
   "verification_receipt_audit_B235": "5来源、2更新、5问题，7命题，32反相卦对（16新位置）、16同序及反序对照，2低位异文候选勘误，8检查。目标图0，第二通数表及生成步骤未得，不改软件。",
-  "verification_receipt_audit_B236": "实际官方名录PDF抽取文字11481、存目丛书目录、2既有季本录文、06427元数据及广西导航；3检索线索、6命题、8一致性检查。截图及目标原图均未获；无独立新实物、占验、规则或软件改变。"
+  "verification_receipt_audit_B236": "实际官方名录PDF抽取文字11481、存目丛书目录、2既有季本录文、06427元数据及广西导航；3检索线索、6命题、8一致性检查。截图及目标原图均未获；无独立新实物、占验、规则或软件改变。",
+  "verification_receipt_audit_B237": "实际7新增目录/文件索引、3非目标封面、1乱码OCR及11次访问失败，6命题9一致性检查。目标原页0，独立实物和效验0；未改算法。"
 }

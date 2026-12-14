@@ -1,0 +1,121 @@
+{
+  "schema": "meihua-jiben-scan-access-b237",
+  "date": "2026-12-14",
+  "base": "829a913f9e0e80562c3d663c5c54efe0beca1a54",
+  "priorCI": {
+    "run": 49209258162,
+    "conclusion": "success"
+  },
+  "findings": [
+    {
+      "claim": "存目丛书扫描目录将易学四同定位366至下一书起702；按索引半开区间336页，不能据此断言336张原页或找到别录卷四。",
+      "refs": [
+        "MH-S-0523",
+        "MH-S-0518"
+      ],
+      "status": "locator_only"
+    },
+    {
+      "claim": "CADAL二文件总350页；另一组四文件总689页，页数差339，不能据此推断缺卷或独立实物。",
+      "refs": [
+        "MH-S-0524",
+        "MH-S-0525",
+        "MH-S-0455"
+      ],
+      "status": "digital_metadata"
+    },
+    {
+      "claim": "CADAL第二册、IA第四册封面题名相同但装帧图不同，不能据封皮判断正文同版或异版。",
+      "refs": [
+        "MH-S-0524",
+        "MH-S-0526"
+      ],
+      "status": "cover_only"
+    },
+    {
+      "claim": "IA第一、第四册馆藏贡献和扫描机构同为北大；Commons第四册与IA第四册明确同标识，不能重复算独立见证。",
+      "refs": [
+        "MH-S-0526",
+        "MH-S-0527"
+      ],
+      "status": "same_digital_item"
+    },
+    {
+      "claim": "IA第四册全文OCR可取而乱码严重，无法用于B226五处异文裁决。",
+      "refs": [
+        "MH-S-0526"
+      ],
+      "status": "blocked"
+    },
+    {
+      "claim": "续修四库第6册及CiNii存目经部3册形成两条现代影印定位；未目验目标叶。",
+      "refs": [
+        "MH-S-0528",
+        "MH-S-0529"
+      ],
+      "status": "catalogue_only"
+    }
+  ],
+  "newSources": [
+    "MH-S-0523",
+    "MH-S-0524",
+    "MH-S-0525",
+    "MH-S-0526",
+    "MH-S-0527",
+    "MH-S-0528",
+    "MH-S-0529"
+  ],
+  "updatedSources": [
+    "MH-S-0455"
+  ],
+  "updatedQuestions": [
+    "MH-Q-0001",
+    "MH-Q-0006"
+  ],
+  "coverage": {
+    "targetImages": 0,
+    "nonTargetCovers": [
+      {
+        "ref": "turn944074view4",
+        "source": "MH-S-0524"
+      },
+      {
+        "ref": "turn313757view3",
+        "source": "MH-S-0526"
+      },
+      {
+        "ref": "turn313757view4",
+        "source": "MH-S-0523"
+      }
+    ],
+    "ocrUnusable": "turn119605view4",
+    "failed": [
+      "turn944074view2",
+      "turn944074view3",
+      "turn313757view1",
+      "turn119605view0",
+      "turn119605view1",
+      "turn119605view3",
+      "turn148836view0",
+      "turn148836view1",
+      "turn148836view2",
+      "turn148836view3",
+      "turn148836view4"
+    ],
+    "newIndependentWitnesses": 0,
+    "newCases": 0
+  },
+  "checks": {
+    "sourceUnique": true,
+    "allClaimRefs": true,
+    "allQuestionRefs": true,
+    "indexInterval": true,
+    "scanGroupA": true,
+    "scanGroupB": true,
+    "scanDifference": true,
+    "allQuestionsOpen": true,
+    "priorBatch": true
+  },
+  "limits": "实际仅三个封面、目录元数据和乱码OCR；无目标原页、无独立新版本或占验；耗时未完整采集。",
+  "next": "B237完成北大扫描两组与影印具体定位，目标正文仍0，封面3非正文。下一轮按既定主线优先开展私人研习残余复审并在私人渠道讨论；仅有新合法影像入口时重启季本异文（观梅、牡丹、老人、牛、枯枝及庆应跳接），不重复下载失败或用乱码OCR裁决。保留皇极除一/256、六壬四课日干/1883、黄瑞节、六虚未决、韩国后册仅新入口，软件冻结。"
+}
