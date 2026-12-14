@@ -556,9 +556,11 @@
     "docs/LOCATION-CANDIDATE-SPECIFICITY-B239.json",
     "docs/batches/B239-LOCATION-CANDIDATE-SPECIFICITY.md",
     "docs/DERIVED-INDICATOR-DEPENDENCE-B240.json",
-    "docs/batches/B240-DERIVED-INDICATOR-DEPENDENCE.md"
+    "docs/batches/B240-DERIVED-INDICATOR-DEPENDENCE.md",
+    "docs/CANDIDATE-EXCLUSION-AND-STOPPING-B241.json",
+    "docs/batches/B241-CANDIDATE-EXCLUSION-AND-STOPPING.md"
   ],
-  "next": "B240形式谓词依赖性64×5及128合成目标三层演算，不能从重复或相关支持推断真实准确率。下一轮继续私人研习残余独立复审；公开线优先回查取象冲突时的候选停止条件、不同输入的独立性、明确否定证据及预先冻结的解释选择，沿B149–154与B239/B240避免重复枚举；必要时转回原典有新证的具体问题。方位参照继续待验证，季本仅新合法原页入口，皇极除一/256、六壬四课日干/1883、黄瑞节、六虚未决、韩国后册仅新入口，软件冻结。",
+  "next": "B241完成候选事前停止与事后选择区分、三值观测排除反例及卷二条款复核。下一轮停止泛化形式枚举，回到原典具体断例与疑难术语，优先观梅/牡丹/西林寺的事前断语与后述、事理约束及B226/B229/B110既有证据，若没有新原页则不重复计证，转已登记尚未解决的具体问题；私人余项独立持续复审。季本仅新合法原页，皇极除一/256、六壬四课日干/1883、黄瑞节、六虚未决、韩国后册仅新入口，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -602,11 +604,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b240_pending",
+    "status": "b241_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "008eb06bc2f4a13f928f94b838d756a3a39c0365",
-      "run": 49210680916,
+      "commit": "fa4dae02cec931f28b35946fbfc9f3a6882fd09a",
+      "run": 49211196651,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -644,20 +646,20 @@
     }
   },
   "last_batch": {
-    "id": "B240",
-    "kind": "derived_indicator_dependence",
-    "public_audit": "docs/DERIVED-INDICATOR-DEPENDENCE-B240.json",
+    "id": "B241",
+    "kind": "candidate_exclusion_and_stopping",
+    "public_audit": "docs/CANDIDATE-EXCLUSION-AND-STOPPING-B241.json",
     "new_sources": 0,
-    "updated_sources": 0,
-    "updated_questions": 3,
+    "updated_sources": 1,
+    "updated_questions": 4,
     "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
     "updated_cases": 0,
     "current_target_images": 0,
-    "actual_js_checks": 14,
-    "prior_ci": 49210680916,
-    "ci": "b240_pending"
+    "actual_js_checks": 15,
+    "prior_ci": 49211196651,
+    "ci": "b241_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -852,5 +854,6 @@
   "verification_receipt_audit_B237": "实际7新增目录/文件索引、3非目标封面、1乱码OCR及11次访问失败，6命题9一致性检查。目标原页0，独立实物和效验0；未改算法。",
   "verification_receipt_audit_B238": "现场实际卷二、三及季本三录文页面，9定向条目、5命题、8合成结果记录，12一致性检查；目标图0，无新独立见证、占验或算法变化。独立研习残余复审继续，具体私人内容不公开。",
   "verification_receipt_audit_B239": "实际卷二三电子录文，四类端点、四命题，16合成位置6候选集合及4交叉格，12一致性检查；无新原页、独立见证、真实占验或算法变化。私人残余独立复审继续，具体内容不公开。",
-  "verification_receipt_audit_B240": "64个形式序列，5组谓词配对及128个独立合成目标，双实现复算、14项一致性检查；公开原典新增0，未改规则或软件；私人残余独立复审、细节不公开。"
+  "verification_receipt_audit_B240": "64个形式序列，5组谓词配对及128个独立合成目标，双实现复算、14项一致性检查；公开原典新增0，未改规则或软件；私人残余独立复审、细节不公开。",
+  "verification_receipt_audit_B241": "卷二既有录文五命题，64合成排名/真值及9三值观测，15一致性检查；无新原页、真实占验或算法变化；私人余项独立复审，内容不公开。"
 }

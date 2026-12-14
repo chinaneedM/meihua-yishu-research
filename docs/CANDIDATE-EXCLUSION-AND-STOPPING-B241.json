@@ -1,0 +1,267 @@
+{
+  "schema": "meihua-candidate-exclusion-and-stopping-b241",
+  "date": "2026-12-14",
+  "base": "fa4dae02cec931f28b35946fbfc9f3a6882fd09a",
+  "priorCI": {
+    "run": 49211196651,
+    "conclusion": "success"
+  },
+  "priorWork": [
+    "docs/CONTEXTUAL-IMAGE-SELECTION-B110.json",
+    "docs/EXTERNAL-SELECTION-AND-MISSINGNESS-B120.json",
+    "docs/LOCATION-BLINDING-AND-FREEZE-AUDIT-B154.json",
+    "docs/DERIVED-INDICATOR-DEPENDENCE-B240.json"
+  ],
+  "coverage": {
+    "existingTranscription": 1,
+    "targetImages": 0,
+    "newIndependentWitnesses": 0
+  },
+  "findings": [
+    {
+      "claim": "心易占卜玄机以同卦异日、兑非止女子乾非止马说明候选不能机械唯一化；未给候选生成的定量界限。",
+      "refs": [
+        "MH-S-0006"
+      ],
+      "locator": "turn725148view0 L185"
+    },
+    {
+      "claim": "占卜论理诀以问事及季节约束候选，冬雷只是原文历史语境，不能当成现代物理不可能或通用硬排除。",
+      "refs": [
+        "MH-S-0006"
+      ],
+      "locator": "turn725148view0 L202"
+    },
+    {
+      "claim": "动静群物条并列选择条件、事事相关，静占无闻见条有条件地不论外卦；既有B120已核，不计新证。",
+      "refs": [
+        "MH-S-0006"
+      ],
+      "locator": "turn334739view0 L588,L599"
+    },
+    {
+      "claim": "十应言语喧集难决与明辨事绪，说明观察质量及语境需要记录；未知、缺录、确证未发生不可互换。",
+      "refs": [
+        "MH-S-0006"
+      ],
+      "locator": "turn334739view1 L540"
+    },
+    {
+      "claim": "体用论支持、克制与相互制约的古籍条款不等于已证逻辑排除；形式筛选的硬约束限于定义或已核实事实。",
+      "refs": [
+        "MH-S-0006"
+      ],
+      "locator": "turn334739view1 L567–572"
+    }
+  ],
+  "stopping": {
+    "scope": "八个抽象标签、八种循环排名×八种真值均匀全枚举，64组合；排名与真值构造独立，非真实占验；四预算为任意教学参数，非古法或推荐阈值。事后oracle仅作故意违规的对照；不得将集合命中报告为事前单项命中。",
+    "results": [
+      {
+        "k": 1,
+        "total": 64,
+        "predeclaredTop1": 8,
+        "predeclaredSet": 8,
+        "postRevealSelectedSingle": 8
+      },
+      {
+        "k": 2,
+        "total": 64,
+        "predeclaredTop1": 8,
+        "predeclaredSet": 16,
+        "postRevealSelectedSingle": 16
+      },
+      {
+        "k": 4,
+        "total": 64,
+        "predeclaredTop1": 8,
+        "predeclaredSet": 32,
+        "postRevealSelectedSingle": 32
+      },
+      {
+        "k": 8,
+        "total": 64,
+        "predeclaredTop1": 8,
+        "predeclaredSet": 64,
+        "postRevealSelectedSingle": 64
+      }
+    ]
+  },
+  "exclusion": {
+    "scope": "四个互斥虚拟候选分别含两项二值属性，观测为0/1/未知。属性定义为确定约束；现实类象并非确定约束，不据象排除客观可能。",
+    "records": [
+      {
+        "observations": [
+          0,
+          0
+        ],
+        "retained": [
+          0
+        ],
+        "incorrectUnknownAsAbsent": [
+          0
+        ],
+        "excludedWithoutEvidence": []
+      },
+      {
+        "observations": [
+          0,
+          1
+        ],
+        "retained": [
+          1
+        ],
+        "incorrectUnknownAsAbsent": [
+          1
+        ],
+        "excludedWithoutEvidence": []
+      },
+      {
+        "observations": [
+          0,
+          null
+        ],
+        "retained": [
+          0,
+          1
+        ],
+        "incorrectUnknownAsAbsent": [
+          0
+        ],
+        "excludedWithoutEvidence": [
+          1
+        ]
+      },
+      {
+        "observations": [
+          1,
+          0
+        ],
+        "retained": [
+          2
+        ],
+        "incorrectUnknownAsAbsent": [
+          2
+        ],
+        "excludedWithoutEvidence": []
+      },
+      {
+        "observations": [
+          1,
+          1
+        ],
+        "retained": [
+          3
+        ],
+        "incorrectUnknownAsAbsent": [
+          3
+        ],
+        "excludedWithoutEvidence": []
+      },
+      {
+        "observations": [
+          1,
+          null
+        ],
+        "retained": [
+          2,
+          3
+        ],
+        "incorrectUnknownAsAbsent": [
+          2
+        ],
+        "excludedWithoutEvidence": [
+          3
+        ]
+      },
+      {
+        "observations": [
+          null,
+          0
+        ],
+        "retained": [
+          0,
+          2
+        ],
+        "incorrectUnknownAsAbsent": [
+          0
+        ],
+        "excludedWithoutEvidence": [
+          2
+        ]
+      },
+      {
+        "observations": [
+          null,
+          1
+        ],
+        "retained": [
+          1,
+          3
+        ],
+        "incorrectUnknownAsAbsent": [
+          1
+        ],
+        "excludedWithoutEvidence": [
+          3
+        ]
+      },
+      {
+        "observations": [
+          null,
+          null
+        ],
+        "retained": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "incorrectUnknownAsAbsent": [
+          0
+        ],
+        "excludedWithoutEvidence": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "researchGate": {
+    "status": "candidate_not_adopted",
+    "steps": [
+      "占事、输出、候选空间及信息来源事前界定",
+      "记录观察时间与缺失，区分明确反证与未获支持",
+      "只以已验证事实或定义作硬排除，未验证象义作软候选",
+      "生成路径、上限/停止理由、首选及候选集合在揭晓前冻结；允许弃权",
+      "结果揭晓后禁止改写原预测，复盘另存；报告单项、集合、覆盖及错误分别"
+    ],
+    "limits": "不设全局象义优先级、固定预算或效验系数；B154跨试验反馈限制另保留。"
+  },
+  "checks": {
+    "uniqueSources": true,
+    "findingsRefs": true,
+    "questionRefs": true,
+    "cases64": true,
+    "permutation": true,
+    "top1Invariant": true,
+    "setCounts": true,
+    "oracleEqualsSet": true,
+    "nineObservations": true,
+    "unknownBothRetainsAll": true,
+    "oneUnknownRetainsTwo": true,
+    "knownBothRetainsOne": true,
+    "wrongDefaultSubset": true,
+    "allOpen": true,
+    "priorBatch": true
+  },
+  "limits": "本轮仅既有电子录文，无新影像、来源、真实事件、术法采纳或软件改动。合成数据不估现实准确率。私人评语与内容不公开。",
+  "timing": {
+    "firstToolUTC": "2026-12-14T04:17:57.808Z",
+    "recoveryUTC": "2026-12-14T04:18:01.184Z",
+    "sealingUTC": "2026-12-14T04:19:29.567Z",
+    "scope": "工具墙钟非纯推理"
+  },
+  "next": "B241完成候选事前停止与事后选择区分、三值观测排除反例及卷二条款复核。下一轮停止泛化形式枚举，回到原典具体断例与疑难术语，优先观梅/牡丹/西林寺的事前断语与后述、事理约束及B226/B229/B110既有证据，若没有新原页则不重复计证，转已登记尚未解决的具体问题；私人余项独立持续复审。季本仅新合法原页，皇极除一/256、六壬四课日干/1883、黄瑞节、六虚未决、韩国后册仅新入口，软件冻结。"
+}
