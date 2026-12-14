@@ -1,0 +1,314 @@
+{
+  "schema": "meihua-location-candidate-specificity-b239",
+  "date": "2026-12-14",
+  "base": "c9574769e33c0020cf5341e04339016898e86fef",
+  "priorCI": {
+    "run": 49210204686,
+    "conclusion": "success"
+  },
+  "priorWork": [
+    "docs/TASK-ENDPOINT-AND-RELATION-ORDER-B238.json",
+    "docs/CLASSIFICATION-PROSE-VERSE-AND-OMISSION-B192.json",
+    "docs/KEIO-LEARNING-AND-PROSE-VERSE-ENDPOINTS-B212.json",
+    "docs/PROSPECTIVE-EVALUATION-DESIGN-R1.json",
+    "docs/DIRECTION-REFERENCE-AND-BOUNDARY-B116.json"
+  ],
+  "coverage": {
+    "source": "MH-S-0006",
+    "currentTranscriptionPages": 2,
+    "targetImages": 0
+  },
+  "findings": [
+    {
+      "claim": "卷二失物地点段把方位与多种场所列为候选，未定义坐标原点、候选集合宽度或优先选择；方位、场所、位置应分别评价。",
+      "refs": [
+        "MH-S-0006"
+      ],
+      "locator": "turn184689view1 L372–374"
+    },
+    {
+      "claim": "行人返回与在外状态，谒见是否见与是否有所得，求谋完成与投入及后果分别可见；不合并成单一吉凶命中。",
+      "refs": [
+        "MH-S-0006"
+      ],
+      "locator": "turn184689view0 L359–367; turn184689view2 L327"
+    },
+    {
+      "claim": "卷三短录文谒见失物接句属于B192既有脱接，不用于推导新增规则；本轮未重验原图。",
+      "refs": [
+        "MH-S-0006",
+        "MH-S-0004",
+        "MH-S-0036"
+      ],
+      "locator": "turn988782view0 L343–345; B192/B212历史记录"
+    },
+    {
+      "claim": "先后天应期与卦气、起卦数及动静的条件条款保留，迟、即、不日不作任意固定时间阈值。",
+      "refs": [
+        "MH-S-0006"
+      ],
+      "locator": "turn552732view0 L196,206,224; turn184689view0 L359"
+    }
+  ],
+  "examples": [
+    {
+      "task": "求谋",
+      "primary": "约定事项是否在期限内完成",
+      "secondary": [
+        "投入",
+        "实际完成时间",
+        "附带后果"
+      ],
+      "notEquivalent": "完成不等于无害；迟无固定日数"
+    },
+    {
+      "task": "谒见",
+      "primary": "约定形式的会面是否发生",
+      "secondary": [
+        "获得预先定义的帮助",
+        "会面形式",
+        "会面时间"
+      ],
+      "notEquivalent": "见面不等于获益；电话/线上不默认等同古义"
+    },
+    {
+      "task": "行人",
+      "primary": "是否返回预定义目的地且在观察期限内",
+      "secondary": [
+        "在外状态",
+        "出发时点",
+        "到达时点"
+      ],
+      "notEquivalent": "未归非永不归；在外状态非返回结果；非失踪搜救工具"
+    },
+    {
+      "task": "失物",
+      "primary": "确认遗失物在期限内是否实际取回",
+      "secondary": [
+        "已知遗失",
+        "发现时点",
+        "取回时点",
+        "发现位置",
+        "方位候选",
+        "场所候选"
+      ],
+      "notEquivalent": "发现非取回；未反馈非未找到；方位与场所不等价"
+    }
+  ],
+  "synthetic": {
+    "scope": "16 equally weighted fictional disjoint location cells: eight compass labels crossed with two abstract venue types A/B. Uniform coverage is a mathematical property of this toy universe, not a real-world chance baseline or observed accuracy. No actual lost objects or people. Direction and type predicates fixed in advance.",
+    "universe": [
+      {
+        "id": "N-A",
+        "d": "N",
+        "t": "A"
+      },
+      {
+        "id": "N-B",
+        "d": "N",
+        "t": "B"
+      },
+      {
+        "id": "NE-A",
+        "d": "NE",
+        "t": "A"
+      },
+      {
+        "id": "NE-B",
+        "d": "NE",
+        "t": "B"
+      },
+      {
+        "id": "E-A",
+        "d": "E",
+        "t": "A"
+      },
+      {
+        "id": "E-B",
+        "d": "E",
+        "t": "B"
+      },
+      {
+        "id": "SE-A",
+        "d": "SE",
+        "t": "A"
+      },
+      {
+        "id": "SE-B",
+        "d": "SE",
+        "t": "B"
+      },
+      {
+        "id": "S-A",
+        "d": "S",
+        "t": "A"
+      },
+      {
+        "id": "S-B",
+        "d": "S",
+        "t": "B"
+      },
+      {
+        "id": "SW-A",
+        "d": "SW",
+        "t": "A"
+      },
+      {
+        "id": "SW-B",
+        "d": "SW",
+        "t": "B"
+      },
+      {
+        "id": "W-A",
+        "d": "W",
+        "t": "A"
+      },
+      {
+        "id": "W-B",
+        "d": "W",
+        "t": "B"
+      },
+      {
+        "id": "NW-A",
+        "d": "NW",
+        "t": "A"
+      },
+      {
+        "id": "NW-B",
+        "d": "NW",
+        "t": "B"
+      }
+    ],
+    "results": [
+      {
+        "id": "direction",
+        "selected": [
+          "NW-A",
+          "NW-B"
+        ],
+        "hits": 2,
+        "denominator": 16,
+        "uniformCoverage": 0.125
+      },
+      {
+        "id": "type",
+        "selected": [
+          "N-A",
+          "NE-A",
+          "E-A",
+          "SE-A",
+          "S-A",
+          "SW-A",
+          "W-A",
+          "NW-A"
+        ],
+        "hits": 8,
+        "denominator": 16,
+        "uniformCoverage": 0.5
+      },
+      {
+        "id": "conjunction",
+        "selected": [
+          "NW-A"
+        ],
+        "hits": 1,
+        "denominator": 16,
+        "uniformCoverage": 0.0625
+      },
+      {
+        "id": "disjunction",
+        "selected": [
+          "N-A",
+          "NE-A",
+          "E-A",
+          "SE-A",
+          "S-A",
+          "SW-A",
+          "W-A",
+          "NW-A",
+          "NW-B"
+        ],
+        "hits": 9,
+        "denominator": 16,
+        "uniformCoverage": 0.5625
+      },
+      {
+        "id": "two_directions",
+        "selected": [
+          "N-A",
+          "N-B",
+          "NW-A",
+          "NW-B"
+        ],
+        "hits": 4,
+        "denominator": 16,
+        "uniformCoverage": 0.25
+      },
+      {
+        "id": "all",
+        "selected": [
+          "N-A",
+          "N-B",
+          "NE-A",
+          "NE-B",
+          "E-A",
+          "E-B",
+          "SE-A",
+          "SE-B",
+          "S-A",
+          "S-B",
+          "SW-A",
+          "SW-B",
+          "W-A",
+          "W-B",
+          "NW-A",
+          "NW-B"
+        ],
+        "hits": 16,
+        "denominator": 16,
+        "uniformCoverage": 1
+      }
+    ],
+    "cross": [
+      {
+        "id": "both",
+        "count": 1
+      },
+      {
+        "id": "direction_only",
+        "count": 1
+      },
+      {
+        "id": "type_only",
+        "count": 7
+      },
+      {
+        "id": "neither",
+        "count": 7
+      }
+    ],
+    "scoring": "freeze target region, reference origin, time, candidate list and AND/OR semantics before reveal; report exact top-one and set coverage with set size, separate location components, context-only comparator, and missing outcomes. No default adoption."
+  },
+  "checks": {
+    "uniqueSources": true,
+    "refs": true,
+    "questionRefs": true,
+    "universeUnique": true,
+    "expectedCounts": true,
+    "inclusionExclusion": true,
+    "partition": true,
+    "partitionCounts": true,
+    "distinctEndpoints": true,
+    "allSetCoverage": true,
+    "oldBatch": true,
+    "allOpen": true
+  },
+  "limits": "No new sources, original pages, independent witness, actual cases, prediction accuracy, rule adoption or production code. Prior original-image claims not independently rechecked. No private identifying details. Missing-person cases require real-world search and emergency services, no divinatory localization.",
+  "timing": {
+    "firstToolUTC": "2026-12-14T04:10:47.019Z",
+    "recoveryUTC": "2026-12-14T04:10:50.008Z",
+    "sealingUTC": "2026-12-14T04:12:36.582Z",
+    "scope": "connector UTC wall clock includes tools/network; not pure inference"
+  },
+  "next": "B239四类占事主次端点与期限明确化，16个合成位置6候选集合覆盖率及交并分区演算，非占验。下一轮优先进一步研究现代取象的事前候选限定、观察者参照及可证伪的空间/时间评分；沿B043、B115–117、B192/B212不重复计证，私人研习残余独立继续。季本原页仅新合法入口，皇极除一/256、六壬四课日干/1883、黄瑞节、六虚未决、韩国后册仅新入口，软件冻结。"
+}
