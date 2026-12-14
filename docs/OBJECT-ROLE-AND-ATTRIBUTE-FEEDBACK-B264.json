@@ -1,0 +1,290 @@
+{
+  "schema": "meihua-object-role-and-attribute-feedback-b264",
+  "date": "2026-12-14",
+  "base": "8551c7ed298959800c0dabcaf3d223df45e85a8a",
+  "priorCI": {
+    "run": 49228170000,
+    "conclusion": "success"
+  },
+  "priorWork": [
+    "docs/OBJECT-DIVINATION-AUDIT-R1.json",
+    "docs/OBJECT-COMPOSITION-ROLE-AND-PROPERTY-B195.json",
+    "docs/HEXAGRAM-TEXTUAL-LAYERS-AND-OBJECT-CLAUSES-B214.json",
+    "docs/OBJECT-MATERIAL-COMPONENT-AND-SELECTION-B220.json",
+    "docs/OBJECT-IMAGE-CONTEXT-AND-CLASSICAL-COMMENTARY-B221.json"
+  ],
+  "images": [
+    {
+      "source": "MH-S-0004",
+      "index": 123,
+      "physical": 124,
+      "location": "卷三印22",
+      "receipt": "turn269305view0",
+      "finding": "占物类例起首：成卦观爻辞"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 124,
+      "physical": 125,
+      "location": "卷三印23",
+      "receipt": "turn507418view0",
+      "finding": "爻辞不足则察八卦；体用断物，重乾兌数，体刚柔用有用无用，变互数色"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 125,
+      "physical": 126,
+      "location": "卷三印24",
+      "receipt": "turn507418view1",
+      "finding": "物数为体明确体乾、用乾、互乾；观物以变卦为主"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 126,
+      "physical": 127,
+      "location": "卷三印25",
+      "receipt": "turn507418view2",
+      "finding": "外应、趣时，笼盛物及钟覆物；印本火風升之雷風恒"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 127,
+      "physical": 128,
+      "location": "卷三印26",
+      "receipt": "turn507418view3",
+      "finding": "钟覆物末果破；万物戏念数中不可常为之，六虚冲破条"
+    }
+  ],
+  "transcriptions": [
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn688181view0 L384–429; turn688181view1 L393–429"
+    }
+  ],
+  "variants": [
+    {
+      "key": "V1",
+      "print": "互見重乾兌",
+      "wiki": "互見乾、兌",
+      "location": "印23",
+      "effect": "重字可能影响数量条件；标点和重字范围未明，不直接定单互/双互数算法。"
+    },
+    {
+      "key": "V2",
+      "print": "乾卦體卦乾而用是乾而互又是乾",
+      "wiki": "乾卦體卦乾而互又是乾",
+      "location": "印24",
+      "effect": "印本额外明列用乾，影响多数取体计数范围的证据；仍未定义计数集合。"
+    },
+    {
+      "key": "V3",
+      "print": "火風升之雷風恒",
+      "wiki": "火風鼎之雷風恒",
+      "location": "印25",
+      "effect": "B105/B214旧异文重核，结构支持鼎，原字保留。"
+    },
+    {
+      "key": "V4",
+      "print": "萬物戲念數中不可常為之",
+      "wiki": "萬物戲驗",
+      "location": "印26",
+      "effect": "印本有不宜常为的限制语；题首字形戏念候选，不定原意及祖本。"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "R1",
+      "task": "成卦爻辞",
+      "output": "物类、状态或属性",
+      "condition": "爻辞不能决时察八卦",
+      "location": "印22–23"
+    },
+    {
+      "id": "R2",
+      "task": "体用断物",
+      "output": "食用性、成器、破损、贵贱",
+      "condition": "生克关系；不等同普通求事吉凶",
+      "location": "印23"
+    },
+    {
+      "id": "R3",
+      "task": "体用变互分工",
+      "output": "体刚柔、用有用、变互色数",
+      "condition": "互卦专言数量，其他维度非排他",
+      "location": "印23"
+    },
+    {
+      "id": "R4",
+      "task": "多数取体",
+      "output": "刚柔、主体属性",
+      "condition": "卦多可为体，计数集合未定义",
+      "location": "印24"
+    },
+    {
+      "id": "R5",
+      "task": "变卦主物",
+      "output": "加工、破损、物象",
+      "condition": "三乾经卦变示例，不能全局替代体",
+      "location": "印24"
+    },
+    {
+      "id": "R6",
+      "task": "观物克应",
+      "output": "形状、材料环境、刚柔",
+      "condition": "成卦未决际的外部观察",
+      "location": "印24–25"
+    },
+    {
+      "id": "R7",
+      "task": "趣时",
+      "output": "物性/有用性候选",
+      "condition": "季节与卦象结合，未给全组合",
+      "location": "印25"
+    }
+  ],
+  "cases": [
+    {
+      "name": "笼盛物",
+      "upper": "坤",
+      "lower": "乾",
+      "moving": 1,
+      "expect": [
+        "坤",
+        "巽",
+        "震",
+        "兑"
+      ],
+      "claims": [
+        {
+          "attribute": "物类",
+          "pred": "草木",
+          "feedback": "草木",
+          "status": "explicit_match",
+          "role": "爻辞关联"
+        },
+        {
+          "attribute": "连根",
+          "pred": "连根",
+          "feedback": "连根",
+          "status": "explicit_match",
+          "role": "爻辞关联"
+        },
+        {
+          "attribute": "生土中",
+          "pred": "土中所生",
+          "feedback": "新采于土中",
+          "status": "explicit_match",
+          "role": "叙事整体推断"
+        },
+        {
+          "attribute": "颜色",
+          "pred": "青",
+          "feedback": null,
+          "status": "unreported",
+          "role": "互震"
+        },
+        {
+          "attribute": "根色",
+          "pred": "黄",
+          "feedback": null,
+          "status": "unreported",
+          "role": "互兑"
+        }
+      ],
+      "body": "坤",
+      "use": "乾",
+      "actual": [
+        "坤",
+        "巽",
+        "震",
+        "兑"
+      ],
+      "base": "111000",
+      "changed": "011000",
+      "scope": "回顾性古籍叙事；断语及反馈按现存正文区分，不证明事前冻结或独立效验。"
+    },
+    {
+      "name": "钟覆物",
+      "upper": "离",
+      "lower": "巽",
+      "moving": 6,
+      "expect": [
+        "震",
+        "巽",
+        "兑",
+        "乾"
+      ],
+      "claims": [
+        {
+          "attribute": "声价气势",
+          "pred": "有声价气势",
+          "feedback": null,
+          "status": "unreported",
+          "role": "叙事整体推断"
+        },
+        {
+          "attribute": "形状",
+          "pred": "圆",
+          "feedback": "玉绦环",
+          "status": "compatible_not_explicit",
+          "role": "互乾兑合释"
+        },
+        {
+          "attribute": "完整度",
+          "pred": "毁缺",
+          "feedback": "果破",
+          "status": "explicit_match",
+          "role": "互乾兑合释"
+        },
+        {
+          "attribute": "颜色",
+          "pred": "白",
+          "feedback": null,
+          "status": "unreported",
+          "role": "未明指定"
+        },
+        {
+          "attribute": "可用性",
+          "pred": "可用",
+          "feedback": null,
+          "status": "unreported",
+          "role": "未明指定"
+        }
+      ],
+      "body": "巽",
+      "use": "离",
+      "actual": [
+        "震",
+        "巽",
+        "兑",
+        "乾"
+      ],
+      "base": "011101",
+      "changed": "011100",
+      "scope": "回顾性古籍叙事；断语及反馈按现存正文区分，不证明事前冻结或独立效验。"
+    }
+  ],
+  "counts": {
+    "explicit_match": 4,
+    "compatible_not_explicit": 1,
+    "unreported": 5
+  },
+  "checks": {
+    "priorCI": true,
+    "uniqueImages": true,
+    "caseStructure": true,
+    "singleChange": true,
+    "claimsCount": true,
+    "missingNotMatch": true,
+    "countsSum": true,
+    "roleSeparation": true,
+    "variantScope": true,
+    "questionIds": true
+  },
+  "limits": "5幅旧图重获非新增实物，七任务为既有条款限定重整，非七新规则。十属性四明示相合、一相容未明、五未记；非准确率，属性相关、事前冻结未证、未记录失败样本，不能累计独立证据。无真实新占验、无数量算法或软件变更。私人独立文本复审有推进，不公开定位、专有观点。",
+  "timing": {
+    "firstToolUTC": "2026-12-14T06:36:00.418Z",
+    "sealingUTC": "2026-12-14T06:38:08.470Z"
+  },
+  "next": "B264文明卷三印22–26旧图5幅实取、七任务角色表及两古例十属性的断语/叙事反馈分层、四异文（重乾兑、用乾、火风升及戏验标题）。下一轮优先核互卦重卦取数量与多数取体的计数口径，结合B107/B108/B109既有结果及明确古例，聚焦重字/用乾异文及数量是否实际有反馈；无独立新见证不重复384枚举，转具体形色/数量训练设计与私人余项。早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}
