@@ -1,0 +1,212 @@
+{
+  "schema": "meihua-verse-prose-outcome-dimensions-b287",
+  "date": "2026-12-14",
+  "prior": {
+    "head": "f27b72680b309df90e347859ab2925a2b3e7de55",
+    "tree": "49301beb1de50ec8a6329df4312388202769ba61",
+    "tree_entries": 660,
+    "open_pr": 0,
+    "ci": [
+      49253209528,
+      49253209668
+    ],
+    "conclusion": "success"
+  },
+  "recovery": {
+    "job": 151528232983,
+    "bindingsMatched": 8,
+    "paths": 645,
+    "sources": 618,
+    "questions": 79,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "300b646c306bbc7680f841cdba3c272099776a39791bf063f910cc7e15d4007c",
+    "scope": "actual log and tree comparison; digest not independently computed; full NEXT read"
+  },
+  "evidence": [
+    {
+      "id": "MH-S-0036",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "refs": [
+        "turn789676view3 physical30",
+        "turn137665view4 physical32",
+        "turn137665view5 physical33"
+      ],
+      "finding": "婚姻重复体克用婚吉、婚须可成但成之迟及用克体婚必凶、不可成亦有害；不擅补用生体。求谋不劳而成及体克用成迟重获。用克体求谋不成后害字前细读仍保留不确定。交易相反用克体即成属旧问题，未裁。另实见物理29、31为上下文，不计目标。"
+    },
+    {
+      "id": "MH-S-0006",
+      "refs": [
+        "turn137665view0 L309–337",
+        "turn137665view1 L319–333",
+        "turn137665view2 L290–292"
+      ],
+      "finding": "歌诀开篇记忆困难的措辞支持口诀摘要功能候选；婚姻体克用吉利而散文另迟；求谋迟可已及谋亦有害；饮食有阻/必无、用克体难/必无分列。"
+    },
+    {
+      "id": "MH-S-0032",
+      "refs": [
+        "turn998213view1 L151–197"
+      ],
+      "finding": "求谋用为所谋之应，成亦有害、不谋而成；婚姻及饮食散文与通行相近。"
+    },
+    {
+      "id": "MH-S-0154",
+      "refs": [
+        "turn212175view0 L220–293"
+      ],
+      "finding": "求谋迟可以与维基迟可已异，婚姻/饮食歌诀语句相近，失物完整；非独立古本。"
+    },
+    {
+      "id": "MH-S-0004",
+      "refs": [
+        "turn789676view1"
+      ],
+      "finding": "文明原PDF访问失败，未见歌诀原页；不追认B192/B212旧截图为本轮证据。"
+    }
+  ],
+  "priorScope": "B192、B212已记求谋不劳/不谋、可已/可以候选及婚姻重复，B286已记录饮食冲突；本次仅重获目标，并增明确的意图/努力、成败/利害和难度/终局区分及合成反例，不将旧发现重计。",
+  "rows": [
+    [
+      "饮食",
+      "体克用",
+      "有阻",
+      "必无",
+      "获得与阻碍",
+      "同端点在阻后取得情境下不兼容；阻碍不逻辑蕴含未取得"
+    ],
+    [
+      "饮食",
+      "用克体",
+      "必无",
+      "难",
+      "获得与难度",
+      "歌诀弱化绝对否定；难未指定终局"
+    ],
+    [
+      "婚姻",
+      "体克用",
+      "可成但成迟",
+      "大吉利",
+      "成否、迟速、利害",
+      "迟成与有利可并存；不把大吉利当作快速或必成"
+    ],
+    [
+      "求谋",
+      "体克用",
+      "可成但迟",
+      "迟可已/迟可以",
+      "成否、迟速、行动建议",
+      "已/以异文语义未裁；不能据已字自动判止谋"
+    ],
+    [
+      "求谋",
+      "用生体",
+      "庆应不劳而成/今录不谋而成",
+      "未专列",
+      "努力、意图、结果",
+      "不劳与不谋不是同一变量；不据一项推出另一项"
+    ],
+    [
+      "求谋",
+      "用克体",
+      "不成、谋亦有害/成亦有害",
+      "未专列",
+      "成败、利害",
+      "行动导致损害与成功后损害条件不同；不将成亦有害改成必成"
+    ],
+    [
+      "婚姻",
+      "用克体",
+      "不可成、成亦有害",
+      "未专列",
+      "成败、利害",
+      "条件性成后有害并非保证成或无条件否定；保留文义张力"
+    ]
+  ],
+  "scenarios": [
+    {
+      "id": "F1",
+      "event": "饮食",
+      "success": true,
+      "obstacle": true,
+      "slow": true,
+      "benefit": null,
+      "intent": null,
+      "effort": null
+    },
+    {
+      "id": "F2",
+      "event": "饮食",
+      "success": false,
+      "obstacle": true,
+      "slow": null,
+      "benefit": null,
+      "intent": null,
+      "effort": null
+    },
+    {
+      "id": "M1",
+      "event": "婚姻",
+      "success": true,
+      "obstacle": null,
+      "slow": true,
+      "benefit": true,
+      "intent": true,
+      "effort": true
+    },
+    {
+      "id": "P1",
+      "event": "求谋",
+      "success": true,
+      "obstacle": null,
+      "slow": null,
+      "benefit": null,
+      "intent": true,
+      "effort": false
+    },
+    {
+      "id": "P2",
+      "event": "求谋",
+      "success": true,
+      "obstacle": null,
+      "slow": null,
+      "benefit": null,
+      "intent": false,
+      "effort": true
+    },
+    {
+      "id": "P3",
+      "event": "求谋",
+      "success": true,
+      "obstacle": null,
+      "slow": null,
+      "benefit": false,
+      "intent": true,
+      "effort": true
+    }
+  ],
+  "checks": {
+    "sevenRows": true,
+    "uniqueScenarios": true,
+    "obstacleNotFailure": true,
+    "obstacleWithFailure": true,
+    "slowNotHarm": true,
+    "effortNotIntent": true,
+    "absenceIntentNotAbsenceEffort": true,
+    "successNotBenefit": true,
+    "missingNotFalse": true,
+    "allSynthetic": true
+  },
+  "interpretations": [
+    "口诀自称繁言难记，支持便于记忆的功能解释，不证明歌诀是散文的摘要、作者相同或先后年代。",
+    "竞争解释：省略独立结果维度、不同应用条件、传抄异文、独立编纂层；暂无判别原页与谱系。",
+    "既有庆应婚姻重复保留，不能从今本重建所谓正确原文；歌诀迟可已/迟可以未定。",
+    "合成情境仅检验语义蕴含，不提供概率、术理优先级或预测验证；未把成功、阻碍、迟速、利害、意图、努力压成二元吉凶。"
+  ],
+  "limits": "3目标庆应图及2上下文；两站现代录文目标核读；文明PDF失败，韩本无新入口未试，早本歌诀原页未得。未完成私人余项、无新增独立古本或实证、软件冻结；首工具实际时标未采集，不能报告精确用时。"
+}
