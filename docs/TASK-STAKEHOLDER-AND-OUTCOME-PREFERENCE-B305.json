@@ -1,0 +1,465 @@
+{
+  "schema": "meihua-task-stakeholder-and-outcome-preference-b305",
+  "date": "2026-12-14",
+  "status": "textual_semantics_and_synthetic_examples_not_predictive_validation",
+  "prior": {
+    "head": "4192368d34811d5b154d8647843374233721daed",
+    "tree": "f09b89c88f66486e923bf9aafe2390dd17ec4555",
+    "ci": [
+      49287591410,
+      49287591436
+    ],
+    "conclusion": "success"
+  },
+  "recovery": {
+    "job": 151646287429,
+    "bindingsMatched": 8,
+    "workPaths": 681,
+    "missing": 0,
+    "sourceCount": 631,
+    "openQuestions": 79,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "fullNextRead": true,
+    "digestIndependentlyRecomputed": false,
+    "query": [
+      988,
+      1175
+    ],
+    "scope": "同对话核未变协议章程路线案例blob，实取状态来源问题、B190/B281/B287/B288/B294；精确HEAD双CI最终成功"
+  },
+  "evidence": [
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "receipt": "turn552015view1 L221–224",
+      "scope": "体用总诀：主事、互中变终、生克及旺衰，一般吉凶"
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "receipt": "turn804678view0 L271–333",
+      "scope": "人事、婚姻、生产、饮食、求谋、求名，主体/目标/方式区别"
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "receipt": "turn552015view2 L338–372",
+      "scope": "求财、交易、出行、行人、谒见、失物；现录交易体克用有财，不裁传本"
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "receipt": "turn804678view2 L388",
+      "scope": "官讼得理、损益与主和分列"
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "receipt": "turn804678view3 L567–572",
+      "scope": "体一用百、天时例外、内外响应及用间制约"
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+      "receipt": "turn552015view4 L211–231",
+      "scope": "占卦诀任务正负、互变阶段、内卦形式关系/外应轻重、旺衰"
+    }
+  ],
+  "access": [
+    {
+      "url": "https://www.eee-learning.com/book/4085",
+      "receipt": "turn217245search5; turn552015view0",
+      "status": "search_excerpt_only_full_open_failed; transaction variant clue not new witness"
+    },
+    {
+      "url": "https://ctext.org/wiki.pl?chapter=475043&if=en",
+      "receipt": "turn217245search2; turn804678view4",
+      "status": "search_excerpt_only_full_open_failed"
+    }
+  ],
+  "priorWork": [
+    "docs/CLASSIFICATION-OUTCOME-AND-NAME-GATE-B190.json",
+    "docs/BODY-REFERENCE-AND-OBJECT-ATTRIBUTE-SCOPE-B281.json",
+    "docs/VERSE-PROSE-OUTCOME-DIMENSIONS-B287.json",
+    "docs/TRANSACTION-NAME-MODALITY-AND-OUTCOME-B288.json",
+    "docs/MIXED-RESPONSE-OUTCOME-DIMENSIONS-B294.json"
+  ],
+  "rows": [
+    {
+      "task": "人事",
+      "subject": "主",
+      "relation": "体克用",
+      "endpoint": "总体利害",
+      "reading": "有利倾向",
+      "limit": "未指定事件或阈值"
+    },
+    {
+      "task": "婚姻",
+      "subject": "所占之家",
+      "relation": "体克用",
+      "endpoint": "成否/迟速",
+      "reading": "可成但迟",
+      "limit": "不推出具体时间或财利"
+    },
+    {
+      "task": "求谋",
+      "subject": "主",
+      "relation": "体克用",
+      "endpoint": "成否/迟速",
+      "reading": "可成但迟",
+      "limit": "可成非必成"
+    },
+    {
+      "task": "求财",
+      "subject": "主",
+      "relation": "体克用",
+      "endpoint": "财",
+      "reading": "有财",
+      "limit": "原文不明净额、时间窗"
+    },
+    {
+      "task": "饮食",
+      "subject": "主",
+      "relation": "体克用",
+      "endpoint": "阻碍",
+      "reading": "有阻",
+      "limit": "未断最终必无"
+    },
+    {
+      "task": "行人",
+      "subject": "主与行人",
+      "relation": "体克用",
+      "endpoint": "归期",
+      "reading": "迟归",
+      "limit": "行人在外情况另论"
+    },
+    {
+      "task": "失物",
+      "subject": "主",
+      "relation": "体克用",
+      "endpoint": "寻回难度/迟速",
+      "reading": "可寻迟得",
+      "limit": "无统一期限"
+    },
+    {
+      "task": "生产",
+      "subject": "子",
+      "relation": "体克用",
+      "endpoint": "子之利害",
+      "reading": "不利于子",
+      "limit": "历史语义，非临床预测"
+    },
+    {
+      "task": "生产",
+      "subject": "母",
+      "relation": "用克体",
+      "endpoint": "母之利害",
+      "reading": "不利于母",
+      "limit": "历史语义，非临床预测"
+    },
+    {
+      "task": "生产",
+      "subject": "子",
+      "relation": "体生用",
+      "endpoint": "子之利害",
+      "reading": "利于子",
+      "limit": "不等于母的总体利害"
+    },
+    {
+      "task": "官讼",
+      "subject": "主",
+      "relation": "体生用",
+      "endpoint": "得理/损失",
+      "reading": "未必失理，或有所损失",
+      "limit": "不等于败诉"
+    },
+    {
+      "task": "官讼",
+      "subject": "主",
+      "relation": "比和",
+      "endpoint": "结果/和解",
+      "reading": "吉并有调和之义",
+      "limit": "和解不等于胜诉"
+    },
+    {
+      "task": "交易",
+      "subject": "主",
+      "relation": "用生体",
+      "endpoint": "成交/财利",
+      "reading": "即成且有财",
+      "limit": "不保证现代净收益定义"
+    },
+    {
+      "task": "出行",
+      "subject": "主",
+      "relation": "用生体",
+      "endpoint": "意外财利",
+      "reading": "有意外之财",
+      "limit": "不等于按时抵达"
+    },
+    {
+      "task": "谒见",
+      "subject": "主",
+      "relation": "体生用",
+      "endpoint": "见面/收益",
+      "reading": "难见；见亦无益",
+      "limit": "见面非获益"
+    },
+    {
+      "task": "求名",
+      "subject": "在任者",
+      "relation": "用克体",
+      "endpoint": "已有职位风险",
+      "reading": "另论任职损害",
+      "limit": "不同于初次求名失败"
+    },
+    {
+      "task": "占卦诀",
+      "subject": "主",
+      "relation": "生体",
+      "endpoint": "吉事成/凶事救",
+      "reading": "正向目标实现或负向事件减害",
+      "limit": "不可将目标事件发生一概视作吉"
+    }
+  ],
+  "endpointContract": {
+    "fields": [
+      "task",
+      "stakeholder",
+      "baselineStatus",
+      "endpoint",
+      "directionOfPreference",
+      "timeHorizon",
+      "phase",
+      "value",
+      "unit",
+      "modality",
+      "sourceVersion",
+      "observationStatus"
+    ],
+    "separate": [
+      "事件是否发生 vs 事件是否为所愿",
+      "成功 vs 净收益 vs 迟速",
+      "主体A利益 vs 主体B利益",
+      "事件状态 vs 断语是否命中",
+      "外应材料 vs 实际反馈"
+    ],
+    "unknown": "null不补为零、吉、凶或失败；不同单位不直接相加；可成/易成/必成及风险语气不换算概率"
+  },
+  "fixtures": [
+    {
+      "id": "T1",
+      "a": [
+        1,
+        20,
+        10
+      ],
+      "b": [
+        1,
+        -5,
+        10
+      ],
+      "expect": "A_dominates",
+      "scope": "成交/净收益元/耗时日；均成交，成本差异",
+      "actual": "A_dominates"
+    },
+    {
+      "id": "T2",
+      "a": [
+        1,
+        20,
+        15
+      ],
+      "b": [
+        1,
+        10,
+        5
+      ],
+      "expect": "tradeoff",
+      "scope": "收益与迟速冲突",
+      "actual": "tradeoff"
+    },
+    {
+      "id": "T3",
+      "a": [
+        1,
+        20,
+        5
+      ],
+      "b": [
+        0,
+        0,
+        5
+      ],
+      "expect": "A_dominates",
+      "scope": "目标达成及收益同时占优",
+      "actual": "A_dominates"
+    },
+    {
+      "id": "T4",
+      "a": [
+        1,
+        20,
+        5
+      ],
+      "b": [
+        1,
+        20,
+        5
+      ],
+      "expect": "equal",
+      "scope": "同一观察结果",
+      "actual": "equal"
+    },
+    {
+      "id": "T5",
+      "a": [
+        1,
+        null,
+        5
+      ],
+      "b": [
+        1,
+        20,
+        5
+      ],
+      "expect": "unknown",
+      "scope": "净额缺失不能补零",
+      "actual": "unknown"
+    },
+    {
+      "id": "T6",
+      "a": [
+        0,
+        0,
+        5
+      ],
+      "b": [
+        1,
+        20,
+        5
+      ],
+      "expect": "B_dominates",
+      "scope": "反向支配",
+      "actual": "B_dominates"
+    },
+    {
+      "id": "T7",
+      "a": [
+        1,
+        -10,
+        5
+      ],
+      "b": [
+        0,
+        0,
+        5
+      ],
+      "expect": "tradeoff",
+      "scope": "成事伴损失；未设取舍",
+      "actual": "tradeoff"
+    },
+    {
+      "id": "T8",
+      "a": [
+        1,
+        20,
+        20
+      ],
+      "b": [
+        1,
+        20,
+        3
+      ],
+      "expect": "B_dominates",
+      "scope": "仅迟速变化",
+      "actual": "B_dominates"
+    }
+  ],
+  "semantic": [
+    {
+      "task": "官讼",
+      "event": "得理",
+      "eventOccurred": true,
+      "cost": -10,
+      "expected": "成败与损益分立"
+    },
+    {
+      "task": "婚姻",
+      "event": "登记",
+      "eventOccurred": true,
+      "elapsed": 20,
+      "horizon": 7,
+      "expected": "发生与期限内发生分立"
+    },
+    {
+      "task": "求名",
+      "event": "获得职位",
+      "baseline": "未任",
+      "expected": "新增职位"
+    },
+    {
+      "task": "求名",
+      "event": "维持职位",
+      "baseline": "已任",
+      "expected": "保有职位"
+    },
+    {
+      "task": "问不利事件",
+      "event": "纠纷发生",
+      "eventOccurred": false,
+      "preference": "avoid",
+      "expected": "不发生符合目标"
+    },
+    {
+      "task": "问有利事件",
+      "event": "合同签署",
+      "eventOccurred": false,
+      "preference": "seek",
+      "expected": "不发生不符合目标"
+    }
+  ],
+  "weightExamples": [
+    {
+      "weights": [
+        0,
+        2,
+        1
+      ],
+      "delta": 10
+    },
+    {
+      "weights": [
+        0,
+        1,
+        2
+      ],
+      "delta": -10
+    }
+  ],
+  "checks": {
+    "pairComparisonAndSymmetry": 16,
+    "semantic": 4,
+    "weightReversal": 1,
+    "sourceAndRoleIntegrity": 4,
+    "total": 25
+  },
+  "interpretations": [
+    "新贡献为评价记录的主体/目标偏好字段及多维不可比较、权重敏感性例；旧原文、旧传本异文、B294不同端点识别不重计。",
+    "Pareto比较仅对同一任务、相同主体、相同单位、明确方向的合成实际结果。权重为反例，不是梅花规则、效验分数或推荐偏好；支配亦不证明预测水平。",
+    "官讼非失理与有损不等价；生产古法涉及双主体，不据此判断现实医学状况；不得用术数代替医疗、法律等专业判断。",
+    "卷三内卦形式关系与外应轻重分离；不把外应另列为实际结果维度或直接加减分，必须先记录观察、候选及冻结时点。",
+    "交易有财/成迟异文仍开放；原典断语不推出净收益定义、统计概率或固定期限。"
+  ],
+  "limits": [
+    "本轮实际取得两卷维基录文，无古籍原图或独立新见证。易学网及CTP直开失败。",
+    "合成反例未执行真实实验，无新规则、软件变化或私人余项推进。",
+    "仅JS检查，没有独立Python复算；首工具UTC未独立采集。"
+  ],
+  "next": "B305实际核卷二三6目标组，17条既有主体/任务/端点对照，8多维6语义反例及权重反转，25检查；不采统一吉凶分数或新规则。下一轮优先核卷二人事/婚姻/求谋/官讼等用卦语义是人、事、双方还是复合应；对照庆应及文明可达原页（无则录文降级），结合B190/B281，研究主体身份改变与参照不变的条件，区分结构体用及解释主体，不重做旧枚举。早本歌诀及韩国正文仅新合法入口再开，不复跑枚举。失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}
