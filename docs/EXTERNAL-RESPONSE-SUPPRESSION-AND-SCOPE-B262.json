@@ -1,0 +1,299 @@
+{
+  "schema": "meihua-external-response-suppression-and-scope-b262",
+  "date": "2026-12-14",
+  "base": "34c51785d461b74eb9d2298ca18676191f34e14f",
+  "priorCI": {
+    "run": 49227211128,
+    "conclusion": "success"
+  },
+  "priorWork": [
+    "docs/INDIRECT-CONTROL-AND-CHANGED-MUTUAL-B105.json",
+    "docs/SHARED-CONTROLLER-PATH-SEASON-SCOPE-B184.json",
+    "docs/STAGE-RESCUE-ENDPOINT-AUDIT-B134.json",
+    "docs/EXTERNAL-RESPONSE-WITNESS-AND-DIRECTION-CLAUSES-B260.json",
+    "docs/DIRECTION-ROLE-AND-OBSERVATION-DEPENDENCE-B261.json"
+  ],
+  "evidence": [
+    {
+      "key": "E1",
+      "source": "MH-S-0006",
+      "locator": "卷二 L517,523",
+      "receipt": "turn373191view0",
+      "scope": "方卦与时令",
+      "finding": "坎水来自坤艮、离火来自坎均标衰；克体卦宜受克方，同段末又列不论。未明两句如何排序、是否同任务。"
+    },
+    {
+      "key": "E2",
+      "source": "MH-S-0006",
+      "locator": "卷二 L567–572",
+      "receipt": "turn373191view1",
+      "scope": "体用、体用论",
+      "finding": "生体者受克可灭吉，克体者受克则稍解其窘。又有不按体用的气象及饮食项目缺失例，不能推成所有外应归零。"
+    },
+    {
+      "key": "E3",
+      "source": "MH-S-0006",
+      "locator": "卷二 L577–583",
+      "receipt": "turn373191view2",
+      "scope": "衰旺、内外",
+      "finding": "体旺与体衰受克后果不同；外部物象的传统吉凶可被体用重解释，非受克后固定加减分。"
+    },
+    {
+      "key": "E4",
+      "source": "MH-S-0006",
+      "locator": "卷三 L226,231",
+      "receipt": "turn373191view3",
+      "scope": "体用生克、衰旺",
+      "finding": "内卦形式生克与外卦真生真克轻重分开；形色轻、真火也有微细，部分生体物象不能实现实物类比。物象物理比喻不证明预测。"
+    },
+    {
+      "key": "E5",
+      "source": "MH-S-0006",
+      "locator": "卷二 L489–495",
+      "receipt": "turn762288view0",
+      "scope": "十应奥论、目论",
+      "finding": "内外吉凶相反须详理，未给唯一先后顺序或权重；同吉同凶亦为古文判断，不当实证。"
+    },
+    {
+      "key": "E6",
+      "source": "MH-S-0006",
+      "locator": "卷二 L224,265–273",
+      "receipt": "turn762288view1",
+      "scope": "体用总诀、天时、人事",
+      "finding": "天时占明示不分体用且存在多卦、时令条件；人事另以体用互变及盛衰判断。不能跨任务套用不存在某象等于外应全无。"
+    }
+  ],
+  "illustrations": [
+    {
+      "id": "I1",
+      "task": "内外体用制化",
+      "source": "E2",
+      "input": "生体者受克",
+      "textResult": "灭吉",
+      "limit": "原句不等于删除原卦、不给总吉凶"
+    },
+    {
+      "id": "I2",
+      "task": "内外体用制化",
+      "source": "E2",
+      "input": "克体者受克",
+      "textResult": "稍解",
+      "limit": "不能一律作完全消除"
+    },
+    {
+      "id": "I3",
+      "task": "天时类象",
+      "source": "E2",
+      "input": "乾兑多而震巽",
+      "textResult": "无雷风",
+      "limit": "多的阈值不明、项目缺失非全局吉凶"
+    },
+    {
+      "id": "I4",
+      "task": "饮食类象",
+      "source": "E2",
+      "input": "坤艮遇坎、离遇兑",
+      "textResult": "无酒或无食",
+      "limit": "不等于无其他饮食"
+    },
+    {
+      "id": "I5",
+      "task": "外物克体轻重",
+      "source": "E4",
+      "input": "金体、烈火与一盏灯",
+      "textResult": "强弱差别",
+      "limit": "不能由离卦标签唯一确定"
+    },
+    {
+      "id": "I6",
+      "task": "外物克体轻重",
+      "source": "E4",
+      "input": "金体、红紫形色与真火",
+      "textResult": "不顺而非深忌",
+      "limit": "同属火象不等于物理作用相同"
+    },
+    {
+      "id": "I7",
+      "task": "外物生体轻重",
+      "source": "E4",
+      "input": "金体、土与瓦器",
+      "textResult": "能生与不能生",
+      "limit": "同坤土类象未必有同等作用"
+    },
+    {
+      "id": "I8",
+      "task": "外物生体轻重",
+      "source": "E4",
+      "input": "火体、柴薪与未伐树木",
+      "textResult": "速与迟",
+      "limit": "速度与吉凶程度不同端点"
+    },
+    {
+      "id": "I9",
+      "task": "内外合断",
+      "source": "E5",
+      "input": "内吉外凶或相反",
+      "textResult": "详理",
+      "limit": "没有权重或唯一胜负"
+    }
+  ],
+  "formal": {
+    "cases": [
+      {
+        "object": "坎",
+        "direction": "艮",
+        "body": "震",
+        "expected": "generates",
+        "textScope": "水来自土，正文明确衰；假设木体",
+        "dirRelation": "controls",
+        "objectBodyRelation": "generates",
+        "localQi": "weak",
+        "projections": {
+          "exclude": "excluded",
+          "attenuate": "reduced_support",
+          "retain": "conditional_support"
+        }
+      },
+      {
+        "object": "坎",
+        "direction": "坤",
+        "body": "离",
+        "expected": "controls",
+        "textScope": "水来自土，正文明确衰；假设火体",
+        "dirRelation": "controls",
+        "objectBodyRelation": "controls",
+        "localQi": "weak",
+        "projections": {
+          "exclude": "excluded",
+          "attenuate": "reduced_adverse",
+          "retain": "conditional_adverse"
+        }
+      },
+      {
+        "object": "离",
+        "direction": "坎",
+        "body": "坤",
+        "expected": "generates",
+        "textScope": "火来自北，正文明确衰；假设土体",
+        "dirRelation": "controls",
+        "objectBodyRelation": "generates",
+        "localQi": "weak",
+        "projections": {
+          "exclude": "excluded",
+          "attenuate": "reduced_support",
+          "retain": "conditional_support"
+        }
+      },
+      {
+        "object": "离",
+        "direction": "坎",
+        "body": "乾",
+        "expected": "controls",
+        "textScope": "火来自北，正文明确衰；假设金体",
+        "dirRelation": "controls",
+        "objectBodyRelation": "controls",
+        "localQi": "weak",
+        "projections": {
+          "exclude": "excluded",
+          "attenuate": "reduced_adverse",
+          "retain": "conditional_adverse"
+        }
+      },
+      {
+        "object": "坎",
+        "direction": "坎",
+        "body": "震",
+        "expected": "generates",
+        "textScope": "水来自北，正文明确旺；对照",
+        "dirRelation": "same",
+        "objectBodyRelation": "generates",
+        "localQi": "strong",
+        "projections": {
+          "exclude": "support",
+          "attenuate": "support",
+          "retain": "support"
+        }
+      },
+      {
+        "object": "离",
+        "direction": "离",
+        "body": "乾",
+        "expected": "controls",
+        "textScope": "火来自南，正文明确旺；对照",
+        "dirRelation": "same",
+        "objectBodyRelation": "controls",
+        "localQi": "strong",
+        "projections": {
+          "exclude": "adverse",
+          "attenuate": "adverse",
+          "retain": "adverse"
+        }
+      }
+    ],
+    "scope": "原文两个物来方受克例、两个旺方例；体卦均为合成假设，不是古例或预测。exclude/attenuate/retain仅研究标签，不是原典定量或算法；retain条件化保留不等于全强度。"
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "name": "局部排除",
+      "scope": "只在方卦末不论的语境",
+      "support": [
+        "E1"
+      ],
+      "counter": [
+        "E1同段宜受克方",
+        "E2稍解"
+      ],
+      "discriminator": "须有古例明确受克方物象不参与，而非仅减力；不能把未记当剔除。"
+    },
+    {
+      "id": "H2",
+      "name": "部分削弱",
+      "scope": "方气衰与制化轻重分层",
+      "support": [
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "counter": [
+        "E1不论",
+        "E2灭吉/无象"
+      ],
+      "discriminator": "须能区分残余作用与完全失效；缺量值不得补权重。"
+    },
+    {
+      "id": "H3",
+      "name": "保留条件化",
+      "scope": "记下全部观察，解释时依任务决定",
+      "support": [
+        "E3",
+        "E5",
+        "E6"
+      ],
+      "counter": [
+        "E1不论"
+      ],
+      "discriminator": "保留记录不等于保留断法贡献；须另明最终是否参与。"
+    }
+  ],
+  "checks": {
+    "priorCI": true,
+    "sourceExists": true,
+    "qids": true,
+    "evidenceUnique": true,
+    "roleRelations": true,
+    "localQi": true,
+    "directionControl": true,
+    "bothSigns": true,
+    "policyDifference": true,
+    "controlsAgreement": true,
+    "illustrationLinks": true,
+    "hypothesesDistinct": true
+  },
+  "limits": "本轮现场电子录文，无新原图、独立古本、真实占验、算法变化；古文实物轻重不等于物理或预测效验证明。私人独立文字复审有推进，具体内容仅私人渠道；未改原稿。",
+  "timing": {
+    "firstToolUTC": "2026-12-14T06:29:03.248Z",
+    "sealingUTC": "2026-12-14T06:31:02.234Z"
+  },
+  "next": "B262卷二三六目标组、九明示条款的作用对象/终点分离，六合成情境（四受克二旺方对照）及三候选可区分输出；方卦不论与宜受克方未裁，内外合断、轻重与项目缺失不互代。下一轮优先定向核文明本卷二方卦与体用论、卷三体用生克之诀相关原页及异文，若无原页则按现行证据封存，转具体占物类例的形色/真物与任务端点及私人余项；不重复泛化矩阵。早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}
