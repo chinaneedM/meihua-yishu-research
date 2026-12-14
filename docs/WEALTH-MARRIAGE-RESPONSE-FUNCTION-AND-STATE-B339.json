@@ -1,0 +1,466 @@
+{
+  "schema": "meihua-wealth-marriage-response-function-and-state-b339",
+  "date": "2026-12-14",
+  "prior": {
+    "head": "54bf942647e586f254eceb6a6519020449e64e48",
+    "tree": "fa35e4cad6db220913ace632ca57224d0d562788",
+    "ci": [
+      49323816356,
+      49323816353
+    ],
+    "recovery_job": 151774044578,
+    "bindings": 8,
+    "paths": 749,
+    "query": [
+      1075,
+      1289
+    ],
+    "next_digest_reported": "0436e8271ee8b7537377bd2c509f4f24a74c6d6e1ac8b6b959e295a4dd8488cf",
+    "next_digest_independently_recomputed": false
+  },
+  "priorDependencies": [
+    "B155",
+    "B292",
+    "B294",
+    "B296",
+    "B299",
+    "B338"
+  ],
+  "images": [
+    {
+      "source": "MH-S-0004",
+      "index": 115,
+      "print": "卷三14",
+      "ref": "turn157240view2",
+      "scope": "求财刻应、柜箱绳索、元卦、财有无与成器缺损；婚姻句跨页"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 116,
+      "print": "卷三15",
+      "ref": "turn157240view3",
+      "scope": "团圆破损、中途阻折、斧锯鼓声刀砧及遇水煎炮烙炙原字"
+    }
+  ],
+  "reads": [
+    {
+      "source": "MH-S-0006",
+      "ref": "turn282868view3",
+      "loc": "卷三L272"
+    },
+    {
+      "source": "MH-S-0006",
+      "refs": [
+        "turn299738view0",
+        "turn299738view1"
+      ],
+      "loc": "卷二L290–292、338–340"
+    },
+    {
+      "source": "MH-S-0339",
+      "ref": "turn157240view0",
+      "loc": "L195"
+    },
+    {
+      "source": "MH-S-0154",
+      "ref": "turn157240view1",
+      "loc": "L175–182"
+    }
+  ],
+  "newSources": [
+    {
+      "id": "MH-S-0685",
+      "url": "https://www.mczwl.cn/guji/meihua/mh-116",
+      "title": "天机策《万物赋》电子录文及现代译注",
+      "kind": "modern_transcription",
+      "date": "电子整理，底本未独立核定",
+      "locator": "L6–13",
+      "assessment": "载求财、婚姻、饮食连续语境及现代释义；原卦、遇火等与文明本元卦、遇水异文；原文及译注分开，非独立古本。",
+      "receipts": [
+        "turn282868view0"
+      ],
+      "access_checked": "2026-12-14",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-0686",
+      "url": "https://ccc.deutsche-digitale-bibliothek.de/en/item/HM4BKQNG77VZAS6M7PKLTHFZYEJZYRND",
+      "title": "柏林民族学博物馆馆藏穿孔钱串 I D 37407",
+      "kind": "museum_catalogue",
+      "date": "馆目制作年代20世纪初",
+      "locator": "L24–30,43–69",
+      "assessment": "馆目描述546枚不同时期中国穿孔钱币串连成环，材质金属与绳；支持绳索穿钱的具体历史用途，非宋代精确定年、古籍传承或占验。页面说明机器翻译；仅采用实物描述与编号，不采用固定银钱兑换比。",
+      "receipts": [
+        "turn213726view0"
+      ],
+      "access_checked": "2026-12-14",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    }
+  ],
+  "clauses": [
+    {
+      "id": "C1",
+      "task": "求财",
+      "object": "柜箱",
+      "feature": "藏财之用",
+      "mechanism": "历史用途",
+      "endpoint": "财物候选",
+      "limit": "容器与内容物存在分离，不把空箱当有财实证"
+    },
+    {
+      "id": "C2",
+      "task": "求财",
+      "object": "绳索",
+      "feature": "穿钱之用",
+      "mechanism": "历史用途",
+      "endpoint": "财物候选",
+      "limit": "普通绳、钱串及现代支付工具不能自动等价"
+    },
+    {
+      "id": "C3",
+      "task": "求财",
+      "object": "金帛宝货",
+      "feature": "财物类",
+      "mechanism": "类别/价值",
+      "endpoint": "有成候选",
+      "limit": "物品有价与实际取得、净收益不同"
+    },
+    {
+      "id": "C4",
+      "task": "求财",
+      "object": "刀刃剑具",
+      "feature": "损",
+      "mechanism": "功能类比",
+      "endpoint": "损而无益",
+      "limit": "不直接套用于从事刀具交易或任何投资判断"
+    },
+    {
+      "id": "C5",
+      "task": "求财",
+      "object": "成器",
+      "feature": "完整/完成",
+      "mechanism": "状态类比",
+      "endpoint": "所得全",
+      "limit": "成器与无破损不完全等价，所得全的基准未明"
+    },
+    {
+      "id": "C6",
+      "task": "求财",
+      "object": "缺损破碎",
+      "feature": "缺损",
+      "mechanism": "状态类比",
+      "endpoint": "有之不足",
+      "limit": "不足不是必无财或必净亏损"
+    },
+    {
+      "id": "C7",
+      "task": "婚姻",
+      "object": "团圆之物",
+      "feature": "团圆",
+      "mechanism": "形态或语义类比",
+      "endpoint": "指日成",
+      "limit": "团圆未明必指几何圆形；不量化日期"
+    },
+    {
+      "id": "C8",
+      "task": "婚姻",
+      "object": "破损物",
+      "feature": "破损",
+      "mechanism": "状态类比",
+      "endpoint": "中途阻折",
+      "limit": "阻碍不等于最终失败或离婚"
+    },
+    {
+      "id": "C9",
+      "task": "修造",
+      "object": "斧锯",
+      "feature": "工具用途",
+      "mechanism": "历史用途",
+      "endpoint": "修造候选",
+      "limit": "器物存在不证真实修造"
+    },
+    {
+      "id": "C10",
+      "task": "饮食",
+      "object": "刀砧",
+      "feature": "食物处理",
+      "mechanism": "历史用途",
+      "endpoint": "荤腥菜肴候选",
+      "limit": "原页薰腥，通行维基董腥异文；不用于食品安全"
+    },
+    {
+      "id": "C11",
+      "task": "交易",
+      "object": "鼓声",
+      "feature": "声音/空虚",
+      "mechanism": "语义关联候选",
+      "endpoint": "交易空虚",
+      "limit": "原文未明示中空因果或声学关系"
+    },
+    {
+      "id": "C12",
+      "task": "家庭/婚嫁宴客",
+      "object": "鼓乐及酒杯",
+      "feature": "社会场景",
+      "mechanism": "场景联合",
+      "endpoint": "婚嫁或宴客",
+      "limit": "两候选并列；不能把单鼓与组合场景等同"
+    }
+  ],
+  "variants": [
+    {
+      "id": "V1",
+      "loc": "卷三印14",
+      "civil": "刻應",
+      "wiki": "克應",
+      "diancang": "克应",
+      "shudan": "克应",
+      "decision": "原页保留刻，语义关系待核，不据单字统一"
+    },
+    {
+      "id": "V2",
+      "loc": "卷三印14",
+      "civil": "元卦",
+      "wiki": "原卦",
+      "diancang": "元卦",
+      "shudan": "原卦",
+      "decision": "本卦参照解释相容，原/元字不静改"
+    },
+    {
+      "id": "V3",
+      "loc": "卷三印15",
+      "civil": "中途阻折",
+      "wiki": "中逢阻折",
+      "diancang": "中途阻折",
+      "shudan": "中途阻折",
+      "decision": "均为过程受阻，不推出最终必败"
+    },
+    {
+      "id": "V4",
+      "loc": "卷三印15",
+      "civil": "遇水為煎炮烙炙",
+      "wiki": "遇火為煎炮烤炙",
+      "diancang": "遇火为煎炮烙炙",
+      "shudan": "遇火为煎炮烙炙",
+      "decision": "原页疑重复水字，火为强语义校读候选；本轮不认定抄刻机制，不静改原字"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "name": "原卦必要门槛",
+      "meaning": "若原卦不支持财，单凭正面外应不能判有财",
+      "evidence": "元卦合参及无财无益相邻",
+      "limit": "无财的指涉未明，未见显式真值表"
+    },
+    {
+      "id": "H2",
+      "name": "原卦与外应共同判断",
+      "meaning": "分别保留原卦和外应，冲突待进一步条件",
+      "evidence": "不可执一",
+      "limit": "未给合成规则"
+    },
+    {
+      "id": "H3",
+      "name": "原卦判断有无，外应判断程度或过程",
+      "meaning": "取得、足额、耗损分轴",
+      "evidence": "成器得全、缺损有之不足",
+      "limit": "原文未明确强制角色分配"
+    },
+    {
+      "id": "H4",
+      "name": "外应覆盖原卦",
+      "meaning": "外应正面时不论原卦一律有财",
+      "evidence": "未见该段支持",
+      "limit": "与不可执一存在明显张力，不采纳"
+    }
+  ],
+  "probes": [
+    {
+      "id": "P1",
+      "task": "求财",
+      "base": "有财候选",
+      "cue": "完好财物",
+      "endpoint": "有无与足额",
+      "status": "concordant_distinct_axes"
+    },
+    {
+      "id": "P2",
+      "task": "求财",
+      "base": "有财候选",
+      "cue": "破损物",
+      "endpoint": "取得与不足",
+      "status": "possible_coexistence"
+    },
+    {
+      "id": "P3",
+      "task": "求财",
+      "base": "无财候选",
+      "cue": "柜箱",
+      "endpoint": "有无",
+      "status": "unresolved_same_axis"
+    },
+    {
+      "id": "P4",
+      "task": "求财",
+      "base": "无财候选",
+      "cue": "刀剑",
+      "endpoint": "无益/损失",
+      "status": "negative_but_not_equivalent"
+    },
+    {
+      "id": "P5",
+      "task": "婚姻",
+      "base": "可成但迟",
+      "cue": "破损物",
+      "endpoint": "过程与终点",
+      "status": "possible_coexistence"
+    },
+    {
+      "id": "P6",
+      "task": "婚姻",
+      "base": "不可成候选",
+      "cue": "团圆物",
+      "endpoint": "成就",
+      "status": "unresolved_same_axis"
+    },
+    {
+      "id": "P7",
+      "task": "婚姻",
+      "base": "婚易成",
+      "cue": "破损物",
+      "endpoint": "过程与成就",
+      "status": "potential_tension_not_logical_negation"
+    },
+    {
+      "id": "P8",
+      "task": "求财",
+      "base": "未提供",
+      "cue": "绳索",
+      "endpoint": "财物类别",
+      "status": "unknown_without_base"
+    }
+  ],
+  "states": [
+    {
+      "id": "S1",
+      "received": 100,
+      "expected": 100,
+      "cost": 120,
+      "obstacle": false,
+      "completed": true,
+      "net": -20
+    },
+    {
+      "id": "S2",
+      "received": 60,
+      "expected": 100,
+      "cost": 20,
+      "obstacle": true,
+      "completed": true,
+      "net": 40
+    },
+    {
+      "id": "S3",
+      "received": 0,
+      "expected": 100,
+      "cost": 20,
+      "obstacle": true,
+      "completed": false,
+      "net": -20
+    },
+    {
+      "id": "S4",
+      "received": 100,
+      "expected": 100,
+      "cost": 20,
+      "obstacle": true,
+      "completed": true,
+      "net": 80
+    }
+  ],
+  "checks": [
+    {
+      "label": "12 distinct clauses",
+      "actual": 12,
+      "expected": 12
+    },
+    {
+      "label": "different tasks with blade tool family",
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "label": "4 variant records",
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "label": "4 hypothesis records",
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "label": "8 conflict probes",
+      "actual": 8,
+      "expected": 8
+    },
+    {
+      "label": "same-axis conflict retained",
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "label": "insufficient receipt may be positive net",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "label": "full receipt may be negative net",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "label": "obstacle can coexist with completion",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "label": "net arithmetic",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "label": "no base not silently positive",
+      "actual": "unknown_without_base",
+      "expected": "unknown_without_base"
+    },
+    {
+      "label": "new sources unique",
+      "actual": 686,
+      "expected": 686
+    }
+  ],
+  "findings": [
+    "绳索取财明确通过穿钱用途；柏林民族学博物馆I D 37407的20世纪初钱串馆目为现实物用佐证，并非古籍成书年代或效验佐证。容器、内容、支付工具、真实所得各自不同。",
+    "刀剑求财损、斧锯修造、刀砧饮食体现不同器具用途和任务差异；不将不同器具自动视同一实际外物，也不设跨任务固定吉凶。",
+    "求财有之不足与无财、净亏损不是等价命题；婚姻中途阻折与终局未成不同。卷二婚姻体克用可成但迟，求财用克体无财，支持区分过程和有无的研究设计，不证明外应优先。",
+    "无财的指涉、原卦与外应的作用关系仍未定；四解释为竞争候选，其中外应无条件覆盖缺乏支持，未采纳。",
+    "团圆不能直接收窄为几何圆形；原页元卦、刻应、中途阻折、遇水为煎炮烙炙与电子异文分别记录。疑水/火讹误不以现代语义径改原文。"
+  ],
+  "accessFailures": [
+    {
+      "url": "https://www.211cn.ca/book/plum-blossom-yi-numbers-gugong-edition/?c=4",
+      "ref": "turn282868view1",
+      "reason": "直开失败，搜索摘要不作独立版本证据"
+    }
+  ],
+  "limits": [
+    "两幅为同一既有文明本；一新增现代录文、一新增馆目，非独立新梅花古本。馆目文字机器翻译，未检验实物图像或定年。",
+    "8探针4合成状态12检查为逻辑记录，不是实际财运、婚姻预测或准确率，未进行现实投资建议。",
+    "未改软件或私人材料，未独立复算NEXT摘要。首工具UTC未采，同对话未变R1/R2、章程、路线图及案例台账依据精确绑定复用。"
+  ],
+  "next": "B339文明卷三印14/15两原页、2新来源（现代录文及柏林馆藏钱串）、12条款4异文4解释8合成冲突探针4合成状态12检查；绳索穿钱有历史物用佐证但不证术数；不足不等无财/净亏损，阻折不等婚姻失败，原/元卦与刻/克应保留；印15遇水煎炙与电子遇火待校。下一轮优先《万物赋》禾/末与鞋、棋与药、米奇豆伤、禽鸣鼓声的语音、字形与场景三类取象，区分具体谐音证据与现代音义猜测，核文明原页及既有音韵研究，现代普通话不反推古音；若无增量转其他未决。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}
