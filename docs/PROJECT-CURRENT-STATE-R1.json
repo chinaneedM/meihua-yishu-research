@@ -576,9 +576,11 @@
     "docs/ALMANAC-PROVINCIAL-TIME-AND-TRANSCRIPTION-B249.json",
     "docs/batches/B249-ALMANAC-PROVINCIAL-TIME-AND-TRANSCRIPTION.md",
     "docs/ALMANAC-ISSUANCE-AND-LEAP-REVISION-B250.json",
-    "docs/batches/B250-ALMANAC-ISSUANCE-AND-LEAP-REVISION.md"
+    "docs/batches/B250-ALMANAC-ISSUANCE-AND-LEAP-REVISION.md",
+    "docs/LEAP-REVISION-WITNESS-LOCATORS-B251.json",
+    "docs/batches/B251-LEAP-REVISION-WITNESS-LOCATORS.md"
   ],
-  "next": "B250实际重获1764地方节气表6–11页、大寒第二跨日日期标记，地域行名与谷雨刻分未裁；1800月大小及节气/朔月分层录文重核；新增吴振棫颁历制度、嘉庆十六年改闰实录及后出万年书见闻等6来源，9序位假设取数对照。下一轮优先追查1813/1814实际官历与改前/改后万年书实体、原诏影像，核对具体同一物理月与历日标签，不把形式序列当独立历算；其余1747/1800/1836目标原页及早期术者用时仍待。私人研习残余独立复审。六壬四课日干1883和贵人边界、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚仍未决；软件冻结。",
+  "next": "B251已定位改前嘉庆九年武英殿《御定万年书》故宫普通线装书部95–96页及论文所见三改定本、1813/1814时宪书具体月页；朝鲜纯祖实录独立制度录文；朔闰表仅检索摘要条件枚举。下一轮优先定向寻找故宫/国图原页、朝鲜原本及改闰后的跨国用历记录；如目标数字影像持续不可达，封存精确馆藏待核项并推进梅花早本实占记时和闰月规则，避免重复检索。私人研习余项独立复审；六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚等仍未决；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -622,11 +624,11 @@
     "calendar_strength_view_version": "calendar-strength-view-r0.1"
   },
   "ci": {
-    "status": "b250_pending",
+    "status": "b251_pending",
     "workflow": ".github/workflows/structure.yml",
     "last_verified": {
-      "commit": "866e54dfbf662e2de281452e0e978892eb1c6ffe",
-      "run": 49219464469,
+      "commit": "dc5dc3c8e6a0fe0dc81e4739af74bfa508beb885",
+      "run": 49220376916,
       "conclusion": "success"
     },
     "verified_numeric_plan": {
@@ -664,20 +666,20 @@
     }
   },
   "last_batch": {
-    "id": "B250",
-    "kind": "almanac_issuance_and_leap_revision",
-    "public_audit": "docs/ALMANAC-ISSUANCE-AND-LEAP-REVISION-B250.json",
+    "id": "B251",
+    "kind": "leap_revision_witness_locators",
+    "public_audit": "docs/LEAP-REVISION-WITNESS-LOCATORS-B251.json",
     "new_sources": 6,
-    "updated_sources": 5,
+    "updated_sources": 1,
     "updated_questions": 4,
     "new_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
     "updated_cases": 0,
-    "current_target_images": 6,
-    "actual_js_checks": 13,
-    "prior_ci": 49219464469,
-    "ci": "b250_pending"
+    "current_target_images": 0,
+    "actual_js_checks": 12,
+    "prior_ci": 49220376916,
+    "ci": "b251_pending"
   },
   "startup_strategy": {
     "mode": "problem_driven_source_constrained_reconstruction",
@@ -882,5 +884,6 @@
   "verification_receipt_audit_B247": "四组电子录文、两天问旧原页回执、六壬定向台账；5合成组7200分钟、21600双实现时支对照、12一致性检查，4来源3问题更新；无新原页、实物、规则、占验或软件改动，私人余项未推进。",
   "verification_receipt_audit_B248": "时宪书9、庆应2旧原图现场重获；笺释凡例/石亭/王元崇/梅花四组电子录文及庆应馆目；谷雨跨日期证据与两个假设起卦、13项JS检查；6来源4问题更新，原页非新独立古本，未新增占验或软件改变。",
   "verification_receipt_audit_B249": "1764五既有原页实际重获，1747/1800/NA06367录文与1836提取层4新增来源，1787/1719馆目；7×1440合成分钟、四干支一致性比较、13检查。其他年代目标原图0，不裁术法/效验，私人余项未推进。",
-  "verification_receipt_audit_B250": "1764六幅实际旧原页、1747/1800录文、1787馆目、6新增历史来源（含同书异入口与提取层），9序位假设及13检查；改闰原诏与历本原页未得，不新增占验、算法或私人研习进度。"
+  "verification_receipt_audit_B250": "1764六幅实际旧原页、1747/1800录文、1787馆目、6新增历史来源（含同书异入口与提取层），9序位假设及13检查；改闰原诏与历本原页未得，不新增占验、算法或私人研习进度。",
+  "verification_receipt_audit_B251": "6新增来源、1旧源、4问题；论文、朝鲜官方录文、目录及摘要、3204合成日时、2148改变、12检查；原图0，非独立历算或效验，私人余项未推进。"
 }
