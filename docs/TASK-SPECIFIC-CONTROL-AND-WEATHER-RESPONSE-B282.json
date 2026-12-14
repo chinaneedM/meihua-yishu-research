@@ -117,56 +117,94 @@
   "rules": [
     {
       "id": "W1",
-      "task": "天时占",
+      "task": "体用论例·天气象制约",
       "signal": "巽",
       "controllers": [
         "乾",
         "兑"
       ],
       "target": "风",
-      "word": "多"
+      "word": "多",
+      "sourceSection": "卷二·体用生克篇之四·体用论",
+      "oldTaskLabelB282": "天时占",
+      "targetTrigram": "巽",
+      "inhibitorTrigrams": [
+        "乾",
+        "兑"
+      ],
+      "outcome": "无风"
     },
     {
       "id": "W2",
-      "task": "天时占",
+      "task": "体用论例·天气象制约",
       "signal": "坎",
       "controllers": [
         "坤",
         "艮"
       ],
       "target": "雨",
-      "word": "多"
+      "word": "多",
+      "sourceSection": "卷二·体用生克篇之四·体用论",
+      "oldTaskLabelB282": "天时占",
+      "targetTrigram": "坎",
+      "inhibitorTrigrams": [
+        "坤",
+        "艮"
+      ],
+      "outcome": "无雨"
     },
     {
       "id": "W3",
-      "task": "天时占",
+      "task": "体用论例·天气象制约",
       "signal": "离",
       "controllers": [
         "坎"
       ],
       "target": "晴",
-      "word": "多"
+      "word": "多",
+      "sourceSection": "卷二·体用生克篇之四·体用论",
+      "oldTaskLabelB282": "天时占",
+      "targetTrigram": "离",
+      "inhibitorTrigrams": [
+        "坎"
+      ],
+      "outcome": "不晴"
     },
     {
       "id": "F1",
-      "task": "饮食",
+      "task": "体用论例·饮食象制约",
       "signal": "坎",
       "controllers": [
         "坤",
         "艮"
       ],
       "target": "酒",
-      "word": "遇"
+      "word": "遇",
+      "sourceSection": "卷二·体用生克篇之四·体用论",
+      "oldTaskLabelB282": "饮食",
+      "targetTrigram": "坎",
+      "inhibitorTrigrams": [
+        "坤",
+        "艮"
+      ],
+      "outcome": "无酒"
     },
     {
       "id": "F2",
-      "task": "饮食",
+      "task": "体用论例·饮食象制约",
       "signal": "兑",
       "controllers": [
         "离"
       ],
       "target": "食",
-      "word": "值"
+      "word": "值",
+      "sourceSection": "卷二·体用生克篇之四·体用论",
+      "oldTaskLabelB282": "饮食",
+      "targetTrigram": "兑",
+      "inhibitorTrigrams": [
+        "离"
+      ],
+      "outcome": "无食"
     }
   ],
   "rows": [
@@ -807,5 +845,17 @@
     "卷二饮食章体用、酒食标记及体用论直接制约并列；今日动静用克体无饮食的通则与有请不丰叙事，邀请不等于饮食获得；非饮食专占，不裁优先序。",
     "天时冬震取风的论理例与天时占秋冬无制亦非常雷可并列为条件语境，不认为自然界冬季无雷。卷三饮食篇上下互分角色不自动继承天气无体用。"
   ],
-  "limits": "实际既有文明11幅（10目标1上下文），维基三卷及舒淡天时段；无新增独立古本；未验证预测或现代天气/饮食事实，不作实际建议；私人原稿未实读、首工具UTC未完整采时。"
+  "limits": "实际既有文明11幅（10目标1上下文），维基三卷及舒淡天时段；无新增独立古本；未验证预测或现代天气/饮食事实，不作实际建议；私人原稿未实读、首工具UTC未完整采时。",
+  "correction_B283": {
+    "section": "卷二·体用生克篇之四·体用论",
+    "receipt": "turn359833view0 L568–572",
+    "correction": "W1–W3、F1–F2均是体用论的天气/饮食五行制化示例，不是天时占或饮食占专篇的条文。旧task标签已修正，原标签保留于oldTaskLabelB282。",
+    "syntheticGrid": {
+      "rows": 45,
+      "weatherRows": 27,
+      "foodRows": 18,
+      "validity": "所有行都是人为合成计数网格，不是真实本互变卦包。W1–W3的“多”可以比较候选数字口径但不裁阈值；F1“遇”与F2“值”不得套用多的数字阈值。旧45行保留为历史试验，不作为法则或效验。"
+    },
+    "supersededBy": "docs/WEATHER-CHAPTER-BOUNDARY-AND-TRIGRAM-COUNT-B283.json"
+  }
 }

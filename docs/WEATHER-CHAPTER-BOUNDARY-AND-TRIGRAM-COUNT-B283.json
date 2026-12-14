@@ -1,0 +1,258 @@
+{
+  "schema": "meihua-weather-chapter-boundary-trigram-count-b283",
+  "date": "2026-12-14",
+  "prior": {
+    "head": "2ba2b0d28c382937754279339e61e9382f1809a5",
+    "tree": "1b01ef75b67fb3ed2185f7e8a6852b033f0ecd47",
+    "tree_entries": 650,
+    "open_pr": 0,
+    "ci": 49243804985,
+    "conclusion": "success"
+  },
+  "evidence": [
+    {
+      "source": "MH-S-0036",
+      "kind": "physical_manuscript",
+      "pdf": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "pageIndexZeroBased": 27,
+      "physicalPage": 28,
+      "receipt": "turn612745view0",
+      "catalogue": "turn400892view0 L18–37",
+      "reading": "天时占第一；凡占天时不分体用，全观诸卦；坤艮之土、春雨泽、夏火炎蒸。",
+      "status": "本轮实际重开原始PDF截图；馆目称室町后期写，序纪1454不等于现存抄本写成年代。"
+    },
+    {
+      "source": "MH-S-0127",
+      "kind": "physical_manuscript",
+      "commonsPage": 13,
+      "physicalPage": 13,
+      "printedPage": 12,
+      "receipt": "turn690724view0",
+      "context": {
+        "physicalPage": 14,
+        "printedPage": 13,
+        "receipt": "turn397848view0"
+      },
+      "catalogue": "turn307965view0 L123–143",
+      "reading": "天时占第一；凡占天时不分体用、全观诸卦；坤艮之土、春雨泽、夏火炎蒸。下一页转人事占第二。",
+      "status": "本轮沿Commons实际下一页链接取得；5卷3册、笔写本、韩国文献，当前PDF文件107页；该册年代未在此页确定。"
+    },
+    {
+      "source": "MH-S-0004",
+      "kind": "printed_facsimile",
+      "pageIndexZeroBased": 63,
+      "receipt": "turn973240view1",
+      "reading": "文明书局本此处读坤兑之土。",
+      "status": "沿用B282已实际取得的原页回执，本轮未重新取得；作为既有对校项，不冒充本轮新图。"
+    },
+    {
+      "source": "MH-S-0006",
+      "kind": "electronic_transcription",
+      "refs": [
+        "turn374781view0 L265–266",
+        "turn359833view0 L565–572",
+        "turn359833view0 L495–500"
+      ],
+      "reading": "天时占专篇不分体用；体用论另有天气/饮食直接制约例；十应之天时应以体卦为主。",
+      "status": "本轮重新打开现行卷二全文，章节标题及段落位置可定位。"
+    }
+  ],
+  "variant": {
+    "locus": "卷二·体用生克篇之二·天时占第一；坤艮之土，春雨泽，夏火炎蒸",
+    "readings": [
+      {
+        "source": "文明书局本",
+        "reading": "坤兑",
+        "evidence": "B282原页turn973240view1"
+      },
+      {
+        "source": "庆应抄本",
+        "reading": "坤艮",
+        "evidence": "turn612745view0"
+      },
+      {
+        "source": "韩国国立中央图书馆藏本第二文件",
+        "reading": "坤艮",
+        "evidence": "turn690724view0"
+      },
+      {
+        "source": "维基文库及舒淡录文",
+        "reading": "坤艮",
+        "evidence": "turn374781view0 L266; B282 refs"
+      }
+    ],
+    "assessment": "坤艮目前有两个不同馆藏实物见证支持，坤兑见于文明书局印本；电子录文不计独立见证。可暂记坤艮为较强候选读法，但不以票数代替版本谱系，不裁为最终定本。",
+    "separateLocus": "卷二·十应·复明天时之应中的坤兑为体/坤艮为体异文是另一处文本；本轮新取得的庆应/韩国天时占页不能裁定该处。"
+  },
+  "chapterBoundary": [
+    {
+      "section": "卷二·体用生克篇之二·天时占第一",
+      "refs": [
+        "turn374781view0 L261–266"
+      ],
+      "method": "预测天气；原文明确不分体用，全观本卦、互卦、变卦诸卦，详推五行与季节、组合及位置。"
+    },
+    {
+      "section": "卷二·体用生克篇之四·体用论",
+      "refs": [
+        "turn359833view0 L568–572"
+      ],
+      "method": "一般心易体用、三要十应的整合论述；乾兑多克巽木、坤艮多克坎水、坎多克离火，以及坎酒兑食受坤艮/离制约，是五行制化示例，不应归入天时占专篇或饮食占专篇。"
+    },
+    {
+      "section": "卷二·体用生克篇之四·十应目论·复明天时之应",
+      "refs": [
+        "turn359833view0 L491–500"
+      ],
+      "method": "外部天气已出现时，以体卦为主判断天气外应的生克；与预测天气的天时占方向不同。"
+    }
+  ],
+  "B282Correction": {
+    "correctedRuleLabels": [
+      {
+        "id": "W1",
+        "old": "天时占",
+        "new": "体用论例·天气象制约",
+        "quote": "乾、兑多则巽无风",
+        "inhibitor": "乾、兑多",
+        "target": "巽风",
+        "outcome": "无风"
+      },
+      {
+        "id": "W2",
+        "old": "天时占",
+        "new": "体用论例·天气象制约",
+        "quote": "坤、艮多则坎无雨",
+        "inhibitor": "坤、艮多",
+        "target": "坎雨",
+        "outcome": "无雨"
+      },
+      {
+        "id": "W3",
+        "old": "天时占",
+        "new": "体用论例·天气象制约",
+        "quote": "坎多，则离亦不晴",
+        "inhibitor": "坎多",
+        "target": "离晴",
+        "outcome": "不晴"
+      },
+      {
+        "id": "F1",
+        "old": "饮食",
+        "new": "体用论例·饮食象制约",
+        "quote": "如遇坤、艮，则坎亦无酒",
+        "inhibitor": "遇坤、艮",
+        "target": "坎酒",
+        "outcome": "无酒"
+      },
+      {
+        "id": "F2",
+        "old": "饮食",
+        "new": "体用论例·饮食象制约",
+        "quote": "离值则兑亦无食",
+        "inhibitor": "离值",
+        "target": "兑食",
+        "outcome": "无食"
+      }
+    ],
+    "syntheticGrid": {
+      "legacyRows": 45,
+      "weatherRows": 27,
+      "foodRows": 18,
+      "correction": "B282的45行是人为合成计数网格，不是384种真实本/互/变卦结构。W1–W3中的“多”可以比较多个候选计数解释，但不裁阈值；F1“遇”与F2“值”是条件/出现词，不应套用absoluteMany/relativeMany数字阈值。原45行保留作历史试验记录，不能作为法则或效验。"
+    }
+  },
+  "formalModel": {
+    "unit": "64本卦×6个可能动爻；每个结构取本卦上下、互卦上下、变卦上下共6个经卦位。每一结构只改变一爻；全域384结构、2304个经卦位出现。",
+    "slotOrder": [
+      "本卦上",
+      "本卦下",
+      "互卦下",
+      "互卦上",
+      "变卦上",
+      "变卦下"
+    ],
+    "ruleCandidateDefinitions": [
+      "W1：仅在巽出现时，比较乾+兑合计≥2、乾+兑合计>巽数量、乾与兑两种都出现三种候选读法。",
+      "W2：仅在坎出现时，比较坤+艮合计≥2、坤+艮合计>坎数量、坤与艮两种都出现三种候选读法。",
+      "W3：仅在离出现时，比较坎数量≥2或坎数量>离数量。",
+      "F1：仅在坎出现时，比较坤/艮任一出现与坤艮两种都出现；“遇”不转成数字阈值。",
+      "F2：仅在兑出现时，检查离是否出现；“值”不转成数字阈值。"
+    ],
+    "counts": {
+      "structures": 384,
+      "slots": 2304,
+      "W1": {
+        "targetPresent": 216,
+        "metalCombinedGE2": 118,
+        "metalCombinedGTTarget": 103,
+        "bothMetalTypes": 74
+      },
+      "W2": {
+        "targetPresent": 196,
+        "earthCombinedGE2": 89,
+        "earthCombinedGTTarget": 73,
+        "bothEarthTypes": 60
+      },
+      "W3": {
+        "targetPresent": 196,
+        "waterGE2": 44,
+        "waterGTTarget": 32
+      },
+      "F1": {
+        "targetPresent": 196,
+        "eitherEarthPresent": 138,
+        "bothEarthPresent": 60
+      },
+      "F2": {
+        "targetPresent": 216,
+        "liPresent": 112
+      },
+      "dedicatedWeatherGE2": {
+        "离": 68,
+        "坎": 68,
+        "震": 60,
+        "巽": 60,
+        "艮": 60,
+        "兑": 60
+      }
+    },
+    "checks": {
+      "structures384": true,
+      "sixSlotsEach": true,
+      "total2304": true,
+      "eachCountSumsToSix": true,
+      "allCountsWithinRange": true,
+      "allMovingLines": true,
+      "W1target": true,
+      "W1combinedGE2": true,
+      "W1combinedGT": true,
+      "W1bothTypes": true,
+      "W2target": true,
+      "W2combinedGE2": true,
+      "W2combinedGT": true,
+      "W2bothTypes": true,
+      "W3target": true,
+      "W3waterGE2": true,
+      "W3waterGT": true,
+      "F1target": true,
+      "F1either": true,
+      "F1both": true,
+      "F2target": true,
+      "F2li": true,
+      "weatherDistribution": true,
+      "foodThresholdNotApplicable": true,
+      "distinctChapters": true,
+      "manuscriptWitnessesTwo": true,
+      "civilVariantSeparate": true
+    },
+    "interpretation": "结构枚举只显示不同候选解释覆盖多少形式结构，不能推导原文阈值、实际天气/饮食结果、概率或效验。六经卦位是研究者对全观本互变的可复核操作化，不宣称为作者明文给定的唯一计数算法。"
+  },
+  "findings": [
+    "天时占专篇的“不分体用”是预测天气的专门规则；体用论里的天气/饮食制约，是一般五行制化的举例；十应天时之应，则是已观察天气与体卦的关系。三者不可合并为一个流程。",
+    "文明书局本“坤兑之土”与庆应、韩国两个实物见证“坤艮之土”形成明确异文；后者目前证据较强，但传承关系未定。",
+    "B282把五条制约规则的任务标签写成天时占/饮食占，位置归类不准确；已在本批次纠正。B282 45格模拟中18条饮食记录把遇/值误带入数值阈值比较，旧记录保留但不再作为有效阈值证据。",
+    "全域384结构计数揭示“多”存在合计数、相对数、两种抑制卦俱现等候选口径；“遇/值”则更接近条件出现，原文尚不足以裁定。"
+  ],
+  "limits": "本轮重开庆应一幅、韩国两幅（1目标1上下文）；文明本使用B282既有影像回执，未重取。无新来源ID、无新古本谱系定案、无真实预测或效验、无软件/算法更改、私人原稿未实读、完整耗时未采集。"
+}
