@@ -1,0 +1,745 @@
+{
+  "schema": "meihua-claim-specificity-and-rater-agreement-b301",
+  "date": "2026-12-14",
+  "status": "draft_not_preregistered_not_executed",
+  "prior": {
+    "head": "5e3e87196ee1639f3e3103d9dffdbc50c376655d",
+    "tree": "33bc5829c4e7dafd2d0e149e3c6454532e02300b",
+    "ci": [
+      49282991572,
+      49282991601
+    ],
+    "conclusion": "success"
+  },
+  "recovery": {
+    "job": 151630344067,
+    "bindingsMatched": 8,
+    "workPaths": 673,
+    "missing": 0,
+    "sourceCount": 620,
+    "openQuestions": 79,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "fullNextRead": true,
+    "nextDigest": "9b473fca348d83d6243d8c608305ff8dd56d7d012e2cea1ab463fb1793e7bd2f",
+    "digestIndependentlyRecomputed": false,
+    "query": [
+      973,
+      1159
+    ],
+    "scope": "同对话相同blob复用R1/R2/章程/路线/案例及治理；实际读取当前状态、来源、问题、B300、PROSPECTIVE设计及B239摘要，精确HEAD日志与完整树匹配。"
+  },
+  "evidence": [
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+      "receipt": "turn145105view1 L418–429",
+      "scope": "观物用易例两叙事；物性、颜色、形状、损坏及揭晓范围"
+    },
+    {
+      "source": "MH-S-0154",
+      "url": "https://www.ztymh.cn/book/4/219",
+      "receipt": "turn145105view2 L381–389",
+      "scope": "同段电子录文复核；不当独立古本"
+    },
+    {
+      "source": "MH-S-0621",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23092060/",
+      "receipt": "turn413620search7; turn413620search3",
+      "scope": "百分比一致与机会校正kappa；摘要检索成功，直接全文/摘要页触发验证，未声称通读"
+    },
+    {
+      "source": "MH-S-0622",
+      "url": "https://doi.org/10.2307/4615733",
+      "receipt": "turn725587view1 L12–38; turn725587view2 L11–40; turn145105search1",
+      "scope": "Holm 1979书目信息与R文档算法说明；未读取原论文PDF"
+    }
+  ],
+  "narratives": [
+    {
+      "id": "basket",
+      "task": "物性",
+      "fields": [
+        [
+          "类别",
+          "草木",
+          "草木",
+          "narrative_supported"
+        ],
+        [
+          "根部状态",
+          "连根",
+          "连根",
+          "narrative_supported"
+        ],
+        [
+          "生长来源",
+          "土中",
+          "新采于土中",
+          "narrative_supported"
+        ],
+        [
+          "颜色",
+          "青",
+          "未逐项写出",
+          "unverified"
+        ],
+        [
+          "根色",
+          "黄",
+          "未逐项写出",
+          "unverified"
+        ]
+      ]
+    },
+    {
+      "id": "ring",
+      "task": "物性",
+      "fields": [
+        [
+          "精确名称",
+          "未明断玉环",
+          "玉绦环",
+          "not_claimed"
+        ],
+        [
+          "形状",
+          "圆",
+          "环（不逐字核验圆度）",
+          "inference_not_explicit"
+        ],
+        [
+          "破损",
+          "毁缺",
+          "果破",
+          "narrative_supported"
+        ],
+        [
+          "颜色",
+          "白",
+          "未逐项写出",
+          "unverified"
+        ],
+        [
+          "可用性",
+          "可用",
+          "未逐项写出",
+          "unverified"
+        ],
+        [
+          "价值",
+          "有声价气势",
+          "未逐项写出",
+          "unverified"
+        ]
+      ]
+    }
+  ],
+  "scoringContract": {
+    "primary": "预先定义单一主端点与任务、候选词表、预算、同义词表、评判条件；超预算和含糊断语作为不可接受输出，计入已知适用端点分母而非有效回答。所有入组状态报告；已知结局前提仅用于此合成评分，污染/失访按B300另行处理。",
+    "secondary": "固定可比属性及适用性、报告各属性命中/错误/弃答/无法核验；主断不因细节正确补救。细节覆盖与细节精度、每例正确细节数并列，同难度同预算比较，按预设端点聚类；不因说得更多自动得高分。",
+    "lexicon": "事前封存别名与类别层级；同义词合并不是多个独立候选。未定义的描述不能事后拓宽为命中。开放式语义评判另设固定评分手册及盲评，不能直接使用本闭集函数。",
+    "raters": "两名盲评者独立编码原始断语，保存原始分歧、矩阵、原始一致率及kappa；裁决者按事前手册处理，保留原评分。示例二分类，不预设合格阈值；不等同预测真值一致性。",
+    "multiplicity": "示例三个任务各有真卦对两组比较，共六主要假设的候选家族；正式预注册须固定家族、显著性水平、检验及效应方向，先定主端点，次要属性可探索单列或另设调整家族。Holm仅在各输入p值本身有效时控制家族错误率；不得将合成p值当实测。"
+  },
+  "fixtures": [
+    {
+      "id": "F01",
+      "task": "object",
+      "role": "primary",
+      "input": {
+        "pred": "A",
+        "truth": "A",
+        "budget": 1,
+        "allowed": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "alias": {
+          "别名A": "A"
+        },
+        "applicable": true
+      },
+      "expected": "hit",
+      "actual": "hit"
+    },
+    {
+      "id": "F02",
+      "task": "object",
+      "role": "primary",
+      "input": {
+        "pred": "B",
+        "truth": "A",
+        "budget": 1,
+        "allowed": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "alias": {
+          "别名A": "A"
+        },
+        "applicable": true
+      },
+      "expected": "miss",
+      "actual": "miss"
+    },
+    {
+      "id": "F03",
+      "task": "object",
+      "role": "primary",
+      "input": {
+        "pred": [
+          "A",
+          "B"
+        ],
+        "truth": "A",
+        "budget": 1,
+        "allowed": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "alias": {
+          "别名A": "A"
+        },
+        "applicable": true
+      },
+      "expected": "over_budget",
+      "actual": "over_budget"
+    },
+    {
+      "id": "F04",
+      "task": "object",
+      "role": "primary",
+      "input": {
+        "pred": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "truth": "A",
+        "budget": 1,
+        "allowed": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "alias": {
+          "别名A": "A"
+        },
+        "applicable": true
+      },
+      "expected": "over_budget",
+      "actual": "over_budget"
+    },
+    {
+      "id": "F05",
+      "task": "object",
+      "role": "primary",
+      "input": {
+        "pred": "*",
+        "truth": "A",
+        "budget": 1,
+        "allowed": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "alias": {
+          "别名A": "A"
+        },
+        "applicable": true
+      },
+      "expected": "ambiguous",
+      "actual": "ambiguous"
+    },
+    {
+      "id": "F06",
+      "task": "object",
+      "role": "primary",
+      "input": {
+        "pred": null,
+        "truth": "A",
+        "budget": 1,
+        "allowed": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "alias": {
+          "别名A": "A"
+        },
+        "applicable": true
+      },
+      "expected": "abstain",
+      "actual": "abstain"
+    },
+    {
+      "id": "F07",
+      "task": "object",
+      "role": "secondary",
+      "input": {
+        "pred": "A",
+        "truth": null,
+        "budget": 1,
+        "allowed": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "alias": {
+          "别名A": "A"
+        },
+        "applicable": true
+      },
+      "expected": "unverifiable",
+      "actual": "unverifiable"
+    },
+    {
+      "id": "F08",
+      "task": "object",
+      "role": "secondary",
+      "input": {
+        "pred": "别名A",
+        "truth": "A",
+        "budget": 1,
+        "allowed": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "alias": {
+          "别名A": "A"
+        },
+        "applicable": true
+      },
+      "expected": "hit",
+      "actual": "hit"
+    },
+    {
+      "id": "F09",
+      "task": "hidden_past",
+      "role": "primary",
+      "input": {
+        "pred": "A",
+        "truth": "B",
+        "budget": 1,
+        "allowed": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "alias": {
+          "别名A": "A"
+        },
+        "applicable": true
+      },
+      "expected": "miss",
+      "actual": "miss"
+    },
+    {
+      "id": "F10",
+      "task": "hidden_past",
+      "role": "secondary",
+      "input": {
+        "pred": "B",
+        "truth": "B",
+        "budget": 1,
+        "allowed": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "alias": {
+          "别名A": "A"
+        },
+        "applicable": true
+      },
+      "expected": "hit",
+      "actual": "hit"
+    },
+    {
+      "id": "F11",
+      "task": "future",
+      "role": "primary",
+      "input": {
+        "pred": "A",
+        "truth": "A",
+        "budget": 1,
+        "allowed": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "alias": {
+          "别名A": "A"
+        },
+        "applicable": true
+      },
+      "expected": "hit",
+      "actual": "hit"
+    },
+    {
+      "id": "F12",
+      "task": "future",
+      "role": "secondary",
+      "input": {
+        "pred": "A",
+        "truth": null,
+        "budget": 1,
+        "allowed": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "alias": {
+          "别名A": "A"
+        },
+        "applicable": false
+      },
+      "expected": "not_applicable",
+      "actual": "not_applicable"
+    },
+    {
+      "id": "F13",
+      "task": "future",
+      "role": "primary",
+      "input": {
+        "pred": "B",
+        "truth": null,
+        "budget": 1,
+        "allowed": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "alias": {
+          "别名A": "A"
+        },
+        "applicable": true
+      },
+      "expected": "unverifiable",
+      "actual": "unverifiable"
+    },
+    {
+      "id": "F14",
+      "task": "object",
+      "role": "primary",
+      "input": {
+        "pred": [
+          "A",
+          "别名A"
+        ],
+        "truth": "A",
+        "budget": 1,
+        "allowed": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "alias": {
+          "别名A": "A"
+        },
+        "applicable": true
+      },
+      "expected": "hit",
+      "actual": "hit"
+    },
+    {
+      "id": "F15",
+      "task": "object",
+      "role": "secondary",
+      "input": {
+        "pred": "不在词表",
+        "truth": "A",
+        "budget": 1,
+        "allowed": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "alias": {
+          "别名A": "A"
+        },
+        "applicable": true
+      },
+      "expected": "ambiguous",
+      "actual": "ambiguous"
+    },
+    {
+      "id": "F16",
+      "task": "object",
+      "role": "top2",
+      "input": {
+        "pred": [
+          "A",
+          "C"
+        ],
+        "truth": "C",
+        "budget": 2,
+        "allowed": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "alias": {
+          "别名A": "A"
+        },
+        "applicable": true
+      },
+      "expected": "hit",
+      "actual": "hit"
+    }
+  ],
+  "primary": {
+    "enrolled": 10,
+    "counts": {
+      "hit": 3,
+      "miss": 2,
+      "abstain": 1,
+      "over_budget": 2,
+      "ambiguous": 1,
+      "unverifiable": 1,
+      "not_applicable": 0
+    },
+    "resolvedApplicableKnown": 9,
+    "validAnswered": 5,
+    "conditionalAccuracy": 0.6,
+    "validCoverage": 0.5555555555555556,
+    "correctPerResolved": 0.3333333333333333
+  },
+  "secondary": {
+    "enrolled": 5,
+    "counts": {
+      "hit": 2,
+      "miss": 0,
+      "abstain": 0,
+      "over_budget": 0,
+      "ambiguous": 1,
+      "unverifiable": 1,
+      "not_applicable": 1
+    },
+    "resolvedApplicableKnown": 3,
+    "validAnswered": 2,
+    "conditionalAccuracy": 1,
+    "validCoverage": 0.6666666666666666,
+    "correctPerResolved": 0.6666666666666666
+  },
+  "top2": {
+    "enrolled": 1,
+    "counts": {
+      "hit": 1,
+      "miss": 0,
+      "abstain": 0,
+      "over_budget": 0,
+      "ambiguous": 0,
+      "unverifiable": 0,
+      "not_applicable": 0
+    },
+    "resolvedApplicableKnown": 1,
+    "validAnswered": 1,
+    "conditionalAccuracy": 1,
+    "validCoverage": 1,
+    "correctPerResolved": 1
+  },
+  "precisionExamples": [
+    {
+      "label": "甲",
+      "trials": 10,
+      "mainHits": 8,
+      "detailsFrozen": 10,
+      "detailHits": 8,
+      "detailMiss": 2,
+      "detailAbstain": 0,
+      "mainAccuracy": 0.8,
+      "detailAccuracy": 0.8,
+      "detailHitsPerTrial": 0.8
+    },
+    {
+      "label": "乙",
+      "trials": 10,
+      "mainHits": 8,
+      "detailsFrozen": 30,
+      "detailHits": 24,
+      "detailMiss": 6,
+      "detailAbstain": 0,
+      "mainAccuracy": 0.8,
+      "detailAccuracy": 0.8,
+      "detailHitsPerTrial": 2.4
+    },
+    {
+      "label": "丙",
+      "trials": 10,
+      "mainHits": 6,
+      "detailsFrozen": 30,
+      "detailHits": 27,
+      "detailMiss": 3,
+      "detailAbstain": 0,
+      "mainAccuracy": 0.6,
+      "detailAccuracy": 0.9,
+      "detailHitsPerTrial": 2.7
+    }
+  ],
+  "raters": [
+    {
+      "matrix": [
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "n": 10,
+      "agreement": 0.8,
+      "expectedAgreement": 0.5,
+      "kappa": 0.6000000000000001
+    },
+    {
+      "matrix": [
+        [
+          8,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "n": 10,
+      "agreement": 0.8,
+      "expectedAgreement": 0.82,
+      "kappa": -0.11111111111111056
+    },
+    {
+      "matrix": [
+        [
+          10,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "n": 10,
+      "agreement": 1,
+      "expectedAgreement": 1,
+      "kappa": null
+    }
+  ],
+  "holmExamples": [
+    [
+      {
+        "p": 0.01,
+        "i": 0,
+        "adjusted": 0.03,
+        "threshold": 0.016666666666666666,
+        "reject": true
+      },
+      {
+        "p": 0.03,
+        "i": 1,
+        "adjusted": 0.06,
+        "threshold": 0.025,
+        "reject": false
+      },
+      {
+        "p": 0.04,
+        "i": 2,
+        "adjusted": 0.06,
+        "threshold": 0.05,
+        "reject": false
+      }
+    ],
+    [
+      {
+        "p": 0.005,
+        "i": 0,
+        "adjusted": 0.03,
+        "threshold": 0.008333333333333333,
+        "reject": true
+      },
+      {
+        "p": 0.01,
+        "i": 1,
+        "adjusted": 0.05,
+        "threshold": 0.01,
+        "reject": true
+      },
+      {
+        "p": 0.03,
+        "i": 2,
+        "adjusted": 0.12,
+        "threshold": 0.0125,
+        "reject": false
+      },
+      {
+        "p": 0.04,
+        "i": 3,
+        "adjusted": 0.12,
+        "threshold": 0.016666666666666666,
+        "reject": false
+      },
+      {
+        "p": 0.2,
+        "i": 4,
+        "adjusted": 0.4,
+        "threshold": 0.025,
+        "reject": false
+      },
+      {
+        "p": 0.8,
+        "i": 5,
+        "adjusted": 0.8,
+        "threshold": 0.05,
+        "reject": false
+      }
+    ]
+  ],
+  "checks": {
+    "all16": true,
+    "denom": true,
+    "invalidNotHit": true,
+    "abstain": true,
+    "synonym": true,
+    "knownUnknown": true,
+    "top2Separate": true,
+    "mainMetric": true,
+    "detailNoRescue": true,
+    "detailVolume": true,
+    "equalRawAgreement": true,
+    "kappaContrast": true,
+    "degenerate": true,
+    "holm3": true,
+    "holm6": true,
+    "source4": true
+  },
+  "limits": "本轮无古籍影像或独立古本，不重新尝试既有失败PDF；McHugh直接页验证阻挡，依据检索摘要，Holm依据书目及R文档，不声称读原论文。古例仅语义核对，未计算历史准确率。16合成评分、3合成矩阵、2合成p值示例及16检查非真实数据；未预注册、未确定阈值/样本量、未实施试验或修改软件。私人余项未推进。",
+  "next": "B301实际核维基/舒淡卷三观物两例，McHugh摘要及Holm书目/R文档两方法来源；16合成评分、3评分者矩阵、2多重检验示例16检查，主断/细节/预算/不可核/弃答分开，古例反馈不计效验。下一轮优先三任务的样本量、匹配/聚类、基线率敏感性与确认性分析计划；以四选一射覆的有限合成样本和固定效应候选做精确二项检验/功效计算，先验和多重比较分开，不采真实样本量或执行试验，避免重复B300/301。早本歌诀及韩国正文仅新合法入口再开，不复跑枚举。失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}
