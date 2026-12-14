@@ -1,0 +1,535 @@
+{
+  "schema": "meihua-task-specific-blinding-and-baselines-b300",
+  "date": "2026-12-14",
+  "status": "draft_not_preregistered_not_executed",
+  "prior": {
+    "head": "f2c8c8f27e57a50ff9c0e7422b9163b6199bd276",
+    "tree": "68924a92c0f811dff87fd597e088920a89515d15",
+    "ci": [
+      49281683788,
+      49281683762
+    ],
+    "conclusion": "success"
+  },
+  "recovery": {
+    "job": 151625854058,
+    "bindingsMatched": 8,
+    "workPaths": 671,
+    "missing": 0,
+    "sourceCount": 618,
+    "openQuestions": 79,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "fullNextRead": true,
+    "nextDigest": "232ac0e8eb78b6437ea12fcc3b018ad6ba5334001929301463af2e90e09996fd",
+    "digestIndependentlyRecomputed": false,
+    "query": [
+      970,
+      1156
+    ],
+    "scope": "同对话相同blob复用R1/R2/章程/路线/案例及治理；实际读状态、问题、来源、B299、PROSPECTIVE-EVALUATION-DESIGN-R1及B154摘要，精确HEAD恢复日志与完整树匹配。"
+  },
+  "evidence": [
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+      "receipt": "turn609581view0 L388–429; turn697029view1 L460–462",
+      "scope": "占物类例、观物克应、覆物叙事、刻应；无盲化随机化或完整失败分母的明文"
+    },
+    {
+      "source": "MH-S-0154",
+      "url": "https://www.ztymh.cn/book/4/219",
+      "receipt": "turn609581view1 L359–397",
+      "scope": "同段录文复核；不视为独立古本"
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "receipt": "turn697029view3 L593–599",
+      "scope": "向背与静占；保留外应而非一律去除语境"
+    },
+    {
+      "source": "MH-S-0619",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500/",
+      "receipt": "turn697029search2",
+      "scope": "区分事前假设检验和事后解释，透明披露已有信息及部分盲化"
+    },
+    {
+      "source": "MH-S-0620",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11995452/",
+      "receipt": "turn606402search1; turn606402search0",
+      "scope": "CONSORT 2025分配隐藏与盲法区别，移植研究设计概念而非临床结论"
+    }
+  ],
+  "access": {
+    "images": 0,
+    "reason": "本轮方法学与录文核读，不重新尝试此前失败PDF；无原图，不追认旧回执"
+  },
+  "priorWork": "R1已有冻结、覆盖、主次断、对照、时间及评分原则；B154已有低熵承诺、秘密盐、整批延迟揭示、反馈依赖。新增任务特定信息防泄漏门禁、分母合成核对及不同先验对照，而非重新发明旧模板。",
+  "tasks": [
+    {
+      "id": "object",
+      "name": "射覆",
+      "target": "事前确定的四种互斥物体类别之一，属性另列",
+      "population": "安全、常见、可等概率抽取的预先定义物品",
+      "truth": "保管者用安全随机独立抽取并保存目标编号/盐承诺、布置和揭示核验",
+      "information": "占者可知类别定义、约定场景及登记的外应，不接触目标特异性的声音、重量、包装、标签、气味、保管者反应；如保留该线索须另设自然信息组",
+      "primary": "预先唯一类别 top-1；错误、弃答、无结果分别报告",
+      "baseline": "若均匀四选一为1/4；非均匀以事前先验和匹配语境基线为准",
+      "secondary": "颜色、材质、形状、损坏等预先编码属性；不以属性命中弥补类别错误"
+    },
+    {
+      "id": "hidden_past",
+      "name": "过去未知",
+      "target": "先前已发生且有独立记录的低风险事件类别",
+      "population": "经授权、匿名化且对占者不熟悉的封存档案；不采事后挑选的成功故事",
+      "truth": "独立管理员锁定档案及标签、抽样框、来源时间、事件聚类和隐藏编码",
+      "information": "占者仅接触已预定同等语境；去除可反查ID、姓名、公开链接和隐含结果的文字；管理员不提示、不边做边揭晓",
+      "primary": "预定互斥类别 top-1 或在事前限定的二元问题中评分",
+      "baseline": "按抽样框的频率和仅语境模型；没有概率抽样证据不称均匀随机",
+      "secondary": "过去发生时间及其他已冻结属性独立评分"
+    },
+    {
+      "id": "future",
+      "name": "未来事件",
+      "target": "固定截止前是否发生的低风险、可客观核验且占者不能干预的事件",
+      "population": "事前列出的事件及截止窗，不因结果挑选",
+      "truth": "独立记录事件时刻、来源及结果知悉时刻；预测冻结后由盲评者核验",
+      "information": "允许的问事背景、卦象与自然外应同组记录；不得获取提前公布的结果、修改事件、以预测影响结果或在截止后修改",
+      "primary": "截至预定时间的二元命中；完整观察无事件记否，失访或待观察不可记否",
+      "baseline": "事前估计基础率、同语境对照；有真实概率才另算Brier",
+      "secondary": "日期区间及宽度另评；事件未发生与时间不适用分离"
+    }
+  ],
+  "stages": [
+    "固定任务、抽样框、候选/阈值与分析计划",
+    "独立保管者确定或封存目标（未来任务冻结事件定义）",
+    "按约定提供同一类允许信息并保存原始输入",
+    "解释者固定唯一主断、次断、弃答与版本，独立时间戳承诺",
+    "完成整批后揭晓或独立随访核验；盲评者不知组别/解释",
+    "报告全体入组状态、分母、偏离、对照差异与不确定性"
+  ],
+  "arms": [
+    {
+      "id": "context",
+      "description": "仅预定语境与同等可见外应，无卦象；不声称是传统断法"
+    },
+    {
+      "id": "true_chart",
+      "description": "同类语境及外应加真实起卦；保留事前方法版本"
+    },
+    {
+      "id": "shuffled_chart",
+      "description": "同一任务的分布匹配置换卦象，解释者不知真/置换；记录置换约束，不能让同一解释者凭记忆辨认"
+    }
+  ],
+  "baseline": {
+    "uniformTop1": 0.25,
+    "uniformTop2": 0.5,
+    "nonuniformBestTop1": 0.5,
+    "nonuniformBestTop2": 0.75,
+    "note": "合成先验，非真实数据；候选集扩大提高随机命中，不可只报top-k而与top-1直接相比"
+  },
+  "fixtures": [
+    {
+      "id": "F01",
+      "task": "object",
+      "input": {
+        "plan": true,
+        "freeze": true,
+        "knownBefore": false,
+        "targetLeak": false,
+        "targetChanged": false,
+        "intervention": false,
+        "batchFeedback": false,
+        "status": "resolved",
+        "verified": true,
+        "pred": "A",
+        "actual": "A"
+      },
+      "expected": "hit",
+      "actual": "hit",
+      "note": "合规合成射覆"
+    },
+    {
+      "id": "F02",
+      "task": "object",
+      "input": {
+        "plan": true,
+        "freeze": true,
+        "knownBefore": false,
+        "targetLeak": false,
+        "targetChanged": false,
+        "intervention": false,
+        "batchFeedback": false,
+        "status": "resolved",
+        "verified": true,
+        "pred": "B",
+        "actual": "A"
+      },
+      "expected": "miss",
+      "actual": "miss",
+      "note": "错类"
+    },
+    {
+      "id": "F03",
+      "task": "object",
+      "input": {
+        "plan": true,
+        "freeze": true,
+        "knownBefore": false,
+        "targetLeak": true,
+        "targetChanged": false,
+        "intervention": false,
+        "batchFeedback": false,
+        "status": "resolved",
+        "verified": true,
+        "pred": "A",
+        "actual": "A"
+      },
+      "expected": "contaminated",
+      "actual": "contaminated",
+      "note": "容器透光或保管者泄露"
+    },
+    {
+      "id": "F04",
+      "task": "object",
+      "input": {
+        "plan": true,
+        "freeze": true,
+        "knownBefore": false,
+        "targetLeak": false,
+        "targetChanged": true,
+        "intervention": false,
+        "batchFeedback": false,
+        "status": "resolved",
+        "verified": true,
+        "pred": "A",
+        "actual": "A"
+      },
+      "expected": "protocol_deviation",
+      "actual": "protocol_deviation",
+      "note": "揭示时换目标"
+    },
+    {
+      "id": "F05",
+      "task": "hidden_past",
+      "input": {
+        "plan": true,
+        "freeze": true,
+        "knownBefore": true,
+        "targetLeak": false,
+        "targetChanged": false,
+        "intervention": false,
+        "batchFeedback": false,
+        "status": "resolved",
+        "verified": true,
+        "pred": "A",
+        "actual": "A"
+      },
+      "expected": "contaminated",
+      "actual": "contaminated",
+      "note": "已查到历史记录"
+    },
+    {
+      "id": "F06",
+      "task": "hidden_past",
+      "input": {
+        "plan": true,
+        "freeze": true,
+        "knownBefore": false,
+        "targetLeak": false,
+        "targetChanged": false,
+        "intervention": false,
+        "batchFeedback": false,
+        "status": "resolved",
+        "verified": true,
+        "pred": null,
+        "actual": "A"
+      },
+      "expected": "abstain",
+      "actual": "abstain",
+      "note": "弃答"
+    },
+    {
+      "id": "F07",
+      "task": "hidden_past",
+      "input": {
+        "plan": false,
+        "freeze": true,
+        "knownBefore": false,
+        "targetLeak": false,
+        "targetChanged": false,
+        "intervention": false,
+        "batchFeedback": false,
+        "status": "resolved",
+        "verified": true,
+        "pred": "A",
+        "actual": "A"
+      },
+      "expected": "exploratory",
+      "actual": "exploratory",
+      "note": "结果已知后改评分定义"
+    },
+    {
+      "id": "F08",
+      "task": "future",
+      "input": {
+        "plan": true,
+        "freeze": true,
+        "knownBefore": false,
+        "targetLeak": false,
+        "targetChanged": false,
+        "intervention": false,
+        "batchFeedback": false,
+        "status": "pending",
+        "verified": true,
+        "pred": "A",
+        "actual": null
+      },
+      "expected": "pending",
+      "actual": "pending",
+      "note": "截止未到"
+    },
+    {
+      "id": "F09",
+      "task": "future",
+      "input": {
+        "plan": true,
+        "freeze": true,
+        "knownBefore": false,
+        "targetLeak": false,
+        "targetChanged": false,
+        "intervention": false,
+        "batchFeedback": false,
+        "status": "lost",
+        "verified": true,
+        "pred": "A",
+        "actual": null
+      },
+      "expected": "lost",
+      "actual": "lost",
+      "note": "失访不是未发生"
+    },
+    {
+      "id": "F10",
+      "task": "future",
+      "input": {
+        "plan": true,
+        "freeze": true,
+        "knownBefore": false,
+        "targetLeak": false,
+        "targetChanged": false,
+        "intervention": true,
+        "batchFeedback": false,
+        "status": "resolved",
+        "verified": true,
+        "pred": "A",
+        "actual": "A"
+      },
+      "expected": "protocol_deviation",
+      "actual": "protocol_deviation",
+      "note": "预测影响目标事件"
+    },
+    {
+      "id": "F11",
+      "task": "future",
+      "input": {
+        "plan": true,
+        "freeze": true,
+        "knownBefore": false,
+        "targetLeak": false,
+        "targetChanged": false,
+        "intervention": false,
+        "batchFeedback": false,
+        "status": "resolved",
+        "verified": true,
+        "pred": "no",
+        "actual": "no"
+      },
+      "expected": "hit",
+      "actual": "hit",
+      "note": "完整观察且无事件"
+    },
+    {
+      "id": "F12",
+      "task": "object",
+      "input": {
+        "plan": true,
+        "freeze": true,
+        "knownBefore": false,
+        "targetLeak": false,
+        "targetChanged": false,
+        "intervention": false,
+        "batchFeedback": true,
+        "status": "resolved",
+        "verified": true,
+        "pred": "A",
+        "actual": "A"
+      },
+      "expected": "adaptive_separate",
+      "actual": "adaptive_separate",
+      "note": "批间提前揭晓"
+    },
+    {
+      "id": "F13",
+      "task": "hidden_past",
+      "input": {
+        "plan": true,
+        "freeze": true,
+        "knownBefore": false,
+        "targetLeak": false,
+        "targetChanged": false,
+        "intervention": false,
+        "batchFeedback": false,
+        "status": "resolved",
+        "verified": false,
+        "pred": "A",
+        "actual": "A"
+      },
+      "expected": "unverifiable",
+      "actual": "unverifiable",
+      "note": "缺独立核验"
+    },
+    {
+      "id": "F14",
+      "task": "future",
+      "input": {
+        "plan": true,
+        "freeze": false,
+        "knownBefore": false,
+        "targetLeak": false,
+        "targetChanged": false,
+        "intervention": false,
+        "batchFeedback": false,
+        "status": "resolved",
+        "verified": true,
+        "pred": "A",
+        "actual": "A"
+      },
+      "expected": "exploratory",
+      "actual": "exploratory",
+      "note": "未冻结断语"
+    },
+    {
+      "id": "F15",
+      "task": "hidden_past",
+      "input": {
+        "plan": true,
+        "freeze": true,
+        "knownBefore": false,
+        "targetLeak": false,
+        "targetChanged": false,
+        "intervention": false,
+        "batchFeedback": false,
+        "status": "resolved",
+        "verified": true,
+        "pred": "B",
+        "actual": "A"
+      },
+      "expected": "miss",
+      "actual": "miss",
+      "note": "合规但错误"
+    },
+    {
+      "id": "F16",
+      "task": "future",
+      "input": {
+        "plan": true,
+        "freeze": true,
+        "knownBefore": false,
+        "targetLeak": false,
+        "targetChanged": false,
+        "intervention": false,
+        "batchFeedback": false,
+        "status": "resolved",
+        "verified": true,
+        "pred": "yes",
+        "actual": "no"
+      },
+      "expected": "miss",
+      "actual": "miss",
+      "note": "到期完整观察未发生"
+    }
+  ],
+  "summary": {
+    "object": {
+      "enrolled": 5,
+      "dispositions": {
+        "hit": 1,
+        "miss": 1,
+        "contaminated": 1,
+        "protocol_deviation": 1,
+        "adaptive_separate": 1
+      },
+      "eligibleScorableResolved": 2,
+      "answered": 2,
+      "accuracy": 0.5,
+      "coverage": 1,
+      "correctPerResolved": 0.5
+    },
+    "hidden_past": {
+      "enrolled": 5,
+      "dispositions": {
+        "contaminated": 1,
+        "abstain": 1,
+        "exploratory": 1,
+        "unverifiable": 1,
+        "miss": 1
+      },
+      "eligibleScorableResolved": 2,
+      "answered": 1,
+      "accuracy": 0,
+      "coverage": 0.5,
+      "correctPerResolved": 0
+    },
+    "future": {
+      "enrolled": 6,
+      "dispositions": {
+        "pending": 1,
+        "lost": 1,
+        "protocol_deviation": 1,
+        "hit": 1,
+        "exploratory": 1,
+        "miss": 1
+      },
+      "eligibleScorableResolved": 2,
+      "answered": 2,
+      "accuracy": 0.5,
+      "coverage": 1,
+      "correctPerResolved": 0.5
+    }
+  },
+  "checks": {
+    "all16": true,
+    "taskSplit": true,
+    "counts": true,
+    "allDispositions": true,
+    "leakNotHit": true,
+    "pendingLostDistinct": true,
+    "fullFollowupNo": true,
+    "abstainNotWrong": true,
+    "adaptiveSeparate": true,
+    "uniform": true,
+    "nonuniform": true,
+    "coverage": true,
+    "allArms": true,
+    "scoring": true,
+    "exclusionNotSilent": true,
+    "noStudyClaim": true
+  },
+  "implementationConditions": [
+    "确认性试验前另行确定最小有意义效应、样本量及独立/聚类分析；未选定这些参数，不能称可立即开展的完整预注册",
+    "独立保管者与解释者、评定者权限分离；物理盲化用试运行验证；记录是否破盲，不把承诺摘要视作物理布置证明",
+    "统一语境及候选预算，随机/匹配置换，盲评与独立解释者；若受试者记忆或事件重复，分组与聚类事前规定",
+    "探索性自然外应与目标泄漏线索分开；是否使用外应为事前规则，不删掉古法以代替验证",
+    "全体入组和各类偏离逐项报告，预先决定主要分析集及保守敏感性分析，防止以排除偏离夸大命中",
+    "不得用于真实寻人、医疗、投资或其他高风险决策；授权、隐私、无干预、无私人资料公开"
+  ],
+  "limits": "16合成记录及16项JS检查仅测试示例分流与算术，不是盲化実测、真实数据、预测效验或准确率；两现代来源属于方法学参考，非梅花古本。未注册、未执行、无样本量或检验结果；尚无完整操作SOP，软件及私人书稿未变更。",
+  "next": "B300双CI恢复、维基卷二三及舒淡卷三实际录文与2现代方法来源；射覆/过去未知/未来事件分立验证接口，16合成情境16检查，均匀/非均匀基线、真卦/置换/仅语境、独立保管/冻结/盲评及批次反馈隔离；试验未预注册或实施，未得新古本。下一轮优先核定三种任务的主要端点与多属性评分、弃答及候选预算、盲评者一致性和多重比较预注册；以古籍观物两例为语义测试而非真实样本，设定可复算合成评分与同语境基线，避免重复既有PROSPECTIVE设计、B154和旧案例统计。早本歌诀及韩国正文仅新合法入口再开，不复跑枚举。失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}
