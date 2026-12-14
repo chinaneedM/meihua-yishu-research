@@ -1,0 +1,338 @@
+{
+  "schema": "meihua-classical-indicator-provenance-b270",
+  "date": "2026-12-14",
+  "base": "97b1b8f8a216712449663672ce137b4276b427d0",
+  "priorCI": {
+    "run": 49232768267,
+    "conclusion": "success"
+  },
+  "priorWork": [
+    "docs/DERIVED-INDICATOR-DEPENDENCE-B240.json",
+    "docs/DIRECTION-ROLE-AND-OBSERVATION-DEPENDENCE-B261.json",
+    "docs/EXTERNAL-SELECTION-AND-MISSINGNESS-B120.json",
+    "docs/EXTERNAL-RESPONSE-REFERENCE-ROLES-B259.json"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0006",
+      "section": "卷二 心易占卜玄机、占卜总诀",
+      "locator": "L185–196",
+      "receipt": "turn350840view0",
+      "finding": "同卦异日不能保证同类事件；卦为主、外应辅，原文允许联合判断，未给独立性条件。"
+    },
+    {
+      "source": "MH-S-0006",
+      "section": "卷二 遗论、体用、体用论",
+      "locator": "L562–572",
+      "receipt": "turn526134view2",
+      "finding": "明示一体多用及生克多寡，生克之间还有抑制关系；不是可直接相乘的独立证据概率。"
+    },
+    {
+      "source": "MH-S-0006",
+      "section": "卷三 万物赋",
+      "locator": "L272",
+      "receipt": "turn350840view1",
+      "finding": "分成卦前后闻见及卦爻外应联合判断；不等于明确了冻结时点或观测独立性。"
+    },
+    {
+      "source": "MH-S-0006",
+      "section": "卷三 物数为体诀、观物克应法",
+      "locator": "L397–411",
+      "receipt": "turn350840view2",
+      "finding": "多卦取体及成卦未决时外物参照，分开结构角色与实际观测。"
+    },
+    {
+      "source": "MH-S-0006",
+      "section": "卷一 牡丹占、邻夜借物占",
+      "locator": "L405–414",
+      "receipt": "turn526134view0",
+      "finding": "牡丹以重乾加强克体，以乾取马；借物重乾二巽结构和冬夜事理分开。"
+    },
+    {
+      "source": "MH-S-0006",
+      "section": "卷一 鸡悲鸣、枯枝墜地、风觉鸟占",
+      "locator": "L457–491",
+      "receipt": "turn350840view3",
+      "finding": "鸡声、方位、物类、枯枝形态、风来方向及鸟鸣不同维度；同一事件允许多角色，不保证独立。"
+    }
+  ],
+  "examples": [
+    {
+      "id": "MH-C-0002",
+      "title": "牡丹占",
+      "upper": "乾",
+      "lower": "巽",
+      "moving": 5,
+      "root": "一次年月日时起卦",
+      "roles": [
+        {
+          "indicator": "本卦上乾",
+          "positions": [
+            4,
+            5,
+            6
+          ],
+          "claim": "克体、马"
+        },
+        {
+          "indicator": "下互乾",
+          "positions": [
+            2,
+            3,
+            4
+          ],
+          "claim": "克体"
+        },
+        {
+          "indicator": "上互乾",
+          "positions": [
+            3,
+            4,
+            5
+          ],
+          "claim": "克体"
+        },
+        {
+          "indicator": "变卦上离",
+          "positions": [
+            4,
+            5,
+            6
+          ],
+          "claim": "午时",
+          "transform": "翻转5"
+        }
+      ],
+      "limit": "克体多为传统判断；三个乾共享爻位，马与克体由同一乾象解释。实际牡丹史事未独立验证。",
+      "computed": {
+        "base": "011111",
+        "changed": "011101",
+        "mutualLower": "111",
+        "mutualUpper": "111"
+      }
+    },
+    {
+      "id": "MH-C-0010",
+      "title": "鸡悲鸣占",
+      "upper": "巽",
+      "lower": "乾",
+      "moving": 4,
+      "root": "一次鸡鸣观察及方位、时支",
+      "roles": [
+        {
+          "indicator": "鸡物类",
+          "claim": "上巽",
+          "sourceGroup": "同一鸡鸣事件"
+        },
+        {
+          "indicator": "鸣声悲怆",
+          "claim": "起卦缘由",
+          "sourceGroup": "同一鸡鸣事件"
+        },
+        {
+          "indicator": "乾方",
+          "claim": "下乾",
+          "sourceGroup": "同一鸡鸣事件"
+        },
+        {
+          "indicator": "上互离",
+          "positions": [
+            3,
+            4,
+            5
+          ],
+          "claim": "克体、烹饪"
+        },
+        {
+          "indicator": "本卦上巽",
+          "positions": [
+            4,
+            5,
+            6
+          ],
+          "claim": "木火组合"
+        }
+      ],
+      "limit": "悲声在叙事中为触发，未明确再作独立吉凶外应；不能补造第二观测。",
+      "computed": {
+        "base": "111011",
+        "changed": "111111",
+        "mutualLower": "110",
+        "mutualUpper": "101"
+      }
+    },
+    {
+      "id": "MH-C-0011",
+      "title": "枯枝坠地占",
+      "upper": "離",
+      "lower": "兌",
+      "moving": 4,
+      "root": "一次枯枝坠地观察及方位、时支",
+      "roles": [
+        {
+          "indicator": "枯木",
+          "claim": "上离",
+          "sourceGroup": "同一坠枝事件"
+        },
+        {
+          "indicator": "兑方",
+          "claim": "下兑",
+          "sourceGroup": "同一坠枝事件"
+        },
+        {
+          "indicator": "本卦上离",
+          "positions": [
+            4,
+            5,
+            6
+          ],
+          "claim": "克体"
+        },
+        {
+          "indicator": "下互离",
+          "positions": [
+            2,
+            3,
+            4
+          ],
+          "claim": "结构再现，原文未另计一次克体"
+        },
+        {
+          "indicator": "本变卦名睽损",
+          "claim": "伤残",
+          "sourceGroup": "同一起卦"
+        }
+      ],
+      "limit": "枯枝为起卦对象及树况，原文并非单凭卦得知树已枯。匠者名字系后叙，不回填原预测。",
+      "computed": {
+        "base": "110101",
+        "changed": "110001",
+        "mutualLower": "101",
+        "mutualUpper": "010"
+      }
+    }
+  ],
+  "formal": {
+    "scope": "仅牡丹三乾的位约束，均匀独立六爻是假设分布非时间起卦实况；不估效验。",
+    "positions": [
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4,
+        5
+      ]
+    ],
+    "union": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "pairOverlap": [
+      [
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "unconditionalUniform": {
+      "total": 64,
+      "threeQian": 2,
+      "probability": "1/32",
+      "incorrectIndependentTrigramProduct": "1/512"
+    },
+    "conditionalOnLowerXun": {
+      "total": 8,
+      "threeQian": 1,
+      "probability": "1/8"
+    },
+    "explanation": "三乾只约束原卦第2–6位皆阳；下巽固定第1位阴及2、3阳，余4–6皆阳即可。三处象不等于三个独立观测；亦不能因此否定传统多卦权重。"
+  },
+  "corrections": {
+    "status": "historical_receipts_unverified_current_retrieval_separate",
+    "scope": "B268/B269登记的旧工具回执未能在本轮独立追溯，不据旧编号证明当时实际取数；本轮真实电子录文另记。历史文件不静默改写。",
+    "B268": {
+      "receipts": [
+        "turn350840view0 L185–202",
+        "turn350840view2 L397–429",
+        "turn433676view0 L57",
+        "turn415734view0 L78–100",
+        "turn415734view1 L103"
+      ],
+      "result": "六题核心分层本轮重新支持；B268 F6 的形质为未射著，不应写成已给错误形质；原初两条属性可见作者自述，非独立反馈。卷三占物类例起首及体用数色本轮所见未展开，原范围不追认。"
+    },
+    "B269": {
+      "receipts": [
+        "turn526134view0 L412–414",
+        "turn350840view0 L190–202",
+        "turn526134view1 L265",
+        "turn350840view2 L411–417"
+      ],
+      "result": "六目标段本轮实得，斧锄、占者拥炉及用途推知的核心分层相容。四臂仍是未实施候选。"
+    }
+  },
+  "questionIds": [
+    "MH-Q-0029",
+    "MH-Q-0032",
+    "MH-Q-0038",
+    "MH-Q-0068",
+    "MH-Q-0071"
+  ],
+  "recordCandidate": {
+    "status": "not_adopted",
+    "fields": [
+      "观察事件ID",
+      "观察主体与时间",
+      "原始输入ID",
+      "卦位与原爻依赖",
+      "解释任务",
+      "断语冻结及反馈时点"
+    ],
+    "principle": "传统角色多重可保留；实证不能按衍生指标数当作独立观察数，真实增量须检验。"
+  },
+  "checks": {
+    "priorBatch": true,
+    "sources": true,
+    "questions": true,
+    "caseIds": true,
+    "sixTargetGroups": true,
+    "threeCases": true,
+    "peonyBase": true,
+    "peonyChanged": true,
+    "peonyMutual": true,
+    "chickenChanged": true,
+    "chickenMutual": true,
+    "branchChanged": true,
+    "branchMutual": true,
+    "unionFive": true,
+    "threeQian": true,
+    "conditional": true,
+    "conditionalTotal": true,
+    "overlapAll": true,
+    "noOldReceiptAsCurrent": true
+  },
+  "limits": "六目标组实际电子录文及尚氏六题补核；新增原图、独立古本、真实占验均0。三案例复算及牡丹特定位约束是既有B240形式依赖研究的具体应用，不计为新算法；均匀假设仅教学反例，不能推实际起卦分布或预测效验。私人原稿未实际重读，不计推进。软件冻结。",
+  "timing": {
+    "firstToolUTC": "2026-12-14T07:12:07.662Z",
+    "recoveryUTC": "2026-12-14T07:12:09.329Z",
+    "sealingUTC": "2026-12-14T07:14:06.688Z",
+    "scope": "工具墙钟非纯推理"
+  },
+  "next": "B270六组原典及尚氏六题补核，三具体卦例信息根与爻位、牡丹三乾重叠、旧回执审计勘误。下一轮优先实际复核卷二动静、静占及万物赋与卷三外应的观察时点冲突，定向研究同一事件的起卦触发、辅助应与结果反馈之时间顺序（避免重复B120/B261/B240）；核能取得的旧图或新合法见证，私人余项仅实际可读时推进。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}
