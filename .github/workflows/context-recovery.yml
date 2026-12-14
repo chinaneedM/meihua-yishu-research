@@ -29,10 +29,7 @@ jobs:
           if [ -z "$base" ]; then
             base="$(git rev-parse "$GITHUB_SHA^1")"
           fi
-          if ! printf '%s\n' "$base" | grep -Eq '^[0-9a-f]{40}
-      - name: Verify exact-head lossless ledger selection and paging
-        run: python3 scripts/context-query-r3.py --head "$GITHUB_SHA" --verify
-; then
+          if ! printf '%s\n' "$base" | grep -Eq '^[0-9a-f]{40}$'; then
             echo "Invalid comparison SHA" >&2
             exit 1
           fi
