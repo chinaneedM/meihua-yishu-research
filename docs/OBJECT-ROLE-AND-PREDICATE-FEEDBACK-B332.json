@@ -1,0 +1,343 @@
+{
+  "schema": "meihua-object-role-and-predicate-feedback-b332",
+  "date": "2026-12-14",
+  "prior": {
+    "head": "c6020682ec5605123ed919df35c9caea7a4c813d",
+    "tree": "9903e38f28882dfbdebd22d8c1cfee3626d87011",
+    "ci": [
+      49316136718,
+      49316136983
+    ],
+    "recovery_job": 151746538253,
+    "bindings": 8,
+    "paths": 735,
+    "query": [
+      1052,
+      1261
+    ],
+    "next_digest_reported": "a34216a82f89ca25202a2c239098239a389e973a41679b2c7d24c9480f18abab",
+    "next_digest_independently_recomputed": false
+  },
+  "priorDependencies": [
+    "B104",
+    "B105",
+    "B214",
+    "B217",
+    "B218",
+    "B268",
+    "B331"
+  ],
+  "newSources": [
+    {
+      "id": "MH-S-0669",
+      "kind": "modern_transcription",
+      "title": "《梅花易数》观物看变爻为主（getziwei电子录文）",
+      "url": "https://getziwei.com/library/meihua-yishu/70",
+      "locator": "L14",
+      "assessment": "乾变巽离兑，分别为加工木物、火炼金属、破损金器；三例非实际射覆反馈。",
+      "receipts": [
+        "turn715958view0"
+      ],
+      "date": "电子整理及所称底本年代未独立核定",
+      "access_checked": "2026-12-14",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-0670",
+      "kind": "modern_transcription",
+      "title": "易推智道《观物看变爻为主》录文与现代解释",
+      "url": "https://mmkat.com/book/meihua-yishu/35.html",
+      "locator": "L32–37",
+      "assessment": "明确将所变解为下卦；由三例推广其他卦是现代解释而非本段明文。自称明万历刻本，未给可核馆藏原页，不认独立版本。",
+      "receipts": [
+        "turn985676view1"
+      ],
+      "date": "电子整理及所称底本年代未独立核定",
+      "access_checked": "2026-12-14",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-0671",
+      "kind": "modern_transcription",
+      "title": "易推智道《观物用易例》录文与现代解释",
+      "url": "https://mmkat.com/book/meihua-yishu/38.html",
+      "locator": "L32–35",
+      "assessment": "保留干根、清色与兑黄根疑点；其白话将玉铉释为玉质并将圆毁释为乾兑，属解释层，不将物品功能或颜色补作反馈。自称万历刻本，未核实物。",
+      "receipts": [
+        "turn715958view1"
+      ],
+      "date": "电子整理及所称底本年代未独立核定",
+      "access_checked": "2026-12-14",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    }
+  ],
+  "reads": [
+    {
+      "source": "MH-S-0006",
+      "ref": "turn715958view2",
+      "loc": "L393–429"
+    },
+    {
+      "source": "MH-S-0339",
+      "ref": "turn985676view0",
+      "loc": "L369–397"
+    },
+    {
+      "source": "MH-S-0375",
+      "ref": "turn705215view0",
+      "loc": "L125,L136"
+    },
+    {
+      "source": "MH-S-0384",
+      "ref": "turn705215view1",
+      "loc": "L127,L138"
+    }
+  ],
+  "transforms": [
+    {
+      "line": 1,
+      "original": "乾",
+      "changed": "巽",
+      "bits": "011",
+      "endpoint": "加工后的木物",
+      "roles": [
+        "加工工具",
+        "目标材质"
+      ]
+    },
+    {
+      "line": 2,
+      "original": "乾",
+      "changed": "离",
+      "bits": "101",
+      "endpoint": "火炼后的金物",
+      "roles": [
+        "加工条件",
+        "目标材质"
+      ]
+    },
+    {
+      "line": 3,
+      "original": "乾",
+      "changed": "兑",
+      "bits": "110",
+      "endpoint": "圆形且损毁的金物",
+      "roles": [
+        "目标材质",
+        "形态与损伤"
+      ]
+    }
+  ],
+  "predicates": [
+    {
+      "caseId": "泰",
+      "endpoint": "草木类",
+      "claim": "explicit",
+      "feedback": "explicit_supported",
+      "reason": "揭示草木"
+    },
+    {
+      "caseId": "泰",
+      "endpoint": "生土中",
+      "claim": "explicit",
+      "feedback": "explicit_supported",
+      "reason": "揭示新采于土中；不自动等于物品产地标签"
+    },
+    {
+      "caseId": "泰",
+      "endpoint": "连根",
+      "claim": "explicit",
+      "feedback": "explicit_supported",
+      "reason": "明确连根"
+    },
+    {
+      "caseId": "泰",
+      "endpoint": "青色",
+      "claim": "explicit",
+      "feedback": "unreported",
+      "reason": "揭晓后重述互震取色理由，不是新增颜色观测"
+    },
+    {
+      "caseId": "泰",
+      "endpoint": "黄根",
+      "claim": "explicit",
+      "feedback": "unreported",
+      "reason": "揭晓后重述互兑取色理由，不是独立根色确认"
+    },
+    {
+      "caseId": "鼎",
+      "endpoint": "声价气势",
+      "claim": "explicit",
+      "feedback": "unreported",
+      "reason": "未给价值或声誉标准"
+    },
+    {
+      "caseId": "鼎",
+      "endpoint": "圆形",
+      "claim": "explicit",
+      "feedback": "indirect",
+      "reason": "玉绦环名称可提示环状，不提供完整外形观测"
+    },
+    {
+      "caseId": "鼎",
+      "endpoint": "毁缺",
+      "claim": "explicit",
+      "feedback": "explicit_supported",
+      "reason": "果破矣"
+    },
+    {
+      "caseId": "鼎",
+      "endpoint": "白色",
+      "claim": "explicit",
+      "feedback": "unreported",
+      "reason": "未报实际颜色"
+    },
+    {
+      "caseId": "鼎",
+      "endpoint": "可用",
+      "claim": "explicit",
+      "feedback": "unreported",
+      "reason": "未报使用功能或用途测试"
+    },
+    {
+      "caseId": "鼎",
+      "endpoint": "玉质",
+      "claim": "citation_candidate",
+      "feedback": "explicit_supported",
+      "reason": "揭晓玉环，但玉质为爻辞可推候选，不将隐含取象当作明确独立断语"
+    }
+  ],
+  "scopes": [
+    {
+      "context": "《占物类例》又诀",
+      "focus": "体卦刚柔、用卦用途、用变互卦颜色数量",
+      "scope": "属性分工候选；不等同全书优先级"
+    },
+    {
+      "context": "《观物看变爻为主》",
+      "focus": "变侧配合原乾描述加工、材质、形态",
+      "scope": "三条范例；非可验证的完整通用规则"
+    },
+    {
+      "context": "《观物用易例》泰",
+      "focus": "爻辞根部细化、互卦颜色解释",
+      "scope": "文本叙事呈现先断后揭，末句回释；实际时间顺序未独立证实"
+    },
+    {
+      "context": "《观物用易例》鼎",
+      "focus": "吉辞与材质候选、互卦形态损伤、白与可用并列",
+      "scope": "不能据吉辞裁完整性或将破损直接等同不可用"
+    },
+    {
+      "context": "《观物克应法》",
+      "focus": "未决际外部观察可成为候选",
+      "scope": "两则覆物题设不是明示外应；不补入未知外应"
+    },
+    {
+      "context": "《观物趣时诀》",
+      "focus": "季节对应物类",
+      "scope": "两则古例均无季节输入，不填补季节证据"
+    }
+  ],
+  "checks": [
+    {
+      "label": "three changes",
+      "actual": [
+        "巽",
+        "离",
+        "兑"
+      ],
+      "expected": [
+        "巽",
+        "离",
+        "兑"
+      ]
+    },
+    {
+      "label": "three distinct endpoints",
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "label": "three different role sets",
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "label": "unique predicates",
+      "actual": 11,
+      "expected": 11
+    },
+    {
+      "label": "explicit claims",
+      "actual": 10,
+      "expected": 10
+    },
+    {
+      "label": "explicit supported claims",
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "label": "explicit unreported",
+      "actual": 5,
+      "expected": 5
+    },
+    {
+      "label": "explicit indirect",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "label": "unreported not failure",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "label": "candidate distinct from explicit claim",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "label": "Ding functional evidence absent",
+      "actual": "unreported",
+      "expected": "unreported"
+    },
+    {
+      "label": "Ding damage reported",
+      "actual": "explicit_supported",
+      "expected": "explicit_supported"
+    },
+    {
+      "label": "Thai color evidence absent",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "label": "scope count",
+      "actual": 6,
+      "expected": 6
+    },
+    {
+      "label": "new unique source ids",
+      "actual": 671,
+      "expected": 671
+    }
+  ],
+  "findings": [
+    "乾三例所变可为材质、加工条件或损伤属性，不是仅输出一个五行标签；原乾仍参与取象。现代注将其解释为下卦并推广其他卦，未证明古法通用算法。",
+    "泰例原典征吉未被明确用于物性。鼎例吉辞与破损可并列，吉凶、材质、功能、形态并非同轴。",
+    "两例仅录文中的揭晓叙事；泰青黄、鼎声价白色可用未明确反馈，圆形仅间接，玉质仅引文候选。不得用复述取象理由代替观测、将未报计失败或将文本支持比例报告为准确率。",
+    "维基干根/幹根及中华典藏拔茅连茹、现代电子本清/青、圆面毁/圆而毁保留；此前B214文明本火风升的异文不静改。"
+  ],
+  "limits": [
+    "无新原页或独立古本；三新增入口仅电子录文及现代解释，所称万历本无实物验证。",
+    "旧B214/B218排卦与两例不作新增案例；形式检查只校记录和区分，不是效验。",
+    "无新软件及私人材料复读；无当前跨库直接证据。",
+    "首工具时间缺测；同对话未变R1/R2及章程按八绑定复用，不将新对话稳定性称为已验。"
+  ],
+  "next": "B332观物变侧、用爻与互卦作用范围：3新电子入口、3乾变语义角色、6条款范围、两旧例11谓词（10明确断语：4文本明确支持、5未报、1间接；另1引文候选），15形式检查。泰青黄、鼎白与可用未见独立揭晓；原文回释不算反馈，吉辞与物性不同轴；无原图、新占例、历史准确率或软件改动。下一轮沿《体用断物之妙》《万物戏验》逐条比较生克方向和物品用途、价值、成器、破损、可食谓词，重点核克体、体克及泄气条款在同一对象是否存在真正冲突，优先不同传本文字及旧B268案例反馈边界，不把人事吉凶规则移植到物性；若无增量转其他未决。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}
