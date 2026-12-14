@@ -1,0 +1,421 @@
+{
+  "schema": "meihua-image-candidate-freeze-b363",
+  "date": "2026-12-15",
+  "base": "e4a6bbf5fe6ff38e3133e1c973c9a3d0401349af",
+  "previousCI": {
+    "structure": 49345425975,
+    "recovery": 49345426246,
+    "job": 151851796257,
+    "receipt": "8 bindings, 797 paths, 705 sources, 79 open, 4 P0; 1120 values/1343 pages PASS"
+  },
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "images": [
+        [
+          22,
+          "turn462588view0",
+          "观梅断语，无独立反馈"
+        ],
+        [
+          23,
+          "turn462588view1",
+          "牡丹断语与后述"
+        ],
+        [
+          24,
+          "turn462588view2",
+          "斧锄与果借斧"
+        ],
+        [
+          54,
+          "turn462588view3",
+          "心易玄机非止女子非止马"
+        ],
+        [
+          55,
+          "turn462588view4",
+          "论理诀鲤鱼、冬雷风"
+        ]
+      ]
+    },
+    {
+      "source": "MH-S-0036",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "images": [
+        [
+          11,
+          "turn327266view5",
+          "牡丹及借物"
+        ],
+        [
+          12,
+          "turn462588view6",
+          "借斧后接问故"
+        ],
+        [
+          17,
+          "turn462588view5",
+          "心易卦数/占卜玄机起、乾健坤顺、观梅牡丹"
+        ],
+        [
+          18,
+          "turn327266view3",
+          "玄机续及统说、论理诀鱼类"
+        ],
+        [
+          19,
+          "turn327266view4",
+          "论理诀冬震风撼震动物声"
+        ]
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "ref": "turn327266view1",
+      "locator": "卷二181–211"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn327266view2",
+      "locator": "卷一369–414"
+    }
+  ],
+  "records": [
+    {
+      "id": "I1",
+      "case": "邻夜借物",
+      "endpoint": "所借物名",
+      "before": [
+        "冬夕",
+        "拥炉",
+        "借物请求",
+        "两段声数"
+      ],
+      "symbol": "乾金巽木；短金长木",
+      "candidates": [
+        "斧",
+        "锄",
+        "其他或未知"
+      ],
+      "constraint": "soft_preference",
+      "reason": "劈柴较符合夜间拥炉语境；夜用锄非逻辑不可能",
+      "contextOnly": "可提出斧为候选；无频率或对照",
+      "originalClaim": "子：锄；先生：斧",
+      "later": "文明明示斧；庆应未见直接揭晓句",
+      "independent": null
+    },
+    {
+      "id": "I2",
+      "case": "观梅",
+      "endpoint": "人物身份及受伤部位",
+      "before": [
+        "观梅",
+        "二雀争枝坠地",
+        "时间输入"
+      ],
+      "symbol": "兑少女、巽股；体用互变",
+      "candidates": [
+        "少女",
+        "其他人",
+        "非人或未知"
+      ],
+      "constraint": "selection_incomplete",
+      "reason": "原文未给现场人物分布或排他条件；卷二自身反对再次机械取女子",
+      "contextOnly": "鸟争枝并不唯一限定人物",
+      "originalClaim": "次晚女子折花、园丁追逐、伤股而不危",
+      "later": "文明卷一目标页止于断语，卷二为例述；不补写独立事件反馈",
+      "independent": null
+    },
+    {
+      "id": "I3",
+      "case": "牡丹",
+      "endpoint": "损毁原因及时间",
+      "before": [
+        "盛花",
+        "客问",
+        "时间输入"
+      ],
+      "symbol": "乾马、巽木、离明；金克木",
+      "candidates": [
+        "马",
+        "其他物或人",
+        "不损或未知"
+      ],
+      "constraint": "selection_incomplete",
+      "reason": "乾不限马；无原文事前排除其他原因的充分条件",
+      "contextOnly": "现场未见马的信息；不擅补院落通行条件",
+      "originalClaim": "次日午时马践毁",
+      "later": "贵官与二马见叙事反馈，不能算事前已预测",
+      "independent": null
+    },
+    {
+      "id": "I4",
+      "case": "冬月天时",
+      "endpoint": "天气现象",
+      "before": [
+        "冬月",
+        "天时占"
+      ],
+      "symbol": "震雷、动",
+      "candidates": [
+        "雷",
+        "风",
+        "两者",
+        "皆无或未知"
+      ],
+      "constraint": "empirical_preference",
+      "reason": "冬雷是否罕见取决于地点、气候和时段，不能设为绝对不可能；B110已有历史假设边界",
+      "contextOnly": "若有地点和日期应比较当地气候资料；本例缺",
+      "originalClaim": "风撼震动一类；条文例示",
+      "later": null,
+      "independent": null
+    },
+    {
+      "id": "I5",
+      "case": "饮食震",
+      "endpoint": "食物类别/种属",
+      "before": [
+        "饮食占"
+      ],
+      "symbol": "震龙→类比鱼",
+      "candidates": [
+        "鱼类",
+        "鲤鱼（文明本例示）",
+        "其他可食类或未知"
+      ],
+      "constraint": "hard_literal_exclusion_only",
+      "reason": "字面神话龙非可验证食品；不排除菜名含龙，也不能由此唯一推出鲤鱼",
+      "contextOnly": "食用可行性只能排除字面龙，不确定鱼种",
+      "originalClaim": "庆应鱼类、文明鲤鱼之类",
+      "later": null,
+      "independent": null
+    }
+  ],
+  "variantNotes": [
+    "庆应题心易卦数，含心易占卜玄机内容；文明题心易占卜玄机。庆应 17 左叶坤顺牛类为扩展，文明目标页未见同句；不据此定源流。",
+    "庆应18论理诀食物取鱼类；文明55取鲤鱼之类，类别精度不同，非鱼种断语验证。",
+    "庆应玄机末将他人折花、他物毁花并提，文明为他人折花有毁；均不支持固定女子/马的唯一映射，手写细字不作全段定校。"
+  ],
+  "contract": {
+    "status": "research candidate only; not an adopted divination rule",
+    "before": [
+      "task and endpoint including specificity/time window",
+      "observation and knowledge timestamp",
+      "source-backed image candidates plus other/unknown",
+      "hard impossibility versus soft empirical preference versus incomplete rationale",
+      "context-only baseline locked before outcome",
+      "context-plus-symbol candidate/ranking locked before outcome",
+      "decision exact/set/abstain and reason",
+      "fixed scorer and independent feedback procedure"
+    ],
+    "after": [
+      "store outcome and source independently",
+      "do not edit original candidate set, precision or horizon",
+      "allow exploratory revised reading in separate record, not original score",
+      "separate exact endpoint and broader endpoint scores; set match not exact; unknown/abstention separate"
+    ],
+    "comparison": "prospective paired same task and information; compare context-only to context-plus-symbol with frozen scoring, keep candidate count and coverage; no estimated effect yet"
+  },
+  "synthetic": [
+    {
+      "id": "F1",
+      "task": "物名",
+      "locked": [
+        "斧"
+      ],
+      "outcome": "斧",
+      "expected": "match"
+    },
+    {
+      "id": "F2",
+      "task": "物名",
+      "locked": [
+        "斧"
+      ],
+      "outcome": "锄",
+      "expected": "miss"
+    },
+    {
+      "id": "F3",
+      "task": "物名",
+      "locked": [
+        "斧",
+        "锄"
+      ],
+      "outcome": "斧",
+      "expected": "set_match_not_exact"
+    },
+    {
+      "id": "F4",
+      "task": "物名",
+      "locked": [],
+      "outcome": "斧",
+      "expected": "abstain"
+    },
+    {
+      "id": "F5",
+      "task": "物名",
+      "locked": [
+        "斧"
+      ],
+      "outcome": null,
+      "expected": "unknown"
+    },
+    {
+      "id": "F6",
+      "task": "物名",
+      "locked": [
+        "斧"
+      ],
+      "outcome": "锄",
+      "posthoc": [
+        "斧",
+        "锄"
+      ],
+      "expected": "miss"
+    },
+    {
+      "id": "F7",
+      "task": "施害者",
+      "locked": [
+        "马"
+      ],
+      "outcome": "人",
+      "broader": "花毁",
+      "expected": "miss"
+    },
+    {
+      "id": "F8",
+      "task": "鱼种",
+      "locked": [
+        "鱼类"
+      ],
+      "outcome": "鲤鱼",
+      "expected": "unscorable_at_species"
+    },
+    {
+      "id": "F9",
+      "task": "天气",
+      "locked": [
+        "风"
+      ],
+      "outcome": "雷",
+      "posthoc": [
+        "风",
+        "雷"
+      ],
+      "expected": "miss"
+    },
+    {
+      "id": "F10",
+      "task": "天气",
+      "locked": [
+        "风",
+        "雷"
+      ],
+      "outcome": "雷",
+      "expected": "set_match_not_exact"
+    }
+  ],
+  "checks": {
+    "actual_js_checks": 16,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "F1",
+        "actual": "match",
+        "expected": "match",
+        "pass": true
+      },
+      {
+        "id": "F2",
+        "actual": "miss",
+        "expected": "miss",
+        "pass": true
+      },
+      {
+        "id": "F3",
+        "actual": "set_match_not_exact",
+        "expected": "set_match_not_exact",
+        "pass": true
+      },
+      {
+        "id": "F4",
+        "actual": "abstain",
+        "expected": "abstain",
+        "pass": true
+      },
+      {
+        "id": "F5",
+        "actual": "unknown",
+        "expected": "unknown",
+        "pass": true
+      },
+      {
+        "id": "F6",
+        "actual": "miss",
+        "expected": "miss",
+        "pass": true
+      },
+      {
+        "id": "F7",
+        "actual": "miss",
+        "expected": "miss",
+        "pass": true
+      },
+      {
+        "id": "F8",
+        "actual": "unscorable_at_species",
+        "expected": "unscorable_at_species",
+        "pass": true
+      },
+      {
+        "id": "F9",
+        "actual": "miss",
+        "expected": "miss",
+        "pass": true
+      },
+      {
+        "id": "F10",
+        "actual": "set_match_not_exact",
+        "expected": "set_match_not_exact",
+        "pass": true
+      },
+      {
+        "id": "C11",
+        "pass": true
+      },
+      {
+        "id": "C12",
+        "pass": true
+      },
+      {
+        "id": "C13",
+        "pass": true
+      },
+      {
+        "id": "C14",
+        "pass": true
+      },
+      {
+        "id": "C15",
+        "pass": true
+      },
+      {
+        "id": "C16",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "既有两见证10幅，本轮重获不算新增独立本；非逐字通校。",
+    "B110已登记场景可行性与基线比较，本次新增冻结与粒度评分探针，不重计旧例；所有探针为合成逻辑测试。",
+    "观梅文明卷一目标页无后续独立反馈；庆应观梅开端旧跳接未重开。无独立效验，不给预测效力结论。",
+    "未可靠采集首工具时间；启动工具首次输出超限，之后按字段重新定向获取；不宣称CHAT稳定性；软件冻结，未推进私人材料。"
+  ],
+  "next": "B363实际文明22/23/24/54/55与庆应11/12/17/18/19共10幅，维基卷一二；5旧例事前任务、候选、排除及反馈分层，10合成评分探针、6记录检查通过。庆应鱼类与文明鲤鱼之类的精度差、玄机类象非唯一；不重复B110/B225旧证或把规则例示算效验。下一轮转《卦断遗论》与《占卜总诀》的变通边界：西林寺比和反凶、今日动静克体仍有请、少年用不生体而吉、牛用不克而凶四例，分离事前情境、爻辞、体互变、外应及事后补释；重点建立规则冲突的事前优先级/弃断条件和反例，不自动定权重。德聚堂/铸记目标页封存待新入口。未找到独立跨术数同段，日辰操作数、姿态主体未闭合，不建算法。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和的时间候选域与比和日具体取期未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}
