@@ -1,0 +1,419 @@
+{
+  "schema": "meihua-response-temporal-boundary-and-direction-b299",
+  "date": "2026-12-14",
+  "prior": {
+    "head": "a15f2161d528a098d6875ae5a8a8d193baa34af8",
+    "tree": "1d890342c9175db608d78b26528e5aa9ea5f5519",
+    "ci": [
+      49280536086,
+      49280536092
+    ],
+    "conclusion": "success"
+  },
+  "recovery": {
+    "job": 151621883060,
+    "bindingsMatched": 8,
+    "workPaths": 669,
+    "missing": 0,
+    "sourceCount": 618,
+    "openQuestions": 79,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "fullNextRead": true,
+    "nextDigest": "a761569503690bb2b46e82264df981dc69cb0e330a20518d5706e33aa5e0ea18",
+    "digestIndependentlyRecomputed": false,
+    "query": [
+      969,
+      1155
+    ],
+    "scope": "同对话相同blob复用R1/R2/章程/路线/案例及治理；状态、问题、来源、B298及B271/B291摘要和B271场景字段实际取得。"
+  },
+  "evidence": [
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+      "receipt": "turn495086view0 L272",
+      "scope": "万物赋成卦前后及已生/未来"
+    },
+    {
+      "source": "MH-S-0154",
+      "url": "https://www.ztymh.cn/book/4/219",
+      "receipt": "turn495086view3 L154–160",
+      "scope": "已行/未来异文"
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "receipt": "turn495086view1 L588–599",
+      "scope": "动静择应、向背来去、静占无闻见"
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+      "receipt": "turn247500view1 L411–424",
+      "scope": "观物克应未决、射覆两例"
+    },
+    {
+      "source": "MH-S-0154",
+      "url": "https://www.ztymh.cn/book/4/219",
+      "receipt": "turn542175view0 L376–385",
+      "scope": "对应观物克应与揭示物性"
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+      "receipt": "turn559770view2 L460–467",
+      "scope": "刻应、外应占卜之际"
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+      "receipt": "turn542175view1 L398–414",
+      "scope": "观梅、牡丹、借物旧叙事，分触发与目标，观梅该段无反馈"
+    }
+  ],
+  "access": {
+    "images": 0,
+    "failed": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "receipt": "turn176488view3",
+      "reason": "web tool inaccessible, no image"
+    }
+  },
+  "variants": [
+    {
+      "scope": "万物赋",
+      "wiki": "已生之事",
+      "shu": "已行之事",
+      "status": "既有B271异文重获，不算新发现"
+    }
+  ],
+  "cross": [
+    {
+      "observationPhase": "before",
+      "direction": "toward",
+      "wanwu": "past",
+      "xiangbei": "future",
+      "comparison": "potential_conflict_if_same_scope"
+    },
+    {
+      "observationPhase": "before",
+      "direction": "away",
+      "wanwu": "past",
+      "xiangbei": "past",
+      "comparison": "aligned"
+    },
+    {
+      "observationPhase": "after",
+      "direction": "toward",
+      "wanwu": "future",
+      "xiangbei": "future",
+      "comparison": "aligned"
+    },
+    {
+      "observationPhase": "after",
+      "direction": "away",
+      "wanwu": "future",
+      "xiangbei": "past",
+      "comparison": "potential_conflict_if_same_scope"
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "F1",
+      "cast": 10,
+      "observation": [
+        5,
+        6
+      ],
+      "direction": "toward",
+      "freeze": 20,
+      "target": [
+        30,
+        30
+      ],
+      "known": 31,
+      "recorded": 7,
+      "task": "future_event",
+      "phase": "before",
+      "wanwu": "past",
+      "xiangbei": "future",
+      "targetPhase": "after",
+      "evidence": "pre_freeze_record",
+      "endpoint": "future_unknown"
+    },
+    {
+      "id": "F2",
+      "cast": 10,
+      "observation": [
+        12,
+        13
+      ],
+      "direction": "away",
+      "freeze": 20,
+      "target": [
+        2,
+        2
+      ],
+      "known": 31,
+      "recorded": 14,
+      "task": "hidden_past",
+      "phase": "after",
+      "wanwu": "future",
+      "xiangbei": "past",
+      "targetPhase": "before",
+      "evidence": "pre_freeze_record",
+      "endpoint": "hidden_existing"
+    },
+    {
+      "id": "F3",
+      "cast": 10,
+      "observation": [
+        9,
+        11
+      ],
+      "direction": "toward",
+      "freeze": 20,
+      "target": [
+        30,
+        30
+      ],
+      "known": 31,
+      "recorded": 12,
+      "task": "future_event",
+      "phase": "boundary_or_crossing",
+      "wanwu": "unresolved",
+      "xiangbei": "future",
+      "targetPhase": "after",
+      "evidence": "pre_freeze_record",
+      "endpoint": "future_unknown"
+    },
+    {
+      "id": "F4",
+      "cast": 10,
+      "observation": [
+        10,
+        10
+      ],
+      "direction": "away",
+      "freeze": 20,
+      "target": [
+        30,
+        30
+      ],
+      "known": 31,
+      "recorded": 11,
+      "task": "future_event",
+      "phase": "boundary_or_crossing",
+      "wanwu": "unresolved",
+      "xiangbei": "past",
+      "targetPhase": "after",
+      "evidence": "pre_freeze_record",
+      "endpoint": "future_unknown"
+    },
+    {
+      "id": "F5",
+      "cast": 10,
+      "observation": [
+        12,
+        13
+      ],
+      "direction": "toward",
+      "freeze": 20,
+      "target": [
+        15,
+        25
+      ],
+      "known": 26,
+      "recorded": 14,
+      "task": "ongoing_event",
+      "phase": "after",
+      "wanwu": "future",
+      "xiangbei": "future",
+      "targetPhase": "boundary_or_crossing",
+      "evidence": "pre_freeze_record",
+      "endpoint": "ongoing_or_boundary"
+    },
+    {
+      "id": "F6",
+      "cast": 10,
+      "observation": [
+        12,
+        13
+      ],
+      "direction": "toward",
+      "freeze": 20,
+      "target": [
+        5,
+        5
+      ],
+      "known": 30,
+      "recorded": 14,
+      "task": "hidden_object",
+      "phase": "after",
+      "wanwu": "future",
+      "xiangbei": "future",
+      "targetPhase": "before",
+      "evidence": "pre_freeze_record",
+      "endpoint": "hidden_existing"
+    },
+    {
+      "id": "F7",
+      "cast": 10,
+      "observation": [
+        12,
+        13
+      ],
+      "direction": "toward",
+      "freeze": 20,
+      "target": [
+        30,
+        30
+      ],
+      "known": 31,
+      "recorded": 25,
+      "task": "future_event",
+      "phase": "after",
+      "wanwu": "future",
+      "xiangbei": "future",
+      "targetPhase": "after",
+      "evidence": "late_record",
+      "endpoint": "future_unknown"
+    },
+    {
+      "id": "F8",
+      "cast": 10,
+      "observation": [
+        21,
+        22
+      ],
+      "direction": "away",
+      "freeze": 20,
+      "target": [
+        30,
+        30
+      ],
+      "known": 31,
+      "recorded": 23,
+      "task": "future_event",
+      "phase": "after",
+      "wanwu": "future",
+      "xiangbei": "past",
+      "targetPhase": "after",
+      "evidence": "after_or_crossing_freeze",
+      "endpoint": "future_unknown"
+    },
+    {
+      "id": "F9",
+      "cast": 10,
+      "observation": [
+        5,
+        6
+      ],
+      "direction": "away",
+      "freeze": 20,
+      "target": [
+        12,
+        12
+      ],
+      "known": 15,
+      "recorded": 7,
+      "task": "already_known",
+      "phase": "before",
+      "wanwu": "past",
+      "xiangbei": "past",
+      "targetPhase": "before",
+      "evidence": "pre_freeze_record",
+      "endpoint": "already_known"
+    },
+    {
+      "id": "F10",
+      "cast": 10,
+      "observation": null,
+      "direction": null,
+      "freeze": 20,
+      "target": null,
+      "known": null,
+      "recorded": null,
+      "task": "unknown",
+      "phase": "unknown",
+      "wanwu": "unresolved",
+      "xiangbei": "unresolved",
+      "targetPhase": "unknown",
+      "evidence": "not_observed",
+      "endpoint": "unknown"
+    },
+    {
+      "id": "F11",
+      "cast": 10,
+      "observation": [
+        12,
+        13
+      ],
+      "direction": "toward",
+      "freeze": 20,
+      "target": [
+        30,
+        30
+      ],
+      "known": 31,
+      "recorded": 20,
+      "task": "future_event",
+      "phase": "after",
+      "wanwu": "future",
+      "xiangbei": "future",
+      "targetPhase": "after",
+      "evidence": "tie_order_unknown",
+      "endpoint": "future_unknown"
+    },
+    {
+      "id": "F12",
+      "cast": 10,
+      "observation": [
+        12,
+        13
+      ],
+      "direction": "toward",
+      "freeze": 20,
+      "target": [
+        30,
+        30
+      ],
+      "known": 31,
+      "recorded": 14,
+      "task": "future_event",
+      "phase": "after",
+      "wanwu": "future",
+      "xiangbei": "future",
+      "targetPhase": "after",
+      "evidence": "pre_freeze_record",
+      "endpoint": "future_unknown"
+    }
+  ],
+  "checks": {
+    "fourCross": true,
+    "conflicts": true,
+    "crossing": true,
+    "tie": true,
+    "ongoing": true,
+    "hidden": true,
+    "late": true,
+    "after": true,
+    "known": true,
+    "missing": true,
+    "freezeTie": true,
+    "future": true
+  },
+  "interpretation": {
+    "text": "万物赋成卦界限与向背来去两种古文语境。两轴同端点同作用前提下有潜在张力；前见向来、后见背去均可构造，不能断言古文明确矛盾或排序。",
+    "caseContrast": "观梅见雀在起卦之前，所断女子折花在次日；雀争为发占触发而非自动等同刻应。卷一该段不载实际结果。牡丹记载次日反馈仅为书中叙事。射覆两例所断物性已存在，揭示发生在后，不等于未来事件。成卦未决一语不强定为未成卦或成卦未断。",
+    "increment": "B271已有九时点情境，B291已处理观察ID。本次新增向背与成卦的四格对照、区间跨界与目标发生区间，不重复登记旧案例或旧情境为新增实证。",
+    "modern": "示例以观察及目标区间、冻结与知悉为独立字段；同刻需序列或更细时标，迟记不证明造假但不能自动按事前冻结。合成分类不判断真伪或古法成立。"
+  },
+  "limits": "四录文入口七目标组均非独立古本。0原图；旧引文不代替本轮原页。12合成情境、12形式检查不是真实占验；不裁两古文的优先次序，不新增正式术理或变更软件，私人复审未推进。",
+  "next": "B299实取维基卷一二三、舒淡卷三四入口七目标组，文明PDF不可达原图0；万物赋已生/已行及向背来去双轴四格、12合成区间情境12检查，观梅/射覆旧例仅任务对照，不重计B271/B291；同一事件、同一端点方可称潜在冲突，成卦与冻结区分。下一轮优先卷三刻应、卷二向背及观物用易例的已知信息泄漏、观察者与被占者信息隔离，建立射覆、过去未知及未来事件三种分立验证接口，结合既有PROSPECTIVE-EVALUATION-DESIGN-R1与B271，避免重复旧模板；未得独立反馈不作效验。早本歌诀及韩国正文仅新合法入口再开，不复跑枚举。失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}
