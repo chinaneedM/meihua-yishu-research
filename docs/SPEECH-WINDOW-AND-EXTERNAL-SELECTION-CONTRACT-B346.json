@@ -1,0 +1,729 @@
+{
+  "schema": "meihua-speech-window-and-external-selection-contract-b346",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "3b4223c921abf24dc3d2979c0126cbcfa556db1b",
+    "tree": "42791db49f1b1c101c27ec596b92e0d1899e9442",
+    "ci": [
+      49332909924,
+      49332909829
+    ],
+    "recovery_job": 151806685670,
+    "bindings": 8,
+    "paths": 763,
+    "query": [
+      1096,
+      1315
+    ],
+    "next_digest_reported": "18ae5b5f96e15cfc5676ecffdf76c547af56882340a452144a591acf9ed9a363",
+    "next_digest_independently_recomputed": false
+  },
+  "priorDependencies": [
+    "B120",
+    "B124",
+    "B224",
+    "B241",
+    "B271",
+    "B308",
+    "B345"
+  ],
+  "reads": [
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+      "loc": "L325–358",
+      "refs": [
+        "turn388370view2",
+        "turn196553view0",
+        "turn196553view3"
+      ]
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "loc": "L583–599",
+      "refs": [
+        "turn388370view0"
+      ]
+    },
+    {
+      "source": "MH-S-0032",
+      "url": "https://www.ztymh.cn/book/4/218",
+      "loc": "L379–388",
+      "refs": [
+        "turn388370view1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "source": "MH-S-0006",
+      "loc": "卷一L325–327",
+      "statement": "为人占多种方法并列；现行录文一、二、多句各有不同输入结构。",
+      "limit": "不可将多句之首末任一与两句上下分配混成一条规则；B124/B224所记庆应及韩国异文本轮未重获。"
+    },
+    {
+      "id": "C2",
+      "source": "MH-S-0006",
+      "loc": "卷一L327",
+      "statement": "多句只选初听或末闻一句，排除其余句。",
+      "limit": "只约束本录文路径，不裁哪一句优先、何时闭窗、句内具体算法。"
+    },
+    {
+      "id": "C3",
+      "source": "MH-S-0006",
+      "loc": "卷二L588",
+      "statement": "动静以近耳目、先见、事绪清晰、起念所在为候选。",
+      "limit": "未见全序、固定评分及任意等待许可；事类相关与方向条件另录。"
+    },
+    {
+      "id": "C4",
+      "source": "MH-S-0032",
+      "loc": "卷二L381",
+      "statement": "动静有求财例，四候选条件并列。",
+      "limit": "B345已记当前维基缺段，此次重获两录文不重复计发现；未核原图。"
+    },
+    {
+      "id": "C5",
+      "source": "MH-S-0006",
+      "loc": "卷二L593,599",
+      "statement": "向背另论来去；静室无所闻见则不论外卦。",
+      "limit": "方向不是先见时间；无可用记录不是无观察。"
+    },
+    {
+      "id": "C6",
+      "source": "MH-S-0006",
+      "loc": "卷一L352,358",
+      "statement": "群物动占与静物无故不占有局部资格限制。",
+      "limit": "不能把局部不占当所有为人占或群动外应的禁令。"
+    }
+  ],
+  "speechContract": {
+    "scope": "现代有界输入选择研究草案；只模拟当前录文路径，不算卦；时间值为合成序位；闭窗阈值为假设并非古法",
+    "freeze": "已封存窗口的选择只依赖窗口内记录；窗口改变必须另存版本；首末策略须在获知结果前固定",
+    "fixtures": [
+      {
+        "id": "S1",
+        "events": [],
+        "close": 3,
+        "policy": "first",
+        "expected": {
+          "state": "no_speech",
+          "selected": []
+        },
+        "actual": {
+          "state": "no_speech",
+          "selected": []
+        }
+      },
+      {
+        "id": "S2",
+        "events": [
+          {
+            "id": "A",
+            "t": 1
+          },
+          {
+            "id": "B",
+            "t": 2
+          },
+          {
+            "id": "C",
+            "t": 3
+          }
+        ],
+        "close": 1,
+        "policy": "first",
+        "expected": {
+          "state": "one_sentence",
+          "selected": [
+            "A"
+          ]
+        },
+        "actual": {
+          "state": "one_sentence",
+          "selected": [
+            "A"
+          ]
+        }
+      },
+      {
+        "id": "S3",
+        "events": [
+          {
+            "id": "A",
+            "t": 1
+          },
+          {
+            "id": "B",
+            "t": 2
+          },
+          {
+            "id": "C",
+            "t": 3
+          }
+        ],
+        "close": 2,
+        "policy": "last",
+        "expected": {
+          "state": "two_sentence_pair",
+          "selected": [
+            "A",
+            "B"
+          ]
+        },
+        "actual": {
+          "state": "two_sentence_pair",
+          "selected": [
+            "A",
+            "B"
+          ]
+        }
+      },
+      {
+        "id": "S4",
+        "events": [
+          {
+            "id": "A",
+            "t": 1
+          },
+          {
+            "id": "B",
+            "t": 2
+          },
+          {
+            "id": "C",
+            "t": 3
+          }
+        ],
+        "close": 3,
+        "policy": "first",
+        "expected": {
+          "state": "one_of_many",
+          "selected": [
+            "A"
+          ]
+        },
+        "actual": {
+          "state": "one_of_many",
+          "selected": [
+            "A"
+          ]
+        }
+      },
+      {
+        "id": "S5",
+        "events": [
+          {
+            "id": "A",
+            "t": 1
+          },
+          {
+            "id": "B",
+            "t": 2
+          },
+          {
+            "id": "C",
+            "t": 3
+          }
+        ],
+        "close": 3,
+        "policy": "last",
+        "expected": {
+          "state": "one_of_many",
+          "selected": [
+            "C"
+          ]
+        },
+        "actual": {
+          "state": "one_of_many",
+          "selected": [
+            "C"
+          ]
+        }
+      },
+      {
+        "id": "S6",
+        "events": [
+          {
+            "id": "A",
+            "t": 1
+          },
+          {
+            "id": "B",
+            "t": 2
+          },
+          {
+            "id": "C",
+            "t": 3
+          }
+        ],
+        "close": 3,
+        "policy": "unfixed",
+        "expected": {
+          "state": "unresolved_choice",
+          "selected": [
+            "A",
+            "C"
+          ]
+        },
+        "actual": {
+          "state": "unresolved_choice",
+          "selected": [
+            "A",
+            "C"
+          ]
+        }
+      },
+      {
+        "id": "S7",
+        "events": [
+          {
+            "id": "A",
+            "t": 1
+          },
+          {
+            "id": "B",
+            "t": 2
+          },
+          {
+            "id": "C",
+            "t": 3
+          },
+          {
+            "id": "D",
+            "t": 4
+          }
+        ],
+        "close": 3,
+        "policy": "last",
+        "expected": {
+          "state": "one_of_many",
+          "selected": [
+            "C"
+          ]
+        },
+        "actual": {
+          "state": "one_of_many",
+          "selected": [
+            "C"
+          ]
+        }
+      },
+      {
+        "id": "S8",
+        "events": [
+          {
+            "id": "A",
+            "t": 1
+          },
+          {
+            "id": "B",
+            "t": 2
+          },
+          {
+            "id": "C",
+            "t": 3
+          },
+          {
+            "id": "D",
+            "t": 4
+          }
+        ],
+        "close": 4,
+        "policy": "last",
+        "expected": {
+          "state": "one_of_many",
+          "selected": [
+            "D"
+          ]
+        },
+        "actual": {
+          "state": "one_of_many",
+          "selected": [
+            "D"
+          ]
+        }
+      },
+      {
+        "id": "S9",
+        "events": [
+          {
+            "id": "A",
+            "t": 1
+          },
+          {
+            "id": "B",
+            "t": 2
+          },
+          {
+            "id": "C",
+            "t": 3
+          },
+          {
+            "id": "D",
+            "t": 4
+          }
+        ],
+        "close": 4,
+        "policy": "first",
+        "expected": {
+          "state": "one_of_many",
+          "selected": [
+            "A"
+          ]
+        },
+        "actual": {
+          "state": "one_of_many",
+          "selected": [
+            "A"
+          ]
+        }
+      },
+      {
+        "id": "S10",
+        "events": [
+          {
+            "id": "A",
+            "t": 1
+          },
+          {
+            "id": "B",
+            "t": 2
+          },
+          {
+            "id": "C",
+            "t": 3
+          }
+        ],
+        "close": null,
+        "policy": "last",
+        "expected": {
+          "state": "window_open",
+          "selected": []
+        },
+        "actual": {
+          "state": "window_open",
+          "selected": []
+        }
+      },
+      {
+        "id": "S11",
+        "events": [
+          {
+            "id": "A",
+            "t": 1
+          },
+          {
+            "id": "B",
+            "t": 1
+          }
+        ],
+        "close": 3,
+        "policy": "first",
+        "expected": {
+          "state": "order_unknown",
+          "selected": []
+        },
+        "actual": {
+          "state": "order_unknown",
+          "selected": []
+        }
+      }
+    ]
+  },
+  "externalContract": {
+    "scope": "现代单条件比较而非古籍规定次序；只在事类相关及可用信息条件下比较，不给权重",
+    "criteria": [
+      "near",
+      "early",
+      "clear",
+      "attention"
+    ],
+    "pool": [
+      {
+        "id": "X",
+        "relevant": true,
+        "available": true,
+        "near": true,
+        "early": false,
+        "clear": true,
+        "attention": false
+      },
+      {
+        "id": "Y",
+        "relevant": true,
+        "available": true,
+        "near": false,
+        "early": true,
+        "clear": true,
+        "attention": true
+      },
+      {
+        "id": "Z",
+        "relevant": false,
+        "available": true,
+        "near": true,
+        "early": true,
+        "clear": true,
+        "attention": true
+      },
+      {
+        "id": "W",
+        "relevant": true,
+        "available": true,
+        "near": true,
+        "early": false,
+        "clear": true,
+        "attention": false
+      },
+      {
+        "id": "U",
+        "relevant": true,
+        "available": false,
+        "near": null,
+        "early": null,
+        "clear": null,
+        "attention": null
+      }
+    ],
+    "fixtures": [
+      {
+        "id": "E1",
+        "criterion": "near",
+        "expected": {
+          "state": "tie",
+          "ids": [
+            "X",
+            "W"
+          ],
+          "unknown": []
+        },
+        "actual": {
+          "state": "tie",
+          "ids": [
+            "X",
+            "W"
+          ],
+          "unknown": []
+        }
+      },
+      {
+        "id": "E2",
+        "criterion": "early",
+        "expected": {
+          "state": "unique",
+          "ids": [
+            "Y"
+          ],
+          "unknown": []
+        },
+        "actual": {
+          "state": "unique",
+          "ids": [
+            "Y"
+          ],
+          "unknown": []
+        }
+      },
+      {
+        "id": "E3",
+        "criterion": "clear",
+        "expected": {
+          "state": "tie",
+          "ids": [
+            "X",
+            "Y",
+            "W"
+          ],
+          "unknown": []
+        },
+        "actual": {
+          "state": "tie",
+          "ids": [
+            "X",
+            "Y",
+            "W"
+          ],
+          "unknown": []
+        }
+      },
+      {
+        "id": "E4",
+        "criterion": "attention",
+        "expected": {
+          "state": "unique",
+          "ids": [
+            "Y"
+          ],
+          "unknown": []
+        },
+        "actual": {
+          "state": "unique",
+          "ids": [
+            "Y"
+          ],
+          "unknown": []
+        }
+      },
+      {
+        "id": "E5",
+        "criterion": "unfixed",
+        "expected": {
+          "state": "policy_unfixed",
+          "ids": [
+            "X",
+            "Y",
+            "W"
+          ]
+        },
+        "actual": {
+          "state": "policy_unfixed",
+          "ids": [
+            "X",
+            "Y",
+            "W"
+          ]
+        }
+      },
+      {
+        "id": "E6",
+        "criterion": "near",
+        "extra": [
+          {
+            "id": "K",
+            "relevant": true,
+            "available": true,
+            "near": null
+          }
+        ],
+        "expected": {
+          "state": "criterion_unknown",
+          "ids": [
+            "X",
+            "W"
+          ],
+          "unknown": [
+            "K"
+          ]
+        },
+        "actual": {
+          "state": "criterion_unknown",
+          "ids": [
+            "X",
+            "W"
+          ],
+          "unknown": [
+            "K"
+          ]
+        }
+      }
+    ],
+    "limits": [
+      "同一条件有平局则保留候选，不按列表顺序任意取一",
+      "缺失可用属性不当否定；不因无可用候选宣称无闻见",
+      "事类相关性为人工假设字段，非自动分类器",
+      "此轮单条件策略仅作为可比较研究基线，不排斥预先登记多条件方法"
+    ]
+  },
+  "checks": {
+    "actual_js_checks": 21,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "S1",
+        "pass": true
+      },
+      {
+        "id": "S2",
+        "pass": true
+      },
+      {
+        "id": "S3",
+        "pass": true
+      },
+      {
+        "id": "S4",
+        "pass": true
+      },
+      {
+        "id": "S5",
+        "pass": true
+      },
+      {
+        "id": "S6",
+        "pass": true
+      },
+      {
+        "id": "S7",
+        "pass": true
+      },
+      {
+        "id": "S8",
+        "pass": true
+      },
+      {
+        "id": "S9",
+        "pass": true
+      },
+      {
+        "id": "S10",
+        "pass": true
+      },
+      {
+        "id": "S11",
+        "pass": true
+      },
+      {
+        "id": "E1",
+        "pass": true
+      },
+      {
+        "id": "E2",
+        "pass": true
+      },
+      {
+        "id": "E3",
+        "pass": true
+      },
+      {
+        "id": "E4",
+        "pass": true
+      },
+      {
+        "id": "E5",
+        "pass": true
+      },
+      {
+        "id": "E6",
+        "pass": true
+      },
+      {
+        "id": "M1",
+        "pass": true
+      },
+      {
+        "id": "M2",
+        "pass": true
+      },
+      {
+        "id": "M3",
+        "pass": true
+      },
+      {
+        "id": "M4",
+        "pass": true
+      }
+    ],
+    "scope": "合成记录选择及窗口封存的逻辑测试，非术理验证、非真实占验"
+  },
+  "limits": [
+    "本轮两既有来源三组电子录文，无古籍原页、无新独立古本。",
+    "B124/B224庆应/韩国句式异文仅核读仓库旧报告，不当现场见证。",
+    "不能依据候选较少断言更准确，也不将多句首/末设为正式默认。",
+    "不重计B241停止统计、B224分段枚举；未执行试验，软件冻结、私人余项不变。",
+    "首工具UTC及NEXT独立摘要未采。"
+  ],
+  "next": "B346现场维基卷一二及舒淡卷二既有录文，6条限定、11话语闭窗情境、6外应单条件情境及4变形检查共21形式检查；闭窗后追加不改旧输入，延长闭窗可改变末句，首末策略不可跨一/两/多句硬套；事类过滤、四条件、平局及未知分开，无固定优先。B124/B224三本异文仅旧记录，原页0，不重计旧枚举。下一轮优先具体新问题：卷三《占卜十应诀》正应、互应、变应、方应与同一物象多角色的参照及端点差异，核已登记Q0044/Q0049与实际原文，避免重复B293/B296等旧成果；若无新证转其他未决。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}
