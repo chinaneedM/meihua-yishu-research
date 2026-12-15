@@ -1,0 +1,287 @@
+{
+  "schema": "meihua-postal-count-witness-communication-context-b406",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "7d4d9f2ae2b3bf69f808d7b3ed27f0cf6825f918",
+    "tree": "d395378abb5328b37f0e37b614fcbcba2b6d201d",
+    "tree_entries": 902,
+    "open_pr": 0,
+    "ci": [
+      49474233703,
+      49474233435
+    ],
+    "conclusion": "success",
+    "recovery_job": 152301803053,
+    "bindingsMatched": 8,
+    "paths": 883,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "737a98223a1f5d8577d0b5d070a924a7bc134d14332cb8f79ef1df58d560a7b6",
+    "scope": "精确HEAD双CI、恢复日志、完整树、八绑定、工作路径、完整NEXT及4 P0问题核对；同对话协议依前轮实读；未独立重算摘要。"
+  },
+  "prior_dependencies": [
+    "B346",
+    "B387",
+    "B404",
+    "B405"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0765",
+      "locator": "turn299389view1 L147,152",
+      "scope": "当前电子录文总数及三分项重新核实，oldid2604210。"
+    },
+    {
+      "id": "MH-S-0006",
+      "locator": "turn299389view0 L528–557,588",
+      "scope": "卷二动物、静物、言语、声音、写字及动静，区分语义、发声材质、传统物兆及观察条件；不把相邻条款视同一种取象。"
+    },
+    {
+      "id": "MH-S-0769",
+      "locator": "turn577036view0 L156,169",
+      "scope": "四库本电子录文，总数1639及水260陆1297兼86；oldid737716。与通行录文同值，未核书影或录文谱系。"
+    },
+    {
+      "id": "MH-S-0770",
+      "locator": "turn907913view1 L87–91",
+      "scope": "正文总数1639，所取页面未展示分项小注；缺分项不作相反异文或独立版本证据。"
+    },
+    {
+      "id": "MH-S-0771",
+      "locator": "turn299389view2 L212",
+      "scope": "另书所载总数1639，史料依赖未判定；不能据此确定唐六典分项哪一项有误。"
+    },
+    {
+      "id": "MH-S-0772",
+      "locator": "turn865069view1 L36–39",
+      "scope": "馆方说明1780年自热河签发，紧急传递凭证及交投义务、延误责任；命令与实际送达记录不同，未目验原件图。"
+    }
+  ],
+  "new_sources": [
+    "MH-S-0769",
+    "MH-S-0770",
+    "MH-S-0771",
+    "MH-S-0772"
+  ],
+  "rechecked_sources": [
+    "MH-S-0765",
+    "MH-S-0006"
+  ],
+  "counts": [
+    {
+      "id": "W1",
+      "source": "MH-S-0765",
+      "total": 1639,
+      "water": 260,
+      "land": 1297,
+      "mixed": 86,
+      "sum": 1643,
+      "difference": 4
+    },
+    {
+      "id": "W2",
+      "source": "MH-S-0769",
+      "total": 1639,
+      "water": 260,
+      "land": 1297,
+      "mixed": 86,
+      "sum": 1643,
+      "difference": 4
+    },
+    {
+      "id": "W3",
+      "source": "MH-S-0770",
+      "total": 1639,
+      "water": null,
+      "land": null,
+      "mixed": null,
+      "sum": null,
+      "difference": null
+    },
+    {
+      "id": "W4",
+      "source": "MH-S-0771",
+      "total": 1639,
+      "water": null,
+      "land": null,
+      "mixed": null,
+      "sum": null,
+      "difference": null
+    }
+  ],
+  "rows": [
+    {
+      "id": "C1",
+      "scenario": "接到语音通话",
+      "observation": "实际听到内容",
+      "axis": "语义",
+      "limit": "未证明其内容真实",
+      "kind": "synthetic",
+      "assignedTrigram": null
+    },
+    {
+      "id": "C2",
+      "scenario": "收到铃声提醒",
+      "observation": "仅提示音",
+      "axis": "声音",
+      "limit": "未读消息内容",
+      "kind": "synthetic",
+      "assignedTrigram": null
+    },
+    {
+      "id": "C3",
+      "scenario": "手机播放预录语音",
+      "observation": "可辨语义及音声",
+      "axis": "媒介转播",
+      "limit": "发声时刻与播放时刻分离",
+      "kind": "synthetic",
+      "assignedTrigram": null
+    },
+    {
+      "id": "C4",
+      "scenario": "屏幕显示未发送草稿",
+      "observation": "文字内容",
+      "axis": "显示/文书",
+      "limit": "发送未发生",
+      "kind": "synthetic",
+      "assignedTrigram": null
+    },
+    {
+      "id": "C5",
+      "scenario": "信息已发但尚未到达",
+      "observation": "发送事件",
+      "axis": "传输",
+      "limit": "接收未发生",
+      "kind": "synthetic",
+      "assignedTrigram": null
+    },
+    {
+      "id": "C6",
+      "scenario": "消息已到达未阅读",
+      "observation": "到达事件",
+      "axis": "传输",
+      "limit": "阅读未发生",
+      "kind": "synthetic",
+      "assignedTrigram": null
+    },
+    {
+      "id": "C7",
+      "scenario": "已读未回应",
+      "observation": "阅读事件",
+      "axis": "沟通状态",
+      "limit": "未发生回复",
+      "kind": "synthetic",
+      "assignedTrigram": null
+    },
+    {
+      "id": "C8",
+      "scenario": "收到错误内容或误投",
+      "observation": "到达事件",
+      "axis": "对象/内容",
+      "limit": "不等成功传达预期信息",
+      "kind": "synthetic",
+      "assignedTrigram": null
+    },
+    {
+      "id": "C9",
+      "scenario": "火票命令接递",
+      "observation": "馆方记载的命令",
+      "axis": "授权/时限",
+      "limit": "不证实际到达",
+      "kind": "historical_catalog_context",
+      "assignedTrigram": null
+    }
+  ],
+  "checks": [
+    {
+      "id": "counts_1",
+      "pass": true
+    },
+    {
+      "id": "counts_2",
+      "pass": true
+    },
+    {
+      "id": "missing_not_zero",
+      "pass": true
+    },
+    {
+      "id": "total_consistent",
+      "pass": true
+    },
+    {
+      "id": "unique",
+      "pass": true
+    },
+    {
+      "id": "no_assignment",
+      "pass": true
+    },
+    {
+      "id": "content_vs_sound",
+      "pass": true
+    },
+    {
+      "id": "recording_time",
+      "pass": true
+    },
+    {
+      "id": "draft_not_send",
+      "pass": true
+    },
+    {
+      "id": "send_not_receive",
+      "pass": true
+    },
+    {
+      "id": "arrival_not_read",
+      "pass": true
+    },
+    {
+      "id": "read_not_reply",
+      "pass": true
+    },
+    {
+      "id": "misdelivery",
+      "pass": true
+    },
+    {
+      "id": "command_not_completion",
+      "pass": true
+    }
+  ],
+  "findings": [
+    "通行及四库本电子录文同载差额，两个网页并不等于两个独立实物。识典SK1116可读正文总数，未见分项，不能用缺失数值强行对齐。新唐书卷46亦载总数，不证明具体分项正确。",
+    "若仅假设四数中一项误写且三类互斥，则可能分别为总数1643、水256、陆1293或兼82；纯算术候选无版本证据，全部不采作定文。",
+    "梅花言语之应按可辨事绪，不论卦象；声音之应包含发声材质与情绪、物声传统象征。笔砚文书属静物例；不能直接把电子设备材质代替消息语义。",
+    "火票的文书、授权、紧急等级、接递与实际交投不是同一事件；现代通信类比只作功能及事件定义。",
+    "手机通知、文字、直播声音与录音、发送、到达、阅读、回复及正确对象可独立；不从同一消息多个状态或媒介特征增加独立占验计数。"
+  ],
+  "accessFailures": [
+    {
+      "url": "https://www.suiempire.com/downloads/tld.pdf#page=184",
+      "receipt": "turn632312view0 L15750–15755; turn577036view1",
+      "result": "提取文本明显错乱，零基183截图失败，不能读原页或分项。仅线索。"
+    },
+    {
+      "url": "https://www.digital.archives.go.jp/file/en/1067257",
+      "receipt": "turn629980search17; turn138216view0",
+      "result": "检索馆目线索，直开失败，不计原页。"
+    },
+    {
+      "url": "https://www.shidianguji.com/zh/book/NGJ892411999015549118800/chapter/1lm1uq8ouv9km",
+      "receipt": "turn865069view0 L510–518",
+      "result": "实际取得残缺提取层，总数末尾及分项不完整，不计有效独立数字见证。"
+    }
+  ],
+  "limits": [
+    "4组数字是文本记录，不代表四独立版本；新来源4项均非原图，数字疑点未裁。",
+    "9情境中8合成、1馆目历史语境；14检查仅整数运算及内部一致性，不是占验或古籍校勘结论。",
+    "B346/B404旧成果不重计。未验证现代归卦、古今通信方式预测效果、直接传承；未改软件、私人进度或其他仓。"
+  ],
+  "next": "下一轮优先核通信媒介中远信意象的早期文献语境（鸿雁、鱼书、书信等以实际取得文本为准），区分传说、文学典故、现实通信制度与占辞，既有动物外应B387、文书B404、声音B346及本批先核避免重计。唐六典数字仅在新合法原页或明确校勘证据出现后重开；影印PDF截图失败与档案入口失败保留，不重复无增量检索。"
+}
