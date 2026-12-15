@@ -1,0 +1,259 @@
+{
+  "schema": "meihua-taibu-method-and-task-classification-b495",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "a0532b7f61c86d5767c0e0d02227f1d82d4c1ac6",
+    "tree": "ce25ca4a24942dae1d3acad07eeac7d54ca7b3be",
+    "ci": [
+      49573075270,
+      49573075210
+    ],
+    "recovery_job": 152643594714,
+    "receipt": {
+      "bindings": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "117598e9fea6055547dedc4bd8da5b9f459fd0a5",
+        "docs/OPEN-QUESTIONS-R1.json": "272b32b4e688237f243782ba4a48ee52d2a34d9d",
+        "docs/SOURCE-REGISTRY-R1.json": "0ab6d3b64dcb7a07a3d26c043314e26ef40a6958",
+        "docs/CASE-REGISTRY-R1.json": "b1e3250a8b29a1613baff0b0aedfc668c157ae29",
+        "docs/PROJECT-CHARTER-R1.md": "4bcc6c336c61e3801515d3f69e7e71aeb405e857",
+        "docs/RESEARCH-ROADMAP-R1.md": "27b564980806abe7e034372f1a3a3289564f8cf1",
+        "docs/PROJECT-CONTINUITY-PROTOCOL-R1.md": "a0a59ba07ae7fee1621599f977cc3f545068949c",
+        "docs/PROJECT-CONTINUITY-PROTOCOL-R2.md": "3c7a17792a416ba7d128b5be6735528d90a4eb27"
+      },
+      "next_sha256": "2f66e550775c9a3b31c2a95c831ed236cce2a617563168af78577caad3bd8f5e",
+      "next_codepoints": 58307,
+      "scope": "PATH_IDENTITY_LEDGER_COUNTS_AND_NEXT_DIGEST_ONLY"
+    }
+  },
+  "dependencies": [
+    "B211",
+    "B478",
+    "B492",
+    "B494"
+  ],
+  "correction": "B494勘误：上一轮可见工具记录没有其所报外部web取证，撤回B494当轮三幅影像及两新增来源实取、五旧来源复核的证据计数；保存原始记录，不将结构CI当外部证据。本轮实际重获庆应馆目turn616175view2、PDF turn876678view0及零基29/30/31 turn526875view0/1/2（两目标补验、一个邻篇），印面震‘學律呂’与巽‘法度’暂读可复核；唐六典14/21录文turn876678view1、turn486554view1支持制度区分及五课限。另重获明会典工匠段turn996852view1 L9–37、人社部数字职业turn996852view3 L25–27、周礼turn996852view4 L6；明史turn368907view1仅目录及太常寺等已展段，不追认钦天监目标细节。旧证据逐条按本轮实际范围恢复，不倒填旧轮。",
+  "summary": "B495在B211十八占矩阵之外新增唐六典卷14太卜署分类对照；实核通行录文L213–214及四库录文L318–323。太卜署四法龟、兆、易、式，与式下三式、阴阳杂占九类、历注与禄命各六义属于不同层级；易四十九策十八变与梅花单动爻起卦不得合并。九类与梅花十八占五直接主题对应（婚姻、生产、屋宅、疾病、坟墓，均不表示算法或端点相同）；拜官与求名仅部分对应，历注、祠祭、禄命未见同名独立类。通行/四库录文三项显著异文太一/太乙、避魂/游魂、刻十二神/刻十二辰，未获原影不校定。六壬固定HEAD 02c1b264329ef7772b9b7b7340a1e528db4058c4 SESSION-2329 已考太卜制度和权限，复用同段证据并新增梅花分类语境比较，不重复算独立证据；未写其他仓。",
+  "evidence": {
+    "keio": {
+      "catalog": "turn616175view2",
+      "pdf": "turn876678view0",
+      "pages": [
+        {
+          "zero_based": 29,
+          "ref": "turn526875view0",
+          "role": "repair"
+        },
+        {
+          "zero_based": 30,
+          "ref": "turn526875view1",
+          "role": "repair"
+        },
+        {
+          "zero_based": 31,
+          "ref": "turn526875view2",
+          "role": "context"
+        }
+      ]
+    },
+    "taibu": [
+      "turn485268view0 L213–214",
+      "turn174669view0 L318–323"
+    ],
+    "meihua": "turn831158view0 L55–82",
+    "rechecked": [
+      "MH-S-0036",
+      "MH-S-0968",
+      "MH-S-0969",
+      "MH-S-0963",
+      "MH-S-0964",
+      "MH-S-0965",
+      "MH-S-0042",
+      "MH-S-0006"
+    ],
+    "new_sources": [
+      "MH-S-0970"
+    ]
+  },
+  "classification": {
+    "methods": [
+      "龟",
+      "兆",
+      "易",
+      "式"
+    ],
+    "shi": [
+      "雷公",
+      "太一/太乙",
+      "六壬"
+    ],
+    "task_mapping": [
+      {
+        "taibu": "嫁娶",
+        "meihua": "婚姻",
+        "relation": "direct_topic"
+      },
+      {
+        "taibu": "生產",
+        "meihua": "生產",
+        "relation": "direct_topic"
+      },
+      {
+        "taibu": "歷註",
+        "meihua": null,
+        "relation": "no_independent_named_category"
+      },
+      {
+        "taibu": "屋宅",
+        "meihua": "家宅/屋舍",
+        "relation": "direct_topic"
+      },
+      {
+        "taibu": "祿命",
+        "meihua": null,
+        "relation": "no_independent_named_category"
+      },
+      {
+        "taibu": "拜官",
+        "meihua": "求名",
+        "relation": "partial_topic"
+      },
+      {
+        "taibu": "祠祭",
+        "meihua": null,
+        "relation": "no_independent_named_category"
+      },
+      {
+        "taibu": "發病",
+        "meihua": "疾病",
+        "relation": "direct_topic"
+      },
+      {
+        "taibu": "殯葬",
+        "meihua": "墳墓",
+        "relation": "direct_topic"
+      }
+    ],
+    "method_examples": {
+      "zhao": {
+        "sticks": 36,
+        "changes": 6
+      },
+      "yi": {
+        "sticks": 49,
+        "changes": 18
+      }
+    },
+    "variants": [
+      {
+        "field": "式名",
+        "ordinary": "太一式",
+        "siku": "太乙式"
+      },
+      {
+        "field": "八纯第六变",
+        "ordinary": "避魂",
+        "siku": "游魂"
+      },
+      {
+        "field": "式盘刻文",
+        "ordinary": "刻十二神",
+        "siku": "刻十二辰"
+      }
+    ]
+  },
+  "cross": {
+    "repository": "chinaneedM/daliuren-research",
+    "head": "02c1b264329ef7772b9b7b7340a1e528db4058c4",
+    "path": "study/SESSION-2329-TANG-LIUREN-INSTITUTIONAL-HISTORY-R1.md",
+    "local": "SRC0211/WIT4524、4530",
+    "relationship": "同作品同章同段录文证据，非独立见证；六壬已有制度分类及权限，本地新增九事项与十八占之主题比较；不跨仓写入或迁移算法。"
+  },
+  "checks": [
+    {
+      "name": "exact head binding",
+      "pass": true
+    },
+    {
+      "name": "NEXT length",
+      "pass": true
+    },
+    {
+      "name": "tree complete",
+      "pass": true
+    },
+    {
+      "name": "all parent paths exist",
+      "pass": true
+    },
+    {
+      "name": "work paths unique",
+      "pass": true
+    },
+    {
+      "name": "source count",
+      "pass": true
+    },
+    {
+      "name": "source IDs unique",
+      "pass": true
+    },
+    {
+      "name": "new URL unique",
+      "pass": true
+    },
+    {
+      "name": "80 open",
+      "pass": true
+    },
+    {
+      "name": "P0 unchanged",
+      "pass": true
+    },
+    {
+      "name": "four question updates",
+      "pass": true
+    },
+    {
+      "name": "cases unchanged",
+      "pass": true
+    },
+    {
+      "name": "software unchanged",
+      "pass": true
+    },
+    {
+      "name": "old NEXT preserved",
+      "pass": true
+    },
+    {
+      "name": "nine categories unique",
+      "pass": true
+    },
+    {
+      "name": "direct five",
+      "pass": true
+    },
+    {
+      "name": "partial one",
+      "pass": true
+    },
+    {
+      "name": "three unmatched",
+      "pass": true
+    },
+    {
+      "name": "three variants distinct",
+      "pass": true
+    },
+    {
+      "name": "prior images counted as repairs",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "两唐六典录文未核原影，同作品不算两个独立早期见证；术语及分类仅文本史，非预测有效性。",
+    "九类主题配对是研究者语义分类，屋宅一类与梅花家宅屋舍分设；殡葬与坟墓端点不同，直接主题对应不等规则相同。",
+    "完整NEXT原样保留及核长度，未独立重算摘要、逐项重读所有历史尾项。旧证据撤回范围及部分复验记录明确；无私人原稿复读、软件变更或其他仓写入。"
+  ],
+  "next": "B496回D/E/F/G矩阵，优先未覆盖的独立早本条款或可区分实例；太卜署制度与九类对照本阶段收束，原影及具体直接传承待新证据。B494外部计数以B495勘误及本轮真实补验为准，其他旧回执待证，不重复取页。全部旧NEXT、80开放、四P0、软件冻结、隐私边界保留。"
+}
