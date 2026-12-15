@@ -1,0 +1,434 @@
+{
+  "schema": "meihua-animal-omen-stem-and-event-scope-b387",
+  "date": "2026-12-15",
+  "base": "7c81e8eb1fee84ad6bd82cd2cf87fcfd4d5b5469",
+  "priorCI": {
+    "structure": 49459015173,
+    "recovery": 49459015167,
+    "job": 152251140440,
+    "receipt": "8 bindings,845 paths,709 sources,79 open,4 P0,1148 values/1376 pages PASS"
+  },
+  "priorDependencies": [
+    "B121",
+    "B163",
+    "B346",
+    "B386"
+  ],
+  "images": [
+    {
+      "source": "MH-S-0004",
+      "zero": 115,
+      "ref": "turn732505view1",
+      "role": "target",
+      "scope": "动物段完整、日晨不见及金木日/四日干；壬日有猪过"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 114,
+      "ref": "turn833277view2",
+      "role": "context",
+      "scope": "万物赋外应观察前后、血光孳畜"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 116,
+      "ref": "turn732505view2",
+      "role": "context",
+      "scope": "饮食篇乾马猪及四时食禄"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 96,
+      "ref": "turn732505view3",
+      "role": "context",
+      "scope": "畜养不宜乾兑克体、种植条件"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 109,
+      "ref": "turn833277view3",
+      "role": "context",
+      "scope": "体用生克之诀真水与猪血坎属生木轻重"
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "ref": "turn732505view0",
+      "loc": "卷三L272,277–282; 卷三L226见turn101396view0",
+      "scope": "动物各日、饮食食禄及外应真生轻重"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn833277view0",
+      "loc": "卷二L185–206",
+      "scope": "取象变通、易卦为主克应次之"
+    }
+  ],
+  "clauses": [
+    {
+      "id": "A1",
+      "time": "日晨",
+      "animal": [
+        "牛",
+        "羊",
+        "猪",
+        "犬"
+      ],
+      "mode": "不见",
+      "endpoint": "未独立明示",
+      "limit": "与金日遇之的关系及日晨作用域待证；不见不等未观测"
+    },
+    {
+      "id": "A2",
+      "time": "金日",
+      "animal": [
+        "牛",
+        "羊",
+        "猪",
+        "犬"
+      ],
+      "mode": "遇",
+      "endpoint": "六畜损",
+      "limit": "金日按庚辛仅代理；所见个体非必同受损对象"
+    },
+    {
+      "id": "A3",
+      "time": "木日",
+      "animal": [
+        "猪"
+      ],
+      "mode": "见",
+      "endpoint": "养猪成",
+      "limit": "木日按甲乙仅代理，养猪任务限定，不等其他事成"
+    },
+    {
+      "id": "A4",
+      "time": "庚日",
+      "animal": [
+        "鸡"
+      ],
+      "mode": "见鸡鸣",
+      "endpoint": "凶刃之杀（历史断语）",
+      "limit": "不推实际人畜伤害；不可自动扩辛"
+    },
+    {
+      "id": "A5",
+      "time": "丁日",
+      "animal": [
+        "羊"
+      ],
+      "mode": "过",
+      "endpoint": "同上",
+      "limit": "不可自动扩丙"
+    },
+    {
+      "id": "A6",
+      "time": "己日",
+      "animal": [
+        "马"
+      ],
+      "mode": "来",
+      "endpoint": "食禄",
+      "limit": "不可自动扩戊；食禄不等实际食肉"
+    },
+    {
+      "id": "A7",
+      "time": "壬日",
+      "animal": [
+        "猪"
+      ],
+      "mode": "过",
+      "endpoint": "食禄",
+      "limit": "文明有猪过、维基省有；不可自动扩癸"
+    }
+  ],
+  "findings": [
+    "同一动物在不同日条件对应不同文本端点，猪见于木日养猪、金日六畜损、壬日食禄，不能把猪固定作一种吉凶。",
+    "金木日与具体日干的语法粒度不同；以天干五行分组只作研究代理。具体日干的同元素邻干并未被原文授权。",
+    "原文见鸡鸣的语义可能兼视觉与听觉，不裁观察通道；模型用call代理，仅区分鸣与单纯见；来、过、遇可能交叠，不把合成标签的互斥性当作原典要求。",
+    "日晨不见没有确定的独立断语；未观察、观察后未见、观察见到不能合并。外应之猪象坎而生木轻重条仍以体为参照，不能倒推日干规则源流；畜养乾兑克体属于卦内规则，食禄与损失不互推。"
+  ],
+  "cases": [
+    {
+      "x": {
+        "stem": "甲",
+        "animal": "猪",
+        "mode": "encounter",
+        "task": "pig_raising"
+      },
+      "expected": {
+        "out": [
+          "WOOD_PIG"
+        ],
+        "taskMatch": true
+      },
+      "actual": {
+        "out": [
+          "WOOD_PIG"
+        ],
+        "taskMatch": true
+      },
+      "pass": true
+    },
+    {
+      "x": {
+        "stem": "乙",
+        "animal": "猪",
+        "mode": "encounter",
+        "task": "other"
+      },
+      "expected": {
+        "out": [
+          "WOOD_PIG"
+        ],
+        "taskMatch": false
+      },
+      "actual": {
+        "out": [
+          "WOOD_PIG"
+        ],
+        "taskMatch": false
+      },
+      "pass": true
+    },
+    {
+      "x": {
+        "stem": "庚",
+        "animal": "猪",
+        "mode": "encounter",
+        "task": "other"
+      },
+      "expected": {
+        "out": [
+          "GOLD_GROUP"
+        ],
+        "taskMatch": null
+      },
+      "actual": {
+        "out": [
+          "GOLD_GROUP"
+        ],
+        "taskMatch": null
+      },
+      "pass": true
+    },
+    {
+      "x": {
+        "stem": "辛",
+        "animal": "羊",
+        "mode": "encounter",
+        "task": "other"
+      },
+      "expected": {
+        "out": [
+          "GOLD_GROUP"
+        ],
+        "taskMatch": null
+      },
+      "actual": {
+        "out": [
+          "GOLD_GROUP"
+        ],
+        "taskMatch": null
+      },
+      "pass": true
+    },
+    {
+      "x": {
+        "stem": "庚",
+        "animal": "鸡",
+        "mode": "call",
+        "task": "other"
+      },
+      "expected": {
+        "out": [
+          "GENG_CALL"
+        ],
+        "taskMatch": null
+      },
+      "actual": {
+        "out": [
+          "GENG_CALL"
+        ],
+        "taskMatch": null
+      },
+      "pass": true
+    },
+    {
+      "x": {
+        "stem": "辛",
+        "animal": "鸡",
+        "mode": "call",
+        "task": "other"
+      },
+      "expected": {
+        "out": [],
+        "taskMatch": null
+      },
+      "actual": {
+        "out": [],
+        "taskMatch": null
+      },
+      "pass": true
+    },
+    {
+      "x": {
+        "stem": "丁",
+        "animal": "羊",
+        "mode": "passing",
+        "task": "other"
+      },
+      "expected": {
+        "out": [
+          "DING_PASS"
+        ],
+        "taskMatch": null
+      },
+      "actual": {
+        "out": [
+          "DING_PASS"
+        ],
+        "taskMatch": null
+      },
+      "pass": true
+    },
+    {
+      "x": {
+        "stem": "丙",
+        "animal": "羊",
+        "mode": "passing",
+        "task": "other"
+      },
+      "expected": {
+        "out": [],
+        "taskMatch": null
+      },
+      "actual": {
+        "out": [],
+        "taskMatch": null
+      },
+      "pass": true
+    },
+    {
+      "x": {
+        "stem": "己",
+        "animal": "马",
+        "mode": "coming",
+        "task": "other"
+      },
+      "expected": {
+        "out": [
+          "JI_COMING"
+        ],
+        "taskMatch": null
+      },
+      "actual": {
+        "out": [
+          "JI_COMING"
+        ],
+        "taskMatch": null
+      },
+      "pass": true
+    },
+    {
+      "x": {
+        "stem": "戊",
+        "animal": "马",
+        "mode": "coming",
+        "task": "other"
+      },
+      "expected": {
+        "out": [],
+        "taskMatch": null
+      },
+      "actual": {
+        "out": [],
+        "taskMatch": null
+      },
+      "pass": true
+    },
+    {
+      "x": {
+        "stem": "壬",
+        "animal": "猪",
+        "mode": "passing",
+        "task": "other"
+      },
+      "expected": {
+        "out": [
+          "REN_PASS"
+        ],
+        "taskMatch": null
+      },
+      "actual": {
+        "out": [
+          "REN_PASS"
+        ],
+        "taskMatch": null
+      },
+      "pass": true
+    },
+    {
+      "x": {
+        "stem": "癸",
+        "animal": "猪",
+        "mode": "passing",
+        "task": "other"
+      },
+      "expected": {
+        "out": [],
+        "taskMatch": null
+      },
+      "actual": {
+        "out": [],
+        "taskMatch": null
+      },
+      "pass": true
+    },
+    {
+      "x": {
+        "stem": "庚",
+        "animal": "鸡",
+        "mode": "seen_only",
+        "task": "other"
+      },
+      "expected": {
+        "out": [],
+        "taskMatch": null
+      },
+      "actual": {
+        "out": [],
+        "taskMatch": null
+      },
+      "pass": true
+    },
+    {
+      "x": {
+        "stem": "庚",
+        "animal": null,
+        "mode": "not_observed",
+        "task": "other"
+      },
+      "expected": {
+        "out": [],
+        "taskMatch": null
+      },
+      "actual": {
+        "out": [],
+        "taskMatch": null
+      },
+      "pass": true
+    }
+  ],
+  "checks": {
+    "actual_js_checks": 14,
+    "all_pass": true
+  },
+  "limits": [
+    "五幅同一文明本（1目标4上下文），无新独立古本；维基录文非独立实物。未查得该动物段更早直接来源，未裁日晨及金木日口径。",
+    "14人为情境仅按显式标签匹配，不是古法默认算法、真实预测或动物健康判断；未匹配只代表当前条款未覆盖。",
+    "软件、私人材料及其他仓不变；首工具UTC未采，CHAT稳定未验。"
+  ],
+  "next": "B387实际web文明114/115/116/96/109五幅（动物段1目标、4语境对照）及维基三L226/272/277–282、二L185–206入口。文明牛羊猪犬日晨不见、金日遇之六畜有损、木日见猪养猪必成、庚日见鸡鸣丁日见羊过、己日值马来壬日有猪过；维基壬日猪过省有，日晨断句和金木日究指干或其他口径未裁。按日干五行仅作条件代理，14情境14检查PASS，庚不自动扩辛、丁不扩丙、己不扩戊、壬不扩癸；观察事件动物与所问对象、见/鸣/过/来、损失/食禄/养猪成分离。猪属坎轻生木的外应条非养猪必成的证明，畜养卦内乾兑克体另层。无新独立古本及历史出处，不设默认。下一轮优先核同一万物赋‘逢财而有财，无财而无益’及‘又看元卦不可执一’与求财占、外应有无及事前观察窗口，重点区分见财物/原卦财象/实际入账和缺失状态；查B352/B346/B262等旧工作，若无新增语义转其他原典。保留B377日卦文明暂读之可也、维基有數及勘误；日辰操作数、姿态主体、比和日具体取期、行人候选日域、时序数字词义、姓名声音加数、兑材质优先未决；德聚堂/铸记、早本翼传天一阁TK322、三要灵经牛氏洞玄相宅及早本歌诀韩国正文、武侯书线、改闰历本仅新合法入口重开；月将仅跨术数文献关联不裁六壬换将；失物反馈设计未实施，现实寻人依真实调查及应急不作占卜定位；数量数系、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，私人余项仅实际可读才计，软件冻结。"
+}
