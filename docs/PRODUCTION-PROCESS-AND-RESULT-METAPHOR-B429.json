@@ -1,0 +1,379 @@
+{
+  "schema": "meihua-production-process-and-result-metaphor-b429",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "2f77ae4d7ac3553be1ef298e936928d1d8f733a4",
+    "tree": "cbd74dc59beb1e2a588c799e2ff8443f8e38299f",
+    "tree_entries": 948,
+    "open_pr": 0,
+    "ci": [
+      49497740482,
+      49497740412
+    ],
+    "recovery_job": 152380017670,
+    "conclusion": "success",
+    "bindingsMatched": 8,
+    "paths": 929,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "e2e392225c76682855e36333e9fcfa31cee46f84cc500ce7068c24dc07fc91d2",
+    "scope": "同对话八绑定与树核对、协议/章程等未变复用；完整NEXT程序读取及现行段实读，旧尾保持非逐项复审，摘要未独立重算；首次UTC未独立采集。"
+  },
+  "dependencies": [
+    "B335",
+    "B423",
+    "B427",
+    "B428"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0004",
+      "target": [
+        [
+          "turn238265view1",
+          77
+        ],
+        [
+          "turn238265view2",
+          78
+        ],
+        [
+          "turn238265view3",
+          79
+        ]
+      ]
+    },
+    {
+      "id": "MH-S-0006",
+      "locator": "turn630574view0 L440,451"
+    },
+    {
+      "id": "MH-S-0032",
+      "locator": "turn630574view1 L276,287"
+    },
+    {
+      "id": "MH-S-0830",
+      "locator": "turn417759view0 L123–145",
+      "scope": "耕田涉及土壤干湿、时令、初耕/转地深浅和耕后处理；耕作不等收获，古代农法非现代普适操作建议。"
+    },
+    {
+      "id": "MH-S-0831",
+      "locator": "turn630574view2 L115–116",
+      "scope": "结茧与丝质、地域做法、温湿通风及选种分开；历史工艺记述非实测。"
+    },
+    {
+      "id": "MH-S-0832",
+      "locator": "turn630574view3 L114–116",
+      "scope": "缫丝有寻绪、送丝、排匀、断后续接等工序及区域设备差异；非巧计必成或事务繁冗的效验证据。"
+    },
+    {
+      "id": "MH-S-0833",
+      "locator": "turn238265view0 L115–119",
+      "scope": "截竹仅为造纸前段，后有浸煮、洗舂、抄焙等；废纸再造区别于恢复原竹，非剖竿直接工艺证据。"
+    },
+    {
+      "id": "MH-S-0834",
+      "locator": "turn643607view1 L945–962,971",
+      "scope": "引诗经新台所得非所求、韩子引纲治吏、汉书结网更化及渔事叙述；类书转引未逐核原书，不证明梅花直接传承。"
+    }
+  ],
+  "new_sources": [
+    "MH-S-0830",
+    "MH-S-0831",
+    "MH-S-0832",
+    "MH-S-0833",
+    "MH-S-0834"
+  ],
+  "clauses": [
+    {
+      "id": "R1",
+      "observation": "耕田鋤地",
+      "verdict": "事勢必翻",
+      "scope": "变化不自动等成功；翻土动作类比是解释候选",
+      "ref": "turn238265view3"
+    },
+    {
+      "id": "R2",
+      "observation": "破竹剖竿",
+      "verdict": "事勢必順",
+      "scope": "顺势非所有工序必成功；未实核晋书原文",
+      "ref": "turn238265view3"
+    },
+    {
+      "id": "R3",
+      "observation": "蛛絲蠶繭",
+      "verdict": "巧計方成",
+      "scope": "蛛丝/蚕茧并列，不混同生物；结茧非缫丝",
+      "ref": "turn238265view3"
+    },
+    {
+      "id": "R4",
+      "observation": "繰絲（字形暂读）",
+      "verdict": "事務繁冗",
+      "scope": "维基繅絲、舒淡缫丝；工序解释候选",
+      "ref": "turn238265view1"
+    },
+    {
+      "id": "R5",
+      "observation": "裁衣服",
+      "verdict": "破後方成",
+      "scope": "裁开与成衣是不同节点，不把所有破坏当成建设",
+      "ref": "turn238265view2"
+    },
+    {
+      "id": "R6",
+      "observation": "造瓦器",
+      "verdict": "成後乃破",
+      "scope": "原典不明具体破的时点和成因；B423旧瓦工艺不重计",
+      "ref": "turn238265view2"
+    },
+    {
+      "id": "R7",
+      "observation": "張網",
+      "verdict": "摸之以空",
+      "scope": "文明網、舒淡网、维基綱；不裁祖本，不以网眼空等捕获必空",
+      "ref": "turn238265view2; turn630574view0 L440; turn630574view1 L276"
+    },
+    {
+      "id": "R8",
+      "observation": "奕棋（字形暂读）",
+      "verdict": "取之以計",
+      "scope": "谋略与结果分离；不与蛛丝条自动合并",
+      "ref": "turn238265view2"
+    }
+  ],
+  "context": [
+    {
+      "id": "H1",
+      "source": "MH-S-0830",
+      "axis": "耕前土壤条件",
+      "limit": "耕田涉及土壤干湿、时令、初耕/转地深浅和耕后处理；耕作不等收获，古代农法非现代普适操作建议。"
+    },
+    {
+      "id": "H2",
+      "source": "MH-S-0830",
+      "axis": "初耕转地深浅及后续处理",
+      "limit": "耕田涉及土壤干湿、时令、初耕/转地深浅和耕后处理；耕作不等收获，古代农法非现代普适操作建议。"
+    },
+    {
+      "id": "H3",
+      "source": "MH-S-0831",
+      "axis": "结茧与种茧及丝质",
+      "limit": "结茧与丝质、地域做法、温湿通风及选种分开；历史工艺记述非实测。"
+    },
+    {
+      "id": "H4",
+      "source": "MH-S-0832",
+      "axis": "寻绪、断后续接与丝车",
+      "limit": "缫丝有寻绪、送丝、排匀、断后续接等工序及区域设备差异；非巧计必成或事务繁冗的效验证据。"
+    },
+    {
+      "id": "H5",
+      "source": "MH-S-0833",
+      "axis": "竹纸前段与后段",
+      "limit": "截竹仅为造纸前段，后有浸煮、洗舂、抄焙等；废纸再造区别于恢复原竹，非剖竿直接工艺证据。"
+    },
+    {
+      "id": "H6",
+      "source": "MH-S-0833",
+      "axis": "废纸再造不是恢复原竹",
+      "limit": "截竹仅为造纸前段，后有浸煮、洗舂、抄焙等；废纸再造区别于恢复原竹，非剖竿直接工艺证据。"
+    },
+    {
+      "id": "H7",
+      "source": "MH-S-0834",
+      "axis": "鱼网得鸿：目的与结果",
+      "limit": "引诗经新台所得非所求、韩子引纲治吏、汉书结网更化及渔事叙述；类书转引未逐核原书，不证明梅花直接传承。"
+    },
+    {
+      "id": "H8",
+      "source": "MH-S-0834",
+      "axis": "引纲与结网：方法及准备",
+      "limit": "引诗经新台所得非所求、韩子引纲治吏、汉书结网更化及渔事叙述；类书转引未逐核原书，不证明梅花直接传承。"
+    }
+  ],
+  "probes": [
+    {
+      "id": "S1",
+      "observation": "翻耕未播种",
+      "goal": "整地",
+      "stage": "in_progress",
+      "localActionSuccess": null,
+      "finalGoalSuccess": null,
+      "divinationOutcome": null
+    },
+    {
+      "id": "S2",
+      "observation": "已播种未收获",
+      "goal": "种植",
+      "stage": "in_progress",
+      "localActionSuccess": null,
+      "finalGoalSuccess": null,
+      "divinationOutcome": null
+    },
+    {
+      "id": "S3",
+      "observation": "竹竿顺利剖开",
+      "goal": "剖竹",
+      "stage": "completed",
+      "localActionSuccess": true,
+      "finalGoalSuccess": null,
+      "divinationOutcome": null
+    },
+    {
+      "id": "S4",
+      "observation": "竹片后续加工失败",
+      "goal": "造纸",
+      "stage": "failed",
+      "localActionSuccess": true,
+      "finalGoalSuccess": false,
+      "divinationOutcome": null
+    },
+    {
+      "id": "S5",
+      "observation": "蚕结茧完成",
+      "goal": "结茧",
+      "stage": "completed",
+      "localActionSuccess": true,
+      "finalGoalSuccess": null,
+      "divinationOutcome": null
+    },
+    {
+      "id": "S6",
+      "observation": "缫丝断后续接",
+      "goal": "治丝",
+      "stage": "in_progress",
+      "localActionSuccess": null,
+      "finalGoalSuccess": null,
+      "divinationOutcome": null
+    },
+    {
+      "id": "S7",
+      "observation": "裁布后缝制成功",
+      "goal": "制衣",
+      "stage": "completed",
+      "localActionSuccess": true,
+      "finalGoalSuccess": true,
+      "divinationOutcome": null
+    },
+    {
+      "id": "S8",
+      "observation": "误裁布料",
+      "goal": "制衣",
+      "stage": "failed",
+      "localActionSuccess": false,
+      "finalGoalSuccess": false,
+      "divinationOutcome": null
+    },
+    {
+      "id": "S9",
+      "observation": "设网尚未收网",
+      "goal": "捕捞",
+      "stage": "in_progress",
+      "localActionSuccess": null,
+      "finalGoalSuccess": null,
+      "divinationOutcome": null
+    },
+    {
+      "id": "S10",
+      "observation": "捕获非目标",
+      "goal": "捕捞",
+      "stage": "completed",
+      "localActionSuccess": true,
+      "finalGoalSuccess": false,
+      "divinationOutcome": null
+    },
+    {
+      "id": "S11",
+      "observation": "成功捕获目标",
+      "goal": "捕捞",
+      "stage": "completed",
+      "localActionSuccess": true,
+      "finalGoalSuccess": true,
+      "divinationOutcome": null
+    },
+    {
+      "id": "S12",
+      "observation": "只见网，状态未知",
+      "goal": "捕捞",
+      "stage": "unknown",
+      "localActionSuccess": null,
+      "finalGoalSuccess": null,
+      "divinationOutcome": null
+    }
+  ],
+  "checks": [
+    {
+      "id": "sourceUnique",
+      "pass": true
+    },
+    {
+      "id": "sourceCount",
+      "pass": true
+    },
+    {
+      "id": "clauseCount",
+      "pass": true
+    },
+    {
+      "id": "contextCount",
+      "pass": true
+    },
+    {
+      "id": "probeCount",
+      "pass": true
+    },
+    {
+      "id": "ploughNotHarvest",
+      "pass": true
+    },
+    {
+      "id": "localNotFinal",
+      "pass": true
+    },
+    {
+      "id": "cocoonNotCloth",
+      "pass": true
+    },
+    {
+      "id": "repairNotCompletion",
+      "pass": true
+    },
+    {
+      "id": "cutSuccessAndFailure",
+      "pass": true
+    },
+    {
+      "id": "netNotCaught",
+      "pass": true
+    },
+    {
+      "id": "nonTargetNotTarget",
+      "pass": true
+    },
+    {
+      "id": "unknownPreserved",
+      "pass": true
+    },
+    {
+      "id": "notFeedback",
+      "pass": true
+    },
+    {
+      "id": "noPathConflict",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "历史工艺解释候选非作者意图定论",
+    "合成情境非占验",
+    "无新独立古本",
+    "未核晋书杜预直接原文及裁衣专门工艺",
+    "软件冻结"
+  ],
+  "next": "B430优先三要拆字之应的石逢皮、笠漂水畔、二人夹木等视觉构字及观察布局：先查既有拆字研究及B342/B343/B424，比较物体组合、字形结构、方位顺序、正俗异体和简繁转换，不自动将字占起卦算法移入外应；优先实核文明卷二印26及测字文献同段，避免重复B342旧对照。保留張網/張綱、繰絲暂读、凉扇句读、媒介资格、四P0、时间月界、唐六典封存、软件冻结与全部旧未决。"
+}
