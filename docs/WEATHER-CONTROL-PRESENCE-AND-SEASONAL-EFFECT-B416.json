@@ -1,0 +1,596 @@
+{
+  "schema": "meihua-weather-control-presence-seasonal-effect-b416",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "fc88a62f374828d9800c4f67bfc9ac2bf7ae8121",
+    "tree": "caddc2d2487016983a527c04b32d0b3955ec21ae",
+    "tree_entries": 922,
+    "open_pr": 0,
+    "ci": [
+      49484609176,
+      49484609141
+    ],
+    "conclusion": "success",
+    "recovery_job": 152336150119,
+    "bindingsMatched": 8,
+    "paths": 903,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "fbdf3fa2d94fb1a2a317adb8ad70097dab79495f528f43c4b14290376bf0139f",
+    "scope": "精确HEAD、tree、日志、8绑定、完整NEXT/P0；摘要未独立重算，同对话协议同blob"
+  },
+  "dependencies": [
+    "B097",
+    "B184",
+    "B263",
+    "B282",
+    "B283",
+    "B284",
+    "B295",
+    "B368",
+    "B410",
+    "B415"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0004",
+      "locator": "文明卷二印10、36目标；37上下文；PDF零基63、89、90",
+      "refs": [
+        "turn486936view0",
+        "turn486936view1",
+        "turn486936view2"
+      ],
+      "scope": "秋冬震多无制、有巽佐之；体用论多则无风无雨不晴；衰旺论旺衰两组及体生克；印37内外论具体角色例子。印10雷止字形本轮仍暂读雷，未裁。"
+    },
+    {
+      "id": "MH-S-0006",
+      "locator": "turn821207view0 L265–266; turn821207view1 L572–583",
+      "scope": "天时占不分体用、体用论及衰旺论分别定位"
+    },
+    {
+      "id": "MH-S-0032",
+      "locator": "turn821207view3 L137",
+      "scope": "天时占秋冬震多无制及有巽佐之同录文，底本未证"
+    }
+  ],
+  "scope": [
+    {
+      "rule": "秋冬震多无制",
+      "task": "天时占",
+      "input": "震重复、秋冬、无制",
+      "unknown": "多阈值；无制指无克者还是克无效；作用范围",
+      "output": "非常雷候选"
+    },
+    {
+      "rule": "有巽佐之",
+      "task": "天时占",
+      "input": "巽出现",
+      "unknown": "承前是否要求震多无制；佐的旺衰与独立性",
+      "output": "风撼雷动候选"
+    },
+    {
+      "rule": "乾兑多则巽无风",
+      "task": "体用论天气例",
+      "input": "巽、乾兑多",
+      "unknown": "多阈值与旺衰条件；不直接转移为震规则",
+      "output": "无风候选"
+    },
+    {
+      "rule": "克体之卦气宜衰",
+      "task": "衰旺论体用",
+      "input": "体、克体之卦",
+      "unknown": "有效强度未定；天气专占无体用不能照搬角色",
+      "output": "克体不利程度定性"
+    }
+  ],
+  "formal": {
+    "bits": {
+      "乾": "111",
+      "兑": "110",
+      "离": "101",
+      "震": "100",
+      "巽": "011",
+      "坎": "010",
+      "艮": "001",
+      "坤": "000"
+    },
+    "lineOrder": "bottom_to_top",
+    "domain": 384,
+    "definitions": "重复震>=2为测试候选，不是原典阈值；乾兑出现即形式金克木关系，不是作用实际成立；五槽只合并本变未动侧；不计实际天气概率",
+    "stats": {
+      "repeatedZhen": 60,
+      "dedupRepeated": 24,
+      "by": [
+        {
+          "metal": 0,
+          "n": 26,
+          "withXun": 5,
+          "example": {
+            "u": "震",
+            "l": "坎",
+            "m": 3,
+            "p": [
+              [
+                "震",
+                "坎"
+              ],
+              [
+                "坎",
+                "离"
+              ],
+              [
+                "震",
+                "巽"
+              ]
+            ],
+            "z": 2,
+            "z5": 1,
+            "xun": 1,
+            "metal": 0,
+            "metal5": 0
+          }
+        },
+        {
+          "metal": 1,
+          "n": 22,
+          "withXun": 12,
+          "example": {
+            "u": "乾",
+            "l": "震",
+            "m": 4,
+            "p": [
+              [
+                "乾",
+                "震"
+              ],
+              [
+                "巽",
+                "艮"
+              ],
+              [
+                "巽",
+                "震"
+              ]
+            ],
+            "z": 2,
+            "z5": 1,
+            "xun": 2,
+            "metal": 1,
+            "metal5": 1
+          }
+        },
+        {
+          "metal": 2,
+          "n": 7,
+          "withXun": 5,
+          "example": {
+            "u": "乾",
+            "l": "震",
+            "m": 6,
+            "p": [
+              [
+                "乾",
+                "震"
+              ],
+              [
+                "巽",
+                "艮"
+              ],
+              [
+                "兑",
+                "震"
+              ]
+            ],
+            "z": 2,
+            "z5": 1,
+            "xun": 1,
+            "metal": 2,
+            "metal5": 2
+          }
+        },
+        {
+          "metal": 3,
+          "n": 4,
+          "withXun": 2,
+          "example": {
+            "u": "震",
+            "l": "乾",
+            "m": 1,
+            "p": [
+              [
+                "震",
+                "乾"
+              ],
+              [
+                "兑",
+                "乾"
+              ],
+              [
+                "震",
+                "巽"
+              ]
+            ],
+            "z": 2,
+            "z5": 1,
+            "xun": 1,
+            "metal": 3,
+            "metal5": 3
+          }
+        },
+        {
+          "metal": 4,
+          "n": 1,
+          "withXun": 0,
+          "example": {
+            "u": "震",
+            "l": "乾",
+            "m": 3,
+            "p": [
+              [
+                "震",
+                "乾"
+              ],
+              [
+                "兑",
+                "乾"
+              ],
+              [
+                "震",
+                "兑"
+              ]
+            ],
+            "z": 2,
+            "z5": 1,
+            "xun": 0,
+            "metal": 4,
+            "metal5": 4
+          }
+        },
+        {
+          "metal": 5,
+          "n": 0,
+          "withXun": 0,
+          "example": null
+        },
+        {
+          "metal": 6,
+          "n": 0,
+          "withXun": 0,
+          "example": null
+        }
+      ],
+      "none": 26,
+      "one": 22,
+      "multiple": 12,
+      "withXun": 24,
+      "withXunAndMetal": 19,
+      "withXunNoMetal": 5,
+      "strictAbsence": 26,
+      "thresholdBelow2": 48,
+      "dedupNone": 12,
+      "dedupOne": 11,
+      "dedupMultiple": 1
+    },
+    "seasonal": [
+      {
+        "season": "春",
+        "旺": "木",
+        "衰": "土",
+        "wood": "旺",
+        "metal": "未明列",
+        "withMetal": 34,
+        "explicit旺Metal": 0,
+        "explicit衰Metal": 0,
+        "unknownMetal": 34
+      },
+      {
+        "season": "夏",
+        "旺": "火",
+        "衰": "金",
+        "wood": "未明列",
+        "metal": "衰",
+        "withMetal": 34,
+        "explicit旺Metal": 0,
+        "explicit衰Metal": 34,
+        "unknownMetal": 0
+      },
+      {
+        "season": "秋",
+        "旺": "金",
+        "衰": "木",
+        "wood": "衰",
+        "metal": "旺",
+        "withMetal": 34,
+        "explicit旺Metal": 34,
+        "explicit衰Metal": 0,
+        "unknownMetal": 0
+      },
+      {
+        "season": "冬",
+        "旺": "水",
+        "衰": "火",
+        "wood": "未明列",
+        "metal": "未明列",
+        "withMetal": 34,
+        "explicit旺Metal": 0,
+        "explicit衰Metal": 0,
+        "unknownMetal": 34
+      },
+      {
+        "season": "四季之月",
+        "旺": "土",
+        "衰": "水",
+        "wood": "未明列",
+        "metal": "未明列",
+        "withMetal": 34,
+        "explicit旺Metal": 0,
+        "explicit衰Metal": 0,
+        "unknownMetal": 34
+      }
+    ],
+    "probes": [
+      {
+        "id": "P1",
+        "structure": {
+          "u": "震",
+          "l": "坎",
+          "m": 3,
+          "p": [
+            [
+              "震",
+              "坎"
+            ],
+            [
+              "坎",
+              "离"
+            ],
+            [
+              "震",
+              "巽"
+            ]
+          ],
+          "z": 2,
+          "z5": 1,
+          "xun": 1,
+          "metal": 0,
+          "metal5": 0
+        },
+        "comparison": "巽同现无乾兑，形式上符合无金候选；不能排除其他制约"
+      },
+      {
+        "id": "P2",
+        "structure": {
+          "u": "乾",
+          "l": "震",
+          "m": 4,
+          "p": [
+            [
+              "乾",
+              "震"
+            ],
+            [
+              "巽",
+              "艮"
+            ],
+            [
+              "巽",
+              "震"
+            ]
+          ],
+          "z": 2,
+          "z5": 1,
+          "xun": 2,
+          "metal": 1,
+          "metal5": 1
+        },
+        "comparison": "同一结构乾兑出现1次；有金即制与金至少2次才制两候选分歧"
+      },
+      {
+        "id": "P3",
+        "structure": {
+          "u": "乾",
+          "l": "震",
+          "m": 6,
+          "p": [
+            [
+              "乾",
+              "震"
+            ],
+            [
+              "巽",
+              "艮"
+            ],
+            [
+              "兑",
+              "震"
+            ]
+          ],
+          "z": 2,
+          "z5": 1,
+          "xun": 1,
+          "metal": 2,
+          "metal5": 2
+        },
+        "comparison": "乾兑2次、巽同现；形式克木与比和同时存在，未裁作用顺序"
+      },
+      {
+        "id": "P4",
+        "structure": {
+          "u": "乾",
+          "l": "震",
+          "m": 4,
+          "p": [
+            [
+              "乾",
+              "震"
+            ],
+            [
+              "巽",
+              "艮"
+            ],
+            [
+              "巽",
+              "震"
+            ]
+          ],
+          "z": 2,
+          "z5": 1,
+          "xun": 2,
+          "metal": 1,
+          "metal5": 1
+        },
+        "seasons": [
+          "秋",
+          "冬"
+        ],
+        "comparison": "同一结构秋金旺木衰，冬金木未明列，不将秋标签沿用冬"
+      },
+      {
+        "id": "P5",
+        "structure": {
+          "u": "乾",
+          "l": "震",
+          "m": 4,
+          "p": [
+            [
+              "乾",
+              "震"
+            ],
+            [
+              "巽",
+              "艮"
+            ],
+            [
+              "巽",
+              "震"
+            ]
+          ],
+          "z": 2,
+          "z5": 1,
+          "xun": 2,
+          "metal": 1,
+          "metal5": 1
+        },
+        "seasons": [
+          "夏",
+          "秋"
+        ],
+        "comparison": "夏金衰、秋金旺；夏只是跨章敏感性对照，不是秋冬句直接适用范围"
+      },
+      {
+        "id": "P6",
+        "structure": {
+          "u": "震",
+          "l": "乾",
+          "m": 1,
+          "p": [
+            [
+              "震",
+              "乾"
+            ],
+            [
+              "兑",
+              "乾"
+            ],
+            [
+              "震",
+              "巽"
+            ]
+          ],
+          "z": 2,
+          "z5": 1,
+          "xun": 1,
+          "metal": 3,
+          "metal5": 3
+        },
+        "comparison": "乾兑多槽含重复静侧；巽佐震为同木，非木生木，不把同类助益当独立票"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "domain",
+      "pass": true
+    },
+    {
+      "id": "unique",
+      "pass": true
+    },
+    {
+      "id": "oldZhen",
+      "pass": true
+    },
+    {
+      "id": "oldDedup",
+      "pass": true
+    },
+    {
+      "id": "partition",
+      "pass": true
+    },
+    {
+      "id": "none26",
+      "pass": true
+    },
+    {
+      "id": "one22",
+      "pass": true
+    },
+    {
+      "id": "multiple12",
+      "pass": true
+    },
+    {
+      "id": "threshold48",
+      "pass": true
+    },
+    {
+      "id": "helper24",
+      "pass": true
+    },
+    {
+      "id": "helperSplit",
+      "pass": true
+    },
+    {
+      "id": "dedupPartition",
+      "pass": true
+    },
+    {
+      "id": "autumn",
+      "pass": true
+    },
+    {
+      "id": "winter",
+      "pass": true
+    },
+    {
+      "id": "summer",
+      "pass": true
+    },
+    {
+      "id": "seasonPartition",
+      "pass": true
+    },
+    {
+      "id": "probesExist",
+      "pass": true
+    },
+    {
+      "id": "sourceIds",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "衰旺论只按原文旺衰明确列项，不以五级旺相休囚死补缺",
+    "四季之月不规定换月算法",
+    "同木相助不等同五行相生；未规定独立性或权重",
+    "天气专占与体用例不强合，秋冬无制未裁",
+    "本轮两目标原页、1上下文，非独立早本新见证；无效验，不改软件及私人材料"
+  ],
+  "next": "下一轮优先从天时专占的“又须推测四时”与占卜论理诀冬震例比较常态与例外，回归地域气候和古今适用性：优先核B110/B410以及实际可得官方气象观测定义、自然季节与历月/四季之月边界，避免将气象真实发生等同古法效验。随后收束天时专题，主动筛查下一类历史/社会语境差异；B413–415异文、Q0043、鸟类及唐六典封存等全部旧未决保留。"
+}
