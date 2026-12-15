@@ -1,0 +1,597 @@
+{
+  "schema": "meihua-party-overlap-trigram-count-scope-b368",
+  "date": "2026-12-15",
+  "base": "2c41beb94e8f15197f912d6a0f3b418dbca57bc9",
+  "previousCI": {
+    "structure": 49447201113,
+    "recovery": 49447201070,
+    "job": 152211348579,
+    "receipt": "8 bindings, 807 paths, 4 P0, 1125 values/1349 pages PASS"
+  },
+  "priorDependencies": [
+    "B091",
+    "B283",
+    "B355",
+    "B367"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "pages": [
+        [
+          59,
+          "turn259521view2",
+          "体党用党及金体例",
+          "target"
+        ],
+        [
+          60,
+          "turn259521view3",
+          "全卦生体类象",
+          "context"
+        ],
+        [
+          61,
+          "turn259521view4",
+          "克体类象",
+          "context"
+        ],
+        [
+          62,
+          "turn336232view0",
+          "天时不分体用、离坎等多",
+          "target"
+        ],
+        [
+          63,
+          "turn336232view1",
+          "全观诸卦谓互变、重逢、坤兑之土",
+          "target"
+        ],
+        [
+          64,
+          "turn336232view2",
+          "天时诸重卦例及人事",
+          "target"
+        ],
+        [
+          68,
+          "turn259521view5",
+          "出行起",
+          "target"
+        ],
+        [
+          69,
+          "turn259521view6",
+          "体卦乾震多、行人震艮多",
+          "target"
+        ]
+      ]
+    },
+    {
+      "source": "MH-S-0036",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "pages": [
+        [
+          26,
+          "turn336232view3",
+          "体党多及用党跨页",
+          "target"
+        ],
+        [
+          27,
+          "turn259521view7",
+          "用党、体用比和、天时全卦及互变",
+          "target"
+        ],
+        [
+          28,
+          "turn259521view8",
+          "生克类象相邻",
+          "context"
+        ],
+        [
+          32,
+          "turn259521view9",
+          "如体卦是乾震多、行人震艮多",
+          "target"
+        ]
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn259521view0",
+      "loc": "L221–224,L265–266"
+    },
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn259521view1",
+      "loc": "L352–361"
+    }
+  ],
+  "findings": [
+    "体党用党以金而互变皆金为充分例示，五行同类而非必须同经卦；未明确计本体、本用、变静侧、重复及多数阈值。体用五行相同则三候选槽归属集合恒相同，不能当独立证据或正负分自动相抵。",
+    "文明天时不分体用且全观诸卦谓互变，亦举本卦名、上下位置、重逢；庆应全卦及如正卦互卦变卦（正字暂读）支持保留本卦候选，不裁互变排除本卦。文明坤兑之土旧异文实见，不擅改为坤艮。",
+    "庆应出行如体卦是乾震多主动，体卦是坤艮多主不动；单一体卦与多字可为通常频度，亦有数量解释候选；不能默认五槽多数。行人震多艮多未明槽位。",
+    "8个真实可达形式结构非真实占验：同党重叠、经卦同类与五行同类、重复静体、互变独计及出行体卦/全槽多数均有明确可区分输入。未定数量到旺衰或天气的规则。"
+  ],
+  "scopeCandidates": {
+    "party": [
+      "互变三槽：下互、上互、变动侧；仅研究解释",
+      "是否计本体、本用及变静侧未决",
+      "重复按槽或按经卦去重，或按五行种类；均候选"
+    ],
+    "weather": [
+      "三槽互变（不计本卦及重复静侧）",
+      "五槽本体本用两互变动侧",
+      "六槽本卦两经卦、互两经卦、变两经卦",
+      "经卦类别去重；去重后多必须另定义"
+    ],
+    "travel": [
+      "体卦单槽类别通常频度",
+      "全卦多槽数量；比较仅探针"
+    ]
+  },
+  "fixtures": [
+    {
+      "id": "F1",
+      "linesBottomUp": "111110",
+      "moving": 6,
+      "changedBottomUp": "111111",
+      "body": "乾",
+      "use": "兑",
+      "mutual": [
+        "乾",
+        "乾"
+      ],
+      "changedSide": "乾",
+      "bodyElement": "金",
+      "useElement": "金",
+      "bodyPartySlots": [
+        "下互",
+        "上互",
+        "变动侧"
+      ],
+      "usePartySlots": [
+        "下互",
+        "上互",
+        "变动侧"
+      ],
+      "bodySameTrigram": 3,
+      "bodyPartyUniqueTrigram": 1,
+      "weather3": {
+        "li": 0,
+        "kan": 0
+      },
+      "weather5": {
+        "li": 0,
+        "kan": 0
+      },
+      "weather6": {
+        "li": 0,
+        "kan": 0
+      },
+      "weatherUnique": {
+        "li": 0,
+        "kan": 0
+      },
+      "travelBody": {
+        "motion": 1,
+        "still": 0
+      },
+      "travel5": {
+        "motion": 4,
+        "still": 0
+      },
+      "adoptedResult": null
+    },
+    {
+      "id": "F2",
+      "linesBottomUp": "111101",
+      "moving": 5,
+      "changedBottomUp": "111111",
+      "body": "乾",
+      "use": "离",
+      "mutual": [
+        "乾",
+        "兑"
+      ],
+      "changedSide": "乾",
+      "bodyElement": "金",
+      "useElement": "火",
+      "bodyPartySlots": [
+        "下互",
+        "上互",
+        "变动侧"
+      ],
+      "usePartySlots": [],
+      "bodySameTrigram": 2,
+      "bodyPartyUniqueTrigram": 2,
+      "weather3": {
+        "li": 0,
+        "kan": 0
+      },
+      "weather5": {
+        "li": 1,
+        "kan": 0
+      },
+      "weather6": {
+        "li": 1,
+        "kan": 0
+      },
+      "weatherUnique": {
+        "li": 1,
+        "kan": 0
+      },
+      "travelBody": {
+        "motion": 1,
+        "still": 0
+      },
+      "travel5": {
+        "motion": 3,
+        "still": 0
+      },
+      "adoptedResult": null
+    },
+    {
+      "id": "F3",
+      "linesBottomUp": "000001",
+      "moving": 3,
+      "changedBottomUp": "001001",
+      "body": "艮",
+      "use": "坤",
+      "mutual": [
+        "坤",
+        "坤"
+      ],
+      "changedSide": "艮",
+      "bodyElement": "土",
+      "useElement": "土",
+      "bodyPartySlots": [
+        "下互",
+        "上互",
+        "变动侧"
+      ],
+      "usePartySlots": [
+        "下互",
+        "上互",
+        "变动侧"
+      ],
+      "bodySameTrigram": 1,
+      "bodyPartyUniqueTrigram": 2,
+      "weather3": {
+        "li": 0,
+        "kan": 0
+      },
+      "weather5": {
+        "li": 0,
+        "kan": 0
+      },
+      "weather6": {
+        "li": 0,
+        "kan": 0
+      },
+      "weatherUnique": {
+        "li": 0,
+        "kan": 0
+      },
+      "travelBody": {
+        "motion": 0,
+        "still": 1
+      },
+      "travel5": {
+        "motion": 0,
+        "still": 5
+      },
+      "adoptedResult": null
+    },
+    {
+      "id": "F4",
+      "linesBottomUp": "101010",
+      "moving": 1,
+      "changedBottomUp": "001010",
+      "body": "坎",
+      "use": "离",
+      "mutual": [
+        "坎",
+        "离"
+      ],
+      "changedSide": "艮",
+      "bodyElement": "水",
+      "useElement": "火",
+      "bodyPartySlots": [
+        "下互"
+      ],
+      "usePartySlots": [
+        "上互"
+      ],
+      "bodySameTrigram": 1,
+      "bodyPartyUniqueTrigram": 1,
+      "weather3": {
+        "li": 1,
+        "kan": 1
+      },
+      "weather5": {
+        "li": 2,
+        "kan": 2
+      },
+      "weather6": {
+        "li": 2,
+        "kan": 3
+      },
+      "weatherUnique": {
+        "li": 1,
+        "kan": 1
+      },
+      "travelBody": {
+        "motion": 0,
+        "still": 0
+      },
+      "travel5": {
+        "motion": 0,
+        "still": 1
+      },
+      "adoptedResult": null
+    },
+    {
+      "id": "F5",
+      "linesBottomUp": "101101",
+      "moving": 4,
+      "changedBottomUp": "101001",
+      "body": "离",
+      "use": "离",
+      "mutual": [
+        "巽",
+        "兑"
+      ],
+      "changedSide": "艮",
+      "bodyElement": "火",
+      "useElement": "火",
+      "bodyPartySlots": [],
+      "usePartySlots": [],
+      "bodySameTrigram": 0,
+      "bodyPartyUniqueTrigram": 0,
+      "weather3": {
+        "li": 0,
+        "kan": 0
+      },
+      "weather5": {
+        "li": 2,
+        "kan": 0
+      },
+      "weather6": {
+        "li": 3,
+        "kan": 0
+      },
+      "weatherUnique": {
+        "li": 1,
+        "kan": 0
+      },
+      "travelBody": {
+        "motion": 0,
+        "still": 0
+      },
+      "travel5": {
+        "motion": 0,
+        "still": 1
+      },
+      "adoptedResult": null
+    },
+    {
+      "id": "F6",
+      "linesBottomUp": "010010",
+      "moving": 1,
+      "changedBottomUp": "110010",
+      "body": "坎",
+      "use": "坎",
+      "mutual": [
+        "震",
+        "艮"
+      ],
+      "changedSide": "兑",
+      "bodyElement": "水",
+      "useElement": "水",
+      "bodyPartySlots": [],
+      "usePartySlots": [],
+      "bodySameTrigram": 0,
+      "bodyPartyUniqueTrigram": 0,
+      "weather3": {
+        "li": 0,
+        "kan": 0
+      },
+      "weather5": {
+        "li": 0,
+        "kan": 2
+      },
+      "weather6": {
+        "li": 0,
+        "kan": 3
+      },
+      "weatherUnique": {
+        "li": 0,
+        "kan": 1
+      },
+      "travelBody": {
+        "motion": 0,
+        "still": 0
+      },
+      "travel5": {
+        "motion": 1,
+        "still": 1
+      },
+      "adoptedResult": null
+    },
+    {
+      "id": "F7",
+      "linesBottomUp": "100000",
+      "moving": 4,
+      "changedBottomUp": "100100",
+      "body": "震",
+      "use": "坤",
+      "mutual": [
+        "坤",
+        "坤"
+      ],
+      "changedSide": "震",
+      "bodyElement": "木",
+      "useElement": "土",
+      "bodyPartySlots": [
+        "变动侧"
+      ],
+      "usePartySlots": [
+        "下互",
+        "上互"
+      ],
+      "bodySameTrigram": 1,
+      "bodyPartyUniqueTrigram": 1,
+      "weather3": {
+        "li": 0,
+        "kan": 0
+      },
+      "weather5": {
+        "li": 0,
+        "kan": 0
+      },
+      "weather6": {
+        "li": 0,
+        "kan": 0
+      },
+      "weatherUnique": {
+        "li": 0,
+        "kan": 0
+      },
+      "travelBody": {
+        "motion": 1,
+        "still": 0
+      },
+      "travel5": {
+        "motion": 2,
+        "still": 3
+      },
+      "adoptedResult": null
+    },
+    {
+      "id": "F8",
+      "linesBottomUp": "011100",
+      "moving": 4,
+      "changedBottomUp": "011000",
+      "body": "巽",
+      "use": "震",
+      "mutual": [
+        "乾",
+        "兑"
+      ],
+      "changedSide": "坤",
+      "bodyElement": "木",
+      "useElement": "木",
+      "bodyPartySlots": [],
+      "usePartySlots": [],
+      "bodySameTrigram": 0,
+      "bodyPartyUniqueTrigram": 0,
+      "weather3": {
+        "li": 0,
+        "kan": 0
+      },
+      "weather5": {
+        "li": 0,
+        "kan": 0
+      },
+      "weather6": {
+        "li": 0,
+        "kan": 0
+      },
+      "weatherUnique": {
+        "li": 0,
+        "kan": 0
+      },
+      "travelBody": {
+        "motion": 0,
+        "still": 0
+      },
+      "travel5": {
+        "motion": 2,
+        "still": 1
+      },
+      "adoptedResult": null
+    }
+  ],
+  "checks": {
+    "actual_js_checks": 16,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "C1",
+        "pass": true
+      },
+      {
+        "id": "C2",
+        "pass": true
+      },
+      {
+        "id": "C3",
+        "pass": true
+      },
+      {
+        "id": "C4",
+        "pass": true
+      },
+      {
+        "id": "C5",
+        "pass": true
+      },
+      {
+        "id": "C6",
+        "pass": true
+      },
+      {
+        "id": "C7",
+        "pass": true
+      },
+      {
+        "id": "C8",
+        "pass": true
+      },
+      {
+        "id": "C9",
+        "pass": true
+      },
+      {
+        "id": "C10",
+        "pass": true
+      },
+      {
+        "id": "C11",
+        "pass": true
+      },
+      {
+        "id": "C12",
+        "pass": true
+      },
+      {
+        "id": "C13",
+        "pass": true
+      },
+      {
+        "id": "C14",
+        "pass": true
+      },
+      {
+        "id": "C15",
+        "pass": true
+      },
+      {
+        "id": "C16",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "12幅均既有两见证实际重获，9目标3上下文，非逐字通校、非新版本；B283/B355旧异文不重计，历史回执不追认。",
+    "8结构普通中四爻、单动；不推广至乾坤本卦互例外或多动。天气和出行计数均为形式比较，不用于天气预报或旅行安全。",
+    "未校定多的语义、党类重复及作用优先级，无真实预测反馈、软件及私人进度；首工具时间未可靠采集，不作CHAT稳定性验收。"
+  ],
+  "next": "B368实取文明59/60/61/62/63/64/68/69八幅、庆应26/27/28/32四幅（9目标3上下文），维基卷二；8定向单动结构、16逻辑检查PASS。党类以五行为例，体用同五行则互变党成员完全重叠，未定多的阈值及合并；卦名计数与五行计数不同，3/5/6槽及去重、体卦与全卦的选择改变候选。文明天时全观诸卦谓互变、庆应全卦及正卦互变（正字暂读）、出行如体卦是乾震多为B355旧证；不裁多为常常或数量。下一轮定向核《衰旺论》《体用论》时令旺衰、党多、生克制约的层级和明文例外，区分当令与同类数量及支持/耗泄，不重复B091/B133/B283全域或自拟权重；实际原页优先。德聚堂/铸记目标页封存待新入口。未找到独立跨术数同段，日辰操作数、姿态主体未闭合，不建算法。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和的时间候选域与比和日具体取期未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}
