@@ -1,0 +1,223 @@
+{
+  "schema": "meihua-wealth-omen-reference-missingness-b388",
+  "date": "2026-12-15",
+  "base": "5492ab75bfd1c2d295ba068b8f1b60a8e34418c3",
+  "priorCI": {
+    "structure": 49459531551,
+    "recovery": 49459531639,
+    "job": 152252859600,
+    "receipt": "8 bindings,847 paths,709 sources,79 open,4 P0,1149 values/1377 pages PASS"
+  },
+  "priorDependencies": [
+    "B339",
+    "B345",
+    "B346",
+    "B352",
+    "B262",
+    "B387"
+  ],
+  "images": [
+    {
+      "source": "MH-S-0004",
+      "zero": 115,
+      "ref": "turn488630view5",
+      "role": "target",
+      "scope": "卷三印14求财问利、刻应、元卦、无财与不足"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 68,
+      "ref": "turn488630view6",
+      "role": "target",
+      "scope": "卷二印15求财首段及增段"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 90,
+      "ref": "turn795015view0",
+      "role": "target",
+      "scope": "卷二印37内外论金银与兵刃反转、动静"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 91,
+      "ref": "turn898913view2",
+      "role": "target",
+      "scope": "卷二印38动静求财、巨商富贾、钱宝货财；向背"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 92,
+      "ref": "turn898913view3",
+      "role": "target",
+      "scope": "卷二印39静占无闻见不论外卦"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 114,
+      "ref": "turn488630view4",
+      "role": "context",
+      "scope": "卷三印13万物赋成卦前后"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 81,
+      "ref": "turn795015view1",
+      "role": "context",
+      "scope": "卷二印28十应奥论金与兵刃不依固定吉凶"
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "ref": "turn898913view0",
+      "loc": "卷三L272",
+      "scope": "原卦、克应、财物及无财"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn488630view3",
+      "loc": "卷二L338–340",
+      "scope": "求财体用"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn898913view1",
+      "loc": "卷二L583/588/599",
+      "scope": "内外合断、静占、动静"
+    }
+  ],
+  "findings": [
+    "文明元卦、刻应与维基原卦、克应为既有B339差异复核；文明动静有求财巨商富贾及钱宝货财段，维基L588未见（B345旧证）。不将原卦自动限定为只看本卦一槽，也不裁无财指外物或原卦。",
+    "卷二内外论明示金银通常为三要吉兆但震巽体受金克而反不吉，兵刃通常为凶兆但坎体受金生而反不凶。此为同一外物随内体变化的直接语境证据；不能单由财物类别判最终吉凶，也不能证明整个原卦吉凶一定被外应覆盖。",
+    "静占明示无闻见不论外卦，不能以缺失外应自动构成无财；观察而未见合格财物、未观察、资格待定及已见但属性未定的记录分开。静占条件不概括所有观察场景。",
+    "固定金物下比较震坎乾不同体与原用，同时对照金属兵刃；只有物象类别、外物对体关系、原体用、实际得财分别记录才可避免预设结论。柜箱资格未知例未推定内含财物。B339/B352已证得财和净额端点差异，不重计。"
+  ],
+  "rows": [
+    {
+      "x": {
+        "body": "震",
+        "use": "坎",
+        "observed": true,
+        "qualifies": true,
+        "symbol": "财物",
+        "element": "金"
+      },
+      "externalStatus": "qualified",
+      "objectRule": "positive_candidate",
+      "relation": "克体",
+      "inner": "生体",
+      "actualReceipt": "unknown"
+    },
+    {
+      "x": {
+        "body": "坎",
+        "use": "艮",
+        "observed": true,
+        "qualifies": true,
+        "symbol": "财物",
+        "element": "金"
+      },
+      "externalStatus": "qualified",
+      "objectRule": "positive_candidate",
+      "relation": "生体",
+      "inner": "克体",
+      "actualReceipt": "unknown"
+    },
+    {
+      "x": {
+        "body": "乾",
+        "use": "震",
+        "observed": true,
+        "qualifies": true,
+        "symbol": "财物",
+        "element": "金"
+      },
+      "externalStatus": "qualified",
+      "objectRule": "positive_candidate",
+      "relation": "比和",
+      "inner": "体克",
+      "actualReceipt": "unknown"
+    },
+    {
+      "x": {
+        "body": "坎",
+        "use": "艮",
+        "observed": true,
+        "qualifies": true,
+        "symbol": "兵刃",
+        "element": "金"
+      },
+      "externalStatus": "qualified",
+      "objectRule": "negative_candidate",
+      "relation": "生体",
+      "inner": "克体",
+      "actualReceipt": "unknown"
+    },
+    {
+      "x": {
+        "body": "震",
+        "use": "坎",
+        "observed": false,
+        "qualifies": null
+      },
+      "externalStatus": "unobserved",
+      "objectRule": null,
+      "relation": null,
+      "inner": "生体",
+      "actualReceipt": "unknown"
+    },
+    {
+      "x": {
+        "body": "震",
+        "use": "坎",
+        "observed": true,
+        "qualifies": false
+      },
+      "externalStatus": "none_qualified",
+      "objectRule": null,
+      "relation": null,
+      "inner": "生体",
+      "actualReceipt": "unknown"
+    },
+    {
+      "x": {
+        "body": "震",
+        "use": "坎",
+        "observed": true,
+        "qualifies": null,
+        "symbol": "柜箱"
+      },
+      "externalStatus": "undetermined",
+      "objectRule": null,
+      "relation": null,
+      "inner": "生体",
+      "actualReceipt": "unknown"
+    },
+    {
+      "x": {
+        "body": "震",
+        "use": "坎",
+        "observed": true,
+        "qualifies": true,
+        "symbol": "财物",
+        "element": null
+      },
+      "externalStatus": "qualified",
+      "objectRule": "positive_candidate",
+      "relation": null,
+      "inner": "生体",
+      "actualReceipt": "unknown"
+    }
+  ],
+  "checks": {
+    "actual_js_checks": 12,
+    "all_pass": true
+  },
+  "limits": [
+    "7幅实际截图均既有同一文明本，未新增独立见证；维基录文非独立实物。",
+    "8合成记录为研究设计，外物五行和资格预设仅用于形式检验，无真实交易、到账、预测或财务建议；未确立原卦/外应优先级、无财指涉及观察截止。",
+    "未改软件、私人材料或其他仓；首工具UTC未可靠采集，CHAT稳定未验。"
+  ],
+  "next": "B388现场实取文明115/68/90/91/92五目标、114/81二上下文共7幅，维基三L272及二L338–340/583/588/599。文明元卦与刻应、维基原卦与克应；文明动静有巨商富贾及钱宝货财获利段、维基现录缺（B345旧异文重核不重计）。内外论金银吉兆遇震巽反不吉、兵刃凶兆遇坎反不凶有明确文证；财物类别/外应对体关系/原体用/实际得财四层，8合成条件12检查PASS。无闻见静占明示不论外卦，不能以未见财物自动判无财；已观察无财候选与未知分开，逢财无财指涉及三层裁决仍未定。B339/B352旧端点及B346旧缺失不重计，不裁金额/权重/预测。下一轮优先核《万物赋》‘逢柴炭主忧，折麦主悲’与卷二静物/五色/十应、古物用途及同段米豆的语义，分别检验物性、字音、场景三类解释是否有独立早期见证；先核B340/B341/B344，不重复谐音表，若无新证转其他可得原典。保留B377日卦文明暂读之可也、维基有數及勘误；日辰操作数、姿态主体、比和日具体取期、行人候选日域、时序数字词义、姓名声音加数、兑材质优先未决；德聚堂/铸记、早本翼传天一阁TK322、三要灵经牛氏洞玄相宅及早本歌诀韩国正文、武侯书线、改闰历本仅新合法入口重开；月将仅跨术数文献关联不裁六壬换将；失物反馈设计未实施，现实寻人依真实调查及应急不作占卜定位；数量数系、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，私人余项仅实际可读才计，软件冻结。"
+}
