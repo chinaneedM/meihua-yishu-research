@@ -1,0 +1,465 @@
+{
+  "schema": "meihua-whole-hexagram-slot-sum-discrimination-b376",
+  "date": "2026-12-15",
+  "base": "6dd2ae724dff763a752f552042ae51de88b9e608",
+  "previousCI": {
+    "structure": 49451644243,
+    "recovery": 49451644171,
+    "job": 152226295329,
+    "receipt": "8 bindings,823 paths,4 P0,1133 values/1359 pages PASS"
+  },
+  "priorDependencies": [
+    "B279",
+    "B298",
+    "B326",
+    "B327",
+    "B375"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "pdfReceipt": "turn430283view2",
+      "pages": [
+        {
+          "zero": 95,
+          "print": "卷二42",
+          "ref": "turn956909view2",
+          "scope": "田宅全卦六卦之成数",
+          "kind": "target"
+        },
+        {
+          "zero": 112,
+          "print": "卷三11",
+          "ref": "turn956909view3",
+          "scope": "克应体用互变、全卦之数",
+          "kind": "target"
+        },
+        {
+          "zero": 113,
+          "print": "卷三12",
+          "ref": "turn102674view1",
+          "scope": "数期、日卦之数",
+          "kind": "target"
+        },
+        {
+          "zero": 115,
+          "print": "卷三14",
+          "ref": "turn956909view5",
+          "scope": "万物赋全卦相同、各時同斷、否革上下数",
+          "kind": "target"
+        },
+        {
+          "zero": 114,
+          "print": "卷三13",
+          "ref": "turn956909view4",
+          "scope": "万物赋首及克应续",
+          "kind": "context"
+        },
+        {
+          "zero": 116,
+          "print": "卷三15",
+          "ref": "turn956909view6",
+          "scope": "万物赋结尾及饮食篇",
+          "kind": "context"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+      "ref": "turn956909view0",
+      "locator": "L265, L272"
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "ref": "turn102674view0",
+      "locator": "L652, L657–667"
+    }
+  ],
+  "clauses": [
+    [
+      "万物赋",
+      "應遠則全卦相同，應近而各時同斷；否上天一而下地八，革上兑二而下离三",
+      "相同非明文相加；无动爻、无合成结果，不能决定运算"
+    ],
+    [
+      "屋宅之占诀",
+      "全卦六卦之成數",
+      "文明明列六卦，维基省六卦；B326已核，局部六槽候选有既有数值支持，不推广"
+    ],
+    [
+      "占卜克应之诀",
+      "體用互變之中視全卦之數",
+      "明示结构范围但未直接给槽位加法，保留重复静体问题"
+    ],
+    [
+      "同上",
+      "筆墨之小者即以日卦之數可也",
+      "文明113与维基L265支持日卦字面，不擅改字或求算法"
+    ]
+  ],
+  "model": {
+    "status": "synthetic comparison only",
+    "numberSystem": "先天经卦序数1..8",
+    "scope": "普通单动爻、中四爻互卦；不含乾坤特殊互例、未指定动爻或多动",
+    "S2": "本卦上下经卦序数和",
+    "S5": "S2+下互+上互+变动侧",
+    "S6": "S2+下互+上互+变卦上下",
+    "identity": "S6=S5+静体序数；同一普通单动结构下S6>S5，差值依体卦而变。既非数期规则也非原典术语",
+    "selection": "从12个小样本中按可区分反例选8组，非随机样本，不报告频率；不重复B279/B298全域或三宅复算"
+  },
+  "rows": [
+    {
+      "id": "F1",
+      "linesBottomUp": "101001",
+      "moving": 5,
+      "changedBottomUp": "101011",
+      "main": [
+        "离",
+        "艮"
+      ],
+      "mutual": [
+        "坎",
+        "震"
+      ],
+      "changed": [
+        "离",
+        "巽"
+      ],
+      "body": "离",
+      "bodyNumber": 3,
+      "changedMoving": "巽",
+      "mainNumberPair": [
+        3,
+        7
+      ],
+      "sum2": 10,
+      "sum5": 25,
+      "sum6": 28,
+      "identityHolds": true,
+      "predictedDuration": null
+    },
+    {
+      "id": "F2",
+      "linesBottomUp": "111110",
+      "moving": 6,
+      "changedBottomUp": "111111",
+      "main": [
+        "乾",
+        "兑"
+      ],
+      "mutual": [
+        "乾",
+        "乾"
+      ],
+      "changed": [
+        "乾",
+        "乾"
+      ],
+      "body": "乾",
+      "bodyNumber": 1,
+      "changedMoving": "乾",
+      "mainNumberPair": [
+        1,
+        2
+      ],
+      "sum2": 3,
+      "sum5": 6,
+      "sum6": 7,
+      "identityHolds": true,
+      "predictedDuration": null
+    },
+    {
+      "id": "F3",
+      "linesBottomUp": "100000",
+      "moving": 4,
+      "changedBottomUp": "100100",
+      "main": [
+        "震",
+        "坤"
+      ],
+      "mutual": [
+        "坤",
+        "坤"
+      ],
+      "changed": [
+        "震",
+        "震"
+      ],
+      "body": "震",
+      "bodyNumber": 4,
+      "changedMoving": "震",
+      "mainNumberPair": [
+        4,
+        8
+      ],
+      "sum2": 12,
+      "sum5": 32,
+      "sum6": 36,
+      "identityHolds": true,
+      "predictedDuration": null
+    },
+    {
+      "id": "F4",
+      "linesBottomUp": "011100",
+      "moving": 4,
+      "changedBottomUp": "011000",
+      "main": [
+        "巽",
+        "震"
+      ],
+      "mutual": [
+        "乾",
+        "兑"
+      ],
+      "changed": [
+        "巽",
+        "坤"
+      ],
+      "body": "巽",
+      "bodyNumber": 5,
+      "changedMoving": "坤",
+      "mainNumberPair": [
+        5,
+        4
+      ],
+      "sum2": 9,
+      "sum5": 20,
+      "sum6": 25,
+      "identityHolds": true,
+      "predictedDuration": null
+    },
+    {
+      "id": "F5",
+      "linesBottomUp": "010101",
+      "moving": 5,
+      "changedBottomUp": "010111",
+      "main": [
+        "坎",
+        "离"
+      ],
+      "mutual": [
+        "离",
+        "坎"
+      ],
+      "changed": [
+        "坎",
+        "乾"
+      ],
+      "body": "坎",
+      "bodyNumber": 6,
+      "changedMoving": "乾",
+      "mainNumberPair": [
+        6,
+        3
+      ],
+      "sum2": 9,
+      "sum5": 19,
+      "sum6": 25,
+      "identityHolds": true,
+      "predictedDuration": null
+    },
+    {
+      "id": "F6",
+      "linesBottomUp": "101010",
+      "moving": 1,
+      "changedBottomUp": "001010",
+      "main": [
+        "离",
+        "坎"
+      ],
+      "mutual": [
+        "坎",
+        "离"
+      ],
+      "changed": [
+        "艮",
+        "坎"
+      ],
+      "body": "坎",
+      "bodyNumber": 6,
+      "changedMoving": "艮",
+      "mainNumberPair": [
+        3,
+        6
+      ],
+      "sum2": 9,
+      "sum5": 25,
+      "sum6": 31,
+      "identityHolds": true,
+      "predictedDuration": null
+    },
+    {
+      "id": "F9",
+      "linesBottomUp": "110111",
+      "moving": 1,
+      "changedBottomUp": "010111",
+      "main": [
+        "兑",
+        "乾"
+      ],
+      "mutual": [
+        "离",
+        "巽"
+      ],
+      "changed": [
+        "坎",
+        "乾"
+      ],
+      "body": "乾",
+      "bodyNumber": 1,
+      "changedMoving": "坎",
+      "mainNumberPair": [
+        2,
+        1
+      ],
+      "sum2": 3,
+      "sum5": 17,
+      "sum6": 18,
+      "identityHolds": true,
+      "predictedDuration": null
+    },
+    {
+      "id": "F11",
+      "linesBottomUp": "101101",
+      "moving": 4,
+      "changedBottomUp": "101001",
+      "main": [
+        "离",
+        "离"
+      ],
+      "mutual": [
+        "巽",
+        "兑"
+      ],
+      "changed": [
+        "离",
+        "艮"
+      ],
+      "body": "离",
+      "bodyNumber": 3,
+      "changedMoving": "艮",
+      "mainNumberPair": [
+        3,
+        3
+      ],
+      "sum2": 6,
+      "sum5": 20,
+      "sum6": 23,
+      "identityHolds": true,
+      "predictedDuration": null
+    }
+  ],
+  "pairs": [
+    {
+      "id": "D1",
+      "left": "F1",
+      "right": "F6",
+      "type": "same5_different6"
+    },
+    {
+      "id": "D2",
+      "left": "F4",
+      "right": "F5",
+      "type": "same2_same6_different5"
+    },
+    {
+      "id": "D3",
+      "left": "F5",
+      "right": "F11",
+      "type": "rank_reversal_5_6"
+    },
+    {
+      "id": "D4",
+      "left": "F2",
+      "right": "F9",
+      "type": "same2_different5_and6"
+    }
+  ],
+  "findings": [
+    "本轮实际原图确认万物赋相同、各時同斷，旧B298录文发现升级为此实物的直接目验，不证明原始文本或作者意图。",
+    "相同二槽合计不能确定结构或五六槽数；主互变六槽和与省静侧五槽和可各自发生合数碰撞，且可逆转跨卦排序。仅选定原始数值吻合不证明口径正确。",
+    "五槽是现代比较候选，非古籍明确规定；六槽有屋宅局部证据，不能由其推导万物赋无动爻例。先天序数是本轮比较前提。",
+    "时间单位、目标端点及其他数系仍需独立判断；不生成应期。"
+  ],
+  "checks": {
+    "actual_js_checks": 16,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "C1",
+        "pass": true
+      },
+      {
+        "id": "C2",
+        "pass": true
+      },
+      {
+        "id": "C3",
+        "pass": true
+      },
+      {
+        "id": "C4",
+        "pass": true
+      },
+      {
+        "id": "C5",
+        "pass": true
+      },
+      {
+        "id": "C6",
+        "pass": true
+      },
+      {
+        "id": "C7",
+        "pass": true
+      },
+      {
+        "id": "C8",
+        "pass": true
+      },
+      {
+        "id": "C9",
+        "pass": true
+      },
+      {
+        "id": "C10",
+        "pass": true
+      },
+      {
+        "id": "C11",
+        "pass": true
+      },
+      {
+        "id": "C12",
+        "pass": true
+      },
+      {
+        "id": "C13",
+        "pass": true
+      },
+      {
+        "id": "C14",
+        "pass": true
+      },
+      {
+        "id": "C15",
+        "pass": true
+      },
+      {
+        "id": "C16",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "本轮六截图均实际返回且可目验，4目标2上下文；同一既有文明本而非新独立版本。旧批次截图回执未逐项独立复验，不作为本轮证据。",
+    "8组形式反例非真实占例，未重跑B279/B298全域或三宅，不采默认五槽/六槽公式。",
+    "同一对话未变R1/R2/章程/案例/路线图等按此前可见实际核读及精确HEAD绑定复用；首工具UTC未可靠采集，不宣称CHAT稳定。软件冻结，无私人材料或其他仓推进。"
+  ],
+  "next": "B376本轮实际web取得文明95/112/113/115四目标及114/116两上下文截图，维基卷二L657–667、卷三L265/272；万物赋全卦相同/各時同斷原字重核，否革仅给上下数无动爻及合成结果，田宅全卦六卦成数、克应体用互变与日卦之数原字保留。B279/B298/B326旧证不重计。8定向普通单动结构、16检查PASS；六槽和=五槽和+静体序数，五/六同值冲突及排序反转、两槽合数碰撞，均非古法选择或效验。下一轮定向追查笔墨小者日卦之数的异文及术语平行用例，优先合法独立见证及已登记资料；仅有同源录文或无语义增量则封存，转克应行人无生体比和之日的候选域与比和日取期，避免重复B273/B350旧证，不默认日卦算法。德聚堂/铸记目标页封存待新入口。未找到独立跨术数同段，日辰操作数、姿态主体未闭合，不建算法。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和的时间候选域与比和日具体取期未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}
