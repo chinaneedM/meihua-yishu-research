@@ -1,0 +1,566 @@
+{
+  "schema": "meihua-changed-trigram-multirole-reference-b366",
+  "date": "2026-12-15",
+  "base": "ff01141672d5a6fef162c4747f410d7cb292a88a",
+  "previousCI": {
+    "structure": 49446083428,
+    "recovery": 49446083378,
+    "job": 152207500180,
+    "receipt": "8 bindings, 803 paths, 4 P0, 1123 values/1347 pages PASS"
+  },
+  "priorDependencies": [
+    "B147",
+    "B148",
+    "B155",
+    "B351",
+    "B352",
+    "B365"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "pages": [
+        [
+          58,
+          "turn816165view0",
+          "体用总诀互中间、变终应"
+        ],
+        [
+          59,
+          "turn816165view1",
+          "用变先后、体党及卦气"
+        ],
+        [
+          67,
+          "turn816165view2",
+          "求名生体卦气、变方道、无克体与卦体时序"
+        ],
+        [
+          68,
+          "turn816165view3",
+          "在任日期续及求财两段"
+        ],
+        [
+          70,
+          "turn816165view4",
+          "失物所在及或列场所"
+        ]
+      ]
+    },
+    {
+      "source": "MH-S-0036",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "pages": [
+        [
+          26,
+          "turn816165view5",
+          "互中应、变末应"
+        ],
+        [
+          27,
+          "turn816165view6",
+          "互中变末及或先吉凶；余细字不强读"
+        ],
+        [
+          31,
+          "turn816165view7",
+          "求名变方道、无生体无成就、用卦中时序、在任克体"
+        ],
+        [
+          32,
+          "turn816165view8",
+          "求财首段、直接接交易，未见文明第二段"
+        ],
+        [
+          33,
+          "turn816165view9",
+          "失物所在及或列场所"
+        ]
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "receipt": "turn560194view0",
+      "loc": "L329–340"
+    },
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn560194view2",
+      "loc": "L368–374"
+    }
+  ],
+  "clauses": [
+    {
+      "id": "R1",
+      "task": "总诀",
+      "output": "terminal_state",
+      "refRole": "变卦",
+      "civil": "事之终应",
+      "keio": "事之末应",
+      "scope": "终局状态；非所有任务唯一参照"
+    },
+    {
+      "id": "R2",
+      "task": "失物",
+      "output": "recoverability",
+      "refRole": "体用",
+      "civil": "用为失物，五关系",
+      "keio": "用为所失之物，五关系",
+      "scope": "与位置分开"
+    },
+    {
+      "id": "R3",
+      "task": "失物",
+      "output": "spatial_candidate",
+      "refRole": "变卦",
+      "civil": "失物之所在",
+      "keio": "物之所在",
+      "scope": "两本未指定上下经卦、方位原点、距离；或字环境候选不定为同时满足"
+    },
+    {
+      "id": "R4",
+      "task": "求名",
+      "output": "office_location",
+      "refRole": "变卦",
+      "civil": "变卦之方道",
+      "keio": "变之方道",
+      "scope": "职任处；非求名成功的独立保证"
+    },
+    {
+      "id": "R5",
+      "task": "求名",
+      "output": "success_date",
+      "refRole": "生体之卦气",
+      "civil": "生体卦气",
+      "keio": "生体卦气",
+      "scope": "不限定变卦，需先辨成功事件与候选范围"
+    },
+    {
+      "id": "R6",
+      "task": "求名",
+      "output": "date_with_gate",
+      "refRole": "体/用时序异文",
+      "civil": "无克体则名易就，卦体时序",
+      "keio": "无生体则名无成就，用卦中时序",
+      "scope": "两种不同条件及参照，庆应日期所指事件未闭合"
+    },
+    {
+      "id": "R7",
+      "task": "在任",
+      "output": "adverse_event_date",
+      "refRole": "克体之卦气",
+      "civil": "克体之卦气",
+      "keio": "克体之卦气",
+      "scope": "不等同求名成功日期"
+    },
+    {
+      "id": "R8",
+      "task": "求财",
+      "output": "gain_date",
+      "refRole": "生体之卦气",
+      "civil": "生体之卦气",
+      "keio": "生体之卦气",
+      "scope": "首段未限定变卦"
+    },
+    {
+      "id": "R9",
+      "task": "求财",
+      "output": "loss_date",
+      "refRole": "克体之卦气",
+      "civil": "克体之卦气",
+      "keio": "克体之卦气",
+      "scope": "首段未限定变卦"
+    },
+    {
+      "id": "R10",
+      "task": "求财",
+      "output": "gain_or_loss_date_extended",
+      "refRole": "此卦气",
+      "civil": "体克用及生体／克体及体生用",
+      "keio": null,
+      "scope": "文明续段有，庆应目标页直接交易；及为列举或合取仍待证，非全本否定"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "F1",
+      "originalBottomUp": "101001",
+      "moving": 5,
+      "changedBottomUp": "101011",
+      "body": "离",
+      "changedSide": "巽",
+      "directionLabelIfMovingSideChosen": "东南",
+      "directionIsConditional": true,
+      "expectedChangedRelation": "生体",
+      "slots": [
+        {
+          "slot": "用",
+          "trigram": "艮",
+          "relation": "体生用"
+        },
+        {
+          "slot": "下互",
+          "trigram": "坎",
+          "relation": "克体"
+        },
+        {
+          "slot": "上互",
+          "trigram": "震",
+          "relation": "生体"
+        },
+        {
+          "slot": "变动侧",
+          "trigram": "巽",
+          "relation": "生体"
+        }
+      ],
+      "gainFirstClauseCandidates": [
+        "上互",
+        "变动侧"
+      ],
+      "lossFirstClauseCandidates": [
+        "下互"
+      ],
+      "date": null,
+      "location": null,
+      "terminalOutcome": null
+    },
+    {
+      "id": "F2",
+      "originalBottomUp": "000001",
+      "moving": 5,
+      "changedBottomUp": "000011",
+      "body": "坤",
+      "changedSide": "巽",
+      "directionLabelIfMovingSideChosen": "东南",
+      "directionIsConditional": true,
+      "expectedChangedRelation": "克体",
+      "slots": [
+        {
+          "slot": "用",
+          "trigram": "艮",
+          "relation": "比和"
+        },
+        {
+          "slot": "下互",
+          "trigram": "坤",
+          "relation": "比和"
+        },
+        {
+          "slot": "上互",
+          "trigram": "坤",
+          "relation": "比和"
+        },
+        {
+          "slot": "变动侧",
+          "trigram": "巽",
+          "relation": "克体"
+        }
+      ],
+      "gainFirstClauseCandidates": [],
+      "lossFirstClauseCandidates": [
+        "变动侧"
+      ],
+      "date": null,
+      "location": null,
+      "terminalOutcome": null
+    },
+    {
+      "id": "F3",
+      "originalBottomUp": "111001",
+      "moving": 5,
+      "changedBottomUp": "111011",
+      "body": "乾",
+      "changedSide": "巽",
+      "directionLabelIfMovingSideChosen": "东南",
+      "directionIsConditional": true,
+      "expectedChangedRelation": "体克",
+      "slots": [
+        {
+          "slot": "用",
+          "trigram": "艮",
+          "relation": "生体"
+        },
+        {
+          "slot": "下互",
+          "trigram": "兑",
+          "relation": "比和"
+        },
+        {
+          "slot": "上互",
+          "trigram": "震",
+          "relation": "体克"
+        },
+        {
+          "slot": "变动侧",
+          "trigram": "巽",
+          "relation": "体克"
+        }
+      ],
+      "gainFirstClauseCandidates": [
+        "用"
+      ],
+      "lossFirstClauseCandidates": [],
+      "date": null,
+      "location": null,
+      "terminalOutcome": null
+    },
+    {
+      "id": "F4",
+      "originalBottomUp": "010001",
+      "moving": 5,
+      "changedBottomUp": "010011",
+      "body": "坎",
+      "changedSide": "巽",
+      "directionLabelIfMovingSideChosen": "东南",
+      "directionIsConditional": true,
+      "expectedChangedRelation": "体生用",
+      "slots": [
+        {
+          "slot": "用",
+          "trigram": "艮",
+          "relation": "克体"
+        },
+        {
+          "slot": "下互",
+          "trigram": "震",
+          "relation": "体生用"
+        },
+        {
+          "slot": "上互",
+          "trigram": "坤",
+          "relation": "克体"
+        },
+        {
+          "slot": "变动侧",
+          "trigram": "巽",
+          "relation": "体生用"
+        }
+      ],
+      "gainFirstClauseCandidates": [],
+      "lossFirstClauseCandidates": [
+        "用",
+        "上互"
+      ],
+      "date": null,
+      "location": null,
+      "terminalOutcome": null
+    },
+    {
+      "id": "F5",
+      "originalBottomUp": "100001",
+      "moving": 5,
+      "changedBottomUp": "100011",
+      "body": "震",
+      "changedSide": "巽",
+      "directionLabelIfMovingSideChosen": "东南",
+      "directionIsConditional": true,
+      "expectedChangedRelation": "比和",
+      "slots": [
+        {
+          "slot": "用",
+          "trigram": "艮",
+          "relation": "体克"
+        },
+        {
+          "slot": "下互",
+          "trigram": "坤",
+          "relation": "体克"
+        },
+        {
+          "slot": "上互",
+          "trigram": "坤",
+          "relation": "体克"
+        },
+        {
+          "slot": "变动侧",
+          "trigram": "巽",
+          "relation": "比和"
+        }
+      ],
+      "gainFirstClauseCandidates": [],
+      "lossFirstClauseCandidates": [],
+      "date": null,
+      "location": null,
+      "terminalOutcome": null
+    }
+  ],
+  "probes": [
+    {
+      "id": "P1",
+      "role": "spatial",
+      "target": "失物",
+      "eventKnown": true,
+      "selectorKnown": false,
+      "anchorKnown": true,
+      "expected": "selector_unresolved"
+    },
+    {
+      "id": "P2",
+      "role": "spatial",
+      "target": "失物",
+      "eventKnown": true,
+      "selectorKnown": true,
+      "anchorKnown": false,
+      "expected": "anchor_unresolved"
+    },
+    {
+      "id": "P3",
+      "role": "spatial",
+      "target": "求名",
+      "eventKnown": false,
+      "selectorKnown": true,
+      "anchorKnown": true,
+      "expected": "conditional_on_event"
+    },
+    {
+      "id": "P4",
+      "role": "date",
+      "target": "求名",
+      "eventKnown": false,
+      "selectorKnown": true,
+      "anchorKnown": true,
+      "expected": "event_unresolved"
+    },
+    {
+      "id": "P5",
+      "role": "date",
+      "target": "求财",
+      "eventKnown": true,
+      "selectorKnown": false,
+      "anchorKnown": true,
+      "expected": "selector_unresolved"
+    },
+    {
+      "id": "P6",
+      "role": "date",
+      "target": "求财",
+      "eventKnown": true,
+      "selectorKnown": true,
+      "anchorKnown": true,
+      "expected": "candidate_only"
+    },
+    {
+      "id": "P7",
+      "role": "spatial",
+      "target": "失物",
+      "eventKnown": true,
+      "selectorKnown": true,
+      "anchorKnown": true,
+      "expected": "candidate_only"
+    }
+  ],
+  "findings": [
+    "变卦终应与失物所在、职任方道在两见证均明确，不意味着固定上下侧或方位参考点；失物或字环境为候选，是否逻辑析取/方向并用未决。",
+    "求名成功日期与在任不利事件日期是不同事件类型；文明无克体、体时序与庆应无生体、用卦时序保留，不把无成就后的日期自动当成功日期。",
+    "求财首段以生体/克体卦气定得/破财日；文明另有及字段，庆应当前页直接接交易，B352旧异文重核，不据此判原本有无。",
+    "五个单动合成结构固定变动侧巽，通过更换静侧体覆盖五种关系；东南只是在假定动侧且后天方位时的固定标签，不随生克改变。即使方向标签相同，生克及得破财日期候选槽也可以不同。",
+    "同一个经卦槽在不同角色中可被引用；不是独立证据，不以空间候选验证吉凶或时间，不把找得到位置等同能取回。"
+  ],
+  "contract": {
+    "status": "research annotation only",
+    "record": [
+      "task and endpoint",
+      "witness and clause",
+      "slot selector and body reference",
+      "spatial direction frame/anchor/range and candidate count if applicable",
+      "timing event identity, candidate slots, calendar convention and time window if applicable",
+      "independent feedback for each endpoint"
+    ],
+    "rule": "no output promotion across terminal, spatial, temporal roles; unresolved selector/anchor/event remains unknown; no automatic choice, no real-world location or financial prediction"
+  },
+  "checks": {
+    "actual_js_checks": 16,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "F1",
+        "pass": true
+      },
+      {
+        "id": "F2",
+        "pass": true
+      },
+      {
+        "id": "F3",
+        "pass": true
+      },
+      {
+        "id": "F4",
+        "pass": true
+      },
+      {
+        "id": "F5",
+        "pass": true
+      },
+      {
+        "id": "P1",
+        "actual": "selector_unresolved",
+        "expected": "selector_unresolved",
+        "pass": true
+      },
+      {
+        "id": "P2",
+        "actual": "anchor_unresolved",
+        "expected": "anchor_unresolved",
+        "pass": true
+      },
+      {
+        "id": "P3",
+        "actual": "conditional_on_event",
+        "expected": "conditional_on_event",
+        "pass": true
+      },
+      {
+        "id": "P4",
+        "actual": "event_unresolved",
+        "expected": "event_unresolved",
+        "pass": true
+      },
+      {
+        "id": "P5",
+        "actual": "selector_unresolved",
+        "expected": "selector_unresolved",
+        "pass": true
+      },
+      {
+        "id": "P6",
+        "actual": "candidate_only",
+        "expected": "candidate_only",
+        "pass": true
+      },
+      {
+        "id": "P7",
+        "actual": "candidate_only",
+        "expected": "candidate_only",
+        "pass": true
+      },
+      {
+        "id": "C13",
+        "pass": true
+      },
+      {
+        "id": "C14",
+        "pass": true
+      },
+      {
+        "id": "C15",
+        "pass": true
+      },
+      {
+        "id": "C16",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "10幅为本轮web实际截图，既有两实物，非新独立版本；旧历史回执未独立验证，不追认。",
+    "5结构及7资格探针为合成逻辑对照，不重跑372结构或八方枚举，不是独立占验或定位。求财首段槽筛选仅研究示意，不确认全卦候选域。",
+    "首工具采时未可靠记录；软件冻结，私人材料未推进，未作CHAT稳定验收。"
+  ],
+  "next": "B366实际文明58/59/67/68/70、庆应26/27/31/32/33共10目标幅，维基卷二求名求财失物；10条角色对照、5同变巽异体结构、7资格探针及4额外检查共16通过。末应、位置、职任处、得破财日期及在任事件分层；同变巽在五体下覆盖五关系，方位条件标签不变而生克改变；日期仅按首段关系候选，非唯一日期。B147/B148/B155/B351/B352旧异文不重计，庆应求名无成就后日期事件未明，求财及字未决。下一轮定向核卷二饮食占互卦席上何人与《体用总诀》互为中间之应、《行人占》用卦为行人在外状态，区分角色、人物集合、时间过程与反馈粒度，比较B146/B147/B193/B306旧证；仅有明确增量才登记，不定自动取象规则。德聚堂/铸记目标页封存待新入口。未找到独立跨术数同段，日辰操作数、姿态主体未闭合，不建算法。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和的时间候选域与比和日具体取期未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}
