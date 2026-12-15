@@ -1,0 +1,260 @@
+{
+  "schema": "meihua-kinship-order-family-context-b401",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "d85d56bed061f2c76ce58c7bb992ee29495647c7",
+    "tree": "3cc78ad468acf6e8ef4c3c1e0304a06f45495fb7",
+    "tree_entries": 892,
+    "open_pr": 0,
+    "ci": [
+      49468615563,
+      49468615606
+    ],
+    "conclusion": "success",
+    "recovery_job": 152283101709,
+    "bindingsMatched": 8,
+    "paths": 873,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "90cde85c6d47c5b71dbe38b327b49aab65047acac8c8449779add987ad61d95b",
+    "scope": "本轮R1/R2/章程重新获取并核读，近期提交、精确HEAD双CI、日志、树绑定、完整NEXT/P0实核；摘要未独立重算。"
+  },
+  "prior_dependencies": [
+    "B009",
+    "B167",
+    "B339",
+    "B367",
+    "B395",
+    "B400"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0029",
+      "locator": "turn525419view0 L113–114",
+      "scope": "原文与孔疏解释初二三索；非现实家庭人数映射规则。"
+    },
+    {
+      "id": "MH-S-0006",
+      "locator": "turn525419view1 L543; turn525419view2 L604; turn525419view3 L663; turn525419view4 L721; turn597134view4 L782,841,902; turn525419view5 L961; turn550071view0 L271–273; turn550071view1 L290–308",
+      "scope": "卷一人物关系与职业、婚姻身份并列；卷二体用按任务及两家门第嫁奁语境，保留原文、不采人物贬抑断语。"
+    },
+    {
+      "id": "MH-S-0749",
+      "locator": "turn597134view2 L117",
+      "scope": "亲亲、尊尊、长长、宗法、服术与庶子祭祀等礼制论述。区别亲属关系、宗祧资格及长幼，非全部家庭实践，不证明梅花规则来源。"
+    },
+    {
+      "id": "MH-S-0750",
+      "locator": "turn119095view0 L137",
+      "scope": "隐长而卑、桓幼而贵及立适以长、立子以贵的解释，限定为传文中的继位规范，不概括全部朝代或家庭。"
+    },
+    {
+      "id": "MH-S-0751",
+      "locator": "turn597134view5 L4317–4333; turn597134view6 L4513–4517",
+      "scope": "1069、1071、1072、1111条关于再婚、非婚生子女平等、继亲抚养教育及成立收养后的法律关系；现代中国法文本对照，不作个案法律建议、不推出卦属。"
+    }
+  ],
+  "rows": [
+    {
+      "name": "乾",
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "role": "父",
+      "position": null
+    },
+    {
+      "name": "坤",
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "role": "母",
+      "position": null
+    },
+    {
+      "name": "震",
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "role": "长男",
+      "position": 1
+    },
+    {
+      "name": "坎",
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "role": "中男",
+      "position": 2
+    },
+    {
+      "name": "艮",
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "role": "少男",
+      "position": 3
+    },
+    {
+      "name": "巽",
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "role": "长女",
+      "position": 1
+    },
+    {
+      "name": "离",
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "role": "中女",
+      "position": 2
+    },
+    {
+      "name": "兑",
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "role": "少女",
+      "position": 3
+    }
+  ],
+  "lineOrder": "bottom_to_top",
+  "scenarios": [
+    {
+      "id": "K1",
+      "siblings": [
+        "男"
+      ],
+      "target": 0,
+      "question": "唯一儿子同时最年长与最年幼，长少不唯一",
+      "assigned": null
+    },
+    {
+      "id": "K2",
+      "siblings": [
+        "女",
+        "男"
+      ],
+      "target": 1,
+      "question": "全体第二与男性第一排序不同",
+      "assigned": null
+    },
+    {
+      "id": "K3",
+      "siblings": [
+        "男",
+        "男",
+        "男",
+        "男"
+      ],
+      "target": 2,
+      "question": "第三子与最幼非同一",
+      "assigned": null
+    },
+    {
+      "id": "K4",
+      "siblings": [
+        "男",
+        "男",
+        "男",
+        "男"
+      ],
+      "target": 3,
+      "question": "第四子无独立四索经卦",
+      "assigned": null
+    },
+    {
+      "id": "K5",
+      "siblings": [
+        "女",
+        "女"
+      ],
+      "target": 1,
+      "question": "次女与幼女兼具，是否中女或少女未定",
+      "assigned": null
+    },
+    {
+      "id": "K6",
+      "siblings": [
+        "男",
+        "男"
+      ],
+      "target": 0,
+      "question": "双胞胎出生先后与年龄差分离",
+      "assigned": null
+    },
+    {
+      "id": "K7",
+      "siblings": [
+        "男",
+        "女"
+      ],
+      "target": 1,
+      "question": "重组家庭各亲本生育序与同住排序可能不同",
+      "assigned": null
+    },
+    {
+      "id": "K8",
+      "siblings": [
+        "女",
+        "男"
+      ],
+      "target": 1,
+      "question": "收养关系与生物亲属及入家时间分开",
+      "assigned": null
+    }
+  ],
+  "checks": {
+    "results": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "pass": 12,
+    "scope": "形式生成及合成情境一致性，非历史频率或实际占验"
+  },
+  "findings": [
+    "孔疏以初二三索解释六子，每卦一异性爻；形式重算可复现，但无现实子女多于三、独生、双胞胎的映射说明，不能自动外推。",
+    "长、中、少是卦象生成名称；现实排行需指定亲本、全体或性别类别、出生时间及观察范围。传统中男不能未经证据自动等同第二个孩子。",
+    "卷一坤人物含后母，巽人物含寡妇，兑人物含妾及伶人译人；亲属、婚姻状态与职业并列不意味着现实身份唯一，也不意味着对某类人品性判断成立。",
+    "礼记大传宗法、服术及公羊隐元继位讨论表明长幼与宗祧资格、社会等级不同。现代民法典中非婚生子女平等、符合条件的继亲及收养亲属关系不能沿用嫡庶贵贱判断。",
+    "婚姻占一般体用与两家门第财物段分开；婚姻成立、双方意愿、财物交换、婚后状态不同。B339过程/终点和B367人物计数旧成果不重计。"
+  ],
+  "limits": [
+    "本轮原图0，仅电子录文及官方法文本，不裁早本异文、古制实际发生率、梅花直接传承或现代效验。",
+    "现代家庭情境均合成，未采纳任何归卦映射，不作个人身份、性格、胎儿性别或医疗结论。",
+    "现代法对照限中国公开文本，不提供个案法律结论；本轮未专查其他法域或历史实际家庭统计。"
+  ],
+  "software": "unchanged_frozen"
+}
