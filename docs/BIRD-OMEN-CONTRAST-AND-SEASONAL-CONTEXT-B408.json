@@ -1,0 +1,226 @@
+{
+  "schema": "meihua-bird-omen-contrast-seasonal-context-b408",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "b5fd0b49880ac8066a4797864409343cc4c5b208",
+    "tree": "a6546bc9e0cb6ba5ab3a219de46a4ce4bb226375",
+    "tree_entries": 906,
+    "open_pr": 0,
+    "ci": [
+      49476039564,
+      49476039629
+    ],
+    "conclusion": "success",
+    "recovery_job": 152307739847,
+    "bindingsMatched": 8,
+    "paths": 887,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "02a5e88471b36b11cce4b18c7d160d0e01bb233e2800e00939554f1069233d0d",
+    "scope": "精确HEAD/tree/双CI/回执/完整NEXT/P0及工作路径实核；同对话协议不变沿前轮，未独立重算摘要。"
+  },
+  "prior_dependencies": [
+    "B387",
+    "B407"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0006",
+      "locator": "turn284734view0 L447–449; turn284734view1 L528,545",
+      "scope": "禽兽之应喜蟲，复明动物之应靈鵲，声音之应鵲聲；乌鸦/鸦声报灾；不静默改喜蟲为喜鵲。动物之应有论卦象及不论卦象五行两类。"
+    },
+    {
+      "id": "MH-S-0777",
+      "locator": "turn284734view2 L144–157",
+      "scope": "乌鸣地上无好声，人临行乌鸣而前引多喜、旧占不载；俗候翅重将雨；鹊上梁必贵及宰臣贺；杜鹃初鸣先听主离别及厕上不祥。不是同一条件同一端点的严格反证。"
+    },
+    {
+      "id": "MH-S-0780",
+      "locator": "turn284734view3 L6–16,18,95",
+      "scope": "陆贾论瑞应以乾鹊噪行人至为小征推大征，属叙述及论证，不是独立前瞻性数据。书中双生排行及长鸣鸡伺晨为另两线索，不在本轮裁定。"
+    },
+    {
+      "id": "MH-S-0781",
+      "locator": "turn507343view1 L423–434",
+      "scope": "杜鹃条汇辑望帝、怨鸟、离别与田家候鸣兴农事等不同材料；华阳风俗录仅转引，未核原书。伯劳条引恶鸟论辨附会亦为下一轮线索。"
+    },
+    {
+      "id": "MH-S-0782",
+      "locator": "turn317875view0 L156–157",
+      "scope": "杜宇务农、禅位隐西山，子鹃鸣与蜀人悲、先祀杜主之说；正文二月，相关其他文献季节或异；本条未载望帝死后化鸟，不能以其他叙述替代。"
+    }
+  ],
+  "new_sources": [
+    "MH-S-0780",
+    "MH-S-0781",
+    "MH-S-0782"
+  ],
+  "rows": [
+    {
+      "id": "R1",
+      "object": "鸦声",
+      "condition": "仅闻声",
+      "endpoint": "灾",
+      "source": "MH-S-0006",
+      "kind": "传统断辞",
+      "validatedPrediction": false
+    },
+    {
+      "id": "R2",
+      "object": "乌鸣地上",
+      "condition": "地上鸣",
+      "endpoint": "无好声",
+      "source": "MH-S-0777",
+      "kind": "笔记述占",
+      "validatedPrediction": false
+    },
+    {
+      "id": "R3",
+      "object": "乌鸣前引",
+      "condition": "人临行且前引",
+      "endpoint": "多喜",
+      "source": "MH-S-0777",
+      "kind": "笔记述占",
+      "validatedPrediction": false
+    },
+    {
+      "id": "R4",
+      "object": "乌飞翅重",
+      "condition": "飞行形态",
+      "endpoint": "将雨",
+      "source": "MH-S-0777",
+      "kind": "民俗候验",
+      "validatedPrediction": false
+    },
+    {
+      "id": "R5",
+      "object": "鹊声",
+      "condition": "闻声",
+      "endpoint": "喜",
+      "source": "MH-S-0006",
+      "kind": "传统断辞",
+      "validatedPrediction": false
+    },
+    {
+      "id": "R6",
+      "object": "乾鹊噪",
+      "condition": "鸣叫",
+      "endpoint": "行人至",
+      "source": "MH-S-0780",
+      "kind": "叙事论证",
+      "validatedPrediction": false
+    },
+    {
+      "id": "R7",
+      "object": "鹊上梁",
+      "condition": "构巢行为",
+      "endpoint": "贵",
+      "source": "MH-S-0777",
+      "kind": "民俗述占",
+      "validatedPrediction": false
+    },
+    {
+      "id": "R8",
+      "object": "杜鹃初鸣",
+      "condition": "先听初鸣",
+      "endpoint": "离别",
+      "source": "MH-S-0777",
+      "kind": "笔记述占",
+      "validatedPrediction": false
+    },
+    {
+      "id": "R9",
+      "object": "杜鹃鸣",
+      "condition": "田家候鸣",
+      "endpoint": "兴农事",
+      "source": "MH-S-0781",
+      "kind": "类书转引农俗",
+      "validatedPrediction": false
+    },
+    {
+      "id": "R10",
+      "object": "子鹃鸣",
+      "condition": "蜀地望帝叙事",
+      "endpoint": "悲",
+      "source": "MH-S-0782",
+      "kind": "地方史文化叙事",
+      "validatedPrediction": false
+    },
+    {
+      "id": "S1",
+      "object": "听鸦声未见前引",
+      "condition": "出行状态未知",
+      "endpoint": "未知",
+      "source": "synthetic",
+      "kind": "合成",
+      "validatedPrediction": false
+    },
+    {
+      "id": "S2",
+      "object": "见乌前飞未听声",
+      "condition": "缺鸣声条件",
+      "endpoint": "未知",
+      "source": "synthetic",
+      "kind": "合成",
+      "validatedPrediction": false
+    }
+  ],
+  "checks": [
+    {
+      "id": "unique",
+      "pass": true
+    },
+    {
+      "id": "no_validation",
+      "pass": true
+    },
+    {
+      "id": "crow_context_distinct",
+      "pass": true
+    },
+    {
+      "id": "crow_endpoint_distinct",
+      "pass": true
+    },
+    {
+      "id": "weather_not_disaster",
+      "pass": true
+    },
+    {
+      "id": "magpie_generic_specific",
+      "pass": true
+    },
+    {
+      "id": "nest_not_call",
+      "pass": true
+    },
+    {
+      "id": "cuckoo_farm_not_separation",
+      "pass": true
+    },
+    {
+      "id": "local_memory_not_prediction",
+      "pass": true
+    },
+    {
+      "id": "unknown_preserved",
+      "pass": true
+    }
+  ],
+  "findings": [
+    "乌鸣前引多喜与梅花鸦声报灾存在象征差别，前者额外条件是临行且前引；不把它们称为同条件预测反证，不建立优先级或现代替代规则。",
+    "梅花三处分别有喜蟲、靈鵲、鵲聲；喜蟲可能另指昆虫，原页未核，不改字。西京杂记所述行人至、酉阳所载鹊上梁必贵均非泛喜的等价端点。",
+    "天中记转引农家候杜鹃鸣兴农事是物候利用线索，不证现代任一地鸣期或因果。华阳国志二月子鹃鸣与悲、祭杜主并列，正文未载化鸟，不能并入其他传说。",
+    "观察种名、自然/人工声、行为、地理、季节、具体端点、证据体裁及时间窗分开；民俗记载不当真实占例。"
+  ],
+  "limits": [
+    "仅实获电子录文及类书转引，原图0；未核物种及原始华阳风俗录，未验证农事物候或预测能力。",
+    "宋书卷29检索与目录取得，但目标正文未取，不纳入新来源；不据目录宣称赤乌白乌祥瑞细节已核。",
+    "10历史文本语境及2合成均非新实际占例，10检查是形式标签约束；未修改古法、软件或私人进度。"
+  ],
+  "next": "下一轮优先核天中记所引曹植恶鸟论及伯劳、月令鵙始鸣等独立正文；区分物候季节信息、风俗附会、古人自身质疑与术数断辞，查古今鸟名物种指涉及地域季节资料。宋书卷29本轮仅见赤乌/三足乌/白乌目录，未核目标正文，留后续查证，不作本轮新来源。唐六典数字及其他未决保留。"
+}
