@@ -1,0 +1,397 @@
+{
+  "schema": "meihua-response-repeated-clause-specificity-b372",
+  "date": "2026-12-15",
+  "base": "5ce224ee1ccd5cc1c28311e96f5cc1d0a280b358",
+  "previousCI": {
+    "structure": 49449192496,
+    "recovery": 49449192436,
+    "job": 152218093456,
+    "receipt": "8 bindings,815 paths,4 P0,1129 values/1355 pages PASS"
+  },
+  "priorDependencies": [
+    "B163",
+    "B291",
+    "B292",
+    "B293",
+    "B294",
+    "B296",
+    "B371"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "pages": [
+        [
+          81,
+          "turn493429view2",
+          "十应奥论金银兵刃",
+          "target"
+        ],
+        [
+          82,
+          "turn726825view0",
+          "十应目论内外合参",
+          "target"
+        ],
+        [
+          83,
+          "turn493429view3",
+          "人事两路、岩穴坎字待校",
+          "target"
+        ],
+        [
+          84,
+          "turn493429view4",
+          "方卦及动物篇开头",
+          "target"
+        ],
+        [
+          85,
+          "turn493429view5",
+          "动物佳音鸿雁、静物木气及言语",
+          "target"
+        ],
+        [
+          86,
+          "turn726825view1",
+          "声音及五色",
+          "target"
+        ],
+        [
+          89,
+          "turn493429view6",
+          "内外论开头及衰旺",
+          "target"
+        ],
+        [
+          90,
+          "turn493429view7",
+          "内外反转及动静",
+          "target"
+        ],
+        [
+          91,
+          "turn726825view2",
+          "动静续及向背",
+          "context"
+        ]
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "ref": "turn493429view0",
+      "locator": "卷二L512–551"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn493429view1",
+      "locator": "卷二L567–599"
+    }
+  ],
+  "rows": [
+    {
+      "id": "V1",
+      "feature": "鸡唱",
+      "civilAnimal": "雞唱為佳音",
+      "wikiAnimal": "雞唱為家音",
+      "civilSound": "佳音",
+      "wikiSound": "佳音",
+      "scope": "家音较佳音具体的现代语义候选；不裁字先后，也不把佳音直接释家书"
+    },
+    {
+      "id": "V2",
+      "feature": "雁",
+      "civilAnimal": "鴻雁主有書信",
+      "wikiAnimal": "漁雁主有書信",
+      "civilSound": "鴻雁之聲主遠信",
+      "wikiSound": "鴻雁聲主遠信",
+      "scope": "鸿/渔异文；书信与远信具体程度不同，动物篇未必要求闻声"
+    },
+    {
+      "id": "V3",
+      "feature": "鴉",
+      "civilAnimal": "烏鴉報災",
+      "wikiAnimal": "烏鴉報災",
+      "civilSound": "鴉聲報災",
+      "wikiSound": "鴉聲報災",
+      "scope": "动物与声音篇的相近规则，不能重复计证"
+    },
+    {
+      "id": "V4",
+      "feature": "鵲",
+      "civilAnimal": "靈鵲報喜",
+      "wikiAnimal": "靈鵲報喜",
+      "civilSound": "鵲聲傳喜",
+      "wikiSound": "鵲聲傳喜",
+      "scope": "同一叫声若兼符两条，只是一份观察；未闻声不得补作声兆"
+    }
+  ],
+  "records": [
+    {
+      "id": "P1",
+      "pred": "general_good_news",
+      "observed": {
+        "news": true,
+        "good": true,
+        "family": false
+      },
+      "expect": "match"
+    },
+    {
+      "id": "P2",
+      "pred": "family_news",
+      "observed": {
+        "news": true,
+        "good": true,
+        "family": false
+      },
+      "expect": "miss"
+    },
+    {
+      "id": "P3",
+      "pred": "family_news",
+      "observed": {
+        "news": true,
+        "good": true,
+        "family": null
+      },
+      "expect": "unknown"
+    },
+    {
+      "id": "P4",
+      "pred": "general_good_news",
+      "observed": {
+        "news": true,
+        "good": false,
+        "family": true
+      },
+      "expect": "miss"
+    },
+    {
+      "id": "P5",
+      "pred": "message",
+      "observed": {
+        "news": true,
+        "distant": false
+      },
+      "expect": "match"
+    },
+    {
+      "id": "P6",
+      "pred": "distant_message",
+      "observed": {
+        "news": true,
+        "distant": false
+      },
+      "expect": "miss"
+    },
+    {
+      "id": "P7",
+      "pred": "distant_message",
+      "observed": {
+        "news": true,
+        "distant": null
+      },
+      "expect": "unknown"
+    },
+    {
+      "id": "P8",
+      "pred": "general_good_news",
+      "observed": {
+        "news": false,
+        "good": null
+      },
+      "expect": "miss"
+    }
+  ],
+  "observations": [
+    {
+      "id": "D1",
+      "claims": [
+        {
+          "event": "e1",
+          "clause": "动物鸦"
+        },
+        {
+          "event": "e1",
+          "clause": "声音鸦"
+        }
+      ],
+      "expected": 1
+    },
+    {
+      "id": "D2",
+      "claims": [
+        {
+          "event": "e1",
+          "clause": "动物鵲"
+        },
+        {
+          "event": "e2",
+          "clause": "声音鵲"
+        }
+      ],
+      "expected": 2
+    },
+    {
+      "id": "D3",
+      "claims": [
+        {
+          "event": "e1",
+          "clause": "动物雁"
+        },
+        {
+          "event": null,
+          "clause": "声音雁"
+        }
+      ],
+      "expected": null
+    },
+    {
+      "id": "D4",
+      "claims": [
+        {
+          "event": "e1",
+          "clause": "文明动物鸡"
+        },
+        {
+          "event": "e1",
+          "clause": "维基动物鸡"
+        },
+        {
+          "event": "e1",
+          "clause": "文明声音鸡"
+        }
+      ],
+      "expected": 1
+    }
+  ],
+  "findings": [
+    "B292/293/294已核直兆与形式生克冲突、类别分路、混合端点；本轮只重获旧材料，不将其计为新发现。",
+    "文明动物篇鸡唱佳音、鸿雁书信与维基家音、渔雁有字面差别；同一文明本声音篇另有佳音及鸿雁远信。未遍历全部旧文献，所查B163/B198/B199/B291/B293未见前两异文成对记录，故只称本轮定向登记，不宣称首次发现。",
+    "同一鸟类的身份与鸣声属于不同观测特征；动物篇和声音篇可复述同一兆义，不能仅据类别数或版本数增加独立事件数；未知身份关联保留未知。两事件也不自动证明统计独立。",
+    "佳音/家音与书信/远信可能有不同评价端点；家音是否专指家庭讯息及远的尺度需词义史与版本证据。现代合成标签仅比较特异度，不当作古义定案或占验。",
+    "十应目论同吉同凶有断语，异向详理；内外论兵刃反不凶不是明确吉。不建立跨篇固定优先级。"
+  ],
+  "contract": {
+    "status": "research candidate only",
+    "fields": [
+      "observation_id",
+      "source and clause",
+      "observed identity vs sound",
+      "feature known or unknown",
+      "historical literal wording",
+      "predeclared endpoint and scope",
+      "feedback completeness",
+      "candidate relation"
+    ],
+    "notes": [
+      "不以一般好消息验证家庭消息或远方消息；反向也不自动成立，须先定义语义",
+      "同一事件多个条款或版本不算多个实测；不同观察仍需独立性检验",
+      "古代鸟兆只作文献研究，不用于事实预测"
+    ]
+  },
+  "checks": {
+    "actual_js_checks": 16,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "P1",
+        "actual": "match",
+        "expected": "match",
+        "pass": true
+      },
+      {
+        "id": "P2",
+        "actual": "miss",
+        "expected": "miss",
+        "pass": true
+      },
+      {
+        "id": "P3",
+        "actual": "unknown",
+        "expected": "unknown",
+        "pass": true
+      },
+      {
+        "id": "P4",
+        "actual": "miss",
+        "expected": "miss",
+        "pass": true
+      },
+      {
+        "id": "P5",
+        "actual": "match",
+        "expected": "match",
+        "pass": true
+      },
+      {
+        "id": "P6",
+        "actual": "miss",
+        "expected": "miss",
+        "pass": true
+      },
+      {
+        "id": "P7",
+        "actual": "unknown",
+        "expected": "unknown",
+        "pass": true
+      },
+      {
+        "id": "P8",
+        "actual": "miss",
+        "expected": "miss",
+        "pass": true
+      },
+      {
+        "id": "D1",
+        "actual": 1,
+        "expected": 1,
+        "pass": true
+      },
+      {
+        "id": "D2",
+        "actual": 2,
+        "expected": 2,
+        "pass": true
+      },
+      {
+        "id": "D3",
+        "actual": null,
+        "expected": null,
+        "pass": true
+      },
+      {
+        "id": "D4",
+        "actual": 1,
+        "expected": 1,
+        "pass": true
+      },
+      {
+        "id": "C13",
+        "pass": true
+      },
+      {
+        "id": "C14",
+        "pass": true
+      },
+      {
+        "id": "C15",
+        "pass": true
+      },
+      {
+        "id": "C16",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "实际9幅均既有文明本，8目标1上下文，无新增独立古本；仅定向校读。未追认B371旧截图。",
+    "8合成反馈及4观察计数非真实占验或准确率；不裁佳/家、鸿/渔异文先后，未完整校验相关文献。",
+    "软件、私人资料和其他仓未推进；首工具采时未可靠记录，不宣称CHAT稳定。"
+  ],
+  "next": "B372实际web文明81/82/83/84/85/86/89/90八目标、91上下文共9幅，维基卷二；动物/声音篇定向4条复述及异文、8具体程度评分4观察计数4额外检查共16 PASS。佳音/家音、鸿雁/渔雁与书信/远信须分版本及端点；同观察跨条款/版本不重复计量，不将动物身份补作声音。B292/B293/B294反转及路径旧证不重计，B371历史截图未逐一重验。下一轮优先定向核卷二《向背》与卷三《动静》《刻应》及卷一物来方向原例，重点区分外应来去、目标事件的过去未来、首次观测与断语冻结，比较B119/B123/B299/B346旧证，不重复全域或给出自动应期规则；实际原页优先。德聚堂/铸记目标页封存待新入口。未找到独立跨术数同段，日辰操作数、姿态主体未闭合，不建算法。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和的时间候选域与比和日具体取期未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}
