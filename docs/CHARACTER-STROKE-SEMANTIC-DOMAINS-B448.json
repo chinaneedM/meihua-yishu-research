@@ -1,0 +1,319 @@
+{
+  "schema": "meihua-character-stroke-semantic-domains-b448",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "c15aeeda426b00f9a6e2c915384e75fd42dda14c",
+    "tree": "49f854c0fb3f74b365403aa0d4f409e34d9e6f1d",
+    "ci": [
+      49519476937,
+      49519476978
+    ],
+    "recoveryJob": 152454842420,
+    "receiptScope": "path_identity_ledger_counts_next_digest_only",
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "paths": 967,
+    "nextCodepoints": 28079
+  },
+  "dependencies": [
+    "B129",
+    "B431",
+    "B447",
+    "MH-Q-0050",
+    "MH-Q-0053",
+    "MH-Q-0054"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "locator": "卷一印4/PDF15；卷四印11–18/PDF154–161、印36–37/PDF179–180（零基）",
+      "refs": [
+        "turn264802view2",
+        "turn758170view0",
+        "turn758170view1",
+        "turn758170view2",
+        "turn758170view3",
+        "turn541674view0",
+        "turn541674view1",
+        "turn541674view2",
+        "turn541674view3",
+        "turn264802view0",
+        "turn264802view1"
+      ],
+      "kind": "existing_witness_images",
+      "target": 9,
+      "context": 2
+    },
+    {
+      "source": "MH-S-0869",
+      "locator": "turn795821view0 L127–131,265–293; turn795821view1 L308–346",
+      "kind": "new_transcription_not_original_image"
+    },
+    {
+      "source": "MH-S-0633",
+      "locator": "turn589853view2 L157–176; turn876407view0 L506–571",
+      "kind": "existing_work_transcription_expanded_scope"
+    }
+  ],
+  "failed": [
+    "维基梅花卷四直开失败 turn448702view0；易学网及故宫整理录文查找失败 turn589853view1/3"
+  ],
+  "rows": [
+    {
+      "id": "D01",
+      "domain": "numeric_cast",
+      "loc": "文明卷一印4/零基15",
+      "observation": "按左右及总笔画取数，草体不明不强取",
+      "output": "卦数与动爻候选",
+      "limit": "不以长短粗细或五行笔形改变笔画计数"
+    },
+    {
+      "id": "D02",
+      "domain": "character_association",
+      "loc": "文明卷四印11–13；集成747 L271–293",
+      "observation": "敷字罢任叙事、马字无点与不可动、典字曲折",
+      "output": "古文相字联想及叙事",
+      "limit": "不是六爻成卦记录；马字缺点例不重建真实书迹；罢任无独立反馈"
+    },
+    {
+      "id": "D03",
+      "domain": "character_association",
+      "loc": "文明卷四印13–16；集成747 L308",
+      "observation": "字体诗诀按具体字形及字义歌诀",
+      "output": "字形、字义、题类联想",
+      "limit": "诗诀的时间断语不是卷一起卦数字"
+    },
+    {
+      "id": "D04",
+      "domain": "stroke_yinyang",
+      "loc": "文明卷四印16–17；集成747 L325",
+      "observation": "相对长短及粗细轻重；非左右分画的同义定义",
+      "output": "相字形态阴阳",
+      "limit": "文明印17头画字暂读王，录文壬；不裁字形或转换"
+    },
+    {
+      "id": "D05",
+      "domain": "stroke_position",
+      "loc": "文明卷四印17；集成747 L332–346",
+      "observation": "八卦断列宫位与笔法",
+      "output": "相字宫位叙述",
+      "limit": "宫位参照尚不唯一，不自动当卷一上/下卦"
+    },
+    {
+      "id": "D06",
+      "domain": "ink_observation",
+      "loc": "文明卷四印18；集成748 L165–176",
+      "observation": "相字两字看一字；辨字式、笔法筌蹄区分浓淡肥瘦曲直等",
+      "output": "传统笔迹描述与判断",
+      "limit": "不能据字迹推现实财富、身份、疾病、人格、犯罪或性别；也不从打印字补造笔墨"
+    },
+    {
+      "id": "D07",
+      "domain": "stroke_element",
+      "loc": "文明卷四印36–37；集成748 L510–520",
+      "observation": "横连勾及横直组合、撇捺、四点连断、孤直等条件有别",
+      "output": "古文笔形五行条件候选",
+      "limit": "不能把每种标准笔形固定为唯一五行；不作自动分类"
+    },
+    {
+      "id": "D08",
+      "domain": "stroke_element",
+      "loc": "文明卷四印37；集成748 L530–539,545–556,565–571",
+      "observation": "歌诀及木式等例解分层，位置连接与用途参与分类",
+      "output": "局部形态与语境候选",
+      "limit": "印36孤直无依冷木暂读；集成歌L512冷水、木式L537冷木，内部歧义待原页"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "F01",
+      "feature": "孤立竖画",
+      "countKnown": true,
+      "contextKnown": false,
+      "inkKnown": false,
+      "domain": "numeric_cast",
+      "result": "仅笔画记录候选",
+      "hexagram": null,
+      "prediction": null,
+      "feedback": null
+    },
+    {
+      "id": "F02",
+      "feature": "孤立竖画",
+      "countKnown": true,
+      "contextKnown": false,
+      "inkKnown": false,
+      "domain": "stroke_element",
+      "result": "五行待证",
+      "hexagram": null,
+      "prediction": null,
+      "feedback": null
+    },
+    {
+      "id": "F03",
+      "feature": "四点不连（合成）",
+      "countKnown": true,
+      "contextKnown": true,
+      "inkKnown": false,
+      "domain": "stroke_element",
+      "result": "原文火候选",
+      "hexagram": null,
+      "prediction": null,
+      "feedback": null
+    },
+    {
+      "id": "F04",
+      "feature": "四点连属（合成）",
+      "countKnown": false,
+      "contextKnown": true,
+      "inkKnown": false,
+      "domain": "stroke_element",
+      "result": "例解水候选",
+      "hexagram": null,
+      "prediction": null,
+      "feedback": null
+    },
+    {
+      "id": "F05",
+      "feature": "相同标准字的两种粗细",
+      "countKnown": true,
+      "contextKnown": true,
+      "inkKnown": false,
+      "domain": "numeric_cast",
+      "result": "不因粗细改变已知整笔数",
+      "hexagram": null,
+      "prediction": null,
+      "feedback": null
+    },
+    {
+      "id": "F06",
+      "feature": "仅编码文字",
+      "countKnown": false,
+      "contextKnown": false,
+      "inkKnown": false,
+      "domain": "ink_observation",
+      "result": "缺真实笔迹",
+      "hexagram": null,
+      "prediction": null,
+      "feedback": null
+    },
+    {
+      "id": "F07",
+      "feature": "静态原墨迹照片",
+      "countKnown": false,
+      "contextKnown": true,
+      "inkKnown": true,
+      "domain": "ink_observation",
+      "result": "只可记录可见形态，不能还原实际笔顺",
+      "hexagram": null,
+      "prediction": null,
+      "feedback": null
+    },
+    {
+      "id": "F08",
+      "feature": "同字形左右归侧已确定",
+      "countKnown": true,
+      "contextKnown": true,
+      "inkKnown": false,
+      "domain": "stroke_yinyang",
+      "result": "不由左右推出相对长短轻重",
+      "hexagram": null,
+      "prediction": null,
+      "feedback": null
+    },
+    {
+      "id": "F09",
+      "feature": "古籍缺点马字叙述",
+      "countKnown": false,
+      "contextKnown": false,
+      "inkKnown": false,
+      "domain": "character_association",
+      "result": "保留叙述非真实书迹",
+      "hexagram": null,
+      "prediction": null,
+      "feedback": null
+    },
+    {
+      "id": "F10",
+      "feature": "孤直冷水/冷木异文",
+      "countKnown": true,
+      "contextKnown": true,
+      "inkKnown": false,
+      "domain": "stroke_element",
+      "result": "保留异文不强裁",
+      "hexagram": null,
+      "prediction": null,
+      "feedback": null
+    }
+  ],
+  "checks": [
+    {
+      "id": "baseline",
+      "pass": true
+    },
+    {
+      "id": "treeComplete",
+      "pass": true
+    },
+    {
+      "id": "paths",
+      "pass": true
+    },
+    {
+      "id": "p0",
+      "pass": true
+    },
+    {
+      "id": "sourceUnique",
+      "pass": true
+    },
+    {
+      "id": "newPaths",
+      "pass": true
+    },
+    {
+      "id": "rowIds",
+      "pass": true
+    },
+    {
+      "id": "fixtureIds",
+      "pass": true
+    },
+    {
+      "id": "domainSeparation",
+      "pass": true
+    },
+    {
+      "id": "connectedDistinction",
+      "pass": true
+    },
+    {
+      "id": "missingInk",
+      "pass": true
+    },
+    {
+      "id": "variantRetained",
+      "pass": true
+    },
+    {
+      "id": "noPrediction",
+      "pass": true
+    },
+    {
+      "id": "numericNotElement",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "未取得集成747/748原页或新独立梅花古本；平行章节与篇名只能支持文本比较，不能定传承方向、作者或成书年代。",
+    "文明印17王/壬、印36冷木/冷水暂读；录文内部不统一，保留原样不补字。",
+    "本轮9目标2上下文均为既有实物，不计新增独立版本；B129/B431已核范围不重计新覆盖。",
+    "全NEXT程序读取与历史分段识别，完整旧串原样保留；未逐句复读全部历史条目，独立样本稳定性未验；未执行真实占验、规则或软件修改。",
+    "JS为合成资料内部一致性，不是占验；新提交CI须按精确HEAD再读回。"
+  ],
+  "next": "B449优先定向复核卷四《辨别五行歌》与《五行歌并式》孤直冷木/冷水、王/壬头画及四点连断的字形异文；寻《古今图书集成》747/748可达原页或其他独立见证，核歌与例解的文脉而非机械统一；无原页即保留候选，转实际新未决，避免重跑B448。卷四与卷一分域、古四声、十一字/百餘上界、原始零侧、双钩、B446改额因果、B445重占、B444媒介、B442取期、B441回退、B440术语、B438试点、4 P0、时间月界、唐六典封存及全部旧未决继续保留；不改软件，不作现实身份/疾病/犯罪判断或效验。"
+}
