@@ -1,0 +1,180 @@
+{
+  "schema": "meihua-historical-time-signal-and-receipt-correction-b481",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "c33b7359c45f863f2521f4832a953d9ef75b53eb",
+    "tree": "8828487c771cec27945a3baf5f52b9d642d76443",
+    "structure": {
+      "id": 49550532791,
+      "result": "success"
+    },
+    "recovery": {
+      "id": 49550532633,
+      "job": 152563265613,
+      "result": "failure",
+      "error": "missing active batch path"
+    }
+  },
+  "newSources": [
+    "MH-S-0916",
+    "MH-S-0917",
+    "MH-S-0918",
+    "MH-S-0919"
+  ],
+  "updatedSources": [
+    "MH-S-0736"
+  ],
+  "questions": [
+    "MH-Q-0064",
+    "MH-Q-0065",
+    "MH-Q-0066"
+  ],
+  "findings": [
+    {
+      "source": "MH-S-0916",
+      "note": "夜更依季节夜长而变，形式计算不能作为历史实测。"
+    },
+    {
+      "source": "MH-S-0917",
+      "note": "宫廷仪器与报告流程、门禁应用分层；唐引文不算独立唐证。"
+    },
+    {
+      "source": "MH-S-0918",
+      "note": "街鼓曾有且作者称二纪不闻，不定精确停用日期。"
+    },
+    {
+      "source": "MH-S-0919",
+      "note": "寺院分地段报晓，听者据声行动；不知计时源或传递误差。"
+    },
+    {
+      "source": "MH-S-0736",
+      "note": "明历书颁行和换时/报更有职掌区分，另列御历、民历及壬遁历；识典字词差异待原页。"
+    }
+  ],
+  "fixtures": [
+    {
+      "season": "冬至",
+      "day": 40,
+      "night": 60,
+      "nightWatchKex": 12,
+      "nightPointKex": 2.4,
+      "idealizedWatchMinutes": 172.8,
+      "idealizedPointMinutes": 34.56
+    },
+    {
+      "season": "夏至",
+      "day": 60,
+      "night": 40,
+      "nightWatchKex": 8,
+      "nightPointKex": 1.6,
+      "idealizedWatchMinutes": 115.2,
+      "idealizedPointMinutes": 23.040000000000003
+    },
+    {
+      "season": "二分",
+      "day": 50,
+      "night": 50,
+      "nightWatchKex": 10,
+      "nightPointKex": 2,
+      "idealizedWatchMinutes": 144,
+      "idealizedPointMinutes": 28.8
+    }
+  ],
+  "fixtureLimit": "按全天100等份并均分夜间五更25点作形式推算，非历史实际分钟，不换算宋代分刻单位",
+  "correction": {
+    "priorBatch": "B480",
+    "reason": "前轮当前可见工具记录不含其所称web.open/screen返回，旧24页取证声明撤回，保留原记录作为待核线索；原先CI也缺批次路径。",
+    "pdf": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+    "pdfReceipt": "turn585556view0",
+    "reverified": [
+      {
+        "zero_based": 84,
+        "receipt": "turn566302view0",
+        "note": "卷二31，来占人方位以用卦参详，后段以体卦参气。"
+      },
+      {
+        "zero_based": 129,
+        "receipt": "turn566302view1",
+        "note": "卷三28，方应以体为主；日应地支五行及刻应三要。"
+      },
+      {
+        "zero_based": 92,
+        "receipt": "turn566302view2",
+        "note": "卷二39，静室无闻见则无外卦，不论外卦，年月日值五行与体用。"
+      },
+      {
+        "zero_based": 112,
+        "receipt": "turn566302view3",
+        "note": "卷三11，占卜克应之诀按数或按理，事情迟速；年月日时加事物数。"
+      }
+    ],
+    "pending": [
+      12,
+      13,
+      14,
+      80,
+      82,
+      90,
+      91,
+      93,
+      113,
+      114,
+      115,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      130,
+      131,
+      132
+    ],
+    "priorB479": "历史记录未在本轮重新验证"
+  },
+  "limits": [
+    "新史料是电子录文，非原刊图",
+    "4幅是同一文明印本旧待核位置，不是新版本",
+    "无新独立占验、规则裁定或软件修改",
+    "工具层完整旧NEXT读取保留，未逐条人工研读历史任务；未运行本地CI脚本"
+  ],
+  "next": "B482优先补B480未能独立确认的20个位置（12/13/14/80/82/90/91/93/113/114/115/123/124/125/126/127/128/130/131/132），按实际web.open/screen回执核读，已实际重获的4页不重计；B479旧12页历史记录未重验，不改其既有记录。随后沿C域三P0查明清地方时刻与官历颁用、近代标准时间实际施行史料及可辨使用实践，先查既有台账、仅新合法证据重开。三时基、时支与换日、月界、远程参照、效验均未裁；四P0、80开放、软件冻结及全部历史NEXT保留。",
+  "checks": [
+    {
+      "name": "4新增ID去重",
+      "result": "PASS"
+    },
+    {
+      "name": "80问题四P0",
+      "result": "PASS"
+    },
+    {
+      "name": "昼夜百刻",
+      "result": "PASS"
+    },
+    {
+      "name": "五更25点形式守恒",
+      "result": "PASS"
+    },
+    {
+      "name": "四幅回执唯一",
+      "result": "PASS"
+    },
+    {
+      "name": "24页分区",
+      "result": "PASS"
+    },
+    {
+      "name": "旧NEXT原样保留",
+      "result": "PASS"
+    },
+    {
+      "name": "工作路径唯一且旧路径保留",
+      "result": "PASS"
+    },
+    {
+      "name": "活跃批次路径",
+      "result": "PASS"
+    }
+  ]
+}
