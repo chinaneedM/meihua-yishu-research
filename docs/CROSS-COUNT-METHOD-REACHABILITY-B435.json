@@ -1,0 +1,660 @@
+{
+  "schema": "meihua-cross-count-method-reachability-b435",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "501d1d4d333cbea5a11be659109adafe3dbc5e82",
+    "tree": "a49c224def863e6625ada7d32b2e83273f658df3",
+    "tree_entries": 960,
+    "open_pr": 0,
+    "ci": [
+      49502589614,
+      49502589508
+    ],
+    "recovery_job": 152396550927,
+    "conclusion": "success",
+    "bindingsMatched": 8,
+    "paths": 941,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "cefa6b87363576ba4229964d6650036c771816ae213679f7c55a5bc41ba5b1ee",
+    "scope": "同对话未变绑定复用；完整NEXT程序读取保留，现行段核读，旧尾非逐项复审；摘要未独立重算。"
+  },
+  "dependencies": [
+    "B046",
+    "B108",
+    "B128",
+    "B224",
+    "B241",
+    "B425",
+    "B433",
+    "B434"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0004",
+      "target": [
+        [
+          "turn453276view0",
+          13
+        ],
+        [
+          "turn439307view0",
+          14
+        ],
+        [
+          "turn439307view1",
+          15
+        ],
+        [
+          "turn439307view2",
+          17
+        ],
+        [
+          "turn439307view3",
+          23
+        ],
+        [
+          "turn453276view1",
+          24
+        ]
+      ]
+    },
+    {
+      "id": "MH-S-0006",
+      "locator": "turn401409view0 L242–308; turn401409view2 L412–421"
+    },
+    {
+      "id": "MH-S-0859",
+      "locator": "turn774814view1 L122–191"
+    }
+  ],
+  "rows": [
+    {
+      "section": "卦以八除、爻以六除",
+      "page": "印2–3",
+      "scope": "整八取坤明文，整六余零未明写上六；本轮只用显式正余数研究候选",
+      "receipt": "turn453276view0; turn439307view0"
+    },
+    {
+      "section": "物数占",
+      "page": "印3–4",
+      "scope": "数量为上时数配下，卦数并时数；卦数指原数还是归约数仍待证",
+      "receipt": "turn439307view0; turn439307view1"
+    },
+    {
+      "section": "声音占",
+      "page": "印4",
+      "scope": "声数上、加时数配下；配时与声时和两读不可混同，S仅其中候选",
+      "receipt": "turn439307view1"
+    },
+    {
+      "section": "字占",
+      "page": "印4、6",
+      "scope": "均分或少上多下；长文本总数取爻，十一界保留",
+      "receipt": "turn439307view1; turn439307view2"
+    },
+    {
+      "section": "邻夜扣门",
+      "page": "印12–13",
+      "scope": "一声止、又五声、酉十，得乾巽四爻；不支持自动把6声当单段",
+      "receipt": "turn439307view3; turn453276view1"
+    },
+    {
+      "section": "今日动静",
+      "page": "印13",
+      "scope": "六字按古四声赋值8/5取一爻，不是纯声次数或纯字数",
+      "receipt": "turn453276view1"
+    }
+  ],
+  "domains": {
+    "M": "n=1..24, t=1..12; 物数时配下卦、原数总和取爻候选",
+    "S": "n=1..24, t=1..12; 声数与时数相加为下卦、原数总和取爻候选（不裁原文）",
+    "D": "a,b=1..8, t=1..12; 借物例双段原数及加时的有界推广候选",
+    "L": "n=12..100；B434既有纯字数模型，奇数分组承接、原数总和取爻候选"
+  },
+  "stats": [
+    {
+      "id": "M",
+      "scope": "n=1..24, t=1..12; 物数时配下卦、原数总和取爻候选",
+      "variable": {
+        "inputs": 288,
+        "outputs": 192,
+        "main": 64
+      },
+      "fixed10": {
+        "inputs": 24,
+        "outputs": 24,
+        "main": 8
+      }
+    },
+    {
+      "id": "S",
+      "scope": "n=1..24, t=1..12; 声数与时数相加为下卦、原数总和取爻候选（不裁原文）",
+      "variable": {
+        "inputs": 288,
+        "outputs": 192,
+        "main": 64
+      },
+      "fixed10": {
+        "inputs": 24,
+        "outputs": 24,
+        "main": 8
+      }
+    },
+    {
+      "id": "D",
+      "scope": "a,b=1..8, t=1..12; 借物例双段原数及加时的有界推广候选",
+      "variable": {
+        "inputs": 768,
+        "outputs": 384,
+        "main": 64
+      },
+      "fixed10": {
+        "inputs": 64,
+        "outputs": 64,
+        "main": 64
+      }
+    },
+    {
+      "id": "L",
+      "scope": "n=12..100；B434既有纯字数模型，奇数分组承接、原数总和取爻候选",
+      "variable": {
+        "inputs": 89,
+        "outputs": 48,
+        "main": 16
+      },
+      "fixed10": {
+        "inputs": 89,
+        "outputs": 48,
+        "main": 16
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "scope": "variable",
+      "a": "M",
+      "b": "S",
+      "overlap": 96,
+      "onlyA": 96,
+      "onlyB": 96,
+      "example": {
+        "out": "2/1/3",
+        "inputA": [
+          2,
+          1
+        ],
+        "inputB": [
+          2,
+          7
+        ]
+      }
+    },
+    {
+      "scope": "variable",
+      "a": "M",
+      "b": "D",
+      "overlap": 192,
+      "onlyA": 0,
+      "onlyB": 192,
+      "example": {
+        "out": "1/1/2",
+        "inputA": [
+          1,
+          1
+        ],
+        "inputB": [
+          1,
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "scope": "variable",
+      "a": "M",
+      "b": "L",
+      "overlap": 48,
+      "onlyA": 144,
+      "onlyB": 0,
+      "example": {
+        "out": "1/1/2",
+        "inputA": [
+          1,
+          1
+        ],
+        "inputB": [
+          50
+        ]
+      }
+    },
+    {
+      "scope": "variable",
+      "a": "S",
+      "b": "D",
+      "overlap": 192,
+      "onlyA": 0,
+      "onlyB": 192,
+      "example": {
+        "out": "1/2/2",
+        "inputA": [
+          1,
+          1
+        ],
+        "inputB": [
+          1,
+          2,
+          5
+        ]
+      }
+    },
+    {
+      "scope": "variable",
+      "a": "S",
+      "b": "L",
+      "overlap": 24,
+      "onlyA": 168,
+      "onlyB": 24,
+      "example": {
+        "out": "2/3/3",
+        "inputA": [
+          2,
+          1
+        ],
+        "inputB": [
+          21
+        ]
+      }
+    },
+    {
+      "scope": "variable",
+      "a": "D",
+      "b": "L",
+      "overlap": 48,
+      "onlyA": 336,
+      "onlyB": 0,
+      "example": {
+        "out": "1/1/4",
+        "inputA": [
+          1,
+          1,
+          2
+        ],
+        "inputB": [
+          34
+        ]
+      }
+    },
+    {
+      "scope": "fixed10",
+      "a": "M",
+      "b": "S",
+      "overlap": 3,
+      "onlyA": 21,
+      "onlyB": 21,
+      "example": {
+        "out": "8/2/6",
+        "inputA": [
+          8,
+          10
+        ],
+        "inputB": [
+          8,
+          10
+        ]
+      }
+    },
+    {
+      "scope": "fixed10",
+      "a": "M",
+      "b": "D",
+      "overlap": 8,
+      "onlyA": 16,
+      "onlyB": 56,
+      "example": {
+        "out": "1/2/1",
+        "inputA": [
+          9,
+          10
+        ],
+        "inputB": [
+          1,
+          2,
+          10
+        ]
+      }
+    },
+    {
+      "scope": "fixed10",
+      "a": "M",
+      "b": "L",
+      "overlap": 6,
+      "onlyA": 18,
+      "onlyB": 42,
+      "example": {
+        "out": "1/2/5",
+        "inputA": [
+          1,
+          10
+        ],
+        "inputB": [
+          35
+        ]
+      }
+    },
+    {
+      "scope": "fixed10",
+      "a": "S",
+      "b": "D",
+      "overlap": 4,
+      "onlyA": 20,
+      "onlyB": 60,
+      "example": {
+        "out": "4/6/2",
+        "inputA": [
+          4,
+          10
+        ],
+        "inputB": [
+          4,
+          6,
+          10
+        ]
+      }
+    },
+    {
+      "scope": "fixed10",
+      "a": "S",
+      "b": "L",
+      "overlap": 0,
+      "onlyA": 24,
+      "onlyB": 48,
+      "example": null
+    },
+    {
+      "scope": "fixed10",
+      "a": "D",
+      "b": "L",
+      "overlap": 16,
+      "onlyA": 48,
+      "onlyB": 32,
+      "example": {
+        "out": "1/1/6",
+        "inputA": [
+          1,
+          1,
+          10
+        ],
+        "inputB": [
+          18
+        ]
+      }
+    }
+  ],
+  "sameByCount": [
+    {
+      "n": 1,
+      "equal": 0
+    },
+    {
+      "n": 2,
+      "equal": 0
+    },
+    {
+      "n": 3,
+      "equal": 0
+    },
+    {
+      "n": 4,
+      "equal": 0
+    },
+    {
+      "n": 5,
+      "equal": 0
+    },
+    {
+      "n": 6,
+      "equal": 0
+    },
+    {
+      "n": 7,
+      "equal": 0
+    },
+    {
+      "n": 8,
+      "equal": 12
+    },
+    {
+      "n": 9,
+      "equal": 0
+    },
+    {
+      "n": 10,
+      "equal": 0
+    },
+    {
+      "n": 11,
+      "equal": 0
+    },
+    {
+      "n": 12,
+      "equal": 0
+    },
+    {
+      "n": 13,
+      "equal": 0
+    },
+    {
+      "n": 14,
+      "equal": 0
+    },
+    {
+      "n": 15,
+      "equal": 0
+    },
+    {
+      "n": 16,
+      "equal": 12
+    },
+    {
+      "n": 17,
+      "equal": 0
+    },
+    {
+      "n": 18,
+      "equal": 0
+    },
+    {
+      "n": 19,
+      "equal": 0
+    },
+    {
+      "n": 20,
+      "equal": 0
+    },
+    {
+      "n": 21,
+      "equal": 0
+    },
+    {
+      "n": 22,
+      "equal": 0
+    },
+    {
+      "n": 23,
+      "equal": 0
+    },
+    {
+      "n": 24,
+      "equal": 12
+    }
+  ],
+  "parity": {
+    "M": true,
+    "S": true,
+    "D": true,
+    "L": true
+  },
+  "repeat": {
+    "M": true,
+    "S": true
+  },
+  "examples": [
+    {
+      "id": "E1",
+      "claim": "固定时10，M 1件与25件同输出",
+      "a": [
+        1,
+        2,
+        5
+      ],
+      "b": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "id": "E2",
+      "claim": "同声数8时10，M与S候选同输出",
+      "a": [
+        8,
+        2,
+        6
+      ],
+      "b": [
+        8,
+        2,
+        6
+      ]
+    },
+    {
+      "id": "E3",
+      "claim": "同声数1时10，M与S候选下卦不同",
+      "a": [
+        1,
+        2,
+        5
+      ],
+      "b": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "E4",
+      "claim": "原例D 1/5/10 为乾巽四爻",
+      "a": [
+        1,
+        5,
+        4
+      ]
+    },
+    {
+      "id": "E5",
+      "claim": "原例的合并6声不等D",
+      "a": [
+        6,
+        2,
+        4
+      ],
+      "b": [
+        6,
+        8,
+        4
+      ],
+      "original": [
+        1,
+        5,
+        4
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "sixRows",
+      "pass": true
+    },
+    {
+      "id": "variableM",
+      "pass": true
+    },
+    {
+      "id": "variableS",
+      "pass": true
+    },
+    {
+      "id": "variableD",
+      "pass": true
+    },
+    {
+      "id": "variableL",
+      "pass": true
+    },
+    {
+      "id": "fixedM",
+      "pass": true
+    },
+    {
+      "id": "fixedS",
+      "pass": true
+    },
+    {
+      "id": "fixedD",
+      "pass": true
+    },
+    {
+      "id": "fixedL",
+      "pass": true
+    },
+    {
+      "id": "sameInput",
+      "pass": true
+    },
+    {
+      "id": "sameIffDiv8",
+      "pass": true
+    },
+    {
+      "id": "parity",
+      "pass": true
+    },
+    {
+      "id": "repeat",
+      "pass": true
+    },
+    {
+      "id": "overlapMS",
+      "pass": true
+    },
+    {
+      "id": "overlapDL",
+      "pass": true
+    },
+    {
+      "id": "exampleD",
+      "pass": true
+    },
+    {
+      "id": "notMerged",
+      "pass": true
+    },
+    {
+      "id": "qOpen",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "各模型为明确研究候选，非通行规则裁定；声数时配下与声时和的原文解释仍待证",
+    "正余数整六取六是假设；时数映射不决定现代时间基准",
+    "D仅1..8两段，L域沿用B434，域不同；覆盖与碰撞不表示效验、概率或教学优先级",
+    "无新独立古本或新文献登记；原数余数旧枚举不重复计成果",
+    "不改软件"
+  ],
+  "next": "B436进入主用法验证设计：先核卷二占卜总诀/占卜论理/动静及B241/B317/B362/B425/B426/B434/B435既有框架，制定前瞻性成对比较的记录字段与分层协议（时间基准、物数对象边界、声数分段、字数选段、规则版本、原数与余数、失败/拒绝、事前断语与观察结果），用少量合成记录测试锁定、复算与盲评，不虚构实际效验。优先复核现有案例登记与预测协议，避免重复建库；不选定现代主用法，不改软件。保留古四声、十一字/百餘上界、双钩、4 P0、时间月界、媒介资格、唐六典封存、卷四及所有旧未决。"
+}
