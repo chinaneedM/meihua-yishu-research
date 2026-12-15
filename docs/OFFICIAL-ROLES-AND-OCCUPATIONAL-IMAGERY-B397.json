@@ -1,0 +1,326 @@
+{
+  "schema": "meihua-official-roles-occupational-imagery-b397",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "17bc68f3c02a2bf96fb22173129b173d606ce70b",
+    "tree": "5a5894a5b292f668e3d6247b8990d8fb543fd190",
+    "tree_entries": 884,
+    "open_pr": 0,
+    "ci": [
+      49466278021,
+      49466278087
+    ],
+    "conclusion": "success",
+    "recovery_job": 152275394125,
+    "bindingsMatched": 8,
+    "paths": 865,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "5876a3c2a27616f375ff4ee3d5a04cd402a14f6f5cf1a6d6a9497955d93a8416",
+    "scope": "精确HEAD日志及树绑定实核、完整NEXT/P0核读，摘要未独立重算；同对话此前核读R1/R2/章程未重新获取正文。"
+  },
+  "prior_dependencies": [
+    "B009",
+    "B167",
+    "B395",
+    "B396"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0006",
+      "locator": "turn373023view1 L565; turn525866view0 L625,682,743,802,862,921,982; turn904994view1 L759; turn373023view3 L961–965",
+      "scope": "当前卷一录文八卦求名；不推全部职业排他对应。离炉冶亢场及艮土官山城保留字面，分词与古义待核。"
+    },
+    {
+      "id": "MH-S-0730",
+      "locator": "turn525866view2 L390–392; turn837642view3 L570–572; turn373023view6 L579–618,624",
+      "scope": "既有明史75重新实读：按察、儒学官、驿丞、税课、河泊、茶盐批验及铁冶。"
+    },
+    {
+      "id": "MH-S-0735",
+      "locator": "turn837642view1 L136–145",
+      "scope": "都御史纠劾、重囚会审、监临考试及巡盐茶马等；职掌交叉、职名与职责非一一对应。清修明史，非梅花源流证据。"
+    },
+    {
+      "id": "MH-S-0736",
+      "locator": "turn904994view4 L159,166; turn904994view5 L276",
+      "scope": "四夷馆译书、语言文字，译字生待遇与机构沿革；教坊司掌乐舞，以乐户充之；光禄寺宴劳。译官与伶官仅功能比较，不等同具体历史称谓。"
+    },
+    {
+      "id": "MH-S-0737",
+      "locator": "turn837642view0 L41–95",
+      "scope": "风纪法度、御史职务、监察部门、庄严等义项；引司马光、陈亮书证，本轮仅取得辞书转引，未独立重获原篇。"
+    }
+  ],
+  "rows": [
+    {
+      "trigram": "乾",
+      "line": 565,
+      "terms": [
+        "刑官",
+        "武职",
+        "掌权",
+        "天使",
+        "驿官"
+      ],
+      "domains": [
+        "judicial",
+        "military",
+        "authority",
+        "envoy",
+        "relay"
+      ]
+    },
+    {
+      "trigram": "坤",
+      "line": 625,
+      "terms": [
+        "教官",
+        "农官",
+        "守土"
+      ],
+      "domains": [
+        "education",
+        "agriculture",
+        "territorial_admin"
+      ]
+    },
+    {
+      "trigram": "震",
+      "line": 682,
+      "terms": [
+        "施号发令",
+        "掌刑狱",
+        "竹茶木税课",
+        "闹市司货"
+      ],
+      "domains": [
+        "authority",
+        "judicial",
+        "plant_commodity_tax",
+        "market_admin"
+      ]
+    },
+    {
+      "trigram": "巽",
+      "line": 743,
+      "terms": [
+        "文职",
+        "风宪",
+        "茶果竹木税货"
+      ],
+      "domains": [
+        "civil_service",
+        "oversight",
+        "plant_commodity_tax"
+      ]
+    },
+    {
+      "trigram": "坎",
+      "line": 802,
+      "terms": [
+        "鱼盐河泊"
+      ],
+      "domains": [
+        "aquatic_commodity_admin"
+      ]
+    },
+    {
+      "trigram": "离",
+      "line": 862,
+      "terms": [
+        "文官",
+        "炉冶亢场"
+      ],
+      "domains": [
+        "civil_service",
+        "furnace_metallurgy"
+      ]
+    },
+    {
+      "trigram": "艮",
+      "line": 921,
+      "terms": [
+        "土官山城"
+      ],
+      "domains": [
+        "territorial_admin"
+      ]
+    },
+    {
+      "trigram": "兑",
+      "line": 982,
+      "terms": [
+        "刑官",
+        "武职",
+        "伶官",
+        "译官"
+      ],
+      "domains": [
+        "judicial",
+        "military",
+        "performance",
+        "translation"
+      ]
+    }
+  ],
+  "domainIndex": {
+    "judicial": [
+      "乾",
+      "震",
+      "兑"
+    ],
+    "military": [
+      "乾",
+      "兑"
+    ],
+    "authority": [
+      "乾",
+      "震"
+    ],
+    "envoy": [
+      "乾"
+    ],
+    "relay": [
+      "乾"
+    ],
+    "education": [
+      "坤"
+    ],
+    "agriculture": [
+      "坤"
+    ],
+    "territorial_admin": [
+      "坤",
+      "艮"
+    ],
+    "plant_commodity_tax": [
+      "震",
+      "巽"
+    ],
+    "market_admin": [
+      "震"
+    ],
+    "civil_service": [
+      "巽",
+      "离"
+    ],
+    "oversight": [
+      "巽"
+    ],
+    "aquatic_commodity_admin": [
+      "坎"
+    ],
+    "furnace_metallurgy": [
+      "离"
+    ],
+    "performance": [
+      "兑"
+    ],
+    "translation": [
+      "兑"
+    ]
+  },
+  "domainIndexScope": "研究者对相近词义的归组，不是原文同词或采用职业算法；土官与守土仅宽域候选，尚不能认同同一制度。",
+  "cases": [
+    {
+      "role": "四夷馆译字生",
+      "axes": [
+        "translation",
+        "civil_service"
+      ],
+      "status": "历史材料支持职责，具体卦属不裁"
+    },
+    {
+      "role": "现代口译员",
+      "axes": [
+        "translation"
+      ],
+      "status": "现代候选"
+    },
+    {
+      "role": "现代笔译员",
+      "axes": [
+        "translation",
+        "written_language"
+      ],
+      "status": "现代候选"
+    },
+    {
+      "role": "教坊司司乐",
+      "axes": [
+        "performance",
+        "ritual_service"
+      ],
+      "status": "历史材料支持职责"
+    },
+    {
+      "role": "河泊所官",
+      "axes": [
+        "aquatic_commodity_admin",
+        "tax_collection"
+      ],
+      "status": "历史材料支持职责"
+    },
+    {
+      "role": "现代渔业企业会计",
+      "axes": [
+        "aquatic_industry",
+        "accounting"
+      ],
+      "status": "现代候选"
+    },
+    {
+      "role": "明代巡盐御史",
+      "axes": [
+        "oversight",
+        "salt_admin"
+      ],
+      "status": "历史材料支持职责"
+    },
+    {
+      "role": "现代综合物流人员",
+      "axes": [
+        "transport",
+        "warehouse",
+        "communications"
+      ],
+      "status": "现代候选"
+    }
+  ],
+  "checks": {
+    "results": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "pass": 12,
+    "scope": "手定录文语义分组及现代合成反例的记录一致性；非历史证明或实际占验"
+  },
+  "findings": [
+    "乾兑同列刑官武职，震列刑狱；震巽均列竹茶木税务。非排他性是录文可见事实；宽域归组仅供比较，不能据此判现代职业归卦。",
+    "明史卷73御史兼监临科举、巡盐、茶马、司法会审等；同官职多职责，单一职责又可能分属多个官署。风宪可能指法度、御史职位或部门，不能直接对应现代监察岗位。",
+    "卷74译字生承担文字及语言翻译，出身制度与地位历时改变；教坊司乐舞与乐户身份为历史制度，不由职业表演功能推出古今身份贵贱。",
+    "卷75驿丞兼交通、邮传、食宿供应，河泊所官征鱼税与闸坝启闭另职，批验所验茶盐引不同一般商业课税；避免将一职等同现代快递、渔民或税务人员。",
+    "明史卷75儒学官教学职掌与考试制度关联；现代教师可同时具有教育、学科及组织角色，现代求职、专业方向、升迁、荣誉与古求名不完全等价。"
+  ],
+  "limits": [
+    "当前仅电子录文，未核原刊书影及其他早本求名段；元史卷85直开失败，其他朝代职制尚未核。",
+    "风宪辞书引文未独立核原篇；伶官/译官与明代具体职称不作等同。未证明官制与梅花直接传承、具体成书年代、职业预测效验。",
+    "未确定现代职业的卦象或替代规则，未修改软件。"
+  ],
+  "software": "unchanged_frozen"
+}
