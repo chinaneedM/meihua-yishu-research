@@ -1,0 +1,512 @@
+{
+  "schema": "meihua-trigram-weather-category-overlap-b412",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "02ad9d5cf38f810ba109105cf90e905a070bc087",
+    "tree": "1e02e0844d12fa5e0a87dfc823bf05e0cdba4868",
+    "tree_entries": 914,
+    "open_pr": 0,
+    "ci": [
+      49479133136,
+      49479133204
+    ],
+    "conclusion": "success",
+    "recovery_job": 152317993258,
+    "bindingsMatched": 8,
+    "paths": 895,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "d0f12c3298aa5e573cfa287b4036e2db116e4f0f3e7e87f7640480b480e78357",
+    "scope": "精确HEAD日志、8绑定、树与完整NEXT及P0；摘要未独立重算；同对话协议同blob"
+  },
+  "dependencies": [
+    "B009",
+    "B110",
+    "B119",
+    "B282",
+    "B283",
+    "B284",
+    "B410",
+    "B411"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0004",
+      "locator": "turn603751view0 PDF零基132–142",
+      "target": [
+        {
+          "page": 133,
+          "print": 32,
+          "ref": "turn617240view3",
+          "gua": "乾"
+        },
+        {
+          "page": 134,
+          "print": 33,
+          "ref": "turn617240view4",
+          "gua": "坤"
+        },
+        {
+          "page": 135,
+          "print": 34,
+          "ref": "turn617240view5",
+          "gua": "震"
+        },
+        {
+          "page": 136,
+          "print": 35,
+          "ref": "turn836339view0",
+          "gua": "巽"
+        },
+        {
+          "page": 137,
+          "print": 36,
+          "ref": "turn836339view1",
+          "gua": "坎"
+        },
+        {
+          "page": 138,
+          "print": 37,
+          "ref": "turn836339view2",
+          "gua": "離"
+        },
+        {
+          "page": 140,
+          "print": 39,
+          "ref": "turn836339view4",
+          "gua": "艮"
+        },
+        {
+          "page": 141,
+          "print": 40,
+          "ref": "turn836339view5",
+          "gua": "兌"
+        }
+      ],
+      "context": [
+        {
+          "page": 132,
+          "ref": "turn617240view2"
+        },
+        {
+          "page": 139,
+          "ref": "turn836339view3"
+        },
+        {
+          "page": 142,
+          "ref": "turn836339view6"
+        }
+      ],
+      "scope": "文明民国本卷三；卷一原图本轮未取"
+    },
+    {
+      "id": "MH-S-0006",
+      "locator": "turn800039view0 L539,600; turn603751view1 L659,718,778,837,898,957; turn800039view1 L504–545; turn603751view4 L265; turn800039view2 L266",
+      "scope": "电子录文，卷三余七卦细目不完整；卷二坤艮之土为旧异文，不据本轮重裁"
+    },
+    {
+      "id": "MH-S-0154",
+      "locator": "turn617240view0 L423–605",
+      "scope": "舒淡卷三完整分类电子录文，坤标天文而文明天時；不证底本独立"
+    },
+    {
+      "id": "MH-S-0794",
+      "locator": "turn825998view0 L20–45",
+      "scope": "现代分类分悬浮颗粒、降水、风吹颗粒、凝积物等；露、霜不直接等同降水；不裁古词对应或归卦。"
+    },
+    {
+      "id": "MH-S-0795",
+      "locator": "turn825998view1 L7–15",
+      "scope": "2012年3月；香港冬季季候风、辐射霜条件，晴朗夜间可能有利结霜，云和风影响；不将晴与霜互斥，不作占验。"
+    }
+  ],
+  "rows": [
+    {
+      "gua": "乾",
+      "v1": [
+        "天",
+        "冰",
+        "雹",
+        "霰"
+      ],
+      "v3": [
+        "雪",
+        "老陽",
+        "寒"
+      ],
+      "v3field": [
+        "天文",
+        "天氣"
+      ],
+      "page": 133,
+      "print": 32,
+      "ref": "turn617240view3",
+      "v3wiki": "detailed",
+      "v3shudan": "同天文、天气"
+    },
+    {
+      "gua": "坤",
+      "v1": [
+        "雲陰",
+        "霧氣"
+      ],
+      "v3": [
+        "霧",
+        "露",
+        "雲",
+        "陰"
+      ],
+      "v3field": [
+        "天時"
+      ],
+      "page": 134,
+      "print": 33,
+      "ref": "turn617240view4",
+      "v3wiki": "omitted detail",
+      "v3shudan": "标天文"
+    },
+    {
+      "gua": "震",
+      "v1": [
+        "雷"
+      ],
+      "v3": [
+        "雷",
+        "虹霓",
+        "電"
+      ],
+      "v3field": [
+        "天文"
+      ],
+      "page": 135,
+      "print": 34,
+      "ref": "turn617240view5",
+      "v3wiki": "omitted detail",
+      "v3shudan": "同"
+    },
+    {
+      "gua": "巽",
+      "v1": [
+        "風"
+      ],
+      "v3": [
+        "風"
+      ],
+      "v3field": [
+        "天文"
+      ],
+      "page": 136,
+      "print": 35,
+      "ref": "turn836339view0",
+      "v3wiki": "omitted detail",
+      "v3shudan": "同"
+    },
+    {
+      "gua": "坎",
+      "v1": [
+        "月",
+        "雨",
+        "雪",
+        "霜",
+        "露"
+      ],
+      "v3": [
+        "月",
+        "虹",
+        "雲",
+        "霜"
+      ],
+      "v3field": [
+        "天文"
+      ],
+      "page": 137,
+      "print": 36,
+      "ref": "turn836339view1",
+      "v3wiki": "omitted detail",
+      "v3shudan": "同"
+    },
+    {
+      "gua": "離",
+      "v1": [
+        "日",
+        "電",
+        "虹",
+        "霓",
+        "霞"
+      ],
+      "v3": [
+        "日",
+        "霞",
+        "電",
+        "晴"
+      ],
+      "v3field": [
+        "天文"
+      ],
+      "page": 138,
+      "print": 37,
+      "ref": "turn836339view2",
+      "v3wiki": "omitted detail",
+      "v3shudan": "同"
+    },
+    {
+      "gua": "艮",
+      "v1": [
+        "雲",
+        "霧",
+        "山嵐"
+      ],
+      "v3": [
+        "星",
+        "煙"
+      ],
+      "v3field": [
+        "天文"
+      ],
+      "page": 140,
+      "print": 39,
+      "ref": "turn836339view4",
+      "v3wiki": "omitted detail",
+      "v3shudan": "同"
+    },
+    {
+      "gua": "兌",
+      "v1": [
+        "雨澤",
+        "新月",
+        "星"
+      ],
+      "v3": [
+        "雨露",
+        "春霧",
+        "細雨",
+        "夏秋重霧",
+        "冬大雪",
+        "上為雨",
+        "下為露"
+      ],
+      "v3field": [
+        "天文"
+      ],
+      "page": 141,
+      "print": 40,
+      "ref": "turn836339view5",
+      "v3wiki": "omitted detail",
+      "v3shudan": "同；春雾细雨并列句读候选"
+    }
+  ],
+  "features": [
+    {
+      "feature": "虹",
+      "guas": [
+        "震",
+        "坎",
+        "離"
+      ],
+      "scope": "卷一離、卷三震坎；虹霓复合词与虹单词保留"
+    },
+    {
+      "feature": "雪",
+      "guas": [
+        "乾",
+        "坎",
+        "兌"
+      ],
+      "scope": "卷一坎、卷三乾兌，兑限冬大雪"
+    },
+    {
+      "feature": "霧",
+      "guas": [
+        "坤",
+        "艮",
+        "兌"
+      ],
+      "scope": "卷一坤艮、卷三坤兌；重雾、山岚不同限定"
+    },
+    {
+      "feature": "電",
+      "guas": [
+        "震",
+        "離"
+      ],
+      "scope": "卷一離、卷三震離"
+    },
+    {
+      "feature": "星",
+      "guas": [
+        "艮",
+        "兌"
+      ],
+      "scope": "卷一兌、卷三艮"
+    },
+    {
+      "feature": "露",
+      "guas": [
+        "坤",
+        "坎",
+        "兌"
+      ],
+      "scope": "卷一坎、卷三坤兌；雨露和下为露不同条目"
+    }
+  ],
+  "probes": [
+    {
+      "id": "P1",
+      "scenario": "无云晴夜地表结霜",
+      "dimensions": [
+        "云量",
+        "时段",
+        "凝积物"
+      ],
+      "candidateLimit": "晴、霜不互斥；不推必然乾坎共应",
+      "actual": false
+    },
+    {
+      "id": "P2",
+      "scenario": "同一雷暴伴闪电",
+      "dimensions": [
+        "声",
+        "光",
+        "事件同源"
+      ],
+      "candidateLimit": "震离标签可重叠，不重复独立计权",
+      "actual": false
+    },
+    {
+      "id": "P3",
+      "scenario": "雾在山中或平地",
+      "dimensions": [
+        "地理",
+        "悬浮物",
+        "可见度"
+      ],
+      "candidateLimit": "山岚与一般雾区分，未证归卦优先",
+      "actual": false
+    },
+    {
+      "id": "P4",
+      "scenario": "冬大雪与节气大雪",
+      "dimensions": [
+        "实际降雪",
+        "季节",
+        "历法名称"
+      ],
+      "candidateLimit": "冬大雪词义不得自动等同节气大雪",
+      "actual": false
+    },
+    {
+      "id": "P5",
+      "scenario": "兑为上卦或下卦",
+      "dimensions": [
+        "卦位",
+        "原文雨露",
+        "目标或输入"
+      ],
+      "candidateLimit": "保留卷三局部规则；不移植至所有外应",
+      "actual": false
+    },
+    {
+      "id": "P6",
+      "scenario": "地表露与空中雨",
+      "dimensions": [
+        "凝积",
+        "降水"
+      ],
+      "candidateLimit": "现代分类不反向证明兑卦位法",
+      "actual": false
+    },
+    {
+      "id": "P7",
+      "scenario": "维基卷三无坎天文详细条目",
+      "dimensions": [
+        "录文缺失",
+        "古本实存"
+      ],
+      "candidateLimit": "非全书负证",
+      "actual": false
+    }
+  ],
+  "checks": [
+    {
+      "id": "eight",
+      "pass": true
+    },
+    {
+      "id": "unique",
+      "pass": true
+    },
+    {
+      "id": "allV1",
+      "pass": true
+    },
+    {
+      "id": "allV3",
+      "pass": true
+    },
+    {
+      "id": "targetPages",
+      "pass": true
+    },
+    {
+      "id": "kunHeading",
+      "pass": true
+    },
+    {
+      "id": "wikiOmission",
+      "pass": true
+    },
+    {
+      "id": "duiPosition",
+      "pass": true
+    },
+    {
+      "id": "duiSeason",
+      "pass": true
+    },
+    {
+      "id": "rainbow",
+      "pass": true
+    },
+    {
+      "id": "snow",
+      "pass": true
+    },
+    {
+      "id": "dew",
+      "pass": true
+    },
+    {
+      "id": "allSynthetic",
+      "pass": true
+    },
+    {
+      "id": "uniqueSources",
+      "pass": true
+    },
+    {
+      "id": "sourceLinks",
+      "pass": true
+    },
+    {
+      "id": "noPriority",
+      "pass": true
+    }
+  ],
+  "new_sources": [
+    "MH-S-0794",
+    "MH-S-0795"
+  ],
+  "limits": [
+    "卷一只核电子录文",
+    "卷三详细分类仅文明原图与舒淡录文；维基缺详目不是古本负证",
+    "复合词分拆仅检索候选，不认语义完全相同",
+    "未作古代霰与现代雪丸等一对一裁定",
+    "季节、卦位、天气条件及任务端点分开，非预测效验",
+    "未改软件、私人材料或古法"
+  ],
+  "next": "下一轮优先核卷二天时占乾兑霜雪、坎在艮上/兑上、离在艮上暮雨朝晴及久晴得艮句，与卷三兑上雨下露比较局部卦位规则、方向、时段与现象；先查B282–284旧形式及勘误，区别同卦异序、整卦与互卦，避免重复计数；特别核现代录文艮两句雨止/久晴得此亦然语义及文明原页。B411体/火见雷、Q0043异文、B409鸟类原页、唐六典数字封存及所有旧未决保留。"
+}
