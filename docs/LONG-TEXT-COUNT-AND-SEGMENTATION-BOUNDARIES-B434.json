@@ -1,0 +1,2015 @@
+{
+  "schema": "meihua-long-text-count-and-segmentation-boundaries-b434",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "a86388a4a2e06929d4b86c56a5a9c3d992fcaef6",
+    "tree": "201ceab57048eb15b431b6368ac919244060ac8c",
+    "tree_entries": 958,
+    "open_pr": 0,
+    "ci": [
+      49502068731,
+      49502068861
+    ],
+    "recovery_job": 152394764082,
+    "conclusion": "success",
+    "bindingsMatched": 8,
+    "paths": 939,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "84cf225383c91c61d9e167c0a153987e7c1308bf4998d51497c289214c4d65da",
+    "scope": "同对话协议章程等未变绑定复用，完整NEXT程序读取保留，现行段核读；旧尾非逐项复审，摘要未独立重算；启动时结构CI运行中，提交前重核双CI通过。"
+  },
+  "dependencies": [
+    "B018",
+    "B019",
+    "B426",
+    "B433"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0004",
+      "target": [
+        [
+          "turn535995view1",
+          15
+        ],
+        [
+          "turn601137view0",
+          17
+        ],
+        [
+          "turn535995view0",
+          18
+        ],
+        [
+          "turn601137view1",
+          19
+        ]
+      ],
+      "context": [
+        [
+          "turn601137view2",
+          20
+        ]
+      ]
+    },
+    {
+      "id": "MH-S-0006",
+      "locator": "turn523718view0 L169",
+      "scope": "维基根页季本附录；非卷一正文"
+    },
+    {
+      "id": "MH-S-0856",
+      "locator": "turn418201view2 L3–20; turn301359view0 L111–115",
+      "scope": "本次访问显示18.0.0/rev49；用户感知字符、字词、句界分层及可定制边界，不提供术数计数规则；记录当次版本。"
+    },
+    {
+      "id": "MH-S-0857",
+      "locator": "turn301359view1 L5–38",
+      "scope": "国家标准目录记现行、2012-06-01实施；未获得官方PDF全文。"
+    },
+    {
+      "id": "MH-S-0858",
+      "locator": "turn301359view2 L78–135,148–174,1040–1052",
+      "scope": "标点辅助记录语言，区分句子、分句、语段、句末/句内点号、特殊领域符号；与官方目录同一标准，非两独立规范；不能由标点语言功能直接裁定术数取数。"
+    },
+    {
+      "id": "MH-S-0859",
+      "locator": "turn301359view4 L146–191; turn301359view5 L200–218",
+      "scope": "字占分组、长文本和为人占书写来意；既有B433引用但本次查台账URL未登记，补登记而非新独立古本。"
+    }
+  ],
+  "new_sources": [
+    "MH-S-0856",
+    "MH-S-0857",
+    "MH-S-0858",
+    "MH-S-0859"
+  ],
+  "rows": [
+    {
+      "id": "R1",
+      "section": "字占总则",
+      "reading": "均分、奇数少一字为上多一字为下",
+      "locator": "turn535995view1",
+      "limit": "长文本承接奇数规则为候选"
+    },
+    {
+      "id": "R2",
+      "section": "十一字占",
+      "reading": "止用字数；均平分半；合二卦总取爻",
+      "locator": "turn601137view0",
+      "limit": "十一包含及百餘上限仍待证；原页无现代字符分类"
+    },
+    {
+      "id": "R3",
+      "section": "为人占一句",
+      "reading": "依字数分之",
+      "locator": "turn535995view0",
+      "limit": "句界、赋值口径未定"
+    },
+    {
+      "id": "R4",
+      "section": "为人占两句",
+      "reading": "先一句上、后一句下",
+      "locator": "turn535995view0",
+      "limit": "不把整段字数均分自动覆盖"
+    },
+    {
+      "id": "R5",
+      "section": "为人占多句",
+      "reading": "初听一句或末后所闻一句，余句不用",
+      "locator": "turn535995view0",
+      "limit": "未规定初末优先及停止规则；不许事后择有利卦"
+    },
+    {
+      "id": "R6",
+      "section": "书写来意",
+      "reading": "则以其字占之",
+      "locator": "turn601137view1",
+      "limit": "不等自动把口语句选移入文字、聊天标题或全部历史"
+    },
+    {
+      "id": "R7",
+      "section": "季本附录一语",
+      "reading": "平分其数，数少上数多下",
+      "locator": "turn523718view0 L169",
+      "limit": "维基根页为季本附录等非原卷一正文，不能以根页旧行号冒充；仅比较录文，不裁传承"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "T01",
+      "label": "原文",
+      "raw": "我想知道今年工作是否顺利",
+      "counts": {
+        "han": 12,
+        "codepoints": 12,
+        "nonspace": 12,
+        "utf16": 12,
+        "graphemes": 12
+      },
+      "conditionalResults": {
+        "han": {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        "codepoints": {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        "nonspace": {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        "utf16": {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        "graphemes": {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        }
+      },
+      "scope": "研究计量候选；仅12–100字范围形式计算，含奇数分组承接假设；非实际占卜"
+    },
+    {
+      "id": "T02",
+      "label": "句号",
+      "raw": "我想知道今年工作是否顺利。",
+      "counts": {
+        "han": 12,
+        "codepoints": 13,
+        "nonspace": 13,
+        "utf16": 13,
+        "graphemes": 13
+      },
+      "conditionalResults": {
+        "han": {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        "codepoints": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        },
+        "nonspace": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        },
+        "utf16": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        },
+        "graphemes": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        }
+      },
+      "scope": "研究计量候选；仅12–100字范围形式计算，含奇数分组承接假设；非实际占卜"
+    },
+    {
+      "id": "T03",
+      "label": "空格",
+      "raw": "我想知道今年 工作是否顺利",
+      "counts": {
+        "han": 12,
+        "codepoints": 13,
+        "nonspace": 12,
+        "utf16": 13,
+        "graphemes": 13
+      },
+      "conditionalResults": {
+        "han": {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        "codepoints": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        },
+        "nonspace": {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        "utf16": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        },
+        "graphemes": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        }
+      },
+      "scope": "研究计量候选；仅12–100字范围形式计算，含奇数分组承接假设；非实际占卜"
+    },
+    {
+      "id": "T04",
+      "label": "重复字",
+      "raw": "我想知道今年工作是否顺利利",
+      "counts": {
+        "han": 13,
+        "codepoints": 13,
+        "nonspace": 13,
+        "utf16": 13,
+        "graphemes": 13
+      },
+      "conditionalResults": {
+        "han": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        },
+        "codepoints": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        },
+        "nonspace": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        },
+        "utf16": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        },
+        "graphemes": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        }
+      },
+      "scope": "研究计量候选；仅12–100字范围形式计算，含奇数分组承接假设；非实际占卜"
+    },
+    {
+      "id": "T05",
+      "label": "阿拉伯数字",
+      "raw": "我想知道今年工作是否顺利2027",
+      "counts": {
+        "han": 12,
+        "codepoints": 16,
+        "nonspace": 16,
+        "utf16": 16,
+        "graphemes": 16
+      },
+      "conditionalResults": {
+        "han": {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        "codepoints": {
+          "raw": [
+            8,
+            8
+          ],
+          "upper": "坤",
+          "lower": "坤",
+          "moving": 4
+        },
+        "nonspace": {
+          "raw": [
+            8,
+            8
+          ],
+          "upper": "坤",
+          "lower": "坤",
+          "moving": 4
+        },
+        "utf16": {
+          "raw": [
+            8,
+            8
+          ],
+          "upper": "坤",
+          "lower": "坤",
+          "moving": 4
+        },
+        "graphemes": {
+          "raw": [
+            8,
+            8
+          ],
+          "upper": "坤",
+          "lower": "坤",
+          "moving": 4
+        }
+      },
+      "scope": "研究计量候选；仅12–100字范围形式计算，含奇数分组承接假设；非实际占卜"
+    },
+    {
+      "id": "T06",
+      "label": "中文数字",
+      "raw": "我想知道今年工作是否顺利二零二七",
+      "counts": {
+        "han": 16,
+        "codepoints": 16,
+        "nonspace": 16,
+        "utf16": 16,
+        "graphemes": 16
+      },
+      "conditionalResults": {
+        "han": {
+          "raw": [
+            8,
+            8
+          ],
+          "upper": "坤",
+          "lower": "坤",
+          "moving": 4
+        },
+        "codepoints": {
+          "raw": [
+            8,
+            8
+          ],
+          "upper": "坤",
+          "lower": "坤",
+          "moving": 4
+        },
+        "nonspace": {
+          "raw": [
+            8,
+            8
+          ],
+          "upper": "坤",
+          "lower": "坤",
+          "moving": 4
+        },
+        "utf16": {
+          "raw": [
+            8,
+            8
+          ],
+          "upper": "坤",
+          "lower": "坤",
+          "moving": 4
+        },
+        "graphemes": {
+          "raw": [
+            8,
+            8
+          ],
+          "upper": "坤",
+          "lower": "坤",
+          "moving": 4
+        }
+      },
+      "scope": "研究计量候选；仅12–100字范围形式计算，含奇数分组承接假设；非实际占卜"
+    },
+    {
+      "id": "T07",
+      "label": "英文",
+      "raw": "我想知道今年工作是否顺利OK",
+      "counts": {
+        "han": 12,
+        "codepoints": 14,
+        "nonspace": 14,
+        "utf16": 14,
+        "graphemes": 14
+      },
+      "conditionalResults": {
+        "han": {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        "codepoints": {
+          "raw": [
+            7,
+            7
+          ],
+          "upper": "艮",
+          "lower": "艮",
+          "moving": 2
+        },
+        "nonspace": {
+          "raw": [
+            7,
+            7
+          ],
+          "upper": "艮",
+          "lower": "艮",
+          "moving": 2
+        },
+        "utf16": {
+          "raw": [
+            7,
+            7
+          ],
+          "upper": "艮",
+          "lower": "艮",
+          "moving": 2
+        },
+        "graphemes": {
+          "raw": [
+            7,
+            7
+          ],
+          "upper": "艮",
+          "lower": "艮",
+          "moving": 2
+        }
+      },
+      "scope": "研究计量候选；仅12–100字范围形式计算，含奇数分组承接假设；非实际占卜"
+    },
+    {
+      "id": "T08",
+      "label": "单个表情",
+      "raw": "我想知道今年工作是否顺利🙂",
+      "counts": {
+        "han": 12,
+        "codepoints": 13,
+        "nonspace": 13,
+        "utf16": 14,
+        "graphemes": 13
+      },
+      "conditionalResults": {
+        "han": {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        "codepoints": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        },
+        "nonspace": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        },
+        "utf16": {
+          "raw": [
+            7,
+            7
+          ],
+          "upper": "艮",
+          "lower": "艮",
+          "moving": 2
+        },
+        "graphemes": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        }
+      },
+      "scope": "研究计量候选；仅12–100字范围形式计算，含奇数分组承接假设；非实际占卜"
+    },
+    {
+      "id": "T09",
+      "label": "组合表情",
+      "raw": "我想知道今年工作是否顺利👩‍💻",
+      "counts": {
+        "han": 12,
+        "codepoints": 15,
+        "nonspace": 15,
+        "utf16": 17,
+        "graphemes": 13
+      },
+      "conditionalResults": {
+        "han": {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        "codepoints": {
+          "raw": [
+            7,
+            8
+          ],
+          "upper": "艮",
+          "lower": "坤",
+          "moving": 3
+        },
+        "nonspace": {
+          "raw": [
+            7,
+            8
+          ],
+          "upper": "艮",
+          "lower": "坤",
+          "moving": 3
+        },
+        "utf16": {
+          "raw": [
+            8,
+            9
+          ],
+          "upper": "坤",
+          "lower": "乾",
+          "moving": 5
+        },
+        "graphemes": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        }
+      },
+      "scope": "研究计量候选；仅12–100字范围形式计算，含奇数分组承接假设；非实际占卜"
+    },
+    {
+      "id": "T10",
+      "label": "分解字母",
+      "raw": "我想知道今年工作是否顺利é",
+      "counts": {
+        "han": 12,
+        "codepoints": 14,
+        "nonspace": 14,
+        "utf16": 14,
+        "graphemes": 13
+      },
+      "conditionalResults": {
+        "han": {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        "codepoints": {
+          "raw": [
+            7,
+            7
+          ],
+          "upper": "艮",
+          "lower": "艮",
+          "moving": 2
+        },
+        "nonspace": {
+          "raw": [
+            7,
+            7
+          ],
+          "upper": "艮",
+          "lower": "艮",
+          "moving": 2
+        },
+        "utf16": {
+          "raw": [
+            7,
+            7
+          ],
+          "upper": "艮",
+          "lower": "艮",
+          "moving": 2
+        },
+        "graphemes": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        }
+      },
+      "scope": "研究计量候选；仅12–100字范围形式计算，含奇数分组承接假设；非实际占卜"
+    },
+    {
+      "id": "T11",
+      "label": "预组字母",
+      "raw": "我想知道今年工作是否顺利é",
+      "counts": {
+        "han": 12,
+        "codepoints": 13,
+        "nonspace": 13,
+        "utf16": 13,
+        "graphemes": 13
+      },
+      "conditionalResults": {
+        "han": {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        "codepoints": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        },
+        "nonspace": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        },
+        "utf16": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        },
+        "graphemes": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        }
+      },
+      "scope": "研究计量候选；仅12–100字范围形式计算，含奇数分组承接假设；非实际占卜"
+    },
+    {
+      "id": "T12",
+      "label": "罕见汉字",
+      "raw": "我想知道今年工作是否顺利𠮷",
+      "counts": {
+        "han": 13,
+        "codepoints": 13,
+        "nonspace": 13,
+        "utf16": 14,
+        "graphemes": 13
+      },
+      "conditionalResults": {
+        "han": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        },
+        "codepoints": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        },
+        "nonspace": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        },
+        "utf16": {
+          "raw": [
+            7,
+            7
+          ],
+          "upper": "艮",
+          "lower": "艮",
+          "moving": 2
+        },
+        "graphemes": {
+          "raw": [
+            6,
+            7
+          ],
+          "upper": "坎",
+          "lower": "艮",
+          "moving": 1
+        }
+      },
+      "scope": "研究计量候选；仅12–100字范围形式计算，含奇数分组承接假设；非实际占卜"
+    },
+    {
+      "id": "T13",
+      "label": "标题与换行",
+      "raw": "求测\n我想知道今年工作是否顺利",
+      "counts": {
+        "han": 14,
+        "codepoints": 15,
+        "nonspace": 14,
+        "utf16": 15,
+        "graphemes": 15
+      },
+      "conditionalResults": {
+        "han": {
+          "raw": [
+            7,
+            7
+          ],
+          "upper": "艮",
+          "lower": "艮",
+          "moving": 2
+        },
+        "codepoints": {
+          "raw": [
+            7,
+            8
+          ],
+          "upper": "艮",
+          "lower": "坤",
+          "moving": 3
+        },
+        "nonspace": {
+          "raw": [
+            7,
+            7
+          ],
+          "upper": "艮",
+          "lower": "艮",
+          "moving": 2
+        },
+        "utf16": {
+          "raw": [
+            7,
+            8
+          ],
+          "upper": "艮",
+          "lower": "坤",
+          "moving": 3
+        },
+        "graphemes": {
+          "raw": [
+            7,
+            8
+          ],
+          "upper": "艮",
+          "lower": "坤",
+          "moving": 3
+        }
+      },
+      "scope": "研究计量候选；仅12–100字范围形式计算，含奇数分组承接假设；非实际占卜"
+    },
+    {
+      "id": "T14",
+      "label": "仅十一汉字",
+      "raw": "我想知道今年工作是否顺",
+      "counts": {
+        "han": 11,
+        "codepoints": 11,
+        "nonspace": 11,
+        "utf16": 11,
+        "graphemes": 11
+      },
+      "conditionalResults": {
+        "han": null,
+        "codepoints": null,
+        "nonspace": null,
+        "utf16": null,
+        "graphemes": null
+      },
+      "scope": "研究计量候选；仅12–100字范围形式计算，含奇数分组承接假设；非实际占卜"
+    },
+    {
+      "id": "T15",
+      "label": "十一汉字加句号",
+      "raw": "我想知道今年工作是否顺。",
+      "counts": {
+        "han": 11,
+        "codepoints": 12,
+        "nonspace": 12,
+        "utf16": 12,
+        "graphemes": 12
+      },
+      "conditionalResults": {
+        "han": null,
+        "codepoints": {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        "nonspace": {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        "utf16": {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        "graphemes": {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        }
+      },
+      "scope": "研究计量候选；仅12–100字范围形式计算，含奇数分组承接假设；非实际占卜"
+    }
+  ],
+  "oral": {
+    "sentences": [
+      {
+        "text": "今日想问事",
+        "han": 5
+      },
+      {
+        "text": "今年工作是否顺利",
+        "han": 8
+      },
+      {
+        "text": "明日出门能否顺利成行",
+        "han": 10
+      }
+    ],
+    "firstSplit": [
+      2,
+      3
+    ],
+    "lastSplit": [
+      5,
+      5
+    ],
+    "twoSentenceGroups": [
+      5,
+      8
+    ],
+    "scope": "仅分组示意，不裁声音赋值或加时取爻，不将此口语条直接移入书写来意"
+  },
+  "periodic": {
+    "domain": [
+      12,
+      100
+    ],
+    "inputs": 89,
+    "distinct": 48,
+    "collisions": 41,
+    "period48": true,
+    "scope": "固定纯字数、均分及奇数少前多后、原数总和取爻、余零按8/6的形式模型；不代表信息区分度之外的预测性质"
+  },
+  "range": [
+    {
+      "n": 12,
+      "raw": [
+        6,
+        6
+      ],
+      "upper": "坎",
+      "lower": "坎",
+      "moving": 6
+    },
+    {
+      "n": 13,
+      "raw": [
+        6,
+        7
+      ],
+      "upper": "坎",
+      "lower": "艮",
+      "moving": 1
+    },
+    {
+      "n": 14,
+      "raw": [
+        7,
+        7
+      ],
+      "upper": "艮",
+      "lower": "艮",
+      "moving": 2
+    },
+    {
+      "n": 15,
+      "raw": [
+        7,
+        8
+      ],
+      "upper": "艮",
+      "lower": "坤",
+      "moving": 3
+    },
+    {
+      "n": 16,
+      "raw": [
+        8,
+        8
+      ],
+      "upper": "坤",
+      "lower": "坤",
+      "moving": 4
+    },
+    {
+      "n": 17,
+      "raw": [
+        8,
+        9
+      ],
+      "upper": "坤",
+      "lower": "乾",
+      "moving": 5
+    },
+    {
+      "n": 18,
+      "raw": [
+        9,
+        9
+      ],
+      "upper": "乾",
+      "lower": "乾",
+      "moving": 6
+    },
+    {
+      "n": 19,
+      "raw": [
+        9,
+        10
+      ],
+      "upper": "乾",
+      "lower": "兑",
+      "moving": 1
+    },
+    {
+      "n": 20,
+      "raw": [
+        10,
+        10
+      ],
+      "upper": "兑",
+      "lower": "兑",
+      "moving": 2
+    },
+    {
+      "n": 21,
+      "raw": [
+        10,
+        11
+      ],
+      "upper": "兑",
+      "lower": "离",
+      "moving": 3
+    },
+    {
+      "n": 22,
+      "raw": [
+        11,
+        11
+      ],
+      "upper": "离",
+      "lower": "离",
+      "moving": 4
+    },
+    {
+      "n": 23,
+      "raw": [
+        11,
+        12
+      ],
+      "upper": "离",
+      "lower": "震",
+      "moving": 5
+    },
+    {
+      "n": 24,
+      "raw": [
+        12,
+        12
+      ],
+      "upper": "震",
+      "lower": "震",
+      "moving": 6
+    },
+    {
+      "n": 25,
+      "raw": [
+        12,
+        13
+      ],
+      "upper": "震",
+      "lower": "巽",
+      "moving": 1
+    },
+    {
+      "n": 26,
+      "raw": [
+        13,
+        13
+      ],
+      "upper": "巽",
+      "lower": "巽",
+      "moving": 2
+    },
+    {
+      "n": 27,
+      "raw": [
+        13,
+        14
+      ],
+      "upper": "巽",
+      "lower": "坎",
+      "moving": 3
+    },
+    {
+      "n": 28,
+      "raw": [
+        14,
+        14
+      ],
+      "upper": "坎",
+      "lower": "坎",
+      "moving": 4
+    },
+    {
+      "n": 29,
+      "raw": [
+        14,
+        15
+      ],
+      "upper": "坎",
+      "lower": "艮",
+      "moving": 5
+    },
+    {
+      "n": 30,
+      "raw": [
+        15,
+        15
+      ],
+      "upper": "艮",
+      "lower": "艮",
+      "moving": 6
+    },
+    {
+      "n": 31,
+      "raw": [
+        15,
+        16
+      ],
+      "upper": "艮",
+      "lower": "坤",
+      "moving": 1
+    },
+    {
+      "n": 32,
+      "raw": [
+        16,
+        16
+      ],
+      "upper": "坤",
+      "lower": "坤",
+      "moving": 2
+    },
+    {
+      "n": 33,
+      "raw": [
+        16,
+        17
+      ],
+      "upper": "坤",
+      "lower": "乾",
+      "moving": 3
+    },
+    {
+      "n": 34,
+      "raw": [
+        17,
+        17
+      ],
+      "upper": "乾",
+      "lower": "乾",
+      "moving": 4
+    },
+    {
+      "n": 35,
+      "raw": [
+        17,
+        18
+      ],
+      "upper": "乾",
+      "lower": "兑",
+      "moving": 5
+    },
+    {
+      "n": 36,
+      "raw": [
+        18,
+        18
+      ],
+      "upper": "兑",
+      "lower": "兑",
+      "moving": 6
+    },
+    {
+      "n": 37,
+      "raw": [
+        18,
+        19
+      ],
+      "upper": "兑",
+      "lower": "离",
+      "moving": 1
+    },
+    {
+      "n": 38,
+      "raw": [
+        19,
+        19
+      ],
+      "upper": "离",
+      "lower": "离",
+      "moving": 2
+    },
+    {
+      "n": 39,
+      "raw": [
+        19,
+        20
+      ],
+      "upper": "离",
+      "lower": "震",
+      "moving": 3
+    },
+    {
+      "n": 40,
+      "raw": [
+        20,
+        20
+      ],
+      "upper": "震",
+      "lower": "震",
+      "moving": 4
+    },
+    {
+      "n": 41,
+      "raw": [
+        20,
+        21
+      ],
+      "upper": "震",
+      "lower": "巽",
+      "moving": 5
+    },
+    {
+      "n": 42,
+      "raw": [
+        21,
+        21
+      ],
+      "upper": "巽",
+      "lower": "巽",
+      "moving": 6
+    },
+    {
+      "n": 43,
+      "raw": [
+        21,
+        22
+      ],
+      "upper": "巽",
+      "lower": "坎",
+      "moving": 1
+    },
+    {
+      "n": 44,
+      "raw": [
+        22,
+        22
+      ],
+      "upper": "坎",
+      "lower": "坎",
+      "moving": 2
+    },
+    {
+      "n": 45,
+      "raw": [
+        22,
+        23
+      ],
+      "upper": "坎",
+      "lower": "艮",
+      "moving": 3
+    },
+    {
+      "n": 46,
+      "raw": [
+        23,
+        23
+      ],
+      "upper": "艮",
+      "lower": "艮",
+      "moving": 4
+    },
+    {
+      "n": 47,
+      "raw": [
+        23,
+        24
+      ],
+      "upper": "艮",
+      "lower": "坤",
+      "moving": 5
+    },
+    {
+      "n": 48,
+      "raw": [
+        24,
+        24
+      ],
+      "upper": "坤",
+      "lower": "坤",
+      "moving": 6
+    },
+    {
+      "n": 49,
+      "raw": [
+        24,
+        25
+      ],
+      "upper": "坤",
+      "lower": "乾",
+      "moving": 1
+    },
+    {
+      "n": 50,
+      "raw": [
+        25,
+        25
+      ],
+      "upper": "乾",
+      "lower": "乾",
+      "moving": 2
+    },
+    {
+      "n": 51,
+      "raw": [
+        25,
+        26
+      ],
+      "upper": "乾",
+      "lower": "兑",
+      "moving": 3
+    },
+    {
+      "n": 52,
+      "raw": [
+        26,
+        26
+      ],
+      "upper": "兑",
+      "lower": "兑",
+      "moving": 4
+    },
+    {
+      "n": 53,
+      "raw": [
+        26,
+        27
+      ],
+      "upper": "兑",
+      "lower": "离",
+      "moving": 5
+    },
+    {
+      "n": 54,
+      "raw": [
+        27,
+        27
+      ],
+      "upper": "离",
+      "lower": "离",
+      "moving": 6
+    },
+    {
+      "n": 55,
+      "raw": [
+        27,
+        28
+      ],
+      "upper": "离",
+      "lower": "震",
+      "moving": 1
+    },
+    {
+      "n": 56,
+      "raw": [
+        28,
+        28
+      ],
+      "upper": "震",
+      "lower": "震",
+      "moving": 2
+    },
+    {
+      "n": 57,
+      "raw": [
+        28,
+        29
+      ],
+      "upper": "震",
+      "lower": "巽",
+      "moving": 3
+    },
+    {
+      "n": 58,
+      "raw": [
+        29,
+        29
+      ],
+      "upper": "巽",
+      "lower": "巽",
+      "moving": 4
+    },
+    {
+      "n": 59,
+      "raw": [
+        29,
+        30
+      ],
+      "upper": "巽",
+      "lower": "坎",
+      "moving": 5
+    },
+    {
+      "n": 60,
+      "raw": [
+        30,
+        30
+      ],
+      "upper": "坎",
+      "lower": "坎",
+      "moving": 6
+    },
+    {
+      "n": 61,
+      "raw": [
+        30,
+        31
+      ],
+      "upper": "坎",
+      "lower": "艮",
+      "moving": 1
+    },
+    {
+      "n": 62,
+      "raw": [
+        31,
+        31
+      ],
+      "upper": "艮",
+      "lower": "艮",
+      "moving": 2
+    },
+    {
+      "n": 63,
+      "raw": [
+        31,
+        32
+      ],
+      "upper": "艮",
+      "lower": "坤",
+      "moving": 3
+    },
+    {
+      "n": 64,
+      "raw": [
+        32,
+        32
+      ],
+      "upper": "坤",
+      "lower": "坤",
+      "moving": 4
+    },
+    {
+      "n": 65,
+      "raw": [
+        32,
+        33
+      ],
+      "upper": "坤",
+      "lower": "乾",
+      "moving": 5
+    },
+    {
+      "n": 66,
+      "raw": [
+        33,
+        33
+      ],
+      "upper": "乾",
+      "lower": "乾",
+      "moving": 6
+    },
+    {
+      "n": 67,
+      "raw": [
+        33,
+        34
+      ],
+      "upper": "乾",
+      "lower": "兑",
+      "moving": 1
+    },
+    {
+      "n": 68,
+      "raw": [
+        34,
+        34
+      ],
+      "upper": "兑",
+      "lower": "兑",
+      "moving": 2
+    },
+    {
+      "n": 69,
+      "raw": [
+        34,
+        35
+      ],
+      "upper": "兑",
+      "lower": "离",
+      "moving": 3
+    },
+    {
+      "n": 70,
+      "raw": [
+        35,
+        35
+      ],
+      "upper": "离",
+      "lower": "离",
+      "moving": 4
+    },
+    {
+      "n": 71,
+      "raw": [
+        35,
+        36
+      ],
+      "upper": "离",
+      "lower": "震",
+      "moving": 5
+    },
+    {
+      "n": 72,
+      "raw": [
+        36,
+        36
+      ],
+      "upper": "震",
+      "lower": "震",
+      "moving": 6
+    },
+    {
+      "n": 73,
+      "raw": [
+        36,
+        37
+      ],
+      "upper": "震",
+      "lower": "巽",
+      "moving": 1
+    },
+    {
+      "n": 74,
+      "raw": [
+        37,
+        37
+      ],
+      "upper": "巽",
+      "lower": "巽",
+      "moving": 2
+    },
+    {
+      "n": 75,
+      "raw": [
+        37,
+        38
+      ],
+      "upper": "巽",
+      "lower": "坎",
+      "moving": 3
+    },
+    {
+      "n": 76,
+      "raw": [
+        38,
+        38
+      ],
+      "upper": "坎",
+      "lower": "坎",
+      "moving": 4
+    },
+    {
+      "n": 77,
+      "raw": [
+        38,
+        39
+      ],
+      "upper": "坎",
+      "lower": "艮",
+      "moving": 5
+    },
+    {
+      "n": 78,
+      "raw": [
+        39,
+        39
+      ],
+      "upper": "艮",
+      "lower": "艮",
+      "moving": 6
+    },
+    {
+      "n": 79,
+      "raw": [
+        39,
+        40
+      ],
+      "upper": "艮",
+      "lower": "坤",
+      "moving": 1
+    },
+    {
+      "n": 80,
+      "raw": [
+        40,
+        40
+      ],
+      "upper": "坤",
+      "lower": "坤",
+      "moving": 2
+    },
+    {
+      "n": 81,
+      "raw": [
+        40,
+        41
+      ],
+      "upper": "坤",
+      "lower": "乾",
+      "moving": 3
+    },
+    {
+      "n": 82,
+      "raw": [
+        41,
+        41
+      ],
+      "upper": "乾",
+      "lower": "乾",
+      "moving": 4
+    },
+    {
+      "n": 83,
+      "raw": [
+        41,
+        42
+      ],
+      "upper": "乾",
+      "lower": "兑",
+      "moving": 5
+    },
+    {
+      "n": 84,
+      "raw": [
+        42,
+        42
+      ],
+      "upper": "兑",
+      "lower": "兑",
+      "moving": 6
+    },
+    {
+      "n": 85,
+      "raw": [
+        42,
+        43
+      ],
+      "upper": "兑",
+      "lower": "离",
+      "moving": 1
+    },
+    {
+      "n": 86,
+      "raw": [
+        43,
+        43
+      ],
+      "upper": "离",
+      "lower": "离",
+      "moving": 2
+    },
+    {
+      "n": 87,
+      "raw": [
+        43,
+        44
+      ],
+      "upper": "离",
+      "lower": "震",
+      "moving": 3
+    },
+    {
+      "n": 88,
+      "raw": [
+        44,
+        44
+      ],
+      "upper": "震",
+      "lower": "震",
+      "moving": 4
+    },
+    {
+      "n": 89,
+      "raw": [
+        44,
+        45
+      ],
+      "upper": "震",
+      "lower": "巽",
+      "moving": 5
+    },
+    {
+      "n": 90,
+      "raw": [
+        45,
+        45
+      ],
+      "upper": "巽",
+      "lower": "巽",
+      "moving": 6
+    },
+    {
+      "n": 91,
+      "raw": [
+        45,
+        46
+      ],
+      "upper": "巽",
+      "lower": "坎",
+      "moving": 1
+    },
+    {
+      "n": 92,
+      "raw": [
+        46,
+        46
+      ],
+      "upper": "坎",
+      "lower": "坎",
+      "moving": 2
+    },
+    {
+      "n": 93,
+      "raw": [
+        46,
+        47
+      ],
+      "upper": "坎",
+      "lower": "艮",
+      "moving": 3
+    },
+    {
+      "n": 94,
+      "raw": [
+        47,
+        47
+      ],
+      "upper": "艮",
+      "lower": "艮",
+      "moving": 4
+    },
+    {
+      "n": 95,
+      "raw": [
+        47,
+        48
+      ],
+      "upper": "艮",
+      "lower": "坤",
+      "moving": 5
+    },
+    {
+      "n": 96,
+      "raw": [
+        48,
+        48
+      ],
+      "upper": "坤",
+      "lower": "坤",
+      "moving": 6
+    },
+    {
+      "n": 97,
+      "raw": [
+        48,
+        49
+      ],
+      "upper": "坤",
+      "lower": "乾",
+      "moving": 1
+    },
+    {
+      "n": 98,
+      "raw": [
+        49,
+        49
+      ],
+      "upper": "乾",
+      "lower": "乾",
+      "moving": 2
+    },
+    {
+      "n": 99,
+      "raw": [
+        49,
+        50
+      ],
+      "upper": "乾",
+      "lower": "兑",
+      "moving": 3
+    },
+    {
+      "n": 100,
+      "raw": [
+        50,
+        50
+      ],
+      "upper": "兑",
+      "lower": "兑",
+      "moving": 4
+    }
+  ],
+  "checks": [
+    {
+      "id": "sourceUnique",
+      "pass": true
+    },
+    {
+      "id": "sourceCount",
+      "pass": true
+    },
+    {
+      "id": "rows",
+      "pass": true
+    },
+    {
+      "id": "fixtures",
+      "pass": true
+    },
+    {
+      "id": "base",
+      "pass": true
+    },
+    {
+      "id": "punctuation",
+      "pass": true
+    },
+    {
+      "id": "space",
+      "pass": true
+    },
+    {
+      "id": "repetition",
+      "pass": true
+    },
+    {
+      "id": "numeric",
+      "pass": true
+    },
+    {
+      "id": "english",
+      "pass": true
+    },
+    {
+      "id": "surrogate",
+      "pass": true
+    },
+    {
+      "id": "zwj",
+      "pass": true
+    },
+    {
+      "id": "combining",
+      "pass": true
+    },
+    {
+      "id": "rareHan",
+      "pass": true
+    },
+    {
+      "id": "title",
+      "pass": true
+    },
+    {
+      "id": "boundary",
+      "pass": true
+    },
+    {
+      "id": "oralDifferent",
+      "pass": true
+    },
+    {
+      "id": "period",
+      "pass": true
+    },
+    {
+      "id": "noPathConflict",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "标准计量不裁古法，官方PDF未取得",
+    "口语初末是古文候选，选取时点及现代文字选段须待证",
+    "字素计数依实际运行环境，未声明其Unicode版本；不将字素等同古汉字",
+    "有界周期为形式信息压缩，不能据此判定预测准确率",
+    "软件冻结，主用法未裁"
+  ],
+  "next": "B435进一步核查纯字数、物数和声音次数的形式信息区分度及输入可重复性：优先读卷一卦数起例/爻以六除/物数/声音/字占与B224/B241/B425/B433/B434既有材料；分清单数加时与双组总数取爻、余零处理、固定时数/变化时数、观察对象及计数单位；只新增未做过的有界等价类与反例，不以卦数碰撞证明失效或挑选所谓最佳法，结合主用教学原则设计后续独立效验对照。保留十一字、百餘上界、书写与口语边界、原牌额/林双钩、古四声、卷四字画经验、测字早本、4 P0、时间月界、唐六典封存、媒介资格、软件冻结与旧未决全部保留。"
+}
