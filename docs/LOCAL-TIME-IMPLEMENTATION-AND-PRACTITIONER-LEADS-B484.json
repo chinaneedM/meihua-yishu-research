@@ -1,0 +1,175 @@
+{
+  "schema": "meihua-local-time-implementation-and-practitioner-leads-b484",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "34b9dbaa7146f0268130e89b96365b63b8b12850",
+    "tree": "decba55dad319ea0f4f38cd947f74cd897a7ab25",
+    "ci": [
+      49553213391,
+      49553213500
+    ]
+  },
+  "basis": [
+    "meihua-modern-standard-time-and-daylight-saving-b483",
+    "meihua-time-calendar-evidence-map-b467",
+    "meihua-historical-time-signal-and-receipt-correction-b481"
+  ],
+  "sources": [
+    "MH-S-0928",
+    "MH-S-0929",
+    "MH-S-0930",
+    "MH-S-0931",
+    "MH-S-0932",
+    "MH-S-0933",
+    "MH-S-0934"
+  ],
+  "updated": [
+    "MH-S-0920",
+    "MH-S-0921",
+    "MH-S-0922",
+    "MH-S-0923"
+  ],
+  "questions": [
+    "MH-Q-0064",
+    "MH-Q-0065",
+    "MH-Q-0066"
+  ],
+  "findings": [
+    {
+      "sources": [
+        "MH-S-0928"
+      ],
+      "note": "同一站两种标准钟面指示同一时刻；跨区换钟面而不改变物理事件，岗位对时与民间术者采用分离。"
+    },
+    {
+      "sources": [
+        "MH-S-0929",
+        "MH-S-0930"
+      ],
+      "note": "地方及行业实施史料增加；报载数字残缺、上海通告原偏移未知，不强定时区全过程。"
+    },
+    {
+      "sources": [
+        "MH-S-0931",
+        "MH-S-0932"
+      ],
+      "note": "1955明确起止与1976停止通知；不可将任一年夏时制时段套全历史。"
+    },
+    {
+      "sources": [
+        "MH-S-0933",
+        "MH-S-0934"
+      ],
+      "note": "展览印页实际返回，公文缩影非完整原件；算命界说法为现代转述传闻，仅独立追索线索。"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "east_to_west",
+      "wall": 720,
+      "offsetBefore": 480,
+      "offsetAfter": 420,
+      "expected": 660,
+      "actual": 660,
+      "physicalMinuteBefore": 240,
+      "physicalMinuteAfter": 240
+    },
+    {
+      "id": "west_to_east",
+      "wall": 660,
+      "offsetBefore": 420,
+      "offsetAfter": 480,
+      "expected": 720,
+      "actual": 720,
+      "physicalMinuteBefore": 240,
+      "physicalMinuteAfter": 240
+    },
+    {
+      "id": "west_cross_midnight",
+      "wall": 30,
+      "offsetBefore": 480,
+      "offsetAfter": 420,
+      "expected": -30,
+      "actual": -30,
+      "physicalMinuteBefore": -450,
+      "physicalMinuteAfter": -450
+    },
+    {
+      "id": "east_cross_midnight",
+      "wall": 1410,
+      "offsetBefore": 420,
+      "offsetAfter": 480,
+      "expected": 1470,
+      "actual": 1470,
+      "physicalMinuteBefore": 990,
+      "physicalMinuteAfter": 990
+    }
+  ],
+  "fixtureScope": "合成中原/陇蜀时区钟面切换，假定偏移与换算已知；不重建某列车真实时刻，也不推术法。",
+  "image": {
+    "context": 1,
+    "original": 0,
+    "receipt": "turn717196view3",
+    "kind": "modern exhibition printed page with document thumbnail"
+  },
+  "failed": [
+    "turn674290view1",
+    "turn124624view4",
+    "turn753008view3",
+    "turn717196view2"
+  ],
+  "limits": [
+    "新取得现代展览印页1，古籍/法规原页0；1936西京日报及1946年5月申报原报未取得",
+    "1935、1946报纸是电子录文而非原报影像；1949通告为PDF文本层",
+    "上轮B483原始回执不在当前可见记录，只有本轮实际重获来源可称已独立复核；不追认其他旧回执",
+    "未证历史术者具体采用与准确率，未裁时基及历日规则",
+    "旧NEXT原样保存，历史任务未逐项人工复读；无本地CI运行"
+  ],
+  "next": "B485转明清地方时刻与官颁历日主线（C域三P0）：先核B467/B481及历象考成、清代时宪书相关已登记来源，优先可合法取得原页的新地区/年份或独立古籍证据，区分官历日期、地方平/视太阳时、时刻表、日界和实际使用。不再重复失败的1939原件及1945修订办法入口；近代术者实践仅在同期算命书、报刊原文或可辨新原始史料时重开，台湾1937/1945官报典藏号0071033091a006、0072031018a005及1946民报列待核。旧影像计数不跨轮自动追认；全部旧NEXT、80开放、四P0和软件冻结保留。",
+  "checks": [
+    {
+      "name": "来源增量与去重",
+      "result": "PASS"
+    },
+    {
+      "name": "旧源四条",
+      "result": "PASS"
+    },
+    {
+      "name": "四合成转换",
+      "result": "PASS"
+    },
+    {
+      "name": "物理分钟不变",
+      "result": "PASS"
+    },
+    {
+      "name": "跨日双向",
+      "result": "PASS"
+    },
+    {
+      "name": "80问题四P0",
+      "result": "PASS"
+    },
+    {
+      "name": "证据引用存在",
+      "result": "PASS"
+    },
+    {
+      "name": "现代页与原件分计",
+      "result": "PASS"
+    },
+    {
+      "name": "旧NEXT保留",
+      "result": "PASS"
+    },
+    {
+      "name": "路径无重复且保留",
+      "result": "PASS"
+    },
+    {
+      "name": "批次路径",
+      "result": "PASS"
+    }
+  ]
+}
