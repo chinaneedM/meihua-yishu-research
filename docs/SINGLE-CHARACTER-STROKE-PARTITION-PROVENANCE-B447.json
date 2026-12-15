@@ -1,0 +1,601 @@
+{
+  "schema": "meihua-single-character-stroke-partition-provenance-b447",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "ae2dbf3d14519388d9803a4c4534fcbde0c0b3f3",
+    "tree": "9ee645b28f36c2608c4661dafd2d88e1343733a6",
+    "tree_entries": 984,
+    "ci": [
+      49518220436,
+      49518220413
+    ],
+    "recovery_job": 152450428712,
+    "bindingsMatched": 8,
+    "paths": 965,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "e102299e220ba34906af4f5937997a9dedb34b199f9aff139e7ff066f4e4d663",
+    "scope": "同对话定向恢复，现行NEXT核读，完整旧串程序保留，旧尾未逐项复审，摘要取CI未独立重算；首工具时间未可靠采集。"
+  },
+  "dependencies": [
+    "B129",
+    "B168",
+    "B430",
+    "B431",
+    "B432",
+    "B433",
+    "B434",
+    "B435",
+    "MH-Q-0012"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0004",
+      "pdf": "turn729477view2",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "pages": [
+        {
+          "zero": 15,
+          "volume": 1,
+          "print": 4,
+          "ref": "turn190978view2",
+          "target": true
+        },
+        {
+          "zero": 16,
+          "volume": 1,
+          "print": 5,
+          "ref": "turn190978view3",
+          "target": false
+        }
+      ]
+    },
+    {
+      "id": "MH-S-0006",
+      "locator": "turn729477view0 L246–252,279–294"
+    },
+    {
+      "id": "MH-S-0859",
+      "locator": "turn439806view0 L146–164"
+    },
+    {
+      "id": "MH-S-0265",
+      "locator": "turn336614view1 L81,89–97",
+      "scope": "B168同作者既有现代分流，重核不作新增发现"
+    },
+    {
+      "id": "MH-S-0867",
+      "title": "中国教育报·教育部国家语委发布两项汉字规范报道",
+      "url": "https://www.edu.cn/zong_he_news_465/20090331/t20090331_369531.shtml",
+      "locator": "turn336614view0 L79–83",
+      "assessment": "2009-03-31转载中国教育报，说明部件拆分、独体字及教育信息处理目的；报告非标准全文，不作古法依据。",
+      "kind": "modern_language_standard_report",
+      "access_checked": "2026-12-15",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-0868",
+      "title": "华侨大学华文教育处·中文基础知识：汉字的结构划分标准",
+      "url": "https://hjw.hqu.edu.cn/info/1027/9881.htm",
+      "locator": "turn729477view3 L124–159",
+      "assessment": "2024-04-10转载教学文章；字、部件、笔画、笔形分层及独体字离散/连接/交叉等例；不是国家标准原文，不视作古字占规则。",
+      "kind": "modern_language_education",
+      "access_checked": "2026-12-15",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    }
+  ],
+  "failed": [
+    {
+      "ref": "turn729477view1",
+      "scope": "教育部发布页直开失败"
+    },
+    {
+      "ref": "turn190978view0",
+      "scope": "独体字规范PDF直开失败"
+    },
+    {
+      "ref": "turn190978view1",
+      "scope": "部件规范PDF直开失败"
+    }
+  ],
+  "rows": [
+    {
+      "id": "C1",
+      "scope": "原典单字",
+      "loc": "文明印4；维基288；舒淡152",
+      "finding": "楷书左右归画、全画取爻，草书混沌不明不可得之；印页末笔形以原图保存，具体字形仍待独立校读。",
+      "limit": "不把草书字体标签等同实际不可辨，不将部件作为唯一笔画归侧。"
+    },
+    {
+      "id": "C2",
+      "scope": "正数余数与原始零",
+      "loc": "维基246–252/288；B168",
+      "finding": "整八取坤是正数归约语境；原始零侧没有直接算例。",
+      "limit": "不调用取余函数把原始0无条件换8；不重跑B128/B168。"
+    },
+    {
+      "id": "C3",
+      "scope": "现代独体字",
+      "loc": "中国教育报83；华侨大学133–159",
+      "finding": "部件不可/不宜再拆与笔画可逐一记录并不等价；独体字可以有离散、相接、交叉笔画。",
+      "limit": "现代语言规范非古法；标准PDF未核。"
+    },
+    {
+      "id": "C4",
+      "scope": "现代部件边界",
+      "loc": "中国教育报83；华侨大学126–131",
+      "finding": "部件拆分关注字理及构字结构，不保证可按左右空间无损分配整笔。",
+      "limit": "部件数、分侧数、全画数与实际落笔次数分别记录。"
+    },
+    {
+      "id": "C5",
+      "scope": "现代分流",
+      "loc": "刘恒81/95–97",
+      "finding": "该作者使用洛书数并以左半作下卦、右半作上卦，另有独体纯卦分支。",
+      "limit": "与所引古法方向不同；未明独体动爻，不将现代分支补进古法，B168旧证。"
+    },
+    {
+      "id": "C6",
+      "scope": "输入资格",
+      "loc": "研究者设计；承接B431/B432/B433",
+      "finding": "单字标识、字形证据、笔画口径、归侧依据和规则版本缺一不可作可复算记录；真实字迹与参考规范分开。",
+      "limit": "记录齐备仅为形式可审计，不是古法已证适用或效验。"
+    }
+  ],
+  "examples": [
+    {
+      "glyph": "林",
+      "structure": "左右",
+      "issue": "历史钩画与实际字迹不一定等于现代楷书；不填原始牌额"
+    },
+    {
+      "glyph": "明",
+      "structure": "左右",
+      "issue": "可见日月部件，部件边界不自动等同阴阳归画"
+    },
+    {
+      "glyph": "一",
+      "structure": "独体",
+      "issue": "按古文横画归右的条件输入可出现原始零"
+    },
+    {
+      "glyph": "十",
+      "structure": "独体交叉",
+      "issue": "横画跨中线，切成两段会破坏整笔计数"
+    },
+    {
+      "glyph": "字",
+      "structure": "上下",
+      "issue": "原典一字条未明上下独立分支"
+    },
+    {
+      "glyph": "国",
+      "structure": "全包围",
+      "issue": "包围部件与左右侧非同一维度"
+    }
+  ],
+  "recordProposal": {
+    "fields": [
+      "original_character",
+      "glyph_artifact_or_reference",
+      "glyph_origin",
+      "script_or_font",
+      "stroke_count_basis",
+      "stroke_ids",
+      "left_ids",
+      "right_ids",
+      "unassigned_ids",
+      "partition_basis",
+      "rule_version",
+      "raw_side_counts",
+      "eligibility"
+    ],
+    "status": "research_only",
+    "limit": "不从字符编码恢复原笔迹，不强制简繁转换，不把规范笔画等同实际运笔，不使整笔分割重复计数；不主张古法必须以这种技术合同操作。"
+  },
+  "synthetic": {
+    "scope": "抽象整笔ID夹具，非汉字字形识别或真实古例。partition_review_candidate只说明分配记录形式完整，不证明古法有效或分侧正确。raw_zero_unresolved不输出卦；未知归侧不同于零；不重跑B128/B168余数枚举。",
+    "results": [
+      {
+        "id": "F1",
+        "label": "抽象左右完整",
+        "shape": "observed",
+        "basis": "documented_hypothesis",
+        "total": 3,
+        "strokes": [
+          "a",
+          "b",
+          "c"
+        ],
+        "left": [
+          "a"
+        ],
+        "right": [
+          "b",
+          "c"
+        ],
+        "unassigned": [],
+        "expected": "partition_review_candidate",
+        "actual": "partition_review_candidate",
+        "rawSides": [
+          1,
+          2
+        ],
+        "adoptedChart": null
+      },
+      {
+        "id": "F2",
+        "label": "左侧确为零",
+        "shape": "observed",
+        "basis": "explicit_text_conditional",
+        "total": 1,
+        "strokes": [
+          "a"
+        ],
+        "left": [],
+        "right": [
+          "a"
+        ],
+        "unassigned": [],
+        "expected": "raw_zero_unresolved",
+        "actual": "raw_zero_unresolved",
+        "rawSides": [
+          0,
+          1
+        ],
+        "adoptedChart": null
+      },
+      {
+        "id": "F3",
+        "label": "未归属笔画",
+        "shape": "observed",
+        "basis": "documented_hypothesis",
+        "total": 3,
+        "strokes": [
+          "a",
+          "b",
+          "c"
+        ],
+        "left": [
+          "a"
+        ],
+        "right": [
+          "b"
+        ],
+        "unassigned": [
+          "c"
+        ],
+        "expected": "unassigned_stroke",
+        "actual": "unassigned_stroke",
+        "rawSides": [
+          1,
+          1
+        ],
+        "adoptedChart": null
+      },
+      {
+        "id": "F4",
+        "label": "重复分配同笔",
+        "shape": "observed",
+        "basis": "documented_hypothesis",
+        "total": 2,
+        "strokes": [
+          "a",
+          "b"
+        ],
+        "left": [
+          "a"
+        ],
+        "right": [
+          "a"
+        ],
+        "unassigned": [
+          "b"
+        ],
+        "expected": "invalid_partition",
+        "actual": "invalid_partition",
+        "rawSides": [
+          1,
+          1
+        ],
+        "adoptedChart": null
+      },
+      {
+        "id": "F5",
+        "label": "遗漏整笔",
+        "shape": "observed",
+        "basis": "documented_hypothesis",
+        "total": 3,
+        "strokes": [
+          "a",
+          "b",
+          "c"
+        ],
+        "left": [
+          "a"
+        ],
+        "right": [
+          "b"
+        ],
+        "unassigned": [],
+        "expected": "invalid_partition",
+        "actual": "invalid_partition",
+        "rawSides": [
+          1,
+          1
+        ],
+        "adoptedChart": null
+      },
+      {
+        "id": "F6",
+        "label": "总画与清单不同",
+        "shape": "observed",
+        "basis": "documented_hypothesis",
+        "total": 4,
+        "strokes": [
+          "a",
+          "b",
+          "c"
+        ],
+        "left": [
+          "a"
+        ],
+        "right": [
+          "b",
+          "c"
+        ],
+        "unassigned": [],
+        "expected": "invalid_partition",
+        "actual": "invalid_partition",
+        "rawSides": [
+          1,
+          2
+        ],
+        "adoptedChart": null
+      },
+      {
+        "id": "F7",
+        "label": "只有字符无实际字形",
+        "shape": "codepoint_only",
+        "basis": "documented_hypothesis",
+        "total": 3,
+        "strokes": [
+          "a",
+          "b",
+          "c"
+        ],
+        "left": [
+          "a"
+        ],
+        "right": [
+          "b",
+          "c"
+        ],
+        "unassigned": [],
+        "expected": "glyph_unresolved",
+        "actual": "glyph_unresolved",
+        "rawSides": [
+          1,
+          2
+        ],
+        "adoptedChart": null
+      },
+      {
+        "id": "F8",
+        "label": "现代参考字形",
+        "shape": "reference_font",
+        "basis": "documented_hypothesis",
+        "total": 3,
+        "strokes": [
+          "a",
+          "b",
+          "c"
+        ],
+        "left": [
+          "a"
+        ],
+        "right": [
+          "b",
+          "c"
+        ],
+        "unassigned": [],
+        "expected": "reference_only",
+        "actual": "reference_only",
+        "rawSides": [
+          1,
+          2
+        ],
+        "adoptedChart": null
+      },
+      {
+        "id": "F9",
+        "label": "不可辨墨迹",
+        "shape": "illegible",
+        "basis": "documented_hypothesis",
+        "total": null,
+        "strokes": [],
+        "left": [],
+        "right": [],
+        "unassigned": [],
+        "expected": "unreadable",
+        "actual": "unreadable",
+        "rawSides": [
+          0,
+          0
+        ],
+        "adoptedChart": null
+      },
+      {
+        "id": "F10",
+        "label": "现代部件无归侧规则",
+        "shape": "observed",
+        "basis": null,
+        "total": 3,
+        "strokes": [
+          "a",
+          "b",
+          "c"
+        ],
+        "left": [
+          "a"
+        ],
+        "right": [
+          "b",
+          "c"
+        ],
+        "unassigned": [],
+        "expected": "assignment_basis_unresolved",
+        "actual": "assignment_basis_unresolved",
+        "rawSides": [
+          1,
+          2
+        ],
+        "adoptedChart": null
+      },
+      {
+        "id": "F11",
+        "label": "分配不存在笔画",
+        "shape": "observed",
+        "basis": "documented_hypothesis",
+        "total": 2,
+        "strokes": [
+          "a",
+          "b"
+        ],
+        "left": [
+          "a"
+        ],
+        "right": [
+          "x"
+        ],
+        "unassigned": [],
+        "expected": "invalid_partition",
+        "actual": "invalid_partition",
+        "rawSides": [
+          1,
+          1
+        ],
+        "adoptedChart": null
+      },
+      {
+        "id": "F12",
+        "label": "右侧确为零",
+        "shape": "observed",
+        "basis": "documented_hypothesis",
+        "total": 2,
+        "strokes": [
+          "a",
+          "b"
+        ],
+        "left": [
+          "a",
+          "b"
+        ],
+        "right": [],
+        "unassigned": [],
+        "expected": "raw_zero_unresolved",
+        "actual": "raw_zero_unresolved",
+        "rawSides": [
+          2,
+          0
+        ],
+        "adoptedChart": null
+      }
+    ],
+    "checks": [
+      {
+        "id": "receipt",
+        "pass": true
+      },
+      {
+        "id": "bindings",
+        "pass": true
+      },
+      {
+        "id": "p0",
+        "pass": true
+      },
+      {
+        "id": "paths",
+        "pass": true
+      },
+      {
+        "id": "sourceCount",
+        "pass": true
+      },
+      {
+        "id": "uniqueSources",
+        "pass": true
+      },
+      {
+        "id": "clauses",
+        "pass": true
+      },
+      {
+        "id": "examples",
+        "pass": true
+      },
+      {
+        "id": "fixtures",
+        "pass": true
+      },
+      {
+        "id": "allFixtures",
+        "pass": true
+      },
+      {
+        "id": "positive",
+        "pass": true
+      },
+      {
+        "id": "leftZero",
+        "pass": true
+      },
+      {
+        "id": "rightZero",
+        "pass": true
+      },
+      {
+        "id": "unknownNotZero",
+        "pass": true
+      },
+      {
+        "id": "doubleAssignment",
+        "pass": true
+      },
+      {
+        "id": "missing",
+        "pass": true
+      },
+      {
+        "id": "sourceMismatch",
+        "pass": true
+      },
+      {
+        "id": "ruleUnknown",
+        "pass": true
+      },
+      {
+        "id": "nonexistent",
+        "pass": true
+      },
+      {
+        "id": "noChart",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "文明同一既有实物，1目标1上下文，不得算新独立版本；末笔形暂不强校，独立见证未取。",
+    "现代汉字资料为报道、教学转载，标准PDF未获，不冒称全文。",
+    "此前批次外部回执未逐项独立核验，本轮仅使用本轮真实返回的网页及截图，不追认旧证。",
+    "没有新真实案例、正式规则、准确率或软件修改；完整旧NEXT保留。"
+  ],
+  "next": "B448按B447结束重复零侧研究，转卷四《字画经验》具体原典适用范围，先定位既有卷四研究及开放问题，优先实际可达文明原页与独立字书/相字文献，比较同一笔形在起卦数值、笔画五行取象及墨迹判断中的不同用途；仅有新增文本或语义边界才计成果，不推断现实身份、疾病、犯罪或命运，不把卷四相字接入排卦。B447原始零及完整归侧规则待新独立古例，B446改额因果、B445重占、B444媒介、B442取期、B441回退、B440术语待新证，B438试点未实施；古四声、十一字/百餘上界、双钩、4 P0、时间月界、媒介资格、唐六典封存、卷四及全部旧未决保留。"
+}
