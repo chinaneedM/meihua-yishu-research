@@ -1,0 +1,404 @@
+{
+  "schema": "meihua-timing-posture-stage-unit-eligibility-b374",
+  "date": "2026-12-15",
+  "base": "a584f8dec5bbc5f5b86f41c6df067119183f7a97",
+  "previousCI": {
+    "structure": 49450396847,
+    "recovery": 49450396823,
+    "job": 152222120037,
+    "receipt": "8 bindings,819 paths,4 P0,1131 values/1357 pages PASS"
+  },
+  "priorDependencies": [
+    "B123",
+    "B159",
+    "B273",
+    "B278",
+    "B348",
+    "B373"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "pages": [
+        [
+          26,
+          "turn451795view0",
+          "老人、倍半"
+        ],
+        [
+          27,
+          "turn451795view1",
+          "变通、少年、牛"
+        ],
+        [
+          28,
+          "turn451795view2",
+          "牛续、鸡、枯枝"
+        ],
+        [
+          29,
+          "turn451795view3",
+          "枯枝续"
+        ],
+        [
+          56,
+          "turn451795view4",
+          "先天后天论"
+        ],
+        [
+          111,
+          "turn451795view5",
+          "我坐行立及坐端"
+        ],
+        [
+          112,
+          "turn451795view6",
+          "克应数与理"
+        ],
+        [
+          113,
+          "turn451795view7",
+          "寿限、器物与时间单位"
+        ]
+      ]
+    },
+    {
+      "source": "MH-S-0036",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "pages": [
+        [
+          13,
+          "turn757175view2",
+          "老人及行坐立折算"
+        ],
+        [
+          14,
+          "turn757175view3",
+          "少年、牛、鸡"
+        ],
+        [
+          15,
+          "turn757175view4",
+          "鸡及枯枝"
+        ],
+        [
+          20,
+          "turn451795view8",
+          "先后天及行坐立卧"
+        ]
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "ref": "turn453345view1",
+      "locator": "卷一L437–469"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn453345view0",
+      "locator": "卷三L236–265"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn453345view2",
+      "locator": "卷二臥字检索，非独立实物"
+    }
+  ],
+  "rows": [
+    {
+      "name": "老人",
+      "numbers": [
+        1,
+        5,
+        4
+      ],
+      "triggerPosture": "行",
+      "castingPosture": null,
+      "explicitAdjustment": "half",
+      "civil": {
+        "n": 5,
+        "type": "within"
+      },
+      "keio": {
+        "n": 5,
+        "type": "within"
+      },
+      "reported": "5日",
+      "target": "重祸",
+      "total": 10
+    },
+    {
+      "name": "少年",
+      "numbers": [
+        7,
+        3,
+        7
+      ],
+      "triggerPosture": null,
+      "castingPosture": null,
+      "explicitAdjustment": null,
+      "civil": {
+        "n": 17,
+        "type": "within"
+      },
+      "keio": {
+        "n": 17,
+        "type": "within"
+      },
+      "reported": "至期",
+      "target": "聘幣/定親（反馈与断语词不同）",
+      "total": 17
+    },
+    {
+      "name": "牛",
+      "numbers": [
+        8,
+        6,
+        7
+      ],
+      "triggerPosture": null,
+      "castingPosture": null,
+      "explicitAdjustment": null,
+      "civil": {
+        "n": 21,
+        "type": "within"
+      },
+      "keio": {
+        "n": 20,
+        "type": "within"
+      },
+      "reported": "20日",
+      "target": "屠杀",
+      "total": 21
+    },
+    {
+      "name": "鸡",
+      "numbers": [
+        5,
+        1,
+        4
+      ],
+      "triggerPosture": null,
+      "castingPosture": null,
+      "explicitAdjustment": null,
+      "civil": {
+        "n": 10,
+        "type": "point"
+      },
+      "keio": {
+        "n": 10,
+        "type": "within"
+      },
+      "reported": "10日",
+      "target": "烹",
+      "total": 10
+    },
+    {
+      "name": "枯枝",
+      "numbers": [
+        3,
+        2,
+        5
+      ],
+      "triggerPosture": "行",
+      "castingPosture": null,
+      "explicitAdjustment": null,
+      "civil": {
+        "n": 10,
+        "type": "point"
+      },
+      "keio": {
+        "n": 10,
+        "type": "point_main_text",
+        "note": "十日后旁有小字/训点，疑内，未获独立校读；不改B159主文字读法"
+      },
+      "reported": "10日",
+      "target": "伐树（非枯枝落地）",
+      "total": 10
+    }
+  ],
+  "probes": [
+    {
+      "id": "P1",
+      "trigger": "行",
+      "casting": "行",
+      "subject": "caster",
+      "unit": "日",
+      "base": 10,
+      "rule": "half",
+      "expected": 5,
+      "actual": 5,
+      "datedOutput": "5日"
+    },
+    {
+      "id": "P2",
+      "trigger": "行",
+      "casting": "立",
+      "subject": "caster",
+      "unit": "日",
+      "base": 10,
+      "rule": "original",
+      "expected": 10,
+      "actual": 10,
+      "datedOutput": "10日"
+    },
+    {
+      "id": "P3",
+      "trigger": "行",
+      "casting": null,
+      "subject": "caster",
+      "unit": "日",
+      "base": 10,
+      "rule": null,
+      "expected": null,
+      "actual": null,
+      "datedOutput": null
+    },
+    {
+      "id": "P4",
+      "trigger": "行",
+      "casting": "坐",
+      "subject": "object",
+      "unit": "日",
+      "base": 10,
+      "rule": null,
+      "expected": null,
+      "actual": null,
+      "datedOutput": null
+    },
+    {
+      "id": "P5",
+      "trigger": "行",
+      "casting": "坐",
+      "subject": "caster",
+      "unit": "日",
+      "base": 10,
+      "rule": "double",
+      "expected": 20,
+      "actual": 20,
+      "datedOutput": "20日"
+    },
+    {
+      "id": "P6",
+      "trigger": "行",
+      "casting": "卧",
+      "subject": "caster",
+      "unit": "日",
+      "base": 10,
+      "rule": null,
+      "expected": null,
+      "actual": null,
+      "datedOutput": null
+    },
+    {
+      "id": "P7",
+      "trigger": "行",
+      "casting": "行",
+      "subject": "caster",
+      "unit": null,
+      "base": 10,
+      "rule": "half",
+      "expected": 5,
+      "actual": 5,
+      "datedOutput": null
+    },
+    {
+      "id": "P8",
+      "trigger": "行",
+      "casting": "行",
+      "subject": "caster",
+      "unit": "月",
+      "base": 10,
+      "rule": "half",
+      "expected": 5,
+      "actual": 5,
+      "datedOutput": "5月"
+    }
+  ],
+  "findings": [
+    "老人及枯枝同为10、叙事行走而应期5/10，B159/B278已核。老人另有明确取半数理由，枯枝没有相应说明，不能事后补写为立或事理例外。两例均无独立姿态时序记录。",
+    "卷三L238我以静而占枯木与卷一行至中途并见；静可能指观察主体相对于动象的角色或心静，非必然坐卧，待核文明对应前页。",
+    "庆应13右叶老人从巽方来与文明往巽方不同，保留文本，不据此改起卦方向或判哪本原始。庆应15枯枝十日旁小字疑内，主文点期沿B159旧录，未独立校读。鸡文明点期、庆应十日内，牛21/20，均旧证重核。",
+    "数值、倍率、主体、采用时点、事端与单位分别登记。半数5不自动是5日；站立与观察者在途并存仅合成反例，不当历史解释。",
+    "先后天论近事后天数、远事合先后；克应数与理及器物寿限不同，未给通用单位阈值。"
+  ],
+  "checks": {
+    "actual_js_checks": 16,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "P1",
+        "pass": true
+      },
+      {
+        "id": "P2",
+        "pass": true
+      },
+      {
+        "id": "P3",
+        "pass": true
+      },
+      {
+        "id": "P4",
+        "pass": true
+      },
+      {
+        "id": "P5",
+        "pass": true
+      },
+      {
+        "id": "P6",
+        "pass": true
+      },
+      {
+        "id": "P7",
+        "pass": true
+      },
+      {
+        "id": "P8",
+        "pass": true
+      },
+      {
+        "id": "C9",
+        "pass": true
+      },
+      {
+        "id": "C10",
+        "pass": true
+      },
+      {
+        "id": "C11",
+        "pass": true
+      },
+      {
+        "id": "C12",
+        "pass": true
+      },
+      {
+        "id": "C13",
+        "pass": true
+      },
+      {
+        "id": "C14",
+        "pass": true
+      },
+      {
+        "id": "C15",
+        "pass": true
+      },
+      {
+        "id": "C16",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "实际12幅为两既有实物，不新增独立古本；前轮B373历史网页回执未逐项重获，不追认。",
+    "5古例为旧书叙事，8探针为人为条件，非真实占验或正式规则；姿态时点、旁注、单位、日界、半日取整未裁定。",
+    "软件冻结、私人资料未推进、首工具时点未可靠采集，不宣称CHAT稳定。"
+  ],
+  "next": "B374本轮实际web文明26/27/28/29/56/111/112/113八幅、庆应13/14/15/20四幅，维基卷一二三；5旧例回核、8合成姿态阶段/主体/单位探针及8附加检查共16 PASS。老人行半、坐倍、立原数明文及变通，枯枝同总数10未减半为B159/B278旧证；触发时行走不等已知起卦姿态，卷三我以静占枯木与身体姿态不必同义，庆应老人从巽方来与文明往巽方、枯枝十日旁小字疑内待独立校读，不改B159点期记录。单位未定时数值不生成日期。下一轮定向核《占卜克应之诀》数克与理克、全卦数及事物寿限/事件应期的不同语义，优先比较B045相关问题、B326/B327/B278旧证，核硯、笔墨、屋宅与婚姻是否明确不同端点及单位，勿重复既有枚举、不定统一算法。德聚堂/铸记目标页封存待新入口。未找到独立跨术数同段，日辰操作数、姿态主体未闭合，不建算法。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和的时间候选域与比和日具体取期未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}
