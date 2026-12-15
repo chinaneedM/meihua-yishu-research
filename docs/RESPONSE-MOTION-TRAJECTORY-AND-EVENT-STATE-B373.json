@@ -1,0 +1,389 @@
+{
+  "schema": "meihua-response-motion-trajectory-event-state-b373",
+  "date": "2026-12-15",
+  "base": "97569ecee0c3d436774caaceb553a08af5925ae2",
+  "previousCI": {
+    "structure": 49450011305,
+    "recovery": 49450011261,
+    "job": 152220847399,
+    "receipt": "8 bindings,817 paths,4 P0,1130 values/1356 pages PASS"
+  },
+  "priorDependencies": [
+    "B119",
+    "B123",
+    "B299",
+    "B346",
+    "B372"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%A1%B1%E6%98%93%E6%95%B8.pdf",
+      "pages": [
+        [
+          91,
+          "turn497274view0",
+          "卷二印38动静末及向背",
+          "target"
+        ],
+        [
+          92,
+          "turn497274view1",
+          "向背末及静占",
+          "target"
+        ],
+        [
+          110,
+          "turn497274view2",
+          "卷三印9体用动静",
+          "target"
+        ],
+        [
+          111,
+          "turn497274view3",
+          "卷三印10我坐行立、坐端",
+          "target"
+        ],
+        [
+          114,
+          "turn497274view4",
+          "万物赋成卦前后",
+          "target"
+        ],
+        [
+          129,
+          "turn497274view5",
+          "刻应外应",
+          "target"
+        ],
+        [
+          29,
+          "turn497274view6",
+          "风觉占来源方",
+          "target"
+        ],
+        [
+          27,
+          "turn409918view5",
+          "少年从离方来及牛鸣于坎方",
+          "target"
+        ],
+        [
+          28,
+          "turn409918view6",
+          "鸡鸣于乾方及枝坠于兑方",
+          "target"
+        ],
+        [
+          24,
+          "turn497274view7",
+          "今日动静及借物",
+          "non_target"
+        ],
+        [
+          25,
+          "turn409918view4",
+          "西林寺及今日动静余文",
+          "non_target"
+        ]
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "ref": "turn409918view0",
+      "locator": "卷二L588–599"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn409918view1",
+      "locator": "卷三L236–245"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn409918view2",
+      "locator": "卷三L272"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn409918view3",
+      "locator": "卷三L465–467"
+    }
+  ],
+  "clauses": [
+    [
+      "向背",
+      "鸦飞去灾已过去；克体器物去则祸散；生体器物去吉已过去。祸散不必等价曾发生。"
+    ],
+    [
+      "动静",
+      "坐迟、行速、走愈速、卧愈迟；群动中取应的候选条件"
+    ],
+    [
+      "体用动静",
+      "体互静、用变动；外应器物可由人携带而动；吉凶动则应速；不动而应吉凶未见"
+    ],
+    [
+      "坐端",
+      "以我所坐为中；我坐迟、行速、立半迟半速"
+    ],
+    [
+      "万物赋",
+      "成卦前闻见已生，后观察未来；不自动裁向背"
+    ],
+    [
+      "刻应",
+      "占卜之际所闻所见之兆；非克期数值"
+    ],
+    [
+      "卷一例",
+      "少年来向、牛鸡声源位置、枯枝落点、风来源分别登记；没有完整轨迹"
+    ]
+  ],
+  "trajectories": [
+    {
+      "id": "M1",
+      "object": "器物",
+      "world": [
+        4,
+        2
+      ],
+      "observer": [
+        0,
+        0
+      ],
+      "observed": true,
+      "expected": "toward",
+      "actual": "toward",
+      "targetOutcome": null
+    },
+    {
+      "id": "M2",
+      "object": "器物",
+      "world": [
+        2,
+        4
+      ],
+      "observer": [
+        0,
+        0
+      ],
+      "observed": true,
+      "expected": "away",
+      "actual": "away",
+      "targetOutcome": null
+    },
+    {
+      "id": "M3",
+      "object": "器物",
+      "world": [
+        2,
+        2
+      ],
+      "observer": [
+        0,
+        0
+      ],
+      "observed": true,
+      "expected": "stationary",
+      "actual": "stationary",
+      "targetOutcome": null
+    },
+    {
+      "id": "M4",
+      "object": "器物",
+      "world": [
+        4,
+        4
+      ],
+      "observer": [
+        0,
+        2
+      ],
+      "observed": true,
+      "expected": "toward",
+      "actual": "toward",
+      "targetOutcome": null
+    },
+    {
+      "id": "M5",
+      "object": "器物",
+      "world": [
+        4,
+        2
+      ],
+      "observer": [
+        0,
+        -2
+      ],
+      "observed": true,
+      "expected": "constant_distance",
+      "actual": "constant_distance",
+      "targetOutcome": null
+    },
+    {
+      "id": "M6",
+      "object": "器物",
+      "world": [
+        4,
+        2,
+        4
+      ],
+      "observer": [
+        0,
+        0,
+        0
+      ],
+      "observed": true,
+      "expected": "mixed",
+      "actual": "mixed",
+      "targetOutcome": null
+    },
+    {
+      "id": "M7",
+      "object": "器物",
+      "world": [
+        4,
+        null
+      ],
+      "observer": [
+        0,
+        0
+      ],
+      "observed": true,
+      "expected": "unknown",
+      "actual": "unknown",
+      "targetOutcome": null
+    },
+    {
+      "id": "M8",
+      "object": "器物",
+      "world": [
+        4,
+        2
+      ],
+      "observer": [
+        0,
+        0
+      ],
+      "observed": false,
+      "expected": "unknown",
+      "actual": "unknown",
+      "targetOutcome": null
+    }
+  ],
+  "feedback": [
+    {
+      "id": "E1",
+      "eventOccurred": true,
+      "activeAtFreeze": false,
+      "expected": "occurred_ended"
+    },
+    {
+      "id": "E2",
+      "eventOccurred": false,
+      "activeAtFreeze": false,
+      "expected": "never_observed_occurred"
+    },
+    {
+      "id": "E3",
+      "eventOccurred": null,
+      "activeAtFreeze": false,
+      "expected": "occurrence_unknown"
+    },
+    {
+      "id": "E4",
+      "eventOccurred": true,
+      "activeAtFreeze": true,
+      "expected": "occurred_ongoing"
+    }
+  ],
+  "findings": [
+    "B123/B299已区分时间轴及成卦前后与向背四格；本轮不重计。",
+    "器物由人持来变动、井沼与携水不同是文字直接依据。现代一维位置探针新增区分物在固定坐标运动与相对观察者距离变化；古文未明采距离函数、轨迹采样窗口及观察者移动时的选择。",
+    "往返物象可同时具有来与去，起终点相同不等于无动；仅末态不允许补全方向。未观察到完整轨迹保持未知。",
+    "向背同段鸦去灾已过去与克体器物去祸散措辞有别；历史语义不强行等同。现代事件记录分曾发生与当前是否继续；当前停止/不活跃不能推出曾发生。",
+    "实际案例的来向/声源/落点不可据结果反推向背。合成测试不作为古法已证有效或应期裁决。"
+  ],
+  "checks": {
+    "actual_js_checks": 16,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "M1",
+        "pass": true
+      },
+      {
+        "id": "M2",
+        "pass": true
+      },
+      {
+        "id": "M3",
+        "pass": true
+      },
+      {
+        "id": "M4",
+        "pass": true
+      },
+      {
+        "id": "M5",
+        "pass": true
+      },
+      {
+        "id": "M6",
+        "pass": true
+      },
+      {
+        "id": "M7",
+        "pass": true
+      },
+      {
+        "id": "M8",
+        "pass": true
+      },
+      {
+        "id": "E1",
+        "actual": "occurred_ended",
+        "pass": true
+      },
+      {
+        "id": "E2",
+        "actual": "never_observed_occurred",
+        "pass": true
+      },
+      {
+        "id": "E3",
+        "actual": "occurrence_unknown",
+        "pass": true
+      },
+      {
+        "id": "E4",
+        "actual": "occurred_ongoing",
+        "pass": true
+      },
+      {
+        "id": "C13",
+        "pass": true
+      },
+      {
+        "id": "C14",
+        "pass": true
+      },
+      {
+        "id": "C15",
+        "pass": true
+      },
+      {
+        "id": "C16",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "实际11幅均既有文明本，9目标2非目标；非独立古本或逐字全校。此前B372影像回执未重获，不追认。",
+    "一维坐标及事件状态是研究反例，不采为古法算法；未裁方向原点、往返窗口、成卦前后优先级、祸散词义或倍率。",
+    "无真实占验、软件、私人材料进度，首工具UTC未可靠采集；不宣称CHAT稳定。"
+  ],
+  "next": "B373实际web文明91/92/110/111/114/129/29/27/28九目标及24/25两非目标图，维基二三；8一维轨迹4事件状态4附加检查共16 PASS。向背来去与动静迟速、万物赋成卦前后及刻应分轴，B123/B299旧四格不重计。器物可随人而动，参照者移动/等距离/往返不能强行单向；克体器物去则祸散与鸦飞去灾已过措辞不同，不能由不再活跃推出曾发生；未来冻结仍按实际记录。文明卷一少年从离方来、牛鸡鸣于某方、枝坠于兑方、风从何方来区分向量，不补未记轨迹。下一轮核卷二《先天后天论》与卷三《占卜克应之诀》行坐立卧的迟速单位、倍半与期限内/确切日，比较老人、枯枝、少年古例及B123/B159/B273等既有工作，先核具体旧证，不重复枚举、不设统一倍率。德聚堂/铸记目标页封存待新入口。未找到独立跨术数同段，日辰操作数、姿态主体未闭合，不建算法。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和的时间候选域与比和日具体取期未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}
