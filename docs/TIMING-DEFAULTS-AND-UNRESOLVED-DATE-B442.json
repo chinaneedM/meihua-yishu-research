@@ -1,0 +1,417 @@
+{
+  "schema": "meihua-timing-defaults-and-unresolved-date-b442",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "ee28ded6f1fd0400071b8941309d69e10c03d6df",
+    "tree": "e14a36d9d39f3d8116ed45ad6fc6e06f6f392d62",
+    "tree_entries": 974,
+    "ci": [
+      49512556998,
+      49512557047
+    ],
+    "recovery_job": 152430791699,
+    "bindingsMatched": 8,
+    "paths": 955,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "6e10adec263b7b9850d2a8b78744ba4986bab647acb801ffd4a49b1ef59d3447",
+    "scope": "同对话定向恢复；完整NEXT程序保留，现行段核读，旧尾未逐项复审；摘要取CI未独立重算，首工具时间未可靠采集。"
+  },
+  "dependencies": [
+    "B155",
+    "B156",
+    "B159",
+    "B273",
+    "B350",
+    "B377",
+    "B379",
+    "B441"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0004",
+      "pdf": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "ref": "turn210400view3",
+      "pages": [
+        {
+          "zero": 67,
+          "volume": 2,
+          "print": 14,
+          "ref": "turn191148view0"
+        },
+        {
+          "zero": 69,
+          "volume": 2,
+          "print": 16,
+          "ref": "turn191148view1"
+        },
+        {
+          "zero": 112,
+          "volume": 3,
+          "print": 11,
+          "ref": "turn191148view2"
+        },
+        {
+          "zero": 113,
+          "volume": 3,
+          "print": 12,
+          "ref": "turn191148view3"
+        },
+        {
+          "zero": 114,
+          "volume": 3,
+          "print": 13,
+          "ref": "turn191148view4"
+        }
+      ]
+    },
+    {
+      "id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "locator": "turn830007view1 L333,359"
+    },
+    {
+      "id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+      "locator": "turn210400view0 L211–213; turn830007view3 L265"
+    },
+    {
+      "id": "MH-S-0032",
+      "locator": "turn210400view1 L188,205"
+    },
+    {
+      "id": "MH-S-0154",
+      "locator": "turn210400view2 L144–145"
+    }
+  ],
+  "clauses": [
+    {
+      "id": "C1",
+      "task": "求名",
+      "condition": "无克体之卦",
+      "output": "卦体时序候选",
+      "type": "role_substitution",
+      "evidence": "文明14；维基二333；舒淡188",
+      "limit": "无克与无生体不是同义；与生体并存时优先级未明；不保证唯一日。"
+    },
+    {
+      "id": "C2",
+      "task": "求名",
+      "condition": "生体卦存在",
+      "output": "生体卦气候选",
+      "type": "role_selection",
+      "evidence": "文明14；维基二333；舒淡188；文明三12",
+      "limit": "坤艮土月日例为五行投影；时间单位、候选选择仍开放。"
+    },
+    {
+      "id": "C3",
+      "task": "行人",
+      "condition": "生体日存在",
+      "output": "归期候选",
+      "type": "date_filter",
+      "evidence": "文明三13；维基三265；舒淡三145",
+      "limit": "日历候选与卦中角色存在分离；无具体起止窗口或首日原则。"
+    },
+    {
+      "id": "C4",
+      "task": "行人",
+      "condition": "无生体比和之日",
+      "output": "归迟",
+      "type": "ordinal_only",
+      "evidence": "文明三13；维基三265；舒淡三145",
+      "limit": "否定辖域沿B350保留；不将迟写成不归或某个日期。"
+    },
+    {
+      "id": "C5",
+      "task": "行人",
+      "condition": "体用比和",
+      "output": "不日",
+      "type": "ordinal_only",
+      "evidence": "文明二16；维基二359；舒淡二205",
+      "limit": "不日未量化；不等同未来某个比和日。"
+    },
+    {
+      "id": "C6",
+      "task": "婚姻",
+      "condition": "只占吉凶",
+      "output": "不必刻期",
+      "type": "not_requested",
+      "evidence": "文明三12；维基三265；舒淡三144",
+      "limit": "同段另给吉凶期的年月条件；可不输出婚姻成事日期，并非否定所有时间判断。"
+    },
+    {
+      "id": "C7",
+      "task": "器物",
+      "condition": "材料与事端迟速",
+      "output": "全卦数年/月/日候选",
+      "type": "scale_selection",
+      "evidence": "文明三11–12；维基三265；舒淡三144",
+      "limit": "全卦数及日卦操作未定；不可事后改变单位。"
+    },
+    {
+      "id": "C8",
+      "task": "吉事通则",
+      "condition": "无克体",
+      "output": "可成条款",
+      "type": "outcome_not_date",
+      "evidence": "维基三211；B441既有影像非本轮",
+      "limit": "不自动继承求名角色替换，不能因无生体而补定日期。"
+    }
+  ],
+  "variant": {
+    "loc": "文明三12",
+    "civil": "即以日卦之可也（目验暂读）",
+    "wiki": "以日卦之數可也",
+    "shudan": "以日计之数可也",
+    "limit": "B377旧疑重获，未获独立本，不按多数决定原字或公式。"
+  },
+  "synthetic": {
+    "scope": "人为状态，不产生卦或日期；先定义任务端点、适用条件、单位和候选窗口。日期评分仅演示冻结后区分不要求、弃答、未知、命中与错误；真实反馈及资格按B304/B437处理。归迟作为序关系需事前确定比较对象与阈值才能评分。",
+    "fixtures": [
+      {
+        "id": "F1",
+        "request": false,
+        "kind": "marriage",
+        "expected": "not_requested",
+        "actual": "not_requested"
+      },
+      {
+        "id": "F2",
+        "kind": "name",
+        "support": true,
+        "noControl": true,
+        "expected": "competing_role_candidates",
+        "actual": "competing_role_candidates"
+      },
+      {
+        "id": "F3",
+        "kind": "name",
+        "support": false,
+        "noControl": true,
+        "expected": "body_time_candidates",
+        "actual": "body_time_candidates"
+      },
+      {
+        "id": "F4",
+        "kind": "return",
+        "supportDay": false,
+        "harmonyDay": false,
+        "windowKnown": true,
+        "expected": "late_only",
+        "actual": "late_only"
+      },
+      {
+        "id": "F5",
+        "kind": "return",
+        "supportDay": false,
+        "harmonyDay": true,
+        "windowKnown": true,
+        "expected": "harmony_date_rule_unresolved",
+        "actual": "harmony_date_rule_unresolved"
+      },
+      {
+        "id": "F6",
+        "kind": "date_filter",
+        "windowKnown": false,
+        "matchCount": 0,
+        "expected": "insufficient_input",
+        "actual": "insufficient_input"
+      },
+      {
+        "id": "F7",
+        "kind": "date_filter",
+        "windowKnown": true,
+        "matchCount": 0,
+        "expected": "empty_in_declared_window",
+        "actual": "empty_in_declared_window"
+      },
+      {
+        "id": "F8",
+        "kind": "date_filter",
+        "windowKnown": true,
+        "matchCount": 2,
+        "expected": "multiple_candidates",
+        "actual": "multiple_candidates"
+      },
+      {
+        "id": "F9",
+        "kind": "date_filter",
+        "windowKnown": true,
+        "matchCount": 1,
+        "scaleKnown": true,
+        "expected": "single_candidate_not_validated",
+        "actual": "single_candidate_not_validated"
+      },
+      {
+        "id": "F10",
+        "kind": "object",
+        "scaleKnown": false,
+        "expected": "scale_unresolved",
+        "actual": "scale_unresolved"
+      },
+      {
+        "id": "F11",
+        "kind": "ordinary",
+        "roleKnown": false,
+        "expected": "insufficient_input",
+        "actual": "insufficient_input"
+      },
+      {
+        "id": "F12",
+        "kind": "ordinary",
+        "support": false,
+        "noControl": true,
+        "expected": "no_explicit_date_rule",
+        "actual": "no_explicit_date_rule"
+      }
+    ],
+    "scores": [
+      {
+        "id": "S1",
+        "frozen": true,
+        "outcomeKnown": true,
+        "requested": true,
+        "prediction": null,
+        "want": "timing_abstained",
+        "actual": "timing_abstained"
+      },
+      {
+        "id": "S2",
+        "frozen": true,
+        "outcomeKnown": true,
+        "requested": false,
+        "prediction": null,
+        "want": "not_requested",
+        "actual": "not_requested"
+      },
+      {
+        "id": "S3",
+        "frozen": true,
+        "outcomeKnown": false,
+        "requested": true,
+        "prediction": "interval",
+        "want": "unknown_feedback",
+        "actual": "unknown_feedback"
+      },
+      {
+        "id": "S4",
+        "frozen": true,
+        "outcomeKnown": true,
+        "requested": true,
+        "prediction": "interval",
+        "within": false,
+        "want": "miss",
+        "actual": "miss"
+      },
+      {
+        "id": "S5",
+        "frozen": true,
+        "outcomeKnown": true,
+        "requested": true,
+        "prediction": "interval",
+        "within": true,
+        "want": "hit",
+        "actual": "hit"
+      },
+      {
+        "id": "S6",
+        "frozen": false,
+        "outcomeKnown": true,
+        "requested": true,
+        "prediction": "interval",
+        "within": true,
+        "want": "invalid_unfrozen",
+        "actual": "invalid_unfrozen"
+      }
+    ],
+    "checks": [
+      {
+        "id": "receipt",
+        "pass": true
+      },
+      {
+        "id": "bindings",
+        "pass": true
+      },
+      {
+        "id": "p0",
+        "pass": true
+      },
+      {
+        "id": "images",
+        "pass": true
+      },
+      {
+        "id": "clauses",
+        "pass": true
+      },
+      {
+        "id": "allFixtures",
+        "pass": true
+      },
+      {
+        "id": "allScores",
+        "pass": true
+      },
+      {
+        "id": "roleConflict",
+        "pass": true
+      },
+      {
+        "id": "roleFallback",
+        "pass": true
+      },
+      {
+        "id": "lateNotDate",
+        "pass": true
+      },
+      {
+        "id": "harmonyNotDate",
+        "pass": true
+      },
+      {
+        "id": "emptyVsUnknown",
+        "pass": true
+      },
+      {
+        "id": "multipleVsSingle",
+        "pass": true
+      },
+      {
+        "id": "scale",
+        "pass": true
+      },
+      {
+        "id": "ordinaryNoFallback",
+        "pass": true
+      },
+      {
+        "id": "abstentionVsMiss",
+        "pass": true
+      },
+      {
+        "id": "notRequestedVsAbstention",
+        "pass": true
+      },
+      {
+        "id": "unknownVsMiss",
+        "pass": true
+      },
+      {
+        "id": "unfrozenVsHit",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "5目标均同一既有文明书局本；无新独立见证；庆应无生体旧异文仅引用B379既有研究，未复核影像。",
+    "本轮仅使用实际取得的当前web截图和文本回执；其他批次回执不追认。",
+    "不设实际日期、时间阈值、先后优先级、成功率或正式效验；不以古法替代现实行踪调查或高风险判断。",
+    "未改软件、源表、问题及案例台账；完整旧NEXT保留。"
+  ],
+  "next": "B443回到现代教学适用性中的时间尺度与动静：先核Q0067及既有静占、动静、迟速、克应相关批次（先从远端树定位），定向比较坐行走卧、己身与来人姿态、物之久暂、年/月/日单位与终应端点；实际原页/录文优先，若既有证据已穷尽则转具体未决，不重复旧枚举，不定未经证实的倍数。B442应期缺省与比和日、日卦、取日优先封存待新证，B441回退域、B440术语待新证，B438试点未实施；古四声、十一字/百餘上界、双钩、4 P0、时间月界、媒介资格、唐六典封存、卷四及全部旧未决保留。"
+}
