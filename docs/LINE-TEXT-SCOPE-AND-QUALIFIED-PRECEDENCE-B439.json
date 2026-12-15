@@ -1,0 +1,418 @@
+{
+  "schema": "meihua-line-text-scope-and-qualified-precedence-b439",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "3b97eacfe4c70122738f2822348f23675507204d",
+    "tree": "263ebfa6d3de81bb2b474fe764517956b51bf561",
+    "tree_entries": 968,
+    "ci": [
+      49510625128,
+      49510625197
+    ],
+    "recovery_job": 152424118677,
+    "bindingsMatched": 8,
+    "paths": 949,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "0531d11261722efe76c964ac6ae75d05c0b22b30dfa4e706b54b71e76019a26f",
+    "scope": "同对话未变绑定复用；现行NEXT核读、完整原样保存，旧尾未逐项复审；未独立重算摘要，首工具时间未可靠采集。"
+  },
+  "dependencies": [
+    "B103",
+    "B110",
+    "B133",
+    "B144",
+    "B225",
+    "B358",
+    "B361",
+    "B362"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0004",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC416-12jh005426-44577_梅花易數.pdf",
+      "pdf": "turn878594view2",
+      "pages": [
+        {
+          "zero": 53,
+          "ref": "turn324815view0",
+          "target": false
+        },
+        {
+          "zero": 54,
+          "ref": "turn324815view1",
+          "print": 1,
+          "target": true
+        },
+        {
+          "zero": 55,
+          "ref": "turn324815view2",
+          "print": 2,
+          "target": true
+        },
+        {
+          "zero": 56,
+          "ref": "turn324815view3",
+          "print": 3,
+          "target": true
+        },
+        {
+          "zero": 57,
+          "ref": "turn973987view0",
+          "print": 4,
+          "target": true
+        },
+        {
+          "zero": 58,
+          "ref": "turn973987view1",
+          "print": 5,
+          "target": true
+        }
+      ]
+    },
+    {
+      "id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "locator": "turn878594view0 L185–223; turn878594view1 L206–224"
+    },
+    {
+      "id": "MH-S-0032",
+      "url": "https://www.ztymh.cn/book/4/218",
+      "locator": "turn708701view0 L73–115"
+    },
+    {
+      "id": "MH-S-0382",
+      "url": "https://zh.wikisource.org/wiki/周易/乾",
+      "locator": "turn287295view0 L120–142"
+    },
+    {
+      "id": "MH-S-0036",
+      "locator": "turn708701view1 L18–37 序册馆目；未获目标正文，不将馆目当作异文核验"
+    }
+  ],
+  "failed": [
+    {
+      "url": "https://dcollections.lib.keio.ac.jp/ja/kanseki/132x-32_4-2",
+      "ref": "turn782679view0",
+      "scope": "猜测分册入口失败；不判馆藏缺失，不引旧图作为当轮"
+    }
+  ],
+  "rows": [
+    {
+      "id": "S1",
+      "loc": "文明印1–2；维基190–196；舒淡78–90",
+      "type": "reading_order",
+      "claim": "先爻辞、次体用、再克应、复验动静",
+      "scope": "一般读序，先后天论另有限定",
+      "limit": "不推出四者固定权重",
+      "prior": "B358"
+    },
+    {
+      "id": "S2",
+      "loc": "文明印3；维基206；舒淡96",
+      "type": "method_requirement",
+      "claim": "先天不甚用，且说不必用；后天用爻辞兼卦辞",
+      "scope": "以得数/得卦先后定义方法",
+      "limit": "不必用不等于禁用；专以卦断与不甚用措辞强度并存，保留绝对不用候选争议",
+      "prior": "B361"
+    },
+    {
+      "id": "S3",
+      "loc": "文明印2；维基196；舒淡90",
+      "type": "conflict_consultation",
+      "claim": "有凶有吉时详审卦辞及克用体应",
+      "scope": "混合信号复审",
+      "limit": "此处卦辞究指卦辞专称或易辞泛称待证；不得自动等同动爻辞或证明任何固定权重",
+      "prior": "B358; 本轮新增术语指称探针"
+    },
+    {
+      "id": "S4",
+      "loc": "文明印4；维基206；舒淡96",
+      "type": "scope_of_concluding_clause",
+      "claim": "先后天论末又凡占卦，全卦体用生克及参易辞足矣",
+      "scope": "全称语气候选与紧邻后天讨论候选并列",
+      "limit": "不能倒推先天每卦必读爻辞，亦不能把末句删作无关",
+      "prior": "B361；本轮新增句法辖域对照"
+    },
+    {
+      "id": "S5",
+      "loc": "文明印4；维基206；舒淡96",
+      "type": "negative_scope",
+      "claim": "批评后天卦另取六十甲子日时方魁、破败亡灭迹等择时助断",
+      "scope": "明确语境为后天助断；具体神煞/术语待证",
+      "limit": "不等于禁用年月日时起卦、卦气应期或卦数加时；不推广成所有术数禁历法",
+      "prior": "Q0076; 与同章正面时间条款交叉"
+    },
+    {
+      "id": "S6",
+      "loc": "文明印4–5；维基211；舒淡99",
+      "type": "reason_exception",
+      "claim": "西林、今日动静、少年、牛鸣四遗论旧例；理胜非量化裁决",
+      "scope": "分别有卦形解释、任务端点、爻辞与外应互变组合",
+      "limit": "四叙事不重复计新案例；不能以事后反馈补充例外条件",
+      "prior": "B358/B361/B133"
+    },
+    {
+      "id": "S7",
+      "loc": "文明印1；周易乾L120–128,134–142",
+      "type": "semantic_output",
+      "claim": "乾初九与九二在总诀中被转为行动适宜性；乾经九二九五同有利见大人",
+      "scope": "行为建议、实际发生、利害与时间不同端点",
+      "limit": "同词不能反推爻位；勿把宜/利等同事实发生、所有事项同一吉凶",
+      "prior": "本轮新增定向对照"
+    }
+  ],
+  "variantReview": [
+    {
+      "loc": "印2/舒淡82/维基192",
+      "civil": "應用事體（暂读）",
+      "shudan": "应用事体",
+      "wiki": "应用生及",
+      "status": "B358旧字疑，不校定；生体意义须参体用总诀，不静默改原页"
+    },
+    {
+      "loc": "印3/舒淡96/维基206",
+      "civil": "五金、乾為戌亥（目验暂读）",
+      "shudan": "五金、乾为戌亥",
+      "wiki": "申金、坤為戌亥",
+      "status": "旧应期异文复核，不作为新发现，不裁祖本"
+    },
+    {
+      "loc": "印4/舒淡96/维基206",
+      "civil": "時方之魁",
+      "shudan": "时方之魁",
+      "wiki": "對方之魁",
+      "status": "本轮目标原页重核，旧台账全量未检索不宣称首次发现；词义与断句待B440"
+    }
+  ],
+  "qian": {
+    "scope": "经辞语义分解为研究者编码；不将吉凶措辞等同现实事实结果；总诀对初九九二的类推与经文层分开；不是断法采用。",
+    "rows": [
+      {
+        "line": 1,
+        "tag": "action_restraint",
+        "explicitOutcome": false,
+        "hasBenefitPhrase": false
+      },
+      {
+        "line": 2,
+        "tag": "conditional_benefit_meeting",
+        "explicitOutcome": false,
+        "hasBenefitPhrase": true
+      },
+      {
+        "line": 3,
+        "tag": "risk_and_no_blame",
+        "explicitOutcome": false,
+        "hasBenefitPhrase": false
+      },
+      {
+        "line": 4,
+        "tag": "optional_movement_no_blame",
+        "explicitOutcome": false,
+        "hasBenefitPhrase": false
+      },
+      {
+        "line": 5,
+        "tag": "conditional_benefit_meeting",
+        "explicitOutcome": false,
+        "hasBenefitPhrase": true
+      },
+      {
+        "line": 6,
+        "tag": "regret",
+        "explicitOutcome": false,
+        "hasBenefitPhrase": false
+      }
+    ]
+  },
+  "timeScopes": [
+    {
+      "item": "年月日时取数",
+      "kind": "input",
+      "explicitCriticism": false
+    },
+    {
+      "item": "卦气定应期",
+      "kind": "timing",
+      "explicitCriticism": false
+    },
+    {
+      "item": "后天卦数加时",
+      "kind": "input_or_timing",
+      "explicitCriticism": false
+    },
+    {
+      "item": "魁破败亡灭迹助断",
+      "kind": "external_calendar_addon",
+      "explicitCriticism": true
+    },
+    {
+      "item": "未明六虚冲破",
+      "kind": "unresolved",
+      "explicitCriticism": null
+    }
+  ],
+  "synthetic": {
+    "scope": "8人工条件记录检查文本范围标注，不测试真实占断或统一算法；先天参辞争议保留，后天专属条件按所读文本标记，不作为软件规则。",
+    "records": [
+      {
+        "id": "C1",
+        "method": "number_first",
+        "usesLine": false,
+        "hasChart": true,
+        "context": "ordinary",
+        "expected": "textually_compatible_not_validated",
+        "actual": "textually_compatible_not_validated"
+      },
+      {
+        "id": "C2",
+        "method": "number_first",
+        "usesLine": true,
+        "hasChart": true,
+        "context": "ordinary",
+        "expected": "optional_scope_disputed_not_forbidden",
+        "actual": "optional_scope_disputed_not_forbidden"
+      },
+      {
+        "id": "C3",
+        "method": "trigram_first",
+        "usesLine": false,
+        "hasChart": true,
+        "context": "ordinary",
+        "expected": "missing_explicit_later_requirement",
+        "actual": "missing_explicit_later_requirement"
+      },
+      {
+        "id": "C4",
+        "method": "trigram_first",
+        "usesLine": true,
+        "hasChart": false,
+        "context": "ordinary",
+        "expected": "missing_chart_and_body_use",
+        "actual": "missing_chart_and_body_use"
+      },
+      {
+        "id": "C5",
+        "method": "unknown",
+        "usesLine": true,
+        "hasChart": true,
+        "context": "ordinary",
+        "expected": "method_unresolved",
+        "actual": "method_unresolved"
+      },
+      {
+        "id": "C6",
+        "method": "trigram_first",
+        "usesLine": true,
+        "hasChart": true,
+        "context": "mixed",
+        "expected": "mixed_review_no_fixed_winner",
+        "actual": "mixed_review_no_fixed_winner"
+      },
+      {
+        "id": "C7",
+        "method": "number_first",
+        "usesLine": false,
+        "hasChart": true,
+        "context": "task_specific",
+        "expected": "local_exception_requires_evidence",
+        "actual": "local_exception_requires_evidence"
+      },
+      {
+        "id": "C8",
+        "method": "trigram_first",
+        "usesLine": true,
+        "hasChart": true,
+        "context": "ordinary",
+        "expected": "textually_compatible_not_validated",
+        "actual": "textually_compatible_not_validated"
+      }
+    ],
+    "checks": [
+      {
+        "id": "receipt",
+        "pass": true
+      },
+      {
+        "id": "paths",
+        "pass": true
+      },
+      {
+        "id": "p0",
+        "pass": true
+      },
+      {
+        "id": "rows",
+        "pass": true
+      },
+      {
+        "id": "oldVsNew",
+        "pass": true
+      },
+      {
+        "id": "qian6",
+        "pass": true
+      },
+      {
+        "id": "benefitPhrase",
+        "pass": true
+      },
+      {
+        "id": "notOutcome",
+        "pass": true
+      },
+      {
+        "id": "allFixtures",
+        "pass": true
+      },
+      {
+        "id": "numberNoLine",
+        "pass": true
+      },
+      {
+        "id": "numberWithLine",
+        "pass": true
+      },
+      {
+        "id": "trigramRequires",
+        "pass": true
+      },
+      {
+        "id": "noChart",
+        "pass": true
+      },
+      {
+        "id": "unknown",
+        "pass": true
+      },
+      {
+        "id": "mixed",
+        "pass": true
+      },
+      {
+        "id": "exception",
+        "pass": true
+      },
+      {
+        "id": "negativeScope",
+        "pass": true
+      },
+      {
+        "id": "unresolvedScope",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "五原页皆既有文明本，非独立新版本；庆应目标正文未得。",
+    "B358/B361既有读序/四例及明引统计不重计；术语新对照未证明传承层次。",
+    "B436–438此前外部回执未独立核验，本轮实际新读不追认旧引用。",
+    "无真实效验、规则采用或软件变更。"
+  ],
+  "next": "B440沿B439先后天论末段的择时助断限制，定向研究魁、破败、亡灭迹的词义与版本字形、断句及具体术法语境；先核Q0076、B197/B200/B328/B377及源表相关词，不把其等同六壬魁罡或通行神煞。优先实际古籍原页和可核历史择时文献，区分历法输入、卦气、应期、附加神煞，若证据不足保留原文不强定算法；不重复旧时间枚举或修改软件。B438试点封存未实施；古四声、十一字/百餘上界、双钩、4 P0、时间月界、媒介资格、唐六典封存、卷四及全部旧未决保留。"
+}
