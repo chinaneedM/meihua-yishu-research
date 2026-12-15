@@ -1,0 +1,357 @@
+{
+  "schema": "meihua-weather-season-region-observation-scope-b417",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "35cbe68c09639800a641805e84cd2d19dad3008f",
+    "tree": "a55ebc2ed26ff52e0f15da1e447653eb92375f03",
+    "tree_entries": 924,
+    "open_pr": 0,
+    "ci": [
+      49485634865,
+      49485634958
+    ],
+    "conclusion": "success",
+    "recovery_job": 152339527037,
+    "bindingsMatched": 8,
+    "paths": 905,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "2e59e327480f9aad05318815e4834bea10750e69846a613e1580c7be2ab42b1d",
+    "scope": "精确HEAD、tree、日志、8绑定、完整NEXT/P0；摘要未独立重算，同对话协议同blob"
+  },
+  "dependencies": [
+    "B110",
+    "B119",
+    "B410",
+    "B411",
+    "B412",
+    "B413",
+    "B414",
+    "B415",
+    "B416"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0004",
+      "locator": "文明卷二印2、10、11（PDF零基55、63、64）",
+      "refs": [
+        "turn670561view1",
+        "turn670561view2",
+        "turn670561view3"
+      ],
+      "scope": "实际三个目标截图，论理诀冬月得震以风撼震动取象，天时占秋冬震多无制亦有非常之雷，末推测四时；同书两处条件不能一概替换。印10雷止仍暂读；无独立早本新证。"
+    },
+    {
+      "id": "MH-S-0006",
+      "locator": "turn747768view0 L202; turn747768view1 L266; turn238664view0 L500,517,545,567–572",
+      "scope": "电子录文论理诀、天时占、时令之应、天时/声音之应、体用；月日寅卯等分类不指定换月算法。"
+    },
+    {
+      "id": "MH-S-0161",
+      "locator": "turn747768view2 L36–48",
+      "scope": "1991–2020参考平年雷日数，金泽年45.1日，宇都宫夏多、金泽冬多；自动化前参考值的观察期因站而异，不与自动化后直接比较。"
+    },
+    {
+      "id": "MH-S-0162",
+      "locator": "turn269878view1 L36–43",
+      "scope": "2021–2025 LIDEN全国放电计数，夏季约为冬季20倍；冬季12–2月沿日本海相对较多，放电次数不同于雷日数。"
+    },
+    {
+      "id": "MH-S-0791",
+      "locator": "turn670561view0 L8–36,58–60,124–148",
+      "scope": "重核B410原新加坡气象局来源，12月至3月初东北季风、6–9月西南季风、转换期；樟宜资料1991–2020；雷暴日与闪电日不同。"
+    },
+    {
+      "id": "MH-S-0796",
+      "locator": "turn747768view3 L20–46",
+      "scope": "1981–2010平年雷日数；日本海沿岸冬雷多，内陆夏季峰值；暖海面与寒气、沿岸至内陆差异。图中全国扇形冬季为11–1月，不与12–2月检测数混算。"
+    },
+    {
+      "id": "MH-S-0797",
+      "locator": "turn747768view4 L95–112,127–139,198–207",
+      "scope": "澳大利亚常用气象季节夏12–2月、冬6–8月；北部热带雨季10–4月、旱季5–9月，雨季开始因地点年份变化；另有地方原住民物候历。不推梅花历法或旺衰翻转。"
+    }
+  ],
+  "new_sources": [
+    "MH-S-0796",
+    "MH-S-0797"
+  ],
+  "rows": [
+    {
+      "region": "日本内陆宇都宫",
+      "period": "1991–2020参考值（自动化前地点实际期间不一）",
+      "metric": "雷日数",
+      "season": "夏多",
+      "source": "MH-S-0161"
+    },
+    {
+      "region": "日本海沿岸金泽",
+      "period": "同上",
+      "metric": "雷日数",
+      "season": "冬多；年45.1日参考值",
+      "source": "MH-S-0161"
+    },
+    {
+      "region": "日本全国",
+      "period": "2021–2025",
+      "metric": "放电检知次数",
+      "season": "夏约冬20倍；冬季日本海相对多",
+      "source": "MH-S-0162"
+    },
+    {
+      "region": "日本北陆",
+      "period": "1981–2010",
+      "metric": "雷日数",
+      "season": "冬季沿岸多，图冬窗口11–1",
+      "source": "MH-S-0796"
+    },
+    {
+      "region": "新加坡樟宜",
+      "period": "1991–2020",
+      "metric": "月平均雷暴日（整数）",
+      "season": "季风和转换期，12个月均非零",
+      "source": "MH-S-0791"
+    },
+    {
+      "region": "澳大利亚南部及一般气象季节",
+      "period": "定义非观测时间序列",
+      "metric": "气象季节",
+      "season": "12–2夏、6–8冬",
+      "source": "MH-S-0797"
+    },
+    {
+      "region": "澳大利亚北部热带",
+      "period": "定义非观测时间序列",
+      "metric": "典型降水季节",
+      "season": "10–4雨、5–9旱；实际起始变动",
+      "source": "MH-S-0797"
+    }
+  ],
+  "monthly": {
+    "source": "MH-S-0791",
+    "scope": "B410已有12月雷暴日重获非新数据；闪电日作不同指标对照；整数月均数求和为近似窗口总和，非实际某年数据、非跨区直接比较",
+    "months": [
+      {
+        "month": 1,
+        "thunder": 6,
+        "lightning": 7
+      },
+      {
+        "month": 2,
+        "thunder": 5,
+        "lightning": 4
+      },
+      {
+        "month": 3,
+        "thunder": 12,
+        "lightning": 13
+      },
+      {
+        "month": 4,
+        "thunder": 20,
+        "lightning": 21
+      },
+      {
+        "month": 5,
+        "thunder": 19,
+        "lightning": 21
+      },
+      {
+        "month": 6,
+        "thunder": 15,
+        "lightning": 16
+      },
+      {
+        "month": 7,
+        "thunder": 13,
+        "lightning": 13
+      },
+      {
+        "month": 8,
+        "thunder": 13,
+        "lightning": 12
+      },
+      {
+        "month": 9,
+        "thunder": 14,
+        "lightning": 12
+      },
+      {
+        "month": 10,
+        "thunder": 17,
+        "lightning": 18
+      },
+      {
+        "month": 11,
+        "thunder": 19,
+        "lightning": 22
+      },
+      {
+        "month": 12,
+        "thunder": 14,
+        "lightning": 16
+      }
+    ],
+    "sums": [
+      {
+        "label": "12–2月（北半球气象冬月窗口）",
+        "months": [
+          12,
+          1,
+          2
+        ],
+        "thunderDaysRoundedMonthlySum": 25,
+        "lightningDaysRoundedMonthlySum": 27
+      },
+      {
+        "label": "6–8月（北半球气象夏月窗口）",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "thunderDaysRoundedMonthlySum": 41,
+        "lightningDaysRoundedMonthlySum": 41
+      },
+      {
+        "label": "11–1月（北陆图冬季窗口）",
+        "months": [
+          11,
+          12,
+          1
+        ],
+        "thunderDaysRoundedMonthlySum": 39,
+        "lightningDaysRoundedMonthlySum": 45
+      },
+      {
+        "label": "10–4月（澳北雨季月标签，仅为窗口敏感性对照）",
+        "months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "thunderDaysRoundedMonthlySum": 93,
+        "lightningDaysRoundedMonthlySum": 101
+      }
+    ]
+  },
+  "probes": [
+    {
+      "id": "P1",
+      "input": "同为公历1月",
+      "a": "日本北陆气象冬季",
+      "b": "澳大利亚一般气象夏季",
+      "limit": "同月不等同自然季节，不裁干支月界"
+    },
+    {
+      "id": "P2",
+      "input": "同为北半球冬季",
+      "a": "日本海岸雷日多",
+      "b": "宇都宫夏季雷日多",
+      "limit": "半球相同不能排除区域差别"
+    },
+    {
+      "id": "P3",
+      "input": "同一国家日本",
+      "a": "全国放电次数",
+      "b": "站点雷日数",
+      "limit": "次数与日数分母不一"
+    },
+    {
+      "id": "P4",
+      "input": "新加坡1月",
+      "a": "北半球气象冬月标签",
+      "b": "东北季风湿/干相转换",
+      "limit": "当地不机械套四季；雨日不等雷暴日"
+    },
+    {
+      "id": "P5",
+      "input": "同一雷暴已被目击",
+      "a": "天气占未来反馈",
+      "b": "外应现场输入",
+      "limit": "已观察不能再计预测命中"
+    },
+    {
+      "id": "P6",
+      "input": "占测者在新加坡、所问地点在北陆",
+      "a": "起卦地历法候选",
+      "b": "目标地天气和气候",
+      "limit": "分别记录，未裁远程占参照者"
+    }
+  ],
+  "checks": [
+    {
+      "id": "months12",
+      "pass": true
+    },
+    {
+      "id": "allThunderPositive",
+      "pass": true
+    },
+    {
+      "id": "allLightningPositive",
+      "pass": true
+    },
+    {
+      "id": "distinctMetrics",
+      "pass": true
+    },
+    {
+      "id": "winterSum25",
+      "pass": true
+    },
+    {
+      "id": "summerSum41",
+      "pass": true
+    },
+    {
+      "id": "alternateWinter39",
+      "pass": true
+    },
+    {
+      "id": "windowSensitivity",
+      "pass": true
+    },
+    {
+      "id": "lightningWinter27",
+      "pass": true
+    },
+    {
+      "id": "allSourceRefs",
+      "pass": true
+    },
+    {
+      "id": "uniqueSourceIds",
+      "pass": true
+    },
+    {
+      "id": "notComparable",
+      "pass": true
+    },
+    {
+      "id": "definitionsNotObservations",
+      "pass": true
+    },
+    {
+      "id": "probes6",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "本轮3个文明原页重获，非独立新版本；早本疑点保留",
+    "JMA全国放电数与站点雷日数、1981–2010与1991–2020及2021–2025不能混算",
+    "北陆冬11–1与通常气象冬12–2不同；不赋古文冬月为公历月",
+    "澳北雨季窗口用于新加坡算术敏感性示例而非新加坡季节定义",
+    "没有原作者地理或历史气候直接证据；不能据现代资料推传承、规则正确性或预测效验",
+    "未改软件、私人材料或规则，天气判断以实际气象及预警为准"
+  ],
+  "next": "下一轮主动转卷二复明地理之应：核茂树秀竹、江湖川泽、窑灶、岩穴四类古代地理/场所词及现代环境，区分自然地貌、人工设施、现场主体、方卦与用事；先查既有B400屋舍、B404器物、B110/B119地域取象和已有地理/方位文档去重，优先原页及真实历史语境证据。天时专题B410–417阶段收束不等完成验收，B413–416异文、Q0043、时间月界、鸟类及唐六典封存等所有旧未决保留；软件冻结。"
+}
