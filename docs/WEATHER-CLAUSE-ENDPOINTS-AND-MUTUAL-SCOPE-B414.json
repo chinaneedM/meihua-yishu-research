@@ -1,0 +1,388 @@
+{
+  "schema": "meihua-weather-clause-endpoints-mutual-scope-b414",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "da870823fc8b128c14f43e247099c807ebb62554",
+    "tree": "3fd12c598198e05c09662ef1d591cfb8d6299b9b",
+    "tree_entries": 918,
+    "open_pr": 0,
+    "ci": [
+      49482208584,
+      49482207930
+    ],
+    "conclusion": "success",
+    "recovery_job": 152328209750,
+    "bindingsMatched": 8,
+    "paths": 899,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "cd2bc2c9ac71a48aefea90c54e0c97eeb1c81f9e015aa2f1af7d1b88ea4bf46d",
+    "scope": "精确HEAD、tree、日志、8绑定、路径及完整NEXT/P0；摘要未独立重算；同对话协议同blob"
+  },
+  "dependencies": [
+    "B110",
+    "B119",
+    "B282",
+    "B283",
+    "B284",
+    "B410",
+    "B411",
+    "B412",
+    "B413"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "locator": "PDF零基63、64（印10、11）",
+      "refs": [
+        "turn495495view0",
+        "turn495495view1"
+      ],
+      "scope": "两目标原页实际返回；巽坎互离虹霓乃见，巽离互坎造化亦同；前页若雨久得艮则雷止字形暂读雷，电子录文当止，另候校。文明八纯、四时多雨、水火未济与B413读法相容，非独立新见证。"
+    },
+    {
+      "id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "locator": "turn783077view0 L265–266",
+      "scope": "虹霞、当止、爻纯、必雨等录文"
+    },
+    {
+      "id": "MH-S-0032",
+      "url": "https://www.ztymh.cn/book/4/218",
+      "locator": "turn783077view1 L136–137",
+      "scope": "虹霞、当止、八纯、多雨等录文；底本未证"
+    }
+  ],
+  "clauses": [
+    {
+      "id": "C1",
+      "input": "坎在艮上",
+      "output": "布雾兴云",
+      "kind": "weather_phenomenon",
+      "time": "unspecified",
+      "source": "印10"
+    },
+    {
+      "id": "C2",
+      "input": "水山蹇、山水蒙",
+      "output": "百步必须执盖",
+      "kind": "action_prompt",
+      "time": "route_distance_phrase",
+      "source": "印11"
+    },
+    {
+      "id": "C3",
+      "input": "离在艮上",
+      "output": "暮雨朝晴",
+      "kind": "state_transition",
+      "time": "dusk_dawn",
+      "source": "印11"
+    },
+    {
+      "id": "C4",
+      "input": "久雨逢艮",
+      "output": "雨止",
+      "kind": "state_transition",
+      "time": "prior_persistence_unspecified",
+      "source": "印11"
+    },
+    {
+      "id": "C5",
+      "input": "地风升、风地观",
+      "output": "四时不可行船",
+      "kind": "activity_constraint",
+      "time": "four_seasons",
+      "source": "印11"
+    },
+    {
+      "id": "C6",
+      "input": "离震重会",
+      "output": "雷电俱作",
+      "kind": "joint_phenomenon",
+      "time": "later seasonal caveat",
+      "source": "印10–11"
+    },
+    {
+      "id": "C7",
+      "input": "巽坎互离",
+      "output": "虹霓乃见（文明）/虹霞乃见（两录文）",
+      "kind": "phenomenon",
+      "time": "四时推测",
+      "source": "印11"
+    },
+    {
+      "id": "C8",
+      "input": "巽离互坎",
+      "output": "造化亦同",
+      "kind": "cross_reference",
+      "time": "四时推测",
+      "source": "印11"
+    },
+    {
+      "id": "C9",
+      "input": "坎爻叠见",
+      "output": "润泽九垓",
+      "kind": "extent_expression",
+      "time": "unspecified",
+      "source": "印10"
+    },
+    {
+      "id": "C10",
+      "input": "重坎重离",
+      "output": "时晴时雨",
+      "kind": "state_alternation",
+      "time": "unspecified",
+      "source": "印10"
+    }
+  ],
+  "formal": {
+    "bits": {
+      "乾": "111",
+      "兑": "110",
+      "离": "101",
+      "震": "100",
+      "巽": "011",
+      "坎": "010",
+      "艮": "001",
+      "坤": "000"
+    },
+    "lineOrder": "bottom_to_top",
+    "scope": "64本卦，普通互卦取下234上345；无变卦及八宫；strict=本卦上下两个指定卦且互含第三；broad=本互四槽任意出现前两卦且互含第三；并非原文裁定",
+    "conditions": [
+      {
+        "clause": [
+          "巽",
+          "坎",
+          "离"
+        ],
+        "direct": [
+          {
+            "u": "巽",
+            "l": "坎",
+            "mu": "艮",
+            "ml": "震"
+          },
+          {
+            "u": "坎",
+            "l": "巽",
+            "mu": "离",
+            "ml": "兑"
+          }
+        ],
+        "strict": [
+          {
+            "u": "坎",
+            "l": "巽",
+            "mu": "离",
+            "ml": "兑"
+          }
+        ],
+        "broad": [
+          {
+            "u": "乾",
+            "l": "坎",
+            "mu": "巽",
+            "ml": "离"
+          },
+          {
+            "u": "兑",
+            "l": "坎",
+            "mu": "巽",
+            "ml": "离"
+          },
+          {
+            "u": "巽",
+            "l": "离",
+            "mu": "离",
+            "ml": "坎"
+          },
+          {
+            "u": "巽",
+            "l": "艮",
+            "mu": "离",
+            "ml": "坎"
+          },
+          {
+            "u": "坎",
+            "l": "巽",
+            "mu": "离",
+            "ml": "兑"
+          }
+        ]
+      },
+      {
+        "clause": [
+          "巽",
+          "离",
+          "坎"
+        ],
+        "direct": [
+          {
+            "u": "离",
+            "l": "巽",
+            "mu": "兑",
+            "ml": "乾"
+          },
+          {
+            "u": "巽",
+            "l": "离",
+            "mu": "离",
+            "ml": "坎"
+          }
+        ],
+        "strict": [
+          {
+            "u": "巽",
+            "l": "离",
+            "mu": "离",
+            "ml": "坎"
+          }
+        ],
+        "broad": [
+          {
+            "u": "巽",
+            "l": "离",
+            "mu": "离",
+            "ml": "坎"
+          },
+          {
+            "u": "巽",
+            "l": "艮",
+            "mu": "离",
+            "ml": "坎"
+          }
+        ]
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "id": "S1",
+      "weather": "有雾无雨",
+      "action": "携伞",
+      "rain": false,
+      "carry": true,
+      "kind": "synthetic",
+      "limit": "携伞不证明下雨"
+    },
+    {
+      "id": "S2",
+      "weather": "下雨",
+      "action": "未携伞",
+      "rain": true,
+      "carry": false,
+      "kind": "synthetic",
+      "limit": "天气与行为可分离"
+    },
+    {
+      "id": "S3",
+      "weather": "无降雨",
+      "action": "行船因大风取消",
+      "rain": false,
+      "sail": false,
+      "kind": "synthetic",
+      "limit": "不可行船不能还原唯一气象原因"
+    },
+    {
+      "id": "S4",
+      "weather": "暮雨、朝晴",
+      "kind": "synthetic",
+      "limit": "两个时点可同时满足，不等全天晴"
+    },
+    {
+      "id": "S5",
+      "weather": "同一雷暴的雷电",
+      "kind": "synthetic",
+      "limit": "共同物理事件，不计两次独立预测证据"
+    },
+    {
+      "id": "S6",
+      "weather": "已知有虹",
+      "kind": "synthetic",
+      "limit": "事前输入不得计未来效验"
+    }
+  ],
+  "checks": [
+    {
+      "id": "domain64",
+      "pass": true
+    },
+    {
+      "id": "unique64",
+      "pass": true
+    },
+    {
+      "id": "mutualDomain",
+      "pass": true
+    },
+    {
+      "id": "direct2",
+      "pass": true
+    },
+    {
+      "id": "strict1",
+      "pass": true
+    },
+    {
+      "id": "firstJing",
+      "pass": true
+    },
+    {
+      "id": "secondJiaren",
+      "pass": true
+    },
+    {
+      "id": "broad5",
+      "pass": true
+    },
+    {
+      "id": "broad2",
+      "pass": true
+    },
+    {
+      "id": "strictSubset",
+      "pass": true
+    },
+    {
+      "id": "strictDisjoint",
+      "pass": true
+    },
+    {
+      "id": "broadOverlap",
+      "pass": true
+    },
+    {
+      "id": "clauseUnique",
+      "pass": true
+    },
+    {
+      "id": "actionDifferent",
+      "pass": true
+    },
+    {
+      "id": "umbrellaNotRain",
+      "pass": true
+    },
+    {
+      "id": "weatherNotAction",
+      "pass": true
+    },
+    {
+      "id": "syntheticOnly",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "不把出行建议当作降水效验，现代出行应以实际天气预警及安全规范为准",
+    "仅同一文明本两页重核，未取得新独立版本",
+    "雷字暂读、虹霓/虹霞待独立校勘",
+    "不重复计B284的384结构，不把形式可达性当预测效果",
+    "不改软件/规则/私人材料"
+  ],
+  "next": "下一轮优先核天时占中的卦数强度语词：多、重、两逢、爻叠见、纯与无制/有佐。先查B282–284及既有旺衰、体互计数研究，明确计数单位与比较口径；在不重复384结构旧成果的前提下，针对实质不同候选及冲突做有限形式验证。文明雷/当止、虹霓/虹霞与B413旧异文需独立原页，不以义理擅改；其余旧未决及软件冻结保留。"
+}
