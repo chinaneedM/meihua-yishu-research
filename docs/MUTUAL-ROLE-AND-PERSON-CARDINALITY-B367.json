@@ -1,0 +1,525 @@
+{
+  "schema": "meihua-mutual-role-person-cardinality-b367",
+  "date": "2026-12-15",
+  "base": "835b0cc16e198de0992ab4ca487f0ed1014bbd60",
+  "previousCI": {
+    "structure": 49446696275,
+    "recovery": 49446696271,
+    "job": 152209578193,
+    "receipt": "8 bindings, 805 paths, 4 P0, 1124 values/1348 pages PASS"
+  },
+  "priorDependencies": [
+    "B146",
+    "B147",
+    "B193",
+    "B306",
+    "B356",
+    "B366"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "pages": [
+        [
+          58,
+          "turn286762view1",
+          "体用总诀互卦中间"
+        ],
+        [
+          59,
+          "turn951590view2",
+          "用互变为他卦、体党、互中间之应"
+        ],
+        [
+          66,
+          "turn951590view0",
+          "饮食占开头"
+        ],
+        [
+          67,
+          "turn286762view2",
+          "互卦人事、饮食推之"
+        ],
+        [
+          69,
+          "turn286762view3",
+          "行人盈旺、归返与在外"
+        ],
+        [
+          118,
+          "turn951590view1",
+          "饮食篇互上酒下食物、主客、互克体"
+        ],
+        [
+          119,
+          "turn286762view4",
+          "客先后至去续文"
+        ]
+      ]
+    },
+    {
+      "source": "MH-S-0036",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "pages": [
+        [
+          26,
+          "turn124393view3",
+          "互卦为变之中应、变为末应"
+        ],
+        [
+          27,
+          "turn951590view3",
+          "互中间之应、体党"
+        ],
+        [
+          31,
+          "turn124393view4",
+          "用卦饮食类、互卦人事、全卦坎酒兑鱼"
+        ],
+        [
+          32,
+          "turn124393view5",
+          "用为出行之人、又以用卦为行人之体"
+        ]
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn286762view0",
+      "locator": "卷二L221–224"
+    },
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn124393view2",
+      "locator": "卷二L319–321,L359–361"
+    },
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn122768view1",
+      "locator": "卷一L721–723,L841–843,L961–963",
+      "note": "人物与人事分目；离人物例见中女、文人，现代示例不建立性别或职业推断规则"
+    }
+  ],
+  "clauses": [
+    {
+      "id": "R1",
+      "task": "总诀",
+      "slot": "两互（统称）",
+      "role": "process",
+      "endpoint": "中间发展",
+      "scope": "非逐人计数；无上互下互先后具体划分"
+    },
+    {
+      "id": "R2",
+      "task": "总诀",
+      "slot": "用互变",
+      "role": "relation_to_body",
+      "endpoint": "他卦生克、党类",
+      "scope": "仍以原体为参照"
+    },
+    {
+      "id": "R3",
+      "task": "卷二饮食占",
+      "slot": "原用",
+      "role": "food",
+      "endpoint": "饮食与品类",
+      "scope": "庆应明确用卦；文明饮食推之，省略具体槽名"
+    },
+    {
+      "id": "R4",
+      "task": "卷二饮食占",
+      "slot": "互卦",
+      "role": "person_category",
+      "endpoint": "席上何人",
+      "scope": "指向前章类象；未定义人数、互槽到人员对应、确切身份"
+    },
+    {
+      "id": "R5",
+      "task": "卷二饮食占",
+      "slot": "卦中/全卦",
+      "role": "presence",
+      "endpoint": "酒食候选",
+      "scope": "文明有兑有食，庆应有兑有鱼（当前字形支持鱼）；不是人物计数"
+    },
+    {
+      "id": "R6",
+      "task": "卷三饮食篇",
+      "slot": "上互",
+      "role": "beverage",
+      "endpoint": "酒",
+      "scope": "特定篇章；非卷二互卦人物的否定"
+    },
+    {
+      "id": "R7",
+      "task": "卷三饮食篇",
+      "slot": "下互",
+      "role": "food",
+      "endpoint": "食物",
+      "scope": "同上，不能扩展至其他占事"
+    },
+    {
+      "id": "R8",
+      "task": "卷三饮食篇",
+      "slot": "互",
+      "role": "guest_sequence",
+      "endpoint": "后至/先去",
+      "scope": "118/119续文有互生克、取其日时；语句细节未定，不据此定义人员绑定或时间算法"
+    },
+    {
+      "id": "R9",
+      "task": "行人占",
+      "slot": "原体/原用",
+      "role": "return_relation",
+      "endpoint": "归返/归期",
+      "scope": "原体为主或所占之人，原用为行人"
+    },
+    {
+      "id": "R10",
+      "task": "行人占",
+      "slot": "原用",
+      "role": "local_subject",
+      "endpoint": "在外情况",
+      "scope": "庆应行人之体、文明盈旺、现录在外情况；局部参照不重排结构，其他卦槽待明"
+    }
+  ],
+  "structures": [
+    {
+      "id": "H1",
+      "linesBottomUp": "000001",
+      "moving": 5,
+      "lower": "坤",
+      "upper": "坤",
+      "slotCount": 2,
+      "distinctTypeCount": 1,
+      "personCount": null,
+      "identities": null
+    },
+    {
+      "id": "H2",
+      "linesBottomUp": "011111",
+      "moving": 5,
+      "lower": "乾",
+      "upper": "乾",
+      "slotCount": 2,
+      "distinctTypeCount": 1,
+      "personCount": null,
+      "identities": null
+    },
+    {
+      "id": "H3",
+      "linesBottomUp": "010101",
+      "moving": 5,
+      "lower": "离",
+      "upper": "坎",
+      "slotCount": 2,
+      "distinctTypeCount": 2,
+      "personCount": null,
+      "identities": null
+    },
+    {
+      "id": "H4",
+      "linesBottomUp": "001011",
+      "moving": 5,
+      "lower": "坎",
+      "upper": "离",
+      "slotCount": 2,
+      "distinctTypeCount": 2,
+      "personCount": null,
+      "identities": null
+    },
+    {
+      "id": "H5",
+      "linesBottomUp": "010001",
+      "moving": 5,
+      "lower": "震",
+      "upper": "坤",
+      "slotCount": 2,
+      "distinctTypeCount": 2,
+      "personCount": null,
+      "identities": null
+    }
+  ],
+  "synthetic": [
+    {
+      "id": "P1",
+      "prediction": {
+        "kind": "category_exists",
+        "category": "文人"
+      },
+      "obs": {
+        "complete": true,
+        "persons": [
+          {
+            "id": "A",
+            "tags": [
+              "文人",
+              "中女"
+            ]
+          }
+        ]
+      },
+      "expected": "match"
+    },
+    {
+      "id": "P2",
+      "prediction": {
+        "kind": "count",
+        "count": 2
+      },
+      "obs": {
+        "complete": true,
+        "persons": [
+          {
+            "id": "A",
+            "tags": [
+              "文人",
+              "中女"
+            ]
+          }
+        ]
+      },
+      "expected": "miss"
+    },
+    {
+      "id": "P3",
+      "prediction": {
+        "kind": "category_exists",
+        "category": "文人"
+      },
+      "obs": {
+        "complete": false,
+        "persons": []
+      },
+      "expected": "unknown"
+    },
+    {
+      "id": "P4",
+      "prediction": {
+        "kind": "category_exists",
+        "category": "文人"
+      },
+      "obs": {
+        "complete": true,
+        "persons": [
+          {
+            "id": "A",
+            "tags": [
+              "其他"
+            ]
+          }
+        ]
+      },
+      "expected": "miss"
+    },
+    {
+      "id": "P5",
+      "prediction": {
+        "kind": "count",
+        "count": 2
+      },
+      "obs": {
+        "complete": true,
+        "persons": [
+          {
+            "id": "A",
+            "tags": [
+              "文人"
+            ]
+          },
+          {
+            "id": "B",
+            "tags": [
+              "文人"
+            ]
+          }
+        ]
+      },
+      "expected": "match"
+    },
+    {
+      "id": "P6",
+      "prediction": {
+        "kind": "count",
+        "count": 2
+      },
+      "obs": {
+        "complete": false,
+        "persons": [
+          {
+            "id": "A",
+            "tags": [
+              "文人"
+            ]
+          },
+          {
+            "id": "B",
+            "tags": [
+              "文人"
+            ]
+          }
+        ]
+      },
+      "expected": "unknown"
+    },
+    {
+      "id": "P7",
+      "prediction": {
+        "kind": "identity",
+        "id": "A"
+      },
+      "obs": {
+        "complete": true,
+        "persons": [
+          {
+            "id": "B",
+            "tags": [
+              "文人"
+            ]
+          }
+        ]
+      },
+      "expected": "miss"
+    },
+    {
+      "id": "P8",
+      "prediction": {
+        "kind": "category_exists",
+        "category": "文人"
+      },
+      "obs": {
+        "complete": false,
+        "persons": [
+          {
+            "id": "A",
+            "tags": [
+              "文人"
+            ]
+          }
+        ]
+      },
+      "expected": "match"
+    }
+  ],
+  "findings": [
+    "卷二互卦人事与卷三互上酒、下食物同属局部用途，不能用其一否定其余，也不能将同槽当独立证据。卷三118/119涉及客先后至去，具体映射未定。",
+    "庆应用卦饮食类与全卦兑鱼、行人之体均为B193/B356旧异文，当前原页支持；文明盈旺字形重获，不据此裁版本。",
+    "新研究增量为席间人物计数及属性/身份的独立反馈协议。两互槽数量恒2不等于两种经卦，更不等于两个人；同一人可具多个类别，同类可有多个人。",
+    "卷一录文人物和人事为分列的类目，卷二席间何人却称人事，指前章万物属类，不能直接限定只取人物栏或只取人事栏；不凭单一标签认定具体身份。"
+  ],
+  "contract": {
+    "status": "research candidate only",
+    "fields": [
+      "task",
+      "source_clause",
+      "mutual_slot_selector",
+      "historical_category",
+      "modern_operational_definition",
+      "prediction_kind: category_exists/count/identity",
+      "candidate_set_and_specificity",
+      "attendance_window",
+      "observed_unique_participants",
+      "list_completeness",
+      "independent_feedback"
+    ],
+    "notes": [
+      "仅在事前明确定义且不敏感的类别上比较预测；现代例为抽象匿名标签，不推断个人属性。",
+      "同一人的多属性不增加人数，重复经卦不自动增加或减少人数；未观察完整名单不能判类别不存在。",
+      "归返与在外状态分开；不用于现实失联人员安全或位置。"
+    ]
+  },
+  "checks": {
+    "actual_js_checks": 16,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "P1",
+        "actual": "match",
+        "expected": "match",
+        "pass": true
+      },
+      {
+        "id": "P2",
+        "actual": "miss",
+        "expected": "miss",
+        "pass": true
+      },
+      {
+        "id": "P3",
+        "actual": "unknown",
+        "expected": "unknown",
+        "pass": true
+      },
+      {
+        "id": "P4",
+        "actual": "miss",
+        "expected": "miss",
+        "pass": true
+      },
+      {
+        "id": "P5",
+        "actual": "match",
+        "expected": "match",
+        "pass": true
+      },
+      {
+        "id": "P6",
+        "actual": "unknown",
+        "expected": "unknown",
+        "pass": true
+      },
+      {
+        "id": "P7",
+        "actual": "miss",
+        "expected": "miss",
+        "pass": true
+      },
+      {
+        "id": "P8",
+        "actual": "match",
+        "expected": "match",
+        "pass": true
+      },
+      {
+        "id": "H1",
+        "pass": true
+      },
+      {
+        "id": "H2",
+        "pass": true
+      },
+      {
+        "id": "H3",
+        "pass": true
+      },
+      {
+        "id": "H4",
+        "pass": true
+      },
+      {
+        "id": "H5",
+        "pass": true
+      },
+      {
+        "id": "C14",
+        "pass": true
+      },
+      {
+        "id": "C15",
+        "pass": true
+      },
+      {
+        "id": "C16",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "本轮实际11幅均旧实物，未获新独立古本；不逐字通校，前轮历史网页回执未重新核实，不追认。",
+    "5结构8反馈均为合成研究探针，不是占验，未形成实际人物识别规则。",
+    "初始工具时间未可靠记录；软件及私人资料未推进，不作CHAT稳定验收。"
+  ],
+  "next": "B367实取文明58/59/66/67/69/118/119七幅、庆应26/27/31/32四幅共11目标图，维基卷一二；10角色条款、5互结构、8合成人物评分及3额外检查共16通过。互中应/人物类/上下互酒食分层，庆应用卦饮食类、全卦兑鱼及行人之体为旧证重核；人数、属性、身份、槽与人员绑定不互推，完整名单/部分反馈分记。卷一录文离人物中女文人、人物与人事分目，现代分类需独立定义，不重复B146/B147/B193/B306/B356。下一轮定向核《体用总诀》体党用党与《天时占》《出行占》卦多之义：明确计数槽位、重复卦象、五行同类与经卦同类、是否计静体及全卦去重，优先实际原页并设计可区分反例；对照B091/B283/B355旧证，不重跑全域或定量权重。德聚堂/铸记目标页封存待新入口。未找到独立跨术数同段，日辰操作数、姿态主体未闭合，不建算法。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和的时间候选域与比和日具体取期未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}
