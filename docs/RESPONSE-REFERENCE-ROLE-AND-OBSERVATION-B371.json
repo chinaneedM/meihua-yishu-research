@@ -1,0 +1,378 @@
+{
+  "schema": "meihua-response-reference-role-observation-b371",
+  "date": "2026-12-15",
+  "base": "537bf6f7d75becc43ddfba606d277a8b7f6f6697",
+  "previousCI": {
+    "structure": 49448431911,
+    "recovery": 49448431970,
+    "job": 152215540815,
+    "receipt": "8 bindings,813 paths,4 P0,1128 values/1354 pages PASS"
+  },
+  "priorDependencies": [
+    "B122",
+    "B210",
+    "B333",
+    "B370"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "pages": [
+        [
+          82,
+          "turn473126view1",
+          "印29十应目论及天时",
+          "target"
+        ],
+        [
+          83,
+          "turn473126view2",
+          "印30时令、人事地理",
+          "target"
+        ],
+        [
+          84,
+          "turn473126view3",
+          "印31方卦、时令续",
+          "target"
+        ],
+        [
+          85,
+          "turn473126view4",
+          "静物木气及言语",
+          "context"
+        ],
+        [
+          90,
+          "turn350929view0",
+          "印37内外论续及动静",
+          "target"
+        ],
+        [
+          92,
+          "turn350929view1",
+          "印39静占",
+          "target"
+        ]
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "receipt": "turn473126view0",
+      "locator": "L495–523,L567–588"
+    },
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn607874view0",
+      "locator": "L190–202"
+    }
+  ],
+  "clauses": [
+    [
+      "天时之应",
+      "实见天气→天气卦象→原体；与天时占预测天气不同"
+    ],
+    [
+      "时令之应",
+      "月日五行参照，不必论卦象；无合成权重"
+    ],
+    [
+      "方卦之应1",
+      "来占者所在卦位与原用关系；例为用生方而宜，非方生用"
+    ],
+    [
+      "方卦之应2",
+      "来向五行与寓卦关系；旺衰标签再参原体"
+    ],
+    [
+      "方卦之应3",
+      "具体列举不论，理由寓卦受方克；并非一律泛化为所有克方排除"
+    ],
+    [
+      "十应目论",
+      "内外冲突须详理，非统一自动裁决"
+    ],
+    [
+      "静占",
+      "静室无闻见可不论外卦；不能由未记录推断无闻见"
+    ]
+  ],
+  "cases": [
+    {
+      "id": "F1",
+      "body": "震",
+      "use": "坎",
+      "position": "震",
+      "obj": "坎",
+      "from": "坤",
+      "month": "火",
+      "day": "土",
+      "weather": "坎",
+      "sameEvent": true,
+      "personUseToPosition": "生",
+      "sourceToObject": "克",
+      "objectToBody": "生",
+      "objectMonth": "未明列",
+      "objectDay": "衰",
+      "weatherToBody": "生",
+      "explicitNoDiscuss": true,
+      "distinctObservations": 1,
+      "combinedOutcome": null
+    },
+    {
+      "id": "F2",
+      "body": "震",
+      "use": "坎",
+      "position": "离",
+      "obj": "坎",
+      "from": "坎",
+      "month": "土",
+      "day": "水",
+      "weather": "坎",
+      "sameEvent": true,
+      "personUseToPosition": "克",
+      "sourceToObject": "比和",
+      "objectToBody": "生",
+      "objectMonth": "衰",
+      "objectDay": "旺",
+      "weatherToBody": "生",
+      "explicitNoDiscuss": false,
+      "distinctObservations": 1,
+      "combinedOutcome": null
+    },
+    {
+      "id": "F3",
+      "body": "坎",
+      "use": "离",
+      "position": "艮",
+      "obj": "离",
+      "from": "坎",
+      "month": "火",
+      "day": "水",
+      "weather": "离",
+      "sameEvent": false,
+      "personUseToPosition": "生",
+      "sourceToObject": "克",
+      "objectToBody": "受克",
+      "objectMonth": "旺",
+      "objectDay": "衰",
+      "weatherToBody": "受克",
+      "explicitNoDiscuss": true,
+      "distinctObservations": 2,
+      "combinedOutcome": null
+    },
+    {
+      "id": "F4",
+      "body": "坎",
+      "use": "离",
+      "position": "乾",
+      "obj": "离",
+      "from": "离",
+      "month": "水",
+      "day": "火",
+      "weather": "离",
+      "sameEvent": false,
+      "personUseToPosition": "克",
+      "sourceToObject": "比和",
+      "objectToBody": "受克",
+      "objectMonth": "衰",
+      "objectDay": "旺",
+      "weatherToBody": "受克",
+      "explicitNoDiscuss": false,
+      "distinctObservations": 2,
+      "combinedOutcome": null
+    },
+    {
+      "id": "F5",
+      "body": "离",
+      "use": "坎",
+      "position": "巽",
+      "obj": "震",
+      "from": "乾",
+      "month": "木",
+      "day": "金",
+      "weather": "巽",
+      "sameEvent": false,
+      "personUseToPosition": "生",
+      "sourceToObject": "克",
+      "objectToBody": "生",
+      "objectMonth": "旺",
+      "objectDay": "衰",
+      "weatherToBody": "生",
+      "explicitNoDiscuss": true,
+      "distinctObservations": 2,
+      "combinedOutcome": null
+    },
+    {
+      "id": "F6",
+      "body": "震",
+      "use": "坎",
+      "position": null,
+      "obj": "坎",
+      "from": null,
+      "month": "火",
+      "day": null,
+      "weather": null,
+      "sameEvent": null,
+      "personUseToPosition": null,
+      "sourceToObject": null,
+      "objectToBody": "生",
+      "objectMonth": "未明列",
+      "objectDay": null,
+      "weatherToBody": null,
+      "explicitNoDiscuss": null,
+      "distinctObservations": null,
+      "combinedOutcome": null
+    },
+    {
+      "id": "F7",
+      "body": "震",
+      "use": "坎",
+      "position": "震",
+      "obj": "坎",
+      "from": "艮",
+      "month": "水",
+      "day": "水",
+      "weather": "坎",
+      "sameEvent": true,
+      "personUseToPosition": "生",
+      "sourceToObject": "克",
+      "objectToBody": "生",
+      "objectMonth": "旺",
+      "objectDay": "旺",
+      "weatherToBody": "生",
+      "explicitNoDiscuss": true,
+      "distinctObservations": 1,
+      "combinedOutcome": null
+    },
+    {
+      "id": "F8",
+      "body": "坎",
+      "use": "离",
+      "position": "坤",
+      "obj": "兑",
+      "from": "离",
+      "month": "火",
+      "day": "火",
+      "weather": "离",
+      "sameEvent": false,
+      "personUseToPosition": "生",
+      "sourceToObject": "克",
+      "objectToBody": "生",
+      "objectMonth": "衰",
+      "objectDay": "衰",
+      "weatherToBody": "受克",
+      "explicitNoDiscuss": false,
+      "distinctObservations": 2,
+      "combinedOutcome": null
+    }
+  ],
+  "findings": [
+    "方位同一标签可以承担不同角色：来占者所在方与原用、物象来向与寓卦、寓卦与原体。关系方向不可置换。",
+    "空间的旺衰与月日的旺衰可相反。原文宜生体受旺方、克体受克方，不给出定量优先或抵消规则。",
+    "方卦末句明确列离方不论乾，未明列兑；同五行形式受克不能反校原文或自动补全。不论与衰是两个不同的文字动作，适用域与先后待查。",
+    "同一个雨水事件可有天气、物象及来向多种标签，仍只是一份观察；不同观察是否独立需真实记录，合成标志不等独立验证。",
+    "文明82晴霁日中坤兑及85木之气重获；旧异文保留，不裁字或传承。83岩穴为坎字形与录文艮有张力，暂作后续核对线索，不作新校定。"
+  ],
+  "contract": {
+    "status": "research candidate only",
+    "fields": [
+      "observation_id",
+      "event_time",
+      "observer",
+      "observed phenomenon",
+      "source_direction or person_position",
+      "coordinate anchor",
+      "structural body/use",
+      "local object trigram",
+      "month/day reference",
+      "explicit clause wording",
+      "eligibility and uncertainty"
+    ],
+    "notes": [
+      "同一观察多类标签不作独立票数；只列候选，不输出吉凶或物理预测",
+      "null不等无外应，未明列不等衰或无作用",
+      "不从五行抽象关系自动扩充古籍不论的枚举"
+    ]
+  },
+  "checks": {
+    "actual_js_checks": 16,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "C1",
+        "pass": true
+      },
+      {
+        "id": "C2",
+        "pass": true
+      },
+      {
+        "id": "C3",
+        "pass": true
+      },
+      {
+        "id": "C4",
+        "pass": true
+      },
+      {
+        "id": "C5",
+        "pass": true
+      },
+      {
+        "id": "C6",
+        "pass": true
+      },
+      {
+        "id": "C7",
+        "pass": true
+      },
+      {
+        "id": "C8",
+        "pass": true
+      },
+      {
+        "id": "C9",
+        "pass": true
+      },
+      {
+        "id": "C10",
+        "pass": true
+      },
+      {
+        "id": "C11",
+        "pass": true
+      },
+      {
+        "id": "C12",
+        "pass": true
+      },
+      {
+        "id": "C13",
+        "pass": true
+      },
+      {
+        "id": "C14",
+        "pass": true
+      },
+      {
+        "id": "C15",
+        "pass": true
+      },
+      {
+        "id": "C16",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "本轮实际6幅均同一旧文明本，5目标1上下文；未重获庆应或独立第三本，电子录文不当独立实物。",
+    "8情境为抽象角色对照，非实际卦盘或天气、吉凶效验；不裁方位基点、月日边界或权重。",
+    "B370历史截图回执未独立复核，不追认；软件冻结、私人材料未推进；首工具时间未可靠记录。"
+  ],
+  "next": "B371现场web实取文明82/83/84/90/92五目标及85一上下文、维基卷二L495–523等；8合成参照情境16检查PASS。方卦来占者位置参原用、物来方参物象气再参原体，天时实见、月日时令分轴；不论条款与衰标签不同，离方只明列乾未列兑，未据五行补写。单一雨/水事件多标签不算独立观察；缺观察不算无外应。B122/B210旧结论不重计，文明坤兑/维基坤兑异文仍开放；未取新独立版本。下一轮定向核《十应目论》动植物、静物、人事的论卦象与不论卦象双路径及《内外论》三要直兆与体用相反时的裁决，对照旧研究，不重复历史例计数；尤其检验同一事象多重标签如何记录、何时不能合并，实际原页优先。德聚堂/铸记目标页封存待新入口。未找到独立跨术数同段，日辰操作数、姿态主体未闭合，不建算法。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和的时间候选域与比和日具体取期未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}
