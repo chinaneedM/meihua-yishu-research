@@ -1,0 +1,788 @@
+{
+  "schema": "meihua-prospective-casting-method-pairing-b436",
+  "date": "2026-12-15",
+  "status": "draft_not_preregistered_not_executed",
+  "prior": {
+    "head": "d5c4777c43120a5511eb407358de52cc302377e8",
+    "tree": "ba27cc1e0a5ce70a6cdb038fd4bdb0c31d3c3cc0",
+    "tree_entries": 962,
+    "ci": [
+      49507792676,
+      49507792745
+    ],
+    "recovery_job": 152414364738,
+    "bindingsMatched": 8,
+    "paths": 943,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "8cd36b9015dbfa10240c6c9e5d8489a06c70421ea0f072161b0ef79b275b8b25",
+    "scope": "新对话固定树与八绑定；完整NEXT程序保留，现行段及未决定向读；旧尾未逐项复审，摘要取CI未独立重算；首工具时间未采。"
+  },
+  "dependencies": [
+    "B241",
+    "B317",
+    "B362",
+    "B425",
+    "B426",
+    "B434",
+    "B435",
+    "docs/PROSPECTIVE-EVALUATION-DESIGN-R1.json",
+    "docs/CASE-REGISTRY-R1.json"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "receipt": "turn113140view0 L185–202,206,211",
+      "scope": "总决、论理、先后天论、遗论；先后天爻辞使用区别及体用冲突不作统一权重"
+    },
+    {
+      "id": "MH-S-0006",
+      "receipt": "turn286147view3 L583–599",
+      "scope": "动静、向背、静占；近/先/分明/念所在不提供唯一选择优先级；无闻见不等于漏记"
+    }
+  ],
+  "extension": {
+    "parent": "PROSPECTIVE-EVALUATION-DESIGN-R1；新增字段附属试验协议，不迁移历史案例、不建立第二事实源",
+    "strata": [
+      {
+        "id": "within_raw",
+        "unit": "同事件、同通道、同一锁定原始输入；一次只改预定规则版本或时间基准；共用事件端点",
+        "example": "声数时配下与声时和；物数原数/归约数；同时间记录多时制",
+        "limit": "同输入同卦仍为配对，不是独立验证"
+      },
+      {
+        "id": "between_bundle",
+        "unit": "同一事件与问题、固定时窗；各通道原始输入独立按事前资格取得",
+        "example": "时间/物数/声数/字数",
+        "limit": "方法包包含不同信息，不能把差异全归算法；先报告全纳入和共通资格，不能按结果选可用样本"
+      },
+      {
+        "id": "interpretation",
+        "unit": "同一固定卦及上下文；分配预定断法、记录解释者身份代号",
+        "limit": "先后天专属条款与静占条件分层；不能将不适用规则强塞统一断法；评分者盲于来源，解释者仅获任务所需信息"
+      }
+    ],
+    "fields": {
+      "trial": [
+        "trial_id",
+        "event_cluster_id",
+        "stratum",
+        "task_endpoint",
+        "deadline",
+        "eligibility_policy_version",
+        "assignment",
+        "context_version",
+        "enrolled_at",
+        "consent_private_storage"
+      ],
+      "input": [
+        "channel",
+        "observation_id",
+        "source_event_id",
+        "observer_id",
+        "observation_start_end",
+        "first_known_at",
+        "raw_capture_private_ref",
+        "capture_status",
+        "object_boundary_unit",
+        "sound_segment_and_event_count",
+        "text_span_count_unit_script",
+        "clock_utc_offset_zone_location_precision",
+        "time_basis_calendar_version",
+        "candidate_hour",
+        "method_version",
+        "domain_and_zero_policy",
+        "raw_operands",
+        "reduced_operands",
+        "chart",
+        "recompute_status"
+      ],
+      "decision": [
+        "available_unavailable_out_of_domain",
+        "failure_reason",
+        "interpretation_version",
+        "information_visible",
+        "candidate_budget",
+        "frozen_at",
+        "commitment_reference",
+        "primary_prediction_or_abstain",
+        "abstain_reason",
+        "secondary_claims",
+        "evidence_available_at_freeze"
+      ],
+      "outcome": [
+        "first_known_at",
+        "outcome_status",
+        "actual",
+        "independent_evidence",
+        "adjudicator_code",
+        "blind_projection",
+        "deviation",
+        "posthoc_separate"
+      ]
+    },
+    "gates": [
+      "先登记端点、时窗、配对资格与观察窗口；禁止看结果选时制、声段、字形、规则或候选。",
+      "原始记录、输入快照和断语冻结先于首次获知结果；实际应采用独立带时间戳承诺与权限隔离，不能以本次JS序列化冒充。",
+      "规则候选可复算，但古法未闭合的边界保留不适用/待证，不强制补数；两通道来源同事件仍计一个聚类。",
+      "输入失败、域外、不适用、解释拒答、待反馈、不可核反馈分别登记；共通资格的配对分析与所有纳入事件分开，报告分母及缺失。",
+      "评分者仅见不泄露方法的断语、端点、独立反馈及评分规则；真实研究另需随机分配/顺序与盲法核验；合成探针ID仅占位。",
+      "现代教学先比较可重复性、训练负担及适用范围，不以覆盖较大或输入简单裁准确率；不作高风险决策。"
+    ]
+  },
+  "synthetic": {
+    "disclaimer": "所有记录及结果均人为设定；仅检查合同和计算，不作占验。抽象时数非实际历法时刻；S-time为时数配下的研究候选，M-reduced仅按归约后两数相加的测试分支，未裁古法；正余数整六取六为研究假设。",
+    "records": [
+      {
+        "id": "syn1a",
+        "cluster": "E1",
+        "channel": "object",
+        "version": "M-raw",
+        "raw": {
+          "n": 9,
+          "t": 10,
+          "objectBoundary": "桌面指定区域完整物件",
+          "timeBasis": "abstract"
+        },
+        "chart": {
+          "operands": [
+            9,
+            10,
+            19
+          ],
+          "reduced": [
+            1,
+            2,
+            1
+          ]
+        },
+        "primary": "预定时窗内抽象事件A是否发生",
+        "contextVersion": "ctx-1",
+        "eligibility": "eligible",
+        "inputStatus": "available",
+        "prediction": true,
+        "frozenAt": 20,
+        "outcomeFirstKnownAt": 40,
+        "deadline": 60
+      },
+      {
+        "id": "syn1b",
+        "cluster": "E1",
+        "channel": "object",
+        "version": "M-reduced",
+        "raw": {
+          "n": 9,
+          "t": 10,
+          "objectBoundary": "桌面指定区域完整物件",
+          "timeBasis": "abstract"
+        },
+        "chart": {
+          "operands": [
+            9,
+            10,
+            3
+          ],
+          "reduced": [
+            1,
+            2,
+            3
+          ]
+        },
+        "primary": "预定时窗内抽象事件A是否发生",
+        "contextVersion": "ctx-1",
+        "eligibility": "eligible",
+        "inputStatus": "available",
+        "prediction": false,
+        "frozenAt": 20,
+        "outcomeFirstKnownAt": 40,
+        "deadline": 60
+      },
+      {
+        "id": "syn2a",
+        "cluster": "E2",
+        "channel": "sound",
+        "version": "S-time",
+        "raw": {
+          "n": 1,
+          "t": 5,
+          "window": "predefined W2",
+          "unit": "audible events"
+        },
+        "chart": {
+          "operands": [
+            1,
+            5,
+            6
+          ],
+          "reduced": [
+            1,
+            5,
+            6
+          ]
+        },
+        "primary": "预定时窗内抽象事件A是否发生",
+        "contextVersion": "ctx-1",
+        "eligibility": "eligible",
+        "inputStatus": "available",
+        "prediction": false,
+        "frozenAt": 20,
+        "outcomeFirstKnownAt": 40,
+        "deadline": 60
+      },
+      {
+        "id": "syn2b",
+        "cluster": "E2",
+        "channel": "sound",
+        "version": "S-sum",
+        "raw": {
+          "n": 1,
+          "t": 5,
+          "window": "predefined W2",
+          "unit": "audible events"
+        },
+        "chart": {
+          "operands": [
+            1,
+            6,
+            6
+          ],
+          "reduced": [
+            1,
+            6,
+            6
+          ]
+        },
+        "primary": "预定时窗内抽象事件A是否发生",
+        "contextVersion": "ctx-1",
+        "eligibility": "eligible",
+        "inputStatus": "available",
+        "prediction": true,
+        "frozenAt": 20,
+        "outcomeFirstKnownAt": 40,
+        "deadline": 60
+      },
+      {
+        "id": "syn3a",
+        "cluster": "E3",
+        "channel": "sound",
+        "version": "S-time",
+        "raw": {
+          "n": 8,
+          "t": 10,
+          "window": "predefined W3",
+          "unit": "audible events"
+        },
+        "chart": {
+          "operands": [
+            8,
+            10,
+            18
+          ],
+          "reduced": [
+            8,
+            2,
+            6
+          ]
+        },
+        "primary": "预定时窗内抽象事件A是否发生",
+        "contextVersion": "ctx-1",
+        "eligibility": "eligible",
+        "inputStatus": "available",
+        "prediction": true,
+        "frozenAt": 20,
+        "outcomeFirstKnownAt": 40,
+        "deadline": 60
+      },
+      {
+        "id": "syn3b",
+        "cluster": "E3",
+        "channel": "sound",
+        "version": "S-sum",
+        "raw": {
+          "n": 8,
+          "t": 10,
+          "window": "predefined W3",
+          "unit": "audible events"
+        },
+        "chart": {
+          "operands": [
+            8,
+            18,
+            18
+          ],
+          "reduced": [
+            8,
+            2,
+            6
+          ]
+        },
+        "primary": "预定时窗内抽象事件A是否发生",
+        "contextVersion": "ctx-1",
+        "eligibility": "eligible",
+        "inputStatus": "available",
+        "prediction": true,
+        "frozenAt": 20,
+        "outcomeFirstKnownAt": 40,
+        "deadline": 60
+      },
+      {
+        "id": "syn4a",
+        "cluster": "E4",
+        "channel": "sound",
+        "version": "D-raw",
+        "raw": {
+          "a": 1,
+          "b": 5,
+          "t": 10,
+          "window": "predefined W4",
+          "unit": "two segments"
+        },
+        "chart": {
+          "operands": [
+            1,
+            5,
+            16
+          ],
+          "reduced": [
+            1,
+            5,
+            4
+          ]
+        },
+        "primary": "预定时窗内抽象事件A是否发生",
+        "contextVersion": "ctx-1",
+        "eligibility": "eligible",
+        "inputStatus": "available",
+        "prediction": null,
+        "frozenAt": 20,
+        "outcomeFirstKnownAt": 40,
+        "deadline": 60,
+        "abstainReason": "解释冲突"
+      },
+      {
+        "id": "syn4b",
+        "cluster": "E4",
+        "channel": "text",
+        "version": "L-count",
+        "raw": {
+          "n": 16,
+          "span": "predefined T4",
+          "unit": "Han-character count"
+        },
+        "chart": {
+          "operands": [
+            8,
+            8,
+            16
+          ],
+          "reduced": [
+            8,
+            8,
+            4
+          ]
+        },
+        "primary": "预定时窗内抽象事件A是否发生",
+        "contextVersion": "ctx-1",
+        "eligibility": "eligible",
+        "inputStatus": "available",
+        "prediction": false,
+        "frozenAt": 20,
+        "outcomeFirstKnownAt": 40,
+        "deadline": 60
+      },
+      {
+        "id": "syn5a",
+        "cluster": "E5",
+        "channel": "object",
+        "version": "M-raw",
+        "raw": {
+          "n": 1,
+          "t": 10,
+          "objectBoundary": "指定物件",
+          "timeBasis": "abstract"
+        },
+        "chart": {
+          "operands": [
+            1,
+            10,
+            11
+          ],
+          "reduced": [
+            1,
+            2,
+            5
+          ]
+        },
+        "primary": "预定时窗内抽象事件A是否发生",
+        "contextVersion": "ctx-1",
+        "eligibility": "eligible",
+        "inputStatus": "available",
+        "prediction": true,
+        "frozenAt": 20,
+        "outcomeFirstKnownAt": 40,
+        "deadline": 60
+      },
+      {
+        "id": "syn5b",
+        "cluster": "E5",
+        "channel": "text",
+        "version": "L-count",
+        "raw": {
+          "n": null,
+          "span": "predefined T5",
+          "unit": "Han-character count"
+        },
+        "chart": null,
+        "primary": "预定时窗内抽象事件A是否发生",
+        "contextVersion": "ctx-1",
+        "eligibility": "eligible",
+        "inputStatus": "unavailable",
+        "prediction": null,
+        "frozenAt": 20,
+        "outcomeFirstKnownAt": 40,
+        "deadline": 60,
+        "failureReason": "selected text not captured"
+      },
+      {
+        "id": "syn6a",
+        "cluster": "E6",
+        "channel": "text",
+        "version": "L-count",
+        "raw": {
+          "n": 11,
+          "span": "predefined T6",
+          "unit": "Han-character count"
+        },
+        "chart": null,
+        "primary": "预定时窗内抽象事件A是否发生",
+        "contextVersion": "ctx-1",
+        "eligibility": "eligible",
+        "inputStatus": "out_of_domain",
+        "prediction": null,
+        "frozenAt": 20,
+        "outcomeFirstKnownAt": 40,
+        "deadline": 60,
+        "failureReason": "11 boundary unresolved"
+      },
+      {
+        "id": "syn6b",
+        "cluster": "E6",
+        "channel": "object",
+        "version": "M-raw",
+        "raw": {
+          "n": 2,
+          "t": 5,
+          "objectBoundary": "指定物件",
+          "timeBasis": "abstract"
+        },
+        "chart": {
+          "operands": [
+            2,
+            5,
+            7
+          ],
+          "reduced": [
+            2,
+            5,
+            1
+          ]
+        },
+        "primary": "预定时窗内抽象事件A是否发生",
+        "contextVersion": "ctx-1",
+        "eligibility": "eligible",
+        "inputStatus": "available",
+        "prediction": false,
+        "frozenAt": 20,
+        "outcomeFirstKnownAt": 40,
+        "deadline": 60
+      }
+    ],
+    "outcomes": {
+      "E1": {
+        "status": "resolved",
+        "actual": true
+      },
+      "E2": {
+        "status": "resolved",
+        "actual": false
+      },
+      "E3": {
+        "status": "resolved",
+        "actual": true
+      },
+      "E4": {
+        "status": "resolved",
+        "actual": false
+      },
+      "E5": {
+        "status": "pending",
+        "actual": null
+      },
+      "E6": {
+        "status": "unverifiable",
+        "actual": null
+      }
+    },
+    "paired": [
+      {
+        "cluster": "E1",
+        "rawSame": true,
+        "chartSame": false,
+        "aCorrect": true,
+        "bCorrect": false
+      },
+      {
+        "cluster": "E2",
+        "rawSame": true,
+        "chartSame": false,
+        "aCorrect": true,
+        "bCorrect": false
+      },
+      {
+        "cluster": "E3",
+        "rawSame": true,
+        "chartSame": true,
+        "aCorrect": true,
+        "bCorrect": true
+      }
+    ],
+    "armMetrics": {
+      "enrolled": 12,
+      "resolved": 8,
+      "answered": 7,
+      "hits": 5,
+      "wrong": 2,
+      "noAnswer": 1,
+      "pending": 2,
+      "unverifiable": 2
+    },
+    "blindedProjection": [
+      {
+        "opaqueId": "syn1a",
+        "cluster": "E1",
+        "target": "预定时窗内抽象事件A是否发生",
+        "prediction": true,
+        "deadline": 60,
+        "outcome": {
+          "status": "resolved",
+          "actual": true
+        }
+      },
+      {
+        "opaqueId": "syn1b",
+        "cluster": "E1",
+        "target": "预定时窗内抽象事件A是否发生",
+        "prediction": false,
+        "deadline": 60,
+        "outcome": {
+          "status": "resolved",
+          "actual": true
+        }
+      },
+      {
+        "opaqueId": "syn2a",
+        "cluster": "E2",
+        "target": "预定时窗内抽象事件A是否发生",
+        "prediction": false,
+        "deadline": 60,
+        "outcome": {
+          "status": "resolved",
+          "actual": false
+        }
+      },
+      {
+        "opaqueId": "syn2b",
+        "cluster": "E2",
+        "target": "预定时窗内抽象事件A是否发生",
+        "prediction": true,
+        "deadline": 60,
+        "outcome": {
+          "status": "resolved",
+          "actual": false
+        }
+      },
+      {
+        "opaqueId": "syn3a",
+        "cluster": "E3",
+        "target": "预定时窗内抽象事件A是否发生",
+        "prediction": true,
+        "deadline": 60,
+        "outcome": {
+          "status": "resolved",
+          "actual": true
+        }
+      },
+      {
+        "opaqueId": "syn3b",
+        "cluster": "E3",
+        "target": "预定时窗内抽象事件A是否发生",
+        "prediction": true,
+        "deadline": 60,
+        "outcome": {
+          "status": "resolved",
+          "actual": true
+        }
+      },
+      {
+        "opaqueId": "syn4a",
+        "cluster": "E4",
+        "target": "预定时窗内抽象事件A是否发生",
+        "prediction": null,
+        "deadline": 60,
+        "outcome": {
+          "status": "resolved",
+          "actual": false
+        }
+      },
+      {
+        "opaqueId": "syn4b",
+        "cluster": "E4",
+        "target": "预定时窗内抽象事件A是否发生",
+        "prediction": false,
+        "deadline": 60,
+        "outcome": {
+          "status": "resolved",
+          "actual": false
+        }
+      },
+      {
+        "opaqueId": "syn5a",
+        "cluster": "E5",
+        "target": "预定时窗内抽象事件A是否发生",
+        "prediction": true,
+        "deadline": 60,
+        "outcome": {
+          "status": "pending",
+          "actual": null
+        }
+      },
+      {
+        "opaqueId": "syn5b",
+        "cluster": "E5",
+        "target": "预定时窗内抽象事件A是否发生",
+        "prediction": null,
+        "deadline": 60,
+        "outcome": {
+          "status": "pending",
+          "actual": null
+        }
+      },
+      {
+        "opaqueId": "syn6a",
+        "cluster": "E6",
+        "target": "预定时窗内抽象事件A是否发生",
+        "prediction": null,
+        "deadline": 60,
+        "outcome": {
+          "status": "unverifiable",
+          "actual": null
+        }
+      },
+      {
+        "opaqueId": "syn6b",
+        "cluster": "E6",
+        "target": "预定时窗内抽象事件A是否发生",
+        "prediction": false,
+        "deadline": 60,
+        "outcome": {
+          "status": "unverifiable",
+          "actual": null
+        }
+      }
+    ],
+    "checks": [
+      {
+        "id": "bindings",
+        "pass": true
+      },
+      {
+        "id": "workPaths",
+        "pass": true
+      },
+      {
+        "id": "fullNextPreserved",
+        "pass": true
+      },
+      {
+        "id": "caseCount",
+        "pass": true
+      },
+      {
+        "id": "allPreReveal",
+        "pass": true
+      },
+      {
+        "id": "recompute",
+        "pass": true
+      },
+      {
+        "id": "rawReducedDistinction",
+        "pass": true
+      },
+      {
+        "id": "soundVariant",
+        "pass": true
+      },
+      {
+        "id": "sameChart",
+        "pass": true
+      },
+      {
+        "id": "pairedRaw",
+        "pass": true
+      },
+      {
+        "id": "duplicateCluster",
+        "pass": true
+      },
+      {
+        "id": "abstainDistinct",
+        "pass": true
+      },
+      {
+        "id": "failedDistinct",
+        "pass": true
+      },
+      {
+        "id": "outOfDomain",
+        "pass": true
+      },
+      {
+        "id": "freezeMutation",
+        "pass": true
+      },
+      {
+        "id": "blindProjection",
+        "pass": true
+      },
+      {
+        "id": "pairResults",
+        "pass": true
+      },
+      {
+        "id": "dispositions",
+        "pass": true
+      },
+      {
+        "id": "coverage",
+        "pass": true
+      },
+      {
+        "id": "postOutcomeRejected",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "无新独立古籍见证，本轮仅电子录文，原图0。",
+    "未实施真实盲法、签名承诺、解释者分配或试验；合成命中数不是预测准确率。",
+    "不同通道的共同资格选择偏差、样本量与基线另验。",
+    "未改软件、私人材料、来源/问题/案例台账；现有4 P0保持。"
+  ],
+  "next": "B437继续主用法验证设计：在B436扩展合同下审查方法可用性差异、共通资格与全纳入分析、同事件聚类与同卦重复、解释者与评分者隔离、情境基线和配对不一致统计；先查B300/B301/B302/B303/B304及既有前瞻性设计，明确探索性试点与确认性试验的停止、样本量与误差边界，仅做合成统计和协议校验，不声称真实准确率、不新建重复案例库、不改软件。古四声、十一字/百餘上界、双钩、4 P0、时间月界、媒介资格、唐六典封存、卷四及全部旧未决保留。"
+}
