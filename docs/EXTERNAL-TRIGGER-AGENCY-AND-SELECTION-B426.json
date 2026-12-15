@@ -1,0 +1,374 @@
+{
+  "schema": "meihua-external-trigger-agency-and-selection-b426",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "9a3f8d9ac7659765631db0198d17f999dcddb1fd",
+    "tree": "7160f1827247531311b5009a7588451723bc3c4a",
+    "tree_entries": 942,
+    "open_pr": 0,
+    "ci": [
+      49495033754,
+      49495033364
+    ],
+    "recovery_job": 152370785714,
+    "conclusion": "success",
+    "bindingsMatched": 8,
+    "paths": 923,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "a6277dd66f576fa20fb106ca3b6d81ed7057c72ae291f60e0225053cae1d568b",
+    "scope": "同对话固定协议章程按未变blob匹配，完整状态字段程序读取并原样保留旧NEXT；首输出截断，补读当前NEXT首段与旧尾同对话可见部分，P0问题保留；实际CI回执，摘要未独立重算"
+  },
+  "dependencies": [
+    "B120",
+    "B223",
+    "B241",
+    "B345",
+    "B346",
+    "B371",
+    "B424",
+    "B425"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0004",
+      "target": [
+        [
+          "turn530315view1",
+          19
+        ],
+        [
+          "turn611985view3",
+          20
+        ],
+        [
+          "turn611985view4",
+          74
+        ],
+        [
+          "turn530315view3",
+          75
+        ],
+        [
+          "turn530315view2",
+          90
+        ],
+        [
+          "turn611985view1",
+          91
+        ],
+        [
+          "turn611985view2",
+          92
+        ]
+      ],
+      "scope": "本轮实际web截图，均同一旧本；求财条及回声影随形比喻，印38先见/近/分明/念所在四项。"
+    },
+    {
+      "id": "MH-S-0006",
+      "locator": "turn964271view4 L325–352; turn964271view5 L358; turn530315view0 L398–430; turn611985view0 L588–599; turn997951view0 L440,562",
+      "scope": "现场录文；古例不重计，遗论仅录文。"
+    },
+    {
+      "id": "MH-S-0820",
+      "locator": "turn964271view0 L22–39",
+      "scope": "平台官方说明Shorts个性化、观看搜索记录及当前视频等信号影响推荐，非独立算法审计或用户特定记录；不视为等概率随机抽样。"
+    },
+    {
+      "id": "MH-S-0821",
+      "locator": "turn246091view0 L19–31",
+      "scope": "平台官方说明搜索排序相关性、互动、质量及可能使用搜索/观看历史；与0820同平台非独立来源，不推所有平台或特定用户。"
+    }
+  ],
+  "new_sources": [
+    "MH-S-0820",
+    "MH-S-0821"
+  ],
+  "rows": [
+    {
+      "id": "R1",
+      "task": "为人占",
+      "role": "书写来意",
+      "agency": "求占者主动表达",
+      "limit": "起卦输入，不自动为独立外应",
+      "evidence": "turn530315view1"
+    },
+    {
+      "id": "R2",
+      "task": "自己占",
+      "role": "年月日时、闻声、触外物",
+      "agency": "主动起念可伴随偶然观察",
+      "limit": "主动起念不等制造对象",
+      "evidence": "turn530315view1"
+    },
+    {
+      "id": "R3",
+      "task": "占静物",
+      "role": "初创、初植、置成时点",
+      "agency": "人为活动可成为占测目标的时点",
+      "limit": "不等任意制造吉凶兆",
+      "evidence": "turn530315view1; turn611985view3"
+    },
+    {
+      "id": "R4",
+      "task": "占静物",
+      "role": "观梅雀争、牡丹因问、枯枝自坠",
+      "agency": "不同触发来源",
+      "limit": "问事与外物异常分开，不重计古例",
+      "evidence": "turn611985view3; turn530315view0 L398–407"
+    },
+    {
+      "id": "R5",
+      "task": "动静",
+      "role": "近、先见、分明、念所在及事相关",
+      "agency": "主动选择观察对象的局部条款",
+      "limit": "并列不定顺序，不证可无限搜寻",
+      "evidence": "turn530315view2; turn611985view1"
+    },
+    {
+      "id": "R6",
+      "task": "静占",
+      "role": "无所闻见不论外卦",
+      "agency": "无外卦条件",
+      "limit": "不要求制造外应；未记录不等无闻见",
+      "evidence": "turn611985view2"
+    },
+    {
+      "id": "R7",
+      "task": "三要灵应",
+      "role": "如谷应声如影随形",
+      "agency": "应验的比喻",
+      "limit": "不提供回声声数或镜像起卦规则；补充B424/B425",
+      "evidence": "turn530315view3"
+    },
+    {
+      "id": "R8",
+      "task": "遗论",
+      "role": "同卦异日未必同断",
+      "agency": "语境及外应辅助",
+      "limit": "不证明事后寻找相符兆可用",
+      "evidence": "turn997951view0 L562"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "S1",
+      "description": "偶遇飞鸟",
+      "producer": "自然",
+      "observerChoosesChannel": false,
+      "contentDirected": false,
+      "selectionAfterInformation": false,
+      "randomByDesign": null,
+      "phase": "pre",
+      "eligibility": null,
+      "outcome": null
+    },
+    {
+      "id": "S2",
+      "description": "求占者主动写来意",
+      "producer": "人为",
+      "observerChoosesChannel": true,
+      "contentDirected": false,
+      "selectionAfterInformation": false,
+      "randomByDesign": null,
+      "phase": "pre",
+      "eligibility": null,
+      "outcome": null
+    },
+    {
+      "id": "S3",
+      "description": "预先规定抽一张图",
+      "producer": "人工随机程序",
+      "observerChoosesChannel": true,
+      "contentDirected": false,
+      "selectionAfterInformation": false,
+      "randomByDesign": true,
+      "phase": "pre",
+      "eligibility": null,
+      "outcome": null
+    },
+    {
+      "id": "S4",
+      "description": "打开个性化推荐首页取第一项",
+      "producer": "算法推荐",
+      "observerChoosesChannel": true,
+      "contentDirected": false,
+      "selectionAfterInformation": false,
+      "randomByDesign": false,
+      "phase": "pre",
+      "eligibility": null,
+      "outcome": null
+    },
+    {
+      "id": "S5",
+      "description": "预先搜索鸟类并固定第一项",
+      "producer": "查询排序",
+      "observerChoosesChannel": true,
+      "contentDirected": true,
+      "selectionAfterInformation": false,
+      "randomByDesign": false,
+      "phase": "pre",
+      "eligibility": null,
+      "outcome": null
+    },
+    {
+      "id": "S6",
+      "description": "起卦后按期望吉凶搜索图像",
+      "producer": "查询排序",
+      "observerChoosesChannel": true,
+      "contentDirected": true,
+      "selectionAfterInformation": true,
+      "randomByDesign": false,
+      "phase": "post_cast",
+      "eligibility": null,
+      "outcome": null
+    },
+    {
+      "id": "S7",
+      "description": "知结果后翻找对应视频",
+      "producer": "查询排序",
+      "observerChoosesChannel": true,
+      "contentDirected": true,
+      "selectionAfterInformation": true,
+      "randomByDesign": false,
+      "phase": "post_outcome",
+      "eligibility": null,
+      "outcome": null
+    },
+    {
+      "id": "S8",
+      "description": "他人事先故意布置吉祥物但占者不知",
+      "producer": "人为",
+      "observerChoosesChannel": false,
+      "contentDirected": true,
+      "selectionAfterInformation": false,
+      "randomByDesign": null,
+      "phase": "pre",
+      "eligibility": null,
+      "outcome": null
+    },
+    {
+      "id": "S9",
+      "description": "静室明确无外应",
+      "producer": "无观察",
+      "observerChoosesChannel": false,
+      "contentDirected": false,
+      "selectionAfterInformation": false,
+      "randomByDesign": null,
+      "phase": "pre",
+      "eligibility": null,
+      "outcome": null
+    },
+    {
+      "id": "S10",
+      "description": "观察过程未记录",
+      "producer": "未知",
+      "observerChoosesChannel": null,
+      "contentDirected": null,
+      "selectionAfterInformation": null,
+      "randomByDesign": null,
+      "phase": "unknown",
+      "eligibility": null,
+      "outcome": null
+    }
+  ],
+  "counts": [
+    {
+      "n": 1,
+      "total": 2,
+      "atLeastOneMatch": 1,
+      "proportion": 0.5,
+      "fixedFirst": 0.5
+    },
+    {
+      "n": 2,
+      "total": 4,
+      "atLeastOneMatch": 3,
+      "proportion": 0.75,
+      "fixedFirst": 0.5
+    },
+    {
+      "n": 3,
+      "total": 8,
+      "atLeastOneMatch": 7,
+      "proportion": 0.875,
+      "fixedFirst": 0.5
+    },
+    {
+      "n": 5,
+      "total": 32,
+      "atLeastOneMatch": 31,
+      "proportion": 0.96875,
+      "fixedFirst": 0.5
+    }
+  ],
+  "checks": [
+    {
+      "id": "newSources",
+      "pass": true
+    },
+    {
+      "id": "eightRoles",
+      "pass": true
+    },
+    {
+      "id": "tenScenarios",
+      "pass": true
+    },
+    {
+      "id": "observerAgencyNotProducer",
+      "pass": true
+    },
+    {
+      "id": "activeInputNotDirected",
+      "pass": true
+    },
+    {
+      "id": "randomNotRecommendation",
+      "pass": true
+    },
+    {
+      "id": "queryPrePostSeparate",
+      "pass": true
+    },
+    {
+      "id": "castOutcomeDifferent",
+      "pass": true
+    },
+    {
+      "id": "unknownNotNone",
+      "pass": true
+    },
+    {
+      "id": "noEligibility",
+      "pass": true
+    },
+    {
+      "id": "countEnumeration",
+      "pass": true
+    },
+    {
+      "id": "fixedFirstConstant",
+      "pass": true
+    },
+    {
+      "id": "fiveCandidateToy",
+      "pass": true
+    },
+    {
+      "id": "pathsDistinct",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "七幅同一旧文明本重获，无新增独立古本；求财缺文为当前网页事实，不推历史传本删节。",
+    "现代平台资料同一主体，不是算法独立审计或用户数据；随机情境为人为前提。",
+    "二元枚举与B241同类，只做媒介例示、不重计为新增方法；无预测试验、真实占验或概率估计。",
+    "首次大输出截断，当前NEXT补读、旧尾原样保留；未独立重算摘要。软件及私人材料不改。"
+  ],
+  "next": "下一轮优先核三要灵应篇妆花刻果、书影描形（文明原字待核）、镜、磨镜与真假生克，针对古法自身已有拟象/人造物/功能变化条款深入历史语义；先查B342/B343/B220/B424，优先实得原页与古代造花、画影或镜器实物馆目，不重复现代媒介合成情境。B425回声计数、图像声音资格、时间月界、4 P0、唐六典封存、软件冻结及全部旧未决保留。"
+}
