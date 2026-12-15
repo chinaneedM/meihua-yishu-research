@@ -1,0 +1,529 @@
+{
+  "schema": "meihua-character-count-conversion-sensitivity-b433",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "707ff5b329c5f50c71bf9a52513f485fb878c5c8",
+    "tree": "436cd0b882abbf032ccc9ae6eee08d16d117a8b0",
+    "tree_entries": 956,
+    "open_pr": 0,
+    "ci": [
+      49500959732,
+      49500959785
+    ],
+    "recovery_job": 152391005470,
+    "conclusion": "success",
+    "bindingsMatched": 8,
+    "paths": 937,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "9249a0b07789ad9bc12755334803600cdeabe277d375771a8186b7a1df72e50f",
+    "scope": "同对话绑定未变协议章程等复用；完整NEXT程序读取保留、现段核读，旧尾非逐项复审；摘要未独立重算；JS UTF16长度18627、回执Unicode码点18626不同，不是截断。"
+  },
+  "dependencies": [
+    "B018",
+    "B019",
+    "B165",
+    "B166",
+    "B168",
+    "B430",
+    "B431",
+    "B432"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0004",
+      "target": [
+        [
+          "turn516358view4",
+          15
+        ],
+        [
+          "turn516358view5",
+          16
+        ],
+        [
+          "turn516358view6",
+          17
+        ]
+      ]
+    },
+    {
+      "id": "MH-S-0006",
+      "locator": "turn146133view0 L288–308"
+    },
+    {
+      "locator": "turn146133view1 L148–191",
+      "url": "https://www.ztymh.cn/book/4/217",
+      "scope": "既有舒淡同卷录文；来源ID不猜测"
+    },
+    {
+      "id": "MH-S-0852",
+      "locator": "turn317269view4 L208–217",
+      "scope": "一对多须语境，地区首选形和官方规范可能不同，古代/手写有简形，词汇本地化不是单字转换；Unihan映射为使用实践非国家标准。"
+    },
+    {
+      "id": "MH-S-0853",
+      "locator": "turn516358view2 L8733–8740,8829–8830,8969–8980; turn516358view3 L12493–12505",
+      "scope": "发对应發髮，台有臺颱檯及原形，后/後、里/裏有条件区别；笔画检字表发属五画。为2013规范电子录文，教育部原附件入口打开失败，不当原件目验。"
+    },
+    {
+      "id": "MH-S-0854",
+      "locator": "turn554462view0 L26–32",
+      "scope": "正字12画，fā，方伐切及字义；历史反切非本次完整古四声归类证据。"
+    },
+    {
+      "id": "MH-S-0855",
+      "locator": "turn516358view1 L26–31",
+      "scope": "正字15画，台湾普通话规范fǎ，方伐切；与發同一所引反切但现代读音不同，未裁梅花所用古音体系。"
+    }
+  ],
+  "new_sources": [
+    "MH-S-0852",
+    "MH-S-0853",
+    "MH-S-0854",
+    "MH-S-0855"
+  ],
+  "rows": [
+    {
+      "id": "R1",
+      "range": "1",
+      "reading": "左右归画；全画取爻；草书不明限制",
+      "locator": "印4/15零基",
+      "limit": "原始零及实际分侧仍未决"
+    },
+    {
+      "id": "R2",
+      "range": "2",
+      "reading": "1+1分组",
+      "locator": "印5/16零基",
+      "limit": "局部条款未明每组如何赋值，西林古例支持特定笔画法，不推广所有二字占"
+    },
+    {
+      "id": "R3",
+      "range": "3",
+      "reading": "1+2分组",
+      "locator": "印5/16零基",
+      "limit": "同上，三字数值细节待证"
+    },
+    {
+      "id": "R4",
+      "range": "4–10",
+      "reading": "按字数分组，古四声平1上2去3入4",
+      "locator": "印5–6/16–17零基",
+      "limit": "现代读音不直接替换；取爻附加时数须按分支核"
+    },
+    {
+      "id": "R5",
+      "range": "11及以上",
+      "reading": "字数，不用声调，合两卦总数取爻",
+      "locator": "印6/17零基",
+      "limit": "十一以上是否含十一及奇数分组承接是候选；不得默默定规则"
+    },
+    {
+      "id": "R6",
+      "range": "百余字",
+      "reading": "文明百餘，维基至於百字，舒淡百余字",
+      "locator": "印6/17零基",
+      "limit": "上限不一致，不能直接推广任意长度"
+    }
+  ],
+  "maps": [
+    {
+      "simplified": "发",
+      "candidates": [
+        "發",
+        "髮"
+      ],
+      "source": "MH-S-0853",
+      "requiresContext": true,
+      "canonicalOriginal": null
+    },
+    {
+      "simplified": "台",
+      "candidates": [
+        "台",
+        "臺",
+        "颱",
+        "檯"
+      ],
+      "source": "MH-S-0853",
+      "requiresContext": true,
+      "canonicalOriginal": null
+    },
+    {
+      "simplified": "后",
+      "candidates": [
+        "后",
+        "後"
+      ],
+      "source": "MH-S-0853",
+      "requiresContext": true,
+      "canonicalOriginal": null
+    },
+    {
+      "simplified": "里",
+      "candidates": [
+        "里",
+        "裏",
+        "裡"
+      ],
+      "source": "MH-S-0853",
+      "requiresContext": true,
+      "canonicalOriginal": null
+    }
+  ],
+  "texts": [
+    {
+      "id": "T1",
+      "a": "我想知道今年工作是否顺利",
+      "b": "我想知道今年工作是否順利",
+      "kind": "character_substitution",
+      "hanCounts": [
+        12,
+        12
+      ],
+      "codepointCounts": [
+        12,
+        12
+      ],
+      "conditionalCountResults": [
+        {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        }
+      ],
+      "scope": "仅12–100字、奇数少前多后为明确研究假设；11字边界不裁；非实际占卜"
+    },
+    {
+      "id": "T2",
+      "a": "我想知道明天事情能否办成",
+      "b": "我想知道明天事情能否辦成",
+      "kind": "character_substitution",
+      "hanCounts": [
+        12,
+        12
+      ],
+      "codepointCounts": [
+        12,
+        12
+      ],
+      "conditionalCountResults": [
+        {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        }
+      ],
+      "scope": "仅12–100字、奇数少前多后为明确研究假设；11字边界不裁；非实际占卜"
+    },
+    {
+      "id": "T3",
+      "a": "我想知道工作有没有变化",
+      "b": "我想知道工作有沒有變化",
+      "kind": "character_substitution",
+      "hanCounts": [
+        11,
+        11
+      ],
+      "codepointCounts": [
+        11,
+        11
+      ],
+      "conditionalCountResults": [
+        null,
+        null
+      ],
+      "scope": "仅12–100字、奇数少前多后为明确研究假设；11字边界不裁；非实际占卜"
+    },
+    {
+      "id": "T4",
+      "a": "我想知道今年工作是否顺利。",
+      "b": "我想知道今年工作是否顺利",
+      "kind": "punctuation_removal",
+      "hanCounts": [
+        12,
+        12
+      ],
+      "codepointCounts": [
+        13,
+        12
+      ],
+      "conditionalCountResults": [
+        {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        }
+      ],
+      "scope": "仅12–100字、奇数少前多后为明确研究假设；11字边界不裁；非实际占卜"
+    },
+    {
+      "id": "T5",
+      "a": "我想知道今年工作能否顺利",
+      "b": "我想知道今年工作是否顺利",
+      "kind": "equal_length_different_content",
+      "hanCounts": [
+        12,
+        12
+      ],
+      "codepointCounts": [
+        12,
+        12
+      ],
+      "conditionalCountResults": [
+        {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        }
+      ],
+      "scope": "仅12–100字、奇数少前多后为明确研究假设；11字边界不裁；非实际占卜"
+    },
+    {
+      "id": "T6",
+      "a": "硬盘",
+      "b": "硬碟",
+      "kind": "regional_lexical_replacement",
+      "hanCounts": [
+        2,
+        2
+      ],
+      "codepointCounts": [
+        2,
+        2
+      ],
+      "conditionalCountResults": [
+        null,
+        null
+      ],
+      "scope": "仅12–100字、奇数少前多后为明确研究假设；11字边界不裁；非实际占卜"
+    },
+    {
+      "id": "T7",
+      "a": "我想知道硬盘能否正常工作",
+      "b": "我想知道硬碟能否正常工作",
+      "kind": "regional_lexical_replacement",
+      "hanCounts": [
+        12,
+        12
+      ],
+      "codepointCounts": [
+        12,
+        12
+      ],
+      "conditionalCountResults": [
+        {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        },
+        {
+          "raw": [
+            6,
+            6
+          ],
+          "upper": "坎",
+          "lower": "坎",
+          "moving": 6
+        }
+      ],
+      "scope": "仅12–100字、奇数少前多后为明确研究假设；11字边界不裁；非实际占卜"
+    }
+  ],
+  "strokes": [
+    {
+      "glyph": "发",
+      "n": 5,
+      "abstractSecondGroup": 8,
+      "conditional": {
+        "raw": [
+          5,
+          8
+        ],
+        "upper": "巽",
+        "lower": "坤",
+        "moving": 1
+      },
+      "scope": "仅借西林案例的两组笔画与总数取爻作合成敏感性检验，非一字占或普遍二字占规则"
+    },
+    {
+      "glyph": "發",
+      "n": 12,
+      "abstractSecondGroup": 8,
+      "conditional": {
+        "raw": [
+          12,
+          8
+        ],
+        "upper": "震",
+        "lower": "坤",
+        "moving": 2
+      },
+      "scope": "仅借西林案例的两组笔画与总数取爻作合成敏感性检验，非一字占或普遍二字占规则"
+    },
+    {
+      "glyph": "髮",
+      "n": 15,
+      "abstractSecondGroup": 8,
+      "conditional": {
+        "raw": [
+          15,
+          8
+        ],
+        "upper": "艮",
+        "lower": "坤",
+        "moving": 5
+      },
+      "scope": "仅借西林案例的两组笔画与总数取爻作合成敏感性检验，非一字占或普遍二字占规则"
+    }
+  ],
+  "toneProbes": [
+    {
+      "id": "V1",
+      "glyph": "發",
+      "modern": "fā",
+      "fanqie": "方伐切",
+      "ancientWeight": null
+    },
+    {
+      "id": "V2",
+      "glyph": "髮",
+      "modern": "fǎ",
+      "fanqie": "方伐切",
+      "ancientWeight": null
+    },
+    {
+      "id": "V3",
+      "glyph": "发",
+      "modern": null,
+      "fanqie": null,
+      "ancientWeight": null
+    }
+  ],
+  "checks": [
+    {
+      "id": "sourceIdsUnique",
+      "pass": true
+    },
+    {
+      "id": "sourceCount",
+      "pass": true
+    },
+    {
+      "id": "rows",
+      "pass": true
+    },
+    {
+      "id": "maps",
+      "pass": true
+    },
+    {
+      "id": "oneToMany",
+      "pass": true
+    },
+    {
+      "id": "strokesDistinct",
+      "pass": true
+    },
+    {
+      "id": "texts",
+      "pass": true
+    },
+    {
+      "id": "substitutionCounts",
+      "pass": true
+    },
+    {
+      "id": "punctuationDistinction",
+      "pass": true
+    },
+    {
+      "id": "contentCollision",
+      "pass": true
+    },
+    {
+      "id": "shortNotCount",
+      "pass": true
+    },
+    {
+      "id": "toneUnknown",
+      "pass": true
+    },
+    {
+      "id": "elevenExcluded",
+      "pass": true
+    },
+    {
+      "id": "noPathConflict",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "官方字表原件未核",
+    "现代简繁映射不保证还原实际历史字形及读音",
+    "所有计算为合成敏感性对照，非真实占验；计数仅限定12–100，奇数分组承接为候选",
+    "软件冻结，主用法未裁"
+  ],
+  "next": "B434优先研究长文本字数法的输入边界：结合卷一字占、为人占的一句/两句/初末选择及B426外应选择、B433等长碰撞，核文字、标点、空白、数字、混合语言、重复字、标题正文与断句的候选范围。以真实可查原页与现代文本计量标准为证；先定义所见输入和处理顺序，再作有界敏感性计算，不因低歧义即认定高效验，不把长文本法扩至短文本或强制简繁转换。保留十一字/百余上界、单字零侧、古四声、原牌额/林双钩、卷四字画经验、测字早本、4 P0、时间月界、唐六典封存、媒介资格、软件冻结及所有旧未决。"
+}
