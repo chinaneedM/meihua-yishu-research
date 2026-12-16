@@ -1,0 +1,1646 @@
+{
+  "schema": "meihua-unchanged-relation-changed-image-and-mutual-b504",
+  "date": "2026-12-16",
+  "prior": {
+    "head": "5063bd92078088e30a7fe6a2925c80123802699a",
+    "tree": "fa8d7c9bd0fc657db0b86cf44d42aa0e5997c8ed",
+    "ci": [
+      49716696813,
+      49716696839
+    ],
+    "recovery_job": 153150056716,
+    "receipt": {
+      "next_sha256": "50dcf7ce6690a374666f462c18bab5dad3c9f7fbd8c42b3c867d95be89cfd2bf",
+      "next_codepoints": 65629,
+      "paths": 1079,
+      "scope": "PATH_IDENTITY_LEDGER_COUNTS_AND_NEXT_DIGEST_ONLY"
+    }
+  },
+  "dependencies": [
+    "B038",
+    "B240",
+    "B295",
+    "B366",
+    "B487",
+    "B503"
+  ],
+  "correction": "B503外部证据边界：前轮可见记录缺实际web返回，不能追认旧取证计数。本轮实际打开K3-430馆目及官方端宗实录，确认1454端宗5为馆目纪年错误，正确端宗2、景泰5；实际打开1430世宗实录汉文及2025栏江网论文元数据，确认相应记录存在。未重核B503其他馆目、韩译差异、论文参考文献及法典段落，不追认其旧证据数。",
+  "summary": "B504定向核维基卷二体用总诀L221–257及体用/衰旺L567–577、卷三占卦诀/体用互变L211–222，明确阶段生克与具体经卦取象分别记录。B038既有384单动结构的64关系不变、320改变重算核实，不重计为新结构发现。增量：对64关系不变结构作经卦、方位标签及两互条件分层；乾兑、兑乾、坤艮、艮坤各16，所有64的经卦及后天方位标签均改变（仅条件性标签，不是现实方位预测）。排除乾坤纯卦特殊取互4例后，60普通互结构中48至少一互关系异于本用，32两互均异，4同时含生体与克体；四用位关系序列19组，其中15组对应不止一种本用→变用转换，故仅保留生克序列无法恢复全部经卦转换信息。例h=1、33第6爻，体震、两互坤，均四位体克用，但坤→艮与艮→坤的方位标签互逆；h=5第6爻体离，坤→艮均体生用，两互坎克体、震生体；这些是形式反例而非实际占验。整数位移及数组/显式生克两独立实现逐行相符。不设自动吉凶、地点或权重，不裁古法特殊取互或实际效验。",
+  "evidence": {
+    "text": [
+      {
+        "source": "MH-S-0006",
+        "ref": "turn134546view0",
+        "locator": "卷二L221–257"
+      },
+      {
+        "source": "MH-S-0006",
+        "ref": "turn631032view3",
+        "locator": "卷二L567–577"
+      },
+      {
+        "source": "MH-S-0006",
+        "ref": "turn134546view1",
+        "locator": "卷三L211–222"
+      }
+    ],
+    "priorVerification": [
+      {
+        "source": "MH-S-0984",
+        "ref": "turn134546view2",
+        "locator": "L57–60"
+      },
+      {
+        "source": "MH-S-0985",
+        "ref": "turn784949view0",
+        "locator": "L108,147–153"
+      },
+      {
+        "source": "MH-S-0908",
+        "ref": "turn784949view1",
+        "locator": "L135–150"
+      },
+      {
+        "source": "MH-S-0986",
+        "ref": "turn784949view2",
+        "locator": "L80–92"
+      }
+    ],
+    "images": []
+  },
+  "method": {
+    "encoding": "低位为初爻，0阴1阳，h=下卦+8×上卦，k自下1–6",
+    "names": [
+      "坤",
+      "震",
+      "坎",
+      "兑",
+      "艮",
+      "离",
+      "巽",
+      "乾"
+    ],
+    "els": [
+      2,
+      0,
+      4,
+      3,
+      2,
+      1,
+      0,
+      3
+    ],
+    "dirs": [
+      "西南",
+      "东",
+      "北",
+      "西",
+      "东北",
+      "南",
+      "东南",
+      "西北"
+    ],
+    "elementOrder": [
+      "木",
+      "火",
+      "土",
+      "金",
+      "水"
+    ],
+    "relationOrder": [
+      "比和",
+      "体生用",
+      "体克用",
+      "用克体",
+      "用生体"
+    ],
+    "ordinaryMutual": "下互2–4，上互3–5；体侧同侧互；排除纯乾坤结构中的4个本用变用同五行案例",
+    "scope": "全部384单动结构，固定静侧为体；只做形式条件，不是实际占验",
+    "independent": "整数位移/环差；数组切片/显式生克映射逐行对照"
+  },
+  "stats": {
+    "all": 384,
+    "unchanged": 64,
+    "changed": 320,
+    "ordinary": 60,
+    "pureExcludedFromMutual": 4,
+    "atLeastOneMutualDiff": 48,
+    "bothMutualDiff": 32,
+    "mixedSupportHarm": 4,
+    "relationGroups": 19,
+    "groupsWithDifferentTransitions": 15,
+    "pairs": [
+      {
+        "pair": "坤→艮",
+        "count": 16
+      },
+      {
+        "pair": "兑→乾",
+        "count": 16
+      },
+      {
+        "pair": "艮→坤",
+        "count": 16
+      },
+      {
+        "pair": "乾→兑",
+        "count": 16
+      }
+    ]
+  },
+  "rows": [
+    {
+      "hex": 0,
+      "k": 3,
+      "body": "坤",
+      "use": "坤",
+      "change": "艮",
+      "directions": [
+        "西南",
+        "东北"
+      ],
+      "relations": [
+        "比和",
+        "比和",
+        "比和",
+        "比和"
+      ],
+      "pure": true,
+      "mutual": [
+        "坤",
+        "坤"
+      ]
+    },
+    {
+      "hex": 0,
+      "k": 6,
+      "body": "坤",
+      "use": "坤",
+      "change": "艮",
+      "directions": [
+        "西南",
+        "东北"
+      ],
+      "relations": [
+        "比和",
+        "比和",
+        "比和",
+        "比和"
+      ],
+      "pure": true,
+      "mutual": [
+        "坤",
+        "坤"
+      ]
+    },
+    {
+      "hex": 1,
+      "k": 6,
+      "body": "震",
+      "use": "坤",
+      "change": "艮",
+      "directions": [
+        "西南",
+        "东北"
+      ],
+      "relations": [
+        "体克用",
+        "体克用",
+        "体克用",
+        "体克用"
+      ],
+      "pure": false,
+      "mutual": [
+        "坤",
+        "坤"
+      ]
+    },
+    {
+      "hex": 2,
+      "k": 6,
+      "body": "坎",
+      "use": "坤",
+      "change": "艮",
+      "directions": [
+        "西南",
+        "东北"
+      ],
+      "relations": [
+        "用克体",
+        "体生用",
+        "用克体",
+        "用克体"
+      ],
+      "pure": false,
+      "mutual": [
+        "震",
+        "坤"
+      ]
+    },
+    {
+      "hex": 3,
+      "k": 3,
+      "body": "坤",
+      "use": "兑",
+      "change": "乾",
+      "directions": [
+        "西",
+        "西北"
+      ],
+      "relations": [
+        "体生用",
+        "比和",
+        "用克体",
+        "体生用"
+      ],
+      "pure": false,
+      "mutual": [
+        "坤",
+        "震"
+      ]
+    },
+    {
+      "hex": 3,
+      "k": 6,
+      "body": "兑",
+      "use": "坤",
+      "change": "艮",
+      "directions": [
+        "西南",
+        "东北"
+      ],
+      "relations": [
+        "用生体",
+        "体克用",
+        "用生体",
+        "用生体"
+      ],
+      "pure": false,
+      "mutual": [
+        "震",
+        "坤"
+      ]
+    },
+    {
+      "hex": 4,
+      "k": 3,
+      "body": "坤",
+      "use": "艮",
+      "change": "坤",
+      "directions": [
+        "东北",
+        "西南"
+      ],
+      "relations": [
+        "比和",
+        "用克体",
+        "体克用",
+        "比和"
+      ],
+      "pure": false,
+      "mutual": [
+        "震",
+        "坎"
+      ]
+    },
+    {
+      "hex": 4,
+      "k": 6,
+      "body": "艮",
+      "use": "坤",
+      "change": "艮",
+      "directions": [
+        "西南",
+        "东北"
+      ],
+      "relations": [
+        "比和",
+        "体克用",
+        "用克体",
+        "比和"
+      ],
+      "pure": false,
+      "mutual": [
+        "坎",
+        "震"
+      ]
+    },
+    {
+      "hex": 5,
+      "k": 6,
+      "body": "离",
+      "use": "坤",
+      "change": "艮",
+      "directions": [
+        "西南",
+        "东北"
+      ],
+      "relations": [
+        "体生用",
+        "用克体",
+        "用生体",
+        "体生用"
+      ],
+      "pure": false,
+      "mutual": [
+        "坎",
+        "震"
+      ]
+    },
+    {
+      "hex": 6,
+      "k": 6,
+      "body": "巽",
+      "use": "坤",
+      "change": "艮",
+      "directions": [
+        "西南",
+        "东北"
+      ],
+      "relations": [
+        "体克用",
+        "用克体",
+        "比和",
+        "体克用"
+      ],
+      "pure": false,
+      "mutual": [
+        "兑",
+        "震"
+      ]
+    },
+    {
+      "hex": 7,
+      "k": 3,
+      "body": "坤",
+      "use": "乾",
+      "change": "兑",
+      "directions": [
+        "西北",
+        "西"
+      ],
+      "relations": [
+        "体生用",
+        "用克体",
+        "体生用",
+        "体生用"
+      ],
+      "pure": false,
+      "mutual": [
+        "震",
+        "兑"
+      ]
+    },
+    {
+      "hex": 7,
+      "k": 6,
+      "body": "乾",
+      "use": "坤",
+      "change": "艮",
+      "directions": [
+        "西南",
+        "东北"
+      ],
+      "relations": [
+        "用生体",
+        "比和",
+        "体克用",
+        "用生体"
+      ],
+      "pure": false,
+      "mutual": [
+        "兑",
+        "震"
+      ]
+    },
+    {
+      "hex": 8,
+      "k": 3,
+      "body": "震",
+      "use": "坤",
+      "change": "艮",
+      "directions": [
+        "西南",
+        "东北"
+      ],
+      "relations": [
+        "体克用",
+        "用生体",
+        "体克用",
+        "体克用"
+      ],
+      "pure": false,
+      "mutual": [
+        "坎",
+        "艮"
+      ]
+    },
+    {
+      "hex": 11,
+      "k": 3,
+      "body": "震",
+      "use": "兑",
+      "change": "乾",
+      "directions": [
+        "西",
+        "西北"
+      ],
+      "relations": [
+        "用克体",
+        "用生体",
+        "体生用",
+        "用克体"
+      ],
+      "pure": false,
+      "mutual": [
+        "坎",
+        "离"
+      ]
+    },
+    {
+      "hex": 12,
+      "k": 3,
+      "body": "震",
+      "use": "艮",
+      "change": "坤",
+      "directions": [
+        "东北",
+        "西南"
+      ],
+      "relations": [
+        "体克用",
+        "用克体",
+        "比和",
+        "体克用"
+      ],
+      "pure": false,
+      "mutual": [
+        "兑",
+        "巽"
+      ]
+    },
+    {
+      "hex": 15,
+      "k": 3,
+      "body": "震",
+      "use": "乾",
+      "change": "兑",
+      "directions": [
+        "西北",
+        "西"
+      ],
+      "relations": [
+        "用克体",
+        "用克体",
+        "用克体",
+        "用克体"
+      ],
+      "pure": false,
+      "mutual": [
+        "兑",
+        "乾"
+      ]
+    },
+    {
+      "hex": 16,
+      "k": 3,
+      "body": "坎",
+      "use": "坤",
+      "change": "艮",
+      "directions": [
+        "西南",
+        "东北"
+      ],
+      "relations": [
+        "用克体",
+        "用克体",
+        "用克体",
+        "用克体"
+      ],
+      "pure": false,
+      "mutual": [
+        "艮",
+        "坤"
+      ]
+    },
+    {
+      "hex": 19,
+      "k": 3,
+      "body": "坎",
+      "use": "兑",
+      "change": "乾",
+      "directions": [
+        "西",
+        "西北"
+      ],
+      "relations": [
+        "用生体",
+        "用克体",
+        "体生用",
+        "用生体"
+      ],
+      "pure": false,
+      "mutual": [
+        "艮",
+        "震"
+      ]
+    },
+    {
+      "hex": 20,
+      "k": 3,
+      "body": "坎",
+      "use": "艮",
+      "change": "坤",
+      "directions": [
+        "东北",
+        "西南"
+      ],
+      "relations": [
+        "用克体",
+        "体克用",
+        "比和",
+        "用克体"
+      ],
+      "pure": false,
+      "mutual": [
+        "离",
+        "坎"
+      ]
+    },
+    {
+      "hex": 23,
+      "k": 3,
+      "body": "坎",
+      "use": "乾",
+      "change": "兑",
+      "directions": [
+        "西北",
+        "西"
+      ],
+      "relations": [
+        "用生体",
+        "体克用",
+        "用生体",
+        "用生体"
+      ],
+      "pure": false,
+      "mutual": [
+        "离",
+        "兑"
+      ]
+    },
+    {
+      "hex": 24,
+      "k": 3,
+      "body": "兑",
+      "use": "坤",
+      "change": "艮",
+      "directions": [
+        "西南",
+        "东北"
+      ],
+      "relations": [
+        "用生体",
+        "体克用",
+        "用生体",
+        "用生体"
+      ],
+      "pure": false,
+      "mutual": [
+        "巽",
+        "艮"
+      ]
+    },
+    {
+      "hex": 24,
+      "k": 6,
+      "body": "坤",
+      "use": "兑",
+      "change": "乾",
+      "directions": [
+        "西",
+        "西北"
+      ],
+      "relations": [
+        "体生用",
+        "比和",
+        "用克体",
+        "体生用"
+      ],
+      "pure": false,
+      "mutual": [
+        "艮",
+        "巽"
+      ]
+    },
+    {
+      "hex": 25,
+      "k": 6,
+      "body": "震",
+      "use": "兑",
+      "change": "乾",
+      "directions": [
+        "西",
+        "西北"
+      ],
+      "relations": [
+        "用克体",
+        "体克用",
+        "比和",
+        "用克体"
+      ],
+      "pure": false,
+      "mutual": [
+        "艮",
+        "巽"
+      ]
+    },
+    {
+      "hex": 26,
+      "k": 6,
+      "body": "坎",
+      "use": "兑",
+      "change": "乾",
+      "directions": [
+        "西",
+        "西北"
+      ],
+      "relations": [
+        "用生体",
+        "体克用",
+        "体生用",
+        "用生体"
+      ],
+      "pure": false,
+      "mutual": [
+        "离",
+        "巽"
+      ]
+    },
+    {
+      "hex": 27,
+      "k": 3,
+      "body": "兑",
+      "use": "兑",
+      "change": "乾",
+      "directions": [
+        "西",
+        "西北"
+      ],
+      "relations": [
+        "比和",
+        "体克用",
+        "用克体",
+        "比和"
+      ],
+      "pure": false,
+      "mutual": [
+        "巽",
+        "离"
+      ]
+    },
+    {
+      "hex": 27,
+      "k": 6,
+      "body": "兑",
+      "use": "兑",
+      "change": "乾",
+      "directions": [
+        "西",
+        "西北"
+      ],
+      "relations": [
+        "比和",
+        "用克体",
+        "体克用",
+        "比和"
+      ],
+      "pure": false,
+      "mutual": [
+        "离",
+        "巽"
+      ]
+    },
+    {
+      "hex": 28,
+      "k": 3,
+      "body": "兑",
+      "use": "艮",
+      "change": "坤",
+      "directions": [
+        "东北",
+        "西南"
+      ],
+      "relations": [
+        "用生体",
+        "比和",
+        "体克用",
+        "用生体"
+      ],
+      "pure": false,
+      "mutual": [
+        "乾",
+        "巽"
+      ]
+    },
+    {
+      "hex": 28,
+      "k": 6,
+      "body": "艮",
+      "use": "兑",
+      "change": "乾",
+      "directions": [
+        "西",
+        "西北"
+      ],
+      "relations": [
+        "体生用",
+        "用克体",
+        "体生用",
+        "体生用"
+      ],
+      "pure": false,
+      "mutual": [
+        "巽",
+        "乾"
+      ]
+    },
+    {
+      "hex": 29,
+      "k": 6,
+      "body": "离",
+      "use": "兑",
+      "change": "乾",
+      "directions": [
+        "西",
+        "西北"
+      ],
+      "relations": [
+        "体克用",
+        "用生体",
+        "体克用",
+        "体克用"
+      ],
+      "pure": false,
+      "mutual": [
+        "巽",
+        "乾"
+      ]
+    },
+    {
+      "hex": 30,
+      "k": 6,
+      "body": "巽",
+      "use": "兑",
+      "change": "乾",
+      "directions": [
+        "西",
+        "西北"
+      ],
+      "relations": [
+        "用克体",
+        "用克体",
+        "用克体",
+        "用克体"
+      ],
+      "pure": false,
+      "mutual": [
+        "乾",
+        "乾"
+      ]
+    },
+    {
+      "hex": 31,
+      "k": 3,
+      "body": "兑",
+      "use": "乾",
+      "change": "兑",
+      "directions": [
+        "西北",
+        "西"
+      ],
+      "relations": [
+        "比和",
+        "比和",
+        "比和",
+        "比和"
+      ],
+      "pure": false,
+      "mutual": [
+        "乾",
+        "乾"
+      ]
+    },
+    {
+      "hex": 31,
+      "k": 6,
+      "body": "乾",
+      "use": "兑",
+      "change": "乾",
+      "directions": [
+        "西",
+        "西北"
+      ],
+      "relations": [
+        "比和",
+        "比和",
+        "比和",
+        "比和"
+      ],
+      "pure": false,
+      "mutual": [
+        "乾",
+        "乾"
+      ]
+    },
+    {
+      "hex": 32,
+      "k": 3,
+      "body": "艮",
+      "use": "坤",
+      "change": "艮",
+      "directions": [
+        "西南",
+        "东北"
+      ],
+      "relations": [
+        "比和",
+        "比和",
+        "比和",
+        "比和"
+      ],
+      "pure": false,
+      "mutual": [
+        "坤",
+        "坤"
+      ]
+    },
+    {
+      "hex": 32,
+      "k": 6,
+      "body": "坤",
+      "use": "艮",
+      "change": "坤",
+      "directions": [
+        "东北",
+        "西南"
+      ],
+      "relations": [
+        "比和",
+        "比和",
+        "比和",
+        "比和"
+      ],
+      "pure": false,
+      "mutual": [
+        "坤",
+        "坤"
+      ]
+    },
+    {
+      "hex": 33,
+      "k": 6,
+      "body": "震",
+      "use": "艮",
+      "change": "坤",
+      "directions": [
+        "东北",
+        "西南"
+      ],
+      "relations": [
+        "体克用",
+        "体克用",
+        "体克用",
+        "体克用"
+      ],
+      "pure": false,
+      "mutual": [
+        "坤",
+        "坤"
+      ]
+    },
+    {
+      "hex": 34,
+      "k": 6,
+      "body": "坎",
+      "use": "艮",
+      "change": "坤",
+      "directions": [
+        "东北",
+        "西南"
+      ],
+      "relations": [
+        "用克体",
+        "体生用",
+        "用克体",
+        "用克体"
+      ],
+      "pure": false,
+      "mutual": [
+        "震",
+        "坤"
+      ]
+    },
+    {
+      "hex": 35,
+      "k": 3,
+      "body": "艮",
+      "use": "兑",
+      "change": "乾",
+      "directions": [
+        "西",
+        "西北"
+      ],
+      "relations": [
+        "体生用",
+        "比和",
+        "用克体",
+        "体生用"
+      ],
+      "pure": false,
+      "mutual": [
+        "坤",
+        "震"
+      ]
+    },
+    {
+      "hex": 35,
+      "k": 6,
+      "body": "兑",
+      "use": "艮",
+      "change": "坤",
+      "directions": [
+        "东北",
+        "西南"
+      ],
+      "relations": [
+        "用生体",
+        "体克用",
+        "用生体",
+        "用生体"
+      ],
+      "pure": false,
+      "mutual": [
+        "震",
+        "坤"
+      ]
+    },
+    {
+      "hex": 36,
+      "k": 3,
+      "body": "艮",
+      "use": "艮",
+      "change": "坤",
+      "directions": [
+        "东北",
+        "西南"
+      ],
+      "relations": [
+        "比和",
+        "用克体",
+        "体克用",
+        "比和"
+      ],
+      "pure": false,
+      "mutual": [
+        "震",
+        "坎"
+      ]
+    },
+    {
+      "hex": 36,
+      "k": 6,
+      "body": "艮",
+      "use": "艮",
+      "change": "坤",
+      "directions": [
+        "东北",
+        "西南"
+      ],
+      "relations": [
+        "比和",
+        "体克用",
+        "用克体",
+        "比和"
+      ],
+      "pure": false,
+      "mutual": [
+        "坎",
+        "震"
+      ]
+    },
+    {
+      "hex": 37,
+      "k": 6,
+      "body": "离",
+      "use": "艮",
+      "change": "坤",
+      "directions": [
+        "东北",
+        "西南"
+      ],
+      "relations": [
+        "体生用",
+        "用克体",
+        "用生体",
+        "体生用"
+      ],
+      "pure": false,
+      "mutual": [
+        "坎",
+        "震"
+      ]
+    },
+    {
+      "hex": 38,
+      "k": 6,
+      "body": "巽",
+      "use": "艮",
+      "change": "坤",
+      "directions": [
+        "东北",
+        "西南"
+      ],
+      "relations": [
+        "体克用",
+        "用克体",
+        "比和",
+        "体克用"
+      ],
+      "pure": false,
+      "mutual": [
+        "兑",
+        "震"
+      ]
+    },
+    {
+      "hex": 39,
+      "k": 3,
+      "body": "艮",
+      "use": "乾",
+      "change": "兑",
+      "directions": [
+        "西北",
+        "西"
+      ],
+      "relations": [
+        "体生用",
+        "用克体",
+        "体生用",
+        "体生用"
+      ],
+      "pure": false,
+      "mutual": [
+        "震",
+        "兑"
+      ]
+    },
+    {
+      "hex": 39,
+      "k": 6,
+      "body": "乾",
+      "use": "艮",
+      "change": "坤",
+      "directions": [
+        "东北",
+        "西南"
+      ],
+      "relations": [
+        "用生体",
+        "比和",
+        "体克用",
+        "用生体"
+      ],
+      "pure": false,
+      "mutual": [
+        "兑",
+        "震"
+      ]
+    },
+    {
+      "hex": 40,
+      "k": 3,
+      "body": "离",
+      "use": "坤",
+      "change": "艮",
+      "directions": [
+        "西南",
+        "东北"
+      ],
+      "relations": [
+        "体生用",
+        "用克体",
+        "体生用",
+        "体生用"
+      ],
+      "pure": false,
+      "mutual": [
+        "坎",
+        "艮"
+      ]
+    },
+    {
+      "hex": 43,
+      "k": 3,
+      "body": "离",
+      "use": "兑",
+      "change": "乾",
+      "directions": [
+        "西",
+        "西北"
+      ],
+      "relations": [
+        "体克用",
+        "用克体",
+        "比和",
+        "体克用"
+      ],
+      "pure": false,
+      "mutual": [
+        "坎",
+        "离"
+      ]
+    },
+    {
+      "hex": 44,
+      "k": 3,
+      "body": "离",
+      "use": "艮",
+      "change": "坤",
+      "directions": [
+        "东北",
+        "西南"
+      ],
+      "relations": [
+        "体生用",
+        "体克用",
+        "用生体",
+        "体生用"
+      ],
+      "pure": false,
+      "mutual": [
+        "兑",
+        "巽"
+      ]
+    },
+    {
+      "hex": 47,
+      "k": 3,
+      "body": "离",
+      "use": "乾",
+      "change": "兑",
+      "directions": [
+        "西北",
+        "西"
+      ],
+      "relations": [
+        "体克用",
+        "体克用",
+        "体克用",
+        "体克用"
+      ],
+      "pure": false,
+      "mutual": [
+        "兑",
+        "乾"
+      ]
+    },
+    {
+      "hex": 48,
+      "k": 3,
+      "body": "巽",
+      "use": "坤",
+      "change": "艮",
+      "directions": [
+        "西南",
+        "东北"
+      ],
+      "relations": [
+        "体克用",
+        "体克用",
+        "体克用",
+        "体克用"
+      ],
+      "pure": false,
+      "mutual": [
+        "艮",
+        "坤"
+      ]
+    },
+    {
+      "hex": 51,
+      "k": 3,
+      "body": "巽",
+      "use": "兑",
+      "change": "乾",
+      "directions": [
+        "西",
+        "西北"
+      ],
+      "relations": [
+        "用克体",
+        "体克用",
+        "比和",
+        "用克体"
+      ],
+      "pure": false,
+      "mutual": [
+        "艮",
+        "震"
+      ]
+    },
+    {
+      "hex": 52,
+      "k": 3,
+      "body": "巽",
+      "use": "艮",
+      "change": "坤",
+      "directions": [
+        "东北",
+        "西南"
+      ],
+      "relations": [
+        "体克用",
+        "体生用",
+        "用生体",
+        "体克用"
+      ],
+      "pure": false,
+      "mutual": [
+        "离",
+        "坎"
+      ]
+    },
+    {
+      "hex": 55,
+      "k": 3,
+      "body": "巽",
+      "use": "乾",
+      "change": "兑",
+      "directions": [
+        "西北",
+        "西"
+      ],
+      "relations": [
+        "用克体",
+        "体生用",
+        "用克体",
+        "用克体"
+      ],
+      "pure": false,
+      "mutual": [
+        "离",
+        "兑"
+      ]
+    },
+    {
+      "hex": 56,
+      "k": 3,
+      "body": "乾",
+      "use": "坤",
+      "change": "艮",
+      "directions": [
+        "西南",
+        "东北"
+      ],
+      "relations": [
+        "用生体",
+        "体克用",
+        "用生体",
+        "用生体"
+      ],
+      "pure": false,
+      "mutual": [
+        "巽",
+        "艮"
+      ]
+    },
+    {
+      "hex": 56,
+      "k": 6,
+      "body": "坤",
+      "use": "乾",
+      "change": "兑",
+      "directions": [
+        "西北",
+        "西"
+      ],
+      "relations": [
+        "体生用",
+        "比和",
+        "用克体",
+        "体生用"
+      ],
+      "pure": false,
+      "mutual": [
+        "艮",
+        "巽"
+      ]
+    },
+    {
+      "hex": 57,
+      "k": 6,
+      "body": "震",
+      "use": "乾",
+      "change": "兑",
+      "directions": [
+        "西北",
+        "西"
+      ],
+      "relations": [
+        "用克体",
+        "体克用",
+        "比和",
+        "用克体"
+      ],
+      "pure": false,
+      "mutual": [
+        "艮",
+        "巽"
+      ]
+    },
+    {
+      "hex": 58,
+      "k": 6,
+      "body": "坎",
+      "use": "乾",
+      "change": "兑",
+      "directions": [
+        "西北",
+        "西"
+      ],
+      "relations": [
+        "用生体",
+        "体克用",
+        "体生用",
+        "用生体"
+      ],
+      "pure": false,
+      "mutual": [
+        "离",
+        "巽"
+      ]
+    },
+    {
+      "hex": 59,
+      "k": 3,
+      "body": "乾",
+      "use": "兑",
+      "change": "乾",
+      "directions": [
+        "西",
+        "西北"
+      ],
+      "relations": [
+        "比和",
+        "体克用",
+        "用克体",
+        "比和"
+      ],
+      "pure": false,
+      "mutual": [
+        "巽",
+        "离"
+      ]
+    },
+    {
+      "hex": 59,
+      "k": 6,
+      "body": "兑",
+      "use": "乾",
+      "change": "兑",
+      "directions": [
+        "西北",
+        "西"
+      ],
+      "relations": [
+        "比和",
+        "用克体",
+        "体克用",
+        "比和"
+      ],
+      "pure": false,
+      "mutual": [
+        "离",
+        "巽"
+      ]
+    },
+    {
+      "hex": 60,
+      "k": 3,
+      "body": "乾",
+      "use": "艮",
+      "change": "坤",
+      "directions": [
+        "东北",
+        "西南"
+      ],
+      "relations": [
+        "用生体",
+        "比和",
+        "体克用",
+        "用生体"
+      ],
+      "pure": false,
+      "mutual": [
+        "乾",
+        "巽"
+      ]
+    },
+    {
+      "hex": 60,
+      "k": 6,
+      "body": "艮",
+      "use": "乾",
+      "change": "兑",
+      "directions": [
+        "西北",
+        "西"
+      ],
+      "relations": [
+        "体生用",
+        "用克体",
+        "体生用",
+        "体生用"
+      ],
+      "pure": false,
+      "mutual": [
+        "巽",
+        "乾"
+      ]
+    },
+    {
+      "hex": 61,
+      "k": 6,
+      "body": "离",
+      "use": "乾",
+      "change": "兑",
+      "directions": [
+        "西北",
+        "西"
+      ],
+      "relations": [
+        "体克用",
+        "用生体",
+        "体克用",
+        "体克用"
+      ],
+      "pure": false,
+      "mutual": [
+        "巽",
+        "乾"
+      ]
+    },
+    {
+      "hex": 62,
+      "k": 6,
+      "body": "巽",
+      "use": "乾",
+      "change": "兑",
+      "directions": [
+        "西北",
+        "西"
+      ],
+      "relations": [
+        "用克体",
+        "用克体",
+        "用克体",
+        "用克体"
+      ],
+      "pure": false,
+      "mutual": [
+        "乾",
+        "乾"
+      ]
+    },
+    {
+      "hex": 63,
+      "k": 3,
+      "body": "乾",
+      "use": "乾",
+      "change": "兑",
+      "directions": [
+        "西北",
+        "西"
+      ],
+      "relations": [
+        "比和",
+        "比和",
+        "比和",
+        "比和"
+      ],
+      "pure": true,
+      "mutual": [
+        "乾",
+        "乾"
+      ]
+    },
+    {
+      "hex": 63,
+      "k": 6,
+      "body": "乾",
+      "use": "乾",
+      "change": "兑",
+      "directions": [
+        "西北",
+        "西"
+      ],
+      "relations": [
+        "比和",
+        "比和",
+        "比和",
+        "比和"
+      ],
+      "pure": true,
+      "mutual": [
+        "乾",
+        "乾"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "bindings",
+      "pass": true
+    },
+    {
+      "name": "tree complete",
+      "pass": true
+    },
+    {
+      "name": "old paths present",
+      "pass": true
+    },
+    {
+      "name": "new paths absent",
+      "pass": true
+    },
+    {
+      "name": "paths unique",
+      "pass": true
+    },
+    {
+      "name": "NEXT preserved",
+      "pass": true
+    },
+    {
+      "name": "source IDs unique",
+      "pass": true
+    },
+    {
+      "name": "80 open",
+      "pass": true
+    },
+    {
+      "name": "P0 preserved",
+      "pass": true
+    },
+    {
+      "name": "software unchanged",
+      "pass": true
+    },
+    {
+      "name": "cases untouched",
+      "pass": true
+    },
+    {
+      "name": "independent implementation agrees",
+      "pass": true
+    },
+    {
+      "name": "B038 counts",
+      "pass": true
+    },
+    {
+      "name": "four directed pairs",
+      "pass": true
+    },
+    {
+      "name": "all images and direction labels changed",
+      "pass": true
+    },
+    {
+      "name": "ordinary scope",
+      "pass": true
+    },
+    {
+      "name": "mutual differences",
+      "pass": true
+    },
+    {
+      "name": "sequence collisions",
+      "pass": true
+    },
+    {
+      "name": "no image claim",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "B038旧64不变与320改变不计新发现；本轮增量为条件子集的两互及信息损失分析。",
+    "0古籍影像，电子录文并非独立文本见证。",
+    "方位标签仅在采用后天方位参照时成立，不证明现实地点移动或占断。",
+    "完整NEXT工具层取得保留，未人工逐条复读历史任务或独立重算摘要；未改软件、私人书稿、案例或其他仓。"
+  ],
+  "next": "B505继续D/E/G核心研究：优先在高影响条款中选有新文献或可区分反例者，研究同关系异象时如何事前限定所问目标及候选类象、记录信息增量；先核B366/B363/B240等旧证，不重复64不变关系枚举；有独立早本新证才重开版本专题。完整旧NEXT、80开放、四P0、软件冻结、私人边界保留。"
+}
