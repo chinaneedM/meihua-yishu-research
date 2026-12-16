@@ -1,0 +1,512 @@
+{
+  "schema": "meihua-six-remainder-termination-and-japanese-witness-b496",
+  "date": "2026-12-16",
+  "prior": {
+    "head": "3454a4fe60f4cfb72aa391ec63bb160de55570af",
+    "tree": "5dc2ff30c2f09d93a04cb84bfd2d5aa54cf02372",
+    "ci": [
+      49575195939,
+      49575195979
+    ],
+    "recovery_job": 152651192689,
+    "receipt": {
+      "bindings": {
+        "docs/PROJECT-CURRENT-STATE-R1.json": "48e9118ab0efcb77c858cd8a92a60e4619b25b5b",
+        "docs/OPEN-QUESTIONS-R1.json": "f73cd6c020f23cf88674224288ecfcb5e10ac9ab",
+        "docs/SOURCE-REGISTRY-R1.json": "d3fce8662003bd5775cedfdb0fa08b0250d99664",
+        "docs/CASE-REGISTRY-R1.json": "b1e3250a8b29a1613baff0b0aedfc668c157ae29",
+        "docs/PROJECT-CHARTER-R1.md": "4bcc6c336c61e3801515d3f69e7e71aeb405e857",
+        "docs/RESEARCH-ROADMAP-R1.md": "27b564980806abe7e034372f1a3a3289564f8cf1",
+        "docs/PROJECT-CONTINUITY-PROTOCOL-R1.md": "a0a59ba07ae7fee1621599f977cc3f545068949c",
+        "docs/PROJECT-CONTINUITY-PROTOCOL-R2.md": "3c7a17792a416ba7d128b5be6735528d90a4eb27"
+      },
+      "next_sha256": "8c490305c0ec145a84f87a07cddbeb1ec691e26af22c31f0b414872b7c45f548",
+      "next_codepoints": 59190,
+      "scope": "PATH_IDENTITY_LEDGER_COUNTS_AND_NEXT_DIGEST_ONLY"
+    }
+  },
+  "dependencies": [
+    "B100",
+    "B128",
+    "B175",
+    "B435",
+    "B468",
+    "B491",
+    "B495"
+  ],
+  "correction": "B495证据勘误：该轮可见工具记录仅仓库连接器，未见其所报web回执，撤回当轮三幅庆应影像、一个新增来源实取及八旧来源外部复核计数；登记及原批历史记录保留。B496实际web重获庆应馆目turn829229view0、41页PDF turn642743view2，零基29/30/31 turn370788view3/4/5（2补验1邻篇）；另实际取得《唐六典》通行turn642743view0 L213–214、四库turn642743view1 L318–323及梅花卷二turn797268view1 L55–82。四法三式九事项、太一/太乙、避魂/游魂、刻十二神/刻十二辰及十八占目录本轮实核；九类主题对应是研究者归纳，非传承证据。六壬SESSION-2329跨库记录确有旧连接器回执，不撤销其仓库读取事实。B495其余声称复验的旧来源尚无本轮对应外部正文，不倒填旧轮。",
+  "summary": "B496回D域Q0007，实核庆应PDF零基5/6 turn370788view1/2及维基卷一turn443752view0 L242–252。庆应页六右末、页七右首连续八除明示八整为坤；六除文有‘如不滿六止用此數’、‘如過六數’及‘直除盡六數以零為爻’（暂读），恰六等号仍无单列说明；零/余为历史余数用语，不可直接等同现代数值0。新定向发现既登记1851马场《聚類参考梅花心易掌中指南》卷三PDF第51页提取层 turn370788view0 L1594–1603列1至6余数及第六爻，但原PDF直开、原页截图、Commons页码入口均失败；同一1851实物馆目turn459409view0 L121–127，1751早稻田及东北大学馆目另核，不是目标正文、不能证明1697原刊或明代旧本明文取整六。比较整数正值域两个停止条件：r>6才减6与r>=6才减6，前者1..6、后者0..5；1..48中40同、8整六分歧；原始0不属正值域，独立标未知/拒绝，不得因余数为0自动当原始0。以声明的第六爻规范化候选与数学余数分离，不新增断法，不改软件。",
+  "evidence": {
+    "keio": {
+      "catalog": "turn829229view0",
+      "pdf": "turn642743view2",
+      "pages": [
+        {
+          "zero_based": 5,
+          "ref": "turn370788view1",
+          "role": "target_neighbour_eight"
+        },
+        {
+          "zero_based": 6,
+          "ref": "turn370788view2",
+          "role": "target_six"
+        },
+        {
+          "zero_based": 29,
+          "ref": "turn370788view3",
+          "role": "repair"
+        },
+        {
+          "zero_based": 30,
+          "ref": "turn370788view4",
+          "role": "repair"
+        },
+        {
+          "zero_based": 31,
+          "ref": "turn370788view5",
+          "role": "context"
+        }
+      ]
+    },
+    "meihua": "turn443752view0 L242–252",
+    "taibu": [
+      "turn642743view0 L213–214",
+      "turn642743view1 L318–323"
+    ],
+    "japanese": {
+      "source": "MH-S-0231",
+      "catalog": "turn459409view0 L121–127",
+      "extraction": "turn370788view0 L1594–1603",
+      "page_candidate": 51,
+      "actual_image": false,
+      "failures": [
+        "turn327779view0",
+        "turn357227view0",
+        "turn357227view1",
+        "turn424920view0",
+        "turn804760view0"
+      ],
+      "other_catalogues": [
+        "turn468540view0",
+        "turn459409view1",
+        "turn459409view2"
+      ]
+    }
+  },
+  "comparison": {
+    "text_scope": [
+      "八整明确坤",
+      "六不足六/超过六两段不直接覆盖等号",
+      "零数历史词义待训诂",
+      "日本后出本提取层列第六余数，未获图"
+    ],
+    "positive_domain": [
+      {
+        "total": 1,
+        "positiveStop": 1,
+        "euclideanStop": 1,
+        "disagree": false
+      },
+      {
+        "total": 2,
+        "positiveStop": 2,
+        "euclideanStop": 2,
+        "disagree": false
+      },
+      {
+        "total": 3,
+        "positiveStop": 3,
+        "euclideanStop": 3,
+        "disagree": false
+      },
+      {
+        "total": 4,
+        "positiveStop": 4,
+        "euclideanStop": 4,
+        "disagree": false
+      },
+      {
+        "total": 5,
+        "positiveStop": 5,
+        "euclideanStop": 5,
+        "disagree": false
+      },
+      {
+        "total": 6,
+        "positiveStop": 6,
+        "euclideanStop": 0,
+        "disagree": true
+      },
+      {
+        "total": 7,
+        "positiveStop": 1,
+        "euclideanStop": 1,
+        "disagree": false
+      },
+      {
+        "total": 8,
+        "positiveStop": 2,
+        "euclideanStop": 2,
+        "disagree": false
+      },
+      {
+        "total": 9,
+        "positiveStop": 3,
+        "euclideanStop": 3,
+        "disagree": false
+      },
+      {
+        "total": 10,
+        "positiveStop": 4,
+        "euclideanStop": 4,
+        "disagree": false
+      },
+      {
+        "total": 11,
+        "positiveStop": 5,
+        "euclideanStop": 5,
+        "disagree": false
+      },
+      {
+        "total": 12,
+        "positiveStop": 6,
+        "euclideanStop": 0,
+        "disagree": true
+      },
+      {
+        "total": 13,
+        "positiveStop": 1,
+        "euclideanStop": 1,
+        "disagree": false
+      },
+      {
+        "total": 14,
+        "positiveStop": 2,
+        "euclideanStop": 2,
+        "disagree": false
+      },
+      {
+        "total": 15,
+        "positiveStop": 3,
+        "euclideanStop": 3,
+        "disagree": false
+      },
+      {
+        "total": 16,
+        "positiveStop": 4,
+        "euclideanStop": 4,
+        "disagree": false
+      },
+      {
+        "total": 17,
+        "positiveStop": 5,
+        "euclideanStop": 5,
+        "disagree": false
+      },
+      {
+        "total": 18,
+        "positiveStop": 6,
+        "euclideanStop": 0,
+        "disagree": true
+      },
+      {
+        "total": 19,
+        "positiveStop": 1,
+        "euclideanStop": 1,
+        "disagree": false
+      },
+      {
+        "total": 20,
+        "positiveStop": 2,
+        "euclideanStop": 2,
+        "disagree": false
+      },
+      {
+        "total": 21,
+        "positiveStop": 3,
+        "euclideanStop": 3,
+        "disagree": false
+      },
+      {
+        "total": 22,
+        "positiveStop": 4,
+        "euclideanStop": 4,
+        "disagree": false
+      },
+      {
+        "total": 23,
+        "positiveStop": 5,
+        "euclideanStop": 5,
+        "disagree": false
+      },
+      {
+        "total": 24,
+        "positiveStop": 6,
+        "euclideanStop": 0,
+        "disagree": true
+      },
+      {
+        "total": 25,
+        "positiveStop": 1,
+        "euclideanStop": 1,
+        "disagree": false
+      },
+      {
+        "total": 26,
+        "positiveStop": 2,
+        "euclideanStop": 2,
+        "disagree": false
+      },
+      {
+        "total": 27,
+        "positiveStop": 3,
+        "euclideanStop": 3,
+        "disagree": false
+      },
+      {
+        "total": 28,
+        "positiveStop": 4,
+        "euclideanStop": 4,
+        "disagree": false
+      },
+      {
+        "total": 29,
+        "positiveStop": 5,
+        "euclideanStop": 5,
+        "disagree": false
+      },
+      {
+        "total": 30,
+        "positiveStop": 6,
+        "euclideanStop": 0,
+        "disagree": true
+      },
+      {
+        "total": 31,
+        "positiveStop": 1,
+        "euclideanStop": 1,
+        "disagree": false
+      },
+      {
+        "total": 32,
+        "positiveStop": 2,
+        "euclideanStop": 2,
+        "disagree": false
+      },
+      {
+        "total": 33,
+        "positiveStop": 3,
+        "euclideanStop": 3,
+        "disagree": false
+      },
+      {
+        "total": 34,
+        "positiveStop": 4,
+        "euclideanStop": 4,
+        "disagree": false
+      },
+      {
+        "total": 35,
+        "positiveStop": 5,
+        "euclideanStop": 5,
+        "disagree": false
+      },
+      {
+        "total": 36,
+        "positiveStop": 6,
+        "euclideanStop": 0,
+        "disagree": true
+      },
+      {
+        "total": 37,
+        "positiveStop": 1,
+        "euclideanStop": 1,
+        "disagree": false
+      },
+      {
+        "total": 38,
+        "positiveStop": 2,
+        "euclideanStop": 2,
+        "disagree": false
+      },
+      {
+        "total": 39,
+        "positiveStop": 3,
+        "euclideanStop": 3,
+        "disagree": false
+      },
+      {
+        "total": 40,
+        "positiveStop": 4,
+        "euclideanStop": 4,
+        "disagree": false
+      },
+      {
+        "total": 41,
+        "positiveStop": 5,
+        "euclideanStop": 5,
+        "disagree": false
+      },
+      {
+        "total": 42,
+        "positiveStop": 6,
+        "euclideanStop": 0,
+        "disagree": true
+      },
+      {
+        "total": 43,
+        "positiveStop": 1,
+        "euclideanStop": 1,
+        "disagree": false
+      },
+      {
+        "total": 44,
+        "positiveStop": 2,
+        "euclideanStop": 2,
+        "disagree": false
+      },
+      {
+        "total": 45,
+        "positiveStop": 3,
+        "euclideanStop": 3,
+        "disagree": false
+      },
+      {
+        "total": 46,
+        "positiveStop": 4,
+        "euclideanStop": 4,
+        "disagree": false
+      },
+      {
+        "total": 47,
+        "positiveStop": 5,
+        "euclideanStop": 5,
+        "disagree": false
+      },
+      {
+        "total": 48,
+        "positiveStop": 6,
+        "euclideanStop": 0,
+        "disagree": true
+      }
+    ],
+    "boundary": [
+      {
+        "n": 0,
+        "positiveStop": null,
+        "euclideanRemainder": 0,
+        "eligibility": "原始零非正整数总数；历史资格未定"
+      },
+      {
+        "n": 6,
+        "positiveStop": 6,
+        "euclideanRemainder": 0,
+        "eligibility": "原文不滿/過六等号待证"
+      },
+      {
+        "n": 12,
+        "positiveStop": 6,
+        "euclideanRemainder": 0,
+        "eligibility": "重复减法停止条件待证"
+      }
+    ],
+    "counts": {
+      "same": 40,
+      "different": 8
+    },
+    "interpretation": "条件计算仅说明停止语义，不证明占验、古法或书籍传承。既有余零研究不重计为新规则。"
+  },
+  "checks": [
+    {
+      "name": "exact head binding",
+      "pass": true
+    },
+    {
+      "name": "NEXT length",
+      "pass": true
+    },
+    {
+      "name": "tree complete",
+      "pass": true
+    },
+    {
+      "name": "all parent paths exist",
+      "pass": true
+    },
+    {
+      "name": "work paths unique",
+      "pass": true
+    },
+    {
+      "name": "source count unchanged",
+      "pass": true
+    },
+    {
+      "name": "source IDs unique",
+      "pass": true
+    },
+    {
+      "name": "80 open",
+      "pass": true
+    },
+    {
+      "name": "P0 unchanged",
+      "pass": true
+    },
+    {
+      "name": "four question updates",
+      "pass": true
+    },
+    {
+      "name": "cases unchanged",
+      "pass": true
+    },
+    {
+      "name": "software unchanged",
+      "pass": true
+    },
+    {
+      "name": "old NEXT preserved",
+      "pass": true
+    },
+    {
+      "name": "positive domain size",
+      "pass": true
+    },
+    {
+      "name": "positive stop in 1..6",
+      "pass": true
+    },
+    {
+      "name": "euclidean stop in 0..5",
+      "pass": true
+    },
+    {
+      "name": "positive stop formula",
+      "pass": true
+    },
+    {
+      "name": "euclidean formula",
+      "pass": true
+    },
+    {
+      "name": "eight exact multiples differ",
+      "pass": true
+    },
+    {
+      "name": "40 nonmultiples agree",
+      "pass": true
+    },
+    {
+      "name": "raw zero kept outside positive domain",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "同一庆应写本已登记，五幅本轮实取仅两目标、两补验、一上下文，非新版本。",
+    "马场1851提取层非目验，且后出见证不能反证宋代作者或较早抄本；1751馆目不等已核正文。",
+    "完整NEXT原样保留并核码点，未独立重算摘要、未逐项复读所有历史尾项。B495旧证据计数勘误与实际恢复分开。",
+    "无新来源登记、规则、案例、软件或私人书稿变更。"
+  ],
+  "next": "B497回D/E/F/G其他高影响未决；整六仅在取得马场卷三目标原页、独立早期传本明文或实际整除卦例时重开，禁止重复失败PDF入口和既有枚举。保留B496提取层线索、古本等号疑点与B495勘误范围；全部旧NEXT、80开放、四P0、软件冻结、隐私边界保留。"
+}
