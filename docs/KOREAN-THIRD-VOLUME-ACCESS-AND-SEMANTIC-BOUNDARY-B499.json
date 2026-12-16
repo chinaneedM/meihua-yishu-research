@@ -1,0 +1,175 @@
+{
+  "schema": "meihua-korean-third-volume-access-and-semantic-boundary-b499",
+  "date": "2026-12-16",
+  "prior": {
+    "head": "df447bb394b6469bd1d78195bea7a46a1fa299b2",
+    "tree": "dafe893ecc19d6a17a9545a1d77fe23c90024b7a",
+    "ci": [
+      49712641501,
+      49712641579
+    ],
+    "recovery_job": 153136619636,
+    "receipt": {
+      "next_sha256": "c2e12b9aae8dffd8315598693d8cd962165b01272b07dc65773f3e4c5b6b17ef",
+      "next_codepoints": 61980,
+      "paths": 1069,
+      "scope": "PATH_IDENTITY_LEDGER_COUNTS_AND_NEXT_DIGEST_ONLY"
+    }
+  },
+  "dependencies": [
+    "B102",
+    "B160",
+    "B161",
+    "B421",
+    "B464",
+    "B469"
+  ],
+  "summary": "B499实获韩国第三册Commons逐页500px预览：物理1封面模糊（上下文）、物理2印1卷四开篇、物理3印2指迷赋起（2目标新页）。同馆KOL000021702、5卷3册、96页；整PDF失败，非全册或独立谱系。文明卷四印1/2（零基144/145）两对照原页及集成艺术典747录文L215/221实核。先后天在卷四序按有事始占/仓卒触物表述，而卷二先后天论另按数卦先后及用辞，两个语义轴不强同；卷四方位列前离后坎左震右兑左角艮右角乾及乾旁角坤，共七卦名、未列巽；韩国印1暂读乾右角，文明与集成作乾左角，保留异文和原点未定，不补八方。指迷赋两印及集成有先问人五行再看笔画的次序，与普通起卦输入、体用及月令分别登记，不推个体属性。卷四序与指迷赋的近文支持进一步汇编史对校，不裁直接传承、年代、作者或预测效验。",
+  "evidence": {
+    "korean_catalog": "turn742759view0 L107–134; turn300806view1 L124–143",
+    "korean_images": [
+      {
+        "physical": 1,
+        "ref": "turn300806view0",
+        "role": "context_cover_illegible"
+      },
+      {
+        "physical": 2,
+        "printed": 1,
+        "ref": "turn315242view0",
+        "role": "target_new"
+      },
+      {
+        "physical": 3,
+        "printed": 2,
+        "ref": "turn143410view1",
+        "role": "target_new"
+      }
+    ],
+    "civilization_pdf": "turn126792view0",
+    "civilization_images": [
+      {
+        "zero_based": 144,
+        "printed": 1,
+        "ref": "turn298656view2"
+      },
+      {
+        "zero_based": 145,
+        "printed": 2,
+        "ref": "turn298656view3"
+      }
+    ],
+    "compendium": "turn298656view0 L215,221",
+    "volume2": "turn298656view1 L206 (定位); turn131379view1 L567–577 (体用参照)",
+    "failures": [
+      "turn952909view0 原始PDF",
+      "turn143410view0 维基卷四",
+      "turn126792view1 易学网正文"
+    ],
+    "resume": "turn143410view2 physical4 page navigation; preview not yet opened"
+  },
+  "comparisons": [
+    {
+      "axis": "先后天",
+      "korean": "印1 已露之機/未成之兆；有事始占/仓卒触物",
+      "civilization": "印1同主要读法",
+      "compendium": "L215同主要读法",
+      "boundary": "卷二数卦先后与用辞为另一轴；不定优先"
+    },
+    {
+      "axis": "方位",
+      "korean": "印1 乾右角暂读",
+      "civilization": "印1 乾左角",
+      "compendium": "L215 乾左角",
+      "boundary": "仅七卦名，未列巽；原点、左右及补位均未裁"
+    },
+    {
+      "axis": "相字输入",
+      "korean": "印2 先問人之五行 次看人之筆畫",
+      "civilization": "印2同主要读法",
+      "compendium": "L221同主要读法",
+      "boundary": "人与笔画是不同输入，不补生日、体用角色或权重"
+    },
+    {
+      "axis": "文献关系",
+      "korean": "卷四开篇及指迷赋相邻",
+      "civilization": "同相邻结构",
+      "compendium": "拆字数序、指迷赋相邻",
+      "boundary": "文本近似非直接传承或同作者证明"
+    }
+  ],
+  "checks": [
+    {
+      "name": "parent file bindings",
+      "pass": true
+    },
+    {
+      "name": "tree complete",
+      "pass": true
+    },
+    {
+      "name": "all old work paths exist",
+      "pass": true
+    },
+    {
+      "name": "new paths absent",
+      "pass": true
+    },
+    {
+      "name": "work paths unique",
+      "pass": true
+    },
+    {
+      "name": "old NEXT preserved",
+      "pass": true
+    },
+    {
+      "name": "sources retained unique",
+      "pass": true
+    },
+    {
+      "name": "questions retained unique",
+      "pass": true
+    },
+    {
+      "name": "open count",
+      "pass": true
+    },
+    {
+      "name": "P0 unchanged",
+      "pass": true
+    },
+    {
+      "name": "software unchanged",
+      "pass": true
+    },
+    {
+      "name": "cases not edited",
+      "pass": true
+    },
+    {
+      "name": "target Korean distinct",
+      "pass": true
+    },
+    {
+      "name": "directions seven unique and missing xun",
+      "pass": true
+    },
+    {
+      "name": "new and comparison images distinct",
+      "pass": true
+    },
+    {
+      "name": "four comparison axes distinct",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "第三册2目标页为新获预览，不是新独立版本；封面不可辨，整PDF未取得。",
+    "韩国乾右角为低分辨率暂读；未裁巽缺文及原始字。",
+    "集成仅电子录文，未核原刊；共同文本不证直接传承。",
+    "完整NEXT已工具层读取并原样保留，未逐项人工重读历史任务或独立重算摘要；首次恢复回显超限，后续定向恢复，不作CHAT稳定验收。",
+    "未新核私人原稿、未改软件，无效验或新断法。"
+  ],
+  "next": "B500优先沿韩国第二册卷三或第三册卷四五的合法逐页入口，定向比较高影响文本异文与核心D/E/G术语；第三册从物理4续接仅择有新证据的关键页，不做全册无边界逐页扩张。重点核卷二/四先后天含义、乾左/右角及漏巽是否有独立早本支持；保持Q0001、Q0034、Q0042、Q0050开放，四P0、旧NEXT、软件冻结、私人材料边界不变。"
+}
