@@ -1,0 +1,868 @@
+{
+  "schema": "MH-QUESTION-BOUND-CONTRASTIVE-IMAGE-INFORMATION-B505",
+  "date": "2026-12-16",
+  "base": {
+    "head": "727f34b0a25bad36b8f37253a7c04d1b7cdd8fdb",
+    "tree": "6c8ccb314c333b5fb67e00e2faf732c1757d6109",
+    "treeEvidence": "精确HEAD恢复job153151794595实读回执；1081工作路径存在性已由CI核对；本工具未取得完整树列表。",
+    "priorCI": [
+      49717218762,
+      49717218683
+    ]
+  },
+  "dependencies": [
+    "B240",
+    "B363",
+    "B366",
+    "B504"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "images": [
+        {
+          "index": 67,
+          "printed": 14,
+          "ref": "turn424950view1",
+          "scope": "饮食目标及席上人、求名任职方道"
+        },
+        {
+          "index": 70,
+          "printed": 17,
+          "ref": "turn424950view0",
+          "scope": "失物所在与坤艮场所语词"
+        }
+      ]
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "refs": [
+        "turn711774view0",
+        "turn758598view0",
+        "turn758598view1"
+      ],
+      "locator": "L185–206、319–374"
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+      "refs": [
+        "turn758598view2",
+        "turn758598view3"
+      ],
+      "locator": "L531–620、890–910"
+    }
+  ],
+  "readings": [
+    "论理诀和玄机允许按所问情境变通，非唯一类象或无约束事后选择的明示授权。",
+    "求名任职方道与日期、人事；失物所在与可寻迟得是不同目标；饮食所食与互卦人物另分。",
+    "坤土窖穴藏、艮藏土穴，合并成土穴类仅是本批合成粗粒度编码；田野、仓廪、稼穑、瓦方器、山林、道路边、岩石旁均为选取的粗粒度示意非完备类别。",
+    "文明公廨/维基公榭为既有异文，不重计。"
+  ],
+  "contract": {
+    "status": "研究候选，不采为断法",
+    "A": "固定原用与同五行的另一个经卦之条件类象候选比较臂；非将原用擅作古法变卦位置。",
+    "B": "固定变用条件候选比较臂。",
+    "C": "独立于卦象的事前情境候选集合，仅合成示例。",
+    "eligibility": [
+      "同一事前目标",
+      "槽位已定",
+      "方位参照已定（空间/方向任务适用）",
+      "同粒度",
+      "冻结候选及评分规则",
+      "独立可知反馈"
+    ],
+    "result": "A/B四格与C/B四格并列，覆盖与精度、候选数、基线信息、弃断/未知均独立；不能据覆盖增加证明准确率增加。"
+  },
+  "fixtures": [
+    {
+      "id": "F01",
+      "task": "任职方道标签",
+      "A": [
+        "西北"
+      ],
+      "B": [
+        "西"
+      ],
+      "C": [
+        "西北",
+        "西"
+      ],
+      "y": "西北",
+      "expected": "A_only",
+      "selectorFixed": true,
+      "sameEndpoint": true,
+      "anchorFixed": true,
+      "frozen": true,
+      "comparablePrecision": true,
+      "known": true,
+      "actual": "A_only",
+      "secondImplementation": "A_only",
+      "eligible": true,
+      "contextMembership": true,
+      "changedCandidateMembership": false,
+      "relativeToContext": "context_only_covers",
+      "setSizes": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "F02",
+      "task": "任职方道标签",
+      "A": [
+        "西北"
+      ],
+      "B": [
+        "西"
+      ],
+      "C": [
+        "西北",
+        "西"
+      ],
+      "y": "西",
+      "expected": "B_only",
+      "selectorFixed": true,
+      "sameEndpoint": true,
+      "anchorFixed": true,
+      "frozen": true,
+      "comparablePrecision": true,
+      "known": true,
+      "actual": "B_only",
+      "secondImplementation": "B_only",
+      "eligible": true,
+      "contextMembership": true,
+      "changedCandidateMembership": true,
+      "relativeToContext": "both_cover",
+      "setSizes": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "F03",
+      "task": "任职方道标签",
+      "A": [
+        "西南"
+      ],
+      "B": [
+        "东北"
+      ],
+      "C": [
+        "西南",
+        "东北"
+      ],
+      "y": "西南",
+      "expected": "A_only",
+      "selectorFixed": true,
+      "sameEndpoint": true,
+      "anchorFixed": true,
+      "frozen": true,
+      "comparablePrecision": true,
+      "known": true,
+      "actual": "A_only",
+      "secondImplementation": "A_only",
+      "eligible": true,
+      "contextMembership": true,
+      "changedCandidateMembership": false,
+      "relativeToContext": "context_only_covers",
+      "setSizes": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "F04",
+      "task": "任职方道标签",
+      "A": [
+        "西南"
+      ],
+      "B": [
+        "东北"
+      ],
+      "C": [
+        "西南",
+        "东北"
+      ],
+      "y": "东北",
+      "expected": "B_only",
+      "selectorFixed": true,
+      "sameEndpoint": true,
+      "anchorFixed": true,
+      "frozen": true,
+      "comparablePrecision": true,
+      "known": true,
+      "actual": "B_only",
+      "secondImplementation": "B_only",
+      "eligible": true,
+      "contextMembership": true,
+      "changedCandidateMembership": true,
+      "relativeToContext": "both_cover",
+      "setSizes": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "F05",
+      "task": "任职方道标签",
+      "A": [
+        "西南"
+      ],
+      "B": [
+        "东北"
+      ],
+      "C": [
+        "西南",
+        "东北"
+      ],
+      "y": "南",
+      "expected": "neither",
+      "selectorFixed": true,
+      "sameEndpoint": true,
+      "anchorFixed": true,
+      "frozen": true,
+      "comparablePrecision": true,
+      "known": true,
+      "actual": "neither",
+      "secondImplementation": "neither",
+      "eligible": true,
+      "contextMembership": false,
+      "changedCandidateMembership": false,
+      "relativeToContext": "neither_covers",
+      "setSizes": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "F06",
+      "task": "合成场所粗类",
+      "A": [
+        "田野类",
+        "仓廪类",
+        "稼穑类",
+        "土穴类",
+        "瓦方器类"
+      ],
+      "B": [
+        "山林类",
+        "道路边类",
+        "岩石旁类",
+        "土穴类"
+      ],
+      "C": [
+        "土穴类",
+        "仓廪类"
+      ],
+      "y": "土穴类",
+      "expected": "both",
+      "selectorFixed": true,
+      "sameEndpoint": true,
+      "anchorFixed": true,
+      "frozen": true,
+      "comparablePrecision": true,
+      "known": true,
+      "actual": "both",
+      "secondImplementation": "both",
+      "eligible": true,
+      "contextMembership": true,
+      "changedCandidateMembership": true,
+      "relativeToContext": "both_cover",
+      "setSizes": [
+        5,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "F07",
+      "task": "合成场所粗类",
+      "A": [
+        "田野类",
+        "仓廪类",
+        "稼穑类",
+        "土穴类",
+        "瓦方器类"
+      ],
+      "B": [
+        "山林类",
+        "道路边类",
+        "岩石旁类",
+        "土穴类"
+      ],
+      "C": [
+        "土穴类",
+        "仓廪类"
+      ],
+      "y": "仓廪类",
+      "expected": "A_only",
+      "selectorFixed": true,
+      "sameEndpoint": true,
+      "anchorFixed": true,
+      "frozen": true,
+      "comparablePrecision": true,
+      "known": true,
+      "actual": "A_only",
+      "secondImplementation": "A_only",
+      "eligible": true,
+      "contextMembership": true,
+      "changedCandidateMembership": false,
+      "relativeToContext": "context_only_covers",
+      "setSizes": [
+        5,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "F08",
+      "task": "合成场所粗类",
+      "A": [
+        "田野类",
+        "仓廪类",
+        "稼穑类",
+        "土穴类",
+        "瓦方器类"
+      ],
+      "B": [
+        "山林类",
+        "道路边类",
+        "岩石旁类",
+        "土穴类"
+      ],
+      "C": [
+        "土穴类",
+        "仓廪类"
+      ],
+      "y": "道路边类",
+      "expected": "B_only",
+      "selectorFixed": true,
+      "sameEndpoint": true,
+      "anchorFixed": true,
+      "frozen": true,
+      "comparablePrecision": true,
+      "known": true,
+      "actual": "B_only",
+      "secondImplementation": "B_only",
+      "eligible": true,
+      "contextMembership": false,
+      "changedCandidateMembership": true,
+      "relativeToContext": "changed_only_covers",
+      "setSizes": [
+        5,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "F09",
+      "task": "合成场所粗类",
+      "A": [
+        "田野类",
+        "仓廪类",
+        "稼穑类",
+        "土穴类",
+        "瓦方器类"
+      ],
+      "B": [
+        "山林类",
+        "道路边类",
+        "岩石旁类",
+        "土穴类"
+      ],
+      "C": [
+        "土穴类",
+        "仓廪类"
+      ],
+      "y": "水边类",
+      "expected": "neither",
+      "selectorFixed": true,
+      "sameEndpoint": true,
+      "anchorFixed": true,
+      "frozen": true,
+      "comparablePrecision": true,
+      "known": true,
+      "actual": "neither",
+      "secondImplementation": "neither",
+      "eligible": true,
+      "contextMembership": false,
+      "changedCandidateMembership": false,
+      "relativeToContext": "neither_covers",
+      "setSizes": [
+        5,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "F10",
+      "task": "合成场所粗类",
+      "A": [
+        "田野类",
+        "仓廪类",
+        "稼穑类",
+        "土穴类",
+        "瓦方器类"
+      ],
+      "B": [
+        "山林类",
+        "道路边类",
+        "岩石旁类",
+        "土穴类"
+      ],
+      "C": [
+        "土穴类",
+        "仓廪类"
+      ],
+      "y": null,
+      "expected": "unknown",
+      "selectorFixed": true,
+      "sameEndpoint": true,
+      "anchorFixed": true,
+      "frozen": true,
+      "comparablePrecision": true,
+      "known": false,
+      "actual": "unknown",
+      "secondImplementation": "unknown",
+      "eligible": false,
+      "contextMembership": null,
+      "changedCandidateMembership": null,
+      "relativeToContext": null,
+      "setSizes": [
+        5,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "F11",
+      "task": "任职方道标签",
+      "A": [
+        "西南"
+      ],
+      "B": [
+        "东北"
+      ],
+      "C": [
+        "西南",
+        "东北"
+      ],
+      "y": "东北",
+      "expected": "anchor_unresolved",
+      "selectorFixed": true,
+      "sameEndpoint": true,
+      "anchorFixed": false,
+      "frozen": true,
+      "comparablePrecision": true,
+      "known": true,
+      "actual": "anchor_unresolved",
+      "secondImplementation": "anchor_unresolved",
+      "eligible": false,
+      "contextMembership": null,
+      "changedCandidateMembership": null,
+      "relativeToContext": null,
+      "setSizes": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "F12",
+      "task": "任职方道标签",
+      "A": [
+        "西南"
+      ],
+      "B": [
+        "东北"
+      ],
+      "C": [
+        "西南",
+        "东北"
+      ],
+      "y": "东北",
+      "expected": "selector_unresolved",
+      "selectorFixed": false,
+      "sameEndpoint": true,
+      "anchorFixed": true,
+      "frozen": true,
+      "comparablePrecision": true,
+      "known": true,
+      "actual": "selector_unresolved",
+      "secondImplementation": "selector_unresolved",
+      "eligible": false,
+      "contextMembership": null,
+      "changedCandidateMembership": null,
+      "relativeToContext": null,
+      "setSizes": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "F13",
+      "task": "任职方道对物件方道（错误混合）",
+      "A": [
+        "西南"
+      ],
+      "B": [
+        "东北"
+      ],
+      "C": [
+        "西南",
+        "东北"
+      ],
+      "y": "东北",
+      "expected": "endpoint_mismatch",
+      "selectorFixed": true,
+      "sameEndpoint": false,
+      "anchorFixed": true,
+      "frozen": true,
+      "comparablePrecision": true,
+      "known": true,
+      "actual": "endpoint_mismatch",
+      "secondImplementation": "endpoint_mismatch",
+      "eligible": false,
+      "contextMembership": null,
+      "changedCandidateMembership": null,
+      "relativeToContext": null,
+      "setSizes": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "F14",
+      "task": "合成场所粗类",
+      "A": [
+        "田野类",
+        "仓廪类",
+        "稼穑类",
+        "土穴类",
+        "瓦方器类"
+      ],
+      "B": [
+        "山林类",
+        "道路边类",
+        "岩石旁类",
+        "土穴类"
+      ],
+      "C": [
+        "土穴类",
+        "仓廪类"
+      ],
+      "y": "道路边类",
+      "expected": "not_frozen",
+      "selectorFixed": true,
+      "sameEndpoint": true,
+      "anchorFixed": true,
+      "frozen": false,
+      "comparablePrecision": true,
+      "known": true,
+      "actual": "not_frozen",
+      "secondImplementation": "not_frozen",
+      "eligible": false,
+      "contextMembership": null,
+      "changedCandidateMembership": null,
+      "relativeToContext": null,
+      "setSizes": [
+        5,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "F15",
+      "task": "具体场所对粗类",
+      "A": [
+        "田野类",
+        "仓廪类",
+        "稼穑类",
+        "土穴类",
+        "瓦方器类"
+      ],
+      "B": [
+        "山林类",
+        "道路边类",
+        "岩石旁类",
+        "土穴类"
+      ],
+      "C": [
+        "土穴类",
+        "仓廪类"
+      ],
+      "y": "土穴类",
+      "expected": "precision_mismatch",
+      "selectorFixed": true,
+      "sameEndpoint": true,
+      "anchorFixed": true,
+      "frozen": true,
+      "comparablePrecision": false,
+      "known": true,
+      "actual": "precision_mismatch",
+      "secondImplementation": "precision_mismatch",
+      "eligible": false,
+      "contextMembership": null,
+      "changedCandidateMembership": null,
+      "relativeToContext": null,
+      "setSizes": [
+        5,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "F16",
+      "task": "任职方道标签",
+      "A": [
+        "东北"
+      ],
+      "B": [
+        "西南"
+      ],
+      "C": [
+        "东北"
+      ],
+      "y": "西南",
+      "expected": "B_only",
+      "selectorFixed": true,
+      "sameEndpoint": true,
+      "anchorFixed": true,
+      "frozen": true,
+      "comparablePrecision": true,
+      "known": true,
+      "actual": "B_only",
+      "secondImplementation": "B_only",
+      "eligible": true,
+      "contextMembership": false,
+      "changedCandidateMembership": true,
+      "relativeToContext": "changed_only_covers",
+      "setSizes": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "F17",
+      "task": "合成场所粗类",
+      "A": [
+        "土穴类"
+      ],
+      "B": [
+        "土穴类"
+      ],
+      "C": [
+        "土穴类"
+      ],
+      "y": "土穴类",
+      "expected": "both",
+      "selectorFixed": true,
+      "sameEndpoint": true,
+      "anchorFixed": true,
+      "frozen": true,
+      "comparablePrecision": true,
+      "known": true,
+      "actual": "both",
+      "secondImplementation": "both",
+      "eligible": true,
+      "contextMembership": true,
+      "changedCandidateMembership": true,
+      "relativeToContext": "both_cover",
+      "setSizes": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "F18",
+      "task": "合成场所粗类",
+      "A": [
+        "田野类",
+        "仓廪类",
+        "稼穑类",
+        "土穴类",
+        "瓦方器类"
+      ],
+      "B": [
+        "山林类",
+        "道路边类",
+        "岩石旁类",
+        "土穴类"
+      ],
+      "C": [
+        "水边类"
+      ],
+      "y": "水边类",
+      "expected": "neither",
+      "selectorFixed": true,
+      "sameEndpoint": true,
+      "anchorFixed": true,
+      "frozen": true,
+      "comparablePrecision": true,
+      "known": true,
+      "actual": "neither",
+      "secondImplementation": "neither",
+      "eligible": true,
+      "contextMembership": true,
+      "changedCandidateMembership": false,
+      "relativeToContext": "context_only_covers",
+      "setSizes": [
+        5,
+        4,
+        1
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "F01",
+      "pass": true
+    },
+    {
+      "name": "F02",
+      "pass": true
+    },
+    {
+      "name": "F03",
+      "pass": true
+    },
+    {
+      "name": "F04",
+      "pass": true
+    },
+    {
+      "name": "F05",
+      "pass": true
+    },
+    {
+      "name": "F06",
+      "pass": true
+    },
+    {
+      "name": "F07",
+      "pass": true
+    },
+    {
+      "name": "F08",
+      "pass": true
+    },
+    {
+      "name": "F09",
+      "pass": true
+    },
+    {
+      "name": "F10",
+      "pass": true
+    },
+    {
+      "name": "F11",
+      "pass": true
+    },
+    {
+      "name": "F12",
+      "pass": true
+    },
+    {
+      "name": "F13",
+      "pass": true
+    },
+    {
+      "name": "F14",
+      "pass": true
+    },
+    {
+      "name": "F15",
+      "pass": true
+    },
+    {
+      "name": "F16",
+      "pass": true
+    },
+    {
+      "name": "F17",
+      "pass": true
+    },
+    {
+      "name": "F18",
+      "pass": true
+    },
+    {
+      "name": "shared soil coarse label nondiscriminating",
+      "pass": true
+    },
+    {
+      "name": "changed label different but context already covers",
+      "pass": true
+    },
+    {
+      "name": "changed candidate only covers synthetic road",
+      "pass": true
+    },
+    {
+      "name": "context can cover outcome missed by both",
+      "pass": true
+    },
+    {
+      "name": "ineligible no baseline score",
+      "pass": true
+    },
+    {
+      "name": "reversal swaps discrimination",
+      "pass": true
+    },
+    {
+      "name": "all sets unique",
+      "pass": true
+    }
+  ],
+  "integrity": [
+    {
+      "name": "NEXT exact suffix retained",
+      "pass": true
+    },
+    {
+      "name": "old paths exact prefix",
+      "pass": true
+    },
+    {
+      "name": "unique paths",
+      "pass": true
+    },
+    {
+      "name": "software unchanged",
+      "pass": true
+    },
+    {
+      "name": "four P0 preserved",
+      "pass": true
+    },
+    {
+      "name": "80 open",
+      "pass": true
+    },
+    {
+      "name": "986 sources unique",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "本次无完整独立树列表，精确HEAD CI回执确认树和1081工作路径；全量NEXT工具层读取并原样保留，未人工逐项重读111历史段落或独立重算摘要。",
+    "B504旧外部取证未全部重新验证，不追认旧计数。",
+    "18合成探针及7附加检查不是占验或独立统计样本；两实现共享输入与预设编码。",
+    "未取新独立古本，不裁取象权重、实际方位、失物定位、任职或其他真实预测；私人材料未读，软件冻结。",
+    "启动工具输出曾超限，改定向选择；未可靠记录首工具时间，不宣称真实CHAT稳定。"
+  ],
+  "next": "B506继续D/E/G：优先选择有新可核原文或可区分反例的高影响冲突条件；从卷二占卜总诀、占卜论理诀及分类占核‘明确否定证据’与‘仅未列举’是否有文本支持，并按B363/B505区分不可行、未知、候选被排除与反馈反证；先查B110/B225/B364、B240及相关旧工作，避免重复成对集合测试。保留独立早本待证与全部历史NEXT、80开放、四P0、软件冻结及私人边界。"
+}
