@@ -1,0 +1,190 @@
+{
+  "schema": "meihua-research-audit-b542",
+  "batch": "B542",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "7af5acb5be17ee7c7861f3a72b420b0f7dbf97c1",
+    "tree": "2f67a499eedaf132321fa9f2d392fa969c496134",
+    "ci": [
+      50099999512,
+      50099999413
+    ],
+    "recovery_job": 154468783564,
+    "tree_entries": 1174,
+    "work_paths": 1155,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "sources": [
+    "MH-S-1176",
+    "MH-S-1177",
+    "MH-S-1178",
+    "MH-S-1179",
+    "MH-S-1180",
+    "MH-S-1181",
+    "MH-S-1182"
+  ],
+  "records": [
+    {
+      "name": "遁",
+      "bottom_first": "001111",
+      "lower": "巽",
+      "upper": "乾",
+      "expected": [
+        "巽",
+        "乾"
+      ]
+    },
+    {
+      "name": "泰",
+      "bottom_first": "111000",
+      "lower": "兑",
+      "upper": "震",
+      "expected": [
+        "兑",
+        "震"
+      ]
+    },
+    {
+      "name": "坎",
+      "bottom_first": "010010",
+      "lower": "震",
+      "upper": "艮",
+      "expected": [
+        "震",
+        "艮"
+      ]
+    },
+    {
+      "name": "既济",
+      "bottom_first": "101010",
+      "lower": "坎",
+      "upper": "离",
+      "expected": [
+        "坎",
+        "离"
+      ]
+    },
+    {
+      "name": "大过",
+      "bottom_first": "011110",
+      "lower": "乾",
+      "upper": "乾",
+      "expected": [
+        "乾",
+        "乾"
+      ]
+    },
+    {
+      "name": "睽",
+      "bottom_first": "110101",
+      "lower": "离",
+      "upper": "坎",
+      "expected": [
+        "离",
+        "坎"
+      ]
+    },
+    {
+      "name": "乾",
+      "bottom_first": "111111",
+      "lower": "乾",
+      "upper": "乾",
+      "expected": [
+        "乾",
+        "乾"
+      ]
+    },
+    {
+      "name": "坤",
+      "bottom_first": "000000",
+      "lower": "坤",
+      "upper": "坤",
+      "expected": [
+        "坤",
+        "坤"
+      ]
+    }
+  ],
+  "source_notes": [
+    {
+      "source": "MH-S-1176",
+      "analysis": "序作者自署王应麟；说明2–4、3–5互体及乾坤无互体、六子互含；称王弼睽六二受困并取初至五，爻位与现行王注不合。辑者的史论不能等同汉代原文。"
+    },
+    {
+      "source": "MH-S-1177",
+      "analysis": "坎六四震、坎上六艮及既济坎离互象；大过四阳互二乾见卷末礼周正义附文，不直接归郑玄原注；未济后互体定义未据此确定郑玄原话，跋自述辑佚。"
+    },
+    {
+      "source": "MH-S-1178",
+      "analysis": "记隋志九卷、新唐志十卷、宋崇文总目一卷及王应麟辑佚，另附互体八条；均为馆臣回顾而非各目录原页或汉原本。"
+    },
+    {
+      "source": "MH-S-1179",
+      "analysis": "泰六四宋衷取四互体震，虞翻另以二五变时四体离；同一辞不同取象路径，不能强合。"
+    },
+    {
+      "source": "MH-S-1180",
+      "analysis": "遁郑玄取艮门阙、乾健、互巽进退；无动爻输入或梅花体用五行优先级明文。"
+    },
+    {
+      "source": "MH-S-1181",
+      "analysis": "睽九二遇主于巷，受困刚助之语在六三注；录文局部残缺，未核影像。"
+    },
+    {
+      "source": "MH-S-1182",
+      "analysis": "九二、六三完整分列，六三注据爻位乘刚应上九解释受困与刚助，未明言取困卦。非独立古本。"
+    }
+  ],
+  "checks": [
+    {
+      "name": "baseline",
+      "pass": true
+    },
+    {
+      "name": "source_ids",
+      "pass": true
+    },
+    {
+      "name": "source_urls",
+      "pass": true
+    },
+    {
+      "name": "mutual_cases",
+      "pass": true
+    },
+    {
+      "name": "kui_standard",
+      "pass": true
+    },
+    {
+      "name": "kui_nonstandard_candidate",
+      "pass": true
+    },
+    {
+      "name": "pure_cases",
+      "pass": true
+    },
+    {
+      "name": "no_images",
+      "pass": true
+    },
+    {
+      "name": "p0",
+      "pass": true
+    }
+  ],
+  "images": {
+    "ancient_pages": 0
+  },
+  "limitations": [
+    "电子录文与辑佚层，非汉原本。",
+    "睽成困重构非古代唯一解释或软件规则；无效验证据。",
+    "旧NEXT程序继承未逐项人工审读，未全面重验B541外证。"
+  ],
+  "next": "B543继续广度路线，优先核Q0021王应麟序四库/四部丛刊原页及古代互体术语与复合结构，或若无新增合法原页则转Q0026跨文化十二动物纪年新证（先核B515/B530），避免重复检索。保留王序睽六二/现王注六三、初至五成困操作、郑氏辑佚归属、钱澄之互体例原页及全部旧未决、四P0、软件冻结和私人边界。"
+}
