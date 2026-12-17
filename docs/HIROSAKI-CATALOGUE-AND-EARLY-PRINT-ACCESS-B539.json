@@ -1,0 +1,176 @@
+{
+  "schema": "meihua-research-audit-b539",
+  "batch": "B539",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "8ae9d1153bc0f10527a311eb14e0ad8aa70f9bc5",
+    "tree": "ec43ad0e1c6a130a96b8b9f97a469fd0c2f8f6ef",
+    "ci": [
+      50097243328,
+      50097243262
+    ],
+    "recovery_job": 154459053202,
+    "work_paths": 1149,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "independent_full_tree": false
+  },
+  "recovery": {
+    "prior_main": "433c372b7061adc81cd4fd332599cc4035944c0b",
+    "candidate": "8ae9d1153bc0f10527a311eb14e0ad8aa70f9bc5",
+    "precheck": "d199e7c861600edbece84825380f4368003dd6eb",
+    "force": false,
+    "root_cause": "unknown"
+  },
+  "sources": [
+    "MH-S-1156",
+    "MH-S-1157",
+    "MH-S-1158",
+    "MH-S-1159",
+    "MH-S-1160",
+    "MH-S-1161",
+    "MH-S-1162"
+  ],
+  "records": [
+    {
+      "code": "W148-12",
+      "year": 1643,
+      "volumes": null,
+      "physical_books": 1
+    },
+    {
+      "code": "W148-13",
+      "year": 1670,
+      "volumes": null,
+      "physical_books": 1
+    },
+    {
+      "code": "W148-14",
+      "year": null,
+      "format": "manuscript",
+      "physical_books": 1
+    },
+    {
+      "code": "W148-17",
+      "year": 1805,
+      "volumes": 5,
+      "physical_books": 3
+    },
+    {
+      "code": "W148-17 イ",
+      "year": 1805,
+      "volumes": 5,
+      "missing_volume": 3,
+      "physical_books": 4
+    },
+    {
+      "code": "W148-18",
+      "year": null,
+      "volumes_present": [
+        3,
+        4
+      ],
+      "physical_books": 1
+    },
+    {
+      "code": "W148-19",
+      "year": 1903,
+      "volumes": 5,
+      "physical_books": 2
+    }
+  ],
+  "source_notes": [
+    {
+      "source": "MH-S-1156",
+      "analysis": "目验现代目录印11，W148-12 1643京都仁左卫门1册；W148-13 1670市川茂右卫门1册；W148-14无年写本1册；W148-17 1805五卷3册、17イ卷3欠4册；W148-18卷3、4一册无年；W148-19 1903五卷2册，著者[馬川信武]中根松柏補。市川/前川、馬川/馬場保留；凡例明载方括号为编目者补充，PDF字体规范化，不据馆目代替原字。7条同一目录，不等7独立版本。"
+    },
+    {
+      "source": "MH-S-1157",
+      "analysis": "三册，上卷为1937年安田文库本照相复制；中卷补订、下卷图录。奈良场引上卷388页刊记图，本轮未得原页，不作为独立书志正文。"
+    },
+    {
+      "source": "MH-S-1158",
+      "analysis": "同前书上卷，PID2974633，馆内限定及符合条件的图书馆/个人送信服务，日本国外居住者不能用个人送信。数字化非公开可访问，不绕过，不付费；目标页388未取得。"
+    },
+    {
+      "source": "MH-S-1159",
+      "analysis": "2020-03-31，国文学研究资料馆调查研究报告40，157–364页；正式目录称互联网公开，但机构正文入口turn744029view3实际失败，未证收录目标条目。"
+    },
+    {
+      "source": "MH-S-1160",
+      "analysis": "旧MH-S-0003同一NCID BA80804385、DOI10.20730/300096231。九州大学中央148/シ-1/1 068031480578678，3,42丁，26.6×17.9cm，序首题、版心梅花、尾题心易卦数，支子文库印；序末景秦甲戌按馆目保留，合丁不等确定重叶。数字详情一行，未见原页，不计新实体。"
+    },
+    {
+      "source": "MH-S-1161",
+      "analysis": "家傳邵康節先生心易卦數100436417，和/148.4/Sh97，DIG-KYFU-00303；掌中指南100436408、和/148/B12/1–5、DIG-KYFU-00294为搜索摘要。单条详情turn312356view0只一行，未核年代及与旧藏本是否同实体。"
+    },
+    {
+      "source": "MH-S-1162",
+      "analysis": "梅花心易掌中指南100146987，は-29，2550156001；详情turn312356view1只一行，年代及原页未得。"
+    }
+  ],
+  "rechecks": [
+    {
+      "id": "MH-S-0286",
+      "locator": "turn469841view3 L1137–1142",
+      "scope": "现代书志实际核读，不独立证实古本"
+    },
+    {
+      "id": "MH-S-0003",
+      "locator": "turn469841view1 L140–189",
+      "scope": "同实体聚合目录"
+    }
+  ],
+  "images": {
+    "modern_catalogue": 1,
+    "ancient_pages": 0
+  },
+  "checks": [
+    {
+      "name": "bindings",
+      "pass": true
+    },
+    {
+      "name": "baseline_counts",
+      "pass": true
+    },
+    {
+      "name": "p0",
+      "pass": true
+    },
+    {
+      "name": "source_dedup",
+      "pass": true
+    },
+    {
+      "name": "catalogue_codes",
+      "pass": true
+    },
+    {
+      "name": "missing_dates",
+      "pass": true
+    },
+    {
+      "name": "volume_not_book_count",
+      "pass": true
+    },
+    {
+      "name": "same_entity",
+      "pass": true
+    },
+    {
+      "name": "new_paths",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "当前目验为现代馆目印11而非古籍原页；image_verified字段维持false以防误计古籍原图。",
+    "未核1625/1633及弘前古籍原叶；川濑上卷访问限制、高木正文失败，不绕过。",
+    "整树未独立拉取；旧NEXT完整程序继承；未逐历史任务重审、未认证全部旧外证。"
+  ],
+  "next": "B540按广度优先转中国早期书目Q0005低覆盖线索，回读B514/B531及Q0001/Q0005，优先明清私人目录题名与可定位古籍原页；若新日本公开原页入口出现再重开1625、1633、弘前W148-14及京都府/新城市。保留川濑388、高木报告、九州1680、1587及吉川旧藏原页，版本谱系、作者、训点与术法改动方向均待证；四P0及全部旧未决、软件冻结、私人边界不变。"
+}
