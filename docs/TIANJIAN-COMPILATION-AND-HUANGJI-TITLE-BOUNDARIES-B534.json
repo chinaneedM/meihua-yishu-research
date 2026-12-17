@@ -1,0 +1,140 @@
+{
+  "schema": "meihua-research-audit-b534",
+  "batch": "B534",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "1696db12bd9e045f49cecd4ea6c1fcc6e63c6679",
+    "tree": "bc372a489af217c657efb128d47c22e0830035dd",
+    "ci": [
+      50090702525,
+      50090702464
+    ],
+    "recovery_job": 154435790969,
+    "tree_entries": 1158,
+    "work_paths": 1139,
+    "open_questions": 80,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "receipt_bindings_match": true
+  },
+  "scope": {
+    "questions": [
+      "MH-Q-0002",
+      "MH-Q-0005"
+    ],
+    "prior": [
+      "B310",
+      "B520",
+      "B531",
+      "B533"
+    ],
+    "unchanged_entry_reuse": "同对话R1/R2、章程、治理文件blob一致；完整NEXT读入保留"
+  },
+  "sources": [
+    "MH-S-1124",
+    "MH-S-1125",
+    "MH-S-1126",
+    "MH-S-1127"
+  ],
+  "rechecked": [
+    "MH-S-1120",
+    "MH-S-0637",
+    "MH-S-0908"
+  ],
+  "records": [
+    {
+      "source": "MH-S-1124",
+      "stages": [
+        "见易",
+        "火传",
+        "归乡合编",
+        "子及家人材料",
+        "重新编纂"
+      ],
+      "labels": [
+        "见易",
+        "火传",
+        "今按",
+        "专书按"
+      ],
+      "limits": "自述、整理层标记，不能以标签推每字初稿年代；参与整理非共同创制术法"
+    },
+    {
+      "source": "MH-S-1125",
+      "layer": "后出引自序及徐序",
+      "limit": "非独立原稿；所学门类不证同源"
+    },
+    {
+      "source": "MH-S-1126",
+      "catalogue": "TA11/3063a",
+      "physical_ce": 7,
+      "sequence_preface_year": 1684,
+      "juan_mark": "未标卷",
+      "limit": "序年非确定刊刻年；未核原叶"
+    },
+    {
+      "source": "MH-S-1127",
+      "variants": [
+        "易大传",
+        "易火传"
+      ],
+      "authorial_label": "火传",
+      "limit": "现代校勘判断非本轮原页校勘"
+    },
+    {
+      "source": "MH-S-0908",
+      "year": 1430,
+      "titles": [
+        "皇極數",
+        "觀梅數"
+      ],
+      "relation": "同一取才清单分别列名"
+    },
+    {
+      "source": "MH-S-0637",
+      "titles": [
+        {
+          "name": "皇極數",
+          "juan": 3
+        },
+        {
+          "name": "皇極生成鬼經數",
+          "juan": 1
+        }
+      ],
+      "limit": "存目转述永乐大典本；非直接查大典"
+    },
+    {
+      "source": "MH-S-1120",
+      "layer": "见易曰",
+      "phrase": "即皇極數㨗法",
+      "interpretations": [
+        "方法描述",
+        "题名候选"
+      ],
+      "status": "未定独立著作"
+    }
+  ],
+  "checks": {
+    "bindings": true,
+    "workPaths": true,
+    "sourceIds": true,
+    "p0": true,
+    "stagesUnique": true,
+    "stagesChronology": true,
+    "catalogueLabels": true,
+    "editionFields": true
+  },
+  "limitations": [
+    "古籍原页0",
+    "无康熙目标原页及独立见易火传原稿",
+    "未得独立皇极数捷法文本，不能断言不存在",
+    "同清单分别列名不证正文独立",
+    "本轮检查非历史真实性与效验"
+  ],
+  "next": "B535按B508广度路线转Q0020易学源流与早期卜筮的低覆盖证据，先核B524–526及台账，择未覆盖的可定位早期筮例或史料，区分占例叙述、术法、文本年代与出土实物；无增量转四P0具体缺口。Q0002/Q0005保留田间康熙目标原页、见易火传初稿、皇极数捷法独立正文及书目分列关系；Q0021、Q0037、Q0026、Q0077、Q0076与四P0仍开放，完整旧NEXT、软件冻结和私人边界不变。"
+}
