@@ -1,0 +1,176 @@
+{
+  "schema": "meihua-research-audit-b533",
+  "batch": "B533",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "87b76ddab83c5c19aff2d4a7b58bbe6431c5b1d7",
+    "tree": "81e56c13bbe02f1b873dab6e671fa4b6fc92fb39",
+    "ci": [
+      50084888763,
+      50084888948
+    ],
+    "recovery_job": 154415115982,
+    "tree_entries": 1156,
+    "work_paths": 1137,
+    "open_questions": 80,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "receipt_bindings_match": true
+  },
+  "scope": {
+    "questions": [
+      "MH-Q-0021",
+      "MH-Q-0002"
+    ],
+    "prior": [
+      "B511",
+      "B518"
+    ],
+    "unchanged_entry_reuse": "同对话R1/R2、章程、治理文件blob一致，完整NEXT读入保留；不将历史条目全部当轮复验"
+  },
+  "sources": [
+    "MH-S-1120",
+    "MH-S-1121",
+    "MH-S-1122",
+    "MH-S-1123"
+  ],
+  "records": [
+    {
+      "source": "MH-S-1120",
+      "layer": "见易曰",
+      "method": [
+        "静体动用",
+        "五行生克",
+        "变重互参",
+        "正吉变凶而互吉减凶",
+        "正凶变吉而互凶需防"
+      ],
+      "title_relation": "观梅数即皇极数捷法为作者所述，不普遍等同所有传本",
+      "feedback": "颇验自述，缺分母与逐案记录"
+    },
+    {
+      "source": "MH-S-1121",
+      "layer": "后世提要",
+      "compilation": [
+        "易见",
+        "易火传",
+        "诸家说"
+      ],
+      "limit": "未定具体句初稿日期"
+    },
+    {
+      "source": "MH-S-1122",
+      "layer": "清代易学评论",
+      "method": "保留基本互体而反对衍生牵合",
+      "limit": "转引宋儒非原稿"
+    },
+    {
+      "source": "MH-S-1123",
+      "layer": "魏晋释易方法",
+      "method": "以义统象，反对为固定象层叠解释",
+      "limit": "非直接针对后出梅花"
+    }
+  ],
+  "formal": {
+    "line_order": "bottom_to_top",
+    "mutual": "b2,b3,b4,b3,b4,b5",
+    "cases": [
+      {
+        "title": "观",
+        "b": "000011",
+        "expected": [
+          "坤",
+          "艮"
+        ],
+        "mutual": "000001",
+        "actual": [
+          "坤",
+          "艮"
+        ]
+      },
+      {
+        "title": "否",
+        "b": "000111",
+        "expected": [
+          "艮",
+          "巽"
+        ],
+        "mutual": "001011",
+        "actual": [
+          "艮",
+          "巽"
+        ]
+      },
+      {
+        "title": "需",
+        "b": "111010",
+        "expected": [
+          "兑",
+          "离"
+        ],
+        "mutual": "110101",
+        "actual": [
+          "兑",
+          "离"
+        ]
+      },
+      {
+        "title": "乾",
+        "b": "111111",
+        "expected": [
+          "乾",
+          "乾"
+        ],
+        "mutual": "111111",
+        "actual": [
+          "乾",
+          "乾"
+        ]
+      },
+      {
+        "title": "坤",
+        "b": "000000",
+        "expected": [
+          "坤",
+          "坤"
+        ],
+        "mutual": "000000",
+        "actual": [
+          "坤",
+          "坤"
+        ]
+      }
+    ],
+    "one_step_distinct": 16,
+    "two_step_distinct": 4,
+    "second_step_set": [
+      "000000",
+      "010101",
+      "101010",
+      "111111"
+    ],
+    "note": "旧形式枚举仅为新文献条件复核，不计独立新算法；田间32句不擅改；乾坤无新象不等数学不可互"
+  },
+  "checks": {
+    "bindings": true,
+    "workPaths": true,
+    "sourceIds": true,
+    "p0": true,
+    "examples": true,
+    "guanToPi": true,
+    "fixedPure": true,
+    "mutualCycle": true,
+    "quotedCounts": true
+  },
+  "limitations": [
+    "未得古籍原页或原图",
+    "未得易见/易火传初稿与皇极数捷法独立正文",
+    "不定现行梅花作者、直接传承或效验",
+    "ctext及东里书斋直开失败；不计其搜索片段"
+  ],
+  "next": "B534按B508广度路线优先核Q0002/Q0005新增观梅数与皇极数捷法题名关系及钱澄之易见/易火传可定位早本、独立书目或同时期自述（先查B310/B520/B531及旧皇极数来源；无新增合法证据转另一低覆盖域，不无限延伸互体）。保留Q0021观否互位、田间原图及初互32语义，Q0037恒革异本、Q0026支禽、Q0077策轨、Q0076六虚、Q0020与四P0时间/底本问题；全部旧NEXT、软件冻结和私人边界不变。"
+}
