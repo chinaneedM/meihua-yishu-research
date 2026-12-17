@@ -1,0 +1,654 @@
+{
+  "schema": "MH-MODALITY-QUANTIFIER-AND-ENDPOINT-SEMANTICS-B507",
+  "date": "2026-12-17",
+  "base": {
+    "head": "630e627eeff927ed8dd5afd8d7f6236ed6caa84f",
+    "tree": "9ebe76fd17cacddbf4b3530a773357a13835db4e",
+    "priorCI": [
+      49963037103,
+      49963037132
+    ],
+    "recoveryJob": 154002679544,
+    "scope": "精确HEAD回执PASS；1085路径，8绑定，80开放及4 P0；未独立取得整树"
+  },
+  "dependencies": [
+    "B288",
+    "B286",
+    "B297",
+    "B339",
+    "B363",
+    "B365",
+    "B415",
+    "B506"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "pdfRef": "turn634421view2",
+      "pages": [
+        {
+          "index": 59,
+          "printed": 6,
+          "ref": "turn816271view2",
+          "role": "target"
+        },
+        {
+          "index": 62,
+          "printed": 9,
+          "ref": "turn322048view3",
+          "role": "target"
+        },
+        {
+          "index": 65,
+          "printed": 12,
+          "ref": "turn816271view0",
+          "role": "target"
+        },
+        {
+          "index": 66,
+          "printed": 13,
+          "ref": "turn716360view4",
+          "role": "target"
+        },
+        {
+          "index": 67,
+          "printed": 14,
+          "ref": "turn816271view1",
+          "role": "target"
+        },
+        {
+          "index": 68,
+          "printed": 15,
+          "ref": "turn716360view5",
+          "role": "target"
+        },
+        {
+          "index": 69,
+          "printed": 16,
+          "ref": "turn716360view6",
+          "role": "target"
+        },
+        {
+          "index": 70,
+          "printed": 17,
+          "ref": "turn716360view7",
+          "role": "target"
+        },
+        {
+          "index": 63,
+          "printed": 10,
+          "ref": "turn816271view3",
+          "role": "context"
+        },
+        {
+          "index": 54,
+          "printed": 1,
+          "ref": "turn322048view1",
+          "role": "repair"
+        },
+        {
+          "index": 55,
+          "printed": 2,
+          "ref": "turn322048view2",
+          "role": "repair"
+        }
+      ]
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "refs": [
+        "turn716360view0",
+        "turn716360view1",
+        "turn716360view2",
+        "turn716360view3",
+        "turn322048view0"
+      ],
+      "locator": "L221–374"
+    }
+  ],
+  "correction": "B506当前可见历史工具记录无实际web回执；本轮重获其印1/2/14/17及卷二相关录文（印1/2另计补核，14/17只计目标），印3未重获，旧批次保留。印14原页确为成亦有害，维基谋亦有害，旧B365异文不重计。",
+  "clauses": [
+    {
+      "id": "T01",
+      "page": 6,
+      "phrase": "体党多",
+      "axis": "input_count",
+      "note": "同类经卦党类多少；门槛未明，例互变皆金，不是事件频率。"
+    },
+    {
+      "id": "T02",
+      "page": 9,
+      "phrase": "离多主晴",
+      "axis": "input_count",
+      "note": "经卦出现多少为前件，B415已有数量候选；非晴日比例。"
+    },
+    {
+      "id": "T03",
+      "page": 9,
+      "phrase": "艮多则久雨必晴",
+      "axis": "conditional_assertion",
+      "note": "多为前件，必为断辞，久雨为前置状态；不量化概率或日数。"
+    },
+    {
+      "id": "T04",
+      "page": 12,
+      "phrase": "家宅多吉",
+      "axis": "frequency_or_degree",
+      "note": "吉事多或概括倾向待辨，无分母、时窗及数量门槛。"
+    },
+    {
+      "id": "T05",
+      "page": 12,
+      "phrase": "多耗散",
+      "axis": "frequency_or_degree",
+      "note": "耗散次数或程度候选，非固定百分比。"
+    },
+    {
+      "id": "T06",
+      "page": 12,
+      "phrase": "婚易成",
+      "axis": "difficulty",
+      "note": "成事容易之判断；不补完成时间或概率。"
+    },
+    {
+      "id": "T07",
+      "page": 12,
+      "phrase": "或因婚有得",
+      "axis": "alternative",
+      "note": "可能附带所得；不承诺必有。"
+    },
+    {
+      "id": "T08",
+      "page": 12,
+      "phrase": "可成但成之迟",
+      "axis": "possibility_and_latency",
+      "note": "可成与迟分别标注；不以迟推出最终必成。"
+    },
+    {
+      "id": "T09",
+      "page": 12,
+      "phrase": "不可成，成亦有害",
+      "axis": "negative_and_conditional",
+      "note": "原文保留不可成及成亦有害的张力；不裁不可为绝对不可能或不宜。"
+    },
+    {
+      "id": "T10",
+      "page": 13,
+      "phrase": "饮食必丰",
+      "axis": "quantity_assertion",
+      "note": "必修饰丰足；与是否实际取得、品类不同。"
+    },
+    {
+      "id": "T11",
+      "page": 14,
+      "phrase": "饮食必无",
+      "axis": "existence_assertion",
+      "note": "必修饰无，不是丰足程度。"
+    },
+    {
+      "id": "T12",
+      "page": 14,
+      "phrase": "多谋少遂",
+      "axis": "paired_count",
+      "note": "谋与遂的量或频度相对，非精确成功率；须定义分母及观察窗口。"
+    },
+    {
+      "id": "T13",
+      "page": 14,
+      "phrase": "名易成，或因名有得",
+      "axis": "difficulty_and_alternative",
+      "note": "名成难易与附带收益分列。"
+    },
+    {
+      "id": "T14",
+      "page": 15,
+      "phrase": "财有损耗之忧",
+      "axis": "risk_expression",
+      "note": "忧字不径改成已实现净损；不作投资建议。"
+    },
+    {
+      "id": "T15",
+      "page": 15,
+      "phrase": "即成，成必有财",
+      "axis": "latency_and_conditional",
+      "note": "成事迅速与条件有财分列；未规定净额或天数。"
+    },
+    {
+      "id": "T16",
+      "page": 15,
+      "phrase": "所至多得意",
+      "axis": "frequency_or_degree",
+      "note": "所至之处/经历及满意程度待明；非卦数。"
+    },
+    {
+      "id": "T17",
+      "page": 16,
+      "phrase": "乾震多主动",
+      "axis": "input_count",
+      "note": "经卦出现量；不把多当行动概率。"
+    },
+    {
+      "id": "T18",
+      "page": 16,
+      "phrase": "未归／不归",
+      "axis": "temporal_state_vs_negation",
+      "note": "尚未与否定归返分记；两者时窗未明，不用于现实寻人。"
+    },
+    {
+      "id": "T19",
+      "page": 16,
+      "phrase": "即归／归期不日",
+      "axis": "latency",
+      "note": "相对迟速；未给现代日数定义。"
+    },
+    {
+      "id": "T20",
+      "page": 16,
+      "phrase": "难见，见之而无益",
+      "axis": "difficulty_and_conditional",
+      "note": "会见难易与会见后利益分列。"
+    },
+    {
+      "id": "T21",
+      "page": 17,
+      "phrase": "可寻迟得／物易寻",
+      "axis": "search_vs_recovery",
+      "note": "可寻、寻找容易及得到时间不同；不把易寻等同实际取回。"
+    },
+    {
+      "id": "T22",
+      "page": 17,
+      "phrase": "多藏于水边",
+      "axis": "frequency_or_tendency",
+      "note": "场所倾向非经卦重复量，未给分母；不作定位。"
+    }
+  ],
+  "contract": {
+    "status": "研究标注与现代评价候选，不采用断法",
+    "fields": [
+      "witness and locus",
+      "grammatical target of modifier",
+      "antecedent and scope",
+      "modality and semantic axis",
+      "endpoint and observation window",
+      "numerator/denominator if explicitly defined",
+      "modern operational definition separately flagged",
+      "independent feedback"
+    ],
+    "boundary": [
+      "不把输入经卦数量、事件频率、程度、难易、迟速当作同一轴",
+      "必字仅是文本断语强度，不是预测实证",
+      "条件后果不保证前件成立",
+      "原文未量化不得直接给出天数或概率；若未来设计定义须冻结且独立验证",
+      "未知及不完整反馈不做强制命中或失败"
+    ]
+  },
+  "fixtures": [
+    {
+      "id": "F01",
+      "from": "input_count",
+      "to": "event_probability",
+      "scope": true,
+      "operational": false,
+      "expected": "axis_mismatch",
+      "actual": "axis_mismatch",
+      "independent": "axis_mismatch"
+    },
+    {
+      "id": "F02",
+      "from": "frequency_or_degree",
+      "to": "numeric_probability",
+      "scope": true,
+      "operational": false,
+      "expected": "unquantified",
+      "actual": "unquantified",
+      "independent": "unquantified"
+    },
+    {
+      "id": "F03",
+      "from": "frequency_or_tendency",
+      "to": "numeric_probability",
+      "scope": true,
+      "operational": false,
+      "expected": "unquantified",
+      "actual": "unquantified",
+      "independent": "unquantified"
+    },
+    {
+      "id": "F04",
+      "from": "paired_count",
+      "to": "numeric_probability",
+      "scope": true,
+      "operational": false,
+      "expected": "unquantified",
+      "actual": "unquantified",
+      "independent": "unquantified"
+    },
+    {
+      "id": "F05",
+      "from": "difficulty",
+      "to": "latency",
+      "scope": true,
+      "operational": false,
+      "expected": "axis_mismatch",
+      "actual": "axis_mismatch",
+      "independent": "axis_mismatch"
+    },
+    {
+      "id": "F06",
+      "from": "difficulty",
+      "to": "completion_certainty",
+      "scope": true,
+      "operational": false,
+      "expected": "axis_mismatch",
+      "actual": "axis_mismatch",
+      "independent": "axis_mismatch"
+    },
+    {
+      "id": "F07",
+      "from": "quantity_assertion",
+      "to": "existence_assertion",
+      "scope": true,
+      "operational": false,
+      "expected": "axis_mismatch",
+      "actual": "axis_mismatch",
+      "independent": "axis_mismatch"
+    },
+    {
+      "id": "F08",
+      "from": "quantity_assertion",
+      "to": "quantity_assertion",
+      "scope": true,
+      "operational": false,
+      "expected": "qualitative_only",
+      "actual": "qualitative_only",
+      "independent": "qualitative_only"
+    },
+    {
+      "id": "F09",
+      "from": "existence_assertion",
+      "to": "existence_assertion",
+      "scope": true,
+      "operational": false,
+      "expected": "qualitative_only",
+      "actual": "qualitative_only",
+      "independent": "qualitative_only"
+    },
+    {
+      "id": "F10",
+      "from": "conditional_assertion",
+      "to": "numeric_probability",
+      "scope": true,
+      "operational": false,
+      "expected": "unquantified",
+      "actual": "unquantified",
+      "independent": "unquantified"
+    },
+    {
+      "id": "F11",
+      "from": "latency",
+      "to": "exact_days",
+      "scope": true,
+      "operational": false,
+      "expected": "unquantified",
+      "actual": "unquantified",
+      "independent": "unquantified"
+    },
+    {
+      "id": "F12",
+      "from": "latency",
+      "to": "exact_days",
+      "scope": true,
+      "operational": true,
+      "expected": "modern_operational_only",
+      "actual": "modern_operational_only",
+      "independent": "modern_operational_only"
+    },
+    {
+      "id": "F13",
+      "from": "paired_count",
+      "to": "numeric_probability",
+      "scope": true,
+      "operational": true,
+      "expected": "modern_operational_only",
+      "actual": "modern_operational_only",
+      "independent": "modern_operational_only"
+    },
+    {
+      "id": "F14",
+      "from": "temporal_state",
+      "to": "permanent_negation",
+      "scope": true,
+      "operational": false,
+      "expected": "axis_mismatch",
+      "actual": "axis_mismatch",
+      "independent": "axis_mismatch"
+    },
+    {
+      "id": "F15",
+      "from": "search_difficulty",
+      "to": "actual_recovery",
+      "scope": true,
+      "operational": false,
+      "expected": "axis_mismatch",
+      "actual": "axis_mismatch",
+      "independent": "axis_mismatch"
+    },
+    {
+      "id": "F16",
+      "from": "conditional_benefit",
+      "to": "completion",
+      "scope": true,
+      "operational": false,
+      "expected": "axis_mismatch",
+      "actual": "axis_mismatch",
+      "independent": "axis_mismatch"
+    },
+    {
+      "id": "F17",
+      "from": "conditional_benefit",
+      "to": "conditional_benefit",
+      "scope": false,
+      "operational": false,
+      "expected": "scope_mismatch",
+      "actual": "scope_mismatch",
+      "independent": "scope_mismatch"
+    },
+    {
+      "id": "F18",
+      "from": "risk_expression",
+      "to": "actual_net_loss",
+      "scope": true,
+      "operational": false,
+      "expected": "axis_mismatch",
+      "actual": "axis_mismatch",
+      "independent": "axis_mismatch"
+    },
+    {
+      "id": "F19",
+      "from": "alternative",
+      "to": "all_candidates_occur",
+      "scope": true,
+      "operational": false,
+      "expected": "axis_mismatch",
+      "actual": "axis_mismatch",
+      "independent": "axis_mismatch"
+    },
+    {
+      "id": "F20",
+      "from": "input_count",
+      "to": "input_count",
+      "scope": true,
+      "operational": false,
+      "expected": "qualitative_only",
+      "actual": "qualitative_only",
+      "independent": "qualitative_only"
+    },
+    {
+      "id": "F21",
+      "from": "difficulty",
+      "to": "numeric_probability",
+      "scope": true,
+      "operational": false,
+      "expected": "unquantified",
+      "actual": "unquantified",
+      "independent": "unquantified"
+    },
+    {
+      "id": "F22",
+      "from": "latency",
+      "to": "latency",
+      "scope": false,
+      "operational": true,
+      "expected": "scope_mismatch",
+      "actual": "scope_mismatch",
+      "independent": "scope_mismatch"
+    }
+  ],
+  "checks": [
+    {
+      "name": "F01",
+      "pass": true
+    },
+    {
+      "name": "F02",
+      "pass": true
+    },
+    {
+      "name": "F03",
+      "pass": true
+    },
+    {
+      "name": "F04",
+      "pass": true
+    },
+    {
+      "name": "F05",
+      "pass": true
+    },
+    {
+      "name": "F06",
+      "pass": true
+    },
+    {
+      "name": "F07",
+      "pass": true
+    },
+    {
+      "name": "F08",
+      "pass": true
+    },
+    {
+      "name": "F09",
+      "pass": true
+    },
+    {
+      "name": "F10",
+      "pass": true
+    },
+    {
+      "name": "F11",
+      "pass": true
+    },
+    {
+      "name": "F12",
+      "pass": true
+    },
+    {
+      "name": "F13",
+      "pass": true
+    },
+    {
+      "name": "F14",
+      "pass": true
+    },
+    {
+      "name": "F15",
+      "pass": true
+    },
+    {
+      "name": "F16",
+      "pass": true
+    },
+    {
+      "name": "F17",
+      "pass": true
+    },
+    {
+      "name": "F18",
+      "pass": true
+    },
+    {
+      "name": "F19",
+      "pass": true
+    },
+    {
+      "name": "F20",
+      "pass": true
+    },
+    {
+      "name": "F21",
+      "pass": true
+    },
+    {
+      "name": "F22",
+      "pass": true
+    },
+    {
+      "name": "all axes not numerical adoption",
+      "pass": true
+    },
+    {
+      "name": "three distinct 多 contexts",
+      "pass": true
+    },
+    {
+      "name": "no numerical inference without operational definition",
+      "pass": true
+    },
+    {
+      "name": "scope mismatch not scored",
+      "pass": true
+    }
+  ],
+  "integrity": [
+    {
+      "name": "NEXT exact suffix retained",
+      "pass": true
+    },
+    {
+      "name": "old paths exact prefix",
+      "pass": true
+    },
+    {
+      "name": "unique paths",
+      "pass": true
+    },
+    {
+      "name": "software unchanged",
+      "pass": true
+    },
+    {
+      "name": "four P0 preserved",
+      "pass": true
+    },
+    {
+      "name": "80 open",
+      "pass": true
+    },
+    {
+      "name": "986 sources unique",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "既有文明同一实物，非独立新版本；本轮不逐字全校。卷三只开入口，未核本轮目标正文，不算新增证据。",
+    "B506旧回执未重获部分不追认；既有版本差及旧结构枚举不重复计。",
+    "22条标注为解释候选，22合成探针为字段资格检查；两实现共用预设语义，非占验或统计准确率。",
+    "完整历史NEXT工具层读取并原样保留，未逐项人工复读或独立重算摘要；树据CI回执，未独立获得全树清单；首工具时间未可靠采集。",
+    "软件冻结、私人材料与他仓未改；不作任职、失物定位、寻人、投资或医疗预测。"
+  ],
+  "next": "B508优先作D/E/G核心研究阶段覆盖与缺口检查，按既有问题台账、研究路线及近期B487–B507识别尚无原文支持或高影响未决的具体条款；若存在新合法独立早本或P0时间制度材料优先定向取证，否则转入有明确增量的核心术理主题，不反复延伸模态词或重复同一组反例。保留完整历史NEXT、80开放、四P0、软件冻结及私人边界；不把阶段审查当作效验完成。"
+}
