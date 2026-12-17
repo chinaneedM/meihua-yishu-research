@@ -1,0 +1,191 @@
+{
+  "schema": "meihua-research-audit-b536",
+  "batch": "B536",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "15ac1e304cff88eb69ad407d7503eed0577870af",
+    "tree": "69208f9398ee690b040e137a170aecb893fcefdc",
+    "ci": [
+      50092467817,
+      50092467769
+    ],
+    "recovery_job": 154442034146,
+    "work_paths": 1143,
+    "open_questions": 80,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "receipt_bindings_match_for_three_ledgers": true,
+    "independent_full_tree": false
+  },
+  "scope": {
+    "questions": [
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "prior": [
+      "B485",
+      "B486",
+      "B510",
+      "B519",
+      "B527",
+      "B532"
+    ]
+  },
+  "sources": [
+    "MH-S-1134",
+    "MH-S-1135",
+    "MH-S-1136",
+    "MH-S-1137",
+    "MH-S-1138",
+    "MH-S-1139",
+    "MH-S-1140",
+    "MH-S-1141"
+  ],
+  "records": [
+    {
+      "source": "MH-S-1134",
+      "analysis": "观象监称大小月相同，节气多异、进退一二日；旧百刻新96刻，节气间隔旧15日新14或16日。欲学算法须诸率立成等，受历书与掌握算法分离。"
+    },
+    {
+      "source": "MH-S-1135",
+      "analysis": "清送时宪历，朝鲜历闰三月、时宪历闰四月；同年两历标不同，未获历书正文、具体朔日或术者输入，不以单条记载定闰法。"
+    },
+    {
+      "source": "MH-S-1136",
+      "analysis": "金尚范赴燕习法，观象监指出本地日出与中州异；建议癸巳仍印旧历，另新历校对并实测天行，甲午始印颁新历，获准。属当时计划，需与后续奏议分读。"
+    },
+    {
+      "source": "MH-S-1137",
+      "analysis": "观象监又称次年始用时宪历，日课新法与七政旧法冲突；报告月食测候兼测水木二星合新不合旧，申请再派日官学习，获准。非原始观测日志。"
+    },
+    {
+      "source": "MH-S-1138",
+      "analysis": "观象监报告本国新造历与北京单历、时宪历横看所列朝鲜节气时刻相合，少数换次不视为差违；建议甲午（1654）起依新法推算印行，金尚范及李点获赏。不把奏议等同于所有历书实物。"
+    },
+    {
+      "source": "MH-S-1139",
+      "analysis": "正文称行用历甲子间取法北京（译注1684），七政久未传，或大统或时宪；今学得新七政法，拟次年印布、旧大统七政进写本、设七员；现代译注称1653始施行。两种时间口径及分模块采用保留，非统一切换日。"
+    },
+    {
+      "source": "MH-S-1140",
+      "analysis": "徐浩修分阶段追述日月、五星、后编法；汉阳与八道节气、日出入差，拟以观营所在经纬及每度4时间分增减，立春子初三刻末向东可能跨日、子正初刻初向西可能前日；拟1792颁八道，末载因议不一废不行。命课学专属兼教授一窠另属制度，不证术者实际采用。"
+    },
+    {
+      "source": "MH-S-1141",
+      "analysis": "观象监称丁亥年十二月望月食在16日、日课在17日，申请向清钦天监质问交食法获准。未得问答及实际观测，不推成地方经差或天文算法错误。"
+    }
+  ],
+  "formal": {
+    "equal_day_only": {
+      "old_minutes_per_ke": 14.4,
+      "new_minutes_per_ke": 15
+    },
+    "offset_assumption": "一度4现代分钟，分为角分；偏东加、偏西减；不认定历史钟表实际精度或太阳时类别",
+    "offsets": [
+      {
+        "region": "关北",
+        "arcminutes": 60,
+        "offset_seconds": 240
+      },
+      {
+        "region": "关西",
+        "arcminutes": -75,
+        "offset_seconds": -300
+      },
+      {
+        "region": "海西",
+        "arcminutes": -84,
+        "offset_seconds": -336
+      },
+      {
+        "region": "关东",
+        "arcminutes": 63,
+        "offset_seconds": 252
+      },
+      {
+        "region": "湖西",
+        "arcminutes": -9,
+        "offset_seconds": -36
+      },
+      {
+        "region": "岭南",
+        "arcminutes": 99,
+        "offset_seconds": 396
+      },
+      {
+        "region": "湖南",
+        "arcminutes": -9,
+        "offset_seconds": -36
+      }
+    ],
+    "synthetic_crossings": [
+      {
+        "label": "东1度",
+        "central_seconds": 86340,
+        "offset_seconds": 240,
+        "expected_day_shift": 1,
+        "actual_day_shift": 1
+      },
+      {
+        "label": "西1度",
+        "central_seconds": 60,
+        "offset_seconds": -240,
+        "expected_day_shift": -1,
+        "actual_day_shift": -1
+      },
+      {
+        "label": "岭南候选不跨日",
+        "central_seconds": 43200,
+        "offset_seconds": 396,
+        "expected_day_shift": 0,
+        "actual_day_shift": 0
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "baseline_blob_binding",
+      "pass": true
+    },
+    {
+      "name": "baseline_counts",
+      "pass": true
+    },
+    {
+      "name": "p0",
+      "pass": true
+    },
+    {
+      "name": "source_id_url_dedup",
+      "pass": true
+    },
+    {
+      "name": "ke_conversion_equal_day_only",
+      "pass": true
+    },
+    {
+      "name": "offsets",
+      "pass": true
+    },
+    {
+      "name": "day_crossings",
+      "pass": true
+    },
+    {
+      "name": "new_paths",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "古籍原页0；同史料系列，非独立古代实物。",
+    "1791拟行方案末明载废不行；子初三刻末与子正初刻初原文不换写成确定历史钟面。",
+    "合成探针现代午夜日界假定不裁梅花换日，未证地方定朔、术者用历、真太阳时或预测效验。",
+    "旧历史NEXT完整程序化继承未逐条人工重审，未独立获取整树，未本轮重获B535全部外证。"
+  ],
+  "next": "B537优先沿Q0064–0066核朝鲜八道刻差法废止后有无复议、实际1792历书或地方时刻表，并核朝鲜1648历书闰月原件及1653/1654实施时间口径；只在新证可取得时展开，否则转Q0001/Q0005低覆盖早本书目/原页。其余四P0、Q0020、Q0002/Q0005、Q0021、Q0037、Q0026、Q0077、Q0076及旧未决、软件冻结与私人边界不变。"
+}
