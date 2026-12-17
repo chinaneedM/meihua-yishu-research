@@ -1,0 +1,219 @@
+{
+  "schema": "meihua-research-audit-b548",
+  "batch": "B548",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "e821bec493a37da622c48098e60140d70cc40d47",
+    "tree": "446bc6e6df5cdccfc38a52df791238c274bdde8e",
+    "ci": [
+      50107101624,
+      50107101575
+    ],
+    "recovery_job": 154493922315,
+    "tree_entries": 1186,
+    "work_paths": 1167,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "sources": [
+    "MH-S-1222",
+    "MH-S-1223",
+    "MH-S-1224",
+    "MH-S-1225",
+    "MH-S-1226",
+    "MH-S-1227"
+  ],
+  "rechecks": [
+    {
+      "id": "MH-S-0014",
+      "locator": "turn786274view1 L144–148; turn786274view2 L159–168"
+    },
+    {
+      "id": "MH-S-0165",
+      "locator": "turn905579view0 L129–150"
+    },
+    {
+      "id": "MH-S-1047",
+      "locator": "turn650647view0 L123–139"
+    },
+    {
+      "id": "MH-S-0357",
+      "locator": "turn650647view3 L255–259"
+    },
+    {
+      "id": "MH-S-0605",
+      "locator": "turn786274view0 L114–138"
+    }
+  ],
+  "source_notes": [
+    {
+      "source": "MH-S-1222",
+      "analysis": "清代馆臣记录陈善等批评，称图书授受说后人多疑；不能当宋代传授实证。"
+    },
+    {
+      "source": "MH-S-1223",
+      "analysis": "目录列九图，其中伏羲八卦次序、方位及文王八卦次序、方位各自成项；目录存在不等于实见四幅原图。"
+    },
+    {
+      "source": "MH-S-1224",
+      "analysis": "质疑邵氏倍生法及四象解释，举说卦另一卦序反驳；其竞争解释非作者归属实证。"
+    },
+    {
+      "source": "MH-S-1225",
+      "analysis": "陈氏转引汉上经筵表，明确传授四边，与朱震表同源；亦载九卷及合说序杂卦解释。"
+    },
+    {
+      "source": "MH-S-1226",
+      "analysis": "朝鲜文献讨论河图与先天方位并非直接一一相合，传统伏羲归属仍在论述中；不能当原始图传证据。"
+    },
+    {
+      "source": "MH-S-1227",
+      "analysis": "引朱熹先天八方；提取将邵误作郡候选，原图未获不得校字或计入目验。"
+    }
+  ],
+  "formal": {
+    "first_order": [
+      "乾",
+      "兌",
+      "離",
+      "震",
+      "巽",
+      "坎",
+      "艮",
+      "坤"
+    ],
+    "bit_order": "底起三爻，阳1阴0，仅形式编码",
+    "bits": {
+      "乾": "111",
+      "兌": "110",
+      "離": "101",
+      "震": "100",
+      "巽": "011",
+      "坎": "010",
+      "艮": "001",
+      "坤": "000"
+    },
+    "first_directions": {
+      "乾": "南",
+      "坤": "北",
+      "離": "東",
+      "坎": "西",
+      "兌": "東南",
+      "震": "東北",
+      "巽": "西南",
+      "艮": "西北"
+    },
+    "later_directions": {
+      "震": "東",
+      "巽": "東南",
+      "離": "南",
+      "坤": "西南",
+      "兌": "西",
+      "乾": "西北",
+      "坎": "北",
+      "艮": "東北"
+    },
+    "later_explicit": [
+      "震",
+      "巽",
+      "離",
+      "乾",
+      "坎",
+      "艮"
+    ],
+    "later_inferred": [
+      "坤",
+      "兌"
+    ],
+    "complement_pairs": [
+      [
+        "乾",
+        "坤"
+      ],
+      [
+        "艮",
+        "兌"
+      ],
+      [
+        "震",
+        "巽"
+      ],
+      [
+        "坎",
+        "離"
+      ]
+    ],
+    "reported_chain": [
+      "陳摶",
+      "种放",
+      "穆修",
+      "李之才",
+      "邵雍"
+    ],
+    "chain_scope": "朱震一人报告的四边；转引非独立证明"
+  },
+  "checks": [
+    {
+      "name": "baseline",
+      "pass": true
+    },
+    {
+      "name": "unique_source_ids",
+      "pass": true
+    },
+    {
+      "name": "source_urls",
+      "pass": true
+    },
+    {
+      "name": "eight_xian",
+      "pass": true
+    },
+    {
+      "name": "eight_hou",
+      "pass": true
+    },
+    {
+      "name": "four_complement_pairs",
+      "pass": true
+    },
+    {
+      "name": "four_xian_opposite_pairs",
+      "pass": true
+    },
+    {
+      "name": "six_explicit_two_inferred",
+      "pass": true
+    },
+    {
+      "name": "first_binary_descending",
+      "pass": true
+    },
+    {
+      "name": "four_claimed_edges",
+      "pass": true
+    },
+    {
+      "name": "p0",
+      "pass": true
+    },
+    {
+      "name": "old_next",
+      "pass": true
+    }
+  ],
+  "images": {
+    "ancient_pages": 0,
+    "artifact_images_verified": 0
+  },
+  "limitations": [
+    "目录与文字不等于实际图式；图像目验0。",
+    "古籍PDF两页截图失败，先天图二直开失败。",
+    "旧NEXT逐项人工复核未完成，B547外证未全面复验。"
+  ],
+  "next": "B549按B508广度路线转Q0020三易与重卦史源，优先核既有进度及可取新原典/出土资料，不重计旧文献。Q0019保留实际图式、最早可核物件、陈摶至邵雍各边独立文献、黄宗羲先天图二原文及伏羲文王传统归属，仅新证再深化。Q0025/Q0031/Q0026与全部旧未决、四P0、软件冻结、私人边界不变。"
+}
