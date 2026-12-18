@@ -1,0 +1,175 @@
+{
+  "schema": "meihua-research-audit-b552",
+  "batch": "B552",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "fde0cf91a82ece21eeb0bc938b719c21e8c9a32e",
+    "tree": "40bc3e51c0726ec3d95b4ce66282627d563409a2",
+    "ci": [
+      50206200630,
+      50206200718
+    ],
+    "recovery_job": 154839170190,
+    "tree_entries": 1194,
+    "work_paths": 1175,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "sources": [
+    "MH-S-1252",
+    "MH-S-1253"
+  ],
+  "rechecks": [
+    {
+      "id": "MH-S-0004",
+      "locator": "turn647120view0/1/2/3 PDF零基2/3/4/5；turn852653view0 L497–514仅提取层"
+    },
+    {
+      "id": "MH-S-0006",
+      "locator": "turn956618view0 L121–132；turn161266view1 L55–103；turn852653view2 L321–368"
+    },
+    {
+      "id": "MH-S-0349",
+      "locator": "turn969172view1 L145–245"
+    },
+    {
+      "id": "MH-S-0003",
+      "locator": "turn969172view3 L137–192"
+    }
+  ],
+  "source_notes": [
+    {
+      "id": "MH-S-1252",
+      "title": "全学网《梅花易数》序",
+      "url": "https://www.quanxue.cn/qt_mingxiang/meihua/meihua01.html",
+      "locator": "turn956618view1 L0–5",
+      "kind": "modern_transcription",
+      "assessment": "明确署(清)黄宗羲；正文与维基通行录文高度同形，未列可核署名原页，不能作独立古本。",
+      "date": "现代电子录文",
+      "access_checked": "2026-12-18",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-1253",
+      "title": "知命书院《梅花易数》序",
+      "url": "https://shuyuan.zhiming.life/read/%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B0/0",
+      "locator": "turn956618view2 L4–19",
+      "kind": "modern_transcription",
+      "assessment": "同署清黄宗羲撰；附宋史邵雍传为网站所载附录，不能据以确定1925本附录或序作者。",
+      "date": "现代电子录文",
+      "access_checked": "2026-12-18",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    }
+  ],
+  "observations": [
+    {
+      "topic": "序首署名",
+      "printed": "仅题序",
+      "wiki": "清黃宗羲撰",
+      "dejutang": "序题新鎸增定相字心易梅花數序",
+      "scope": "1925印序两页实际目验，识典录文非原页"
+    },
+    {
+      "topic": "序末署名",
+      "printed": "未见署名",
+      "wiki": "篇首署名",
+      "dejutang": "秣陵德聚堂謹訂",
+      "scope": "订者不等于撰者；不判黄宗羲真伪"
+    },
+    {
+      "topic": "未有征",
+      "printed": "未有徵也",
+      "wiki": "未又征也",
+      "scope": "字词差异；不据录文擅改原字"
+    },
+    {
+      "topic": "观梅命名句",
+      "printed": "其卜蓋始於此，後世相傳遂名觀梅數云",
+      "wiki": "其卜蓋始於此，後世相傳，遂名觀梅數",
+      "scope": "相似叙事非史实"
+    },
+    {
+      "topic": "卦數起例",
+      "printed": "目录单列",
+      "wiki": "卷一标题目录未单列",
+      "dejutang": "目录单列",
+      "scope": "仅标题层"
+    },
+    {
+      "topic": "外物占",
+      "printed": "目录单列；提取层占静物后直接端法",
+      "wiki": "无独立标题，为人占内有触其外物",
+      "dejutang": "静物外物并列",
+      "scope": "不据目录补独立正文"
+    },
+    {
+      "topic": "端法后天起卦",
+      "printed": "目录单列，下一页物卦起例；提取正文端法後天起卦之例",
+      "wiki": "物卦起例（端法後天起卦）",
+      "dejutang": "端法後天起卦物卦起例相邻",
+      "scope": "分组不同不直接证明术法不同"
+    },
+    {
+      "topic": "卷二起点",
+      "printed": "目录第二页中部卷二，后接占卜玄机",
+      "wiki": "物卦起例仍属卷一",
+      "scope": "PDF提取将卷二提前置于物卦起例前，实际图片纠正"
+    },
+    {
+      "topic": "版次与序年",
+      "printed": "1925馆目",
+      "other": "1680刊本馆目序末刘剡景泰甲戌；景秦为馆记录文",
+      "scope": "1454序年与1680刊年分层，非同篇序，不计新古本"
+    }
+  ],
+  "checks": [
+    {
+      "name": "baseline",
+      "pass": true
+    },
+    {
+      "name": "receipt",
+      "pass": true
+    },
+    {
+      "name": "unique_ids",
+      "pass": true
+    },
+    {
+      "name": "new_urls",
+      "pass": true
+    },
+    {
+      "name": "nine_topics",
+      "pass": true
+    },
+    {
+      "name": "page_count",
+      "pass": true
+    },
+    {
+      "name": "old_next",
+      "pass": true
+    },
+    {
+      "name": "p0",
+      "pass": true
+    }
+  ],
+  "images": {
+    "old_witness_target_pages_rechecked": 4,
+    "new_witness_pages": 0
+  },
+  "limitations": [
+    "德聚堂序未目验，黄氏著作目录与最早署名来源未核；易学网刘序直开失败。",
+    "文明正文仅提取层；目录缺题不证明正文缺佚。",
+    "旧NEXT完整继承未逐历史项人工审读，B551外证未全面重验。"
+  ],
+  "next": "B553沿B508广度路线转Q0018术数目录分类与学科关系，优先核未登记的历史分类材料并区别书目题名、目录类别及操作体系；Q0010保留黄宗羲署名的最早可核出处、德聚堂序原页、文明卷一目标正文、刘剡序与不同序文谱系，仅新证再深化。Q0054/Q0005/Q0020/Q0019/Q0025/Q0031/Q0026及全部旧未决、四P0、软件冻结、私人边界不变。"
+}
