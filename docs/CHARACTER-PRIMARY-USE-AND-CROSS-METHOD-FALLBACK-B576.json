@@ -1,0 +1,559 @@
+{
+  "schema": "MH-CHARACTER-PRIMARY-USE-AND-CROSS-METHOD-FALLBACK-B576",
+  "batch": "B576",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "0b3d6e6f41fcdcaeb4958828510ec8b2ea12b459",
+    "tree": "869e902e63cfbd9ee0ce2e04e0cdfa31a413543f",
+    "ci": [
+      50273192769,
+      50273192639
+    ],
+    "recovery_job": 155060492359,
+    "bindings": 8,
+    "paths": 1223,
+    "previous_head": "e66394254abbc0c42e5fbbde976540a7133b014f",
+    "concurrent_change": "G-R1 only; previous write rejected before object creation"
+  },
+  "sources": [
+    "MH-S-1379",
+    "MH-S-1380",
+    "MH-S-1381"
+  ],
+  "rechecks": [
+    {
+      "id": "MH-S-0004",
+      "images": [
+        {
+          "index": 193,
+          "print": 6,
+          "ref": "turn763801view5"
+        },
+        {
+          "index": 194,
+          "print": 7,
+          "ref": "turn763801view4"
+        },
+        {
+          "index": 212,
+          "print": 25,
+          "ref": "turn821328view2"
+        }
+      ]
+    },
+    {
+      "id": "MH-S-0871",
+      "locator": "turn269592view0 L525–541; turn317264view3 L949–954"
+    },
+    {
+      "id": "MH-S-0158",
+      "locator": "turn763801view3 L71–95"
+    },
+    {
+      "id": "MH-S-0215",
+      "locator": "turn821328view1 L128"
+    }
+  ],
+  "formal": {
+    "roles": [
+      "兄",
+      "子",
+      "财",
+      "鬼",
+      "父"
+    ],
+    "yi": {
+      "财": "子",
+      "父": "鬼",
+      "子": "兄",
+      "鬼": "财",
+      "兄": "父"
+    },
+    "ji": {
+      "鬼": "子",
+      "兄": "鬼",
+      "财": "兄",
+      "父": "财",
+      "子": "父"
+    },
+    "graph": [
+      {
+        "target": "兄",
+        "actor": "兄",
+        "yi": false,
+        "ji": false,
+        "origin": false,
+        "aversion": false,
+        "enemy": false
+      },
+      {
+        "target": "兄",
+        "actor": "子",
+        "yi": false,
+        "ji": false,
+        "origin": false,
+        "aversion": false,
+        "enemy": false
+      },
+      {
+        "target": "兄",
+        "actor": "财",
+        "yi": false,
+        "ji": false,
+        "origin": false,
+        "aversion": false,
+        "enemy": true
+      },
+      {
+        "target": "兄",
+        "actor": "鬼",
+        "yi": false,
+        "ji": true,
+        "origin": false,
+        "aversion": true,
+        "enemy": false
+      },
+      {
+        "target": "兄",
+        "actor": "父",
+        "yi": true,
+        "ji": false,
+        "origin": true,
+        "aversion": false,
+        "enemy": false
+      },
+      {
+        "target": "子",
+        "actor": "兄",
+        "yi": true,
+        "ji": false,
+        "origin": true,
+        "aversion": false,
+        "enemy": false
+      },
+      {
+        "target": "子",
+        "actor": "子",
+        "yi": false,
+        "ji": false,
+        "origin": false,
+        "aversion": false,
+        "enemy": false
+      },
+      {
+        "target": "子",
+        "actor": "财",
+        "yi": false,
+        "ji": false,
+        "origin": false,
+        "aversion": false,
+        "enemy": false
+      },
+      {
+        "target": "子",
+        "actor": "鬼",
+        "yi": false,
+        "ji": false,
+        "origin": false,
+        "aversion": false,
+        "enemy": true
+      },
+      {
+        "target": "子",
+        "actor": "父",
+        "yi": false,
+        "ji": true,
+        "origin": false,
+        "aversion": true,
+        "enemy": false
+      },
+      {
+        "target": "财",
+        "actor": "兄",
+        "yi": false,
+        "ji": true,
+        "origin": false,
+        "aversion": true,
+        "enemy": false
+      },
+      {
+        "target": "财",
+        "actor": "子",
+        "yi": true,
+        "ji": false,
+        "origin": true,
+        "aversion": false,
+        "enemy": false
+      },
+      {
+        "target": "财",
+        "actor": "财",
+        "yi": false,
+        "ji": false,
+        "origin": false,
+        "aversion": false,
+        "enemy": false
+      },
+      {
+        "target": "财",
+        "actor": "鬼",
+        "yi": false,
+        "ji": false,
+        "origin": false,
+        "aversion": false,
+        "enemy": false
+      },
+      {
+        "target": "财",
+        "actor": "父",
+        "yi": false,
+        "ji": false,
+        "origin": false,
+        "aversion": false,
+        "enemy": true
+      },
+      {
+        "target": "鬼",
+        "actor": "兄",
+        "yi": false,
+        "ji": false,
+        "origin": false,
+        "aversion": false,
+        "enemy": true
+      },
+      {
+        "target": "鬼",
+        "actor": "子",
+        "yi": false,
+        "ji": true,
+        "origin": false,
+        "aversion": true,
+        "enemy": false
+      },
+      {
+        "target": "鬼",
+        "actor": "财",
+        "yi": true,
+        "ji": false,
+        "origin": true,
+        "aversion": false,
+        "enemy": false
+      },
+      {
+        "target": "鬼",
+        "actor": "鬼",
+        "yi": false,
+        "ji": false,
+        "origin": false,
+        "aversion": false,
+        "enemy": false
+      },
+      {
+        "target": "鬼",
+        "actor": "父",
+        "yi": false,
+        "ji": false,
+        "origin": false,
+        "aversion": false,
+        "enemy": false
+      },
+      {
+        "target": "父",
+        "actor": "兄",
+        "yi": false,
+        "ji": false,
+        "origin": false,
+        "aversion": false,
+        "enemy": false
+      },
+      {
+        "target": "父",
+        "actor": "子",
+        "yi": false,
+        "ji": false,
+        "origin": false,
+        "aversion": false,
+        "enemy": true
+      },
+      {
+        "target": "父",
+        "actor": "财",
+        "yi": false,
+        "ji": true,
+        "origin": false,
+        "aversion": true,
+        "enemy": false
+      },
+      {
+        "target": "父",
+        "actor": "鬼",
+        "yi": true,
+        "ji": false,
+        "origin": true,
+        "aversion": false,
+        "enemy": false
+      },
+      {
+        "target": "父",
+        "actor": "父",
+        "yi": false,
+        "ji": false,
+        "origin": false,
+        "aversion": false,
+        "enemy": false
+      }
+    ],
+    "graphLimit": "抽象五类相生相克，不证明源流或效验",
+    "fallback": [
+      {
+        "main": "present",
+        "changed": "present",
+        "last": "present",
+        "character": "primary",
+        "line": "primary"
+      },
+      {
+        "main": "present",
+        "changed": "present",
+        "last": "absent",
+        "character": "primary",
+        "line": "primary"
+      },
+      {
+        "main": "present",
+        "changed": "present",
+        "last": "unknown",
+        "character": "primary",
+        "line": "primary"
+      },
+      {
+        "main": "present",
+        "changed": "absent",
+        "last": "present",
+        "character": "primary",
+        "line": "primary"
+      },
+      {
+        "main": "present",
+        "changed": "absent",
+        "last": "absent",
+        "character": "primary",
+        "line": "primary"
+      },
+      {
+        "main": "present",
+        "changed": "absent",
+        "last": "unknown",
+        "character": "primary",
+        "line": "primary"
+      },
+      {
+        "main": "present",
+        "changed": "unknown",
+        "last": "present",
+        "character": "primary",
+        "line": "primary"
+      },
+      {
+        "main": "present",
+        "changed": "unknown",
+        "last": "absent",
+        "character": "primary",
+        "line": "primary"
+      },
+      {
+        "main": "present",
+        "changed": "unknown",
+        "last": "unknown",
+        "character": "primary",
+        "line": "primary"
+      },
+      {
+        "main": "absent",
+        "changed": "present",
+        "last": "present",
+        "character": "last-stroke-candidate",
+        "line": "changed-line-candidate"
+      },
+      {
+        "main": "absent",
+        "changed": "present",
+        "last": "absent",
+        "character": "missing",
+        "line": "changed-line-candidate"
+      },
+      {
+        "main": "absent",
+        "changed": "present",
+        "last": "unknown",
+        "character": "unresolved",
+        "line": "changed-line-candidate"
+      },
+      {
+        "main": "absent",
+        "changed": "absent",
+        "last": "present",
+        "character": "last-stroke-candidate",
+        "line": "hidden-line-search-candidate"
+      },
+      {
+        "main": "absent",
+        "changed": "absent",
+        "last": "absent",
+        "character": "missing",
+        "line": "hidden-line-search-candidate"
+      },
+      {
+        "main": "absent",
+        "changed": "absent",
+        "last": "unknown",
+        "character": "unresolved",
+        "line": "hidden-line-search-candidate"
+      },
+      {
+        "main": "absent",
+        "changed": "unknown",
+        "last": "present",
+        "character": "last-stroke-candidate",
+        "line": "unresolved"
+      },
+      {
+        "main": "absent",
+        "changed": "unknown",
+        "last": "absent",
+        "character": "missing",
+        "line": "unresolved"
+      },
+      {
+        "main": "absent",
+        "changed": "unknown",
+        "last": "unknown",
+        "character": "unresolved",
+        "line": "unresolved"
+      },
+      {
+        "main": "unknown",
+        "changed": "present",
+        "last": "present",
+        "character": "unresolved",
+        "line": "unresolved"
+      },
+      {
+        "main": "unknown",
+        "changed": "present",
+        "last": "absent",
+        "character": "unresolved",
+        "line": "unresolved"
+      },
+      {
+        "main": "unknown",
+        "changed": "present",
+        "last": "unknown",
+        "character": "unresolved",
+        "line": "unresolved"
+      },
+      {
+        "main": "unknown",
+        "changed": "absent",
+        "last": "present",
+        "character": "unresolved",
+        "line": "unresolved"
+      },
+      {
+        "main": "unknown",
+        "changed": "absent",
+        "last": "absent",
+        "character": "unresolved",
+        "line": "unresolved"
+      },
+      {
+        "main": "unknown",
+        "changed": "absent",
+        "last": "unknown",
+        "character": "unresolved",
+        "line": "unresolved"
+      },
+      {
+        "main": "unknown",
+        "changed": "unknown",
+        "last": "present",
+        "character": "unresolved",
+        "line": "unresolved"
+      },
+      {
+        "main": "unknown",
+        "changed": "unknown",
+        "last": "absent",
+        "character": "unresolved",
+        "line": "unresolved"
+      },
+      {
+        "main": "unknown",
+        "changed": "unknown",
+        "last": "unknown",
+        "character": "unresolved",
+        "line": "unresolved"
+      }
+    ],
+    "assumptions": "present/absent/unknown是假设证据状态；未知不等于无。候选资格仅证据分流，不是已采纳术法；末笔实际顺序及笔形须独立核查。正变伏依六爻文献。",
+    "graphicCandidate": {
+      "reference": "docs/G-R1.md",
+      "projection": [
+        {
+          "id": "main",
+          "field": "day-stem/day-nayin/year-stem/last-written-stroke"
+        },
+        {
+          "id": "use",
+          "field": "task-defined selected stroke"
+        },
+        {
+          "id": "fallback",
+          "field": "last-written-stroke if use confirmed absent"
+        }
+      ],
+      "reverse": [
+        {
+          "id": "fallback",
+          "field": "last-written-stroke if use confirmed absent"
+        },
+        {
+          "id": "use",
+          "field": "task-defined selected stroke"
+        },
+        {
+          "id": "main",
+          "field": "day-stem/day-nayin/year-stem/last-written-stroke"
+        }
+      ],
+      "limit": "信息语义候选，非正式UI及软件实现"
+    }
+  },
+  "checks": {
+    "bindings": true,
+    "paths": true,
+    "graphicPrinciple": true,
+    "sourceUnique": true,
+    "p0": true,
+    "graph25": true,
+    "yiOrigin": true,
+    "jiAversion": true,
+    "enemyFive": true,
+    "distinctRoles": true,
+    "fallback27": true,
+    "unknownNoFallback": true,
+    "changedUnknownNoSearch": true,
+    "noStrokeWhenPrimary": true,
+    "lastAbsentNoFill": true,
+    "projectionIdentity": true
+  },
+  "limits": [
+    "古籍旧页3非新增独立版本",
+    "故宫善本及易学网直开失败",
+    "无直接传承结论或实占效验",
+    "不由笔形推断现实人格、健康或寿命",
+    "历史NEXT完整继承未逐项语义重审",
+    "B575旧外证未全面重验"
+  ],
+  "next": "B577回归B508广度路线，优先低覆盖Q0042方位参照或Q0008互卦例外及其他真实未决；Q0055保留本人身份、主神重叠、用神笔形缺失、正变伏及相字源流，有新证再深化。遵循G-R1图式研究、程序排盘与正式UI分立，保留全部历史NEXT、四P0、软件冻结与私人边界。"
+}
