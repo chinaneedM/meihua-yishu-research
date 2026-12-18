@@ -1,0 +1,151 @@
+{
+  "schema": "MH-JUPITER-STATION-DRIFT-AND-YEAR-LABELS-B573",
+  "batch": "B573",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "0773cf0bb6350610155ee3e740d1e616a9f1fb64",
+    "tree": "b8ffbc94bc18f7d3e958f1ca564f9de3c44911b8",
+    "ci": [
+      50259073586,
+      50259073542
+    ],
+    "recovery_job": 155012905834,
+    "bindings": 8,
+    "paths": 1217
+  },
+  "sources": [
+    "MH-S-1361",
+    "MH-S-1362",
+    "MH-S-1363",
+    "MH-S-1364",
+    "MH-S-1365"
+  ],
+  "rechecks": [
+    {
+      "id": "MH-S-0344",
+      "locator": "turn529465view1; turn705573view4 L184",
+      "limit": "同书另入口；不计新来源"
+    },
+    {
+      "id": "MH-S-1359",
+      "locator": "turn529465view2 L9–74"
+    },
+    {
+      "id": "MH-S-1360",
+      "locator": "turn408157view0 L49–120",
+      "limit": "明确链接维基来源，非独立文本谱系"
+    }
+  ],
+  "formal": {
+    "commentaryCalculation": {
+      "a": 142686,
+      "b": 1728,
+      "q1": 82,
+      "rem1": 990,
+      "m": 143550,
+      "q2": 996,
+      "rem2": 126,
+      "deg": 26.25
+    },
+    "models": [
+      {
+        "name": "三统历均匀模型",
+        "period": 11.917241379310346,
+        "oneStationYears": 144.00000000000128
+      },
+      {
+        "name": "现代恒星周期均匀模型",
+        "period": 11.861787349146901,
+        "oneStationYears": 85.82273240496897
+      },
+      {
+        "name": "现代回归周期均匀模型",
+        "period": 11.856782626313512,
+        "oneStationYears": 82.78871704677937
+      }
+    ],
+    "formula": "oneStationYears = P/(12-P), assuming 12 equal stations and constant relative drift; compare mean heliocentric periods only, not geocentric apparent longitude or retrograde. Ancient degrees not equated with modern degrees.",
+    "sequence": [
+      {
+        "year": 28,
+        "regular": "星纪",
+        "reported": "玄枵",
+        "level": "传"
+      },
+      {
+        "year": 29,
+        "regular": "玄枵",
+        "reported": "玄枵",
+        "level": "杜孔据前后推论，非单独观测"
+      },
+      {
+        "year": 30,
+        "regular": "娵訾",
+        "reported": "娵訾",
+        "level": "传"
+      },
+      {
+        "year": 31,
+        "regular": "降娄",
+        "reported": "降娄",
+        "level": "传"
+      }
+    ],
+    "monthOld": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "transition": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "calendarLimit": "王引之清代解释；月标签列表不是实历日期、朔日或真实历史验证"
+  },
+  "checks": {
+    "bindings": true,
+    "paths": true,
+    "q1": true,
+    "rem1": true,
+    "m": true,
+    "q2": true,
+    "rem2": true,
+    "degree": true,
+    "cycle": true,
+    "ancientDrift": true,
+    "modernDistinct": true,
+    "monthOld": true,
+    "transition": true,
+    "sourceUnique": true,
+    "p0": true
+  },
+  "limits": [
+    "古籍原页0，扫描截图失败",
+    "同书注疏不是多独立观测",
+    "现代天文周期非古历法采用证明",
+    "不裁梅花起卦换年规则或效验"
+  ],
+  "next": "B574回归B508广度路线，优先河洛图源流或其他低覆盖真实问题；Q0025保留甲骨原图、王引之原页、三统历古度与实际观测、岁名及太初改历竞争解释，遇新合法原证再深化；Q0049保留古刊和日辰秘文，全部历史未决、四P0、软件冻结及私人边界保留。"
+}
