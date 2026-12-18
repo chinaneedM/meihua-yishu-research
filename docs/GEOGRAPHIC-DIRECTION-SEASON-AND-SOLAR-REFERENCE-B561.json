@@ -1,0 +1,421 @@
+{
+  "schema": "meihua-research-audit-b561",
+  "batch": "B561",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "f96164e33831e41634115ba7efcce6fa683c595a",
+    "tree": "8409817f0d5d9b87583ebc7ba1d49f2968f89d7e",
+    "ci": [
+      50246539915,
+      50246539865
+    ],
+    "recovery_job": 154971447934,
+    "tree_entries": 1212,
+    "work_paths": 1193,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "receipt": "PASS"
+  },
+  "sources": [
+    "MH-S-1310",
+    "MH-S-1311",
+    "MH-S-1312",
+    "MH-S-1313",
+    "MH-S-1314",
+    "MH-S-1315",
+    "MH-S-1316",
+    "MH-S-1317"
+  ],
+  "source_notes": [
+    {
+      "id": "MH-S-1310",
+      "title": "USNO 地平高度和方位角计算",
+      "url": "https://aa.usno.navy.mil/faq/alt_az",
+      "locator": "turn380672view0 L52–62; turn524834view3 L64–66",
+      "kind": "institutional_science",
+      "assessment": "地平坐标依观测纬度、赤纬及当地时角；推导上中天高度及水平投影，不是术数规则。",
+      "date": "现代",
+      "access_checked": "2026-12-18",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-1311",
+      "title": "USNO 升落和中天表及极区缺值",
+      "url": "https://aa.usno.navy.mil/data/mrst",
+      "locator": "turn380672view1 L135–158",
+      "kind": "institutional_science",
+      "assessment": "明确高纬可持续在地平线上下、日出落事件缺失，以及中天南北方向标记；仅实读说明，未调用日历数值服务。",
+      "date": "现代",
+      "access_checked": "2026-12-18",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-1312",
+      "title": "Geoscience Australia 地图三北标记",
+      "url": "https://www.ga.gov.au/mapspecs/250k100k/appendix_b.html",
+      "locator": "turn524834view4 L101–111",
+      "kind": "institutional_science",
+      "assessment": "真北、磁北、网格北分列，图示角度可夸大，不能量图代替实测；地图中心适用。",
+      "date": "现代",
+      "access_checked": "2026-12-18",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-1313",
+      "title": "澳大利亚气象局 Gariwerd 季节历",
+      "url": "https://www.bom.gov.au/resources/indigenous-weather-knowledge/indigenous-seasonal-calendars/gariwerd-calendar",
+      "locator": "turn380672view4 L87–115",
+      "kind": "institutional_science",
+      "assessment": "六物候期，以当地气候、生物变化为依据；尊重原住民文化资料许可，不复制历图、不将其强配八卦。",
+      "date": "现代",
+      "access_checked": "2026-12-18",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-1314",
+      "title": "澳大利亚气象局 Nyoongar 季节历",
+      "url": "https://www.bom.gov.au/resources/indigenous-weather-knowledge/indigenous-seasonal-calendars/nyoongar-calendar",
+      "locator": "turn380672view5 L89–106",
+      "kind": "institutional_science",
+      "assessment": "六季时长可变，与月份只是近似对应；非中国传统节气或卦气的直接验证。不复制历图。",
+      "date": "现代",
+      "access_checked": "2026-12-18",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-1315",
+      "title": "《周易参义》说卦传第八识典录文",
+      "url": "https://www.shidianguji.com/book/HY2792/chapter/1kpb8ateg6w4b",
+      "locator": "turn524834view0 L45–59",
+      "kind": "historical_transcription",
+      "assessment": "将八卦方、时、五行、朝夕、子午分别列明；体用解释为注家论说，不能证明实地日照起源。无原页。",
+      "date": "古籍录文",
+      "access_checked": "2026-12-18",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-1316",
+      "title": "查慎行《周易玩辞集解》卷十二录文",
+      "url": "https://www.taijizhidian.com/chengxu/shuoguachuan/3650.html",
+      "locator": "turn524834view1 L160–179",
+      "kind": "historical_transcription",
+      "assessment": "质疑先后天历史归属；引朱熹不能从卦画得其安排之意，以四时流转解释既有位。古人诠释与自然观测分离；无原页。",
+      "date": "清代",
+      "access_checked": "2026-12-18",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-1317",
+      "title": "山东大学易学中心《从出土文献考论〈说卦传〉所载八卦次序与八卦方位诸问题》",
+      "url": "https://zhouyi.sdu.edu.cn/info/1034/2642.htm",
+      "locator": "turn421245view0 L123–135; turn421245view1 L144–161",
+      "kind": "modern_research",
+      "assessment": "论先天图宋代形成，清华简筮法卦位与后天图坎离互易，讨论先定方位或先定五行两种解释。作者对失传原图及创制的判断为学术推断；未直接取得简图。",
+      "date": "网页",
+      "access_checked": "2026-12-18",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    }
+  ],
+  "rechecks": [
+    {
+      "id": "MH-S-0797",
+      "locator": "turn380672view3 L95–117"
+    }
+  ],
+  "observations": [
+    {
+      "topic": "古注多轴对应",
+      "finding": "周易参义分别论方、时、五行、朝夕及子午，并补足坤西南兑西。不能把该理论组织等同于一套太阳计算公式。",
+      "sources": [
+        "MH-S-1315"
+      ]
+    },
+    {
+      "topic": "古注内部争议",
+      "finding": "查慎行质疑先后天归属并转引朱熹未能从卦画推知安排；其以四时和五行解释既成方位。合理解释并非唯一生成原因。",
+      "sources": [
+        "MH-S-1316"
+      ]
+    },
+    {
+      "topic": "早期方位反例",
+      "finding": "山东大学文章指出筮法卦位图与后天图坎离互易，提出后天方位先秦渊源；但未直接复核简图，该文由近似图式推失传图的论证属假说，不证明文王制图。",
+      "sources": [
+        "MH-S-1317"
+      ]
+    },
+    {
+      "topic": "当地太阳上中天",
+      "finding": "令时角为0，USNO高度式化为90°−|纬度−赤纬|；非极点时水平北分量sin(赤纬−纬度)，正北或正南，等值为天顶方位未定义。22组合是条件计算而非现场观测。",
+      "sources": [
+        "MH-S-1310"
+      ]
+    },
+    {
+      "topic": "热带及极区反例",
+      "finding": "纬度±10°上中天南北可季节切换，0°亦非固定；±70°在各自冬至近似赤纬时上中天仍低于地平线。升落缺失见USNO说明。",
+      "sources": [
+        "MH-S-1310",
+        "MH-S-1311"
+      ]
+    },
+    {
+      "topic": "三种北向",
+      "finding": "真北、磁北、网格北是不同定义；实际地理取向应记录参考系、地点、日期、测量方法和不确定度。磁北换真北非改变卦象。",
+      "sources": [
+        "MH-S-1312"
+      ]
+    },
+    {
+      "topic": "季节不能单一镜像",
+      "finding": "重核MH-S-0797四季/热带干湿季；两个澳洲六季例据地方物候，起止不等固定日历。仅用于说明地域差异，不移植文化历法。",
+      "sources": [
+        "MH-S-0797",
+        "MH-S-1313",
+        "MH-S-1314"
+      ]
+    },
+    {
+      "topic": "几何镜像与旋转",
+      "finding": "北起顺时针8位置中反转南北且保留东西为镜像i→4−i，颠倒循环方向；180°旋转i→i+4保留循环方向但同时交换东西。两条件不能由保持邻接的圆环刚性映射同时满足。",
+      "sources": [
+        "MH-S-1310"
+      ]
+    },
+    {
+      "topic": "候选分离",
+      "finding": "保留固定地理、南北镜像、180°旋转、当地太阳动态参照四候选；后者需明确目标太阳位置、天顶和不可见处理、区域和时刻，并通过独立前瞻试验。古法不改。",
+      "sources": [
+        "MH-S-1310",
+        "MH-S-1311",
+        "MH-S-1315"
+      ]
+    }
+  ],
+  "formal_solar": {
+    "scope": "理想几何上中天，非极点；赤纬±23.44为近似条件，非具体日期星历，忽略折射、地形及太阳视半径",
+    "rows": [
+      {
+        "latitude_deg": 40,
+        "declination_deg": -23.44,
+        "upper_transit_altitude_deg": 26.56,
+        "horizontal_direction": "S",
+        "geometric_visibility": "above"
+      },
+      {
+        "latitude_deg": 40,
+        "declination_deg": 0,
+        "upper_transit_altitude_deg": 50,
+        "horizontal_direction": "S",
+        "geometric_visibility": "above"
+      },
+      {
+        "latitude_deg": 40,
+        "declination_deg": 23.44,
+        "upper_transit_altitude_deg": 73.44,
+        "horizontal_direction": "S",
+        "geometric_visibility": "above"
+      },
+      {
+        "latitude_deg": 10,
+        "declination_deg": -23.44,
+        "upper_transit_altitude_deg": 56.56,
+        "horizontal_direction": "S",
+        "geometric_visibility": "above"
+      },
+      {
+        "latitude_deg": 10,
+        "declination_deg": 0,
+        "upper_transit_altitude_deg": 80,
+        "horizontal_direction": "S",
+        "geometric_visibility": "above"
+      },
+      {
+        "latitude_deg": 10,
+        "declination_deg": 23.44,
+        "upper_transit_altitude_deg": 76.56,
+        "horizontal_direction": "N",
+        "geometric_visibility": "above"
+      },
+      {
+        "latitude_deg": 0,
+        "declination_deg": -23.44,
+        "upper_transit_altitude_deg": 66.56,
+        "horizontal_direction": "S",
+        "geometric_visibility": "above"
+      },
+      {
+        "latitude_deg": 0,
+        "declination_deg": 0,
+        "upper_transit_altitude_deg": 90,
+        "horizontal_direction": "undefined_zenith",
+        "geometric_visibility": "above"
+      },
+      {
+        "latitude_deg": 0,
+        "declination_deg": 23.44,
+        "upper_transit_altitude_deg": 66.56,
+        "horizontal_direction": "N",
+        "geometric_visibility": "above"
+      },
+      {
+        "latitude_deg": -10,
+        "declination_deg": -23.44,
+        "upper_transit_altitude_deg": 76.56,
+        "horizontal_direction": "S",
+        "geometric_visibility": "above"
+      },
+      {
+        "latitude_deg": -10,
+        "declination_deg": 0,
+        "upper_transit_altitude_deg": 80,
+        "horizontal_direction": "N",
+        "geometric_visibility": "above"
+      },
+      {
+        "latitude_deg": -10,
+        "declination_deg": 23.44,
+        "upper_transit_altitude_deg": 56.56,
+        "horizontal_direction": "N",
+        "geometric_visibility": "above"
+      },
+      {
+        "latitude_deg": -40,
+        "declination_deg": -23.44,
+        "upper_transit_altitude_deg": 73.44,
+        "horizontal_direction": "N",
+        "geometric_visibility": "above"
+      },
+      {
+        "latitude_deg": -40,
+        "declination_deg": 0,
+        "upper_transit_altitude_deg": 50,
+        "horizontal_direction": "N",
+        "geometric_visibility": "above"
+      },
+      {
+        "latitude_deg": -40,
+        "declination_deg": 23.44,
+        "upper_transit_altitude_deg": 26.56,
+        "horizontal_direction": "N",
+        "geometric_visibility": "above"
+      },
+      {
+        "latitude_deg": 70,
+        "declination_deg": -23.44,
+        "upper_transit_altitude_deg": -3.44,
+        "horizontal_direction": "S",
+        "geometric_visibility": "below"
+      },
+      {
+        "latitude_deg": 70,
+        "declination_deg": 0,
+        "upper_transit_altitude_deg": 20,
+        "horizontal_direction": "S",
+        "geometric_visibility": "above"
+      },
+      {
+        "latitude_deg": 70,
+        "declination_deg": 23.44,
+        "upper_transit_altitude_deg": 43.44,
+        "horizontal_direction": "S",
+        "geometric_visibility": "above"
+      },
+      {
+        "latitude_deg": -70,
+        "declination_deg": -23.44,
+        "upper_transit_altitude_deg": 43.44,
+        "horizontal_direction": "N",
+        "geometric_visibility": "above"
+      },
+      {
+        "latitude_deg": -70,
+        "declination_deg": 0,
+        "upper_transit_altitude_deg": 20,
+        "horizontal_direction": "N",
+        "geometric_visibility": "above"
+      },
+      {
+        "latitude_deg": -70,
+        "declination_deg": 23.44,
+        "upper_transit_altitude_deg": -3.44,
+        "horizontal_direction": "N",
+        "geometric_visibility": "below"
+      },
+      {
+        "latitude_deg": 10,
+        "declination_deg": 10,
+        "upper_transit_altitude_deg": 90,
+        "horizontal_direction": "undefined_zenith",
+        "geometric_visibility": "above"
+      }
+    ]
+  },
+  "formal_geometry": {
+    "scope": "固定真北起顺时针8方向邻接",
+    "ring": [
+      "坎",
+      "艮",
+      "震",
+      "巽",
+      "离",
+      "坤",
+      "兑",
+      "乾"
+    ],
+    "mirror": [
+      "离",
+      "巽",
+      "震",
+      "艮",
+      "坎",
+      "乾",
+      "兑",
+      "坤"
+    ],
+    "rotation": [
+      "离",
+      "坤",
+      "兑",
+      "乾",
+      "坎",
+      "艮",
+      "震",
+      "巽"
+    ]
+  },
+  "checks": {
+    "next_preserved": true,
+    "paths_preserved": true,
+    "paths_unique": true,
+    "source_count": true,
+    "source_ids_unique": true,
+    "p0_preserved": true,
+    "question_count": true,
+    "source_links": true,
+    "new_urls_unique": true,
+    "solar_cases": true,
+    "temperate_north": true,
+    "temperate_south": true,
+    "tropical_switch": true,
+    "zenith_undefined": true,
+    "polar_winter": true,
+    "mirror_east_west": true,
+    "mirror_reverses": true,
+    "rotation_preserves": true
+  },
+  "limitations": "古籍原叶及出土简图0；天文公式条件计算非实测；古籍录文与现代论文论证不作直接授受证明，机构地方季节资料只作语境，不做术数规则或文化历法移植。旧外证未全面复验，CI非外证验证。旧NEXT机器继承未逐条人工语义审读。",
+  "next": "B562沿B508广度路线转Q0037卷三观梅示例异文，先核已有版本与形式计算，再寻未核古本或目标页；若无增量转其他低覆盖问题。Q0069保留古注原页、清华简筮法原图与研究竞争解释、各地域实际测量和事前效验设计；不预设地理适配。Q0019及B553–B560外证待定向补核。全部历史未决、四P0、软件冻结及私人边界保留。"
+}
