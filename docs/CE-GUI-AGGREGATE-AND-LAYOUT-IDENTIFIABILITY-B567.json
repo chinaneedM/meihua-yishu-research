@@ -1,0 +1,279 @@
+{
+  "schema": "meihua-research-audit-b567",
+  "batch": "B567",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "2c7c74146aa0fd9af3a55b6bdb9a33a698c578bc",
+    "tree": "3487b18e7e45434c0a214bcb9c7a2befb81484ba",
+    "ci": [
+      50253737565,
+      50253737575
+    ],
+    "recovery_job": 154995082169,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "receipt": "PASS"
+  },
+  "sources": [
+    "MH-S-1334",
+    "MH-S-1335",
+    "MH-S-1336",
+    "MH-S-1337"
+  ],
+  "source_notes": [
+    {
+      "id": "MH-S-1334",
+      "title": "《乾坤凿度》四库本卷上电子录文",
+      "url": "https://zh.wikisource.org/zh-hans/乾坤鑿度_(四庫全書本)/卷上",
+      "locator": "turn575995view0 L317–328; turn575995view1 L343–347",
+      "assessment": "六十四卦策数与干坤分项合计旁证；六虚另以55减49及上下四方配一释之。录文不证明原叶、算法传承或梅花冲破。",
+      "date": "四库本，作品成书有争议",
+      "kind": "historical_transcription",
+      "image_verified": false,
+      "access_checked": "2026-12-18",
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-1335",
+      "title": "《易纬·乾坤凿度》卷上识典CADAL06210534录文",
+      "url": "https://www.shidianguji.com/book/CADAL06210534/chapter/1lmu9h42a2cyb",
+      "locator": "turn693656view1 L115–150",
+      "assessment": "策数分项基本相合；录文错断漏字，合计附近八策另行，六虚不见完整夹注。与维基同作品不作独立古本或历史证言。",
+      "date": "版本年代待核",
+      "kind": "historical_transcription",
+      "image_verified": false,
+      "access_checked": "2026-12-18",
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-1336",
+      "title": "《乾坤凿度》维基文库点校本所录四库提要",
+      "url": "https://zh.wikisource.org/zh-hans/乾坤鑿度_(維基文庫點校本)",
+      "locator": "turn347078view2 L132–160",
+      "assessment": "提要记宋以前书志未著录、晁公武疑宋人依托、胡一桂评价不同；御制诗与馆臣判断属清代考据意见。非确定成书年代。",
+      "date": "清代提要，现代电子点校",
+      "kind": "historical_transcription",
+      "image_verified": false,
+      "access_checked": "2026-12-18",
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-1337",
+      "title": "《易纬稽览图》卷首识典CADAL06210534录文",
+      "url": "https://www.shidianguji.com/book/CADAL06210534/chapter/1lmdypyschr7q",
+      "locator": "turn347078view0 L8–17",
+      "assessment": "馆臣述一卷二卷三卷、永乐大典辑佚、六朝至唐增益及校订；不能将今传策轨整段自动归汉郑玄。与前一提要入口部分同文，不作独立证言。",
+      "date": "乾隆三十八年提要",
+      "kind": "historical_transcription",
+      "image_verified": false,
+      "access_checked": "2026-12-18",
+      "redistribution": "link_only_pending_rights_review"
+    }
+  ],
+  "rechecks": [
+    {
+      "id": "MH-S-0299",
+      "locator": "turn347078view1 L11–59; 61–209",
+      "scope": "实际录文，非新古本"
+    }
+  ],
+  "observations": [
+    {
+      "topic": "策数合计与前提",
+      "finding": "乾坤凿度给出分项及全数；既有稽览图策轨公式不因此获得独立传承证据。分项在固定权重模型中有识别力，总数没有。",
+      "sources": [
+        "MH-S-1334",
+        "MH-S-1335",
+        "MH-S-0299"
+      ]
+    },
+    {
+      "topic": "六虚异义",
+      "finding": "55减49，夹注上下四方各配一；与旬虚和梅花冲破各有独立语境，不能合并。",
+      "sources": [
+        "MH-S-1334",
+        "MH-S-1335"
+      ]
+    },
+    {
+      "topic": "版本与年代",
+      "finding": "四库提要保留乾坤凿度归属争议及稽览图卷数、后期增益、辑佚；不能将今本全归汉代。",
+      "sources": [
+        "MH-S-1336",
+        "MH-S-1337"
+      ]
+    },
+    {
+      "topic": "八方签名识别力",
+      "finding": "同阳数卦在模型中策轨相同；即使外部已给定传统先天八个方位的策轨签名及错卦对置，仍有六个布局。",
+      "sources": []
+    }
+  ],
+  "formal": {
+    "scope": "现代有限枚举及线性权重模型，非历史生成或预测",
+    "yang": 192,
+    "yin": 192,
+    "aggregate": 11520,
+    "positive_multiple_four_pairs": [
+      [
+        4,
+        56
+      ],
+      [
+        8,
+        52
+      ],
+      [
+        12,
+        48
+      ],
+      [
+        16,
+        44
+      ],
+      [
+        20,
+        40
+      ],
+      [
+        24,
+        36
+      ],
+      [
+        28,
+        32
+      ],
+      [
+        32,
+        28
+      ],
+      [
+        36,
+        24
+      ],
+      [
+        40,
+        20
+      ],
+      [
+        44,
+        16
+      ],
+      [
+        48,
+        12
+      ],
+      [
+        52,
+        8
+      ],
+      [
+        56,
+        4
+      ]
+    ],
+    "polarity_state_pairs": [
+      [
+        36,
+        24
+      ],
+      [
+        28,
+        32
+      ]
+    ],
+    "traditional_signature": "0,1,2,2,3,2,1,1",
+    "layouts": 40320,
+    "distinct_signatures": 1120,
+    "signature_candidates": 36,
+    "opposite_signature_candidates": [
+      [
+        "坤",
+        "震",
+        "兑",
+        "离",
+        "乾",
+        "巽",
+        "艮",
+        "坎"
+      ],
+      [
+        "坤",
+        "震",
+        "离",
+        "兑",
+        "乾",
+        "巽",
+        "坎",
+        "艮"
+      ],
+      [
+        "坤",
+        "坎",
+        "兑",
+        "巽",
+        "乾",
+        "离",
+        "艮",
+        "震"
+      ],
+      [
+        "坤",
+        "坎",
+        "巽",
+        "兑",
+        "乾",
+        "离",
+        "震",
+        "艮"
+      ],
+      [
+        "坤",
+        "艮",
+        "离",
+        "巽",
+        "乾",
+        "兑",
+        "坎",
+        "震"
+      ],
+      [
+        "坤",
+        "艮",
+        "巽",
+        "离",
+        "乾",
+        "兑",
+        "震",
+        "坎"
+      ]
+    ],
+    "opposite_total": 384
+  },
+  "checks": {
+    "baseline_receipt": true,
+    "next_preserved": true,
+    "paths_preserved": true,
+    "paths_unique": true,
+    "source_ids_unique": true,
+    "question_ids_unique": true,
+    "p0_preserved": true,
+    "links": true,
+    "line_counts": true,
+    "subtotal": true,
+    "pair_sum": true,
+    "positive_weights": true,
+    "old_young_counterexample": true,
+    "subtotals_identify": true,
+    "six_void_arithmetic": true,
+    "layouts": true,
+    "signature_fiber": true,
+    "opposite_signatures": true
+  },
+  "limitations": "新古籍原页0；仅电子录文和清代提要，部分文本依赖。未取得梅花策轨用途、离坤原字、六虚冲破公式、先天独立生成或效验。B566外证未全面重核。历史NEXT完整保留未逐项语义核读。",
+  "next": "B568沿B508广度路线优先定向Q0020及其他低覆盖术语、河洛及卦图源流，先核问题真实标题及已有证据；如遇乾坤凿度合法原页、早期独立引文或足以区分Q0076/Q0077/Q0081的独立材料可深化，不循环旧失败入口。保留六虚冲破操作、策轨原页及离坤异文、先天生成与半球各候选、Q0019/Q0069/Q0037及B553–B566旧外证定向复核、全部历史未决、四P0、软件冻结和私人边界。"
+}
