@@ -1,0 +1,171 @@
+{
+  "schema": "MH-TEN-RESPONSE-TAXONOMY-AND-DIRECTION-REFERENCE-B572",
+  "batch": "B572",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "f3286d4e844941b3c16541c1425823f317b469d0",
+    "tree": "b242ce782d67b533d8dc1026b954522573b6892a",
+    "ci": [
+      50258448579,
+      50258448377
+    ],
+    "recovery_job": 155010807806,
+    "bindings": 8,
+    "paths": 1215
+  },
+  "sources": [
+    "MH-S-1359",
+    "MH-S-1360"
+  ],
+  "rechecks": [
+    {
+      "id": "MH-S-0006",
+      "locators": [
+        "turn926510view0 L434–462",
+        "turn100529view0 L481–503",
+        "turn926510view1 L485–523",
+        "turn100529view2 L524–544",
+        "turn355502view0 L545–567"
+      ]
+    },
+    {
+      "id": "MH-S-0339",
+      "locator": "turn355502view2 L420–443"
+    }
+  ],
+  "taxonomy": {
+    "volume2": [
+      "天时",
+      "地理",
+      "人事",
+      "时令",
+      "方卦",
+      "动物",
+      "静物",
+      "言语",
+      "声音",
+      "五色",
+      "写字"
+    ],
+    "volume3": [
+      "正",
+      "互",
+      "变",
+      "方",
+      "日",
+      "刻",
+      "外",
+      "天时",
+      "地理",
+      "人事"
+    ],
+    "posture": [
+      "行",
+      "立",
+      "坐",
+      "卧",
+      "担",
+      "券",
+      "裹头",
+      "跣足",
+      "喜",
+      "怒"
+    ],
+    "limits": "名称数量不证明相互一一对应或同一时代作者；方应总列缺字已有B347"
+  },
+  "variants": [
+    {
+      "location": "六券末",
+      "wiki": "不凶",
+      "other": "不安",
+      "diancang": "不凶"
+    },
+    {
+      "location": "八跣足末",
+      "wiki": "病有孝至",
+      "other": "病人孝至",
+      "diancang": "病有孝至"
+    }
+  ],
+  "formal": {
+    "elements": [
+      "金",
+      "金",
+      "土",
+      "土",
+      "木",
+      "木",
+      "水",
+      "火"
+    ],
+    "creates": {
+      "木": "火",
+      "火": "土",
+      "土": "金",
+      "金": "水",
+      "水": "木"
+    },
+    "controls": {
+      "木": "土",
+      "土": "水",
+      "水": "火",
+      "火": "金",
+      "金": "木"
+    },
+    "assumptions": "体、用、方向各独立取8卦；不是实际排卦空间，比较局部明确宜条件，不比较整章吉凶；没有频率或效验含义。",
+    "n": 512,
+    "both": 84,
+    "neither": 180,
+    "only2": 124,
+    "only3": 124,
+    "agree": 264,
+    "examples": [
+      {
+        "body": "木",
+        "use": "水",
+        "direction": "木",
+        "v2": true,
+        "v3": true
+      },
+      {
+        "body": "木",
+        "use": "水",
+        "direction": "水",
+        "v2": true,
+        "v3": true
+      },
+      {
+        "body": "木",
+        "use": "水",
+        "direction": "火",
+        "v2": false,
+        "v3": false
+      }
+    ]
+  },
+  "hypothesis": {
+    "example": "同一次雷声可进入天时、声音、刻应；三标签不等于三次观测",
+    "candidate": "事前冻结观测时间、事件ID、感知通道、类别、归卦依据、参照；事件单位与解释单位分离，比较逐标签计数与逐事件计数的预注册效验。未实施；相关事件亦不当然独立。"
+  },
+  "checks": {
+    "bindings": true,
+    "paths": true,
+    "eleven": true,
+    "ten": true,
+    "posture": true,
+    "enumeration": true,
+    "partition": true,
+    "agreement": true,
+    "non_equivalence": true,
+    "source_ids": true,
+    "open_p0": true
+  },
+  "limits": [
+    "古籍新原页0",
+    "两个新录文非独立版本",
+    "B571外证未全面重验",
+    "不裁日辰秘文操作及预测效验",
+    "无软件规则修改"
+  ],
+  "next": "B573沿B508广度路线优先Q0025岁阳岁名或河洛图源流等低覆盖真实议题；Q0049保留德聚堂/铸记原页、六券/跣足异文、日辰秘文参照、方应竞争模型和独立事件编码，新增原证再深化；保留全部旧未决、四P0、软件冻结和私人边界。"
+}
