@@ -1,0 +1,331 @@
+{
+  "schema": "meihua-research-audit-b562",
+  "batch": "B562",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "fde7e3488df7319647cc049737192de48ed31c40",
+    "tree": "33e12db4dde7da3c5f486782ff8dc63b108fea7d",
+    "ci": [
+      50248476751,
+      50248476748
+    ],
+    "recovery_job": 154977801264,
+    "tree_entries": 1214,
+    "work_paths": 1195,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "receipt": "PASS"
+  },
+  "sources": [
+    "MH-S-1318"
+  ],
+  "source_notes": [
+    {
+      "id": "MH-S-1318",
+      "title": "古籍藏览广益书局《新刻先天后天梅花观梅拆字数全集》公开目录",
+      "url": "https://www.gujicanglan.com/1378.html",
+      "locator": "turn415200view1 L16–33",
+      "kind": "commercial_catalogue_lead",
+      "assessment": "页面自述广益书局五卷，公开目录列体用互变之决；完整资源付费，未付费未取得目标正文，不认独立实物或版本年代、仅未来合法馆藏追查线索。",
+      "date": "未定",
+      "access_checked": "2026-12-18",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    }
+  ],
+  "rechecks": [
+    {
+      "id": "MH-S-0004",
+      "locator": "turn920289view0 PDF; zero-based 22/87/106/107/108 screenshot refs turn897569view5/turn123509view2/turn500067view2/3/turn897569view4",
+      "images": 5,
+      "new_coverage": 0
+    },
+    {
+      "id": "MH-S-0006",
+      "locator": "turn920289view3/4,turn897569view0"
+    },
+    {
+      "id": "MH-S-0308",
+      "locator": "turn415200view0 L485–492"
+    },
+    {
+      "id": "MH-S-0530",
+      "locator": "turn500067view0 L85–115"
+    },
+    {
+      "id": "MH-S-0127",
+      "locator": "turn467420view0 L107–143; PDF failed turn415200view3"
+    }
+  ],
+  "observations": [
+    {
+      "topic": "同一实物五处核验",
+      "finding": "文明1925卷一印11、卷二印34、卷三印5–7实际截图，均为旧目标范围重新目验而非新版本或首次覆盖。卷三印7确作恒，卷一印11初爻变咸；卷三印5有革变咸图，卷二印34遗论亦作革并质疑同卦机械复断。",
+      "sources": [
+        "MH-S-0004"
+      ],
+      "locator": "turn897569view5; turn123509view2; turn500067view2/3; turn897569view4"
+    },
+    {
+      "topic": "断句与提取层",
+      "finding": "卷三印7圈点为兌為體。互見女子折花。若乾為體互。則老人折花矣。维基后一处作乾為體，互則老人。原图又清楚作皆尅體，PDF提取层误兌體；后句變卦尅體亦在原图，提取层漏尅。以影像为准，网络标点非独立古本。",
+      "sources": [
+        "MH-S-0004",
+        "MH-S-0006"
+      ],
+      "locator": "turn897569view4; turn920289view0 L2034–2036; turn920289view4 L218–222"
+    },
+    {
+      "topic": "卷一与季本叙事",
+      "finding": "辰5+12+17=34余2兑；+申9=43余3离，除6余1；季本列预断、告诫、事后叙述，文明卷一合写断语。二者同故事非独立实际反馈，季本录文非原页。",
+      "sources": [
+        "MH-S-0004",
+        "MH-S-0006",
+        "MH-S-0308"
+      ],
+      "locator": "turn897569view5; turn920289view3 L398–400; turn415200view0 L485–492"
+    },
+    {
+      "topic": "恒革非一爻变化",
+      "finding": "自下而上六爻革101110、恒011100，汉明距离3；恒不能由革一次单爻变成。革上乾下巽互，恒上兑下乾互；单改恒为革不能协调其余字段。",
+      "sources": [
+        "MH-S-0004",
+        "MH-S-0006"
+      ]
+    },
+    {
+      "topic": "逆求互卦不唯一",
+      "finding": "穷举64卦×6动爻384结构，指定上互兑下互乾等价固定中四爻1110，外两爻自由，得到恒、大壮、鼎、大有四本卦，每卦六动爻共24结构。不能从互卦正确便反推出作者特意选恒的历史意图。",
+      "sources": [
+        "MH-S-0004",
+        "MH-S-0530"
+      ]
+    },
+    {
+      "topic": "约束递进",
+      "finding": "双金克本体木再筛为12结构；加体互兑筛为6结构（恒、大壮各初二三动）。若已知本卦恒，则三种下动皆满足，而初六并非唯一。若将首兌為體严格解释为本卦体兑，24结构无解。改解释为体互是校释候选，不是原文勘定。",
+      "sources": [
+        "MH-S-0004",
+        "MH-S-0530"
+      ]
+    },
+    {
+      "topic": "教学假例的证据边界",
+      "finding": "三睿明确以恒的互卦计算推断编者另拟教学例；形式成立但未提供古刻叶码。另有断句误传、例名沿袭或编辑混合等竞争解释，不据形式一致性裁定作者意图。",
+      "sources": [
+        "MH-S-0530"
+      ],
+      "locator": "turn500067view0 L85–115,120–122"
+    },
+    {
+      "topic": "一般原则不可由一例外推",
+      "finding": "卷三印6–7区分用互变时间顺序及体互用互优先，卷二印34遗论另强调同卦不能机械复断。人物取象的局部示例不证明一切冲突都由体互绝对优先解决，不增自动断法。",
+      "sources": [
+        "MH-S-0004"
+      ],
+      "locator": "turn500067view3; turn897569view4; turn123509view2"
+    },
+    {
+      "topic": "版本访问受阻与衍生文本",
+      "finding": "韩国第二文件107页馆目可得，原PDF点击失败；识典卷三直开失败；另一韩国观梅集仅搜索摘要、直开失败不登记。两现代录文同疑文不加独立见证；广益书局公开目录仅新增线索，正文付费不取。",
+      "sources": [
+        "MH-S-0127",
+        "MH-S-0124",
+        "MH-S-1318"
+      ],
+      "locator": "turn467420view0 L107–143; turn415200view3; turn920289view1; turn415200view2; turn897569view1 L14–22; turn897569view2 L487–509; turn415200view1 L16–33"
+    }
+  ],
+  "formal": {
+    "scope": "阳1阴0自下而上；单动爻、静侧为体、普通互卦；不推断真实占验。",
+    "total_structures": 384,
+    "ge": {
+      "bits": "101110",
+      "moving": 1,
+      "lower": "离",
+      "upper": "兑",
+      "lower_mutual": "巽",
+      "upper_mutual": "乾",
+      "body": "兑",
+      "body_mutual": "乾",
+      "dual_metal_controls_wood": false,
+      "changed": "001110"
+    },
+    "ge_heng_distance": 3,
+    "pair_candidates": [
+      {
+        "bits": "011100",
+        "name": "恒",
+        "lower": "巽",
+        "upper": "震",
+        "lower_mutual": "乾",
+        "upper_mutual": "兑",
+        "possible_moves": 6,
+        "dual_control_moves": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "dual_control_and_body_mutual_dui": [
+          1,
+          2,
+          3
+        ],
+        "literal_body_dui": []
+      },
+      {
+        "bits": "011101",
+        "name": "鼎",
+        "lower": "巽",
+        "upper": "离",
+        "lower_mutual": "乾",
+        "upper_mutual": "兑",
+        "possible_moves": 6,
+        "dual_control_moves": [
+          4,
+          5,
+          6
+        ],
+        "dual_control_and_body_mutual_dui": [],
+        "literal_body_dui": []
+      },
+      {
+        "bits": "111100",
+        "name": "大壮",
+        "lower": "乾",
+        "upper": "震",
+        "lower_mutual": "乾",
+        "upper_mutual": "兑",
+        "possible_moves": 6,
+        "dual_control_moves": [
+          1,
+          2,
+          3
+        ],
+        "dual_control_and_body_mutual_dui": [
+          1,
+          2,
+          3
+        ],
+        "literal_body_dui": []
+      },
+      {
+        "bits": "111101",
+        "name": "大有",
+        "lower": "乾",
+        "upper": "离",
+        "lower_mutual": "乾",
+        "upper_mutual": "兑",
+        "possible_moves": 6,
+        "dual_control_moves": [],
+        "dual_control_and_body_mutual_dui": [],
+        "literal_body_dui": []
+      }
+    ],
+    "matching_rows": [
+      {
+        "bits": "011100",
+        "moving": 1,
+        "lower": "巽",
+        "upper": "震",
+        "lower_mutual": "乾",
+        "upper_mutual": "兑",
+        "body": "震",
+        "body_mutual": "兑",
+        "dual_metal_controls_wood": true,
+        "changed": "111100"
+      },
+      {
+        "bits": "011100",
+        "moving": 2,
+        "lower": "巽",
+        "upper": "震",
+        "lower_mutual": "乾",
+        "upper_mutual": "兑",
+        "body": "震",
+        "body_mutual": "兑",
+        "dual_metal_controls_wood": true,
+        "changed": "001100"
+      },
+      {
+        "bits": "011100",
+        "moving": 3,
+        "lower": "巽",
+        "upper": "震",
+        "lower_mutual": "乾",
+        "upper_mutual": "兑",
+        "body": "震",
+        "body_mutual": "兑",
+        "dual_metal_controls_wood": true,
+        "changed": "010100"
+      },
+      {
+        "bits": "111100",
+        "moving": 1,
+        "lower": "乾",
+        "upper": "震",
+        "lower_mutual": "乾",
+        "upper_mutual": "兑",
+        "body": "震",
+        "body_mutual": "兑",
+        "dual_metal_controls_wood": true,
+        "changed": "011100"
+      },
+      {
+        "bits": "111100",
+        "moving": 2,
+        "lower": "乾",
+        "upper": "震",
+        "lower_mutual": "乾",
+        "upper_mutual": "兑",
+        "body": "震",
+        "body_mutual": "兑",
+        "dual_metal_controls_wood": true,
+        "changed": "101100"
+      },
+      {
+        "bits": "111100",
+        "moving": 3,
+        "lower": "乾",
+        "upper": "震",
+        "lower_mutual": "乾",
+        "upper_mutual": "兑",
+        "body": "震",
+        "body_mutual": "兑",
+        "dual_metal_controls_wood": true,
+        "changed": "110100"
+      }
+    ],
+    "strict_body_dui": 0
+  },
+  "checks": {
+    "next_preserved": true,
+    "paths_preserved": true,
+    "paths_unique": true,
+    "source_count": true,
+    "source_ids_unique": true,
+    "p0_preserved": true,
+    "question_count": true,
+    "source_links": true,
+    "all_structures": true,
+    "pair_count": true,
+    "pair_names": true,
+    "dual_control_count": true,
+    "body_mutual_count": true,
+    "strict_body_dui_none": true,
+    "heng_under_constraints": true,
+    "ge_cast": true,
+    "ge_mutual": true,
+    "ge_changed": true,
+    "hamming_distance": true
+  },
+  "limitations": "五幅为同一旧实物重新目验，不算新版本。广益书局仅目录线索；韩国第二册等失败；不确认成因、编者意图或效验。旧外证未全面复验，CI非外证验证。旧NEXT机器继承未逐项人工语义审阅。",
+  "next": "B563沿B508广度路线转Q0076六虚冲破等操作与文本范围，先核既有证据及真实议题，优先新合法原页或有界反证；无增量转其他低覆盖问题。Q0037保留韩国后册目标原页、广益书局合法馆藏、庆应/其他古本篇目范围、季本原叶、恒革编者意图与断句；仅新证深化，不改古法。B553–B561旧外证待定向补核。保留全部历史未决、四P0、软件冻结、私人边界。"
+}
