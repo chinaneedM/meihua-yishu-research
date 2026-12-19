@@ -1,0 +1,237 @@
+{
+  "schema": "meihua-jingyikao-ma-zhongxi-witnesses-b635",
+  "batch": "B646",
+  "date": "2026-12-20",
+  "parent_head": "d89c1af37b9f08b7acbabb3214b1ccf005f9573e",
+  "sources": [],
+  "reused_sources": [
+    "MH-S-0006",
+    "MH-S-0032"
+  ],
+  "questions": [
+    "MH-Q-0040",
+    "MH-Q-0041",
+    "MH-Q-0071"
+  ],
+  "actual_target_images": 0,
+  "actual_prediction_cases": 0,
+  "checks": {
+    "paths_unique": true,
+    "history": true,
+    "active_prefix": true,
+    "prior_prefix": true,
+    "question_unique": true,
+    "p0_count": true,
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true,
+    "P7": true,
+    "P8": true,
+    "P9": true,
+    "four_relations": true,
+    "material_pairs": true
+  },
+  "synthetic": {
+    "note": "三态为现代建模候选，非古法定义；同端点还需同对象、时段、条件，未知为知识状态；不作现实预测。",
+    "allowed": {
+      "吉": [
+        "positive"
+      ],
+      "凶": [
+        "negative"
+      ],
+      "不吉": [
+        "neutral",
+        "negative"
+      ],
+      "不凶": [
+        "positive",
+        "neutral"
+      ],
+      "未知": [
+        "positive",
+        "neutral",
+        "negative"
+      ]
+    },
+    "probes": [
+      {
+        "id": "P1",
+        "a": "吉",
+        "b": "不吉",
+        "same_endpoint": true,
+        "intersection": [],
+        "result": "conflict",
+        "expected": "conflict",
+        "pass": true
+      },
+      {
+        "id": "P2",
+        "a": "凶",
+        "b": "不凶",
+        "same_endpoint": true,
+        "intersection": [],
+        "result": "conflict",
+        "expected": "conflict",
+        "pass": true
+      },
+      {
+        "id": "P3",
+        "a": "吉",
+        "b": "不凶",
+        "same_endpoint": true,
+        "intersection": [
+          "positive"
+        ],
+        "result": "compatible_not_equal",
+        "expected": "compatible_not_equal",
+        "pass": true
+      },
+      {
+        "id": "P4",
+        "a": "凶",
+        "b": "不吉",
+        "same_endpoint": true,
+        "intersection": [
+          "negative"
+        ],
+        "result": "compatible_not_equal",
+        "expected": "compatible_not_equal",
+        "pass": true
+      },
+      {
+        "id": "P5",
+        "a": "吉",
+        "b": "凶",
+        "same_endpoint": false,
+        "intersection": [],
+        "result": "different_endpoint",
+        "expected": "different_endpoint",
+        "pass": true
+      },
+      {
+        "id": "P6",
+        "a": "未知",
+        "b": "凶",
+        "same_endpoint": true,
+        "intersection": [
+          "negative"
+        ],
+        "result": "undetermined",
+        "expected": "undetermined",
+        "pass": true
+      },
+      {
+        "id": "P7",
+        "a": "不吉",
+        "b": "不凶",
+        "same_endpoint": true,
+        "intersection": [
+          "neutral"
+        ],
+        "result": "compatible_not_equal",
+        "expected": "compatible_not_equal",
+        "pass": true
+      },
+      {
+        "id": "P8",
+        "a": "吉",
+        "b": "吉",
+        "same_endpoint": true,
+        "intersection": [
+          "positive"
+        ],
+        "result": "same_constraint",
+        "expected": "same_constraint",
+        "pass": true
+      },
+      {
+        "id": "P9",
+        "a": "凶",
+        "b": "反吉",
+        "same_endpoint": true,
+        "intersection": [],
+        "result": "conflict",
+        "expected": "conflict",
+        "pass": true
+      }
+    ],
+    "examples": [
+      {
+        "object": "金银",
+        "ext": "金",
+        "body": "木",
+        "direct": "吉",
+        "text": "不吉",
+        "expected": "克体",
+        "endpoint": "象征祥瑞与体卦关系，终局未定",
+        "formal": "克体"
+      },
+      {
+        "object": "兵刃",
+        "ext": "金",
+        "body": "水",
+        "direct": "凶",
+        "text": "不凶",
+        "expected": "生体",
+        "endpoint": "不凶不作必吉",
+        "formal": "生体"
+      },
+      {
+        "object": "少男",
+        "ext": "土",
+        "body": "水",
+        "direct": "生子之喜",
+        "text": "产反不吉",
+        "expected": "克体",
+        "endpoint": "出生性别意象和生产安否不是同一命题；历史文献，不作医学依据",
+        "formal": "克体"
+      },
+      {
+        "object": "棺",
+        "ext": "木",
+        "body": "火",
+        "direct": "必死",
+        "text": "反吉",
+        "expected": "生体",
+        "endpoint": "仅历史文本中的相反措辞，不作医疗预测",
+        "formal": "生体"
+      }
+    ],
+    "material": [
+      {
+        "item": "成锭银",
+        "element": "金",
+        "body": "木",
+        "qualification": "卷三例为不能克木",
+        "formal": "克体"
+      },
+      {
+        "item": "快刀锐刃",
+        "element": "金",
+        "body": "木",
+        "qualification": "卷三列为木所忌",
+        "formal": "克体"
+      },
+      {
+        "item": "瓦器",
+        "element": "土",
+        "body": "金",
+        "qualification": "卷三例为不能生金",
+        "formal": "生体"
+      },
+      {
+        "item": "土",
+        "element": "土",
+        "body": "金",
+        "qualification": "卷三例为能生金",
+        "formal": "生体"
+      }
+    ]
+  },
+  "summary": "B646基线HEAD d89c1af37b9f08b7acbabb3214b1ccf005f9573e、tree bf0f2b58a011aa3868e110ffc2762a40a7c963d0；双CI50513490946/50513490818 success、job155862749130实读R3/R4 PASS，NEXT479856字节/202719码点、活跃1030、1363路径、1655来源、88开放、四P0、PR0。R1 blob未变，P0实核，同对话沿用此前可见R2/章程/路线；未独立枚举全树或逐历史义务语义复审。普通继续不新增触限。本轮实读旧0006卷二十应奥论、目论、内外论、卷三体用生克诀及旧0032卷二对录；卷二四例金银木体不吉、兵刃水体不凶、少男水体产反不吉、棺木火体反吉，均为既有B292，金银兵刃又见B388，不重计。B133/292/358/364/388/391/392实际取回定向比较；既有真生真克及端点区别不重计。增量：用正/中/负三态作现代语义候选（未知为知识状态非中性），不凶容许正或中，不吉容许中或负；九合成约束探针区分同端点互斥、相容非等价、异端点与未知，不将文字形式模型当古法三值逻辑。四例形式生克复算，银锭/锐刃、土/瓦两对同形式关系而原文物态资格不同；不能从类别推出具体强度，也不能自动以卷三覆盖卷二，未定混合规则。十应目论内外吉凶可以解破但混合要求详理；总诀易卦为主克应次之非固定权重。少男、棺只作历史文献，不作医学依据。同一外应的反向解释共享事件，不重复计票。Q0040/0041/0071追加；无新来源、原叶、实占、规则、软件变更。",
+  "next": "B647回归断卦主线，定向核卷二体用总诀、衰旺论及卷三占卦诀、体用衰旺诀中体旺受克、体衰得生、用互变旺但克体者衰、内外俱生但党多皆衰等条件；先核B133/333/358/364/504及既有旺衰研究，重点分离关系方向、关系强弱、体的状态、阶段与所断端点，明确未定组合，不造固定权重或实际预测。尚秉和易林注原版、CTEXT原页及朱震朱熹异文有合法新材料再核。魏代富全文、说郛原叶、马辑二卷说及夹注归属留待新材料。马中锡原字及独立出处仅新材料重开；郡斋原叶、直斋郑氏条、郑史身份、司马集未决，H1–H4、四P0、Q0081–0088、吴坚、吴澄22章、篇号、声韵、G-R1、1849勘误及完整历史NEXT、软件冻结保留。"
+}
