@@ -1,0 +1,113 @@
+{
+  "schema": "meihua-jingyikao-ma-zhongxi-witnesses-b635",
+  "batch": "B648",
+  "date": "2026-12-20",
+  "parent_head": "9a6f8107f61fbd68e146610fa8abca98bca53bf7",
+  "sources": [
+    "MH-S-1656"
+  ],
+  "reused_sources": [
+    "MH-S-0654",
+    "MH-S-0028",
+    "MH-S-1519",
+    "MH-S-1520",
+    "MH-S-1030",
+    "MH-S-0032",
+    "MH-S-0154"
+  ],
+  "questions": [
+    "MH-Q-0089"
+  ],
+  "actual_target_images": 0,
+  "actual_prediction_cases": 0,
+  "checks": {
+    "source_unique": true,
+    "source_count": true,
+    "paths_unique": true,
+    "history": true,
+    "active_prefix": true,
+    "prior_prefix": true,
+    "question_unique": true,
+    "open_count": true,
+    "p0_count": true,
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true
+  },
+  "synthetic": {
+    "note": "纯合成归一化维度，不代表真实收益、损失、权重或概率；线性加总仅演示可补偿假设，红线为独立排除条件。",
+    "cases": [
+      {
+        "id": "A",
+        "benefit": 60,
+        "cost": -40,
+        "weight": 20,
+        "barrier": false,
+        "expected": "negative",
+        "illustrative_score": -20,
+        "result": "negative",
+        "pass": true
+      },
+      {
+        "id": "B",
+        "benefit": 60,
+        "cost": -40,
+        "weight": 40,
+        "barrier": false,
+        "expected": "neutral",
+        "illustrative_score": 0,
+        "result": "neutral",
+        "pass": true
+      },
+      {
+        "id": "C",
+        "benefit": 60,
+        "cost": -40,
+        "weight": 80,
+        "barrier": false,
+        "expected": "positive",
+        "illustrative_score": 40,
+        "result": "positive",
+        "pass": true
+      },
+      {
+        "id": "D",
+        "benefit": 60,
+        "cost": -40,
+        "weight": 80,
+        "barrier": true,
+        "expected": "excluded",
+        "illustrative_score": 40,
+        "result": "excluded",
+        "pass": true
+      },
+      {
+        "id": "E",
+        "benefit": 60,
+        "cost": null,
+        "weight": 80,
+        "barrier": false,
+        "expected": "unknown",
+        "illustrative_score": null,
+        "result": "unknown",
+        "pass": true
+      },
+      {
+        "id": "F",
+        "benefit": 60,
+        "cost": -40,
+        "weight": null,
+        "barrier": false,
+        "expected": "unaggregated",
+        "illustrative_score": null,
+        "result": "unaggregated",
+        "pass": true
+      }
+    ]
+  },
+  "summary": "B648基线HEAD 9a6f8107f61fbd68e146610fa8abca98bca53bf7、tree b4510b58dc2a8f0921319ab7e3b5c12e38dc1d76；双CI50514676981/50514676976 success、job155866398724实读R3/R4 PASS，NEXT484679字节/204742码点、活跃980、1367路径、1655来源、89开放、四P0、PR0。R1 blob未变、P0实核，同对话R2/章程/路线沿用此前可见内容；未独立枚举全树或逐历史义务语义复审。普通继续不新增触限。旧0654系辞上失得之象、悔吝小疵、无咎善补过、辞各指其所之；旧0028系辞下吉凶悔吝生乎动、爻象动内吉凶见外及待时而动，不简化为个人偏好。旧1519渔樵开篇鱼/人各有利害、得食与不得食、轻重与彼此参照；旧1520四库性理大全卷13命中同句，仅定向索引不作全段校勘；旧1030观物内篇不以我观物、以物观物，反观及圣人论非现代偏好理论。旧0032卷二占卜总诀/论理诀/分类占，旧0154卷三占卦诀区分占吉事成就及占不吉事有救，生克并见阻节；不定跨篇规则。B300/301/316/352/646查重，既有事实端点与盲测、评价粒度不重计。新增1656英国政府MCDA公开方法指导，专家证据与决策主体偏好、非补偿约束、敏感性分析分离；现代类比非历史源流或占验。六个纯合成探针固定假设归一化效益+60、代价-40，权重20/40/80%给-20/0/40；不可接受约束、未知代价、未定权重三例不强给综合吉凶；数字仅说明评价敏感性，非推荐权重或预测概率。不以客户满意替代事实准确率；Q0089追加来源和进展。无新古籍原叶、实际占验、正式规则、软件变更；其他术数仓未改。",
+  "next": "B649继续Q0089：定向核《周易》无咎、悔、吝、利/不利、吉/凶的经传具体例及注疏（先查重），区分预期、现实结果、德义判断与行为条件；结合梅花交易、求财、求谋、失物的任务端点及B352/B300/301，设计事前问题、目标、基线、期限、风险红线和事后事实/偏好两张评价记录，不将主观价值折算为预测准确。原B647旺衰专项继续顺延：核卷二体用总诀、衰旺论及卷三占卦诀、体用衰旺诀中体旺受克、体衰得生、用互变旺但克体者衰、内外俱生但党多皆衰等条件；先核B133/333/358/364/504，分离方向、强弱、体状态、阶段与端点，不造权重。尚秉和易林注原版、CTEXT原页、朱震朱熹异文、魏代富全文、说郛原叶、马辑二卷说及夹注归属待新材料；马中锡原字及独立出处仅新材料重开；郡斋原叶、直斋郑氏条、郑史身份、司马集未决，H1–H4、四P0、Q0081–0089、吴坚、吴澄22章、篇号、声韵、G-R1、1849勘误及完整历史NEXT、软件冻结保留。"
+}
