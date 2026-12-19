@@ -1,0 +1,75 @@
+{
+  "schema": "MH-BAOWENTANG-AND-JAPANESE-LOCAL-CATALOGUES-B665",
+  "batch": "B665",
+  "summary": "B665基线37f5f9e0c80fc48e0cacd425a255fc8729020f9d/tree daaae114ebc77e374bc42e36890780d3c634b890，双CI50523918935/50523918942 success、job155895141287实际读R3/R4分页回执；PR0、1401路径无缺、1673来源、89开放、四P0、NEXT前缀边界匹配。定向核B242/B243/B359/B518，观梅恒革无新独立正文，不改古文。新增1674实际目验1929国立北平图书馆月刊第三卷第一号印页74（非明代原抄或梅花正文），易类邵康節心易梅花數；1675电子录文另有阴阳类梅花数、相字心易、康节心易梅花数，四题名不等四作品，不裁成书年代；教育辞书说明重复著录及类目问题，晚出续编为待核线索。1676 NDL聚合与旧0285同NCID，凡例、封面、扉题、柱题及刊记不同层，非新藏本；1677鸟取大云院调查录文1680二卷二册、26.5×18.5cm、淳光院藏印及大田平右卫门；1678东御市深井家目录960仅题名及数量1、箱33，年代未录。两地方PDF截图失败，不计影像；CiNii直开失败。B664前轮外证回执本轮不全量认证，实际重获1672杨虎及1228王化平，其他未复验，不倒填。新增5入口、实见期刊书目影像1页、独立地方收藏线索2、聚合1非新增藏本；无古籍正文、无新增规则/案例/效验；Q0005、Q0073增证不关闭，四P0及Q0037保留。软件私人及他仓不改，完整历史NEXT继承未逐条语义重审。",
+  "next": "B666按B660广度路线转Q0002早期人物/题名或其他低覆盖域；优先有独立史料或合法原叶。Q0005宝文堂阴阳类原页、书目续编层、脉望馆/文渊阁原页及四题名同异待核；Q0073地方明鉴藏本正文、卷册、刊记与使用史待新入口；Q0037恒革仅新独立正文触发。保留Q0020/Q0077、四P0、Q0089伦理前瞻、全部旧NEXT及软件冻结，不反复试探已失败入口。",
+  "baseline": {
+    "head": "37f5f9e0c80fc48e0cacd425a255fc8729020f9d",
+    "tree": "daaae114ebc77e374bc42e36890780d3c634b890",
+    "ci": [
+      50523918935,
+      50523918942
+    ],
+    "recovery_job": 155895141287,
+    "paths": 1401,
+    "source_count": 1673,
+    "open": 89
+  },
+  "sources": [
+    "MH-S-1674",
+    "MH-S-1675",
+    "MH-S-1676",
+    "MH-S-1677",
+    "MH-S-1678"
+  ],
+  "rechecked": [
+    {
+      "id": "MH-S-0285",
+      "note": "NDL聚合核同一NCID；直接打开失败"
+    },
+    {
+      "id": "MH-S-1672",
+      "locator": "turn249805view0 L93–108"
+    },
+    {
+      "id": "MH-S-1228",
+      "locator": "turn249805view1 L92–111"
+    }
+  ],
+  "auxiliary": [
+    {
+      "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E3%80%94%E5%AF%B6%E6%96%87%E5%A0%82%E6%9B%B8%E7%9B%AE%E3%80%95",
+      "locator": "turn755961view0 L95–100",
+      "scope": "现代辞书、重复著录背景"
+    }
+  ],
+  "checks": [
+    {
+      "name": "prior work path completeness",
+      "pass": true
+    },
+    {
+      "name": "four title labels not collapsed",
+      "pass": true
+    },
+    {
+      "name": "one inspected bibliography page only",
+      "pass": true
+    },
+    {
+      "name": "aggregation not distinct holding",
+      "pass": true
+    },
+    {
+      "name": "four P0 retained",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "一页1929期刊影像不等明代书目原叶",
+    "两地方PDF截图失败",
+    "无正文",
+    "不得以藏印证明实际使用"
+  ],
+  "rollback": "仅回退B665增量，保留完整旧NEXT及勘误。"
+}
