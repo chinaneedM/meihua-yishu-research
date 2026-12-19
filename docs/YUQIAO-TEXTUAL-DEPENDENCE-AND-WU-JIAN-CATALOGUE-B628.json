@@ -1,0 +1,102 @@
+{
+  "schema": "meihua-yuqiao-textual-dependence-and-wu-jian-catalogue-b628",
+  "batch": "B628",
+  "date": "2026-12-19",
+  "parent_head": "310d3ea1a7dac040771c34c5bae3949331863c66",
+  "sources": [
+    "MH-S-1605",
+    "MH-S-1606",
+    "MH-S-1527",
+    "MH-S-1526",
+    "MH-S-1528",
+    "MH-S-1604",
+    "MH-S-1030",
+    "MH-S-1519"
+  ],
+  "questions": [
+    "MH-Q-0002",
+    "MH-Q-0088"
+  ],
+  "actual_target_images": 2,
+  "actual_context_images": 2,
+  "actual_prediction_cases": 0,
+  "image_receipts": [
+    {
+      "source": "MH-S-1604",
+      "page": 4,
+      "ref": "turn696622view0",
+      "kind": "target"
+    },
+    {
+      "source": "MH-S-1604",
+      "page": 6,
+      "ref": "turn696622view1",
+      "kind": "target"
+    },
+    {
+      "source": "MH-S-1604",
+      "page": 2,
+      "ref": "turn696622view2",
+      "kind": "context"
+    },
+    {
+      "source": "MH-S-1527",
+      "page": 62,
+      "ref": "turn303465view2",
+      "kind": "context"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "claim": "同作者复用",
+      "test": "两篇早期独立见证及作者自引、成文次序",
+      "against": "有证据表明重合由后世编者插入",
+      "status": "unresolved"
+    },
+    {
+      "id": "H2",
+      "claim": "渔樵移录内篇",
+      "test": "更早渔樵无该段，后见证出现与内篇特有异文一致",
+      "against": "可靠早期渔樵先见共同段且内篇后增",
+      "status": "unresolved"
+    },
+    {
+      "id": "H3",
+      "claim": "内篇移录渔樵",
+      "test": "更早内篇无段，后见证承继渔樵特有误文",
+      "against": "可靠早期内篇先见共同段且渔樵后增",
+      "status": "unresolved"
+    },
+    {
+      "id": "H4",
+      "claim": "共用前文本或编纂源",
+      "test": "找到独立早期共同来源及可定位的共同异文",
+      "against": "能确定直接移录且无必要中介",
+      "status": "unresolved"
+    }
+  ],
+  "catalogue_conflict": {
+    "national_list": {
+      "outer": 2,
+      "ref": "turn303465view2"
+    },
+    "commons": {
+      "outer": 3,
+      "ref": "turn650769view0"
+    },
+    "status": "catalogue_conflict_only_original_unavailable"
+  },
+  "checks": {
+    "source_unique": true,
+    "question_unique": true,
+    "paths_unique": true,
+    "history": true,
+    "refs": true,
+    "target_count": true,
+    "context_count": true,
+    "hypotheses_preserved": true
+  },
+  "summary": "B628基线HEAD 310d3ea1a7dac040771c34c5bae3949331863c66、tree 5d806e4ddabb9af9404509febfb29e80bcf5300a；双CI50503788029/50503788095 success，恢复job155832689118实际PASS，8绑定与完整树1347项一致、1327工作路径无缺、1604来源、88开放、四P0、PR0、近3提交核对。当前NEXT定向核读，完整历史NEXT机器继承未逐项语义复审，同对话沿已核规范。实际web独立重获旧1030四库经世卷12 turn780542view2 L147与1519渔樵turn780542view3 L194，长段观物、目心 理、理性命、鉴水圣人、反观、人我、天下耳目口心、四至及至神至圣相合；开头天所以/夫所以、若干省字和问答框架差保留，不静默合校。提出四竞争解释：同作者复用、渔樵移录内篇、内篇移录渔樵、共同前文本或编纂源；后两部通行录文及近代印本的相似性不决定方向。实际补验B627旧1604 PDF turn259459view0零基4印2 turn696622view0、6印4 turn696622view1、2版权turn696622view2，薪火及物之體也字形、反观及以物观物、1939.12初版1959.10补印；两正文一上下文影像，均属近代印本，不追认B627所有页或旧访问时点。旧1527国家图书馆第一批珍贵古籍名录turn650769view3 L1503–1504，截图turn303465view2印62零基62实见00690内二外二后录二渔樵一，宋天台吴坚福建刻本上海图书馆藏；另一载体截图turn676954view0失败。旧1526 Commons turn650769view0 L106–144列内二外三后录二渔樵一、GJ2310859、160页，原PDF turn303465view0访问失败；二/三卷是现行目录冲突而非证实原本异文，不把7/8卷与影印册数等同。新增2馆目：1996文物出版社两册原大影印turn650769view2 L108–195，载内外篇及后录未列渔樵；2005八册turn303465view1 L4–28,196–239，影印同吴坚本且责任项祝泌，与国家名录邵雍著录不一，未获影印书原页，不等独立宋本。旧1528李震2018 DOI摘要turn780542view0 L33–82实取，全文未获；wentsing宋刊题记仅搜索turn780542search1、直开turn975593view1失败，不认原叶；易学网turn975593view2失败。P0检索1587抄本旧1150 turn259459search0–3同实物目录候选，无新原叶；其他三P0未重开专项。更新4个旧来源的本轮回执，新增来源仅目录，未新增独立作者史证或预测样本，规则软件私人他仓不变。",
+  "next": "B629继续Q0088/Q0002：先利用既得共同段与上下文构建有方向的文本依赖证据矩阵，查《皇极经世》道藏系或明刊内篇及刘集短本中反观段，检验四个竞争假设；宋吴坚原页及吴澄22章、李震全文仅有新合法入口再开。广度优先，随后转邵雍《易学辨惑》及其他早期先天学著作与梅花术法的区别。保留声韵图、朝鲜音韵、牵牛纳音跨域候选、B626及B627未重获回执、吴澄OCR、二程墓志、嘉靖安乐窝、赵与时跋、季本洞林火珠林、四P0、1849勘误、Q0081–0087、G-R1、完整历史NEXT和软件冻结。"
+}
