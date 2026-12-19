@@ -1,0 +1,142 @@
+{
+  "schema": "MH-CE-GUI-APPLICATION-AND-ATTRIBUTION-B663",
+  "batch": "B663",
+  "summary": "B663基线8921726ba33605ff248aa2076cc9bfcd55e25389/tree 9db52e7ccfb4f8e37dc781279d9f69c7809bcdbc，双CI50522992444/50522992410 success、job155892280133实读R3/R4与分页回执，B661批次路径故障闭环；PR0、1397路径无缺、1667来源、89开放、四P0、NEXT前缀边界相合。定向核B529/B567/B582及Q0077，新增1668类书刘宇序、1669易学网两序录文、1670类书发微序（均非独立原刻）；实读旧0322卷末与0637四库卷111。刘序先疑非邵作又推遗法/仿作，三占法分域；甘序及类书七卷、四库十卷和康熙甲子增入说为著录及馆臣判断，不能径定谱系。发微序自述六卷兼体用策轨，不能认证作者或效验。卷末先天六爻36/24、后天128/112与否卦180/720明确；四组实际分项复算3合，后天否二爻录文16270而分项16570、去万6270/6570影响会数；仅录文内部疑点，未目验原叶，保留两值，不裁原文。刘序少阴少阳四因与发微再四因分层待核，离763/736/768等旧异文未关闭。新增3来源、Q0077增证、7项JS检查PASS（含预期反例），古籍原页0，不改正式规则、软件、真实案例、私人资料或他仓。历史NEXT无损继承，未逐条语义重审。",
+  "next": "B664按广度优先转低覆盖Q0020/0037或Q0005的新独立古籍/馆目入口；Q0077仅新原页、明确算法异文或否二爻16270/16570独立见证再深入，不循环旧失败入口。保留Q0073/0074、Q0001/0064–0066四P0、Q0089伦理及前瞻样本、全部B662及历史NEXT未决，软件冻结。",
+  "baseline": {
+    "head": "8921726ba33605ff248aa2076cc9bfcd55e25389",
+    "tree": "9db52e7ccfb4f8e37dc781279d9f69c7809bcdbc",
+    "ci": [
+      50522992444,
+      50522992410
+    ],
+    "recovery_job": 155892280133,
+    "paths": 1397,
+    "source_count": 1667,
+    "open": 89
+  },
+  "sources": [
+    "MH-S-1668",
+    "MH-S-1669",
+    "MH-S-1670"
+  ],
+  "rechecked": [
+    "MH-S-0322",
+    "MH-S-0637"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0322",
+      "locator": "turn175856view1 L116–120",
+      "scope": "录文；六爻策轨数及否卦4例，未核原页"
+    },
+    {
+      "source": "MH-S-0637",
+      "locator": "turn155140view0 L431–435",
+      "scope": "四库提要录文，馆臣作者归属意见，不作为真实传承证据"
+    }
+  ],
+  "examples": [
+    {
+      "kind": "策",
+      "line": 5,
+      "terms": [
+        9000,
+        180,
+        180,
+        9,
+        5
+      ],
+      "text": 9374,
+      "sum": 9374,
+      "delta": 0,
+      "actual_digits": "9374",
+      "text_digits": "9374"
+    },
+    {
+      "kind": "策",
+      "line": 2,
+      "terms": [
+        14400,
+        360,
+        180,
+        9,
+        2
+      ],
+      "text": 14951,
+      "sum": 14951,
+      "delta": 0,
+      "actual_digits": "4951",
+      "text_digits": "4951"
+    },
+    {
+      "kind": "轨",
+      "line": 5,
+      "terms": [
+        36000,
+        4320,
+        720,
+        8,
+        5
+      ],
+      "text": 41053,
+      "sum": 41053,
+      "delta": 0,
+      "actual_digits": "1053",
+      "text_digits": "1053"
+    },
+    {
+      "kind": "轨",
+      "line": 2,
+      "terms": [
+        14400,
+        1440,
+        720,
+        8,
+        2
+      ],
+      "text": 16270,
+      "sum": 16570,
+      "delta": 300,
+      "actual_digits": "6570",
+      "text_digits": "6270"
+    }
+  ],
+  "checks": [
+    {
+      "name": "three consistent sums",
+      "pass": true
+    },
+    {
+      "name": "lower track discrepancy",
+      "pass": true
+    },
+    {
+      "name": "digit effect",
+      "pass": true
+    },
+    {
+      "name": "six-line ce count",
+      "pass": true
+    },
+    {
+      "name": "six-line gui count",
+      "pass": true
+    },
+    {
+      "name": "old active paths preserved",
+      "pass": true
+    },
+    {
+      "name": "four P0 remain open",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "未见原页",
+    "异值不改古文",
+    "同源录文不重复计历史见证",
+    "无预测效验"
+  ],
+  "rollback": "仅回退B663增量，保留完整历史及勘误。"
+}
