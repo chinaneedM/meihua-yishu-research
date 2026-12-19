@@ -1,0 +1,149 @@
+{
+  "schema": "meihua-public-audit-b650",
+  "batch": "B650",
+  "summary": "B650基线6dd8bbd8742d8350d69f6f64cabd6e2a012fe972/tree b1b82065aa7247f1a7d7e3e8bf5ca0a461cd55ba，双CI50516307480/50516307438 success、job155871487936实读R3/R4 PASS；完整NEXT数据层活跃前缀及历史边界匹配、1371路径、1658来源、89开放、四P0核读、全树未截断、PR0。固定启动语记前对话触限信号，不推断轮数或根因。旧0666乾初九/九三时位、行为与风险重读，旧1513观梅故事告知及随后行为仅台账线索、不重计且无独立反馈。新增1659反事实因果方法、1660估计目标及干预事件方法；扩展事前/事后双账，八合成探针实跑，仅记录逻辑，不是效验。无条件预测不因事后干预改判；条件分支未实现与反馈缺失分别记录；无事件不证明避凶成功。Q0089阶段性方法收束仍开放，未做真实前瞻试验、权重或软件。历史义务未逐条语义复审。",
+  "next": "B651恢复旺衰专项：先核B133/333/358/364/504，卷二体用总诀、衰旺论及卷三占卦诀、体用衰旺诀中体旺受克、体衰得生、用互变旺但克体者衰、内外俱生但党多皆衰，分离方向、强弱、体状态、阶段与端点，不造权重。Q0089待独立前瞻样本、反馈缺失及干预设计审查，勿把记录逻辑当预测有效。尚秉和易林注原版、CTEXT原页、朱震朱熹异文、魏代富全文、说郛原叶、马辑二卷说及夹注归属待新材料；马中锡原字及独立出处仅新材料重开；郡斋原叶、直斋郑氏条、郑史身份、司马集未决，H1–H4、四P0、Q0081–0089、吴坚、吴澄22章、篇号、声韵、G-R1、1849勘误及完整历史NEXT、软件冻结保留。",
+  "baseline": {
+    "head": "6dd8bbd8742d8350d69f6f64cabd6e2a012fe972",
+    "tree": "b1b82065aa7247f1a7d7e3e8bf5ca0a461cd55ba",
+    "ci": [
+      50516307480,
+      50516307438
+    ],
+    "recovery_job": 155871487936
+  },
+  "sources": [
+    "MH-S-1659",
+    "MH-S-1660"
+  ],
+  "old_sources": [
+    "MH-S-0666",
+    "MH-S-1513"
+  ],
+  "pre_record": [
+    "所问主体、目标及基线",
+    "可观察端点及时间窗",
+    "无条件/事先指定条件的预测、条件对应结果",
+    "条件操作定义及可辨认标准",
+    "告知时间、建议与预测分开",
+    "风险红线及事前价值偏好",
+    "冻结版本及时间戳"
+  ],
+  "post_record": [
+    "实际行为及时间、建议是否采纳、来源",
+    "条件状态：满足/不满足/未知",
+    "端点状态：发生/未发生/未知/未到期/因条件改变而不适用",
+    "按冻结预测逐端点判命中/未中/条件未满足/待定/反馈缺失",
+    "实际目标达成、损失及主体评价",
+    "反事实未观察独立标记；不得从单案未发生推断干预有效",
+    "记录偏好改变及原始证据保留"
+  ],
+  "probes": [
+    {
+      "input": {
+        "obs": "no"
+      },
+      "expect": "miss",
+      "note": "无条件断有事，届期无事；不能事后改成避凶",
+      "id": "T1",
+      "actual": "miss"
+    },
+    {
+      "input": {
+        "conditional": true,
+        "condition": "no",
+        "obs": "no"
+      },
+      "expect": "not_applicable",
+      "note": "原风险预测以未改变行为为条件，实际改变；该分支不可评分",
+      "id": "T2",
+      "actual": "not_applicable"
+    },
+    {
+      "input": {
+        "conditional": true,
+        "condition": "yes",
+        "obs": "no"
+      },
+      "expect": "miss",
+      "note": "条件满足且结果明确，不能用条件性逃避",
+      "id": "T3",
+      "actual": "miss"
+    },
+    {
+      "input": {
+        "conditional": true,
+        "condition": "yes",
+        "obs": "no",
+        "pred": "no"
+      },
+      "expect": "hit",
+      "note": "事先另断采取措施后不发生，观察命中仍非因果证明",
+      "id": "T4",
+      "actual": "hit"
+    },
+    {
+      "input": {
+        "conditional": true,
+        "condition": "unknown",
+        "obs": "no"
+      },
+      "expect": "condition_unknown",
+      "note": "实际行为未知",
+      "id": "T5",
+      "actual": "condition_unknown"
+    },
+    {
+      "input": {
+        "obs": "unknown"
+      },
+      "expect": "missing",
+      "note": "没有反馈不等于未发生",
+      "id": "T6",
+      "actual": "missing"
+    },
+    {
+      "input": {
+        "obs": "unknown",
+        "due": false
+      },
+      "expect": "pending",
+      "note": "未到时窗不能判错或对",
+      "id": "T7",
+      "actual": "pending"
+    },
+    {
+      "input": {
+        "obs": "yes",
+        "pred": "no"
+      },
+      "expect": "miss",
+      "note": "明确反例保留",
+      "id": "T8",
+      "actual": "miss"
+    }
+  ],
+  "checks": {
+    "source_unique": true,
+    "source_count": true,
+    "paths_unique": true,
+    "history": true,
+    "active_prefix": true,
+    "question_unique": true,
+    "open_p0": true,
+    "T1": true,
+    "T2": true,
+    "T3": true,
+    "T4": true,
+    "T5": true,
+    "T6": true,
+    "T7": true,
+    "T8": true
+  },
+  "limitations": [
+    "未校新原叶，旧1513仅台账线索",
+    "合成记录不是真实占例；不估计个体反事实或干预效果",
+    "不要求受试者放弃正常风险防护；比较设计须伦理允许、事前登记、独立结果评审，保留失败及失访；禁止用满意度替代命中率",
+    "不写他仓、不解冻软件；历史NEXT保留，未逐条语义复审"
+  ]
+}
