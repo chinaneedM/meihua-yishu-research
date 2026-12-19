@@ -1,0 +1,89 @@
+{
+  "schema": "meihua-shao-song-witness-and-time-scales-b611",
+  "batch": "B611",
+  "date": "2026-12-19",
+  "parent_head": "2c11e89bd80799f70ad829cc0aff3a7f72b64009",
+  "sources": [
+    "MH-S-1526",
+    "MH-S-1527",
+    "MH-S-1528",
+    "MH-S-1529",
+    "MH-S-1530",
+    "MH-S-1531",
+    "MH-S-1532",
+    "MH-S-1533"
+  ],
+  "questions": [
+    "MH-Q-0001",
+    "MH-Q-0002",
+    "MH-Q-0088"
+  ],
+  "actual_target_images": 0,
+  "catalogue_images": 1,
+  "context_images": 1,
+  "actual_prediction_cases": 0,
+  "version_comparison": [
+    {
+      "witness": "宋吴坚本",
+      "library": "上海图书馆",
+      "id": "GJ2310859 / 名录00690",
+      "external_parts": [
+        3,
+        2
+      ],
+      "status": "著录差异待原页"
+    },
+    {
+      "witness": "明1501华珵",
+      "id": "15208-0002",
+      "status": "馆目"
+    },
+    {
+      "witness": "明1581",
+      "id": "06424",
+      "digital_pages": [
+        1000,
+        457
+      ],
+      "status": "入口未核原叶"
+    }
+  ],
+  "scale_model": {
+    "radices": [
+      12,
+      30,
+      12,
+      30
+    ],
+    "units_years": {
+      "世": 30,
+      "運": 360,
+      "會": 10800,
+      "元": 129600
+    },
+    "analogy": "年:月:日:時为名义历法层级；不是实际逐年日数、独立天文机制或梅花起卦公式"
+  },
+  "checks": {
+    "head": true,
+    "tree": true,
+    "bindings": true,
+    "paths": true,
+    "receipt": true,
+    "counts": true,
+    "p0": true,
+    "batch": true,
+    "annualRadix": true,
+    "cosmicRadix": true,
+    "units": true,
+    "nominalVsActual": true,
+    "filesIndependent": true,
+    "next": true,
+    "work": true,
+    "sourceUnique": true,
+    "questionUnique": true,
+    "sourceRefs": true,
+    "pathUnique": true
+  },
+  "summary": "B611基线HEAD 2c11e89bd80799f70ad829cc0aff3a7f72b64009、tree 755d007a0e18e6b7a07f17baefa7fe64d5688d47，双CI50486465183/50486465203 success、恢复job155779486753实际日志；8绑定与完整树一致，1313树项、1293工作路径无缺、1525来源、88开放、四P0、PR0。新对话完整状态曾误整篇回显触发工具截断，立即回退工具层完整解析、定向读取当期NEXT及四P0、程序保留全历史NEXT，未逐项人工语义复核；不据此判平台容量。实际web发现上海图书馆宋吴坚刻本GJ2310859（160页），MH-S-1526 turn500027view0 L122–145/169、带page=139 PDF提取turn875343view0 L1700–1729；零基138/139/140截图及缩略图失败，宋本原叶0。国家珍贵古籍名录00690实际图MH-S-1527 turn965702view1印62零基62（另印61上下文），外篇二卷与扫描题名三卷不一致，不能擅定原因。李震2018摘要MH-S-1528 turn500027view1 L34–78指出吴坚本及两现代点校本底本问题，仅摘要。明1501华珵《渔樵对问》MH-S-1529 turn500027view3 L44–59；明1581书号06424两PDF入口MH-S-1530 turn875343view1 L99–106，1000+457=1457数字页，同馆号非两个独立版本，未核原叶。书传卷一MH-S-1531 turn500027view4 L7–10明确区分占与算及经世与易取象，传注作者原页未核；性理大全MH-S-1532 turn500027view5 L10–22蔡氏倍增、体用往返、方圆参照；明徐必达序MH-S-1533 turn577610view1 L13–15外篇门弟子记录及重新分卷。宋本、明目录和后出引文分层。实际计算12×30×12=4320，元会运世12×30×12×30=129600年，世30年、运360年、会10800年；模型尺度类比不是实际天文周期或梅花加和取余算法。P0早本搜索重获季本、文明旧源及书格候选，未新增梅花早本原叶；CiNii直接打开失败，出版社报道仅二手线索。无独立预测案例，软件、规则、私人及他仓不变。",
+  "next": "B612优先尝试宋吴坚本GJ2310859可合法访问原叶、外篇卷末题记及渔樵首段，追明1501华珵本及1581年06424两扫描的目录/目标页；查李震2018全文合法入口、邵伯温原文，继续P0 Q0001新早本和Q0002独立史源。Q0088分层比较元会运世与年月日时、经世算与梅花占、体用及先后天，保留四P0、1849勘误、Q0081–0087、G-R1、软件冻结和全部历史NEXT；未得原页不裁异文。"
+}
