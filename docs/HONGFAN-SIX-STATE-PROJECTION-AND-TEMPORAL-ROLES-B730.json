@@ -1,0 +1,133 @@
+{
+  "schema": "meihua-research-audit-b730",
+  "batch": "B730",
+  "date": "2026-12-20",
+  "prior": {
+    "head": "9c0705a011c82b5af1a17b09c0e6ff4cbc5d68ab",
+    "tree": "cc46a00d2d9421052d6013f7df9d5102a17af18b",
+    "ci": [
+      50649345461,
+      50649345521
+    ],
+    "recovery_job": 156287140264
+  },
+  "evidence": [
+    {
+      "title": "韩万锺辑《新编性理三书图解》卷八下（CADAL02055285录文）",
+      "url": "https://www.shidianguji.com/book/CADAL02055285/chapter/1lhjlmtlwnbxq",
+      "locator": "turn119882view0 L4765–4799,4808–4912,4914–4944",
+      "assessment": "由木棋条全文链接定位卷八下。李氏释年/月/日/时四列、两四与六八揲，编者愚按反驳补注及胡氏将2棋作纲6棋作目，主张每列上纲下目、大事4木小事8木。李氏交叉断法及编者异议分记；李氏身份未定，数字历法段录文不清不补造。仅OCR录文，未获原页。",
+      "kind": "classical_transcription",
+      "source": "MH-S-1853"
+    },
+    {
+      "title": "韩万锺辑《新编性理三书图解》前序（CADAL02055285录文）",
+      "url": "https://www.shidianguji.com/book/CADAL02055285/chapter/1lhg4362byntn",
+      "locator": "turn522978view1 L6–16",
+      "assessment": "凡例明示本注与编者意见须区分；新补筮仪四揲用81图、八揲用6561小数。新补非蔡沈原文；录文挂策左右字样有疑，不据此推翻B728。未获原页。",
+      "kind": "classical_transcription",
+      "source": "MH-S-1854"
+    },
+    {
+      "title": "韩万锺辑《新编性理三书图解》目录（CADAL02055285录文）",
+      "url": "https://www.shidianguji.com/book/CADAL02055285/chapter/1lhg4362bnfa3",
+      "locator": "turn965900search9",
+      "assessment": "卷七洪范内篇上中、卷八下、卷九81名目线索；本次仅检索结果定位，不计逐名校勘。",
+      "kind": "catalog_metadata",
+      "source": "MH-S-1855"
+    },
+    {
+      "source": "MH-S-1848",
+      "locator": "turn522978view0 L232–247,254–256",
+      "assessment": "明确纲目九数、大/小纲目、木棋面阴阳与年月日时按事大小取用；记有十数互补与中五，但不据占辞认定预测有效。"
+    },
+    {
+      "source": "MH-S-1850",
+      "locator": "turn608798view1 L8–46; turn119882view0",
+      "assessment": "短条全文链接与新登记卷八下属同一数字见证，不重复算独立思想证据；李氏及愚谓等注层分别核。"
+    },
+    {
+      "source": "MH-S-1851",
+      "locator": "turn119882view1 L686–725,727–802",
+      "assessment": "例举年月日时纲目、阳图阴图以及按占时干支选阳阴数的竞争解释，并反驳某些布局无对应；OCR残损，不能定精确干支映射；图符仅录文非原图。"
+    },
+    {
+      "source": "MH-S-1837",
+      "locator": "turn965900view0",
+      "assessment": "本轮直链访问失败，未获原页。"
+    }
+  ],
+  "model": {
+    "status": "modern conditional encoding and role comparison",
+    "states": [
+      {
+        "t": 1,
+        "face": "yang",
+        "v": 1
+      },
+      {
+        "t": 1,
+        "face": "yin",
+        "v": 2
+      },
+      {
+        "t": 2,
+        "face": "yang",
+        "v": 2
+      },
+      {
+        "t": 2,
+        "face": "yin",
+        "v": 3
+      },
+      {
+        "t": 3,
+        "face": "yang",
+        "v": 3
+      },
+      {
+        "t": 3,
+        "face": "yin",
+        "v": 1
+      }
+    ],
+    "inverse": true,
+    "validTypes": 4830,
+    "orientationWords": 256,
+    "jointSupport": 1236480,
+    "numberSupport": 6561,
+    "fiberMin": 70,
+    "fiberMax": 212,
+    "jointEntropy": 20.042900761637654,
+    "numberEntropy": 12.654675321576589,
+    "conditionalLoss": 7.388225440061065,
+    "roleCounts": {
+      "full": 6561,
+      "unordered": 495,
+      "withinPairs": 2025,
+      "blockSwap": 3321
+    },
+    "assumptions": [
+      "B729 labeled uniform ordered draw without replacement, independent fair face",
+      "role permutations hypothetical not classical rules"
+    ],
+    "limits": "No full ancient rule implementation or prediction; no proof of identical systems."
+  },
+  "images": {
+    "original_pages": 0,
+    "failed": [
+      "turn965900view0"
+    ]
+  },
+  "checks": {
+    "actual_js_checks": 1,
+    "failed": 0
+  },
+  "limits": {
+    "physical_tests": 0,
+    "predictions": 0,
+    "historical_next_semantic_review": false
+  },
+  "summary": "B730基线9c0705a011c82b5af1a17b09c0e6ff4cbc5d68ab/tree cc46a00d2d9421052d6013f7df9d5102a17af18b，双CI50649345461/50649345521 success，job156287140264实读R3/R4及3223页PASS；1531路径、1852来源、89开放、四P0、NEXT匹配。Q0085/Q0086新增3来源、重核/访问记录4。韩万锺卷八下完整录文定位：李氏年/月/日/时四列、编者主张每列上纲下目，大事四木小事八木，反驳补注及胡氏二木纲六木目分类；前序新补筮仪四揲81、八揲6561，不能归蔡沈原文。李氏交叉断法与编者异议、NGJ按占时甲子取阴阳的竞争解释及反例分记，OCR残损不定干支表。原木棋短条与卷八下同见证非独立思想来源。现代形式：器物类×阴阳2=6，(数值,阴阳)与(器物类,朝向)双射，单数投影各2原像；均匀单次损失1bit。按B729无放回公平翻面候选枚举4830合法类型序列×256朝向=1236480合法六态序列，6561数值序列全达，数值纤维70至212，非固定256；带标签等概率模型联合状态熵20.04290076bit，数值熵12.65467532bit，条件损失7.38822544bit，非古法测量。四列各九且角色固定6561；若无依据地忽略列顺序仅495；各年/月、日/时组内交换2025；大/小块交换3321，均为现代对照而非古法等价关系；角色标签不可任意省略。卦象阴阳、太玄三分、木棋六态与原生三元仍区分。原页PDF访问失败，李氏身份及81名逐校、冬图原页未补；目录只作线索。无自然测量或预测，完整历史NEXT保留未逐项语义重审。",
+  "next": "B731继续Q0085/Q0086：以韩万锺卷八下对李氏/胡氏/补注的不同范数解释为线索，检验上纲下目与二纲六目等竞争读法的可达性、大小数及年月日时角色；追索胡氏明解、李氏身份及对应原页，核四库与CADAL、NGJ版本异文。继续保留二生三、六态投影、多元/非空间/未知结构竞争假设，四P0、历史NEXT、私人主线及软件冻结保持。"
+}
