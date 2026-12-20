@@ -1,0 +1,216 @@
+{
+  "schema": "meihua-research-audit-b701",
+  "batch": "B701",
+  "date": "2026-12-20",
+  "prior": {
+    "head": "44a549a325ce87a38bd4dd8b6ec5739e0fe32443",
+    "tree": "c5d66b10277c7152853f03f5a7c9a1d00c27429b",
+    "ci": [
+      50633601980,
+      50633602043
+    ],
+    "recovery_job": 156237736069
+  },
+  "evidence": [
+    {
+      "path": "docs/LUOSHU-SPHERICAL-PROJECTION-CONSTRAINTS-B680.json",
+      "assessment": "Prior independent model; read at fixed HEAD."
+    },
+    {
+      "path": "docs/HETU-FIVE-PAIR-ANTIPODAL-CONSTRAINTS-B681.json",
+      "assessment": "Prior compressed same-direction model; read at fixed HEAD."
+    }
+  ],
+  "formal": {
+    "assumptions": "Ten equally weighted labeled points on a sphere centered at origin, orthographic cardinal rays, 0<a<b<=R, central 5/10 poles, all antipodal, equal inner/outer radius across four directions. Labels not literal dot multiplicities.",
+    "pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        5,
+        10
+      ]
+    ],
+    "pairSums": [
+      3,
+      13,
+      7,
+      17,
+      15
+    ],
+    "proof": [
+      "Antipodal points project to negatives; strict radii force same-layer opposite-direction pairs.",
+      "Mxx=Myy=2(a²+b²); Mzz=10R²−4(a²+b²); isotropy requires a²+b²=5R²/3.",
+      "Mxz and Myz each sum two signed terms 2a sqrt(R²−a²), 2b sqrt(R²−b²). Zero requires equal magnitude, hence (a²−b²)(R²−a²−b²)=0. Strict a<b implies a²+b²=R², contradiction.",
+      "At a=b=sqrt(5/6)R and opposite signs on each axis, isotropy holds. Continuity yields arbitrarily small error for strict unequal radii near this boundary."
+    ],
+    "samples": [
+      {
+        "a2": 0.2,
+        "b2": 0.8,
+        "signPatterns": 16,
+        "zeroCross": 4,
+        "bestError": 3.265986323710904,
+        "bestMatrix": [
+          [
+            1.9999999999999998,
+            0,
+            1.1102230246251565e-16
+          ],
+          [
+            0,
+            1.9999999999999998,
+            1.1102230246251565e-16
+          ],
+          [
+            1.1102230246251565e-16,
+            1.1102230246251565e-16,
+            6
+          ]
+        ]
+      },
+      {
+        "a2": 0.6666666666666666,
+        "b2": 1,
+        "signPatterns": 16,
+        "zeroCross": 0,
+        "bestError": 1.885618083164127,
+        "bestMatrix": [
+          [
+            3.333333333333333,
+            0,
+            -0.9428090415820635
+          ],
+          [
+            0,
+            3.333333333333333,
+            -0.9428090415820635
+          ],
+          [
+            -0.9428090415820635,
+            -0.9428090415820635,
+            3.333333333333334
+          ]
+        ]
+      },
+      {
+        "a2": 0.75,
+        "b2": 0.9166666666666666,
+        "signPatterns": 16,
+        "zeroCross": 0,
+        "bestError": 0.6265092107837438,
+        "bestMatrix": [
+          [
+            3.333333333333333,
+            0,
+            0.3132546053918719
+          ],
+          [
+            0,
+            3.333333333333333,
+            0.3132546053918719
+          ],
+          [
+            0.3132546053918719,
+            0.3132546053918719,
+            3.3333333333333335
+          ]
+        ]
+      },
+      {
+        "a2": 0.3,
+        "b2": 0.6,
+        "signPatterns": 16,
+        "zeroCross": 0,
+        "bestError": 3.758016030309171,
+        "bestMatrix": [
+          [
+            1.8,
+            0,
+            -0.06328075812210332
+          ],
+          [
+            0,
+            1.8,
+            -0.06328075812210332
+          ],
+          [
+            -0.06328075812210332,
+            -0.06328075812210332,
+            6.4
+          ]
+        ]
+      },
+      {
+        "a2": 0.8323333333333334,
+        "b2": 0.8343333333333334,
+        "signPatterns": 16,
+        "zeroCross": 0,
+        "bestError": 0.007155463895822889,
+        "bestMatrix": [
+          [
+            3.333333333333333,
+            0,
+            0.0035777319479114444
+          ],
+          [
+            0,
+            3.333333333333333,
+            0.0035777319479114444
+          ],
+          [
+            0.0035777319479114444,
+            0.0035777319479114444,
+            3.333333333333333
+          ]
+        ]
+      },
+      {
+        "a2": 0.8333333333333334,
+        "b2": 0.8333333333333334,
+        "signPatterns": 16,
+        "zeroCross": 4,
+        "bestError": 4.440892098500626e-16,
+        "bestMatrix": [
+          [
+            3.3333333333333335,
+            0,
+            0
+          ],
+          [
+            0,
+            3.3333333333333335,
+            0
+          ],
+          [
+            0,
+            0,
+            3.333333333333333
+          ]
+        ]
+      }
+    ],
+    "check": "Actual JS enumeration of 16 sign assignments per sample, including redundant signs when b=R."
+  },
+  "limits": [
+    "Not literal historical diagram, not historical explanation or natural causal mechanism.",
+    "Equal weights, global antipodes, common radii and poles are explicit modern choices; other models not excluded.",
+    "No new historical source, image or prediction evidence."
+  ],
+  "summary": "B701基线44a549a325ce87a38bd4dd8b6ec5739e0fe32443/tree c5d66b10277c7152853f03f5a7c9a1d00c27429b，双CI50633601980/50633602043 success、job156237736069实读R3/R4/分页PASS；1473路径、1790来源、89开放、四P0，NEXT前缀历史边界匹配、开放PR零。Q0085承B680/B681，现代河图十标签点模型：正交投影四方内生数1–4半径a、外成数6–9半径b，0<a<b≤R，中央5/10置两极（中央不施内外半径），十点皆球面、全局对径。强制配对1–2、6–7、3–4、8–9、5–10，和3/13/7/17/15，皆异奇偶非恒和。点等权，二阶矩M=sum pp^T；对径保证重心零，Mxx=Myy=2(a²+b²)，Mzz=10R²−4(a²+b²)。各向同性需a²+b²=5R²/3；但消去Mxz/Myz须a²(R²−a²)=b²(R²−b²)，严格a<b推出a²+b²=R²，与各向同性矛盾。严格内外、对径及二阶均衡不可兼得；不等所有三维模型不可能。R=1实际JS枚举六组半径各16升降符号（边界含重复），a²=.2,b²=.8可交叉项零但对角2/2/6；a²=2/3,b²=1对角同为10/3但交叉项不为零；a²=b²=5/6反号可严格各向同性，违反内外半径区分，严格半径可趋近，无统一正误差下界。数学模型不等传统黑白点阵、历史生成或物理预测；无新增文献原页/来源/规则/案例/效验，历史NEXT机器继承未逐项语义核读。",
+  "next": "B702继续Q0085比较放宽等权、球面或对径约束的河图空间模型，优先检验是否可在保留严格内外与对径时实现加权二阶均衡，记录代价及等价类；不重算B680/B681/B701。Q0087待唐会要、沈本、旧唐书校勘记原页、实际尺制和古角制。Q0081/Q0082待圆图原页及多环模型。Q0001/Q0005待杨胜祥全文、韩国抄本观梅集及明代书目原页；Q0002待闻见录及同话录原页；Q0064–0066待革节巵言原页、地方用历、马伟华2015及简仪正文。Q0075/0079、Q0089、Q0077/0084、四P0、Q0043/0056、Q0009、Q0012/0052/0072及完整历史NEXT、软件冻结保留。"
+}
