@@ -1,0 +1,2188 @@
+{
+  "schema": "meihua-research-audit-b703",
+  "batch": "B703",
+  "date": "2026-12-20",
+  "prior": {
+    "head": "fe29813e6e5cba58136953ed01651b940d210689",
+    "tree": "5392093edc61ca69de86e2a3b563b9177b974e2c",
+    "ci": [
+      50635158039,
+      50635158090
+    ],
+    "recovery_job": 156242623181
+  },
+  "evidence": [
+    {
+      "path": "docs/HETU-NONSPHERICAL-AND-WEIGHTED-MODELS-B702.json",
+      "assessment": "Prior independent models; read at fixed HEAD."
+    }
+  ],
+  "formal": {
+    "assumptions": "Ten labeled vertices, undirected simple unweighted graph; cardinal cyclic order N,E,S,W = 1,3,2,4, center 5; second layer adds 5; invariant under D4 on directions and global layer swap. All five matching edges required; graph symmetry need not preserve numerical labels or parity colors.",
+    "optionalOrbits": [
+      "samespoke",
+      "sameadjacent",
+      "sameopposite",
+      "crossspoke",
+      "crossadjacent",
+      "crossopposite"
+    ],
+    "mandatory": [
+      "centerVertical",
+      "outerVertical"
+    ],
+    "proof": [
+      "D4 and global swap partition possible edges into 8 orbits: two vertical orbits, and six combinations of within/cross layer and spoke/adjacent/opposite. Each optional orbit is chosen or omitted independently.",
+      "Connectivity requires a spoke orbit to connect center to outer vertices; either spoke orbit with mandatory matching suffices, so 48 of 64 are connected.",
+      "Both spoke orbits have eight edges, four same parity. Among all optional orbits, only same-layer opposite is exclusively opposite parity; all other orbits have some same-parity edges. Hence at least four same-parity edges are required for connectivity in this family.",
+      "The two examples have the same simple quotient upon contracting matching edges and the same degree sequence, yet differing triangle counts prove they are not isomorphic even without labels. In the cross-adjacent model a bipartition exists by reversing layer colors and treating center opposite outer in each layer."
+    ],
+    "counts": {
+      "labeledGraphs": 64,
+      "connected": 48,
+      "allOppositeParity": [
+        0,
+        4
+      ],
+      "minimumSameParityInConnected": 4,
+      "minCases": [
+        1,
+        5,
+        8,
+        12
+      ]
+    },
+    "examples": [
+      {
+        "mask": 3,
+        "edgeList": [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            9,
+            10
+          ]
+        ],
+        "edges": 21,
+        "degree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 8,
+        "triangles": 8,
+        "bipartite": false,
+        "quotient": [
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 17,
+        "edgeList": [
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            9,
+            10
+          ]
+        ],
+        "edges": 21,
+        "degree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 8,
+        "triangles": 0,
+        "bipartite": true,
+        "quotient": [
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-5",
+          "4-5"
+        ]
+      }
+    ],
+    "enumeration": [
+      {
+        "mask": 0,
+        "edges": 5,
+        "degree": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "connected": false,
+        "sameParity": 0,
+        "triangles": 0,
+        "bipartite": true,
+        "quotient": []
+      },
+      {
+        "mask": 1,
+        "edges": 13,
+        "degree": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 4,
+        "triangles": 0,
+        "bipartite": true,
+        "quotient": [
+          "1-5",
+          "2-5",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 2,
+        "edges": 13,
+        "degree": [
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "connected": false,
+        "sameParity": 4,
+        "triangles": 0,
+        "bipartite": true,
+        "quotient": [
+          "1-3",
+          "1-4",
+          "2-3",
+          "2-4"
+        ]
+      },
+      {
+        "mask": 3,
+        "edges": 21,
+        "degree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 8,
+        "triangles": 8,
+        "bipartite": false,
+        "quotient": [
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 4,
+        "edges": 9,
+        "degree": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "connected": false,
+        "sameParity": 0,
+        "triangles": 0,
+        "bipartite": true,
+        "quotient": [
+          "1-2",
+          "3-4"
+        ]
+      },
+      {
+        "mask": 5,
+        "edges": 17,
+        "degree": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 4,
+        "triangles": 4,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-5",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 6,
+        "edges": 17,
+        "degree": [
+          1,
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "connected": false,
+        "sameParity": 4,
+        "triangles": 8,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "2-3",
+          "2-4",
+          "3-4"
+        ]
+      },
+      {
+        "mask": 7,
+        "edges": 25,
+        "degree": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 8,
+        "triangles": 20,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 8,
+        "edges": 13,
+        "degree": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 4,
+        "triangles": 0,
+        "bipartite": true,
+        "quotient": [
+          "1-5",
+          "2-5",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 9,
+        "edges": 21,
+        "degree": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          9,
+          9
+        ],
+        "connected": true,
+        "sameParity": 8,
+        "triangles": 16,
+        "bipartite": false,
+        "quotient": [
+          "1-5",
+          "2-5",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 10,
+        "edges": 21,
+        "degree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 8,
+        "triangles": 8,
+        "bipartite": false,
+        "quotient": [
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 11,
+        "edges": 29,
+        "degree": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          9,
+          9
+        ],
+        "connected": true,
+        "sameParity": 12,
+        "triangles": 32,
+        "bipartite": false,
+        "quotient": [
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 12,
+        "edges": 17,
+        "degree": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 4,
+        "triangles": 4,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-5",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 13,
+        "edges": 25,
+        "degree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          9,
+          9
+        ],
+        "connected": true,
+        "sameParity": 8,
+        "triangles": 24,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-5",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 14,
+        "edges": 25,
+        "degree": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 8,
+        "triangles": 20,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 15,
+        "edges": 33,
+        "degree": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          9,
+          9
+        ],
+        "connected": true,
+        "sameParity": 12,
+        "triangles": 48,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 16,
+        "edges": 13,
+        "degree": [
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "connected": false,
+        "sameParity": 4,
+        "triangles": 0,
+        "bipartite": true,
+        "quotient": [
+          "1-3",
+          "1-4",
+          "2-3",
+          "2-4"
+        ]
+      },
+      {
+        "mask": 17,
+        "edges": 21,
+        "degree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 8,
+        "triangles": 0,
+        "bipartite": true,
+        "quotient": [
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 18,
+        "edges": 21,
+        "degree": [
+          1,
+          1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "connected": false,
+        "sameParity": 8,
+        "triangles": 16,
+        "bipartite": false,
+        "quotient": [
+          "1-3",
+          "1-4",
+          "2-3",
+          "2-4"
+        ]
+      },
+      {
+        "mask": 19,
+        "edges": 29,
+        "degree": [
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "connected": true,
+        "sameParity": 12,
+        "triangles": 24,
+        "bipartite": false,
+        "quotient": [
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 20,
+        "edges": 17,
+        "degree": [
+          1,
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "connected": false,
+        "sameParity": 4,
+        "triangles": 8,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "2-3",
+          "2-4",
+          "3-4"
+        ]
+      },
+      {
+        "mask": 21,
+        "edges": 25,
+        "degree": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 8,
+        "triangles": 12,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 22,
+        "edges": 25,
+        "degree": [
+          1,
+          1,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "connected": false,
+        "sameParity": 8,
+        "triangles": 32,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "2-3",
+          "2-4",
+          "3-4"
+        ]
+      },
+      {
+        "mask": 23,
+        "edges": 33,
+        "degree": [
+          5,
+          5,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "connected": true,
+        "sameParity": 12,
+        "triangles": 44,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 24,
+        "edges": 21,
+        "degree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 8,
+        "triangles": 0,
+        "bipartite": true,
+        "quotient": [
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 25,
+        "edges": 29,
+        "degree": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          9,
+          9
+        ],
+        "connected": true,
+        "sameParity": 12,
+        "triangles": 32,
+        "bipartite": false,
+        "quotient": [
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 26,
+        "edges": 29,
+        "degree": [
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "connected": true,
+        "sameParity": 12,
+        "triangles": 24,
+        "bipartite": false,
+        "quotient": [
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 27,
+        "edges": 37,
+        "degree": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          9,
+          9
+        ],
+        "connected": true,
+        "sameParity": 16,
+        "triangles": 64,
+        "bipartite": false,
+        "quotient": [
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 28,
+        "edges": 25,
+        "degree": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 8,
+        "triangles": 12,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 29,
+        "edges": 33,
+        "degree": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          9,
+          9
+        ],
+        "connected": true,
+        "sameParity": 12,
+        "triangles": 48,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 30,
+        "edges": 33,
+        "degree": [
+          5,
+          5,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "connected": true,
+        "sameParity": 12,
+        "triangles": 44,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 31,
+        "edges": 41,
+        "degree": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          9,
+          9
+        ],
+        "connected": true,
+        "sameParity": 16,
+        "triangles": 88,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 32,
+        "edges": 9,
+        "degree": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "connected": false,
+        "sameParity": 4,
+        "triangles": 0,
+        "bipartite": true,
+        "quotient": [
+          "1-2",
+          "3-4"
+        ]
+      },
+      {
+        "mask": 33,
+        "edges": 17,
+        "degree": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 8,
+        "triangles": 0,
+        "bipartite": true,
+        "quotient": [
+          "1-2",
+          "1-5",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 34,
+        "edges": 17,
+        "degree": [
+          1,
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "connected": false,
+        "sameParity": 8,
+        "triangles": 0,
+        "bipartite": true,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "2-3",
+          "2-4",
+          "3-4"
+        ]
+      },
+      {
+        "mask": 35,
+        "edges": 25,
+        "degree": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 12,
+        "triangles": 8,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 36,
+        "edges": 13,
+        "degree": [
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "connected": false,
+        "sameParity": 4,
+        "triangles": 8,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "3-4"
+        ]
+      },
+      {
+        "mask": 37,
+        "edges": 21,
+        "degree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 8,
+        "triangles": 12,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-5",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 38,
+        "edges": 21,
+        "degree": [
+          1,
+          1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "connected": false,
+        "sameParity": 8,
+        "triangles": 16,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "2-3",
+          "2-4",
+          "3-4"
+        ]
+      },
+      {
+        "mask": 39,
+        "edges": 29,
+        "degree": [
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "connected": true,
+        "sameParity": 12,
+        "triangles": 28,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 40,
+        "edges": 17,
+        "degree": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 8,
+        "triangles": 0,
+        "bipartite": true,
+        "quotient": [
+          "1-2",
+          "1-5",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 41,
+        "edges": 25,
+        "degree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          9,
+          9
+        ],
+        "connected": true,
+        "sameParity": 12,
+        "triangles": 24,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-5",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 42,
+        "edges": 25,
+        "degree": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 12,
+        "triangles": 8,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 43,
+        "edges": 33,
+        "degree": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          9,
+          9
+        ],
+        "connected": true,
+        "sameParity": 16,
+        "triangles": 40,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 44,
+        "edges": 21,
+        "degree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 8,
+        "triangles": 12,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-5",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 45,
+        "edges": 29,
+        "degree": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          9,
+          9
+        ],
+        "connected": true,
+        "sameParity": 12,
+        "triangles": 40,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-5",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 46,
+        "edges": 29,
+        "degree": [
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "connected": true,
+        "sameParity": 12,
+        "triangles": 28,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 47,
+        "edges": 37,
+        "degree": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          9,
+          9
+        ],
+        "connected": true,
+        "sameParity": 16,
+        "triangles": 64,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 48,
+        "edges": 17,
+        "degree": [
+          1,
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "connected": false,
+        "sameParity": 8,
+        "triangles": 0,
+        "bipartite": true,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "2-3",
+          "2-4",
+          "3-4"
+        ]
+      },
+      {
+        "mask": 49,
+        "edges": 25,
+        "degree": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 12,
+        "triangles": 0,
+        "bipartite": true,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 50,
+        "edges": 25,
+        "degree": [
+          1,
+          1,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "connected": false,
+        "sameParity": 12,
+        "triangles": 32,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "2-3",
+          "2-4",
+          "3-4"
+        ]
+      },
+      {
+        "mask": 51,
+        "edges": 33,
+        "degree": [
+          5,
+          5,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "connected": true,
+        "sameParity": 16,
+        "triangles": 40,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 52,
+        "edges": 21,
+        "degree": [
+          1,
+          1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "connected": false,
+        "sameParity": 8,
+        "triangles": 16,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "2-3",
+          "2-4",
+          "3-4"
+        ]
+      },
+      {
+        "mask": 53,
+        "edges": 29,
+        "degree": [
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "connected": true,
+        "sameParity": 12,
+        "triangles": 20,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 54,
+        "edges": 29,
+        "degree": [
+          1,
+          1,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "connected": false,
+        "sameParity": 12,
+        "triangles": 56,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "2-3",
+          "2-4",
+          "3-4"
+        ]
+      },
+      {
+        "mask": 55,
+        "edges": 37,
+        "degree": [
+          5,
+          5,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "connected": true,
+        "sameParity": 16,
+        "triangles": 68,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 56,
+        "edges": 25,
+        "degree": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "connected": true,
+        "sameParity": 12,
+        "triangles": 0,
+        "bipartite": true,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 57,
+        "edges": 33,
+        "degree": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          9,
+          9
+        ],
+        "connected": true,
+        "sameParity": 16,
+        "triangles": 40,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 58,
+        "edges": 33,
+        "degree": [
+          5,
+          5,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "connected": true,
+        "sameParity": 16,
+        "triangles": 40,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 59,
+        "edges": 41,
+        "degree": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          9,
+          9
+        ],
+        "connected": true,
+        "sameParity": 20,
+        "triangles": 88,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 60,
+        "edges": 29,
+        "degree": [
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "connected": true,
+        "sameParity": 12,
+        "triangles": 20,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 61,
+        "edges": 37,
+        "degree": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          9,
+          9
+        ],
+        "connected": true,
+        "sameParity": 16,
+        "triangles": 64,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 62,
+        "edges": 37,
+        "degree": [
+          5,
+          5,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "connected": true,
+        "sameParity": 16,
+        "triangles": 68,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      },
+      {
+        "mask": 63,
+        "edges": 45,
+        "degree": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "connected": true,
+        "sameParity": 20,
+        "triangles": 120,
+        "bipartite": false,
+        "quotient": [
+          "1-2",
+          "1-3",
+          "1-4",
+          "1-5",
+          "2-3",
+          "2-4",
+          "2-5",
+          "3-4",
+          "3-5",
+          "4-5"
+        ]
+      }
+    ],
+    "check": "Actual JS enumeration with adjacency, connectivity, triangle count, bipartite coloring and quotient comparisons."
+  },
+  "limits": [
+    "Graph orbit choices, symmetry and contractions are modern assumptions, not historical claims.",
+    "64 counts labeled models, not isomorphism classes.",
+    "A shared simple quotient is not evidence that the historical diagram was generated by either graph.",
+    "No new historical evidence or predictive validation."
+  ],
+  "summary": "B703基线fe29813e6e5cba58136953ed01651b940d210689/tree 5392093edc61ca69de86e2a3b563b9177b974e2c，双CI50635158039/50635158090 success、job156242623181实读R3/R4/分页PASS；1477路径、1790来源、89开放、四P0，NEXT前缀历史边界匹配、开放PR零。Q0085脱离连续曲面，构造河图十标签简单无向图。四方按1,3,2,4循环、中央5，每方生/成数n,n+5作必选匹配，假定全图D4方位及两层整体交换对称（图对称不要求保持数字/阴阳着色）。45条潜在边分8轨道：中央/外围同方跨层2必选轨道，层内及跨层的辐条、相邻、对面6可选轨道。实际JS穷举2^6=64个标记图，48连通（至少选一种辐条）。若所有边要求异奇偶，仅匹配及层内对面可选，两图均不连通；连通图至少4条同奇偶边，4个候选达到。两个反例同为21边、8个度4顶点及2个度5顶点、匹配收缩均得五顶点轮图（删自环合并重边），但层内相邻边模型有8三角形非二分，跨层相邻边模型无三角形且二分，故即使同平面商图、边数、度序列，也不能确定原图同构类；此为信息损失实证，非古代真实连线。着色、D4、两层交换、无向无权与收缩均现代假设；不泛化至其他图族、动态或历史生成。无新文献/原页/规则/案例/效验，历史NEXT机器继承未逐项语义核读。",
+  "next": "B704继续Q0085，优先从B703离散图转动态状态转换，检验固定演化规则、周期及不变量，区分拓扑结构与运动解释，比较非空间代数候选；不得把可构造等同古法原型，不重算B680/B681/B701–B703。Q0087待唐会要、沈本、旧唐书校勘记原页、实际尺制和古角制。Q0081/Q0082待圆图原页及多环模型。Q0001/Q0005待杨胜祥全文、韩国抄本观梅集及明代书目原页；Q0002待闻见录及同话录原页；Q0064–0066待革节巵言原页、地方用历、马伟华2015及简仪正文。Q0075/0079、Q0089、Q0077/0084、四P0、Q0043/0056、Q0009、Q0012/0052/0072及完整历史NEXT、软件冻结保留。"
+}
