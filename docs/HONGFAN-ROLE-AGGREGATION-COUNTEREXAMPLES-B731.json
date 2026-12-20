@@ -1,0 +1,143 @@
+{
+  "schema": "meihua-research-audit-b731",
+  "batch": "B731",
+  "date": "2026-12-21",
+  "prior": {
+    "head": "ad1e489e2ae5de6d1615763087d41cef8fc92d6f",
+    "tree": "7176329d8e5971e7685558187199f5459ff0c405",
+    "ci": [
+      50649842671,
+      50649842665
+    ],
+    "recovery_job": 156288675534
+  },
+  "evidence": [
+    {
+      "source": "MH-S-1853",
+      "url": "https://www.shidianguji.com/book/CADAL02055285/chapter/1lhjlmtlwnbxq",
+      "locator": "turn743157view0 L4808–4912,4932–4979",
+      "assessment": "区分胡氏引文的2+6分类、编者批评、李氏时间交叉解释。仅数字录文，非原页。"
+    },
+    {
+      "source": "MH-S-1851",
+      "url": "https://www.shidianguji.com/zh/book/NGJ89241199900057369835/chapter/1lnhmrjoozllw",
+      "locator": "turn239965view0 L727–802,885–919",
+      "assessment": "纲目有序映射示例、壮三之六及七九小纲；火金配属与CADAL录文差异待校。"
+    },
+    {
+      "source": "MH-S-1836",
+      "url": "https://www.shidianguji.com/book/SK1580/chapter/1l9lty4hbgrv3",
+      "locator": "turn743157search1; turn310904search1",
+      "assessment": "提要内外篇卷序异议及九九、三为纲、6561；粤本提要对读非独立思想见证。身份未定。"
+    }
+  ],
+  "model": {
+    "assumptions": [
+      "12 labeled tokens, 4 each cyclic type (1,2),(2,3),(3,1)",
+      "ordered 8 draws without replacement, independent fair face",
+      "modern literal parity grouping of cited Hu passage, not full historical method"
+    ],
+    "states": 1236480,
+    "weightedTotal": 5109350400,
+    "orderedPairFormula": "3*(a-1)+b",
+    "orderedBigSupport": 81,
+    "orderedFullSupport": 6561,
+    "parityGroups": [
+      "all odd",
+      "all even",
+      "mixed"
+    ],
+    "huSupport": 9,
+    "huFiberCounts": [
+      256,
+      4,
+      2656,
+      64,
+      1,
+      664,
+      256,
+      4,
+      2656
+    ],
+    "huWeightedCounts": [
+      147127680,
+      1653120,
+      2096236800,
+      51972480,
+      40320,
+      489888000,
+      180714240,
+      725760,
+      2140992000
+    ],
+    "huProbabilities": [
+      0.0287957702020202,
+      0.0003235479797979798,
+      0.4102746212121212,
+      0.010172032828282829,
+      0.000007891414141414141,
+      0.09588068181818182,
+      0.03536931818181818,
+      0.00014204545454545454,
+      0.4190340909090909
+    ],
+    "counterexamples": [
+      {
+        "digits": "11111111",
+        "hu": 1,
+        "pairs": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "digits": "13111111",
+        "hu": 1,
+        "pairs": [
+          3,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "digits": "31111111",
+        "hu": 1,
+        "pairs": [
+          7,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "digits": "33111111",
+        "hu": 1,
+        "pairs": [
+          9,
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "reproduction": "DFS remaining counts [4,4,4]; each remaining type t branches face f=0,1 with digit (t+f)%3+1 and weight multiplied by pre-decrement count; at depth8 classify first2 and last6 by all odd/all even/mixed; count distinct digit strings and weighted outcomes. Ordered pair map used separately."
+  },
+  "checks": {
+    "actual_js_checks": 3,
+    "failed": 0,
+    "weightedTotalMatches": true,
+    "fiberSumMatches": true,
+    "allNineReachable": true
+  },
+  "limits": {
+    "original_pages": 0,
+    "physical_tests": 0,
+    "predictions": 0,
+    "historical_next_semantic_review": false
+  },
+  "summary": "B731基线ad1e489e2ae5de6d1615763087d41cef8fc92d6f/tree7176329d8e5971e7685558187199f5459ff0c405，双CI50649842671/50649842665 success，job156288675534步骤实核通过；1533工作路径、1855来源、89开放及四P0核读，活跃NEXT精确匹配且历史原值保留。Q0085/Q0086复核CADAL卷八下胡氏明解引文：2木/6木分组按全奇、全偶、混合分类；韩万锺反对，主张各列上纲下目。NGJ性理三解录文示范有序二元映射(1,3)→3、(2,3)→6及大纲壮三之六；末两列7、9为小纲，录文残损待原图；五行配属CADAL与NGJ出现火金互换线索，暂不判定版本异文。四库提要与粤本目录重核，胡氏及李氏身份仍未证。现代无放回带标签公平翻面候选，枚举1236480六态轨迹、5109350400带标签等概率事件；有序四对编码6561全达、前四数81全达；胡氏引文直译的2+6奇偶压缩仅9全达，数值序列各纤维[256,4,2656,64,1,664,256,4,2656]，加权事件数[147127680,1653120,2096236800,51972480,40320,489888000,180714240,725760,2140992000]。11111111、13111111、31111111、33111111均压成1却分别首对1、3、7、9；第5类全偶八木唯一数列但仍可达，概率约0.00078914%；可达不等于均匀。无放回及独立公平翻面是假设，非实测古法，不把胡氏被引局部推广为完整体系。三项枚举断言通过；原页未得、无实测及预测、历史义务未逐项语义重审。",
+  "next": "B732继续Q0085/Q0086：追索胡氏明解、李氏身份与原页，核CADAL卷八下及NGJ洪范图解五行火金配属差异是否为OCR、版本、解释层之别；核三之六壮及七九小纲原图、81名目与大/小纲时间定位，比较三元有序编码及奇偶聚合的可辨识性。保留二生三、多元及非空间/未知结构假设，四P0、全部历史NEXT、私人主线及软件冻结。"
+}
