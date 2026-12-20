@@ -1,0 +1,149 @@
+{
+  "schema": "meihua-research-audit-b735",
+  "batch": "B735",
+  "date": "2026-12-21",
+  "prior": {
+    "head": "d17013fb0ee403cc6f78a7859dc28518b6e10a02",
+    "tree": "04c9b04fcf86d788d220b28e50a1082bb97e4080",
+    "ci": [
+      50651734337,
+      50651734391
+    ],
+    "recovery_job": 156294604791
+  },
+  "evidence": [
+    {
+      "id": "MH-S-1862",
+      "title": "张理《易象图说》四库本内篇卷上（维基文库录文）",
+      "url": "https://zh.wikisource.org/zh-hans/易象圖說_(四庫全書本)/內篇卷上",
+      "locator": "turn681902view0 L144–218",
+      "assessment": "实际读取天地未合、已合、生成之数及交午图说；明确1至4上动、6至9下静，四次交合方位，先后天解释与蒋师文评价分记。数字录文，未核原图。",
+      "kind": "classical_transcription"
+    },
+    {
+      "id": "MH-S-1863",
+      "title": "张理《易象图说》四库本外篇卷上（维基文库录文）",
+      "url": "https://zh.wikisource.org/zh-hans/易象圖說_(四庫全書本)/外篇卷上",
+      "locator": "turn615264view0 L182–193,212–233,234–270",
+      "assessment": "实际读取奇数参三左旋、偶数两二右转的逐步算式；四正方位、金火易位与先后天卦数配位另立。不把左旋/右转古语自动等同现代视角顺逆时针。",
+      "kind": "classical_transcription"
+    },
+    {
+      "id": "MH-S-1864",
+      "title": "胡渭《易图明辨》四库本卷四（维基文库录文）",
+      "url": "https://zh.wikisource.org/zh-hans/易圖明辨_(四庫全書本)/卷04",
+      "locator": "turn681902view1 L260–308; turn444808view0 L309–325",
+      "assessment": "复述张理四交及上下两层；批评张理为宗启蒙而互换图书名称，并对龙图传承提出质疑。批评为后世论证，不视为历史源流定论。",
+      "kind": "classical_transcription"
+    },
+    {
+      "id": "MH-S-1865",
+      "title": "《图书易学的延续与开展——论元代张理图书易学之重要内涵》东华汉学19期（2014）",
+      "url": "https://rc019.ndhu.edu.tw/var/file/56/1056/img/2548/475489304.pdf",
+      "locator": "turn596742view0 L144–191,216–246；turn617958view0/1截图失败",
+      "assessment": "论文提取文本及图式描述支持现代研究者已分析四交，不能据此宣称新发现或实见图像；未成功截图。",
+      "kind": "secondary_research"
+    },
+    {
+      "id": "MH-S-1866",
+      "title": "《通志堂经解》第133册《易象图说》NLC数字影像入口",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/NLC892-GBZX0301015775-298594_%E9%80%9A%E5%BF%97%E5%A0%82%E7%B6%93%E8%A7%A3_%E4%B8%80%E5%8D%83%E5%85%AB%E7%99%BE%E5%85%AD%E5%8D%81%E5%8D%B7_%E7%AC%AC133%E5%86%8A.pdf",
+      "locator": "turn927734view0 L44–59,114–145; turn154089view0/1/2",
+      "assessment": "取得影印本提取文本及版面描述线索，零基7至9页截图均失败；不能称直接核读古籍图版，非元代原刻。",
+      "kind": "catalog_metadata"
+    },
+    {
+      "id": "MH-S-1858",
+      "locator": "turn681902view2 L107–115; turn615264view1 L115–130; turn596742view1/2",
+      "assessment": "类书录文与内外篇对读一致；两图链接返回不可辨黑图，不计见图。不同网站或引文不是独立思想来源。"
+    }
+  ],
+  "model": {
+    "layerPartition": {
+      "moving": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "stationary": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "central": [
+        5,
+        10
+      ]
+    },
+    "parityPartition": {
+      "oddRing": [
+        1,
+        3,
+        9,
+        7
+      ],
+      "evenRing": [
+        2,
+        4,
+        8,
+        6
+      ],
+      "central": [
+        5
+      ]
+    },
+    "cornerOrder": [
+      "东南",
+      "东北",
+      "西北",
+      "西南"
+    ],
+    "crossingPhases": [
+      [
+        1,
+        4,
+        2,
+        3
+      ],
+      [
+        3,
+        1,
+        4,
+        2
+      ],
+      [
+        2,
+        3,
+        1,
+        4
+      ],
+      [
+        4,
+        2,
+        3,
+        1
+      ]
+    ],
+    "operator": "cyclic right shift in declared column order",
+    "period": 4,
+    "uniqueNumberCornerIncidences": 16,
+    "scope": "four recorded diagonal phases only; no proof of full constant-angle trajectory, physical shape, or complete trigram generation",
+    "correction": "B734 conversation diagram odd arrows reversed relative to the correct textual sequence; use original sequence."
+  },
+  "checks": {
+    "actual_js_checks": 6,
+    "failed": 0
+  },
+  "limits": {
+    "original_pages": 0,
+    "secondary_pdf_screenshots": 0,
+    "unreadable_graphics": 2,
+    "physical_tests": 0,
+    "predictions": 0,
+    "historical_next_semantic_review": false
+  },
+  "summary": "B735基线d17013fb0ee403cc6f78a7859dc28518b6e10a02/tree04c9b04fcf86d788d220b28e50a1082bb97e4080，双CI50651734337/50651734391 success，job156294604791实读R3/R4 PASS；1541工作路径、1861来源、89开放、四P0、NEXT匹配、开放PR0。新增5来源、重核1：四库内篇上明确1至4天象上动、6至9地形下静，类比太乙遁甲天地盘，上下重五行、交八卦；四交方位实核，蒋师文称其自为一家，胡渭卷四复述并批评图书命名互换和传承，不把评论当定论。外篇上明确1,3,9,7参三与2,4,8,6两二算式、河洛金火易位。区分两个不同分组：生数/成数层与奇/偶九宫环不可混为一谈。四交以东南、东北、西北、西南列序，行分别[1,4,2,3]、[3,1,4,2]、[2,3,1,4]、[4,2,3,1]；相邻行同一循环移位，四位四数共16配位各一次，周期4；仅四隅交相，不推断起点至终点全程等速或四交等角；不声称复原卦画规则、真实空间或自然机制。六项JS断言通过。B734会话示意奇数环箭头与文字序列方向不一致，此处以原文1→3→9→7→1为准，古语左右旋与现代观察视角分开；原仓数列正确。论文2014已讨论四交，不宣称原创；PDF截图失败。通志堂经解133册影印入口及提取文字定位，三页截图失败；两类书图不可辨，原页未得。历史NEXT原值保留，未逐义务语义重审。",
+  "next": "B736继续Q0085/Q0086：以张理内篇中原卦画、四交及四象卦画原文为主，追通志堂、识典HY2790与四库图版，核上下相交如何映射具体三爻、先后天八卦以及蒋师文所述额外调位；对照胡渭反驳及独立图式，区分四交群作用、九宫奇偶循环和物理空间假说。保留韩邦奇洪范页732、声律、李氏胡氏身份、四P0、完整历史NEXT、私人主线及软件冻结。"
+}
