@@ -1,0 +1,193 @@
+{
+  "schema": "meihua-seasonal-strength-sampling-and-variant-access-b670",
+  "date": "2026-12-20",
+  "prior": {
+    "head": "625493e7f89079d38ce9b48fb53f4ab905da00cb",
+    "tree": "e0dba794f7f26a54b3403b27a853f4519421d494",
+    "ci": [
+      50589602239,
+      50589602300
+    ],
+    "conclusion": "success",
+    "recovery_job": 156100415400,
+    "open_pr": 0,
+    "paths": 1411,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "scope": "CI日志回执及工具层NEXT前缀核对，未独立全树和摘要复算"
+  },
+  "evidence": [
+    {
+      "id": "MH-S-1697",
+      "kind": "electronic_transcription",
+      "title": "WUGUO《梅花易数》卷二体用生克篇之四",
+      "url": "https://wuguo.org/read/751/33111",
+      "locator": "turn944547view1 L222–239",
+      "assessment": "实际正文坤兑；邻地理离应坤艮离吉、乾兑不吉为旧B411对照。未说明底本且页面仅三卷目录，非独立古本。",
+      "image_verified": false,
+      "access_checked": "2026-12-20",
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-1698",
+      "kind": "bibliographic_catalogue",
+      "title": "李峰校注《梅花易数》故宫珍本丛刊精选整理本书目",
+      "url": "https://tl.zxhsd.com/kgsm/ts/big5/2017/09/26/3944658.shtml",
+      "locator": "turn944547view2 L52,61,184–196",
+      "assessment": "书商书目称故宫清秣陵德聚堂刻本，目录确列四级标题；未取正文，不证明列值、传承独立或原字。与旧0702馆目线索区别。",
+      "image_verified": false,
+      "access_checked": "2026-12-20",
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-1699",
+      "kind": "modern_commentary_web",
+      "title": "三睿文创四时旺衰及体用轻重练习",
+      "url": "https://www.sanrui.hk/meihua-seasonal-strength-external-omens-practice.html",
+      "locator": "turn380890view0 L9–42",
+      "assessment": "明确五级及旺相强体假设，五季等权1920合成局统计；独立JS复算数字成立，不证明轻重断语或真实时间/起卦概率。",
+      "image_verified": false,
+      "access_checked": "2026-12-20",
+      "redistribution": "link_only"
+    }
+  ],
+  "failed_access": [
+    "CTEXT chapter 475043 direct open failed",
+    "易学网 book/4122 direct open failed",
+    "全本小说网页无可读行，搜索摘要不作为正文"
+  ],
+  "prior_not_recounted": [
+    "B411",
+    "B653",
+    "B669"
+  ],
+  "assumptions": {
+    "sampling": "各上下卦有序组合64×6单动爻；动半为用、静半为体；八卦五行重复按卦计；五季等权对比十二月标签等权；非真实概率",
+    "classification": "采用外部五级候选旺相为强，卷五旧四列旺相休及末囚与五级死相合，五级囚未列，不强制填补"
+  },
+  "stats": [
+    {
+      "m": "木",
+      "n": 384,
+      "st": 144,
+      "uk": 78,
+      "uks": 30,
+      "tk": 78,
+      "tkWeakStrong": 30,
+      "missing": 96,
+      "ranks": {
+        "旺": 96,
+        "相": 48,
+        "休": 48,
+        "囚": 96,
+        "死": 96
+      }
+    },
+    {
+      "m": "火",
+      "n": 384,
+      "st": 144,
+      "uk": 78,
+      "uks": 30,
+      "tk": 78,
+      "tkWeakStrong": 30,
+      "missing": 48,
+      "ranks": {
+        "旺": 48,
+        "相": 96,
+        "休": 96,
+        "囚": 48,
+        "死": 96
+      }
+    },
+    {
+      "m": "土",
+      "n": 384,
+      "st": 192,
+      "uk": 78,
+      "uks": 36,
+      "tk": 78,
+      "tkWeakStrong": 36,
+      "missing": 96,
+      "ranks": {
+        "旺": 96,
+        "相": 96,
+        "休": 48,
+        "囚": 96,
+        "死": 48
+      }
+    },
+    {
+      "m": "金",
+      "n": 384,
+      "st": 144,
+      "uk": 78,
+      "uks": 24,
+      "tk": 78,
+      "tkWeakStrong": 24,
+      "missing": 48,
+      "ranks": {
+        "旺": 96,
+        "相": 48,
+        "休": 96,
+        "囚": 48,
+        "死": 96
+      }
+    },
+    {
+      "m": "水",
+      "n": 384,
+      "st": 144,
+      "uk": 78,
+      "uks": 36,
+      "tk": 78,
+      "tkWeakStrong": 36,
+      "missing": 96,
+      "ranks": {
+        "旺": 48,
+        "相": 96,
+        "休": 96,
+        "囚": 96,
+        "死": 48
+      }
+    }
+  ],
+  "equal_season": {
+    "n": 1920,
+    "st": 768,
+    "uk": 390,
+    "uks": 156,
+    "tk": 390,
+    "tkWeakStrong": 156,
+    "missing": 384
+  },
+  "equal_month_label": {
+    "n": 4608,
+    "st": 1920,
+    "uk": 936,
+    "uks": 384,
+    "tk": 936,
+    "tkWeakStrong": 384,
+    "missing": 960
+  },
+  "checks": {
+    "season384": true,
+    "strongPerSeason": true,
+    "equal1920": true,
+    "equalStrong768": true,
+    "eachRank384": true,
+    "useOvercomes390": true,
+    "strongBody156": true,
+    "bodyOvercomes390": true,
+    "weakBodyStrongUse156": true,
+    "month4608": true,
+    "monthStrong1920": true,
+    "monthMissing960": true
+  },
+  "summary": "B670基线625493e7f89079d38ce9b48fb53f4ab905da00cb/tree e0dba794f7f26a54b3403b27a853f4519421d494，双CI50589602239/50589602300 success、job156100415400实际读R3/R4回执；PR0、1411路径无缺（CI验证）、1696来源、89开放、四P0、完整NEXT解析和前缀边界一致；未独立重算摘要或全树。定向核B411/B660及Q0043/0056进展，B411原页非本轮重验。新增1697卷二电子录文坤兑（非独立古本），1698李峰校注整理本书商目录四级标题（德聚堂底本声明非原页），1699现代五级旺衰练习。CTEXT/易学网页直开失败、全本小说仅搜索摘要，未取独立古本正文；旧异文不裁、不重计。转现代形式比较：五季等权1920局强体768(40%)，用克体390中强体156、体克用390中弱体强用156，独立复核外部统计；按十二月标签等权（四土月、其余各二）4608局强体1920(41.67%)、用克体936中强体384、五级囚对应原四列表未列类别960(20.83%)，五季等权则384(20%)。非真实时间/起卦分布，不把标签缺失作凶或补为休。12项JS检查PASS；Q0043/0056仍开放，未核原页、无真实效验。软件规则案例私人他仓不改，历史NEXT继承未逐项语义复审。",
+  "next": "B671依B660广度队列转历史源流及域外传承Q0001/0005或Q0073/0074，优先新合法馆目和可定位独立原页，旧入口无增量即换域；Q0043坤兑/坤艮及Q0056四级列值、夏相疑字仅新独立正文重开，保留五级候选及抽样分布区别。四P0、Q0089伦理前瞻、Q0084/Q0009、Q0012/0052/0072及完整历史NEXT、软件冻结保留。"
+}
