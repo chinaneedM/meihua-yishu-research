@@ -1,0 +1,168 @@
+{
+  "schema": "meihua-research-audit-b688",
+  "batch": "B694",
+  "date": "2026-12-20",
+  "prior": {
+    "head": "8471e860c8c6f983efee7c29128c36d38c5e2640",
+    "tree": "be32e40152cb7ac39988f1be01844f0ccb2abab7",
+    "ci": [
+      50629245015,
+      50629244909
+    ],
+    "recovery_job": 156224063746
+  },
+  "evidence": [
+    {
+      "source": "MH-S-0905",
+      "locator": "turn685128view0 L10",
+      "scope": "朱熹生卦次序与半周，非原页"
+    },
+    {
+      "source": "MH-S-1317",
+      "locator": "turn580183view0 L70–97; turn685128view1 L121–141; turn580183view1 L142–161",
+      "scope": "张克宾现代解释与竞争方案，非简帛或古籍原页"
+    }
+  ],
+  "formal": {
+    "encoding": "阳1阴0，初中上爻高至低；北起顺时针；北坤南乾，全错对宫",
+    "base_count": 48,
+    "optimal_count": 24,
+    "definitions": {
+      "yangMonotone": "北至南含两端阳爻数非降",
+      "eastBottomYang": "东北东东南及南初爻阳",
+      "eastLi": "东离",
+      "ascendingBinary": "北至南编码严格增"
+    },
+    "counts_all_optimal": {
+      "yangMonotone": [
+        24,
+        12
+      ],
+      "eastBottomYang": [
+        6,
+        4
+      ],
+      "eastMidYang": [
+        6,
+        4
+      ],
+      "eastTopYang": [
+        6,
+        4
+      ],
+      "eastLi": [
+        8,
+        4
+      ],
+      "neZhen": [
+        8,
+        6
+      ],
+      "ascendingBinary": [
+        8,
+        6
+      ],
+      "equalTwoYangMiddle": [
+        12,
+        6
+      ],
+      "stepOrder": [
+        2,
+        2
+      ],
+      "yangMonotone_eastBottomYang": [
+        2,
+        2
+      ],
+      "yangMonotone_eastLi": [
+        4,
+        2
+      ],
+      "eastBottomYang_eastLi": [
+        2,
+        1
+      ],
+      "yangMonotone_eastBottomYang_eastLi": [
+        1,
+        1
+      ],
+      "eastBottomYang_ascendingBinary": [
+        1,
+        1
+      ],
+      "yangMonotone_neZhen": [
+        6,
+        4
+      ],
+      "yangMonotone_eastBottomYang_neZhen": [
+        2,
+        2
+      ],
+      "ascendingBinary_eastLi": [
+        2,
+        1
+      ],
+      "eastLi_neZhen": [
+        2,
+        2
+      ]
+    },
+    "candidates": [
+      {
+        "p": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          3,
+          2,
+          1
+        ],
+        "names": "坤震离兑乾巽坎艮"
+      },
+      {
+        "p": [
+          0,
+          4,
+          6,
+          5,
+          7,
+          3,
+          1,
+          2
+        ],
+        "names": "坤震兑离乾巽艮坎"
+      }
+    ],
+    "shared_distances": [
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "shared_yang_counts": [
+      0,
+      1,
+      2,
+      2,
+      3,
+      2,
+      1,
+      1
+    ],
+    "proof": "Opposite positions are complements. With north fixed, each of the next three slots selects one of three remaining complement pairs in any order and either member, 3!×2^3=48. If bottom line is yang on east semicircle (excluding Kun), the three intermediate trigrams must be Zhen, Li, Dui. Nondecreasing popcount forces Zhen first, with Li and Dui interchangeable. West is fixed by complement. Both are optimal by direct distances. East Li or ascending fixed binary order selects the traditional one.",
+    "checks": "actual JS direct enumeration of 48 labeled antipodal anchored arrangements with filter counts and distance arrays"
+  },
+  "limits": [
+    "约束与原图所载方位及卦序有文献关联，不能冒称历史独立证据",
+    "所用二进制位序、半周及阳数规则为研究者明确选定的数学表达，不证明历史生成、南北半球效验",
+    "未取得古籍原页；未逐项语义重审历史NEXT及旧工作文件"
+  ],
+  "summary": "B694基线8471e860c8c6f983efee7c29128c36d38c5e2640/tree be32e40152cb7ac39988f1be01844f0ccb2abab7，双CI50629245015/50629244909 success、job156224063746实读R3/R4及分页回执；1459路径、1771来源、89开放、四P0，完整NEXT前缀历史边界匹配。Q0081/Q0082承B693，重核0905朱熹周易本义卷十实际录文及1317张克宾周易研究2026年第5期公开正文；前者有震历离兑至乾、巽历坎艮至坤及生卦次序，后者区分邵朱顺逆解释、先天次序与方位及后天来源竞争解释，不当原页、独立古代证人或历史结论已证。固定北坤南乾与四组错卦对宫，直接生成48定向标记排列，24有6单爻边。东半周阳爻数量非降（含两端）余24/12（全部/最优）；东侧非坤四卦初爻皆阳余6/4；二条件相交余2/2：坤震离兑乾巽坎艮、坤震兑离乾巽艮坎。两者爻数与逐段距离序列完全相同，故此类指标不能区分；加离东后余1/1，或加编码严格递增（固定初中上爻为高至低位）余1/1。两条件不依赖最优即可得到二候选，离东加初爻条件则余2/1；仅阴阳非降加离东仍有4/2。解析证明：初爻阳限定东侧三个中间位为震离兑，非降强制震先，离兑可互换，西半由取反唯一决定；先天卦数或离东可破除此对称，但它们与原图来自同一文献传统，非独立自然机制，不能将复原等同古人生成证明。无新增来源、原页、效验、规则；软件、案例、私人及他仓不改，四P0开放；完整历史NEXT机器继承未逐项语义重审。",
+  "next": "B695继续Q0081/Q0082，优先检验加一倍法推广到n爻时的二半圈、错卦对宫、爻变与二进制进位结构及非唯一性，区分先天数序与自然动力学；或依B660轮转Q0085河洛空间/Q0087地中测影，避免重复B693/B694。Q0001/Q0005待杨胜祥全文、韩国抄本观梅集及明代书目原页；Q0002待闻见录及同话录原页；Q0064–0066待革节巵言原页、地方用历、马伟华2015及简仪正文。Q0075/0079、Q0089、Q0077/0084、四P0、Q0043/0056、Q0009、Q0012/0052/0072及完整历史NEXT、软件冻结保留。"
+}
