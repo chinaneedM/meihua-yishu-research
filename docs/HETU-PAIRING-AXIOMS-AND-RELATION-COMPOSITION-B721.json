@@ -1,0 +1,301 @@
+{
+  "schema": "meihua-research-audit-b721",
+  "batch": "B721",
+  "date": "2026-12-20",
+  "prior": {
+    "head": "64bba927fe441d2eb4df1f03e702136ebb188209",
+    "tree": "eab3c9ebf7ffbc882ecbc8be64afb40010bdbedf",
+    "ci": [
+      50643434447,
+      50643434352
+    ],
+    "recovery_job": 156268576943
+  },
+  "evidence": [
+    {
+      "source": "MH-S-1054",
+      "locator": "turn514580view0 L78–121,129–156",
+      "assessment": "实际重读朱熹五生成数同方、奇偶及五方；录文有数字和字形脱讹（如奇数总和一十五），与完整算术及其他录文分列，未核原页，不静默改录文。"
+    },
+    {
+      "source": "MH-S-1055",
+      "locator": "turn514580view1 L120–155",
+      "assessment": "实际重读胡方平以中五加一至五成六至十、同方及行合皆奇；原文、注文及现代数学判据分层。未核原页。"
+    },
+    {
+      "source": "MH-S-1830",
+      "locator": "turn606408view0 L35–69,87–104",
+      "assessment": "实际核读相得为一二、三四等相邻奇偶配对，有合为一六、二七等生成数配对；兼述五行时序及中央统摄。两配对分层有直接明代录文依据；不把现代置换复合解释追溯为古法。未核原页。"
+    },
+    {
+      "source": "MH-S-1831",
+      "locator": "turn606408view1 L6–9",
+      "assessment": "实际核读朱熹五组生成数、五方、内外、奇偶与次序；郑樵段明确以加五为生成操作，另以九数为河图，与朱熹十数河图名称不同。为后世汇编见证，不直接等同作者原本或独立思想证人；未核原页。"
+    }
+  ],
+  "model": {
+    "status": "modern_combinatorial_construct_not_historical_reconstruction",
+    "prior_comparison": "B681 fixed traditional pairs and tested antipodal assignments; here pairings themselves are variables",
+    "domain": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "counts": {
+      "total": 945,
+      "opposite_parity": 120,
+      "cross_halves": 120,
+      "both": 12,
+      "both_and_center": 4,
+      "equal_gap": [
+        1,
+        5
+      ],
+      "equal_gap_cross": 1
+    },
+    "center_candidates": [
+      [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          10
+        ]
+      ],
+      [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          10
+        ]
+      ],
+      [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          10
+        ]
+      ],
+      [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          10
+        ]
+      ]
+    ],
+    "proof_equal_gap_cross": "sum upper 6..10=40, sum lower 1..5=15; difference sum=25; five common positive gaps d=5. Thus each low n paired with n+5; parity follows.",
+    "direction": {
+      "order": [
+        "N",
+        "S",
+        "E",
+        "W"
+      ],
+      "central_pair": [
+        5,
+        10
+      ],
+      "fixed_generation_pairs": 24,
+      "parity_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          3,
+          2
+        ],
+        [
+          3,
+          2,
+          1,
+          4
+        ],
+        [
+          3,
+          4,
+          1,
+          2
+        ]
+      ],
+      "additional_axis_sum_conditions": {
+        "NS": 3,
+        "EW": 7,
+        "solutions": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ]
+      },
+      "scope": "illustrative sufficient independent conditions, not derived direction sums or proof of historically unique/minimal axiomatization"
+    },
+    "composition": {
+      "adjacent_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "traditional": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          10
+        ]
+      ],
+      "order": "generation after adjacent",
+      "cycles": [
+        [
+          1,
+          7,
+          3,
+          9,
+          5
+        ],
+        [
+          2,
+          6,
+          10,
+          4,
+          8
+        ]
+      ],
+      "histogram_cross_parity": {
+        "5,5": 4,
+        "2,2,3,3": 4,
+        "1,1,2,2,2,2": 2,
+        "1,1,4,4": 2
+      },
+      "histogram_fixed_center": {
+        "5,5": 2,
+        "2,2,3,3": 2
+      },
+      "scope": "modern permutation composition not documented traditional operation"
+    },
+    "limits": [
+      "pair labels not point locations or geometry",
+      "numeric constraints do not establish history or physical mechanism",
+      "other axiom sets possible",
+      "no proof of prediction"
+    ]
+  },
+  "checks": {
+    "actual_js_checks": 1,
+    "exact_enumeration": true,
+    "failed": 0
+  },
+  "limits": {
+    "ancient_images": 0,
+    "physical_tests": 0,
+    "predictions": 0,
+    "prior_image_targets_unresolved": true,
+    "historical_next_semantic_review": false
+  },
+  "summary": "B721基线64bba927fe441d2eb4df1f03e702136ebb188209/tree eab3c9ebf7ffbc882ecbc8be64afb40010bdbedf，双CI50643434447/50643434352 success、job156268576943实读R3/R4/3187页PASS；1513路径、1829来源、89开放、四P0，NEXT活跃段匹配。Q0085/Q0086新增2来源重核2：韩邦奇启蒙意见明确相得一二三四等与有合一六二七等为不同配对，朱熹及胡方平生成数同方、加五，荆川稗编兼郑樵加五及九数河图异称；录文不等原页，历史传承仍待证。核读B681既有对径模型，本批不重复球面投影，改枚举1..10无序完全配对945种：每组一奇一偶120种，生数1..5与成数6..10跨组120种，两者同约束12种，再固定5/10中心4种；固定共同正差仅d=1、5两种，若同时跨组则唯一d=5（差和25除以5），奇偶条件随之推出，不能反推历史原因。固定中心及生成数对后四方24排列，加北东奇、南西偶得4，加北南生数和3且东西和7得唯一标准配置；后两类是选定的独立方位约束，非由配对自动推出，亦非声称全局最小公理唯一。将韩邦奇两配对形式化为现代无固定点对合，先相得后有合得到(1 7 3 9 5)(2 6 10 4 8)两五循环；12个跨组奇偶配对中4个产生双五循环，固定中心四候选中仍2个，故周期不足以唯一选定生成数对。既有B681处理固定配对的对径而本批检验配对本身。无古籍原页、自行物理测量或预测，未证明古人采用置换运算；本轮未重试影像，前批影像未决保留，历史NEXT未逐项语义重审。",
+  "next": "B722继续Q0085/Q0086：基于B721相得/有合双对合及剩余竞争配对，研究复合次序、生成数和五方序列的独立约束，比较传统生出序、运行序与现代置换周期（不得混为历史同源）；定向核韩邦奇及朱熹等相关图版、版本层级，访问受限保留未决。继续保留未知、非空间和无统一结构假设；四P0、完整历史NEXT、私人主线、软件冻结保持。"
+}
