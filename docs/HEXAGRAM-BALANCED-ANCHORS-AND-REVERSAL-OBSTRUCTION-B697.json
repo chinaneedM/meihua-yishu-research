@@ -1,0 +1,156 @@
+{
+  "schema": "meihua-research-audit-b688",
+  "batch": "B697",
+  "date": "2026-12-20",
+  "prior": {
+    "head": "1e8137f4c609faca9870f4f22cf09340aed6f356",
+    "tree": "39ab319901d24fd83912646f06b301fb7663f87d",
+    "ci": [
+      50631053110,
+      50631053106
+    ],
+    "recovery_job": 156229684534
+  },
+  "evidence": [
+    {
+      "source": "B696",
+      "scope": "remote audit anchor codes and gaps; no new external source"
+    }
+  ],
+  "formal": {
+    "encoding": "初爻高位，阳1阴0；复起，C(x)=x XOR 63",
+    "balanced_definition": "All 12 consecutive cyclic gaps are 5 or 6 (minimal integer spread); exact equality impossible since 64/12 is noninteger.",
+    "anchor_names": [
+      "复",
+      "临",
+      "泰",
+      "大壮",
+      "夬",
+      "乾",
+      "姤",
+      "遁",
+      "否",
+      "观",
+      "剥",
+      "坤"
+    ],
+    "anchor_codes": [
+      32,
+      48,
+      56,
+      60,
+      62,
+      63,
+      31,
+      15,
+      7,
+      3,
+      1,
+      0
+    ],
+    "anchor_positions": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      26,
+      32,
+      37,
+      42,
+      47,
+      52,
+      58
+    ],
+    "gaps": [
+      5,
+      5,
+      5,
+      5,
+      6,
+      6,
+      5,
+      5,
+      5,
+      5,
+      6,
+      6
+    ],
+    "lower_bound_proof": "Let a gaps of 6 and 12−a gaps of 5. Sum gives 60+a=64, so a=4. Each consecutive pair of message anchors has Hamming distance 1, so XOR of edge masks along its segment has odd parity. Each even gap must contain at least one even positive distance edge, hence at least one excess above unit cost. Four disjoint such gaps imply D>=68 and at most60 single edges. The antipodal witness achieves both.",
+    "first_half": [
+      32,
+      40,
+      8,
+      24,
+      16,
+      48,
+      52,
+      54,
+      50,
+      58,
+      56,
+      57,
+      61,
+      45,
+      44,
+      60,
+      28,
+      12,
+      14,
+      30,
+      62,
+      46,
+      42,
+      10,
+      26,
+      27,
+      63,
+      59,
+      43,
+      41,
+      25,
+      29
+    ],
+    "construction": "Append elementwise XOR 63. Actual C++ DFS chose this half-path after177 nodes: fixed gaps 5,5,5,5,6,6; reserved all anchor complement classes; track used classes min(x,63 XOR x), require distance1 except exactly one distance2 per even segment, prune by remaining Hamming distance and parity; sort candidates by available unit neighbor degree with deterministic seeded tie-break. No exhaustive nonexistence claim.",
+    "histogram": {
+      "1": 60,
+      "2": 4
+    },
+    "total": 68,
+    "rev_fixed": [
+      0,
+      12,
+      18,
+      30,
+      33,
+      45,
+      51,
+      63
+    ],
+    "complement_rev_fixed": [
+      7,
+      11,
+      21,
+      25,
+      38,
+      42,
+      52,
+      56
+    ],
+    "dihedral_fixed_hist": {
+      "0": 95,
+      "2": 32,
+      "64": 1
+    },
+    "reversal_proof": "R reverses six bits; fixed if each of three mirrored pairs is equal, yielding 2^3=8. CR fixed iff each pair is opposite, also 8. Relabeling preserves fixed-point count. A nonidentity rotation of the 64-gon fixes no vertex; reflection fixes 0 or 2; identity fixes 64. Thus neither R nor CR conjugates to any dihedral permutation, regardless of arrangement.",
+    "checks": "Actual C++ construction then independent JS verification: uniqueness, complement, anchor gaps, total, edge histogram, R/CR fixed counts, enumeration of all128 dihedral permutations."
+  },
+  "limits": [
+    "近等距是现代选定约束；未证明历法、自然机制或预测效验",
+    "单一见证证明下界可达，不证明每种5/6间距次序均可达或唯一",
+    "二面体不可能性仅限单环64不同标记点的普通旋转与镜像，不排除高维表达",
+    "未取得新外证或古图原页，历史NEXT未逐项语义重审"
+  ],
+  "summary": "B697基线1e8137f4c609faca9870f4f22cf09340aed6f356/tree 39ab319901d24fd83912646f06b301fb7663f87d，双CI50631053110/50631053106 success、job156229684534实读R3/R4及分页回执；1465路径、1777来源、89开放、四P0，NEXT前缀及历史边界匹配。Q0081/Q0082承B695/B696，固定初爻高位阳1、复起顺序及错卦对宫；12锚点不能在64离散位严格等距，最均匀定义为相邻步距仅5或6，和64迫使8个5、4个6，对宫约束下半周4个5、2个6。因相邻消息卦汉明距1，每个偶步距区段至少一个偶距离边（奇偶），总变>=68、单变边<=60。实际C++有界深搜177节点找到半周见证，独立JS验证64卦不重、32错对宫、12消息卦顺序、步距5,5,5,5,6,6重复、60单变4双变、总68，达到下界。不声称所有均匀锚序均可达下界或构造唯一。与B696传统间距重建72及B695仅对宫64的下界分离，均非真实历法等时。另证综卦爻位反转R及错综CR均各固定8卦（3个独立对称位/反对称位选择）；64个不同顶点的正多边形二面体作用仅恒等64固定点、非恒等旋转0、反射0或2。实际JS穷举128个圆周等距变换固定数0:95,2:32,64:1，R/CR不可能在任一不重复单环布局中整体表示为普通旋转或镜像，与B696两个特定布局观察相比为一般不可实现性。不排除非等距置换、多环、商空间、高维反射或非均匀几何。无新增外部来源、原页、规则、效验；软件案例私人及他仓不改。历史NEXT机器继承未逐项语义重审。",
+  "next": "B698依B660广度轮转，优先Q0085河洛空间或Q0087地中测影取得独立材料；Q0081/Q0082后续古籍圆图逐格影像、分块成员与等距锚位的兼容性及多环/高维综卦对称模型，避免重复B693–B697。Q0001/Q0005待杨胜祥全文、韩国抄本观梅集及明代书目原页；Q0002待闻见录及同话录原页；Q0064–0066待革节巵言原页、地方用历、马伟华2015及简仪正文。Q0075/0079、Q0089、Q0077/0084、四P0、Q0043/0056、Q0009、Q0012/0052/0072及完整历史NEXT、软件冻结保留。"
+}
