@@ -1,0 +1,211 @@
+{
+  "schema": "meihua-research-audit-b736",
+  "batch": "B736",
+  "date": "2026-12-21",
+  "prior": {
+    "head": "c104f4717e34a364928064702f13710de785dc50",
+    "tree": "6ba3e394ddb43d0d6ca9a59ef3bec84cb3842348",
+    "ci": [
+      50652232406,
+      50652232410
+    ],
+    "recovery_job": 156296155367
+  },
+  "evidence": [
+    {
+      "id": "MH-S-1867",
+      "title": "张理《易象图说》通志堂系统 HY2790 内篇卷上识典录文",
+      "url": "https://www.shidianguji.com/zh/book/HY2790/chapter/1kpciy8x7lpmz",
+      "locator": "turn221585view2 L22，turn594341search0",
+      "assessment": "定位四交及蒋师文引文，数字录文；具体刊刻与谱系待证。",
+      "kind": "classical_transcription",
+      "image_verified": false
+    },
+    {
+      "id": "MH-S-1868",
+      "title": "张理《易象图说》HY2790 内篇卷中录文与局部图版",
+      "url": "https://www.shidianguji.com/zh/book/HY2790/chapter/1kpciyb0wo56n",
+      "locator": "turn313349view0 L12–72；图4 turn851458view2、图5 turn313349view1；图3 turn851458view1失败",
+      "assessment": "实核两仪四象上下相生、八卦反易、先天圆图及后天五行方位定法。实见两幅裁切图像：图4有中央及左右仪、分枝曲线和外围卦名/数字，不把该图直接当标准圆图；图5后天方图九格中空、方位字及八卦随位置转向，按文字及卦名识读。非元代原刻，完整页码与图3仍缺。",
+      "kind": "classical_transcription_and_image",
+      "image_verified": true
+    },
+    {
+      "id": "MH-S-1869",
+      "title": "张理《易象图说》四库本SK1583天地已合之位条",
+      "url": "https://www.shidianguji.com/zh/book/SK1583/chapter/1l9lwtma33mlv",
+      "locator": "turn221585view1 L7–14；图链接 turn313349view2 失败",
+      "assessment": "数字录文完整明确四交及蒋师文后天额外调位，与维基四库录文同版本系统，不计独立作者证据。",
+      "kind": "classical_transcription",
+      "image_verified": false
+    },
+    {
+      "id": "MH-S-1862",
+      "locator": "turn594341view0 L174–210",
+      "assessment": "繁体入口当轮实读，四交、额外调位明确；简体入口失败。"
+    },
+    {
+      "id": "MH-S-1864",
+      "locator": "turn851458view0 L255–313,369–388",
+      "assessment": "胡渭复录四交但未在该段录蒋师文评价，批判图书名称及刘牧余数画卦；不等于反证所有形式构造。"
+    },
+    {
+      "id": "MH-S-1865",
+      "locator": "turn381962view1 L173–203；turn594341view2 PDF零基12页截图失败",
+      "assessment": "实际读取论文三交例及调位解释；东、西、南三个阴阳文字与数字奇偶不尽一致（例如西一九四应两阳一阴，非一阳二阴），可能录文或印刷误差，截图未取得，待核原页，不认定作者错误。"
+    }
+  ],
+  "model": {
+    "type": "modern candidate readout, not historical proof",
+    "clockwiseScreenPositions": [
+      "南",
+      "西南",
+      "西",
+      "西北",
+      "北",
+      "东北",
+      "东",
+      "东南"
+    ],
+    "fixedNumbers": {
+      "南": 7,
+      "西": 9,
+      "北": 6,
+      "东": 8
+    },
+    "topToBottomOrLeftToRightTriples": {
+      "南": [
+        2,
+        7,
+        4
+      ],
+      "东": [
+        2,
+        8,
+        3
+      ],
+      "北": [
+        3,
+        6,
+        1
+      ],
+      "西": [
+        4,
+        9,
+        1
+      ],
+      "东南": [
+        7,
+        4,
+        8
+      ],
+      "东北": [
+        8,
+        2,
+        6
+      ],
+      "西北": [
+        9,
+        3,
+        6
+      ],
+      "西南": [
+        7,
+        1,
+        9
+      ]
+    },
+    "encoding": "odd=solid, even=broken; listed triple from top to bottom, horizontal left to right treated as top to bottom; reverse for conventional bottom-first bit string",
+    "raw": [
+      "坎",
+      "乾",
+      "兑",
+      "巽",
+      "离",
+      "坤",
+      "震",
+      "艮"
+    ],
+    "post": [
+      "离",
+      "坤",
+      "兑",
+      "乾",
+      "坎",
+      "艮",
+      "震",
+      "巽"
+    ],
+    "positionCycles": [
+      [
+        "南",
+        "北"
+      ],
+      [
+        "西南",
+        "西北",
+        "东南",
+        "东北"
+      ],
+      [
+        "西"
+      ],
+      [
+        "东"
+      ]
+    ],
+    "minimumTranspositions": 4,
+    "dihedralTests": 16,
+    "rawToPostMatches": 0,
+    "standardPriorToPostMatches": 0,
+    "lineReversal": [
+      [
+        "乾",
+        "乾"
+      ],
+      [
+        "兑",
+        "巽"
+      ],
+      [
+        "离",
+        "离"
+      ],
+      [
+        "震",
+        "艮"
+      ],
+      [
+        "巽",
+        "兑"
+      ],
+      [
+        "坎",
+        "坎"
+      ],
+      [
+        "艮",
+        "震"
+      ],
+      [
+        "坤",
+        "坤"
+      ]
+    ],
+    "limits": "constrained and retrospectively constructed readout, not proof of historical uniqueness or physical geometry; image direction and trigram encoding separate"
+  },
+  "checks": {
+    "actual_js_checks": 6,
+    "failed": 0
+  },
+  "limits": {
+    "legible_cropped_historical_figures": 2,
+    "full_original_pages": 0,
+    "pdf_screenshot_success": 0,
+    "physical_tests": 0,
+    "predictions": 0,
+    "historical_next_semantic_review": false
+  },
+  "summary": "B736基线c104f4717e34a364928064702f13710de785dc50/tree6ba3e394ddb43d0d6ca9a59ef3bec84cb3842348，双CI50652232406/50652232410 success，job156296155367实读R3/R4 PASS；1543工作路径、1866来源、89开放、四P0、NEXT匹配、PR0。新增3见证、重核3。四库内篇上及SK1583、HY2790明确蒋师文后天财成之位须升离南降坎北、置乾西北退坤西南；内篇中另以四象上下相生、正反观、五行方位定后天，乾坤坎离覆画不变，震艮兑巽互覆，不把覆画等同全局转盘。HY2790实见图4径向分枝曲线和卦名、图5后天九格方图（中空、四正四隅卦画随位转向），2幅局部图像非元刻完整页；图3及SK图获取失败，现代论文PDF截图失败。现代候选：固定成数南7西9北6东8，第三交读取四正相邻三数、第四交读取四隅相邻三数，按明确的画面从上至下（水平从左至右）奇阳偶阴映射；得南坎、西南乾、西兑、西北巽、北离、东北坤、东震、东南艮，全8卦，契合蒋氏明确四项调位；目标后天需南北对换及四隅置换（西南→西北→东南→东北→西南），东西不变。穷举16种八向整体旋转/反射，候选中间图到后天及标准先天到后天均无匹配；三画全覆4卦不变且震艮兑巽互换，6断言通过。读序为现代构造，未证古人唯一取法；不能据已知结果回拟宣称必然。论文提取文本三交部分阴阳词与奇偶数字不一致，未核截图不判印刷错误。胡渭批评命名与刘牧余数画卦，历史争议保留。历史NEXT原值保存，未逐义务语义重审，无物理或效验。",
+  "next": "B737继续Q0085/Q0086：优先获取HY2790卷中图3四象生八卦原图及卷上四交整页，核实从图中心向外/正反观/不同方位读序，比较现代三数奇偶读出与原图实际卦画，穷举替代取序及可识别性；追刘牧余数画卦与张理差异、朱墨图、韩邦奇洪范页732、声律及李氏胡氏身份。保持四P0、历史NEXT、私人主线、未知结构开放猜想与软件冻结。"
+}
