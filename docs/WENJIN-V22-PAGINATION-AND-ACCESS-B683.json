@@ -1,0 +1,60 @@
+{
+  "schema": "meihua-research-audit-b683",
+  "batch": "B683",
+  "date": "2026-12-20",
+  "prior": {
+    "head": "fbbcd954a4c4efa2b428a332ff0e44b540a0e11f",
+    "tree": "128abb7ca6803707b9b4af7ab4b02efbe0e04367",
+    "ci": [
+      50619159518,
+      50619159552
+    ],
+    "recovery_job": 156192643611
+  },
+  "evidence": {
+    "new_sources": [
+      "MH-S-1730",
+      "MH-S-1731"
+    ],
+    "rechecked": [
+      "MH-S-1728",
+      "MH-S-0110"
+    ],
+    "observations": [
+      {
+        "id": "MH-S-1730",
+        "locator": "turn665365search0、turn535591search2",
+        "isbn": "9787501381494",
+        "issue": "第二十二辑",
+        "date": "2024-06-30",
+        "article_start": 191,
+        "next_article_start": 201,
+        "access": "publisher indexed text; direct open turn535591view0 failed"
+      },
+      {
+        "id": "MH-S-1731",
+        "locator": "turn665365search2、turn693408search1",
+        "isbn": "9787501381494",
+        "article_start": 192,
+        "next_article_start": 202,
+        "access": "bookseller catalogue",
+        "dependence": "same publication; offset cause unverified"
+      },
+      {
+        "id": "MH-S-1728",
+        "locator": "turn693408search2",
+        "issue": "2024年第1期",
+        "full_text": false
+      },
+      {
+        "id": "MH-S-0110",
+        "locator": "turn693408search3",
+        "dependence": "secondary reporting of Yang; not independent paper"
+      }
+    ],
+    "negative_search": "title variants, ISBN and catalogues queried; no freely accessible full text obtained, no claim of absence"
+  },
+  "limits": "无原论文正文，无原叶，无新增独立古本。出版社及书商页码不同，末页待正文核；维持零付费、不联系外部人员。",
+  "summary": "B683基线fbbcd954a4c4efa2b428a332ff0e44b540a0e11f/tree 128abb7ca6803707b9b4af7ab4b02efbe0e04367，双CI50619159518/50619159552 success、job156192643611实读R3/R4与分页回执；1437工作路径、1729来源、89开放、四P0、NEXT前缀及历史边界匹配。定向查Q0001与既有来源1728/0110。新增1730国图出版社第二十二辑书目搜索返回（直接打开失败），ISBN9787501381494、出版2024-06-30，杨胜祥目标论文起191、下一篇201；1731日本亜東書店同ISBN目录目标起192、下一篇202，多篇呈一页偏移，不能断定原因或末页，待原书页码。重获1728北师大教师主页2024年第1期发表信息及0110刘轶完整转载网页，后者来源上观新闻2026-06-01、社科院转载2026-06-03；杨氏一二五卷与景泰底本说仅转述，不能当独立证据。多路径检索未获合法公开全文或独立新馆目；出版社索引不是正文、书商目录非独立论文见证。无新古籍原页、未改版本谱系，Q0001仍开放。软件规则案例私人他仓不改，完整历史NEXT机器继承未逐项语义重审。",
+  "next": "B684转Q0002或Q0005独立宋明史料的新入口，按B660广度队列避免重复全文检索；杨胜祥论文已定位第二十二辑ISBN及候选起页，等待合法正文或馆藏新入口，未得全文不裁景泰底本。Q0001大连清刻本与山西书目待实物及原馆目录。Q0085、Q0081/Q0082/Q0087待独立证据；Q0064–0066、Q0075/0079、Q0089、Q0077/0084、四P0、Q0043/0056、Q0009、Q0012/0052/0072及完整历史NEXT、软件冻结保留。"
+}
