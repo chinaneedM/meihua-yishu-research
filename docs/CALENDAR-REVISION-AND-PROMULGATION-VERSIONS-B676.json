@@ -1,0 +1,144 @@
+{
+  "schema": "meihua-calendar-revision-and-promulgation-versions-b676",
+  "batch": "B676",
+  "date": "2026-12-20",
+  "prior": {
+    "head": "323346f07d631f3af5139e896fb9e4837b770360",
+    "tree": "2fa8792454da6a7d3a3e28b548e7e2b4058caf1c",
+    "ci": [
+      50592451539,
+      50592451534
+    ],
+    "recovery_job": 156109146618,
+    "conclusion": "success",
+    "open_pr": 0,
+    "paths": 1423,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "scope": "精确CI回执与数据层NEXT核对，未独立全树/摘要重算"
+  },
+  "evidence": [
+    {
+      "id": "MH-S-1710",
+      "kind": "electronic_transcription",
+      "title": "《同文考略》卷十六·历书往来公文",
+      "url": "https://www.shidianguji.com/book/NA01561/chapter/1m4e5uc7fgmcm",
+      "locator": "turn772196view0 L12–25,29–49",
+      "assessment": "司译院纂述录文。显宗十年咨会明确取消八年闰十二月、改九年闰二月，已颁历日旧闰不看；清史稿同一事件交叉对读。王历一本民历百本、明季领回月份、颁朔及朝鲜使臣到京时限等为制度文书记录，非各地实际接收时间；原页及公文原件未目验。",
+      "access_checked": "2026-12-20",
+      "image_verified": false,
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-1711",
+      "kind": "modern_research",
+      "title": "Lê Thành Lân《Về văn bản cuốn Lịch đại niên kỷ bách trúng kinh》",
+      "url": "https://hannom.vass.gov.vn/tong-muc-luc/49-ve-van-ban-cuon-lich-dai-nien-ky-bach-trung-kinh-tbhn-2008-506457",
+      "locator": "turn772196view1 L76–87",
+      "assessment": "越南汉喃研究院发布2008论文，作者同旧1451，非独立研究者；区分当年颁行、预编及现代复算。A.1237保存1849初行方案、R2200保存改行方案为作者考证；另称1856/1866/1869两书有异。两本原页未取，不认证具体历日。",
+      "access_checked": "2026-12-20",
+      "image_verified": false,
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-1712",
+      "kind": "institutional_lecture_report",
+      "title": "内蒙古师范大学科学技术史研究院·清代蒙古文《时宪书》的编造颁发始末讲座纪要",
+      "url": "https://ihst.imnu.edu.cn/info/1021/1872.htm",
+      "locator": "turn772196view2 L104–116",
+      "assessment": "2023-03-29机构讲座报道，春花论编造、帝后进呈、官员颁行及理藩院向蒙古分发；二月编、四月刻汉文民历、八九月刻满汉蒙、十月颁发为报告概述，初期漠南24部每部100本，不推实际覆盖。不是完整论文或档案原件。",
+      "access_checked": "2026-12-20",
+      "image_verified": false,
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-1713",
+      "kind": "electronic_transcription",
+      "title": "《承政院日记》显宗十一年闰二月",
+      "url": "https://zh.wikisource.org/zh-hans/承政院日記/顯宗/十一年/閏二月",
+      "locator": "turn461310view2 L1021–1054,1171–1230",
+      "assessment": "实际有闰二月25、29、30日政务及礼仪安排，支持采用该日期标签；非朝鲜官历原件或独立天文观测，不证明全境同日接收改历通知。",
+      "access_checked": "2026-12-20",
+      "image_verified": false,
+      "redistribution": "link_only"
+    }
+  ],
+  "rechecks": [
+    "MH-S-0938",
+    "MH-S-1707",
+    "MH-S-1708",
+    "MH-S-1709"
+  ],
+  "conditional_month_labels": [
+    {
+      "ordinal": 0,
+      "old": {
+        "year": 0,
+        "month": 12,
+        "leap": true
+      },
+      "revised": {
+        "year": 1,
+        "month": 1,
+        "leap": false
+      }
+    },
+    {
+      "ordinal": 1,
+      "old": {
+        "year": 1,
+        "month": 1,
+        "leap": false
+      },
+      "revised": {
+        "year": 1,
+        "month": 2,
+        "leap": false
+      }
+    },
+    {
+      "ordinal": 2,
+      "old": {
+        "year": 1,
+        "month": 2,
+        "leap": false
+      },
+      "revised": {
+        "year": 1,
+        "month": 2,
+        "leap": true
+      }
+    },
+    {
+      "ordinal": 3,
+      "old": {
+        "year": 1,
+        "month": 3,
+        "leap": false
+      },
+      "revised": {
+        "year": 1,
+        "month": 3,
+        "leap": false
+      }
+    }
+  ],
+  "checks": {
+    "fourOrdinal": true,
+    "threeLabelChanges": true,
+    "oneYearChange": true,
+    "twoMonthNumberChanges": true,
+    "twoLeapChanges": true,
+    "thirdMonthRealigns": true
+  },
+  "scope": "假定连续朔望月边界相同，仅比较年、月、闰标签；非实际古历重建。历书版本、颁发、改令、接收、采用时点分记。",
+  "failed_access": [
+    "turn461310view0 康熙八年历书相关目录直开失败"
+  ],
+  "summary": "B676基线323346f07d631f3af5139e896fb9e4837b770360/tree 2fa8792454da6a7d3a3e28b548e7e2b4058caf1c，双CI50592451539/50592451534 success、job156109146618实际读R3/R4 PASS；PR0、1423路径CI验证、1709来源、89开放、四P0、NEXT前缀边界核合。定向核B537/B594。新增1710同文考略卷16咨文实际正文，显宗十年清廷取消八年闰十二、移九年闰二，通知已颁旧历；另有领历时限与受领册数。旧0938同作品清史稿另一入口实读确认康熙八/九年改闰及九年起96刻，非独立古本。新增1713承政院日记显宗十一年闰二月实际日期及政务，支持采用标签，非原历；1711汉喃院2008黎成麟论文明确A.1237留1849初颁、R2200留改颁方案，为与旧1451同作者新定位，原页未获；1712内蒙古师大2023讲座报道历书编刻颁发阶段，非完整论文。条件性相同朔望月序模型：旧闰十二/正月/二月/三月对新正月/二月/闰二月/三月，前三标签异，年1处月号2处闰标2处异，6项JS检查通过，不证实际朔时一致或梅花取数优先。B675勘误并复验：当前可见旧外部获取时点不予追认；实际重获1707韩译器具段、1708汉文原词漏籌通義（旧误儀，计数29不变）、1709现代PDF印8/9两页截图。Q0066增证、Q0064勘误，四P0保留；无古籍原页或预测效验，软件规则案例私人他仓不改，完整历史NEXT继承未逐项语义重审。",
+  "next": "B677依B660广度队列转Q0001/Q0005新独立馆目或原页，优先明清及日本早期传本；若无新增切换起卦规则或地域问题。Q0066改历、历书版本及生效/到达/使用时点仅有新史料重开，不自动选古今时间基准；Q0075/0079、Q0089、Q0077/0084、四P0、Q0043/0056、Q0009、Q0012/0052/0072及完整历史NEXT、软件冻结保留。"
+}
