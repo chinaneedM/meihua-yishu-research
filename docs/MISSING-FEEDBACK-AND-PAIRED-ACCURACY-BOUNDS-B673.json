@@ -1,0 +1,119 @@
+{
+  "schema": "meihua-missing-feedback-and-paired-accuracy-bounds-b673",
+  "batch": "B673",
+  "date": "2026-12-20",
+  "prior": {
+    "head": "0b95a319e660482bbf399c1dcff6df20bbc725ee",
+    "tree": "501de7aa24a2b55ffbc6861b06485211a480d13d",
+    "ci": [
+      50590721595,
+      50590721467
+    ],
+    "recovery_job": 156103854461,
+    "conclusion": "success",
+    "open_pr": 0,
+    "paths": 1417,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "scope": "精确CI回执与数据层NEXT核对；未独立全树/摘要重算"
+  },
+  "evidence": [
+    {
+      "id": "MH-S-1704",
+      "title": "A method to visualize a complete sensitivity analysis for loss to follow-up in clinical trials",
+      "kind": "secondary_research",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2451865420300703",
+      "locator": "turn346333search13 摘要及引言节选；turn346333search10 索引节选",
+      "assessment": "2020, DOI 10.1016/j.conctc.2020.100586；讨论二元结果的失访敏感性分析；未取得PMC完整网页（turn248418view0验证码）。不移植临床干预假设；本批同一端点、双预测配对界限是独立形式推导，不归为该论文原结论。",
+      "access_checked": "2026-12-20",
+      "image_verified": false,
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-0629",
+      "locator": "turn248418view3 L197–237"
+    }
+  ],
+  "assumptions": [
+    "N>0且全部预先入组、同一个二元端点和时窗、到期适用、输出为硬二元预测",
+    "反馈真实且判定固定",
+    "配对比较两方法针对同一实际二元结果，各自在反馈前锁定输出",
+    "拒答不与结果缺失混同；报告覆盖和预定纳入流转，不事后重选样本",
+    "撤回许可尊重隐私，不追索；只在合规可保留的汇总层报告流转"
+  ],
+  "proof": {
+    "single": "未知正确数k取0..m；准确率(c+k)/N",
+    "paired": "同预测贡献0，异预测贡献±1，缺失d项合计2k-d，k=0..d；端点可达在无额外联合约束时成立"
+  },
+  "examples": {
+    "single": {
+      "n": 100,
+      "o": 70,
+      "c": 56,
+      "missing": 30,
+      "observed": 0.8,
+      "coverage": 0.7,
+      "lower": 0.56,
+      "upper": 0.86
+    },
+    "reversible": {
+      "n": 100,
+      "o": 70,
+      "a": 56,
+      "b": 49,
+      "d": 8,
+      "observedGap": 0.1,
+      "lower": -0.01,
+      "upper": 0.15
+    },
+    "robustSign": {
+      "n": 100,
+      "o": 70,
+      "a": 56,
+      "b": 49,
+      "d": 6,
+      "observedGap": 0.1,
+      "lower": 0.01,
+      "upper": 0.13
+    },
+    "allMissing": {
+      "n": 100,
+      "o": 0,
+      "c": 0,
+      "missing": 100,
+      "observed": null,
+      "coverage": 0,
+      "lower": 0,
+      "upper": 1
+    },
+    "noMissing": {
+      "n": 100,
+      "o": 100,
+      "a": 70,
+      "b": 60,
+      "d": 0,
+      "observedGap": 0.1,
+      "lower": 0.1,
+      "upper": 0.1
+    }
+  },
+  "checks": {
+    "singleCountGrid": 454,
+    "pairedCountGrid": 10555,
+    "binaryAssignments": 299593,
+    "result": "PASS"
+  },
+  "limits": [
+    "合成示例不是用户或客户案例",
+    "界限不是置信区间、总体推断或显著性检验",
+    "不假设反馈缺失随机",
+    "不把满意度、未反馈或退出判为错",
+    "不以模型比基线高的样本内方向证明术数有效"
+  ],
+  "summary": "B673基线0b95a319e660482bbf399c1dcff6df20bbc725ee/tree 501de7aa24a2b55ffbc6861b06485211a480d13d，双CI50590721595/50590721467 success、job156103854461实读R3/R4 PASS；PR0、1417路径CI验证、1703来源、89开放、四P0、NEXT前缀边界核合。定向核B647/B650/B659及Q0089旧方法；新增1704失访敏感性论文摘要/引言节选，PMC直开验证码失败；旧0629 Cochrane 8.5实际重读，缺失机制与无统一安全比例。新形式推导：同一预定二元端点、已到期适用总体N、已核正确c、缺失m，全体准确率界[c/N,(c+m)/N]；比较同事件双预测，已核正确差g、缺失中预测不同d，差值界[(g-d)/N,(g+d)/N]，相同预测即使未知结果也抵消。合成100局、70反馈、56对，完整准确率56%–86%；另一法49对，d=8差-1至15百分点、d=6差1至13百分点，后者仅样本内方向不受缺失逆转。454单法计数格、10555配对计数格、299593二元完整赋值验证通过；非置信区间、统计显著性、效验或真实数据。条件未触发、未到期、拒答、退出许可、真实缺失分账，不假设随机失访，不追索退出资料。B672外证本轮未重获，不追认旧取证时点。Q0089开放，不改软件规则案例私人他仓，完整历史NEXT继承未逐项语义重审。",
+  "next": "B674恢复B660广度优先，转Q0075谒见失物文本缺漏或Q0079入学计数，优先新独立原页或可区别竞争候选的反例，无新增即换域；Q0089待前瞻低风险自愿样本、伦理与独立反馈方案，不以合成边界为效验。Q0077/0084数理疑字、四P0、Q0043/0056、Q0009、Q0012/0052/0072及完整历史NEXT、软件冻结保留。"
+}
