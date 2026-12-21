@@ -1,0 +1,244 @@
+{
+  "schema": "MH-FIVE-TONE-PITCH-AND-CORRESPONDENCE-V1",
+  "batch": "B750",
+  "date": "2026-12-21",
+  "prior": {
+    "head": "2c75e34015d297f935ab98b81010997532402549",
+    "tree": "340f16eb0ba7261b446f777f9dbdd7d5db882a5f",
+    "ci": [
+      50717337050,
+      50717337028
+    ],
+    "job": 156501395620
+  },
+  "evidence": [
+    {
+      "id": "MH-S-1908",
+      "title": "《管子·幼官》维基文库电子录文",
+      "url": "https://zh.wikisource.org/zh-hans/管子/第08篇幼官",
+      "locator": "turn980672view0 L112–117",
+      "assessment": "五方色音数：中宫5、东角8、南羽7、西商9、北徵6；区别放马滩及月令，非原版影像。",
+      "kind": "primary_text",
+      "access_checked": "2026-12-21",
+      "image_verified": false,
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-1909",
+      "title": "《管子·地员》维基文库电子录文",
+      "url": "https://zh.wikisource.org/zh-hans/管子/第58篇地员",
+      "locator": "turn143128view1 L112–114",
+      "assessment": "泉深五施至一施对应角商宫羽徵；生律宫81、徵108明载，后续72/96/64按先益后损解释复算，区分录文和推导。",
+      "kind": "primary_text",
+      "access_checked": "2026-12-21",
+      "image_verified": false,
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-1910",
+      "title": "《史记·律书》识典古籍电子录文",
+      "url": "https://www.shidianguji.com/book/LS0001/chapter/1j755ofci7gaf_23",
+      "locator": "turn980672view2 L40–50、71–75",
+      "assessment": "明确五音律数81/54/72/48/64；另载宫5徵9商8羽7角6，数的角色不同。电子录文黄钟长度处有异文嫌疑，本批不采为量制证据。",
+      "kind": "primary_text",
+      "access_checked": "2026-12-21",
+      "image_verified": false,
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-1911",
+      "title": "董逸豪《孔家坡汉简与周家寨汉简对读札记（一）》",
+      "url": "https://fdgwz.org.cn/Web/Show/11292",
+      "locator": "turn922032view0 L262–303",
+      "assessment": "作者对读孔简459–462与周简436–438；定位日月、五味异文、中央宫及部分五胜；仅读论文文本及图片链接标记，未实见字形图。",
+      "kind": "modern_reference",
+      "access_checked": "2026-12-21",
+      "image_verified": false,
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-1883",
+      "url": "https://www.fdgwz.org.cn/Web/Show/1282",
+      "locator": "turn143128view0 L221–232、273–275；turn980672view1 L177–220",
+      "assessment": "方建军2010全文复核：地员与史记先益/先损之异、调式解释；176下栩五商七互换为作者校改假说，不认定原简误抄；陈应时2005论文待取。"
+    },
+    {
+      "id": "MH-S-1904",
+      "locator": "turn647690view0 L116–150、165；turn647690view1 L262、270、301；turn632233view1 L204；turn632233view2 L227、243；turn647690view2 L324、340；turn647690view0 L134、173",
+      "assessment": "前15生律数按黄钟177147、逐次乘2/3并在黄钟范围倍频程归一、最后截整数，15项一致；不能确定古人唯一取整算法。京房明确类比六十律与六十四卦，不等同算法同构；完整60项待验。"
+    }
+  ],
+  "model": {
+    "mappingColumns": [
+      "element",
+      "direction",
+      "youguanTone",
+      "youguanNumber",
+      "fangmatanTone_B748",
+      "yuelingTone_B749"
+    ],
+    "mappings": [
+      [
+        "木",
+        "东",
+        "角",
+        8,
+        "徵",
+        "角"
+      ],
+      [
+        "火",
+        "南",
+        "羽",
+        7,
+        "羽",
+        "徵"
+      ],
+      [
+        "土",
+        "中",
+        "宫",
+        5,
+        "宫",
+        "宫"
+      ],
+      [
+        "金",
+        "西",
+        "商",
+        9,
+        "商",
+        "商"
+      ],
+      [
+        "水",
+        "北",
+        "徵",
+        6,
+        "角",
+        "羽"
+      ]
+    ],
+    "shenglv": [
+      {
+        "tone": "宫",
+        "diyuan": 81,
+        "shiji": 81,
+        "normalized": 81
+      },
+      {
+        "tone": "徵",
+        "diyuan": 108,
+        "shiji": 54,
+        "normalized": 54
+      },
+      {
+        "tone": "商",
+        "diyuan": 72,
+        "shiji": 72,
+        "normalized": 72
+      },
+      {
+        "tone": "羽",
+        "diyuan": 96,
+        "shiji": 48,
+        "normalized": 48
+      },
+      {
+        "tone": "角",
+        "diyuan": 64,
+        "shiji": 64,
+        "normalized": 64
+      }
+    ],
+    "jingfangPrefix": [
+      {
+        "name": "黄钟",
+        "record": 177147,
+        "calculated": 177147
+      },
+      {
+        "name": "林钟",
+        "record": 118098,
+        "calculated": 118098
+      },
+      {
+        "name": "太蔟",
+        "record": 157464,
+        "calculated": 157464
+      },
+      {
+        "name": "南吕",
+        "record": 104976,
+        "calculated": 104976
+      },
+      {
+        "name": "姑洗",
+        "record": 139968,
+        "calculated": 139968
+      },
+      {
+        "name": "应钟",
+        "record": 93312,
+        "calculated": 93312
+      },
+      {
+        "name": "蕤宾",
+        "record": 124416,
+        "calculated": 124416
+      },
+      {
+        "name": "大吕",
+        "record": 165888,
+        "calculated": 165888
+      },
+      {
+        "name": "夷则",
+        "record": 110592,
+        "calculated": 110592
+      },
+      {
+        "name": "夹钟",
+        "record": 147456,
+        "calculated": 147456
+      },
+      {
+        "name": "无射",
+        "record": 98304,
+        "calculated": 98304
+      },
+      {
+        "name": "中吕",
+        "record": 131072,
+        "calculated": 131072
+      },
+      {
+        "name": "执始",
+        "record": 174762,
+        "calculated": 174762
+      },
+      {
+        "name": "去灭",
+        "record": 116508,
+        "calculated": 116508
+      },
+      {
+        "name": "时息",
+        "record": 155344,
+        "calculated": 155344
+      }
+    ],
+    "method": "Start at 177147; multiply exact rational by 2/3; double when below/equal half base; truncate only for comparison; not a historical rounding determination."
+  },
+  "checks": {
+    "actual_js_checks": 25,
+    "failed": 0
+  },
+  "limits": [
+    "电子录文非原版图像",
+    "董文图像未实见",
+    "完整六十律、孔家坡及张文智原刊与马王堆原页未完成"
+  ],
+  "summary": "B750基线2c75e34015d297f935ab98b81010997532402549/tree340f16eb0ba7261b446f777f9dbdd7d5db882a5f，双CI50717337050/50717337028 success，job156501395620实读R3/R4 PASS；1571路径、1907来源、89开放、四P0实读、NEXT匹配、PR0、树1593项未截断。幼官中宫5东角8南羽7西商9北徵6，与B749秦简及月令形成第三种五方配音组合；分别3/5、3/5、2/5同。地员先益后损81/108/72/96/64，史记先损后益81/54/72/48/64，5项倍频程归一同名音类等价但原始音区和排序不同；史记另一五数5/9/8/7/6不等同律数。方建军2010复读，176下栩五商七互换属其校改假说，不覆盖B749原录。后汉书京房以177147起，逐次2/3并必要时乘2，保留精确分数后截整数，与前15律录文数字一致；史志明言六十律类比六十四卦，不能推为同构或与纳音等价。董逸豪孔周汉简对读定位459–462与436–438、五味及五胜线索，未实见字图。25项JS断言通过。晏氏2007原刊、张文智原刊、马王堆原整理页及完整60律待续；未证物理机制或预测效验。来源重复检查命中MH-S-1883，复核既有条目而非重复新增。历史NEXT原值继承未逐义务语义重审。",
+  "next": "B751继续Q0085/Q0086：完成京房六十律逐项生成数、传世录文误差和取整候选对照，独立比较十二律乘五音的六十调及纳音分组；追陈应时2005五行说和早期律学、晏昌贵2007孔家坡原刊、张文智原刊、马王堆出行占原整理页、周家寨汉简岁篇原整理图版。保留瑞桂堂暇录、江永洛书配律原图、淮南补注旋宫图、参同契日用二卦、三才通考宿度原页及井30/33、四交整页、图3细字、韩邦奇洪范页732、刘牧余数、李氏胡氏身份。保持四P0、历史NEXT、私人主线、未知结构假说及软件冻结。"
+}
