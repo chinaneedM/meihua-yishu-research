@@ -1,0 +1,207 @@
+{
+  "schema": "meihua-research-audit-b739",
+  "batch": "B739",
+  "date": "2026-12-21",
+  "prior": {
+    "head": "10b0bf54b957bf905d846ec0ff3b1df98d9bb8d5",
+    "tree": "052438719ba47a094483729ff40ed306c990063b",
+    "ci": [
+      50708868988,
+      50708869015
+    ],
+    "recovery_job": 156474574781
+  },
+  "evidence": [
+    {
+      "id": "MH-S-1868",
+      "locator": "turn617720view0 L102–105,117–124；图10 turn204733view0、图11 turn204733view1",
+      "assessment": "实读八节转换、六个月相锚及因重方图子午卯酉配卦。实见两幅方图半页，复十一月、姤五月、大壮二月春分、观八月秋分，以及乾四月坤十月等标注、二十八宿外围标注；非完整元刻。圆图春分节秋分旅，方图春分大壮秋分观，不能合并成一套值卦。"
+    },
+    {
+      "id": "MH-S-1871",
+      "locator": "turn617720view1 L73–86,107–110",
+      "assessment": "另一录文支持二分二至与方图配卦，立春/下弦颐等OCR错误和缺文不作为原文异文定论。"
+    },
+    {
+      "id": "MH-S-1870",
+      "locator": "turn617720view2 L134–156",
+      "assessment": "另一录文支持方图十二月卦与二十八宿、圆动方静解释，并录参同契消息卦线索；区分同一作品见证与独立思想来源。"
+    },
+    {
+      "id": "MH-S-1872",
+      "title": "NASA Science: Moon Phases",
+      "url": "https://science.nasa.gov/moon/moon-phases/",
+      "locator": "turn204733search0",
+      "assessment": "月相依太阳、地球与月球相对几何，平均周期约29.5日。作为现代天文参考，不支持古图因果解释。",
+      "kind": "modern_scientific_reference"
+    },
+    {
+      "id": "MH-S-1873",
+      "title": "US Naval Observatory: Phases of the Moon and Percent of the Moon Illuminated",
+      "url": "https://aa.usno.navy.mil/faq/moon_phases",
+      "locator": "turn204733search2",
+      "assessment": "上、下弦为相对朔的四分之一与四分之三轨道相位；实际月相时刻不可等同固定民用日期。现代参考，未取实际历表验证。",
+      "kind": "modern_scientific_reference"
+    }
+  ],
+  "model": {
+    "annualCircle": [
+      {
+        "term": "冬至",
+        "i": 0,
+        "from": "坤",
+        "to": "复",
+        "lines": [
+          1
+        ]
+      },
+      {
+        "term": "立春",
+        "i": 8,
+        "from": "颐",
+        "to": "贲",
+        "lines": [
+          3
+        ]
+      },
+      {
+        "term": "春分",
+        "i": 16,
+        "from": "既济",
+        "to": "节",
+        "lines": [
+          2,
+          3
+        ]
+      },
+      {
+        "term": "立夏",
+        "i": 24,
+        "from": "中孚",
+        "to": "小畜",
+        "lines": [
+          3
+        ]
+      },
+      {
+        "term": "夏至",
+        "i": 32,
+        "from": "乾",
+        "to": "姤",
+        "lines": [
+          1
+        ]
+      },
+      {
+        "term": "立秋",
+        "i": 40,
+        "from": "大过",
+        "to": "困",
+        "lines": [
+          3
+        ]
+      },
+      {
+        "term": "秋分",
+        "i": 48,
+        "from": "未济",
+        "to": "旅",
+        "lines": [
+          2,
+          3
+        ]
+      },
+      {
+        "term": "立冬",
+        "i": 56,
+        "from": "小过",
+        "to": "豫",
+        "lines": [
+          3
+        ]
+      }
+    ],
+    "annualSquareFour": {
+      "冬至": "复",
+      "春分": "大壮",
+      "夏至": "姤",
+      "秋分": "观"
+    },
+    "lunarAnchors": [
+      {
+        "n": "坤",
+        "i": 63,
+        "dateLabel": 1
+      },
+      {
+        "n": "小过",
+        "i": 55,
+        "dateLabel": 3
+      },
+      {
+        "n": "大过",
+        "i": 39,
+        "dateLabel": 8
+      },
+      {
+        "n": "乾",
+        "i": 31,
+        "dateLabel": 15
+      },
+      {
+        "n": "中孚",
+        "i": 23,
+        "dateLabel": 18
+      },
+      {
+        "n": "颐",
+        "i": 7,
+        "dateLabel": 23
+      }
+    ],
+    "lunarReverseIndexGaps": [
+      8,
+      16,
+      8,
+      8,
+      16,
+      8
+    ],
+    "illustrativeUniformTime": {
+      "cycleDays": 29.5,
+      "originDateLabel": 1,
+      "labels": [
+        1,
+        4.6875,
+        12.0625,
+        15.75,
+        19.4375,
+        26.8125
+      ],
+      "scope": "counterexample to naive uniform index-time mapping, not observed astronomical errors"
+    },
+    "checks": {
+      "eightBoundaries": true,
+      "flipPattern": true,
+      "oppositeComplements": true,
+      "moonReverseGaps": true,
+      "moonEnds": true,
+      "equalSpeedRejected": true
+    },
+    "limits": "text-based historical correspondence and modern formalization; no empirical lunar date or solar term validation"
+  },
+  "checks": {
+    "actual_js_checks": 6,
+    "failed": 0,
+    "rejected_claims": 2
+  },
+  "limits": {
+    "legible_cropped_historical_figures": 2,
+    "full_original_pages": 0,
+    "ephemeris_observations": 0,
+    "predictions": 0,
+    "historical_next_semantic_review": false
+  },
+  "summary": "B739基线10b0bf54b957bf905d846ec0ff3b1df98d9bb8d5/tree052438719ba47a094483729ff40ed306c990063b，双CI50708868988/50708869015 success，job156474574781实读R3/R4 PASS；1549路径、1871来源、89开放、四P0、NEXT匹配、PR0。重核3古籍录文，实见HY2790方图10/11两幅局部图，复十一月、姤五月、大壮二月春分、观八月秋分等实见标记，外围二十八宿待逐项核；新增NASA/USNO现代参考2。圆图八节依B738卦序索引0,8,16,24,32,40,48,56，分别坤→复、颐→贲、既济→节、中孚→小畜、乾→姤、大过→困、未济→旅、小过→豫；变爻为初、三、二三、三、初、三、二三、三，四对相隔32位的起卦阴阳全互补，反证八节皆一爻变。方图二至同复姤，二分为大壮观不同于圆图节旅；保留图式语义。月相古文晦朔坤、初三小过、初八大过、十五乾、十八中孚、廿三颐；沿B738环逆序索引63,55,39,31,23,7，间距8,16,8,8,16,8，各宫末卦。现代反例：以平均29.5日、民用日标签1近似起点、64位等速逆行，初八大过对应模型日标签12.0625而非8，不能以年图等距直接换算月相日期；这不是实测误差，朔瞬间与初一有偏移，月相实际不匀速。古籍同图多时间尺度为历史解释，非自然因果证明。6项断言通过；未证全部原页、实历时刻、物理及占断效验，历史NEXT原值保留未逐义务语义重审。",
+  "next": "B740继续Q0085/Q0086：按HY2790六十四卦因重方图10/11逐项复核十二消息卦与外围二十八宿，比较圆图八节边界、方图月序及参同契十二律；建立独立时间参数映射，不假定共用等速轴，必要时用实际历表核月相日标签。继续追四交整页、图3细字、韩邦奇洪范页732、刘牧余数、声律与李氏胡氏身份，保持四P0、历史NEXT、私人主线、开放未知结构假说及软件冻结。"
+}
