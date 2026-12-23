@@ -1,0 +1,508 @@
+{
+  "batch": "B867",
+  "summary": "B867基线6f73b92c7e8a9a8454257523ec68eaf31a35e676/tree ca5878d0081ca6a81edaefdf98ba82083bc284b6，双CI51325051041/51325051202 success，job158557685701实读R3/R4 PASS，NEXT2086780字节、活跃前缀及四P0核对。定向核B119/B120/B426/B645及B866既有任务、渠道与同源边界。实际web核维基卷一L267–277物数声音、L325–368占动物与端法、L373–392类属方位、L481–491鸟占听声，卷二L583–599内外动静向背静占。占动物禁群物之动而鸟占明列鸟群数只/方所/声音/毛羽，可能为任务及方法局部限制，亦保留篇章规则未统一候选，不定古法；动静群动选取属相关应兆并非任意群体均可端法。听声辨类与物本身类属不同，口声兌不直接覆盖鸡巽牛坤。新增形式反例：人为设定牛鸡马三已知对象、东/西/北三个独立位置声源分别1/2/3声，各对象固定占不同一处、全部鸣叫，但身份与位置对应未知；酉时10，按端法物/方卦合时取爻，仅条件比较。每个对象边际3盘，独立笛卡尔积27个三对象盘组合，仅6个符合一一绑定，21个不可能；6个可行组合群体3只、总鸣6声恒定，但单对象声数与方位须共同保留。若牛在东的对应关系另经核实，可行联合组合降为2，而非分别任取其余方位。14项实际JS检查通过。人工一一对应不是现实声学假设、古法门禁或占验；计数组合不是概率；不将单对象三盘并行当独立占卜或推断真实动物位置。建议记录对象ID、声源簇、方位和属性绑定、来源及可行联合候选，不用边际笛卡尔积代替共同约束。复核2旧录文、更新Q0032/Q0041/Q0048，零新增原页、独立古本、实际案例、规则或软件；历史义务未逐项语义复读，未独立拉取整树。",
+  "next": "B868继续群物与单物的条款范围考据，定向比较《占动物》《鸟占》《物数占例》《动静》及《复明动物之应》《复明声音之应》，优先已合法可访问的独立原页，查B119/B120/B426/B645/B867及现有群物任务记录。辨析群物不可起卦是对象、端法、无故之动还是篇章冲突，区分占动物自身、借动物触发占人事与外应；仅新直接证据或可区分的形式条件推进，避免重复B867关联枚举与B866停顿实验。若无原页不强裁，保留不同解释，不设默认、不改软件。物数/单组声音独立算例及静占年字、王宅年限、失败书影入口封存待新证，保留此卦指代三候选、静占年轴、B851–867、926/978/918、四P0、完整历史未决、私人主线及软件冻结。",
+  "baseline": {
+    "head": "6f73b92c7e8a9a8454257523ec68eaf31a35e676",
+    "tree": "ca5878d0081ca6a81edaefdf98ba82083bc284b6",
+    "ci": [
+      51325051041,
+      51325051202
+    ],
+    "job": 158557685701
+  },
+  "evidence": [
+    {
+      "id": "MH-S-1693",
+      "loc": "turn544897view1 L267–277；turn523333view0 L325–392；turn523333view2 L481–491",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+      "note": "群物限制、鸟群渠道、物数声音、端法及类属；保留条款范围竞争解释，不裁版本。"
+    },
+    {
+      "id": "MH-S-1694",
+      "loc": "turn544897view0 L583–599",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "note": "群动外应选择及事事相关，非群体端法无条件许可。"
+    }
+  ],
+  "priorDependencies": [
+    "B119",
+    "B120",
+    "B426",
+    "B645",
+    "B866"
+  ],
+  "model": {
+    "status": "synthetic_association_only",
+    "objects": [
+      {
+        "id": "牛",
+        "u": 8
+      },
+      {
+        "id": "鸡",
+        "u": 5
+      },
+      {
+        "id": "马",
+        "u": 1
+      }
+    ],
+    "dirs": [
+      {
+        "id": "东",
+        "v": 4,
+        "count": 1
+      },
+      {
+        "id": "西",
+        "v": 2,
+        "count": 2
+      },
+      {
+        "id": "北",
+        "v": 6,
+        "count": 3
+      }
+    ],
+    "t": 10,
+    "assumptions": [
+      "exactly three known objects; exactly three distinct direction clusters; each object associated with exactly one cluster; all active",
+      "identity-to-cluster binding unknown; counts per cluster known",
+      "toy chart for each object uses declared object trigram index, direction trigram index and positive residue mod6 with time 10"
+    ],
+    "joint": [
+      [
+        {
+          "object": "牛",
+          "direction": "东",
+          "calls": 1,
+          "chart": [
+            8,
+            4,
+            4
+          ]
+        },
+        {
+          "object": "鸡",
+          "direction": "西",
+          "calls": 2,
+          "chart": [
+            5,
+            2,
+            5
+          ]
+        },
+        {
+          "object": "马",
+          "direction": "北",
+          "calls": 3,
+          "chart": [
+            1,
+            6,
+            5
+          ]
+        }
+      ],
+      [
+        {
+          "object": "牛",
+          "direction": "东",
+          "calls": 1,
+          "chart": [
+            8,
+            4,
+            4
+          ]
+        },
+        {
+          "object": "鸡",
+          "direction": "北",
+          "calls": 3,
+          "chart": [
+            5,
+            6,
+            3
+          ]
+        },
+        {
+          "object": "马",
+          "direction": "西",
+          "calls": 2,
+          "chart": [
+            1,
+            2,
+            1
+          ]
+        }
+      ],
+      [
+        {
+          "object": "牛",
+          "direction": "西",
+          "calls": 2,
+          "chart": [
+            8,
+            2,
+            2
+          ]
+        },
+        {
+          "object": "鸡",
+          "direction": "东",
+          "calls": 1,
+          "chart": [
+            5,
+            4,
+            1
+          ]
+        },
+        {
+          "object": "马",
+          "direction": "北",
+          "calls": 3,
+          "chart": [
+            1,
+            6,
+            5
+          ]
+        }
+      ],
+      [
+        {
+          "object": "牛",
+          "direction": "西",
+          "calls": 2,
+          "chart": [
+            8,
+            2,
+            2
+          ]
+        },
+        {
+          "object": "鸡",
+          "direction": "北",
+          "calls": 3,
+          "chart": [
+            5,
+            6,
+            3
+          ]
+        },
+        {
+          "object": "马",
+          "direction": "东",
+          "calls": 1,
+          "chart": [
+            1,
+            4,
+            3
+          ]
+        }
+      ],
+      [
+        {
+          "object": "牛",
+          "direction": "北",
+          "calls": 3,
+          "chart": [
+            8,
+            6,
+            6
+          ]
+        },
+        {
+          "object": "鸡",
+          "direction": "东",
+          "calls": 1,
+          "chart": [
+            5,
+            4,
+            1
+          ]
+        },
+        {
+          "object": "马",
+          "direction": "西",
+          "calls": 2,
+          "chart": [
+            1,
+            2,
+            1
+          ]
+        }
+      ],
+      [
+        {
+          "object": "牛",
+          "direction": "北",
+          "calls": 3,
+          "chart": [
+            8,
+            6,
+            6
+          ]
+        },
+        {
+          "object": "鸡",
+          "direction": "西",
+          "calls": 2,
+          "chart": [
+            5,
+            2,
+            5
+          ]
+        },
+        {
+          "object": "马",
+          "direction": "东",
+          "calls": 1,
+          "chart": [
+            1,
+            4,
+            3
+          ]
+        }
+      ]
+    ],
+    "independentProductCount": 27,
+    "validCount": 6,
+    "invalidCount": 21,
+    "marginal": [
+      {
+        "object": "牛",
+        "candidates": [
+          {
+            "object": "牛",
+            "direction": "东",
+            "calls": 1,
+            "chart": [
+              8,
+              4,
+              4
+            ]
+          },
+          {
+            "object": "牛",
+            "direction": "西",
+            "calls": 2,
+            "chart": [
+              8,
+              2,
+              2
+            ]
+          },
+          {
+            "object": "牛",
+            "direction": "北",
+            "calls": 3,
+            "chart": [
+              8,
+              6,
+              6
+            ]
+          }
+        ],
+        "uniqueCharts": 3
+      },
+      {
+        "object": "鸡",
+        "candidates": [
+          {
+            "object": "鸡",
+            "direction": "东",
+            "calls": 1,
+            "chart": [
+              5,
+              4,
+              1
+            ]
+          },
+          {
+            "object": "鸡",
+            "direction": "西",
+            "calls": 2,
+            "chart": [
+              5,
+              2,
+              5
+            ]
+          },
+          {
+            "object": "鸡",
+            "direction": "北",
+            "calls": 3,
+            "chart": [
+              5,
+              6,
+              3
+            ]
+          }
+        ],
+        "uniqueCharts": 3
+      },
+      {
+        "object": "马",
+        "candidates": [
+          {
+            "object": "马",
+            "direction": "东",
+            "calls": 1,
+            "chart": [
+              1,
+              4,
+              3
+            ]
+          },
+          {
+            "object": "马",
+            "direction": "西",
+            "calls": 2,
+            "chart": [
+              1,
+              2,
+              1
+            ]
+          },
+          {
+            "object": "马",
+            "direction": "北",
+            "calls": 3,
+            "chart": [
+              1,
+              6,
+              5
+            ]
+          }
+        ],
+        "uniqueCharts": 3
+      }
+    ],
+    "conditioned": [
+      [
+        {
+          "object": "牛",
+          "direction": "东",
+          "calls": 1,
+          "chart": [
+            8,
+            4,
+            4
+          ]
+        },
+        {
+          "object": "鸡",
+          "direction": "西",
+          "calls": 2,
+          "chart": [
+            5,
+            2,
+            5
+          ]
+        },
+        {
+          "object": "马",
+          "direction": "北",
+          "calls": 3,
+          "chart": [
+            1,
+            6,
+            5
+          ]
+        }
+      ],
+      [
+        {
+          "object": "牛",
+          "direction": "东",
+          "calls": 1,
+          "chart": [
+            8,
+            4,
+            4
+          ]
+        },
+        {
+          "object": "鸡",
+          "direction": "北",
+          "calls": 3,
+          "chart": [
+            5,
+            6,
+            3
+          ]
+        },
+        {
+          "object": "马",
+          "direction": "西",
+          "calls": 2,
+          "chart": [
+            1,
+            2,
+            1
+          ]
+        }
+      ]
+    ],
+    "invalidExample": [
+      {
+        "object": "牛",
+        "direction": "东",
+        "calls": 1,
+        "chart": [
+          8,
+          4,
+          4
+        ]
+      },
+      {
+        "object": "鸡",
+        "direction": "东",
+        "calls": 1,
+        "chart": [
+          5,
+          4,
+          1
+        ]
+      },
+      {
+        "object": "马",
+        "direction": "东",
+        "calls": 1,
+        "chart": [
+          1,
+          4,
+          3
+        ]
+      }
+    ],
+    "notes": [
+      "Joint assignments are permutations, not independent marginal choices. Counts not actual frequencies or confidence.",
+      "Object quantity and number of sound events differ; individual calls and direction must stay linked.",
+      "No claim actual acoustic localization, correct historical selection or predictive efficacy."
+    ]
+  },
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "limits": [
+    "existing electronic transcriptions only",
+    "no independent original image",
+    "no actual prediction experiment",
+    "historical obligations not semantically reread",
+    "software frozen"
+  ]
+}
