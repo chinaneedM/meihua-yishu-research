@@ -1,0 +1,216 @@
+{
+  "batch": "B862",
+  "summary": "B862基线e7d12e4231a0ab25f4aef39be98074431b6ce95b/tree027f4ecce41dac844b33d58092cd46a0d45c9a2a，双CI51307057392/51307057591 success，job158496300567实读R3/R4 PASS，NEXT2074844字节、活跃前缀及四P0核对。定向核B042/B051/B436/B505/B844/B851/B861，避免重复旧同盘枚举及表示模型。实际web读维基卷一卦爻除法及年月日時、声音物数、端法L242–277/364–368，卷二先天后天论L206，卷三物数为体/变爻为主/观物克应/十应L393–417/438–467；卷二两标题find无匹配，转卷三实获目标段。十应明确同盘异日需另参观测，非效验；观物体/变/克应各有范围。新增跨法时数可识别性条件：A为年月日和n与时数t的三元盘(R8(n),R8(n+t),R6(n+t))；B端法物卦u、方卦v与时数t的盘(u,v,R6(u+v+t))。A保留t mod8，B保留t mod6；同事件同一已定义时数、两法各自确定且已知法别时，合参可唯一还原1..12时数（mod24），并恢复n mod24，不还原原始年月日、物身份或事件。n=1..48、u/v=1..8、t=1..12人为笛卡尔积36864组，A192盘（96时数唯一、96双候选），B384盘均双候选，合参18432组均时数唯一、n两候选相差24；16项JS检查通过。此为条件算术，不证明应同时起两卦、不证明两卦独立、不推广物数录文歧义、不裁历法或预测效验；样本空间非实际频率。复核3旧录文、更新Q0032/Q0048/Q0067，零新原页、独立古本、规则、案例或软件变化。未逐历史义务语义复读，未独立拉取整树。",
+  "next": "B863承接跨法编码与时数可识别性，定向核卷一物数/声音/丈尺尺寸/字占与卷二先天后天论、B051/B361/B436/B491/B583/B844/B851/B862；对照原始输入、被舍弃字段、法别及单位未知时的逆向候选，研究共享时数前提放宽后合参失效的可区分反例，避免重复已知余数枚举和旧单位审计。仅明确条件结果或直接文献才推进，不倡导事后多法选卦、不改变软件。静占年字、王宅年限及失败书影封存待新证，保留此卦指代三候选、静占年轴、B851–862、926/978/918、四P0、完整历史未决、私人主线及软件冻结。",
+  "baseline": {
+    "head": "e7d12e4231a0ab25f4aef39be98074431b6ce95b",
+    "tree": "027f4ecce41dac844b33d58092cd46a0d45c9a2a",
+    "ci": [
+      51307057392,
+      51307057591
+    ],
+    "job": 158496300567
+  },
+  "evidence": [
+    {
+      "id": "MH-S-1693",
+      "loc": "turn186116view0 L242–277/364–368",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+      "note": "卦数取余、年月日時及后天端法；物数句配时措辞不强作同一公式。"
+    },
+    {
+      "id": "MH-S-1694",
+      "loc": "turn541535view2 L203–206",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "note": "先天后天数序及加时，非合参逆向取时古法。"
+    },
+    {
+      "id": "MH-S-1695",
+      "loc": "turn811079view0 L393–417/438–467",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+      "note": "观物不同角色及同卦异日、日刻外应；电子录文。"
+    }
+  ],
+  "priorDependencies": [
+    "B042",
+    "B051",
+    "B436",
+    "B505",
+    "B844",
+    "B851",
+    "B861"
+  ],
+  "model": {
+    "status": "synthetic_arithmetic_only",
+    "domain": {
+      "n": [
+        1,
+        48
+      ],
+      "u": [
+        1,
+        8
+      ],
+      "v": [
+        1,
+        8
+      ],
+      "t": [
+        1,
+        12
+      ],
+      "total": 36864
+    },
+    "formula": {
+      "A": "R8(n), R8(n+t), R6(n+t)",
+      "B": "u,v,R6(u+v+t)",
+      "R": "positive residue"
+    },
+    "proof": [
+      "A lower-upper difference determines t mod8, A lower and moving residues determine n+t mod24.",
+      "B moving-u-v determines t mod6.",
+      "Shared time t fixed in 1..12; same pair of mod8/mod6 residues implies t difference divisible by lcm=24, so unique. n+t mod24 then determines n mod24.",
+      "If n outside stated domain infinitely many candidates spaced by24; n itself is sum of three inputs, not injective. u/v are category indices, not raw objects or geographic coordinates."
+    ],
+    "results": [
+      {
+        "mode": "A",
+        "charts": 192,
+        "inputsPerChart": {
+          "128": 96,
+          "256": 96
+        },
+        "timeCandidates": {
+          "1": 96,
+          "2": 96
+        },
+        "sumCandidates": {
+          "2": 96,
+          "4": 96
+        }
+      },
+      {
+        "mode": "B",
+        "charts": 384,
+        "inputsPerChart": {
+          "96": 384
+        },
+        "timeCandidates": {
+          "2": 384
+        },
+        "sumCandidates": {
+          "48": 384
+        }
+      },
+      {
+        "mode": "A+B",
+        "charts": 18432,
+        "inputsPerChart": {
+          "2": 18432
+        },
+        "timeCandidates": {
+          "1": 18432
+        },
+        "sumCandidates": {
+          "2": 18432
+        }
+      }
+    ],
+    "examples": [
+      {
+        "n": 9,
+        "u": 1,
+        "v": 2,
+        "t": 1,
+        "A": [
+          1,
+          2,
+          4
+        ],
+        "B": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "n": 1,
+        "u": 1,
+        "v": 2,
+        "t": 9,
+        "A": [
+          1,
+          2,
+          4
+        ],
+        "B": [
+          1,
+          2,
+          6
+        ]
+      },
+      {
+        "n": 9,
+        "u": 1,
+        "v": 2,
+        "t": 7,
+        "A": [
+          1,
+          8,
+          4
+        ],
+        "B": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "n": 33,
+        "u": 1,
+        "v": 2,
+        "t": 1,
+        "A": [
+          1,
+          2,
+          4
+        ],
+        "B": [
+          1,
+          2,
+          4
+        ]
+      }
+    ],
+    "notes": [
+      "Two known methods observing same t are a conditional mathematical comparison, not recommendation to cast twice.",
+      "A/B share time; not two independent observations. Combining deterministic representations of full raw inputs cannot add information beyond them.",
+      "Full candidate count is constructed domain only, not observational probabilities. No real dates or prediction results."
+    ]
+  },
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "limits": [
+    "existing electronic texts only",
+    "no new independent witness",
+    "not historical evidence of joint inverse rule",
+    "historical obligations not semantically reread",
+    "software frozen"
+  ]
+}
