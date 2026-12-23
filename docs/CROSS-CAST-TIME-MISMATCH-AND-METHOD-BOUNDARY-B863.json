@@ -1,0 +1,185 @@
+{
+  "batch": "B863",
+  "summary": "B863基线1c571325ab9ddc3d5055f100a9f2876ed804efbb/tree df1c424c94d93dca4b3ef5e164557dc94b857b85，双CI51308351138/51308350985 success，job158500731441实读R3/R4 PASS，NEXT2077092字节、活跃前缀及四P0核对。定向核B361/B436/B491/B583/B862，旧尺度、加时、同盘枚举不重计。实际web核维基卷一L242–319/325–341/348–368、卷二先天之卦L206命中；物数下卦时数配、声音加时数配措辞不强并，字占分段笔画/声调/字数、丈尺舍寸且本条未明加时、尺寸舍分且明加时、端法物/方加时，不能无条件应用B862同一逆推。新增模型：A时数a、B时数b分别1..12，观测余数a mod8,b mod6，误假同一时数，穷举144有序对：12真实共享、104无解、28异时仍唯一伪共享（12等于a、8等于b、8均不等）；相差1的22对全部拒绝，相差2的20对8接受；差6和8全部接受。a=1,b=3被误还原为9；同样余数在|b-a|≤2下同时允许(1,3)及(9,9)。若已知确切有符号差d=b−a且不跨域回绕，将B余数减d则144对均唯一还原a，b=a+d。16项实际JS检查通过。该结果为人为有限域的条件算术，不是实际时制差概率、误差率或占验；不能用唯一解认证同一时基，方法、单位、原始时间及边界须事前保留。复核2旧录文，更新Q0032/Q0048/Q0064，P0不关闭。零新原页、独立古本、规则、案例或软件变化。历史义务未逐项语义复读，未独立拉取整树。",
+  "next": "B864沿跨法合参的前提审计，定向核卷一物数占例、声音占例、为人占及端法，与B047/B051/B224/B346/B436/B862/B863旧审计比较：重点辨析原始数与归约卦数、时数配下与加时和、动爻加时次数等竞争公式在同一输入下的可辨识性，寻找明确原文或有区分力的形式反例，先查重，不重复时数差枚举、旧单位研究。保留零余数与文本歧义，不设默认、不倡导事后选法。静占年字、王宅年限及失败书影封存待新证，保留此卦指代三候选、静占年轴、B851–863、926/978/918、四P0、完整历史未决、私人主线及软件冻结。",
+  "baseline": {
+    "head": "1c571325ab9ddc3d5055f100a9f2876ed804efbb",
+    "tree": "df1c424c94d93dca4b3ef5e164557dc94b857b85",
+    "ci": [
+      51308351138,
+      51308350985
+    ],
+    "job": 158500731441
+  },
+  "evidence": [
+    {
+      "id": "MH-S-1693",
+      "loc": "turn440228view0 L242–319/325–341；turn440228view1 L348–368",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+      "note": "物数、声音、字占、丈尺、尺寸、端法；同一电子录文，非独立古本。丈尺本条未明加时，不直接裁总则冲突。"
+    },
+    {
+      "id": "MH-S-1694",
+      "loc": "turn440228view2 L206（find命中，未返回全文段）",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "note": "先天后天论入口和先天之卦定位；本轮仅命中，不能称目标全文实读，实质以卷一为准。"
+    }
+  ],
+  "priorDependencies": [
+    "B361",
+    "B436",
+    "B491",
+    "B583",
+    "B862"
+  ],
+  "methodBoundaries": [
+    {
+      "method": "物数",
+      "retained": "数及配时的卦数余数",
+      "unresolved": "时数配下、卦数原值或归约值"
+    },
+    {
+      "method": "声音",
+      "retained": "计数与配时结构",
+      "unresolved": "分段、声数加时句读及动爻"
+    },
+    {
+      "method": "字占",
+      "retained": "选定字段的分组计数或声调/笔画",
+      "unresolved": "字形、音系、边界与分段"
+    },
+    {
+      "method": "丈尺",
+      "retained": "丈、尺计数；本条舍寸",
+      "unresolved": "尺制及总则加时与本条关系"
+    },
+    {
+      "method": "尺寸",
+      "retained": "尺、寸计数及加时动爻；舍分",
+      "unresolved": "尺制、零侧与原始精度"
+    },
+    {
+      "method": "端法",
+      "retained": "物卦、方位卦、时数模6",
+      "unresolved": "分类与时间基准"
+    }
+  ],
+  "model": {
+    "status": "synthetic_arithmetic_only",
+    "domain": "a,b independently 1..12; known method A mod8 and B mod6; no wrap in known offset",
+    "hist": {
+      "true_shared": 12,
+      "rejected": 104,
+      "false_neither": 8,
+      "false_A": 12,
+      "false_B": 8
+    },
+    "byDiff": {
+      "0": {
+        "pairs": 12,
+        "accepted": 12
+      },
+      "1": {
+        "pairs": 22,
+        "accepted": 0
+      },
+      "2": {
+        "pairs": 20,
+        "accepted": 8
+      },
+      "3": {
+        "pairs": 18,
+        "accepted": 0
+      },
+      "4": {
+        "pairs": 16,
+        "accepted": 0
+      },
+      "5": {
+        "pairs": 14,
+        "accepted": 0
+      },
+      "6": {
+        "pairs": 12,
+        "accepted": 12
+      },
+      "7": {
+        "pairs": 10,
+        "accepted": 0
+      },
+      "8": {
+        "pairs": 8,
+        "accepted": 8
+      },
+      "9": {
+        "pairs": 6,
+        "accepted": 0
+      },
+      "10": {
+        "pairs": 4,
+        "accepted": 0
+      },
+      "11": {
+        "pairs": 2,
+        "accepted": 0
+      }
+    },
+    "example": {
+      "a": 1,
+      "b": 3,
+      "d": 2,
+      "c": [
+        9
+      ],
+      "corrected": [
+        1
+      ],
+      "kind": "false_neither"
+    },
+    "ambiguous": [
+      {
+        "a": 1,
+        "b": 3
+      },
+      {
+        "a": 9,
+        "b": 9
+      }
+    ],
+    "proof": [
+      "Naive common t exists iff residues compatible and a CRT representative lies in 1..12; uniqueness does not show a=b.",
+      "Known signed d=b-a gives t≡a mod8 and t≡b-d mod6; solutions differ by multiples of24, at most one in 1..12; actual a is a solution.",
+      "Unknown offset may admit different underlying pairs even when a naive shared t exists. Odd difference cannot satisfy parity; even difference may still fail finite window."
+    ],
+    "notes": [
+      "144 equally enumerated ordered pairs are not empirical probabilities.",
+      "Known offset is numerical branch difference, not clock-hour or civil-time conversion; midnight wrap and date changes excluded.",
+      "Cannot infer the correct time convention from residue consistency. Preserve original time and method/units."
+    ]
+  },
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "limits": [
+    "existing electronic texts only; second source only locator",
+    "no new independent witness or prediction",
+    "no adjudication of true solar or civil time",
+    "historical obligations not semantically reread",
+    "software frozen"
+  ]
+}
