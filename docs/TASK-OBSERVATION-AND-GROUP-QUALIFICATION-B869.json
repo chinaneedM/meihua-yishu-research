@@ -1,0 +1,141 @@
+{
+  "batch": "B869",
+  "summary": "B869基线eaa87ad714fff883fb3f16e37592f75c8a9e9441/tree02dc9785ad2e1c7506e87380d09fbd7b291f1282，双CI51328795179/51328795294 success，job158570401750实读R3/R4回执，NEXT2092294字节（CI）、活跃前缀及历史边界匹配、四P0及PR0；递归树未截断，未独立逐路径比对全部绑定。定向核B223/B345/B387/B587及Q0016，本轮实际web核维基卷一物数/动物/静物/类属/观梅/牡丹/借物/鸟占、卷二器物占畜养、卷三占物类例/观物用易/克应/十应。类属集合名称不等实际群体输入，畜养为断法非起法，物品数目作为输出不能倒证起卦输入资格；牡丹花事与连根草木非动物群同域交叉格，后者起法未明。未得D=1/G=0或D=0/G=1明确同域证据，保留三候选，暂停重复原页搜索。8行资格矩阵含4合成未决行，区分观察群体、触发/输入/外应/输出、方法、目标及局部证据；D特指群体端法输入，群鸟数法D=0不否定其直接数法输入；未知不置零。10项JS检查通过（含旧签名回归），不证明术理效验。零新增古籍原页、独立版本、实际占验、规则、软件；本轮来源复核与问题进展保存在审计文件，台账未改。完整历史字符串继承，未逐项语义审读。启动语为前对话触限信号，不推断轮数或平台原因。",
+  "next": "B870续作前瞻任务单位定义：同一动物群的全群、部分、任一成员与代表个体结局，分母/观察窗/失访及复合目标分别登记，用最少合成反例检验同一反馈下的命中判定，先查既有评价台账。不得把合成例作占验或裁D/G/DG，无新证暂停群物原页重复搜索；保留物数/单组声音独立算例、静占年字、王宅年限、失败书影待新证，此卦指代三候选、静占年轴、B851–869、926/978/918、四P0、完整历史未决、私人主线及软件冻结。",
+  "baseline": {
+    "head": "eaa87ad714fff883fb3f16e37592f75c8a9e9441",
+    "tree": "02dc9785ad2e1c7506e87380d09fbd7b291f1282",
+    "ci": [
+      51328795179,
+      51328795294
+    ],
+    "job": 158570401750
+  },
+  "evidence": [
+    {
+      "id": "MH-S-1693",
+      "loc": "turn123391view0 L261–277; turn525029view0 L325–387; turn123391view1 L398–414; turn639206view2 L481–502",
+      "note": "物数通则不裁动物局部禁令；类属百禽百虫不等实际群体；观梅为群体触发，牡丹为花事，鸟群计数目标不明。"
+    },
+    {
+      "id": "MH-S-1694",
+      "loc": "turn639206view0 L661–667",
+      "note": "畜养为乾兑克体的断法限制，无起法及目标数量。"
+    },
+    {
+      "id": "MH-S-1695",
+      "loc": "turn123391view2 L384–424; turn639206view3 L438–479",
+      "note": "物品数目为断卦输出；笼盛草木起法不明且非动物群；外应不等起卦许可。"
+    }
+  ],
+  "dependencies": [
+    "B223",
+    "B345",
+    "B387",
+    "B587",
+    "B868"
+  ],
+  "questions": [
+    "MH-Q-0016",
+    "MH-Q-0048"
+  ],
+  "qualification_matrix": [
+    {
+      "label": "单只动物端法占自身",
+      "D": 0,
+      "G": 0,
+      "groupObserved": 0,
+      "role": "input",
+      "method": "duan",
+      "target": "single_animal",
+      "scope": "local"
+    },
+    {
+      "label": "观梅双雀触发、时间起卦断女子",
+      "D": 0,
+      "G": 0,
+      "groupObserved": 1,
+      "role": "trigger",
+      "method": "time",
+      "target": "other",
+      "scope": "text"
+    },
+    {
+      "label": "群鸟计数，目标未载",
+      "D": 0,
+      "G": null,
+      "groupObserved": 1,
+      "role": "input",
+      "method": "count",
+      "target": "unknown",
+      "scope": "text"
+    },
+    {
+      "label": "时间起卦问畜群",
+      "D": 0,
+      "G": 1,
+      "groupObserved": null,
+      "role": "unknown",
+      "method": "time",
+      "target": "animal_group",
+      "scope": "synthetic"
+    },
+    {
+      "label": "群体端法输入问他事",
+      "D": 1,
+      "G": 0,
+      "groupObserved": 1,
+      "role": "input",
+      "method": "duan",
+      "target": "other",
+      "scope": "synthetic"
+    },
+    {
+      "label": "群体端法占该群",
+      "D": 1,
+      "G": 1,
+      "groupObserved": 1,
+      "role": "input",
+      "method": "duan",
+      "target": "animal_group",
+      "scope": "synthetic"
+    },
+    {
+      "label": "已有卦，群体仅作外应",
+      "D": 0,
+      "G": 0,
+      "groupObserved": 1,
+      "role": "response",
+      "method": "preexisting",
+      "target": "other",
+      "scope": "synthetic"
+    },
+    {
+      "label": "断物两件",
+      "D": null,
+      "G": 0,
+      "groupObserved": null,
+      "role": "output_count",
+      "method": "unknown",
+      "target": "nonanimal_object",
+      "scope": "text"
+    }
+  ],
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "limitations": [
+    "矩阵不作古法资格裁决",
+    "合成例不占验，不设默认，不改软件",
+    "台账未改，待后续同步"
+  ]
+}
