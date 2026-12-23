@@ -1,0 +1,159 @@
+{
+  "batch": "B868",
+  "summary": "B868基线b42026a8249528b143a61c120e223febdc871ae2/tree175c96fa57535907eee13b22755b3a1e4f9babd8，双CI51326700150/51326700292 success，job158563315837实读R3/R4 PASS，NEXT2089481字节、活跃前缀及四P0核对。定向核B119/B223/B345/B387/B587/B867，群物禁与鸟群许可、观梅触发非取数等旧结论不重计。实际web重获文明PDF零基19印8、30印19两幅及庆应PDF零基9、16两幅，两个既有实物均见群物之动不可起卦及鸟群数只等可起，非独立新版本；庆应占动物段初生/置买在群物限制之前，文明置于其后；庆应动来之方位、以此卦就断其物（单人暂读），文明物来之方位、以此卦总断其物；次序和局部语句差保留，不据早晚定祖本。鸟占文明艮北、庆应坎北属B119旧异文。实际重读维基卷一L325–368/398–400/446–469/481–491、卷二L524–545/579–599；两种动物实例明确断该动物、观梅异常双雀触发但时间起卦且断女子，鸟群取数条未明群鸟自身为预测目标；复明动物/声音之应属已有卦的外应及非五行兆，不能直接充作群体端法许可。新增诊断逻辑：将争议局部禁令分别假设只限制群体作为端法输入D、只限制群体作为所占目标G、同时D和G才限制DG；四个二元组合在D=G时三假说一致，在两个交叉格形成不同签名，须分别找明确群体输入而非群体目标、非群体端法输入而群体目标的可定位规则或算例；单一交叉格不能区分全部三假说。D/G为人为分析轴，所谓未被此禁令禁止不等于许可或适格；鸟占目标缺失不倒填，不能以全局禁群体观察解释观梅；不宣称三候选穷尽或同等证据。8项JS检查通过。复核4旧来源，更新Q0016/Q0041/Q0048，零新增独立古本、实际占验、规则或软件；旧回执不替代本轮四幅，历史义务未逐项语义复读、未独立拉取整树。",
+  "next": "B869沿B868两个交叉诊断格，定向核卷一《占动物》《物数占例》《占静物》、卷二《畜养》相关条（如卷一八卦万物类占）及卷三观物/观物克应，找有明确群体为所占目标而使用时间/数/非端法输入，或群体直接作为端法输入但另有所问的文献见证；先查B223/B345/B387/B587及Q0016旧记录，避免重复旧图或枚举。若无明确证据则保留局部D/G/DG候选、暂停重复原页搜索，转任务及观察对象的前瞻资格矩阵。不将无禁令当作许可，不设默认、不改软件。物数/单组声音独立算例及静占年字、王宅年限、失败书影封存待新证，保留此卦指代三候选、静占年轴、B851–868、926/978/918、四P0、完整历史未决、私人主线及软件冻结。",
+  "baseline": {
+    "head": "b42026a8249528b143a61c120e223febdc871ae2",
+    "tree": "175c96fa57535907eee13b22755b3a1e4f9babd8",
+    "ci": [
+      51326700150,
+      51326700292
+    ],
+    "job": 158563315837
+  },
+  "evidence": [
+    {
+      "id": "MH-S-0004",
+      "loc": "turn619423view0 PDF零基19印8；turn619423view1零基30印19",
+      "note": "本轮实际目验两幅既有文明本目标页；占动物群物限制及一物物来方、初生置买在后；鸟群数量等可起数，艮北旧异文不重计。"
+    },
+    {
+      "id": "MH-S-0036",
+      "loc": "turn127508view0 PDF零基9；turn127508view1零基16",
+      "note": "本轮实际目验两幅既有庆应抄本目标页；先初生置买后群物限制；动来之方位、就断其物单人暂读，鸟占坎北；非新实物、非谱系独立性证明。"
+    },
+    {
+      "id": "MH-S-1693",
+      "loc": "turn198415view1 L325–368/398–400；turn198415view2 L446–469；turn195579view1 L481–491",
+      "note": "群物、端法、观梅触发、牛鸡目标、鸟群及听声。鸟群条没有明确所占目标。"
+    },
+    {
+      "id": "MH-S-1694",
+      "loc": "turn195579view2 L524–545；turn198415view3 L579–599",
+      "note": "复明动物、声音之应及群动相关性；非起卦许可总则。"
+    }
+  ],
+  "priorDependencies": [
+    "B119",
+    "B223",
+    "B345",
+    "B387",
+    "B587",
+    "B867"
+  ],
+  "witnessComparison": [
+    {
+      "field": "群物限制",
+      "civil": "有",
+      "keio": "有"
+    },
+    {
+      "field": "初生、置买与群物条次序",
+      "civil": "群物与单物端法在前",
+      "keio": "初生及置买在前"
+    },
+    {
+      "field": "方位及断物语句",
+      "civil": "物来之方位；以此卦总断其物",
+      "keio": "动来之方位；以此卦就断其物（单人暂读）"
+    },
+    {
+      "field": "群鸟输入许可",
+      "civil": "有",
+      "keio": "有"
+    }
+  ],
+  "model": {
+    "status": "synthetic_scope_diagnostics_only",
+    "definitions": {
+      "D": "群体直接作为端法物输入",
+      "G": "群体整体本身为所占目标",
+      "DG": "上述二项同时成立"
+    },
+    "rows": [
+      {
+        "directGroupInput": false,
+        "groupTarget": false,
+        "decisions": {
+          "D": "not_denied_by_this_clause",
+          "G": "not_denied_by_this_clause",
+          "DG": "not_denied_by_this_clause"
+        }
+      },
+      {
+        "directGroupInput": false,
+        "groupTarget": true,
+        "decisions": {
+          "D": "not_denied_by_this_clause",
+          "G": "deny",
+          "DG": "not_denied_by_this_clause"
+        }
+      },
+      {
+        "directGroupInput": true,
+        "groupTarget": false,
+        "decisions": {
+          "D": "deny",
+          "G": "not_denied_by_this_clause",
+          "DG": "not_denied_by_this_clause"
+        }
+      },
+      {
+        "directGroupInput": true,
+        "groupTarget": true,
+        "decisions": {
+          "D": "deny",
+          "G": "deny",
+          "DG": "deny"
+        }
+      }
+    ],
+    "offDiagonal": [
+      {
+        "directGroupInput": false,
+        "groupTarget": true,
+        "decisions": {
+          "D": "not_denied_by_this_clause",
+          "G": "deny",
+          "DG": "not_denied_by_this_clause"
+        }
+      },
+      {
+        "directGroupInput": true,
+        "groupTarget": false,
+        "decisions": {
+          "D": "deny",
+          "G": "not_denied_by_this_clause",
+          "DG": "not_denied_by_this_clause"
+        }
+      }
+    ],
+    "signatures": [
+      "not_denied_by_this_clause|deny",
+      "deny|not_denied_by_this_clause",
+      "not_denied_by_this_clause|not_denied_by_this_clause"
+    ],
+    "notes": [
+      "编码为候选局部禁止条件，不代表已知古法；不受此一条禁止不等于许可。",
+      "群鸟条未明确预测目标，不能将其直接填成G=true或false；观梅为外部群体触发、时间输入、女子后果，不是直接群物端法。",
+      "两个交叉格的证据才可能区分三个简化候选，仍需文本适用语境及见证；其余解释如无故或编纂差异仍开放。"
+    ]
+  },
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "limits": [
+    "four existing physical witness images reobtained; no newly discovered witness",
+    "tentative single-reader readings",
+    "no prediction validation",
+    "history not fully semantically reread",
+    "software frozen"
+  ]
+}
