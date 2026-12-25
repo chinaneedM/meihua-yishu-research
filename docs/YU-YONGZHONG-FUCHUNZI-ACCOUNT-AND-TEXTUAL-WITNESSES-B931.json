@@ -1,0 +1,680 @@
+{
+  "schema": "meihua-yu-yongzhong-fuchunzi-account-textual-witnesses-r1",
+  "batch": "B931",
+  "date": "2026-12-25",
+  "title": "俞用中身份候选、富春子原述与传本校核",
+  "baseline": {
+    "head": "cf268100489f5fb07942c60c9cebab6964de8893",
+    "tree": "a6ce4b95b261ea77f10bd94bed8053df862560ef",
+    "recursive_tracked_files": 1948,
+    "open_prs": 0,
+    "exact_head_ci": {
+      "recovery": 51777088102,
+      "structure": 51777088025,
+      "recovery_job": 160067636944,
+      "result": "success",
+      "log_read": true,
+      "receipt_reuse": "同一会话上一包已实读该HEAD日志；本包重查远端未变且两项仍success"
+    },
+    "authority_bindings": {
+      "r1": "6ae2bf52eff4e3f1e2fe015e8f6a9354f61b7de2",
+      "r2": "88c84342ddfec9fb689368efc8846e8282f3ecef",
+      "work_package": "eba6c2a3d69c76d991c364e492689733bd0b649f"
+    },
+    "startup": "本地干净且与远端一致；复用未变化的已读协议，完整读取B930.next并验证当前状态前缀。",
+    "next_utf8_bytes": 2274266,
+    "work_paths": 1934,
+    "sources": 2395,
+    "questions": 89,
+    "p0_open": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "historical_semantic_scope": "当前任务、B930直接证据及四P0题旨；未逐条复读全部历史。"
+  },
+  "work_package": {
+    "goal": "追索宋濂所称俞用中的身份与原述，核姓名分歧的传本层级，并以一组独立科第材料检验新故事的人物候选。",
+    "scope": [
+      "俞用中候选身份、著述与可追溯目录",
+      "孙朝可求题和世系的独立性",
+      "宋濂跋旧本原页及文集编纂关系",
+      "仅周垣/周坦一组科第与官履对照"
+    ],
+    "deliverables": [
+      "本审计与比较说明",
+      "来源台账和相关问题追加",
+      "原述缺口及合法重开条件",
+      "完整历史NEXT保留与新提交自身验收"
+    ],
+    "acceptance": [
+      "字同不直接合并人物，候选身份有明确原典",
+      "原图、录文、书目、搜索摘要分别登记",
+      "不从跋题虚构独立书名、目录篇目或原述全文",
+      "同篇不同版本不计独立事件证人",
+      "考试结果与预测发出时间分层",
+      "台账无损且新HEAD适用Actions成功后交付"
+    ],
+    "stop_condition": "完成四项子任务的实得证据、定位缺口和验收；原述及世系未得如实保留，失败影像不循环。",
+    "status": "research_and_ledger_complete_remote_exact_head_ci_required",
+    "software_scope": "research_documents_only",
+    "checkpoints": "时间只作阶段检查，不作提前交还条件。"
+  },
+  "dependencies": [
+    "docs/FUCHUNZI-IDENTITY-AND-OFFICIAL-CHRONOLOGY-B930.json",
+    "docs/PROJECT-WORK-PACKAGE-EXECUTION-R1.md",
+    "docs/CONTEXT-STARTUP-R4.md"
+  ],
+  "source_sets": {
+    "added": [
+      "MH-S-2396",
+      "MH-S-2397",
+      "MH-S-2398",
+      "MH-S-2399",
+      "MH-S-2400",
+      "MH-S-2401",
+      "MH-S-2402",
+      "MH-S-2403",
+      "MH-S-2404",
+      "MH-S-2405",
+      "MH-S-2406",
+      "MH-S-2407"
+    ],
+    "updated_existing": [
+      "MH-S-2325",
+      "MH-S-2385",
+      "MH-S-2394"
+    ],
+    "updated_questions": [
+      "MH-Q-0018",
+      "MH-Q-0041"
+    ],
+    "counting_policy": "12条新增来源记录；多卷书目或同版馆录可成组，记录数不等于独立书数、证人数或占验数。"
+  },
+  "new_source_records": [
+    {
+      "id": "MH-S-2396",
+      "kind": "historical_page_images",
+      "title": "宋濂《俞先生墓碑》·四部丛刊影印《宋学士文集》卷65三目标页",
+      "url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan1514-宋濂-宋學士文集-14-13.djvu/111",
+      "page_urls": [
+        "https://zh.wikisource.org/wiki/Page:Sibu_Congkan1514-宋濂-宋學士文集-14-13.djvu/112",
+        "https://zh.wikisource.org/wiki/Page:Sibu_Congkan1514-宋濂-宋學士文集-14-13.djvu/114"
+      ],
+      "text_url": "https://zh.wikisource.org/zh-hant/宋學士文集_(四部叢刊本)/卷第六十五",
+      "locator": "卷65即芝园续集5；扫描111、112、114；turn530082879view0/1、turn863103196view2；卷录文L259–381",
+      "assessment": "三页实际目验俞希鲁名、字用中、生卒家世及临卒授子文圭校《听雨轩集》二十卷。可证明这一俞氏身份和文集记载，墓碑未提富春子，不能直接认定就是跋中原述作者。扫描标识1514不是本轮核定刊年。",
+      "access_checked": "2026-12-25",
+      "image_verified": true,
+      "image_pages_verified": 3,
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-2397",
+      "kind": "digital_transcription",
+      "title": "胡凤丹本《宋学士全集》补遗卷4《俞先生墓碑》录文",
+      "url": "https://www.shidianguji.com/zh/book/CADAL01028521/chapter/1lfsz2bq14yec",
+      "locator": "L162–169；turn645395268view1",
+      "assessment": "同一墓碑另一收录载体；集卷数录作三十。该处原页未核，不能将电子差异直接定为真实刻本异文。与2396不增加独立人物见证。",
+      "access_checked": "2026-12-25",
+      "image_verified": false,
+      "redistribution": "link_only",
+      "related_sources": [
+        "MH-S-2396"
+      ]
+    },
+    {
+      "id": "MH-S-2398",
+      "kind": "historical_bibliography_transcriptions",
+      "title": "《千顷堂书目》卷29、15俞希鲁著述条",
+      "url": "https://zh.wikisource.org/wiki/千頃堂書目_(四庫全書本)/卷29",
+      "additional_urls": [
+        "https://zh.wikisource.org/wiki/千頃堂書目_(四庫全書本)/卷15"
+      ],
+      "locator": "卷29 L842；卷15 L1018；turn395157878view0/1",
+      "assessment": "录听雨轩集二十二卷、小注一作十一卷；另录竹素钩玄三十卷。书目卷数不等于已见多种内容传本，也未提供富春子原述篇目。",
+      "access_checked": "2026-12-25",
+      "image_verified": false,
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-2399",
+      "kind": "earlier_preface_in_later_gazetteer_transcription",
+      "title": "朱霖《镇江府志》卷首所存丁元吉《成化志序》",
+      "url": "https://www.shidianguji.com/book/HY0276/chapter/1k9gwgbzs60i2",
+      "locator": "L30–32；turn530082879view2",
+      "assessment": "清志所存明序称俞用中至顺志编例精密，为编志归属线索。实际取得为后出载体的电子录文，不是成化原刻影像，未指富春子篇。",
+      "access_checked": "2026-12-25",
+      "image_verified": false,
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-2400",
+      "kind": "later_bibliographical_study_transcription",
+      "title": "陆心源《皕宋楼藏书志》卷31《至顺镇江志》考订",
+      "url": "https://www.shidianguji.com/zh/book/CADAL02091390/chapter/1lb03imxnco5b",
+      "locator": "L120–125；turn530082879view3",
+      "assessment": "以旧序和地方志考作者俞希鲁，并转录听雨轩集二十卷、竹素钩元二十卷。为清人有引据考订，不是原述存本或各所引志书均已取得；首题撰人录文缺字不补成原书明署。",
+      "access_checked": "2026-12-25",
+      "image_verified": false,
+      "redistribution": "link_only",
+      "related_sources": [
+        "MH-S-2398",
+        "MH-S-2399"
+      ]
+    },
+    {
+      "id": "MH-S-2401",
+      "kind": "historical_page_image",
+      "title": "《文宪集》卷14富春子跋末·四库1223册680原页",
+      "url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_1223冊.djvu/680",
+      "locator": "扫描680，图底1223–675，上半右端；turn863103196view0",
+      "assessment": "目验守荣/髙荣及作者保留判断、太史氏未具书名。只提升跋尾这些字句的载体层级，朝可求题句不在本幅，俞原述仍未取得。",
+      "access_checked": "2026-12-25",
+      "image_verified": true,
+      "redistribution": "link_only",
+      "related_sources": [
+        "MH-S-2394"
+      ]
+    },
+    {
+      "id": "MH-S-2402",
+      "kind": "historical_page_image",
+      "title": "《宋景濂未刻集》卷下富春子跋首·四库1224册619原页",
+      "url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_1224冊.djvu/619",
+      "locator": "扫描619，图底1224–614，下半；turn863103196view1",
+      "assessment": "目验跋首及周垣字形；为宋濂同篇的另一收录，不增加独立故事证人。后半在620，未得该页图，不能把朝可句和末段一并记成目验。",
+      "access_checked": "2026-12-25",
+      "image_verified": true,
+      "redistribution": "link_only",
+      "related_sources": [
+        "MH-S-2394",
+        "MH-S-2401",
+        "MH-S-2406"
+      ]
+    },
+    {
+      "id": "MH-S-2403",
+      "kind": "historical_compilation_transcription",
+      "title": "马端临《文献通考》卷32选举考·嘉熙二年科第总目",
+      "url": "https://www.shidianguji.com/zh/book/NGJ8924119990165201625/chapter/1lwsttntj2uxm",
+      "locator": "L357、383；turn107179845view2",
+      "assessment": "表项区分省元缪烈、状元周坦；末说明参登科记及会要。证明故事之外的周坦科第记录，未独立取得其所引官修原件，不增加预测事前证据。",
+      "access_checked": "2026-12-25",
+      "image_verified": false,
+      "redistribution": "link_only",
+      "related_sources": [
+        "MH-S-2325"
+      ]
+    },
+    {
+      "id": "MH-S-2404",
+      "kind": "official_staff_record_transcription",
+      "title": "《南宋馆阁续録》卷9官联三·正字周坦条",
+      "url": "https://zh.wikisource.org/wiki/南宋館閣續録_(四庫全書本)/卷09",
+      "locator": "L191–193；turn107179845view3",
+      "assessment": "周坦字平父、贯永嘉、戊戌进士，淳祐元年五月以镇东军节度判官除正字、二年四月除校书郎。五月是除正字，不是判官初授日。本条没有本轮影像，不能借用2392王元春页冒充。",
+      "access_checked": "2026-12-25",
+      "image_verified": false,
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-2405",
+      "kind": "editorial_preface_transcription",
+      "title": "胡凤丹《宋学士全集序》·同治十三年序录文",
+      "url": "https://www.shidianguji.com/book/CADAL01028521/chapter/1lfsyxnquk2lg",
+      "locator": "L7–8；turn920297368view2",
+      "assessment": "序自述遵彭氏本，另取明本增补及编辨讹考异，说明汇编层次。不能据此直接指定富春子某一字来自哪本；序中卷数及数量是编者报告而非本轮逐篇复点。",
+      "access_checked": "2026-12-25",
+      "image_verified": false,
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-2406",
+      "kind": "later_bibliographical_preface_transcription",
+      "title": "四库全书总目粤本卷169《宋景濂未刻集》提要",
+      "url": "https://www.shidianguji.com/book/SK0000B/chapter/1kthxmvsmrspv",
+      "locator": "L20–24；turn107179845view0",
+      "assessment": "提要记蒋超辑38篇，并指出其中11篇已见韩氏本。未刻集书名不保证各篇此前未刊；本轮没有逐项核完11篇清单或推定具体删文动机。",
+      "access_checked": "2026-12-25",
+      "image_verified": false,
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-2407",
+      "kind": "institutional_catalogue_records",
+      "title": "CiNii两馆胡凤丹《宋学士全集》退补斋本书志记录",
+      "url": "https://ci.nii.ac.jp/ncid/BB19886370",
+      "additional_urls": [
+        "https://ci.nii.ac.jp/ncid/BA87559712"
+      ],
+      "locator": "turn920297368view0/1；三十二卷、附录二卷、补遗八卷、同治13[1874]序、退补斋",
+      "assessment": "机构目录证载体和序年线索；1874序不能自动等于每部实物印刷年。两馆同版著录不构成两种独立文本，未证明识典扫描和任一馆藏实物同件。",
+      "access_checked": "2026-12-25",
+      "image_verified": false,
+      "redistribution": "link_only"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "B931-E01",
+      "source_ids": [
+        "MH-S-2396",
+        "MH-S-2397",
+        "MH-S-2394"
+      ],
+      "finding": "宋濂另撰墓碑明确俞希鲁字用中，成为跋中俞先生的有据候选。",
+      "level": "contemporary_biography_image_plus_identity_inference",
+      "limit": "墓碑没有富春子原述的直接书名、篇名或撰述句；同作者尊称与同字不能完成唯一身份识别。"
+    },
+    {
+      "id": "B931-E02",
+      "source_ids": [
+        "MH-S-2396",
+        "MH-S-2397",
+        "MH-S-2398",
+        "MH-S-2399",
+        "MH-S-2400"
+      ],
+      "finding": "听雨轩集、竹素钩玄及至顺镇江志有分层著录线索。",
+      "level": "image_transcription_bibliography_and_later_attribution",
+      "limit": "未取得富春子原述所在篇目；不能据目录重建原文或宣称原述收入某书。"
+    },
+    {
+      "id": "B931-E03",
+      "source_ids": [
+        "MH-S-2394",
+        "MH-S-2401",
+        "MH-S-2402",
+        "MH-S-2405",
+        "MH-S-2406",
+        "MH-S-2407"
+      ],
+      "finding": "宋濂跋的姓名分歧和周垣字形取得局部原页支撑，文集重编与重收须分别对待。",
+      "level": "two_partial_target_pages_of_same_essay_across_carriers",
+      "limit": "富春子跋本轮仅首尾各一页，两处来自不同收录；不能说一部的完整跋均已图校。"
+    },
+    {
+      "id": "B931-E04",
+      "source_ids": [
+        "MH-S-2325",
+        "MH-S-2403",
+        "MH-S-2404",
+        "MH-S-2402"
+      ],
+      "finding": "周坦1238科第及1241、1242馆阁任职可定位；故事原页作周垣。",
+      "level": "external_official_record_and_name_candidate_comparison",
+      "limit": "未取得垣/坦直接同人说明；官修材料可能共享前源，不计多份独立预测证言。"
+    },
+    {
+      "id": "B931-E05",
+      "source_ids": [
+        "MH-S-2394",
+        "MH-S-2385"
+      ],
+      "finding": "朝可求题、六世孙与可斋受赠者实名桥接仍无独立材料。",
+      "level": "bounded_search_limit_and_prior_authorial_report",
+      "limit": "本轮未得不等于人物不存在、全集绝无或所有谱牒无记载。"
+    }
+  ],
+  "identity_and_account": {
+    "candidate_person": {
+      "name": "俞希鲁",
+      "courtesy_name": "用中",
+      "source_ids": [
+        "MH-S-2396"
+      ],
+      "birth_record": "至元十六年",
+      "death_record": "洪武元年八月二十二日，年九十",
+      "geography": "墓碑记先世温州平阳、祖迁镇江",
+      "status": "该人物名与字已由原页确认；与跋中俞用中同一尚属有据候选"
+    },
+    "author_of_fuchunzi_account": "宋濂跋称俞先生用中；本轮未取得直接写明俞希鲁撰此原述的材料。",
+    "account_title_status": "所述富春子事实可能为篇题或内容描述，未核定为独立成书的书名。",
+    "recoverable_content": "宋濂明确报告俞先生采用高荣称名；本轮仅能确认这一归属报告，不能恢复俞述原句，也不得把宋濂附入的旧闻故事整体倒填为俞文。",
+    "original_account_obtained": false,
+    "sun_chaoke_independent_record_obtained": false,
+    "kezha_identity_bridge_obtained": false,
+    "recommendation_document_obtained": false,
+    "remaining_requirements": [
+      "原述题署、引文署名或书目篇目直接连接俞希鲁",
+      "原述全文、存本或明确辑佚来源",
+      "独立孙氏世系或朝可求题材料",
+      "同号富春子与孙氏实名同现的交游证据"
+    ]
+  },
+  "bibliography_comparison": [
+    {
+      "work": "听雨轩集",
+      "records": [
+        {
+          "source_id": "MH-S-2396",
+          "value": "二十卷",
+          "level": "墓碑传本原页目验"
+        },
+        {
+          "source_id": "MH-S-2397",
+          "value": "三十卷",
+          "level": "另一收录电子录文，原图未核"
+        },
+        {
+          "source_id": "MH-S-2398",
+          "value": "二十二卷，小注一作十一卷",
+          "level": "清代书目电子录文"
+        },
+        {
+          "source_id": "MH-S-2400",
+          "value": "二十卷",
+          "level": "晚清书志转录地方志"
+        }
+      ],
+      "decision": "分存各记录，不宣称存在四种已见内容本；无富春子篇目证据。"
+    },
+    {
+      "work": "竹素钩玄／竹素钩元",
+      "records": [
+        {
+          "source_id": "MH-S-2398",
+          "value": "竹素钩玄三十卷",
+          "level": "书目录文"
+        },
+        {
+          "source_id": "MH-S-2400",
+          "value": "竹素钩元二十卷",
+          "level": "晚清引志录文"
+        }
+      ],
+      "decision": "不默改字或卷数，不在本轮断定差异由避讳、抄误或佚卷造成；未见正文。"
+    },
+    {
+      "work": "至顺镇江志",
+      "records": [
+        {
+          "source_id": "MH-S-2399",
+          "value": "俞用中至顺志",
+          "level": "清志所收明序"
+        },
+        {
+          "source_id": "MH-S-2400",
+          "value": "据成化序和地方志考为俞希鲁撰",
+          "level": "晚清考订"
+        }
+      ],
+      "decision": "后书明确依赖前述序志，不能按独立双证累加；目标原述条未定位。"
+    }
+  ],
+  "zhou_candidate_comparison": {
+    "story_name": {
+      "value": "周垣",
+      "image_source": "MH-S-2402",
+      "transcription_source": "MH-S-2394",
+      "scope": "只确认所见传本；未否定其他传本可能有别字"
+    },
+    "external_person": {
+      "value": "周坦",
+      "courtesy_name": "平父",
+      "native_place": "永嘉",
+      "source_id": "MH-S-2404"
+    },
+    "chronology": [
+      {
+        "date": "嘉熙二年闰四月壬申（1238）",
+        "event": "宋史本纪列周坦以下422人赐第",
+        "type": "examination_award",
+        "source_ids": [
+          "MH-S-2325"
+        ]
+      },
+      {
+        "date": "嘉熙二年（1238）",
+        "event": "文献通考总目列状元周坦，省元为缪烈",
+        "type": "examination_rank",
+        "source_ids": [
+          "MH-S-2403"
+        ]
+      },
+      {
+        "date": "淳祐元年五月（1241）",
+        "event": "周坦由镇东军节度判官除正字",
+        "type": "appointment_as_zhengzi",
+        "source_ids": [
+          "MH-S-2404"
+        ]
+      },
+      {
+        "date": "淳祐二年四月（1242）",
+        "event": "除校书郎",
+        "type": "appointment",
+        "source_ids": [
+          "MH-S-2404"
+        ]
+      }
+    ],
+    "candidate_status": "有明确科第的同姓形近名候选，缺故事人物的科年、字、籍贯直接对应，暂不合并。",
+    "conditional_time_bound": "若故事周垣即周坦，所谓未第只给出1238赐第之前这一条件界限，不表示相见必在1238年，也不证明断语事前已记录。",
+    "harvard_lead": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Harvard_drs_51289671_%E6%BD%9B%E6%BA%AA%E9%9B%86_v.6.pdf#page=35",
+      "ref": "turn420618174search38",
+      "candidate_reading": "周坦",
+      "actual_level": "search_excerpt_only",
+      "pdf_open_success": false,
+      "target_image_verified": false,
+      "page_status": "一基35为搜索链接页号，未由原图确认",
+      "decision": "不得用来宣布已核出明刊本垣/坦异文或改正文。"
+    }
+  },
+  "source_dependence": [
+    {
+      "items": [
+        "MH-S-2396",
+        "MH-S-2397"
+      ],
+      "relation": "同一宋濂墓碑不同收录载体，不是两个独立人物证人"
+    },
+    {
+      "items": [
+        "MH-S-2394",
+        "MH-S-2401",
+        "MH-S-2402"
+      ],
+      "relation": "同一宋濂跋的录文和不同收录影像，不能加作独立占验"
+    },
+    {
+      "items": [
+        "MH-S-2399",
+        "MH-S-2400"
+      ],
+      "relation": "后出书志明引成化志序，并另引地方志作作者考订；所引各原件未全部取得"
+    },
+    {
+      "items": [
+        "MH-S-2403",
+        "MH-S-2325",
+        "MH-S-2404"
+      ],
+      "relation": "不同书的科第官履记录可能共享官修前源；独立于故事叙事不等于互相完全独立"
+    },
+    {
+      "items": [
+        "MH-S-2405",
+        "MH-S-2406",
+        "MH-S-2407"
+      ],
+      "relation": "编者自述、提要和馆藏记录各证不同层次；未逐字建立传本谱系"
+    }
+  ],
+  "image_receipts": [
+    {
+      "source_id": "MH-S-2396",
+      "target": true,
+      "work": "宋学士文集",
+      "volume": "65／芝园续集5",
+      "carrier": "四部丛刊影印本",
+      "scan": "Sibu_Congkan1514-宋濂-宋學士文集-14-13.djvu/111",
+      "ref": "turn530082879view0",
+      "result": "image_inspected",
+      "scope": "墓碑题、生卒、家世及名希鲁；姓名句跨页"
+    },
+    {
+      "source_id": "MH-S-2396",
+      "target": true,
+      "work": "宋学士文集",
+      "volume": "65／芝园续集5",
+      "carrier": "四部丛刊影印本",
+      "scan": "Sibu_Congkan1514-宋濂-宋學士文集-14-13.djvu/112",
+      "ref": "turn530082879view1",
+      "result": "image_inspected",
+      "scope": "承上字则用中及官履段；与111连续配读"
+    },
+    {
+      "source_id": "MH-S-2396",
+      "target": true,
+      "work": "宋学士文集",
+      "volume": "65／芝园续集5",
+      "carrier": "四部丛刊影印本",
+      "scan": "Sibu_Congkan1514-宋濂-宋學士文集-14-13.djvu/114",
+      "ref": "turn863103196view2",
+      "result": "image_inspected",
+      "scope": "听雨轩集二十卷及授子文圭校遗脱"
+    },
+    {
+      "source_id": "MH-S-2401",
+      "target": true,
+      "work": "文宪集",
+      "volume": "14",
+      "carrier": "文渊阁四库全书影印传本",
+      "scan": "1223册DjVu680",
+      "printed_footer": "1223–675",
+      "ref": "turn863103196view0",
+      "result": "image_inspected",
+      "scope": "跋尾守荣/髙荣及保留判断；不覆盖朝可句"
+    },
+    {
+      "source_id": "MH-S-2402",
+      "target": true,
+      "work": "宋景濂未刻集",
+      "volume": "下",
+      "carrier": "文渊阁四库全书影印传本",
+      "scan": "1224册DjVu619",
+      "printed_footer": "1224–614",
+      "ref": "turn863103196view1",
+      "result": "image_inspected",
+      "scope": "跋首周垣；不覆盖下一页朝可句及跋尾"
+    }
+  ],
+  "retrieval_limits": [
+    {
+      "target": "文宪集完整跋",
+      "locator": "1223册679–680",
+      "result": "680图成功；679页录文有、两个公开图入口失败",
+      "effect": "朝可求题句仍未图验；成功末页不提升前页所有内容",
+      "reopen": "新的合法可读影像入口"
+    },
+    {
+      "target": "未刻集完整跋",
+      "locator": "1224册619–620",
+      "result": "619图成功；620页录文有、目标图失败",
+      "effect": "不得称整篇同本图校完成",
+      "reopen": "新的合法可读影像入口"
+    },
+    {
+      "target": "Harvard潜溪集v.6",
+      "result": "搜索摘要命中；PDF、预览和机构查看器未取得目标图，已停止重复",
+      "effect": "未成功PDF全文读取，不计文字层全文或版本异文"
+    },
+    {
+      "target": "孙朝可独立材料",
+      "scope": "孙朝可/孫朝可及朝可与富春、宋濂、孙氏、谱、求题组合",
+      "result": "相关命中回到宋濂同篇及转录，未得独立世系",
+      "effect": "不是所有族谱、全部文集或人物存在性的否定"
+    },
+    {
+      "target": "俞氏原述",
+      "scope": "墓碑、著述书目、镇江志序及相关姓名组合",
+      "result": "没有明确篇目或存本；至顺镇江志部分入口正文不可读",
+      "effect": "不能断言该志绝无此文，也不从题跋拼造原述"
+    },
+    {
+      "target": "咸淳临安志61科表",
+      "result": "代理另见录文嘉熙二年榜首周坦，CTP正文打开失败",
+      "effect": "辅助线索未增加本包来源或独立证人数；本包科第结论使用已列2403及2325"
+    },
+    {
+      "target": "听雨轩集三十卷录文",
+      "result": "胡凤丹本该处未核图",
+      "effect": "保留三十的电子层，不据明本原页二十静默校改另一入口"
+    }
+  ],
+  "checks": {
+    "status": "local_data_integrity_pass_remote_exact_head_ci_required",
+    "current_target_images": 5,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_software": 0,
+    "independent_predictive_validation": 0,
+    "remote_ci_rule": "实际读取新提交自身恢复及结构/浏览器Actions；不预写未来成功。",
+    "actual_python_checks": 8,
+    "data_integrity": [
+      {
+        "name": "existing_source_records_preserved",
+        "result": "PASS"
+      },
+      {
+        "name": "existing_questions_priorities_and_p0_preserved",
+        "result": "PASS"
+      },
+      {
+        "name": "exact_next_and_history_binding",
+        "result": "PASS"
+      },
+      {
+        "name": "work_paths_and_authority_bindings",
+        "result": "PASS"
+      },
+      {
+        "name": "source_ids_and_audit_links",
+        "result": "PASS"
+      },
+      {
+        "name": "unique_images_and_acquisition_levels",
+        "result": "PASS"
+      },
+      {
+        "name": "current_batch_counts",
+        "result": "PASS"
+      },
+      {
+        "name": "protected_history_and_scope",
+        "result": "PASS"
+      }
+    ],
+    "structure_reference": {
+      "command": "node tests/structure.test.mjs",
+      "result": "PASS",
+      "structure_inputs": 384,
+      "policy_requests": 2304,
+      "case_ledger_rows": 15
+    }
+  },
+  "limitations": [
+    "原述作者仍是俞希鲁候选，原述题名和所属书未定。",
+    "守荣/高荣原页证的是宋濂所传分歧，不是取得俞原本。",
+    "周垣与周坦尚未合并；科第和官履不证预测事前性。",
+    "朝可世系与可斋富春子实名、荐朝原奏均未闭合。",
+    "目录、编者自述、原页与检索摘要不得混算；完整历史未决及冻结边界保留。"
+  ],
+  "summary": "B931完成俞用中与富春子原述证据包：三幅墓碑原页确认俞希鲁字用中、听雨轩集二十卷，仍只作原述作者候选；书目22/11及另一录文30卷分层保存，未定位原述篇目或核定独立书名。宋濂跋两幅原页分别确认守荣/高荣和周垣，朝可句仍仅录文。周坦1238科第及馆阁官履可定位，垣/坦身份桥接未得，Harvard坦字只属搜索线索。新增12来源记录、更新3旧来源与2题，共5目标图；不增占验、规则或软件，旧NEXT完整保留。",
+  "next": "B932完成俞氏原述存本与篇目定位的有界核查：优先机构目录、听雨轩集及竹素钩玄的可读目录或明确辑佚条目，并核至顺镇江志可用正文，寻找直接归属俞希鲁的富春子篇；没有新正文则按定位缺口封存人物支线，转回声音占输入类型的文献对照。文宪集679、未刻集620、Harvard潜溪集35及胡本墓碑卷数仅新合法可读图入口重开，不循环失败。朝可世系、垣/坦、可斋实名与荐朝、王元春因果及原有目录问题继续待证；完整历史、四P0、私人主线和软件冻结保留。",
+  "peer_review": {
+    "result": "两代理只读审查通过；来源范围、归属报告和书目概括已收紧",
+    "scope": [
+      "俞氏身份与著述层级",
+      "原述题名及内容归属",
+      "局部原页与5幅总计",
+      "朝可与Harvard获取限度",
+      "周垣/坦候选边界"
+    ],
+    "not_a_test_count": true
+  }
+}
