@@ -69,3 +69,9 @@ B877等旧报告的“十一字以上”属于当时范围概述，不能反过�
 对应的连贯讲解见[字占教学参考稿](TEXT-CASTING-TEACHING-DRAFT-B935.md)。音韵沿[B878](../batches/B878-HISTORICAL-TONE-CLASS-AND-CASTING-IDENTIFIABILITY.md)、[B879](../batches/B879-MING-RHYME-READING-CONDITIONS-AND-STAGE-REVIEW.md)；分组与边界前史见[B433](../batches/B433-CHARACTER-COUNT-CONVERSION-SENSITIVITY.md)、[B434](../batches/B434-LONG-TEXT-COUNT-AND-SEGMENTATION-BOUNDARIES.md)、[B877](../batches/B877-SPEECH-TEXT-CLAUSE-RECHECK-AND-LONG-COUNT-OPERANDS.md)。原始零及分侧见[B128](../batches/B128-ZERO-INPUT-AND-REMAINDER-SCOPE.md)、[B447](../batches/B447-SINGLE-CHARACTER-STROKE-PARTITION-PROVENANCE.md)。
 
 本表没有核读私人书稿，也不证明传承谱系、作者身份、教学成效或预测效力。完整取证回执及审读范围见[本包审计](../TEXT-CASTING-TEACHING-AND-WITNESS-BOUNDARIES-B935.json)。
+
+## B936新增见证与异书比较入口（2026-12-25）
+
+九州大学7390498官方影像canvas08左页（版心梅花五）新核二字1+1、三字1+2；局部未重述数值来源，四字段明列字声及平上去入1/2/3/4。此为既有馆藏的新图像覆盖，不改变上表B935当轮三见证的统计。
+
+《皇极经世心易发微》的笔画/字声条件分流另列于[B936证据包](../batches/B936-TWO-THREE-CHARACTER-ASSIGNMENT-EVIDENCE.md)，不并入《梅花》见证列。两份电子录文的三字后段覆盖有差异，原图未得；不能把同文、异文或网页标点直接当传承和完整算法证据。
