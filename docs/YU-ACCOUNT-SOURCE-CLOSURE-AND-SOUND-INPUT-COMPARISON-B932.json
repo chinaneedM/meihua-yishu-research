@@ -1,0 +1,564 @@
+{
+  "schema": "meihua-yu-account-source-closure-sound-input-comparison-r1",
+  "batch": "B932",
+  "date": "2026-12-25",
+  "summary": "B932完成俞氏原述存本/篇目有界核查并封存定位缺口，转回声音输入文献比较：新增8来源记录、2幅太清目标原页，区分声次、字音、语义、情态与声质；未取得富春子原述、五数算法或新占验。",
+  "next": "B933核《梅花易数》声音占例、为人占、听声音占及卷二言语/声音之应的可读刻本页，优先既有书影入口，比较篇章衔接和操作边界，形成供用户书修订使用的教学注释索引。无新原页即保留载体缺口；原数/余数、加时、选声及观察终点不擅裁，不复算旧例。人物支线仅新获与富春子原述定位直接相关的俞氏篇正文、可靠篇目/出处或合法对应书影时重开；既定失败图不循环。完整历史、四P0、私人主线及软件冻结保留。",
+  "baseline": {
+    "head": "1a4fe85e4e23af194882aa2d282a33f1b768bd8e",
+    "tree": "60b47f399c73f17f1a21a29dd63902c0f381ed2c",
+    "recursive_tracked_files": 1950,
+    "open_prs": 0,
+    "exact_head_ci": {
+      "recovery": 51778763905,
+      "structure": 51778763922,
+      "recovery_job": 160073000241,
+      "result": "success",
+      "log_read": true,
+      "receipt_reuse": "同一会话B931已实读此精确HEAD恢复日志；B932重核远端及两项状态未变。"
+    },
+    "authority_bindings": {
+      "r1": "6ae2bf52eff4e3f1e2fe015e8f6a9354f61b7de2",
+      "r2": "88c84342ddfec9fb689368efc8846e8282f3ecef",
+      "work_package": "eba6c2a3d69c76d991c364e492689733bd0b649f"
+    },
+    "startup": "普通继续承接B932。远端/本地干净一致，复用未变化已读规范；完整数据用既有回执与无损检查，当前NEXT定点核读。",
+    "next_utf8_bytes": 2275457,
+    "work_paths": 1936,
+    "sources": 2407,
+    "questions": 89,
+    "p0_open": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "historical_semantic_scope": "B931直接断点、相关声输入旧审计与四P0；未宣称逐条语义复读全部历史。"
+  },
+  "scope": {
+    "authorized": "按完整工作包推进B932，不以15分钟检查点终止；本包包含负面定位的限域封存及实际声音文本比较。",
+    "start_utc": "2026-12-25T11:44:39Z",
+    "private_manuscript": "未读取、未复制私人书稿；只生成公开原典比较与未来教学索引目标。",
+    "non_goals": [
+      "不穷尽全球存本",
+      "不以现代网页重排代原页",
+      "不重算旧声音例",
+      "不新增起卦算法、软件或效验"
+    ],
+    "research_axes_status": "输入单位/处理/用途等为本项目比较栏目，非古人统一分类体系。"
+  },
+  "source_sets": {
+    "added": [
+      "MH-S-2408",
+      "MH-S-2409",
+      "MH-S-2410",
+      "MH-S-2411",
+      "MH-S-2412",
+      "MH-S-2413",
+      "MH-S-2414",
+      "MH-S-2415"
+    ],
+    "updated_existing": [
+      "MH-S-0006",
+      "MH-S-2394",
+      "MH-S-2396"
+    ],
+    "updated_questions": [
+      "MH-Q-0009",
+      "MH-Q-0018",
+      "MH-Q-0041"
+    ],
+    "counting_policy": "8条来源记录含1条明确降级的非机构篇目线索、机构目录/资源说明和原典载体；记录数不等于独立著作、传承证人或占验。"
+  },
+  "new_source_records": [
+    {
+      "id": "MH-S-2408",
+      "kind": "digital_transcription",
+      "title": "《至顺镇江志》目录、重刊序及卷19—21可读录文",
+      "url": "https://simplelits.com/books/classical/classical-04174-%E8%87%B3%E9%A1%BA%E9%95%87%E6%B1%9F%E5%BF%97/2",
+      "page_urls": [
+        "https://simplelits.com/books/classical/classical-04174-%E8%87%B3%E9%A1%BA%E9%95%87%E6%B1%9F%E5%BF%97/3",
+        "https://simplelits.com/books/classical/classical-04174-%E8%87%B3%E9%A1%BA%E9%95%87%E6%B1%9F%E5%BF%97/23",
+        "https://simplelits.com/books/classical/classical-04174-%E8%87%B3%E9%A1%BA%E9%95%87%E6%B1%9F%E5%BF%97/24",
+        "https://simplelits.com/books/classical/classical-04174-%E8%87%B3%E9%A1%BA%E9%95%87%E6%B1%9F%E5%BF%97/25"
+      ],
+      "locator": "目录卷19人材二、卷20/21杂录；序后出案语；卷19俞庸附希鲁L162、方外道L555–603；卷20叙缺及人物缺条L17、123–151；卷21拾遗用之妖妄L363–364",
+      "assessment": "本轮目录定位与三个卷页限定检索、相关段落实读。俞希鲁字用中和江山县尹见卷19，整志归属见后出考定；均不能连接到富春子目标原述。三个指定卷页对富春、高荣、守荣的检索未命中，只是当前录文的限定结果；存在原缺、校补及电子误录风险，未逐字读全书，也未原页校勘。",
+      "image_verified": false,
+      "access_checked": "2026-12-25",
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-2409",
+      "kind": "institutional_catalogue",
+      "title": "CiNii BN02561751《元诗选》系列中钱熙彦《补遗》现代整理本馆藏",
+      "url": "https://ci.nii.ac.jp/ncid/BN02561751?l=ja",
+      "locator": "L126–143、172–173、562–564、593、605；ISBN 7101025838",
+      "assessment": "核到钱熙彦编次的现代分册及爱知大学丰桥图书馆921.5:Y79:9、0313007420，龙谷大学深草图书馆10300039701。记录页75件是整个系列的联合馆藏数，非补遗或俞集的独立馆数。本记录不列俞氏节篇目，也不证明俞氏别集独立存本。",
+      "image_verified": false,
+      "access_checked": "2026-12-25",
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-2410",
+      "kind": "secondary_catalogue_lead",
+      "title": "非机构《元诗选补遗》目录线索：乙集俞希鲁《听雨轩集》",
+      "url": "https://www.newton.com.tw/wiki/元詩選補遺",
+      "locator": "L52俞希鲁听雨轩集，L64以上入乙集；根与代理实际打开",
+      "assessment": "仅待核篇目线索。未取得原刻本、正规整理本相应目录或正文，未核所收数量、篇名、小传、出处；不作原述存本、收诗事实或富春子归属的一手证据。",
+      "image_verified": false,
+      "access_checked": "2026-12-25",
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-2411",
+      "kind": "institutional_resource_description",
+      "title": "齐鲁师范学院图书馆《全元文》编纂与索引介绍",
+      "url": "https://tsg.qlnu.edu.cn/info/1232/11513.htm",
+      "locator": "L55–66，收文范围、以文从人及作者/篇名/别集以外引用书目索引说明",
+      "assessment": "仅提供未来检索工具的范围与索引入口；没有取得俞希鲁作者索引条、所收篇名、正文及出处，不能当作俞氏文已收录的证据。",
+      "image_verified": false,
+      "access_checked": "2026-12-25",
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-2412",
+      "kind": "digital_transcription",
+      "title": "《千顷堂书目》卷17王佐《听雨轩集》同名排除",
+      "url": "https://zh.wikisource.org/wiki/千頃堂書目_(四庫全書本)/卷17",
+      "locator": "L425；王佐聴雨軒集二卷，字彦举等小注",
+      "assessment": "作者明确为王佐，同名二卷书不得并入俞希鲁文集卷数或存本判断；只核电子录文，未新增原页。",
+      "image_verified": false,
+      "access_checked": "2026-12-25",
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-2413",
+      "kind": "institutional_catalogue",
+      "title": "CiNii BB15129850顾奎光《元诗选》六卷附补遗一卷同题排除",
+      "url": "https://ci.nii.ac.jp/ncid/BB15129850",
+      "locator": "L126–147；顾奎光选辑，陶瀚、陶玉禾参评，乾隆16年序，东京大学东洋文化研究所馆藏",
+      "assessment": "与钱熙彦《元诗选补遗》不是同一编纂；乾隆16是目录所记序年，不擅改为刊刻年，不混合现代分册及目标俞氏线索。",
+      "image_verified": false,
+      "access_checked": "2026-12-25",
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-2414",
+      "kind": "digital_transcription",
+      "title": "《太清神鉴》卷4〈论声〉及〈五音〉识典录文",
+      "url": "https://www.shidianguji.com/zh/book/SK1613/chapter/1jupb2z6pthrd",
+      "locator": "L33论声、L34五音五行；turn840478318view0",
+      "assessment": "新取声质、声类及形声配合的相人文献对照；所核段落不提供声次数起卦或孙守荣五数操作链。录文部分与另一个载体的原页不一致；不能当作相同底本已校定，也不把传统定性描述换成现代声学测量。",
+      "image_verified": false,
+      "access_checked": "2026-12-25",
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-2415",
+      "kind": "historical_page_images",
+      "title": "《太清神鉴》卷4书影：Commons NLC编号PDF第55、56页",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/NLC511-004031012010124-5310_%E5%A4%AA%E6%B8%85%E7%A5%9E%E9%91%92.pdf#page=55",
+      "page_urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/e/e3/NLC511-004031012010124-5310_%E5%A4%AA%E6%B8%85%E7%A5%9E%E9%91%92.pdf#page=56"
+      ],
+      "locator": "PDF p55/p56；零基页54/55；印刷页四十九、五〇；turn402068393view0/1",
+      "assessment": "根实际逐页目验2页；论声续段、五声诀及〈五音〉段可见。印刷50中声薄者中主弱，识典录文作强，仅登记两载体对应位置差异。版次、刊年及与识典底本关系本轮未核；文件名NLC编号不等于机构目录详录已读。",
+      "image_verified": true,
+      "image_pages_verified": 2,
+      "related_sources": [
+        "MH-S-2414"
+      ],
+      "access_checked": "2026-12-25",
+      "redistribution": "link_only"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "B932-E01",
+      "source_ids": [
+        "MH-S-2409",
+        "MH-S-2410",
+        "MH-S-2411"
+      ],
+      "finding": "钱氏补遗的现代分册馆藏可核，俞氏节仍仅非机构目录线索；全元文只取得索引工具说明。未取得两部俞氏目标书的独立存本详录或富春子原述篇目/正文。",
+      "limits": "公开网页索引查询非机构数据库穷尽检索；目录线索不可升格实读诗选正文。"
+    },
+    {
+      "id": "B932-E02",
+      "source_ids": [
+        "MH-S-2412",
+        "MH-S-2413"
+      ],
+      "finding": "王佐同名集及顾奎光同题附补遗分开；不能并入俞集卷数、存本或钱氏内容。",
+      "limits": "电子书目录文及机构元数据所证层级，不代替原页。"
+    },
+    {
+      "id": "B932-E03",
+      "source_ids": [
+        "MH-S-2408",
+        "MH-S-2396"
+      ],
+      "finding": "志内俞希鲁字用中条可读，重刊案语另考整志归属；并未取得原述作者与富春子篇的直接连接。",
+      "limits": "原缺与后出校补俱存；指定三卷检索未中不等于全书无载。"
+    },
+    {
+      "id": "B932-E04",
+      "source_ids": [
+        "MH-S-2414",
+        "MH-S-2415"
+      ],
+      "finding": "相人篇取声音性质与形声关系，有别于声音事件计数；本轮原页确认相关段落及强/弱差异，未取得完整计量或起卦链。",
+      "limits": "原页所见只覆盖此传本两页；底本关系未核，不扩成各版本定本或古法效验。"
+    },
+    {
+      "id": "B932-E05",
+      "source_ids": [
+        "MH-S-0006",
+        "MH-S-2414",
+        "MH-S-2415",
+        "MH-S-2394"
+      ],
+      "finding": "8行比较表把旧梅花成果与新太清原典并置。金声在所比段落中所取对象不同；同词不证明同单位、同算法或传承。",
+      "limits": "孙氏五数算法仍无从恢复；没有新案例和独立成功见证。"
+    }
+  ],
+  "bounded_search": {
+    "institutional_targets": [
+      "nlc.cn",
+      "ncl.edu.tw",
+      "CiNii",
+      "NDL",
+      "大学图书馆公开索引页"
+    ],
+    "queries": [
+      "俞希鲁/俞希魯+听雨轩集/聽雨軒集",
+      "俞希鲁/俞希魯+竹素钩玄/鉤玄/钩元/鉤元",
+      "元诗选补遗+钱熙彦+俞希鲁"
+    ],
+    "positive_results": [
+      "2409现代分册馆藏",
+      "2410非机构目录线索",
+      "2411索引工具说明",
+      "2412/2413同题排除",
+      "2408限定卷条正文"
+    ],
+    "failed_access": [
+      "CiNii题名检索页一次",
+      "NDL题名检索页一次",
+      "爱知大学OPAC跳转一次",
+      "识典元诗选HY1037书根一次"
+    ],
+    "negative_scope": "本轮公开网页索引及可打开页面未获目标俞集独立存本详录；不宣称数据库穷尽、全球佚失或全部俞文不存。",
+    "zhenjiang": {
+      "text_pages": [
+        "23",
+        "24",
+        "25"
+      ],
+      "target_strings": [
+        "富春",
+        "高荣",
+        "守荣"
+      ],
+      "result": "在三个指定电子卷页均未检出；相关人物、方外及杂录段落另实读。",
+      "excluded": [
+        "卷首及卷1—18正文未做本次目标核读",
+        "指定三卷余段未逐字校读",
+        "未与任何原页逐字校勘",
+        "序所引明清志未于本轮各自重读"
+      ],
+      "missing_text": "卷20叙缺及人物缺条、门目校补明见；不能用无命中排除缺文曾载。",
+      "preface_list_only": "重刊案语列卷9建报亲庵记/建报恩庵记、卷10改创乾元万寿宫记/重建奉真道院记、卷15段廷珪去思碑为俞氏文；未读这些目标正文，不计新俞文已核。"
+    }
+  },
+  "branch_closure": {
+    "status": "sealed_with_explicit_reopen_conditions",
+    "target_original_obtained": false,
+    "identity_bridge_advanced": false,
+    "statement": "本包未取得俞氏所述富春子事实的目标正文或明确归属条目；按定位缺口封存，不称原述必已失传。新读镇江志一般正文不冒充目标原述。",
+    "reopen_conditions": [
+      "钱熙彦补遗乙集俞氏节的可靠目录、正文与来源说明",
+      "全元文俞希鲁作者索引、实际篇名/正文和出处",
+      "目标别集有作者、版本、索书号、藏所的独立记录及可读卷端/目录/正文",
+      "直接给出富春子原述篇名、卷条出处或新合法可读对应图"
+    ],
+    "preserved_disputes": [
+      "俞用中是否即俞希鲁的目标篇身份桥",
+      "朝可六世孙世系",
+      "孙高荣/守荣姓名关系",
+      "周垣/周坦",
+      "可斋受赠者实名与荐朝",
+      "王元春告变因果",
+      "听雨轩卷数及竹素钩玄/元卷数",
+      "合编目录及其他历史未决"
+    ],
+    "failed_old_image_paths_not_retried": [
+      "文宪集扫描679",
+      "宋景濂未刻集扫描620",
+      "Harvard潜溪集v6 p35",
+      "胡凤丹本墓碑卷数图"
+    ]
+  },
+  "sound_input_comparison": [
+    {
+      "id": "SOUND-01",
+      "source_ids": [
+        "MH-S-0006"
+      ],
+      "locus": "卷一声音占例、叩门借物占",
+      "object": "所闻的可数声音及其前后分段；不预判原声、回响等如何计数",
+      "input_unit": "声次数；单组通则与前后两段古例分存",
+      "explicit_operation": "单组条文有上卦及加时配下语；古例以前后声段分上下，沿用旧核读而不复算",
+      "text_role": "数值起卦",
+      "unresolved": "如何分段、何时停止，原数/余数及加时读法仍未裁",
+      "status": "old_result_reread_B224_B435_B877"
+    },
+    {
+      "id": "SOUND-02",
+      "source_ids": [
+        "MH-S-0006"
+      ],
+      "locus": "卷一为人占、一字至十一字占",
+      "object": "所说的一句、两句或较长话语",
+      "input_unit": "句的界定、字数；不等同声次数",
+      "explicit_operation": "条文分一句、两句及语多等情形；与字占相接；选取初句或末句并非全局优先顺序已定",
+      "text_role": "言语的字数/句段起卦入口",
+      "unresolved": "跨条文如何选择、句段边界和不同版本的例法保留",
+      "status": "old_result_reread_B224_B877"
+    },
+    {
+      "id": "SOUND-03",
+      "source_ids": [
+        "MH-S-0006"
+      ],
+      "locus": "卷一四字条及今日问句古例",
+      "object": "被选中文字的字音",
+      "input_unit": "平、上、去、入四类",
+      "explicit_operation": "条文明示四声赋数；不在本包重算既有古例",
+      "text_role": "字音分类后取数",
+      "unresolved": "时代/地域音系与具体字读音不能由现代普通话调号直接替代",
+      "status": "old_result_reread_B224"
+    },
+    {
+      "id": "SOUND-04",
+      "source_ids": [
+        "MH-S-0006"
+      ],
+      "locus": "卷一听声音占、鸟占；卷二复明声音之应",
+      "object": "发声者、发声之物或声音所来方向",
+      "input_unit": "声源/物类与方位是不同观察项",
+      "explicit_operation": "局部条文按物声或方所归卦；各项可用不等于必须合并；卷一金声与卷二金属声归属沿原语境并列",
+      "text_role": "起卦入口或外应类象，须依本条用途区分",
+      "unresolved": "同一情境多个特征的选择与优先次序未获统一规则",
+      "status": "old_result_reread_B119_B223_B345"
+    },
+    {
+      "id": "SOUND-05",
+      "source_ids": [
+        "MH-S-0006"
+      ],
+      "locus": "卷一鸟占、听声音占；卷二复明声音之应",
+      "object": "所闻悲喜、笑泣、怒号等表达",
+      "input_unit": "情态和听者辨识的意义",
+      "explicit_operation": "相关条文用以助断或类推声音之应，不自行换为声数",
+      "text_role": "助断/外应，具体用途依条文",
+      "unresolved": "观察选择、事前记录和结果泄漏仍须区分；同一事件多次使用不增加独立证据",
+      "status": "old_result_reread_B119_B345_B425"
+    },
+    {
+      "id": "SOUND-06",
+      "source_ids": [
+        "MH-S-0006"
+      ],
+      "locus": "卷二复明言语之应",
+      "object": "说话所指的事情",
+      "input_unit": "可理解的语义/事绪",
+      "explicit_operation": "本段不论卦象，依所言事绪；不把义理理解改为古四声赋数",
+      "text_role": "言语外应",
+      "unresolved": "喧杂不可辨、选声和观察终点未因此获得统一处置法",
+      "status": "old_result_reread_B345"
+    },
+    {
+      "id": "SOUND-07",
+      "source_ids": [
+        "MH-S-2414",
+        "MH-S-2415"
+      ],
+      "locus": "太清神鉴卷4论声末段、五声诀、五音",
+      "object": "人的声音性质及与形的关系",
+      "input_unit": "清浊、缓急、长短、强弱等定性描述及五行声类",
+      "explicit_operation": "分类和相配的传统判断并见；没有本段可重建的声次取卦、除八/六或时数链",
+      "text_role": "相人文献中的形声判断",
+      "unresolved": "不以形类与形声相生相克并存的衔接未明；无量化阈值，不能换成Hz/dB或补作孙氏算法",
+      "status": "new_primary_comparison_with_two_images"
+    },
+    {
+      "id": "SOUND-08",
+      "source_ids": [
+        "MH-S-2394"
+      ],
+      "locus": "宋濂跋中的孙守荣五数叙事；沿B929—931成果",
+      "object": "所闻声音及五数术名，具体可操作输入未得",
+      "input_unit": "未核得完整定义",
+      "explicit_operation": "叙事提供术名/故事，本包未获俞氏原述或可执行数值转换",
+      "text_role": "人物技艺的后出叙事证据",
+      "unresolved": "不能从梅花或太清相同词语补足听辨—归类—取数—判断链",
+      "status": "old_gap_preserved_no_new_independent_witness"
+    }
+  ],
+  "textual_observations": [
+    {
+      "id": "TQ-01",
+      "source_ids": [
+        "MH-S-2414",
+        "MH-S-2415"
+      ],
+      "locus": "论声末与五音段；PDF p56/印刷50",
+      "observed": "论五声又不以形类与形声相养相生、相克相犯的表述并存。",
+      "interpretation_status": "可考虑声类识别与后续配形是不同步骤，但此为解释候选；原段未明示完整顺序，不裁成统一算法，也不据一句否定同页配形。"
+    },
+    {
+      "id": "TQ-02",
+      "source_ids": [
+        "MH-S-2414",
+        "MH-S-2415"
+      ],
+      "locus": "中声薄者中主…",
+      "transcription": "强",
+      "image_reading": "弱",
+      "level": "corresponding_location_across_two_carriers",
+      "limits": "仅此图可见弱；未核识典所据同版，不称识典底本必误或所有版本均弱；PDF抽取文本不是图像目验替代品。"
+    },
+    {
+      "id": "CMP-01",
+      "source_ids": [
+        "MH-S-0006",
+        "MH-S-2414",
+        "MH-S-2415"
+      ],
+      "observed": "梅花本组条文金声所指为金属发声之物；太清本组段落金声为人的声类，以物声作比。",
+      "consequence": "比较前先注明对象、输入单位及文本用途；同五行字不自动对应同一种观测或转换。"
+    },
+    {
+      "id": "CMP-02",
+      "source_ids": [
+        "MH-S-0006",
+        "MH-S-2414",
+        "MH-S-2415",
+        "MH-S-2394"
+      ],
+      "observed": "同一段人语可被不同文本取为字数、古四声、语义、情态或声质。",
+      "consequence": "这张表揭示选取依据的重要性，不构成新合算法，也不把同一事件的多个特征计作多个独立验证。"
+    }
+  ],
+  "image_receipts": [
+    {
+      "source_id": "MH-S-2415",
+      "scan": "https://upload.wikimedia.org/wikipedia/commons/e/e3/NLC511-004031012010124-5310_%E5%A4%AA%E6%B8%85%E7%A5%9E%E9%91%92.pdf#page=55",
+      "zero_based_page": 54,
+      "printed_page": "四十九",
+      "result": "image_inspected",
+      "root_view": "functions单图显示；实见论声续段及五行声类起处",
+      "web_ref": "turn402068393view0"
+    },
+    {
+      "source_id": "MH-S-2415",
+      "scan": "https://upload.wikimedia.org/wikipedia/commons/e/e3/NLC511-004031012010124-5310_%E5%A4%AA%E6%B8%85%E7%A5%9E%E9%91%92.pdf#page=56",
+      "zero_based_page": 55,
+      "printed_page": "五〇",
+      "result": "image_inspected",
+      "root_view": "functions单图显示；实见弱字、不以形类及五音配形段",
+      "web_ref": "turn402068393view1"
+    }
+  ],
+  "reused_work": [
+    "B119",
+    "B223",
+    "B224",
+    "B345",
+    "B425",
+    "B435",
+    "B877",
+    "B911",
+    "B912",
+    "B918",
+    "B929",
+    "B930",
+    "B931"
+  ],
+  "revisit_receipts": {
+    "MH-S-0006": {
+      "urls": [
+        "https://zh.wikisource.org/wiki/梅花易數/卷一",
+        "https://zh.wikisource.org/wiki/梅花易數/卷二"
+      ],
+      "root_refs": [
+        "turn862500036view0",
+        "turn862500036view1",
+        "turn862500036view2"
+      ],
+      "level": "两既有卷录文定点新读，无新增原页/版本。"
+    },
+    "negative_case_rule": "机构未命中、三卷未检出与算法未得分别记录；不互相替代。"
+  },
+  "governance_observation": "本轮并发书影回显及随后合并网页长段输出曾触发工具截断。未把截断当全文已读；两图后逐张实际显示，关键网页按目标行另取。仅记录可见工具输出事件，不推断用户单轮异常或平台容量已修复。治理日志追加，不计研究成果。",
+  "checks": {
+    "status": "local_data_integrity_pass_remote_exact_head_ci_required",
+    "current_target_images": 2,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_software": 0,
+    "independent_predictive_validation": 0,
+    "remote_ci_rule": "提交后实际读取该新HEAD恢复及结构/浏览器Actions，不预写成功。",
+    "actual_python_checks": 8,
+    "data_integrity": [
+      {
+        "name": "existing_source_records_preserved",
+        "result": "PASS"
+      },
+      {
+        "name": "existing_questions_priorities_and_p0_preserved",
+        "result": "PASS"
+      },
+      {
+        "name": "exact_next_and_history_binding",
+        "result": "PASS"
+      },
+      {
+        "name": "work_paths_and_authority_bindings",
+        "result": "PASS"
+      },
+      {
+        "name": "source_ids_and_audit_links",
+        "result": "PASS"
+      },
+      {
+        "name": "unique_images_and_acquisition_levels",
+        "result": "PASS"
+      },
+      {
+        "name": "current_batch_counts",
+        "result": "PASS"
+      },
+      {
+        "name": "protected_history_and_scope",
+        "result": "PASS"
+      }
+    ],
+    "structure_reference": {
+      "command": "node tests/structure.test.mjs",
+      "result": "PASS",
+      "structure_inputs": 384,
+      "policy_requests": 2304,
+      "case_ledger_rows": 15,
+      "scope": "existing reference checks, not newly authored research tests"
+    },
+    "peer_review": {
+      "catalogue": "已审，收窄正文未核读范围与原述相关重开条件",
+      "sound": "已审并独立目验两图；收窄为闻声计数及助断/外应用途，不把声源事件先行定为计数单位",
+      "root_corrections_applied": true,
+      "unresolved_blockers": 0
+    }
+  }
+}
