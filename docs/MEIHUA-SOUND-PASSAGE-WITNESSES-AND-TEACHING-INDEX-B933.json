@@ -1,0 +1,759 @@
+{
+  "schema": "meihua-sound-passage-witnesses-teaching-index-r1",
+  "batch": "B933",
+  "date": "2026-12-25",
+  "summary": "B933完成5条声音教学注释索引：复核12幅旧正文目标图及2幅旧目录图，补成题名/词序对照，并将文明PDF零基85/86的印页追加勘误为32/33。新增来源、页覆盖、规则与占验均0；韩藏卷二目标正文未得。",
+  "next": "B934以本索引完成声音占教学参考稿：把闻声数、话语句段、字音、声源方所、情态和事绪分别解释，附仅记录观察与选用依据的空白记录卡；原文明示、研究解释及待裁操作分层，不虚填私人书稿页码，不复算旧例或再取已核图充增量。加时、原数/余数、首末句、回响、选声及观察终点仍待证；人物支线按B932条件封存。完整历史、四P0、私人主线与软件冻结保留。",
+  "baseline": {
+    "head": "d5f5dc29addebfe997694a4ea76313bb327c6eaf",
+    "tree": "6eba3c3abd75c6f58eb1ffd60a3432c1ddde774f",
+    "recursive_tracked_files": 1952,
+    "open_prs": 0,
+    "exact_head_ci": {
+      "recovery": 51781213155,
+      "structure": 51781213149,
+      "recovery_job": 160080868242,
+      "result": "success",
+      "log_read": true,
+      "receipt_reuse": "同一会话B932已实读该精确HEAD日志；本包重核远端未变且两项仍success。"
+    },
+    "authority_bindings": {
+      "r1": "6ae2bf52eff4e3f1e2fe015e8f6a9354f61b7de2",
+      "r2": "88c84342ddfec9fb689368efc8846e8282f3ecef",
+      "work_package": "eba6c2a3d69c76d991c364e492689733bd0b649f",
+      "startup_r4": "2944092e96f2db796b8c5b975680f01d39a56b1a"
+    },
+    "startup": "普通继续承接B933；远端/本地干净一致；当前目标已核读，规范不变复用，全部旧NEXT由机器无损保存，不声称全部历史逐条语义复读。",
+    "next_utf8_bytes": 2276306,
+    "work_paths": 1938,
+    "sources": 2415,
+    "questions": 89,
+    "p0_open": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "scope": {
+    "start_utc": "2026-12-25T12:00:14Z",
+    "objective": "以既有书影原页核对五个目标篇，形成作者可用的注释索引；印本、写本、录文和目录分层。",
+    "private_manuscript_read": false,
+    "private_manuscript_quoted": false,
+    "teaching_artifact": "docs/teaching/SOUND-INPUT-TEXT-ANNOTATION-INDEX-B933.md",
+    "new_finding_scope": "本包确立的增量为逐条可追索注释索引及两项页码勘误；题名/词序成对登记在指定B224/B435/B877未见，但未作全项目穷尽首次性断言。",
+    "not_performed": [
+      "庆应抄本未重新访问",
+      "四声/叩门/今日古例未重取或复算",
+      "不把目录相邻推为成书顺序或方法执行顺序",
+      "不重开富春子人物支线"
+    ]
+  },
+  "source_sets": {
+    "added": [],
+    "updated_existing": [
+      "MH-S-0004",
+      "MH-S-0006",
+      "MH-S-0038",
+      "MH-S-0127"
+    ],
+    "updated_questions": [
+      "MH-Q-0001",
+      "MH-Q-0009",
+      "MH-Q-0041"
+    ],
+    "counting_policy": "本包0新来源；既有记录追加进展，不以重新取得同图增加来源/版本/页覆盖。12幅目标+2幅目录为本轮去重目验，全部旧覆盖；多人目验同图只计一幅。"
+  },
+  "new_source_records": [],
+  "evidence": [
+    {
+      "id": "B933-E01",
+      "source_ids": [
+        "MH-S-0004"
+      ],
+      "scope": "根逐张目验文明7页；卷一印4、7/8、19/20，卷二印32/33；分别核题名、跨页、正文用途及页码。",
+      "level": "page_images_reverified"
+    },
+    {
+      "id": "B933-E02",
+      "source_ids": [
+        "MH-S-0038"
+      ],
+      "scope": "卷一代理逐张目验33/36/37/51/52五目标页，根另核33、37；卷二代理目验首册20/21两目录页。题名与字序并列，目录不升级正文。",
+      "level": "five_target_and_two_catalogue_images_reverified"
+    },
+    {
+      "id": "B933-E03",
+      "source_ids": [
+        "MH-S-0006"
+      ],
+      "scope": "维基卷二目标段本轮定点重读；卷一电子题名与加时字序沿同一会话B932现场读取，必要位置再用于对应，不新增录文来源。",
+      "level": "existing_digital_transcription"
+    },
+    {
+      "id": "B933-E04",
+      "source_ids": [
+        "MH-S-0127",
+        "MH-S-0038"
+      ],
+      "scope": "第二文件107页的Commons馆目本轮可读，标笔写本；首册目录有目标篇题，但未得到第二文件两个目标正文的精确页号或图。",
+      "level": "metadata_and_first_file_catalogue_only"
+    }
+  ],
+  "carrier_profiles": [
+    {
+      "source_id": "MH-S-0004",
+      "name": "文明书局本",
+      "actual_type": "printed_book",
+      "pdf_pages": 232,
+      "access_this_batch": "Commons与原PDF成功，7幅目标原页实见",
+      "date_status": "本包未重看版权页；不重新核定年代",
+      "version_relation": "不据可读程度选定为用户书底本或祖本"
+    },
+    {
+      "source_id": "MH-S-0038",
+      "name": "韩藏CNTS-00047981941_1首文件",
+      "actual_type": "manuscript",
+      "pdf_pages": 78,
+      "type_evidence": "Commons Edition为筆寫本，目标图为手写；题名新刻不作为实物刻本判定",
+      "page_label_status": "图下阿拉伯数与PDF索引分别记，非传统版心叶码",
+      "file_scope": "目录及卷一目标实见，文件编号不等于书内卷次"
+    },
+    {
+      "source_id": "MH-S-0127",
+      "name": "韩藏CNTS-00047981941_2第二文件",
+      "actual_type": "manuscript_metadata",
+      "pdf_pages": 107,
+      "access_this_batch": "馆目成功；未重试既定失败整PDF/分页",
+      "target_text_obtained": false,
+      "separation": "MH-S-0005是第三文件；不得拿第三文件元数据代第二文件目标正文"
+    }
+  ],
+  "image_receipts": [
+    {
+      "source_id": "MH-S-0004",
+      "scan": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=16",
+      "zero_based_page": 15,
+      "pdf_page": 16,
+      "visible_page_label": "卷一四",
+      "label_kind": "printed_page_number",
+      "role": "target",
+      "result": "image_inspected",
+      "inspection_by": [
+        "root"
+      ],
+      "root_ref": "turn512500792view0",
+      "prior_coverage": [
+        "B224",
+        "B435",
+        "B877"
+      ],
+      "new_coverage": false,
+      "scope": "声音占通则及字占起首"
+    },
+    {
+      "source_id": "MH-S-0004",
+      "scan": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=19",
+      "zero_based_page": 18,
+      "pdf_page": 19,
+      "visible_page_label": "卷一七",
+      "label_kind": "printed_page_number",
+      "role": "target",
+      "result": "image_inspected",
+      "inspection_by": [
+        "root"
+      ],
+      "root_ref": "turn524268375view0",
+      "prior_coverage": [
+        "B224",
+        "B877"
+      ],
+      "new_coverage": false,
+      "scope": "为人占起首及句段选择"
+    },
+    {
+      "source_id": "MH-S-0004",
+      "scan": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=20",
+      "zero_based_page": 19,
+      "pdf_page": 20,
+      "visible_page_label": "卷一八",
+      "label_kind": "printed_page_number",
+      "role": "target",
+      "result": "image_inspected",
+      "inspection_by": [
+        "root"
+      ],
+      "root_ref": "turn514080040view0",
+      "prior_coverage": [
+        "B345"
+      ],
+      "new_coverage": false,
+      "scope": "为人占续末至自己占"
+    },
+    {
+      "source_id": "MH-S-0004",
+      "scan": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=31",
+      "zero_based_page": 30,
+      "pdf_page": 31,
+      "visible_page_label": "卷一一九",
+      "label_kind": "printed_page_number",
+      "role": "target",
+      "result": "image_inspected",
+      "inspection_by": [
+        "root"
+      ],
+      "root_ref": "turn188386350view0",
+      "prior_coverage": [
+        "B345",
+        "B425"
+      ],
+      "new_coverage": false,
+      "scope": "鸟占续文及听声音占起首"
+    },
+    {
+      "source_id": "MH-S-0004",
+      "scan": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=32",
+      "zero_based_page": 31,
+      "pdf_page": 32,
+      "visible_page_label": "卷一二〇",
+      "label_kind": "printed_page_number",
+      "role": "target",
+      "result": "image_inspected",
+      "inspection_by": [
+        "root"
+      ],
+      "root_ref": "turn505730660view0",
+      "prior_coverage": [
+        "B345",
+        "B425"
+      ],
+      "new_coverage": false,
+      "scope": "听声音占续末至形物/验色"
+    },
+    {
+      "source_id": "MH-S-0004",
+      "scan": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=86",
+      "zero_based_page": 85,
+      "pdf_page": 86,
+      "visible_page_label": "卷二三二",
+      "label_kind": "printed_page_number",
+      "role": "target",
+      "result": "image_inspected",
+      "inspection_by": [
+        "root",
+        "narrative_sources"
+      ],
+      "root_ref": "turn379604120view0",
+      "prior_coverage": [
+        "B425"
+      ],
+      "new_coverage": false,
+      "scope": "静物之应后接言语之应起首"
+    },
+    {
+      "source_id": "MH-S-0004",
+      "scan": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=87",
+      "zero_based_page": 86,
+      "pdf_page": 87,
+      "visible_page_label": "卷二三三",
+      "label_kind": "printed_page_number",
+      "role": "target",
+      "result": "image_inspected",
+      "inspection_by": [
+        "root",
+        "narrative_sources"
+      ],
+      "root_ref": "turn922212921view0",
+      "prior_coverage": [
+        "B425"
+      ],
+      "new_coverage": false,
+      "scope": "言语续末、声音之应及五色/写字"
+    },
+    {
+      "source_id": "MH-S-0038",
+      "scan": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CNTS-00047981941_1_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D%28%E5%AE%8B%29_%E8%91%97.pdf#page=34",
+      "zero_based_page": 33,
+      "pdf_page": 34,
+      "visible_page_label": "33",
+      "label_kind": "arabic_number_below_image_not_traditional_leaf_label",
+      "role": "target",
+      "result": "image_inspected",
+      "inspection_by": [
+        "catalogue_early",
+        "root"
+      ],
+      "agent_ref": "turn962978583view0",
+      "root_ref": "turn536951649view0",
+      "prior_coverage": [
+        "B224"
+      ],
+      "new_coverage": false,
+      "scope": "声音占及字占相邻"
+    },
+    {
+      "source_id": "MH-S-0038",
+      "scan": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CNTS-00047981941_1_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D%28%E5%AE%8B%29_%E8%91%97.pdf#page=37",
+      "zero_based_page": 36,
+      "pdf_page": 37,
+      "visible_page_label": "36",
+      "label_kind": "arabic_number_below_image_not_traditional_leaf_label",
+      "role": "target",
+      "result": "image_inspected",
+      "inspection_by": [
+        "catalogue_early"
+      ],
+      "agent_ref": "turn823635251view0",
+      "root_ref": null,
+      "prior_coverage": [
+        "B224"
+      ],
+      "new_coverage": false,
+      "scope": "为人占起首跨页"
+    },
+    {
+      "source_id": "MH-S-0038",
+      "scan": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CNTS-00047981941_1_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D%28%E5%AE%8B%29_%E8%91%97.pdf#page=38",
+      "zero_based_page": 37,
+      "pdf_page": 38,
+      "visible_page_label": "37",
+      "label_kind": "arabic_number_below_image_not_traditional_leaf_label",
+      "role": "target",
+      "result": "image_inspected",
+      "inspection_by": [
+        "catalogue_early",
+        "root"
+      ],
+      "agent_ref": "turn818371195view0",
+      "root_ref": "turn830094930view0",
+      "prior_coverage": [
+        "B224"
+      ],
+      "new_coverage": false,
+      "scope": "为人占续及自己占题"
+    },
+    {
+      "source_id": "MH-S-0038",
+      "scan": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CNTS-00047981941_1_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D%28%E5%AE%8B%29_%E8%91%97.pdf#page=52",
+      "zero_based_page": 51,
+      "pdf_page": 52,
+      "visible_page_label": "51",
+      "label_kind": "arabic_number_below_image_not_traditional_leaf_label",
+      "role": "target",
+      "result": "image_inspected",
+      "inspection_by": [
+        "catalogue_early"
+      ],
+      "agent_ref": "turn891008534view0",
+      "root_ref": null,
+      "prior_coverage": [
+        "B119"
+      ],
+      "new_coverage": false,
+      "scope": "鸟占续及听声音占起首"
+    },
+    {
+      "source_id": "MH-S-0038",
+      "scan": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CNTS-00047981941_1_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D%28%E5%AE%8B%29_%E8%91%97.pdf#page=53",
+      "zero_based_page": 52,
+      "pdf_page": 53,
+      "visible_page_label": "52",
+      "label_kind": "arabic_number_below_image_not_traditional_leaf_label",
+      "role": "target",
+      "result": "image_inspected",
+      "inspection_by": [
+        "catalogue_early"
+      ],
+      "agent_ref": "turn308209604view0",
+      "root_ref": null,
+      "prior_coverage": [
+        "B119"
+      ],
+      "new_coverage": false,
+      "scope": "听声音占续及形物/验色"
+    },
+    {
+      "source_id": "MH-S-0038",
+      "scan": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CNTS-00047981941_1_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D%28%E5%AE%8B%29_%E8%91%97.pdf#page=21",
+      "zero_based_page": 20,
+      "pdf_page": 21,
+      "visible_page_label": "20",
+      "label_kind": "arabic_number_below_image_not_traditional_leaf_label",
+      "role": "context_catalogue",
+      "result": "image_inspected",
+      "inspection_by": [
+        "narrative_sources"
+      ],
+      "agent_ref": "turn567878795view0",
+      "prior_coverage": [
+        "B102"
+      ],
+      "new_coverage": false,
+      "scope": "卷二目录静物/言语/声音/五色/写字顺序"
+    },
+    {
+      "source_id": "MH-S-0038",
+      "scan": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CNTS-00047981941_1_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D%28%E5%AE%8B%29_%E8%91%97.pdf#page=22",
+      "zero_based_page": 21,
+      "pdf_page": 22,
+      "visible_page_label": "21",
+      "label_kind": "arabic_number_below_image_not_traditional_leaf_label",
+      "role": "context_catalogue",
+      "result": "image_inspected",
+      "inspection_by": [
+        "narrative_sources"
+      ],
+      "agent_ref": "turn611680091view1",
+      "prior_coverage": [
+        "B102"
+      ],
+      "new_coverage": false,
+      "scope": "目录续至遗论、体用、衰旺、内外及卷三"
+    }
+  ],
+  "locator_corrections": [
+    {
+      "source_id": "MH-S-0004",
+      "zero_based_page": 85,
+      "pdf_page": 86,
+      "old_printed_page": "33",
+      "verified_printed_page": "32",
+      "visible": "三二",
+      "old_record": "docs/batches/B425-ACOUSTIC-TRANSMISSION-AND-SOURCE-COUNT.md",
+      "status": "append_only_erratum",
+      "scope": "只纠正此扫描图的印页；扫描号不变，不外推整书偏移",
+      "verification": [
+        "root:turn379604120view0",
+        "narrative_sources:turn195070536view0"
+      ]
+    },
+    {
+      "source_id": "MH-S-0004",
+      "zero_based_page": 86,
+      "pdf_page": 87,
+      "old_printed_page": "34",
+      "verified_printed_page": "33",
+      "visible": "三三",
+      "old_record": "docs/batches/B425-ACOUSTIC-TRANSMISSION-AND-SOURCE-COUNT.md",
+      "status": "append_only_erratum",
+      "scope": "只纠正此扫描图的印页；扫描号不变，不外推整书偏移",
+      "verification": [
+        "root:turn922212921view0",
+        "narrative_sources:turn195070536view1"
+      ]
+    }
+  ],
+  "teaching_notes": [
+    {
+      "id": "SND-N01",
+      "theme": "闻声次数与加时文字",
+      "canonical_locus": "卷一声数起卦通则",
+      "printed_or_written_title": "聲音占",
+      "digital_title": "聲音占例",
+      "source_ids": [
+        "MH-S-0004",
+        "MH-S-0038",
+        "MH-S-0006"
+      ],
+      "private_book_anchor": null,
+      "witness_pages": {
+        "MH-S-0004": [
+          15
+        ],
+        "MH-S-0038": [
+          33
+        ]
+      },
+      "explicit_text": "条文数所闻声音起上卦，并有加时配下的文字；动物鸣叫、人敲击均被列举。",
+      "collation": [
+        {
+          "wm": "加時配數作下卦",
+          "kr": "加時數配作下卦",
+          "wiki": "加時數配作下卦",
+          "status": "对应位置的字序并列，不裁版本优劣或运算"
+        }
+      ],
+      "input_unit": "所闻可数声音；不预定为声源事件次数",
+      "text_role": "数值起卦入口",
+      "suggested_gloss": "这里首先取的是所闻声音的数目。请把原文的加时文字保留在注释旁；具体如何配下卦，以及回响、连续声和分段如何计数，另列为尚待确定的操作问题。",
+      "interpretation_limit": "不能仅凭词序换位判断配时/声时和读法，也不能把双段叩门古例自动覆盖本条。",
+      "method_status": "partial_textual_instruction_not_a_complete_selected_algorithm",
+      "cross_references": [
+        "B224",
+        "B425",
+        "B435",
+        "B877"
+      ],
+      "increment": "既有原页复核，补成题名及词序逐字对照索引；不称首次发现通则或加时歧义。"
+    },
+    {
+      "id": "SND-N02",
+      "theme": "为人占的多入口与句段选择",
+      "canonical_locus": "卷一为人占",
+      "printed_or_written_title": "為人占",
+      "digital_title": "為人占",
+      "source_ids": [
+        "MH-S-0004",
+        "MH-S-0038",
+        "MH-S-0006"
+      ],
+      "private_book_anchor": null,
+      "witness_pages": {
+        "MH-S-0004": [
+          18,
+          19
+        ],
+        "MH-S-0038": [
+          36,
+          37
+        ]
+      },
+      "explicit_text": "本篇并列语声、人品、身动、物、服色、外物、年月日时及书写等入口；语声支下另分一句、两句和多语。",
+      "collation": [
+        {
+          "wm": "初聽一句或末後所聞一句",
+          "kr": "初聽一句合末後聞一語（合字暂读）",
+          "status": "旧有或/合差别继续留疑；不据暂读排定首末句或上下卦规则"
+        }
+      ],
+      "input_unit": "所选话语句段及字数；须说明采用本篇哪一分支",
+      "text_role": "为人起卦方法的分支说明",
+      "suggested_gloss": "听到一句话，先辨明本条使用的是话语的句段和字数。全篇还列了其他取用入口，解释时应逐项说明，不把它们拼成每次占问都必须执行的一套程序。",
+      "interpretation_limit": "多语首末选择、疑字及跨条文取数方式仍未裁；不能根据事后结果挑选有利句子。",
+      "method_status": "branch_and_selection_gap_preserved",
+      "cross_references": [
+        "B224",
+        "B345",
+        "B346",
+        "B877"
+      ],
+      "increment": "为作者增加跨页起止与分支用途锚点；或/合不是本轮首次发现。"
+    },
+    {
+      "id": "SND-N03",
+      "theme": "听声音占中的起卦信息与悲喜助断",
+      "canonical_locus": "卷一听声音占",
+      "printed_or_written_title": "聽聲音占",
+      "digital_title": "聽聲音占",
+      "source_ids": [
+        "MH-S-0004",
+        "MH-S-0038",
+        "MH-S-0006"
+      ],
+      "private_book_anchor": null,
+      "witness_pages": {
+        "MH-S-0004": [
+          30,
+          31
+        ],
+        "MH-S-0038": [
+          51,
+          52
+        ]
+      },
+      "explicit_text": "本篇在鸟占之后，列数目、方所、物声；悲喜另用于助断，篇末转形物、验色。",
+      "collation": [],
+      "input_unit": "声数、方所、声源/物类、悲喜等分开的观察项",
+      "text_role": "局部起卦入口及助断",
+      "suggested_gloss": "阅读这一篇时，可把数目、方向和发声之物逐项列出，再把悲喜放在助断栏。原文列举可用的信息，具体选用和组合办法仍需另核。",
+      "interpretation_limit": "不把列举改成必须全部相加；卷一金声归乾与卷二金属声归乾兑按各自条文保留。",
+      "method_status": "local_roles_identified_global_priority_unresolved",
+      "cross_references": [
+        "B119",
+        "B223",
+        "B345",
+        "B425",
+        "B932"
+      ],
+      "increment": "补成首尾、相邻篇题及作者可用注释；不新增独立例证。"
+    },
+    {
+      "id": "SND-N04",
+      "theme": "言语之应取事绪",
+      "canonical_locus": "卷二复明言语之应",
+      "printed_or_written_title": "復明言語之應",
+      "digital_title": "複明言語之應",
+      "source_ids": [
+        "MH-S-0004",
+        "MH-S-0006",
+        "MH-S-0038",
+        "MH-S-0127"
+      ],
+      "private_book_anchor": null,
+      "witness_pages": {
+        "MH-S-0004": [
+          85,
+          86
+        ],
+        "MH-S-0038_catalogue_only": [
+          20,
+          21
+        ]
+      },
+      "explicit_text": "本段在静物之应后，明言不论卦象而辨所言事绪；喧集难辨被列为难以决断。",
+      "collation": [
+        {
+          "wm": "復明言語之應",
+          "wiki": "複明言語之應",
+          "status": "题名字形登记；不赋予方法差别"
+        }
+      ],
+      "input_unit": "可辨话语的内容/事绪",
+      "text_role": "言语外应",
+      "suggested_gloss": "这里讨论听懂了什么事情。讲解时先说明话语所指的内容及其能否辨明，并把本段与按字数或字音取数的条文分列。",
+      "interpretation_limit": "本段不论卦象的限语只据此篇解释；目录列题不能证明韩国目标正文同文。原文若定人少之处保留，不凭语感改字。",
+      "method_status": "local_semantic_response_not_numeric_algorithm",
+      "cross_references": [
+        "B345",
+        "B425",
+        "B932"
+      ],
+      "increment": "补正文明零基85/86的书内页码，给出跨页边界与教学注释；韩藏正文缺口仍在。"
+    },
+    {
+      "id": "SND-N05",
+      "theme": "声音之应的声源归属与应辞",
+      "canonical_locus": "卷二复明声音之应",
+      "printed_or_written_title": "復明聲音之應",
+      "digital_title": "複明聲音之應",
+      "source_ids": [
+        "MH-S-0004",
+        "MH-S-0006",
+        "MH-S-0038",
+        "MH-S-0127"
+      ],
+      "private_book_anchor": null,
+      "witness_pages": {
+        "MH-S-0004": [
+          86
+        ],
+        "MH-S-0038_catalogue_only": [
+          20,
+          21
+        ]
+      },
+      "explicit_text": "前接言语之应，先列雷风水雨及木金发声物的卦象，随后列悲喜等应辞；后接五色、写字。",
+      "collation": [
+        {
+          "wm": "鐘磬鈴鐃",
+          "wiki": "鐘聲、鈴鐃",
+          "status": "磬字可辨的局部对照"
+        },
+        {
+          "wm": "如聞聲",
+          "wiki": "如聞聲音",
+          "status": "音字有无"
+        },
+        {
+          "wm": "鴻雁之聲",
+          "wiki": "鴻雁聲",
+          "status": "之字有无"
+        },
+        {
+          "wm": "鼓拍搥折（搥暂读；折字可辨）",
+          "wiki": "鼓拍槌拆",
+          "status": "疑字留标记，不改写成确定校本"
+        }
+      ],
+      "input_unit": "声源/发声物及情态等，不以篇题自动认定为声次数",
+      "text_role": "声音外应及体用参详语境",
+      "suggested_gloss": "同样听到声音，本段可以依据发声之物作卦象归属，也列有悲喜等应辞。讲解应分别说明它们取用的信息和判断语境，不在缺少文字依据时补成统一的计数、分组、加时步骤。",
+      "interpretation_limit": "若为体参详决之等局部语句保持范围；细字差别不补足孙氏五数，也不增加效验。",
+      "method_status": "local_response_clauses_not_complete_pipeline",
+      "cross_references": [
+        "B345",
+        "B425",
+        "B932"
+      ],
+      "increment": "复核后补成原页/录文局部对照与注释锚点；未据此裁古法。"
+    }
+  ],
+  "unresolved_access": {
+    "korean_volume_two_target": "首册目录有两篇，第二文件馆目可读，但目标正文精确扫描位置及逐字内容未核；不凭目录推正文相同。",
+    "failed_this_batch": [
+      "识典既有卷二入口一次返回Internal Error，停止；没有循环第二册既定失败图路径。"
+    ],
+    "not_counted": [
+      "0005第三文件仅代理打开元数据，不计正文或新增来源",
+      "重复看同图不重复计数"
+    ]
+  },
+  "reused_work": [
+    "B102",
+    "B119",
+    "B224",
+    "B345",
+    "B346",
+    "B425",
+    "B435",
+    "B877",
+    "B932"
+  ],
+  "checks": {
+    "status": "local_data_integrity_pass_remote_exact_head_ci_required",
+    "current_target_images": 12,
+    "context_images": 2,
+    "total_unique_images_this_batch": 14,
+    "reverified_images": 14,
+    "new_page_coverage": 0,
+    "new_independent_witnesses": 0,
+    "new_sources": 0,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_software": 0,
+    "independent_predictive_validation": 0,
+    "new_teaching_notes": 5,
+    "locator_corrections": 2,
+    "remote_ci_rule": "提交后实际核新HEAD恢复及结构/浏览器Actions，不预写未来成功。",
+    "peer_review": {
+      "teaching": "五条释文、层级、空私稿锚点、旧图计数与历史保留通过",
+      "korean": "韩藏引文已纠正为末後聞一語，合字仍暂读；载体与页码分列",
+      "volume_two": "独立目验印32/33、局部字形及B102两目录旧覆盖确认",
+      "root_corrections_applied": true,
+      "unresolved_blockers": 0
+    },
+    "structure_reference": {
+      "command": "node tests/structure.test.mjs",
+      "result": "PASS",
+      "structure_inputs": 384,
+      "policy_requests": 2304,
+      "case_ledger_rows": 15,
+      "scope": "existing reference checks, not newly authored research tests"
+    },
+    "actual_python_checks": 8,
+    "data_integrity": [
+      {
+        "name": "existing_source_records_preserved",
+        "result": "PASS"
+      },
+      {
+        "name": "existing_questions_priorities_and_p0_preserved",
+        "result": "PASS"
+      },
+      {
+        "name": "exact_next_and_history_binding",
+        "result": "PASS"
+      },
+      {
+        "name": "work_paths_and_authority_bindings",
+        "result": "PASS"
+      },
+      {
+        "name": "source_ids_and_teaching_links",
+        "result": "PASS"
+      },
+      {
+        "name": "images_and_append_only_locator_corrections",
+        "result": "PASS"
+      },
+      {
+        "name": "current_batch_counts",
+        "result": "PASS"
+      },
+      {
+        "name": "protected_history_and_scope",
+        "result": "PASS"
+      }
+    ]
+  }
+}
