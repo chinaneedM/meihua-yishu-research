@@ -1,0 +1,2053 @@
+{
+  "schema": "MH-INDEPENDENT-WITNESS-TOPIC-COMPARISON-R1",
+  "batch": "B939",
+  "date": "2026-12-25",
+  "baseline": {
+    "head": "6b97c1490c9360a479fbb3dafddddd36207cd753",
+    "tree": "16ee783b7ced1337e5ef7ec13fdde46b49f21299",
+    "local_checkout_matches_remote": true,
+    "open_prs": 0,
+    "recent_commits_checked": [
+      "6b97c1490c9360a479fbb3dafddddd36207cd753",
+      "fdbaf5e688005452b4e5b613d55e358bcadd9980",
+      "83a2c97df092cfa2b311bf6b7e80f67826901649"
+    ],
+    "exact_head_ci": [
+      {
+        "id": 51795769744,
+        "name": "Exact-head context recovery",
+        "conclusion": "success"
+      },
+      {
+        "id": 51795769796,
+        "name": "Structure reference checks",
+        "conclusion": "success"
+      }
+    ],
+    "recovery_and_active_projection": "本轮在实际6b97c149提交运行R3及R4均PASS；当前任务完整已读，旧历史只按相关依赖展开。",
+    "old_next_sha256": "91118ee82e79bb01daf98b0bb19a066eda991451368a638d29237513a61182cb",
+    "old_next_utf8_bytes": 2283242,
+    "sources": 2416,
+    "questions": 89,
+    "current_work_paths": 1955,
+    "p0_open": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "all_historical_obligations_semantically_reread": false
+  },
+  "work_package": {
+    "objective": "以B938九州异常为参照，完成一至两件独立实物的入學/生產、编号、目录与结语定点对校，更新竞争解释。",
+    "deliverables": [
+      "docs/INDEPENDENT-WITNESS-TOPIC-COMPARISON-B939.json",
+      "docs/batches/B939-INDEPENDENT-WITNESSES-AND-EIGHTEEN-TOPICS.md"
+    ],
+    "scope": "庆应与文明两旧实物的关键原页；完整正文标题链能取则核、未获页明确留缺；不扩全书逐字校勘。",
+    "acceptance": [
+      "两件目标见证关键原页实际取得与复核",
+      "目录/正文题名/编号/起点/结语分层登记",
+      "差异与未核空位不混写",
+      "竞争解释和既有研究有来源且不越证",
+      "旧NEXT与台账历史无损",
+      "远端保存读回及适用精确提交CI"
+    ],
+    "stop_condition": "完成可得关键定点证据、表格、解释与保存验收；文明三页缺口和庆应目录缺口随结果保留，不循环失败入口。",
+    "software_changed": false,
+    "predictive_validation": false,
+    "private_manuscript_read_this_batch": false,
+    "old_private_reading_status_preserved": true,
+    "whole_project_completed": false
+  },
+  "witnesses": {
+    "kyushu_reused": {
+      "source_id": "MH-S-2416",
+      "physical_identity": {
+        "source_id": "MH-S-2416",
+        "related_ids": [
+          "MH-S-0003",
+          "MH-S-1160",
+          "MH-S-1715",
+          "MH-S-2178"
+        ],
+        "ncid": "BA80804385",
+        "library": "九州大学中央图书馆",
+        "call_number": "148/シ-1/1",
+        "holding_number": "068031480578678",
+        "catalogue_relation": "https://hdl.handle.net/2324/1001308269",
+        "digital_object": "7390498",
+        "relation_status": "B936已据官方清单Relation及封面藏号桥接；本包复用，不计新实物或新数字载体记录。",
+        "title_levels": {
+          "catalogue": "邵康節先生心易梅花数",
+          "catalogue_title_basis": "序首",
+          "preface_heading": "邵康節先生心易梅花數序",
+          "running_title": "梅花",
+          "tail_title_with_end_marker": "邵康節先生心易卦數終"
+        },
+        "title_limit": "同册内部题名有别；不因梅花數/卦數拆作两部独立作品，不由题名邵康節裁作者。"
+      },
+      "prior_audit": "docs/KYUSHU-EIGHTEEN-TOPIC-BODY-COLLATION-B938.json",
+      "prior_commit": "6b97c1490c9360a479fbb3dafddddd36207cd753",
+      "evidence_status": "reuse_of_immediately_preceding_verified_B938_original_images; no_new_Kyushu_images_this_batch",
+      "directory_entries": 18,
+      "body_categories": 18,
+      "body_heading_occurrences": 19,
+      "distinct_body_number_values": 17,
+      "school_number": 5,
+      "production_number": 5,
+      "production_heading_occurrences": 2,
+      "body_waiting_heading": "待人第十二",
+      "directory_waiting_heading": "待人占第十三",
+      "closing_numbers": [
+        {
+          "number": 17,
+          "counter": "章"
+        },
+        {
+          "number": 18,
+          "counter": "占"
+        }
+      ],
+      "new_image_coverage": 0,
+      "current_image_rechecks": 0,
+      "limits": "原题与正文起点定位沿B938；不新增全文无缺、祖本或增删方向判断。"
+    },
+    "keio": {
+      "batch": "B939",
+      "reviewer": "early_heading_review",
+      "baseline_commit": "6b97c1490c9360a479fbb3dafddddd36207cd753",
+      "review_date_client": "2026-12-25",
+      "status": "bounded original-page comparison complete; no repository edits",
+      "source": {
+        "source_id": "MH-S-0036",
+        "holding_institution": "慶應義塾大学",
+        "call_number": "132X@32/4@1",
+        "catalogue_title": "家傳邵康節先生心易卦數(序)",
+        "catalogue_url": "https://dcollections.lib.keio.ac.jp/ja/kanseki/132x-32_4-1",
+        "official_pdf_url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+        "catalogue_current_web_ref": "turn421701488view0",
+        "catalogue_date_statement": "足利学校 室町後期写",
+        "date_statement_scope": "馆方著录；本轮不据此独立证明抄写日期或署名作者",
+        "physical_item_distinct_from_kyushu_7390498": true,
+        "independent_textual_lineage_established": false
+      },
+      "retrieval": {
+        "source_id": "MH-S-0036",
+        "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+        "retrieved_utc": "2026-12-25T14:02:54.624411+00:00",
+        "bytes": 9785627,
+        "sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+        "content_type": "application/pdf",
+        "actual_current_retrieval": true
+      },
+      "pdf_page_count": 41,
+      "inspection_scope": {
+        "physical_pdf_pages_actually_viewed": [
+          4,
+          5,
+          6,
+          7,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ],
+        "unique_page_count": 13,
+        "continuous_topic_body_pages": [
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ],
+        "front_scope_pages": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "official_pdf_retrieval_count": 1,
+        "page_renders_count": 13,
+        "method": "逐页直接目验原馆 PDF 渲染图；未用 OCR 或现代整理本补字。页面重开只计一次。",
+        "column_convention": "R/L 指 PDF 单幅影像的右/左半页，每半页主栏从右至左编号；本文目标正文每半页十主栏。训点、旁注、栏外附记不计主栏。",
+        "folio_number_policy": "以 PDF 物理页和左右半页定位；本轮未据不清或未见的原叶码填数。",
+        "heading_transcription_policy": "按可读汉字转写，草书/异体字形不作摹写；第及汉字数码均由原题目验，不从 B136 matrix.number 推入。"
+      },
+      "headings": [
+        {
+          "occurrence_id": "K01",
+          "topic_reading": "天時",
+          "heading_reading": "天時占第一",
+          "inscribed_number_reading": "一",
+          "inscribed_number_value": 1,
+          "number_is_original_inscription": true,
+          "location": {
+            "physical_pdf_page": 28,
+            "zero_based_page_index": 27,
+            "image_side": "R",
+            "main_column_from_right": 6
+          },
+          "body_opening_location": {
+            "physical_pdf_page": 28,
+            "zero_based_page_index": 27,
+            "image_side": "R",
+            "main_column_from_right": 7
+          },
+          "current_visual_verification": true,
+          "confidence": "clear"
+        },
+        {
+          "occurrence_id": "K02",
+          "topic_reading": "人事",
+          "heading_reading": "人事占第二",
+          "inscribed_number_reading": "二",
+          "inscribed_number_value": 2,
+          "number_is_original_inscription": true,
+          "location": {
+            "physical_pdf_page": 28,
+            "zero_based_page_index": 27,
+            "image_side": "L",
+            "main_column_from_right": 2
+          },
+          "body_opening_location": {
+            "physical_pdf_page": 28,
+            "zero_based_page_index": 27,
+            "image_side": "L",
+            "main_column_from_right": 3
+          },
+          "current_visual_verification": true,
+          "confidence": "clear"
+        },
+        {
+          "occurrence_id": "K03",
+          "topic_reading": "家宅",
+          "heading_reading": "家宅占第三",
+          "inscribed_number_reading": "三",
+          "inscribed_number_value": 3,
+          "number_is_original_inscription": true,
+          "location": {
+            "physical_pdf_page": 30,
+            "zero_based_page_index": 29,
+            "image_side": "R",
+            "main_column_from_right": 8
+          },
+          "body_opening_location": {
+            "physical_pdf_page": 30,
+            "zero_based_page_index": 29,
+            "image_side": "R",
+            "main_column_from_right": 9
+          },
+          "current_visual_verification": true,
+          "confidence": "clear"
+        },
+        {
+          "occurrence_id": "K04",
+          "topic_reading": "婚姻",
+          "heading_reading": "婚姻占第四",
+          "inscribed_number_reading": "四",
+          "inscribed_number_value": 4,
+          "number_is_original_inscription": true,
+          "location": {
+            "physical_pdf_page": 30,
+            "zero_based_page_index": 29,
+            "image_side": "L",
+            "main_column_from_right": 3
+          },
+          "body_opening_location": {
+            "physical_pdf_page": 30,
+            "zero_based_page_index": 29,
+            "image_side": "L",
+            "main_column_from_right": 4
+          },
+          "current_visual_verification": true,
+          "confidence": "clear"
+        },
+        {
+          "occurrence_id": "K05",
+          "topic_reading": "入學",
+          "heading_reading": "入學占第五",
+          "inscribed_number_reading": "五",
+          "inscribed_number_value": 5,
+          "number_is_original_inscription": true,
+          "location": {
+            "physical_pdf_page": 30,
+            "zero_based_page_index": 29,
+            "image_side": "L",
+            "main_column_from_right": 7
+          },
+          "body_opening_location": {
+            "physical_pdf_page": 30,
+            "zero_based_page_index": 29,
+            "image_side": "L",
+            "main_column_from_right": 8
+          },
+          "current_visual_verification": true,
+          "confidence": "clear"
+        },
+        {
+          "occurrence_id": "K06",
+          "topic_reading": "生產",
+          "heading_reading": "生產占第六",
+          "inscribed_number_reading": "六",
+          "inscribed_number_value": 6,
+          "number_is_original_inscription": true,
+          "location": {
+            "physical_pdf_page": 31,
+            "zero_based_page_index": 30,
+            "image_side": "L",
+            "main_column_from_right": 3
+          },
+          "body_opening_location": {
+            "physical_pdf_page": 31,
+            "zero_based_page_index": 30,
+            "image_side": "L",
+            "main_column_from_right": 4
+          },
+          "current_visual_verification": true,
+          "confidence": "clear"
+        },
+        {
+          "occurrence_id": "K07",
+          "topic_reading": "飲食",
+          "heading_reading": "飲食占第七",
+          "inscribed_number_reading": "七",
+          "inscribed_number_value": 7,
+          "number_is_original_inscription": true,
+          "location": {
+            "physical_pdf_page": 32,
+            "zero_based_page_index": 31,
+            "image_side": "R",
+            "main_column_from_right": 2
+          },
+          "body_opening_location": {
+            "physical_pdf_page": 32,
+            "zero_based_page_index": 31,
+            "image_side": "R",
+            "main_column_from_right": 3
+          },
+          "current_visual_verification": true,
+          "confidence": "clear"
+        },
+        {
+          "occurrence_id": "K08",
+          "topic_reading": "求謀",
+          "heading_reading": "求謀占第八",
+          "inscribed_number_reading": "八",
+          "inscribed_number_value": 8,
+          "number_is_original_inscription": true,
+          "location": {
+            "physical_pdf_page": 32,
+            "zero_based_page_index": 31,
+            "image_side": "R",
+            "main_column_from_right": 8
+          },
+          "body_opening_location": {
+            "physical_pdf_page": 32,
+            "zero_based_page_index": 31,
+            "image_side": "R",
+            "main_column_from_right": 9
+          },
+          "current_visual_verification": true,
+          "confidence": "clear"
+        },
+        {
+          "occurrence_id": "K09",
+          "topic_reading": "求名",
+          "heading_reading": "求名占第九",
+          "inscribed_number_reading": "九",
+          "inscribed_number_value": 9,
+          "number_is_original_inscription": true,
+          "location": {
+            "physical_pdf_page": 32,
+            "zero_based_page_index": 31,
+            "image_side": "L",
+            "main_column_from_right": 2
+          },
+          "body_opening_location": {
+            "physical_pdf_page": 32,
+            "zero_based_page_index": 31,
+            "image_side": "L",
+            "main_column_from_right": 3
+          },
+          "current_visual_verification": true,
+          "confidence": "clear"
+        },
+        {
+          "occurrence_id": "K10",
+          "topic_reading": "求財",
+          "heading_reading": "求財占第十",
+          "inscribed_number_reading": "十",
+          "inscribed_number_value": 10,
+          "number_is_original_inscription": true,
+          "location": {
+            "physical_pdf_page": 32,
+            "zero_based_page_index": 31,
+            "image_side": "L",
+            "main_column_from_right": 10
+          },
+          "body_opening_location": {
+            "physical_pdf_page": 33,
+            "zero_based_page_index": 32,
+            "image_side": "R",
+            "main_column_from_right": 1
+          },
+          "current_visual_verification": true,
+          "confidence": "clear"
+        },
+        {
+          "occurrence_id": "K11",
+          "topic_reading": "交易",
+          "heading_reading": "交易占第十一",
+          "inscribed_number_reading": "十一",
+          "inscribed_number_value": 11,
+          "number_is_original_inscription": true,
+          "location": {
+            "physical_pdf_page": 33,
+            "zero_based_page_index": 32,
+            "image_side": "R",
+            "main_column_from_right": 5
+          },
+          "body_opening_location": {
+            "physical_pdf_page": 33,
+            "zero_based_page_index": 32,
+            "image_side": "R",
+            "main_column_from_right": 6
+          },
+          "current_visual_verification": true,
+          "confidence": "clear"
+        },
+        {
+          "occurrence_id": "K12",
+          "topic_reading": "出行",
+          "heading_reading": "出行占第十二",
+          "inscribed_number_reading": "十二",
+          "inscribed_number_value": 12,
+          "number_is_original_inscription": true,
+          "location": {
+            "physical_pdf_page": 33,
+            "zero_based_page_index": 32,
+            "image_side": "R",
+            "main_column_from_right": 9
+          },
+          "body_opening_location": {
+            "physical_pdf_page": 33,
+            "zero_based_page_index": 32,
+            "image_side": "R",
+            "main_column_from_right": 10
+          },
+          "current_visual_verification": true,
+          "confidence": "clear"
+        },
+        {
+          "occurrence_id": "K13",
+          "topic_reading": "行人",
+          "heading_reading": "行人占第十三",
+          "inscribed_number_reading": "十三",
+          "inscribed_number_value": 13,
+          "number_is_original_inscription": true,
+          "location": {
+            "physical_pdf_page": 33,
+            "zero_based_page_index": 32,
+            "image_side": "L",
+            "main_column_from_right": 5
+          },
+          "body_opening_location": {
+            "physical_pdf_page": 33,
+            "zero_based_page_index": 32,
+            "image_side": "L",
+            "main_column_from_right": 6
+          },
+          "current_visual_verification": true,
+          "confidence": "clear"
+        },
+        {
+          "occurrence_id": "K14",
+          "topic_reading": "謁見",
+          "heading_reading": "謁見占第十四",
+          "inscribed_number_reading": "十四",
+          "inscribed_number_value": 14,
+          "number_is_original_inscription": true,
+          "location": {
+            "physical_pdf_page": 33,
+            "zero_based_page_index": 32,
+            "image_side": "L",
+            "main_column_from_right": 10
+          },
+          "body_opening_location": {
+            "physical_pdf_page": 34,
+            "zero_based_page_index": 33,
+            "image_side": "R",
+            "main_column_from_right": 1
+          },
+          "current_visual_verification": true,
+          "confidence": "clear"
+        },
+        {
+          "occurrence_id": "K15",
+          "topic_reading": "失物",
+          "heading_reading": "失物占第十五",
+          "inscribed_number_reading": "十五",
+          "inscribed_number_value": 15,
+          "number_is_original_inscription": true,
+          "location": {
+            "physical_pdf_page": 34,
+            "zero_based_page_index": 33,
+            "image_side": "R",
+            "main_column_from_right": 4
+          },
+          "body_opening_location": {
+            "physical_pdf_page": 34,
+            "zero_based_page_index": 33,
+            "image_side": "R",
+            "main_column_from_right": 5
+          },
+          "current_visual_verification": true,
+          "confidence": "clear"
+        },
+        {
+          "occurrence_id": "K16",
+          "topic_reading": "疾病",
+          "heading_reading": "疾病占第十六",
+          "inscribed_number_reading": "十六",
+          "inscribed_number_value": 16,
+          "number_is_original_inscription": true,
+          "location": {
+            "physical_pdf_page": 34,
+            "zero_based_page_index": 33,
+            "image_side": "L",
+            "main_column_from_right": 9
+          },
+          "body_opening_location": {
+            "physical_pdf_page": 34,
+            "zero_based_page_index": 33,
+            "image_side": "L",
+            "main_column_from_right": 10
+          },
+          "current_visual_verification": true,
+          "confidence": "clear"
+        },
+        {
+          "occurrence_id": "K17",
+          "topic_reading": "官訟",
+          "heading_reading": "官訟占第十七",
+          "inscribed_number_reading": "十七",
+          "inscribed_number_value": 17,
+          "number_is_original_inscription": true,
+          "location": {
+            "physical_pdf_page": 35,
+            "zero_based_page_index": 34,
+            "image_side": "L",
+            "main_column_from_right": 8
+          },
+          "body_opening_location": {
+            "physical_pdf_page": 35,
+            "zero_based_page_index": 34,
+            "image_side": "L",
+            "main_column_from_right": 9
+          },
+          "current_visual_verification": true,
+          "confidence": "clear"
+        },
+        {
+          "occurrence_id": "K18",
+          "topic_reading": "墳墓",
+          "heading_reading": "墳墓占第十八",
+          "inscribed_number_reading": "十八",
+          "inscribed_number_value": 18,
+          "number_is_original_inscription": true,
+          "location": {
+            "physical_pdf_page": 36,
+            "zero_based_page_index": 35,
+            "image_side": "R",
+            "main_column_from_right": 3
+          },
+          "body_opening_location": {
+            "physical_pdf_page": 36,
+            "zero_based_page_index": 35,
+            "image_side": "R",
+            "main_column_from_right": 4
+          },
+          "current_visual_verification": true,
+          "confidence": "clear"
+        }
+      ],
+      "counts": {
+        "title_occurrences": 18,
+        "topic_categories": 18,
+        "distinct_inscribed_number_values": 18,
+        "inscribed_number_range": [
+          1,
+          18
+        ],
+        "number_values_in_order": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "duplicate_titles": [],
+        "duplicate_number_values": [],
+        "unnumbered_topic_headings": [],
+        "skipped_number_values": [],
+        "scope": "仅从本轮连续目验的天時起首至墳墓及结语范围计数；十八题在旧研究已有，本轮是新回执和定点复验，不作十八项新发现"
+      },
+      "critical_sequence": {
+        "marriage_heading": {
+          "physical_pdf_page": 30,
+          "zero_based_page_index": 29,
+          "image_side": "L",
+          "main_column_from_right": 3
+        },
+        "marriage_body_opens": {
+          "physical_pdf_page": 30,
+          "zero_based_page_index": 29,
+          "image_side": "L",
+          "main_column_from_right": 4
+        },
+        "school_heading": {
+          "physical_pdf_page": 30,
+          "zero_based_page_index": 29,
+          "image_side": "L",
+          "main_column_from_right": 7
+        },
+        "school_body_opens": {
+          "physical_pdf_page": 30,
+          "zero_based_page_index": 29,
+          "image_side": "L",
+          "main_column_from_right": 8
+        },
+        "school_continues_through": {
+          "physical_pdf_page": 31,
+          "zero_based_page_index": 30,
+          "image_side": "L",
+          "main_column_from_right": 2
+        },
+        "birth_heading": {
+          "physical_pdf_page": 31,
+          "zero_based_page_index": 30,
+          "image_side": "L",
+          "main_column_from_right": 3
+        },
+        "birth_body_opens": {
+          "physical_pdf_page": 31,
+          "zero_based_page_index": 30,
+          "image_side": "L",
+          "main_column_from_right": 4
+        },
+        "birth_continues_through": {
+          "physical_pdf_page": 32,
+          "zero_based_page_index": 31,
+          "image_side": "R",
+          "main_column_from_right": 1
+        },
+        "food_heading": {
+          "physical_pdf_page": 32,
+          "zero_based_page_index": 31,
+          "image_side": "R",
+          "main_column_from_right": 2
+        },
+        "observation": "婚姻第四后接入學第五；入學正文续物理31页右半及左半第1–2栏；其后始列生產第六并接生产正文，再接飲食第七。未见九州7390498中婚姻后预置的另一生產第五，也未见入學/生產共用第五。",
+        "not_inferred": [
+          "不由不同编次单独断定九州讹误原因",
+          "不据同文断庆应是九州祖本或同一刻版",
+          "不将一实物见证视为已证明独立传承支系"
+        ]
+      },
+      "closing": {
+        "first_number_location": {
+          "physical_pdf_page": 36,
+          "zero_based_page_index": 35,
+          "image_side": "R",
+          "main_column_from_right": 6
+        },
+        "first_number_exact_reading": "十八",
+        "first_number_phrase": "十八章",
+        "first_context_tentative": "右體用之訣〔始？〕以十八章…",
+        "second_number_location": {
+          "physical_pdf_page": 36,
+          "zero_based_page_index": 35,
+          "image_side": "R",
+          "main_column_from_right": 7
+        },
+        "second_number_exact_reading": "十八",
+        "second_number_phrase": "此十八占",
+        "core_numbers_confidence": "clear",
+        "uncertain_character": {
+          "location": {
+            "physical_pdf_page": 36,
+            "zero_based_page_index": 35,
+            "image_side": "R",
+            "main_column_from_right": 6
+          },
+          "position": "之訣後、以十八章前",
+          "tentative_reading": "始",
+          "status": "保留疑读，不用以解释篇章形成；本轮结语关键核验仅定两处十八"
+        },
+        "observation": "本实物可见结语数码为十八/十八；与本轮原题第一至第十八的计数相容。只报读字与计数，不以此校改九州十七/十八。",
+        "remaining_text_scope": "非全文结语逐字校勘；未确定字不隐去疑号。"
+      },
+      "table_of_contents": {
+        "status": "not_established_in_current_scope",
+        "complete_eighteen_item_toc_original_page_obtained": false,
+        "front_pages_checked": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "observed_front_contents": [
+          {
+            "page": 4,
+            "R": "前置附记",
+            "L": "邵康節先生心易梅花數序起首"
+          },
+          {
+            "page": 5,
+            "R": "第一序末",
+            "L": "家傳邵康節先生心易卦數序起首"
+          },
+          {
+            "page": 6,
+            "R": "第二序续",
+            "L": "第二序末及周易卦數起首"
+          },
+          {
+            "page": 7,
+            "R": "卦数、起例正文",
+            "L": "年月日/物數/聲音占等正文"
+          }
+        ],
+        "conclusion": "这四页未见目标十八项目录，不能外推全册无目录；完整十八项本轮由正文逐题实看取得。目录与正文双层映射暂缺，不以研究索引充作原目录。"
+      },
+      "comparison_with_kyushu_B938": {
+        "school_title": "庆应入學第五；九州入學第五。",
+        "birth_title": "庆应生產第六一次；九州生產第五两次，另有入學第五。",
+        "later_numbering": "庆应飲食第七至墳墓第十八；九州飲食第六至墳墓第十七。",
+        "counts": "庆应18题出现/18类别/18编号值；九州19题出现/18类别/17编号值。",
+        "people_away_topic": "庆应原题行人占第十三；不得把对照类名待人改写为该实物原题。",
+        "closing": "庆应两处十八；九州十七/十八差异继续保留。",
+        "causality": "只建立两个实物的本段读字、题序、计数异同；不作祖本、同源层级、增窜、讹植先后判定。"
+      },
+      "old_research_used_only_as_navigation": [
+        "docs/KEIO-WITNESS-PAGE-INDEX-B100.json",
+        "docs/KEIO-CLASSIFICATION-COMPLETENESS-B136.json",
+        "docs/batches/B136-KEIO-CLASSIFICATION-COMPLETENESS.md"
+      ],
+      "limitations": [
+        "未逐字校勘所有正文或附记",
+        "未完整搜索全册目录",
+        "B136的矩阵数字为研究索引，不能代替本轮原题实看",
+        "馆方抄本年代为目录层著录，不由本轮影像自动升级为纸墨或传承鉴定",
+        "本轮新回执不追溯替代此前已撤回或受阻的取得记录",
+        "影像为单一实物的同一官方 PDF；13渲染页不算13见证"
+      ]
+    },
+    "wenming": {
+      "batch": "B939",
+      "reviewer": "late_heading_review",
+      "date": "2026-12-25",
+      "scope": "文明書局1925本的十八类目录、屋舍/婚姻/生產定点衔接、可取得正文标题及结语；正文18题仅11题标题本轮完成目验。",
+      "source": {
+        "id": "MH-S-0004",
+        "title": "梅花易數",
+        "edition": "文明書局本；馆目1925",
+        "owning_institution": "中国国家图书馆",
+        "call_number": "MG/B992.2/25/:1-2",
+        "digital_id": "NLC416-12jh005426-44577",
+        "catalogue_url": "https://commons.wikimedia.org/wiki/File:NLC416-12jh005426-44577_梅花易數.pdf",
+        "catalogue_ref": "turn809913878view0",
+        "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+        "pdf_ref": "turn966807596view0",
+        "pdf_page_count": 232,
+        "physical_identity_status": "既有台账身份及Commons来源元数据；不是本轮新发现实物",
+        "independent_from_kyushu_physical_item": true,
+        "independent_textual_lineage_proven": false,
+        "new_source_records": 0,
+        "new_physical_witnesses_discovered": 0
+      },
+      "column_convention": "每张印页主汉文从右向左计列；不计版心。短录正文开头仅供定位。",
+      "directory_body_mapping": [
+        {
+          "directory_number": 1,
+          "directory_title_raw": "天時占",
+          "directory_heading_raw": "天時占第一",
+          "directory_pdf_zero_index": 5,
+          "directory_printed_locator": "目錄二",
+          "directory_actually_viewed": true,
+          "body_heading_verified_this_batch": true,
+          "body_title_raw": "天時占",
+          "body_heading_raw": "天時占第一",
+          "body_number": 1,
+          "body_pdf_zero_index": 62,
+          "body_physical_page": 63,
+          "body_volume": 2,
+          "body_printed_page": 9,
+          "heading_column_from_right": 9,
+          "body_opening": {
+            "pdf_zero_index": 62,
+            "printed_page": 9,
+            "column_from_right": 10,
+            "fragment": "凡占天時",
+            "actually_viewed": true
+          },
+          "directory_ref": "turn782558491view0",
+          "body_ref": "turn123651503view0"
+        },
+        {
+          "directory_number": 2,
+          "directory_title_raw": "人事占",
+          "directory_heading_raw": "人事占第二",
+          "directory_pdf_zero_index": 5,
+          "directory_printed_locator": "目錄二",
+          "directory_actually_viewed": true,
+          "body_heading_verified_this_batch": false,
+          "body_title_raw": null,
+          "body_heading_raw": null,
+          "body_number": null,
+          "body_pdf_zero_index": null,
+          "body_opening": null,
+          "status": "not_verified_this_batch_do_not_fill_from_directory",
+          "directory_ref": "turn782558491view0"
+        },
+        {
+          "directory_number": 3,
+          "directory_title_raw": "家宅占",
+          "directory_heading_raw": "家宅占第三",
+          "directory_pdf_zero_index": 5,
+          "directory_printed_locator": "目錄二",
+          "directory_actually_viewed": true,
+          "body_heading_verified_this_batch": true,
+          "body_title_raw": "家宅占",
+          "body_heading_raw": "家宅占第三",
+          "body_number": 3,
+          "body_pdf_zero_index": 65,
+          "body_physical_page": 66,
+          "body_volume": 2,
+          "body_printed_page": 12,
+          "heading_column_from_right": 1,
+          "body_opening": {
+            "pdf_zero_index": 65,
+            "printed_page": 12,
+            "column_from_right": 2,
+            "fragment": "凡占家宅",
+            "actually_viewed": true
+          },
+          "directory_ref": "turn782558491view0",
+          "body_ref": "turn637223889view1"
+        },
+        {
+          "directory_number": 4,
+          "directory_title_raw": "屋舍占",
+          "directory_heading_raw": "屋舍占第四",
+          "directory_pdf_zero_index": 5,
+          "directory_printed_locator": "目錄二",
+          "directory_actually_viewed": true,
+          "body_heading_verified_this_batch": true,
+          "body_title_raw": "屋舍占",
+          "body_heading_raw": "屋舍占第四",
+          "body_number": 4,
+          "body_pdf_zero_index": 65,
+          "body_physical_page": 66,
+          "body_volume": 2,
+          "body_printed_page": 12,
+          "heading_column_from_right": 5,
+          "body_opening": {
+            "pdf_zero_index": 65,
+            "printed_page": 12,
+            "column_from_right": 6,
+            "fragment": "凡占屋舍",
+            "actually_viewed": true
+          },
+          "directory_ref": "turn782558491view0",
+          "body_ref": "turn637223889view1"
+        },
+        {
+          "directory_number": 5,
+          "directory_title_raw": "婚姻占",
+          "directory_heading_raw": "婚姻占第五",
+          "directory_pdf_zero_index": 5,
+          "directory_printed_locator": "目錄二",
+          "directory_actually_viewed": true,
+          "body_heading_verified_this_batch": true,
+          "body_title_raw": "婚姻占",
+          "body_heading_raw": "婚姻占第五",
+          "body_number": 5,
+          "body_pdf_zero_index": 65,
+          "body_physical_page": 66,
+          "body_volume": 2,
+          "body_printed_page": 12,
+          "heading_column_from_right": 8,
+          "body_opening": {
+            "pdf_zero_index": 65,
+            "printed_page": 12,
+            "column_from_right": 9,
+            "fragment": "占婚姻",
+            "actually_viewed": true
+          },
+          "directory_ref": "turn782558491view0",
+          "body_ref": "turn637223889view1"
+        },
+        {
+          "directory_number": 6,
+          "directory_title_raw": "生產占",
+          "directory_heading_raw": "生產占第六",
+          "directory_pdf_zero_index": 6,
+          "directory_printed_locator": "目錄三",
+          "directory_actually_viewed": true,
+          "body_heading_verified_this_batch": true,
+          "body_title_raw": "生產占",
+          "body_heading_raw": "生產占第六",
+          "body_number": 6,
+          "body_pdf_zero_index": 66,
+          "body_physical_page": 67,
+          "body_volume": 2,
+          "body_printed_page": 13,
+          "heading_column_from_right": 4,
+          "body_opening": {
+            "pdf_zero_index": 66,
+            "printed_page": 13,
+            "column_from_right": 5,
+            "fragment": "占生產",
+            "actually_viewed": true
+          },
+          "directory_ref": "turn912732822view3",
+          "body_ref": "turn912732822view1"
+        },
+        {
+          "directory_number": 7,
+          "directory_title_raw": "飲食占",
+          "directory_heading_raw": "飲食占第七",
+          "directory_pdf_zero_index": 6,
+          "directory_printed_locator": "目錄三",
+          "directory_actually_viewed": true,
+          "body_heading_verified_this_batch": true,
+          "body_title_raw": "飲食占",
+          "body_heading_raw": "飲食占第七",
+          "body_number": 7,
+          "body_pdf_zero_index": 66,
+          "body_physical_page": 67,
+          "body_volume": 2,
+          "body_printed_page": 13,
+          "heading_column_from_right": 11,
+          "body_opening": {
+            "pdf_zero_index": 66,
+            "printed_page": 13,
+            "column_from_right": 12,
+            "fragment": "凡占飲食",
+            "actually_viewed": true
+          },
+          "directory_ref": "turn912732822view3",
+          "body_ref": "turn912732822view1"
+        },
+        {
+          "directory_number": 8,
+          "directory_title_raw": "求謀占",
+          "directory_heading_raw": "求謀占第八",
+          "directory_pdf_zero_index": 6,
+          "directory_printed_locator": "目錄三",
+          "directory_actually_viewed": true,
+          "body_heading_verified_this_batch": true,
+          "body_title_raw": "求謀占",
+          "body_heading_raw": "求謀占第八",
+          "body_number": 8,
+          "body_pdf_zero_index": 67,
+          "body_physical_page": 68,
+          "body_volume": 2,
+          "body_printed_page": 14,
+          "heading_column_from_right": 5,
+          "body_opening": {
+            "pdf_zero_index": 67,
+            "printed_page": 14,
+            "column_from_right": 6,
+            "fragment": "占求謀",
+            "actually_viewed": true
+          },
+          "directory_ref": "turn912732822view3",
+          "body_ref": "turn912732822view2"
+        },
+        {
+          "directory_number": 9,
+          "directory_title_raw": "求名占",
+          "directory_heading_raw": "求名占第九",
+          "directory_pdf_zero_index": 6,
+          "directory_printed_locator": "目錄三",
+          "directory_actually_viewed": true,
+          "body_heading_verified_this_batch": true,
+          "body_title_raw": "求名占",
+          "body_heading_raw": "求名占第九",
+          "body_number": 9,
+          "body_pdf_zero_index": 67,
+          "body_physical_page": 68,
+          "body_volume": 2,
+          "body_printed_page": 14,
+          "heading_column_from_right": 8,
+          "body_opening": {
+            "pdf_zero_index": 67,
+            "printed_page": 14,
+            "column_from_right": 9,
+            "fragment": "凡占求名",
+            "actually_viewed": true
+          },
+          "directory_ref": "turn912732822view3",
+          "body_ref": "turn912732822view2"
+        },
+        {
+          "directory_number": 10,
+          "directory_title_raw": "求財占",
+          "directory_heading_raw": "求財占第十",
+          "directory_pdf_zero_index": 6,
+          "directory_printed_locator": "目錄三",
+          "directory_actually_viewed": true,
+          "body_heading_verified_this_batch": false,
+          "body_title_raw": null,
+          "body_heading_raw": null,
+          "body_number": null,
+          "body_pdf_zero_index": null,
+          "body_opening": null,
+          "status": "not_verified_this_batch_do_not_fill_from_directory",
+          "directory_ref": "turn912732822view3"
+        },
+        {
+          "directory_number": 11,
+          "directory_title_raw": "交易占",
+          "directory_heading_raw": "交易占第十一",
+          "directory_pdf_zero_index": 6,
+          "directory_printed_locator": "目錄三",
+          "directory_actually_viewed": true,
+          "body_heading_verified_this_batch": false,
+          "body_title_raw": null,
+          "body_heading_raw": null,
+          "body_number": null,
+          "body_pdf_zero_index": null,
+          "body_opening": null,
+          "status": "not_verified_this_batch_do_not_fill_from_directory",
+          "directory_ref": "turn912732822view3"
+        },
+        {
+          "directory_number": 12,
+          "directory_title_raw": "出行占",
+          "directory_heading_raw": "出行占第十二",
+          "directory_pdf_zero_index": 6,
+          "directory_printed_locator": "目錄三",
+          "directory_actually_viewed": true,
+          "body_heading_verified_this_batch": false,
+          "body_title_raw": null,
+          "body_heading_raw": null,
+          "body_number": null,
+          "body_pdf_zero_index": null,
+          "body_opening": null,
+          "status": "not_verified_this_batch_do_not_fill_from_directory",
+          "directory_ref": "turn912732822view3"
+        },
+        {
+          "directory_number": 13,
+          "directory_title_raw": "行人占",
+          "directory_heading_raw": "行人占第十三",
+          "directory_pdf_zero_index": 6,
+          "directory_printed_locator": "目錄三",
+          "directory_actually_viewed": true,
+          "body_heading_verified_this_batch": false,
+          "body_title_raw": null,
+          "body_heading_raw": null,
+          "body_number": null,
+          "body_pdf_zero_index": null,
+          "body_opening": null,
+          "status": "not_verified_this_batch_do_not_fill_from_directory",
+          "directory_ref": "turn912732822view3"
+        },
+        {
+          "directory_number": 14,
+          "directory_title_raw": "謁見占",
+          "directory_heading_raw": "謁見占第十四",
+          "directory_pdf_zero_index": 6,
+          "directory_printed_locator": "目錄三",
+          "directory_actually_viewed": true,
+          "body_heading_verified_this_batch": false,
+          "body_title_raw": null,
+          "body_heading_raw": null,
+          "body_number": null,
+          "body_pdf_zero_index": null,
+          "body_opening": null,
+          "status": "not_verified_this_batch_do_not_fill_from_directory",
+          "directory_ref": "turn912732822view3"
+        },
+        {
+          "directory_number": 15,
+          "directory_title_raw": "失物占",
+          "directory_heading_raw": "失物占第十五",
+          "directory_pdf_zero_index": 6,
+          "directory_printed_locator": "目錄三",
+          "directory_actually_viewed": true,
+          "body_heading_verified_this_batch": false,
+          "body_title_raw": null,
+          "body_heading_raw": null,
+          "body_number": null,
+          "body_pdf_zero_index": null,
+          "body_opening": {
+            "pdf_zero_index": 70,
+            "printed_page": 17,
+            "column_from_right": 1,
+            "fragment": "占失物",
+            "actually_viewed": true,
+            "heading_on_preceding_page_not_obtained": true,
+            "ref": "turn752643044view0"
+          },
+          "status": "not_verified_this_batch_do_not_fill_from_directory",
+          "directory_ref": "turn912732822view3"
+        },
+        {
+          "directory_number": 16,
+          "directory_title_raw": "疾病占",
+          "directory_heading_raw": "疾病占第十六",
+          "directory_pdf_zero_index": 6,
+          "directory_printed_locator": "目錄三",
+          "directory_actually_viewed": true,
+          "body_heading_verified_this_batch": true,
+          "body_title_raw": "疾病占",
+          "body_heading_raw": "疾病占第十六",
+          "body_number": 16,
+          "body_pdf_zero_index": 70,
+          "body_physical_page": 71,
+          "body_volume": 2,
+          "body_printed_page": 17,
+          "heading_column_from_right": 11,
+          "body_opening": {
+            "pdf_zero_index": 70,
+            "printed_page": 17,
+            "column_from_right": 12,
+            "fragment": "凡占疾病",
+            "actually_viewed": true
+          },
+          "directory_ref": "turn912732822view3",
+          "body_ref": "turn752643044view0"
+        },
+        {
+          "directory_number": 17,
+          "directory_title_raw": "官訟占",
+          "directory_heading_raw": "官訟占第十七",
+          "directory_pdf_zero_index": 6,
+          "directory_printed_locator": "目錄三",
+          "directory_actually_viewed": true,
+          "body_heading_verified_this_batch": true,
+          "body_title_raw": "官訟占",
+          "body_heading_raw": "官訟占第十七",
+          "body_number": 17,
+          "body_pdf_zero_index": 72,
+          "body_physical_page": 73,
+          "body_volume": 2,
+          "body_printed_page": 19,
+          "heading_column_from_right": 11,
+          "body_opening": {
+            "pdf_zero_index": 72,
+            "printed_page": 19,
+            "column_from_right": 12,
+            "fragment": "占官訟",
+            "actually_viewed": true
+          },
+          "directory_ref": "turn912732822view3",
+          "body_ref": "turn752643044view2"
+        },
+        {
+          "directory_number": 18,
+          "directory_title_raw": "墳墓占",
+          "directory_heading_raw": "墳墓占第十八",
+          "directory_pdf_zero_index": 6,
+          "directory_printed_locator": "目錄三",
+          "directory_actually_viewed": true,
+          "body_heading_verified_this_batch": true,
+          "body_title_raw": "墳墓占",
+          "body_heading_raw": "墳墓占第十八",
+          "body_number": 18,
+          "body_pdf_zero_index": 73,
+          "body_physical_page": 74,
+          "body_volume": 2,
+          "body_printed_page": 20,
+          "heading_column_from_right": 4,
+          "body_opening": {
+            "pdf_zero_index": 73,
+            "printed_page": 20,
+            "column_from_right": 5,
+            "fragment": "占墳墓",
+            "actually_viewed": true
+          },
+          "directory_ref": "turn912732822view3",
+          "body_ref": "turn637223889view2"
+        }
+      ],
+      "coverage": {
+        "directory_entries_read": 18,
+        "body_headings_read": 11,
+        "unverified_body_heading_directory_numbers": [
+          2,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "body_openings_read": 12,
+        "distinct_images_actually_viewed": 11,
+        "pdf_zero_indices_viewed": [
+          5,
+          6,
+          62,
+          63,
+          65,
+          66,
+          67,
+          70,
+          71,
+          72,
+          73
+        ],
+        "missing_body_pdf_zero_indices": [
+          64,
+          68,
+          69
+        ],
+        "whole_18_topic_body_chain_verified": false,
+        "all_232_pdf_pages_read_this_batch": false,
+        "complete_text_collation": false,
+        "new_historical_page_coverage": 0,
+        "historical_coverage_not_reasserted_as_current_reading": true
+      },
+      "target_boundary": {
+        "continuous_window_pdf_zero_indices": [
+          65,
+          66,
+          67
+        ],
+        "printed_window": "卷二印12–14",
+        "sequence_as_seen": [
+          "家宅占第三",
+          "屋舍占第四",
+          "婚姻占第五",
+          "生產占第六",
+          "飲食占第七",
+          "求謀占第八",
+          "求名占第九"
+        ],
+        "production_heading_occurrences_in_this_window": 1,
+        "production_heading_number_in_this_window": 6,
+        "production_body_opening": "占生產以體為母",
+        "production_body_opening_locator": "卷二印13，PDF零基66，第5主文列",
+        "ruxue_heading_in_directory": false,
+        "ruxue_heading_in_continuous_target_window": false,
+        "limit": "未把局部未见入學扩成全书绝无入學；未核中段3页，不能宣称整组正文全无重题。目录与正文局部所见屋舍，不证明历史上由它替换入學的事件或方向。"
+      },
+      "closing": {
+        "pdf_zero_index": 73,
+        "physical_page": 74,
+        "volume": 2,
+        "printed_page": 20,
+        "ref": "turn637223889view2",
+        "number_occurrences": [
+          {
+            "column_from_right": 7,
+            "local_order": 1,
+            "number": 18,
+            "counter": "章",
+            "anchor": "始以十八章占例"
+          },
+          {
+            "column_from_right": 7,
+            "local_order": 2,
+            "number": 18,
+            "counter": "占",
+            "anchor": "豈止十八占而已乎"
+          },
+          {
+            "column_from_right": 8,
+            "local_order": 3,
+            "number": 18,
+            "counter": "占",
+            "anchor": "然此十八占乃大事之切要者"
+          }
+        ],
+        "short_text_without_printed_punctuation": [
+          "右用體之訣始以十八章占例以示後學之法則然庶務之多豈止十八占而已乎",
+          "然此十八占乃大事之切要者占者以類而推之可也"
+        ],
+        "word_order_note": "原页为右用體之訣，保留用體次序，不改为體用。",
+        "chapter_count_stated": 18,
+        "occupation_count_stated": 18,
+        "number_occurrence_count": 3,
+        "subsequent_heading": "三要靈應篇序",
+        "subsequent_heading_column_from_right": 9,
+        "limit": "末段均为十八，并不据此判文明本编者有意校改九州本，或确认任何直接传承关系。"
+      },
+      "comparison_limits": [
+        "目录集合与九州不同：文明列屋舍而目录未列入學；这是观察到的集合差异，不是历史替换方向。",
+        "文明原目录行人占，九州原目录待人占；题名字面差异必须保留，尚不能不加说明地视为语义完全等价。",
+        "本轮正文全18未完，7题标题未得图；失物只见正文起点，不把第十五编号由目录补入。",
+        "生产题在已核连续印12–14窗口只见一次且标第六；不得外推全书无同题。",
+        "新回执复核既有见证，不计新古本或独立传承；旧B162和其他历史观察不是本轮已读证据。"
+      ],
+      "image_receipts": [
+        {
+          "zero_index": 63,
+          "ref": "turn637223889view0",
+          "mimeType": "image/jpeg",
+          "filename": "wenming-index-063.jpg",
+          "bytes": 184877,
+          "sha256": "db802c766d8d0efd83521e61e98f7a84e9573635bb8edfcf9f0b4e2c893363d3",
+          "physical_page": 64,
+          "actually_viewed": true,
+          "retrieved_this_batch": true,
+          "source_id": "MH-S-0004",
+          "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+          "receipt_kind": "web_rendered_screenshot_bytes_not_original_pdf",
+          "new_historical_page_coverage": false
+        },
+        {
+          "zero_index": 65,
+          "ref": "turn637223889view1",
+          "mimeType": "image/jpeg",
+          "filename": "wenming-index-065.jpg",
+          "bytes": 132196,
+          "sha256": "f175957352734ce38a0792234b108f906ba0b80b6bcd49d9e9d19a54c6115808",
+          "physical_page": 66,
+          "actually_viewed": true,
+          "retrieved_this_batch": true,
+          "source_id": "MH-S-0004",
+          "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+          "receipt_kind": "web_rendered_screenshot_bytes_not_original_pdf",
+          "new_historical_page_coverage": false
+        },
+        {
+          "zero_index": 73,
+          "ref": "turn637223889view2",
+          "mimeType": "image/jpeg",
+          "filename": "wenming-index-073.jpg",
+          "bytes": 140251,
+          "sha256": "100abcb8f3197ca1208c9764f4595f698185016e75c9f8c8f6b67f462415b737",
+          "physical_page": 74,
+          "actually_viewed": true,
+          "retrieved_this_batch": true,
+          "source_id": "MH-S-0004",
+          "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+          "receipt_kind": "web_rendered_screenshot_bytes_not_original_pdf",
+          "new_historical_page_coverage": false
+        },
+        {
+          "zero_index": 66,
+          "ref": "turn912732822view1",
+          "mimeType": "image/jpeg",
+          "filename": "wenming-index-066.jpg",
+          "bytes": 137652,
+          "sha256": "3b254507be30db3963414917026265c92d4ff0215b2827f6a634fdaf85b40dd6",
+          "physical_page": 67,
+          "actually_viewed": true,
+          "retrieved_this_batch": true,
+          "source_id": "MH-S-0004",
+          "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+          "receipt_kind": "web_rendered_screenshot_bytes_not_original_pdf",
+          "new_historical_page_coverage": false
+        },
+        {
+          "zero_index": 67,
+          "ref": "turn912732822view2",
+          "mimeType": "image/jpeg",
+          "filename": "wenming-index-067.jpg",
+          "bytes": 135411,
+          "sha256": "5b596f3ac37d3712ad9e7a64930ce60c104280f8b24caa063736145a6d878d61",
+          "physical_page": 68,
+          "actually_viewed": true,
+          "retrieved_this_batch": true,
+          "source_id": "MH-S-0004",
+          "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+          "receipt_kind": "web_rendered_screenshot_bytes_not_original_pdf",
+          "new_historical_page_coverage": false
+        },
+        {
+          "zero_index": 6,
+          "ref": "turn912732822view3",
+          "mimeType": "image/jpeg",
+          "filename": "wenming-index-006.jpg",
+          "bytes": 90410,
+          "sha256": "84de556eae9c6463007c320d1f62f7a7cdae451af9df3ec08c6c6746f1aa10a4",
+          "physical_page": 7,
+          "actually_viewed": true,
+          "retrieved_this_batch": true,
+          "source_id": "MH-S-0004",
+          "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+          "receipt_kind": "web_rendered_screenshot_bytes_not_original_pdf",
+          "new_historical_page_coverage": false
+        },
+        {
+          "zero_index": 5,
+          "ref": "turn782558491view0",
+          "mimeType": "image/png",
+          "filename": "wenming-index-005.png",
+          "bytes": 232714,
+          "sha256": "2d10f418e8365aa7384776dcec3f40002e9e141a7beae509f0437dffc8e3be4b",
+          "physical_page": 6,
+          "actually_viewed": true,
+          "retrieved_this_batch": true,
+          "source_id": "MH-S-0004",
+          "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+          "receipt_kind": "web_rendered_screenshot_bytes_not_original_pdf",
+          "new_historical_page_coverage": false
+        },
+        {
+          "zero_index": 62,
+          "ref": "turn123651503view0",
+          "mimeType": "image/png",
+          "filename": "wenming-index-062.png",
+          "bytes": 342482,
+          "sha256": "0a2d7d58af26721618b96b1359405fd7c58e2940b49e94c31a4144883ab23730",
+          "physical_page": 63,
+          "actually_viewed": true,
+          "retrieved_this_batch": true,
+          "source_id": "MH-S-0004",
+          "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+          "receipt_kind": "web_rendered_screenshot_bytes_not_original_pdf",
+          "new_historical_page_coverage": false
+        },
+        {
+          "zero_index": 70,
+          "ref": "turn752643044view0",
+          "mimeType": "image/jpeg",
+          "filename": "wenming-index-070.jpg",
+          "bytes": 161994,
+          "sha256": "8ed95b01755deefb02d629efda2e20b0e07333aa5426368b363f9c56167f94c8",
+          "physical_page": 71,
+          "actually_viewed": true,
+          "retrieved_this_batch": true,
+          "source_id": "MH-S-0004",
+          "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+          "receipt_kind": "web_rendered_screenshot_bytes_not_original_pdf",
+          "new_historical_page_coverage": false
+        },
+        {
+          "zero_index": 71,
+          "ref": "turn752643044view1",
+          "mimeType": "image/jpeg",
+          "filename": "wenming-index-071.jpg",
+          "bytes": 177028,
+          "sha256": "17972924ba7ff92173d13ba49f36d887161ece87fcd2d8e71213288c5a8cc73b",
+          "physical_page": 72,
+          "actually_viewed": true,
+          "retrieved_this_batch": true,
+          "source_id": "MH-S-0004",
+          "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+          "receipt_kind": "web_rendered_screenshot_bytes_not_original_pdf",
+          "new_historical_page_coverage": false
+        },
+        {
+          "zero_index": 72,
+          "ref": "turn752643044view2",
+          "mimeType": "image/jpeg",
+          "filename": "wenming-index-072.jpg",
+          "bytes": 163194,
+          "sha256": "5088ead52bc5f9261d04f278e58d100a2f490a38f1a6e84d3ebd392f4d375b96",
+          "physical_page": 73,
+          "actually_viewed": true,
+          "retrieved_this_batch": true,
+          "source_id": "MH-S-0004",
+          "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+          "receipt_kind": "web_rendered_screenshot_bytes_not_original_pdf",
+          "new_historical_page_coverage": false
+        }
+      ],
+      "access_failures": [
+        {
+          "route": "direct urllib HTTPS original PDF",
+          "result": "HTTP 403 Forbidden",
+          "original_pdf_downloaded": false,
+          "retry_performed": false
+        },
+        {
+          "route": "web PDF screenshot",
+          "pdf_zero_index": 64,
+          "ref": "turn912732822view0",
+          "result": "Internal Error; no image"
+        },
+        {
+          "route": "web PDF screenshot",
+          "pdf_zero_index": 68,
+          "ref": "turn123651503view1",
+          "result": "Internal Error; no image"
+        },
+        {
+          "route": "web PDF screenshot",
+          "pdf_zero_index": 69,
+          "ref": "turn123651503view2",
+          "result": "Internal Error; no image"
+        },
+        {
+          "route": "Commons public file viewer",
+          "physical_page": 65,
+          "ref": "turn358533444view0",
+          "result": "Internal Error; no target image"
+        },
+        {
+          "route": "Commons public thumbnail template derived from observed page1 URL",
+          "physical_pages": [
+            65,
+            69,
+            70
+          ],
+          "refs": [
+            "turn625383780view0",
+            "turn625383780view1",
+            "turn625383780view2"
+          ],
+          "result": "Internal Error for all three; no images; stopped attempts"
+        }
+      ],
+      "non_target_access": {
+        "probe_thumbnail_ref": "turn710180028view0",
+        "probe_physical_page": 1,
+        "image_returned_but_not_viewed": true,
+        "not_counted_as_coverage": true
+      },
+      "review_status": "independent_image_reading_done; root has independently viewed directory 5/6, body65/66 and closing73 per parent report; full body heading chain blocked at3pages",
+      "literal_directory_comparison": {
+        "kyushu_source": "B938 directory_body_mapping; already verified in preceding package",
+        "exact_title_intersection_count": 16,
+        "only_kyushu": [
+          "入學占",
+          "待人占"
+        ],
+        "only_wenming": [
+          "屋舍占",
+          "行人占"
+        ],
+        "semantic_normalization_performed": false
+      }
+    }
+  },
+  "keio_page_render_receipts": [
+    {
+      "physical_page": 4,
+      "zero_based_page_index": 3,
+      "bytes": 4135349,
+      "sha256": "80b5440ae7c67403a7b0373eb75342e770e3ae100617ae816c2c04c17cd81dc3",
+      "render_dpi": 160,
+      "actually_viewed": true,
+      "review_method": "current-turn direct visual inspection of original official PDF page rendered with pdftoppm; no OCR substitution",
+      "receipt_kind": "local_render_of_verified_official_pdf",
+      "source_id": "MH-S-0036",
+      "original_pdf_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+      "new_historical_page_coverage": false
+    },
+    {
+      "physical_page": 5,
+      "zero_based_page_index": 4,
+      "bytes": 3809379,
+      "sha256": "019104517a463103a5372231b395ff8e2af21274dfaf55525ff120d3c8143ee1",
+      "render_dpi": 160,
+      "actually_viewed": true,
+      "review_method": "current-turn direct visual inspection of original official PDF page rendered with pdftoppm; no OCR substitution",
+      "receipt_kind": "local_render_of_verified_official_pdf",
+      "source_id": "MH-S-0036",
+      "original_pdf_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+      "new_historical_page_coverage": false
+    },
+    {
+      "physical_page": 6,
+      "zero_based_page_index": 5,
+      "bytes": 3900847,
+      "sha256": "2ce73e865c1898a85d020f50d59a72e04692eb9c8622cca5ae31808c0f5b794d",
+      "render_dpi": 160,
+      "actually_viewed": true,
+      "review_method": "current-turn direct visual inspection of original official PDF page rendered with pdftoppm; no OCR substitution",
+      "receipt_kind": "local_render_of_verified_official_pdf",
+      "source_id": "MH-S-0036",
+      "original_pdf_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+      "new_historical_page_coverage": false
+    },
+    {
+      "physical_page": 7,
+      "zero_based_page_index": 6,
+      "bytes": 3533318,
+      "sha256": "6f2e248fa1f97dbd7aa6cf8f44c10d5ff5bbefa8ff080f164e150b3083fbe02e",
+      "render_dpi": 160,
+      "actually_viewed": true,
+      "review_method": "current-turn direct visual inspection of original official PDF page rendered with pdftoppm; no OCR substitution",
+      "receipt_kind": "local_render_of_verified_official_pdf",
+      "source_id": "MH-S-0036",
+      "original_pdf_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+      "new_historical_page_coverage": false
+    },
+    {
+      "physical_page": 28,
+      "zero_based_page_index": 27,
+      "bytes": 3728020,
+      "sha256": "ca8dfcc7ba423b8b712f323a3c22609e2000b022a3d8eb17fc0e511ffa054965",
+      "render_dpi": 160,
+      "actually_viewed": true,
+      "review_method": "current-turn direct visual inspection of original official PDF page rendered with pdftoppm; no OCR substitution",
+      "receipt_kind": "local_render_of_verified_official_pdf",
+      "source_id": "MH-S-0036",
+      "original_pdf_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+      "new_historical_page_coverage": false
+    },
+    {
+      "physical_page": 29,
+      "zero_based_page_index": 28,
+      "bytes": 3761420,
+      "sha256": "7c67852b2d6d98818f8c4d8b72743abaabb3f9201d6041eeed52fd8721246ff3",
+      "render_dpi": 160,
+      "actually_viewed": true,
+      "review_method": "current-turn direct visual inspection of original official PDF page rendered with pdftoppm; no OCR substitution",
+      "receipt_kind": "local_render_of_verified_official_pdf",
+      "source_id": "MH-S-0036",
+      "original_pdf_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+      "new_historical_page_coverage": false
+    },
+    {
+      "physical_page": 30,
+      "zero_based_page_index": 29,
+      "bytes": 3370988,
+      "sha256": "81299a8105c7af8587b94112f0d066412ff09b509d816b82a306b0fdd93ffe5c",
+      "render_dpi": 160,
+      "actually_viewed": true,
+      "review_method": "current-turn direct visual inspection of original official PDF page rendered with pdftoppm; no OCR substitution",
+      "receipt_kind": "local_render_of_verified_official_pdf",
+      "source_id": "MH-S-0036",
+      "original_pdf_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+      "new_historical_page_coverage": false
+    },
+    {
+      "physical_page": 31,
+      "zero_based_page_index": 30,
+      "bytes": 3661813,
+      "sha256": "1056b20e0cc918209e073d62c4ae905e9cf879eadbb2f2bb8fce9899c41fdd58",
+      "render_dpi": 160,
+      "actually_viewed": true,
+      "review_method": "current-turn direct visual inspection of original official PDF page rendered with pdftoppm; no OCR substitution",
+      "receipt_kind": "local_render_of_verified_official_pdf",
+      "source_id": "MH-S-0036",
+      "original_pdf_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+      "new_historical_page_coverage": false
+    },
+    {
+      "physical_page": 32,
+      "zero_based_page_index": 31,
+      "bytes": 3349393,
+      "sha256": "41b98ccb53cf793127fe2981a0d7bb319f09c1c53a03f2ca9e678a9fe509fbe9",
+      "render_dpi": 160,
+      "actually_viewed": true,
+      "review_method": "current-turn direct visual inspection of original official PDF page rendered with pdftoppm; no OCR substitution",
+      "receipt_kind": "local_render_of_verified_official_pdf",
+      "source_id": "MH-S-0036",
+      "original_pdf_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+      "new_historical_page_coverage": false
+    },
+    {
+      "physical_page": 33,
+      "zero_based_page_index": 32,
+      "bytes": 3388909,
+      "sha256": "fce2c6eb280c2c934eb85a2a3666cdd01fb129ad17b6a64efcb098a78e013ddc",
+      "render_dpi": 160,
+      "actually_viewed": true,
+      "review_method": "current-turn direct visual inspection of original official PDF page rendered with pdftoppm; no OCR substitution",
+      "receipt_kind": "local_render_of_verified_official_pdf",
+      "source_id": "MH-S-0036",
+      "original_pdf_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+      "new_historical_page_coverage": false
+    },
+    {
+      "physical_page": 34,
+      "zero_based_page_index": 33,
+      "bytes": 3874409,
+      "sha256": "46becb69483de74335f46956b260cb78f193f778698548d1109c1bedf7790ee4",
+      "render_dpi": 160,
+      "actually_viewed": true,
+      "review_method": "current-turn direct visual inspection of original official PDF page rendered with pdftoppm; no OCR substitution",
+      "receipt_kind": "local_render_of_verified_official_pdf",
+      "source_id": "MH-S-0036",
+      "original_pdf_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+      "new_historical_page_coverage": false
+    },
+    {
+      "physical_page": 35,
+      "zero_based_page_index": 34,
+      "bytes": 3974130,
+      "sha256": "0ca3b4454dc826bd290595f3220398e9e5f82411a507f76508ffc31a2f14d555",
+      "render_dpi": 160,
+      "actually_viewed": true,
+      "review_method": "current-turn direct visual inspection of original official PDF page rendered with pdftoppm; no OCR substitution",
+      "receipt_kind": "local_render_of_verified_official_pdf",
+      "source_id": "MH-S-0036",
+      "original_pdf_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+      "new_historical_page_coverage": false
+    },
+    {
+      "physical_page": 36,
+      "zero_based_page_index": 35,
+      "bytes": 3497574,
+      "sha256": "c81ab202918c0d5e837f419b070070f7f7250112e2f72c1519b122d4025fdd5e",
+      "render_dpi": 160,
+      "actually_viewed": true,
+      "review_method": "current-turn direct visual inspection of original official PDF page rendered with pdftoppm; no OCR substitution",
+      "receipt_kind": "local_render_of_verified_official_pdf",
+      "source_id": "MH-S-0036",
+      "original_pdf_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+      "new_historical_page_coverage": false
+    }
+  ],
+  "root_independent_review": {
+    "keio_physical_pages_actually_viewed": [
+      30,
+      31,
+      33,
+      34,
+      36
+    ],
+    "wenming_pdf_zero_indices_actually_viewed": [
+      5,
+      6,
+      65,
+      66,
+      73
+    ],
+    "unique_pages": 10,
+    "subset_of_peer_page_union_not_additional_coverage": true,
+    "observations": "根代理确认庆应入學第五/生產第六、行人十三及结语两十八；文明目录差项、印12–13关键链和印20三十八及用體原次序。",
+    "display_incident": "首次并列输出庆应30/31/36时仅30显示，另两图输出被省略；随即分别重开31及36成功，仅成功实看各计一次。",
+    "not_claimed": "根代理未独自再读全部24页；连续18题/11题逐项原图记录由各独立审读者提供，终审另对照数据与已看关键页。"
+  },
+  "comparisons": [
+    {
+      "id": "C01",
+      "feature": "本组类别及题号",
+      "kyushu": "18类，19次题名，17个编号值；入學/生產同第五，生產重出。",
+      "keio": "18类、18次题名、18个原编号值；第一至第十八各一次。",
+      "wenming": "目录18条顺号；正文实核11题，7题未核，不能以目录补齐。"
+    },
+    {
+      "id": "C02",
+      "feature": "家宅至生產的连续窗口",
+      "kyushu": "家宅第三→婚姻第四→生產第五(第一次)→入學第五→生產第五(第二次)。",
+      "keio": "家宅第三→婚姻第四→入學第五→生產第六。",
+      "wenming": "家宅第三→屋舍第四→婚姻第五→生產第六。"
+    },
+    {
+      "id": "C03",
+      "feature": "生產题名出现",
+      "kyushu": "目标完整组内两次，均第五。",
+      "keio": "连续天時至墳墓范围内一次，第六。",
+      "wenming": "已核印12–14窗口内一次，第六；不外推全组无重题。"
+    },
+    {
+      "id": "C04",
+      "feature": "待人/行人",
+      "kyushu": "目录待人占第十三；正文待人第十二，无占字。",
+      "keio": "正文行人占第十三，物理33L第5栏。",
+      "wenming": "目录行人占第十三；对应正文题名未核。",
+      "limit": "保存异名及证据层，不据题名直接证明语义完全等价。"
+    },
+    {
+      "id": "C05",
+      "feature": "结语数字出现",
+      "kyushu": "17章、18占，共两处目标数字。",
+      "keio": "18章、18占，共两处目标数字；始字疑读保留。",
+      "wenming": "18章、18占、18占，共三处；原字序右用體之訣。"
+    },
+    {
+      "id": "C06",
+      "feature": "原目录层",
+      "kyushu": "18类目录已由B938原图核定。",
+      "keio": "仅前置4–7未见目标目录；未取得完整原目录，不断全册无目录。",
+      "wenming": "目录二、三原图18条核定；与九州按原题字面交集16，差项各两条。"
+    }
+  ],
+  "literal_directory_comparison": {
+    "kyushu_source": "B938 directory_body_mapping; already verified in preceding package",
+    "exact_title_intersection_count": 16,
+    "only_kyushu": [
+      "入學占",
+      "待人占"
+    ],
+    "only_wenming": [
+      "屋舍占",
+      "行人占"
+    ],
+    "semantic_normalization_performed": false
+  },
+  "prior_scholarship": {
+    "source_id": "MH-S-0286",
+    "author": "奈良場勝",
+    "title": "江戸時代に於ける明代占卜書の受容について",
+    "url": "https://narabamasaru-ekigaku.doorblog.jp/archives/1007680517.html",
+    "current_root_reading": "本轮实读第5节及L194–208；既有台账B671同篇，不计新来源。",
+    "reported_claims_paraphrased": "作者分A1625/B1633/C1643/D明朝体组，报告C在生产前列入学同第五，D生产改第六且有57条目录；这是作者所见版本的研究报告。",
+    "comparison_scope": "九州实核同时有57条目录与生产第五重出；须另核作者所指实物及版次，不能按部分外貌定组。",
+    "original_pages_of_authors_A_B_C_D_items_read_this_batch": false,
+    "novelty_limit": "不把入学插置或分组问题宣称首次发现；本包增量是可复核的三见证局部证据和明确缺口。"
+  },
+  "competing_hypotheses": [
+    {
+      "id": "H01",
+      "claim": "只要本组含入學就会出现第五重号或17/18结语。",
+      "status": "counterexample_observed",
+      "evidence": [
+        "C02",
+        "C05",
+        "keio.headings.K05",
+        "keio.headings.K06",
+        "keio.closing"
+      ],
+      "conclusion": "庆应有入學但题号连续、结语十八/十八；入學存在本身不足以解释九州异常。",
+      "limit": "不排除九州某编排层保留旧号的特定历史假说。"
+    },
+    {
+      "id": "H02",
+      "claim": "各本称十八占就必然有完全相同的原题集合。",
+      "status": "literal_counterexample_observed",
+      "evidence": [
+        "C02",
+        "C04",
+        "wenming.literal_directory_comparison"
+      ],
+      "conclusion": "九州目录有入學/待人，文明目录有屋舍/行人；原题字面交集16。",
+      "limit": "不把字面差异自动当语义差异，也不为凑17或18而静默归并。"
+    },
+    {
+      "id": "H03",
+      "claim": "九州的入學插置、旧题保留或编排层合并造成重号重题。",
+      "status": "compatible_not_identified",
+      "evidence": [
+        "C02",
+        "prior_scholarship"
+      ],
+      "conclusion": "现象与这些过程相容；另有传抄/刊刻重题、局部整理等竞争解释。",
+      "limit": "新两见证不足以确定具体事件、方向、先后或责任人物。"
+    },
+    {
+      "id": "H04",
+      "claim": "庆应/文明十八结语可直接校改九州十七为十八。",
+      "status": "not_licensed_by_comparison",
+      "evidence": [
+        "C05"
+      ],
+      "conclusion": "只登记异文，不改写九州原字；正文重号和结语异数是否同一成因仍未识别。"
+    },
+    {
+      "id": "H05",
+      "claim": "目录57条或某一重号即可把九州确定归入外部研究的单一组。",
+      "status": "insufficient_evidence",
+      "evidence": [
+        "prior_scholarship"
+      ],
+      "conclusion": "本册同时有目录57条、生产第五重出；须把作者所指实物、版次及各层特征逐项对接。",
+      "limit": "没有先完成实物归组，不能以该组合反驳作者整套分组。"
+    },
+    {
+      "id": "H06",
+      "claim": "不同馆藏的相同段落证明独立文本传承，或证明其中一本为另一本祖本。",
+      "status": "not_established",
+      "evidence": [
+        "C01",
+        "C02",
+        "C04",
+        "C05"
+      ],
+      "conclusion": "本包只确认不同实物及局部异同；共同来源、直接承袭、后期校整仍须另外证据。"
+    }
+  ],
+  "coverage_accounting": {
+    "keio_current_unique_pages": 13,
+    "wenming_current_unique_pages": 11,
+    "current_total_unique_witness_pages": 24,
+    "new_historical_page_coverage": 0,
+    "kyushu_current_images_retrieved_or_rechecked": 0,
+    "distinct_existing_physical_items_compared_including_reused_kyushu": 3,
+    "current_image_witnesses": 2,
+    "new_physical_items_discovered": 0,
+    "new_independent_textual_lineages": 0,
+    "new_sources": 0,
+    "wenming_original_pdf_bytes_obtained": false,
+    "wenming_receipts_are_screenshots_not_pdf_hash": true,
+    "wenming_non_target_page1_probe_not_viewed_or_counted": true,
+    "scope_limit": "24页均是既有覆盖的本轮复核；未重算或扩增历史全书覆盖，也未把旧撤回取得记录追认为成功。"
+  },
+  "unresolved": [
+    {
+      "id": "U01",
+      "item": "庆应目标原目录",
+      "status": "not_established",
+      "detail": "前置4–7未见，未完整搜索全册，不能断全册无目录。"
+    },
+    {
+      "id": "U02",
+      "item": "文明正文七题",
+      "status": "blocked_original_pages",
+      "pdf_zero_indices": [
+        64,
+        68,
+        69
+      ],
+      "directory_numbers": [
+        2,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "detail": "保留标题/编号null；失物正文起点另已实见，不能补入未见标题。"
+    },
+    {
+      "id": "U03",
+      "item": "庆应结语之訣后单字",
+      "status": "tentative_reading",
+      "detail": "始字存疑，两个十八清楚，不据疑字判断改写过程。"
+    },
+    {
+      "id": "U04",
+      "item": "九州重号/重题及结语异数的历史形成",
+      "status": "unidentified",
+      "detail": "目录整理、正文插置、传写刊刻重题等解释并存；不能定祖本、方向或同一事件。"
+    },
+    {
+      "id": "U05",
+      "item": "待人/行人语义范围",
+      "status": "not_equated",
+      "detail": "只列原题差异，未完成相关正文逐段语义等同性判断。"
+    }
+  ],
+  "next_candidate_navigation_only": [
+    {
+      "source_id": "MH-S-0220",
+      "holding": "关西大学L23 C938/206581866",
+      "catalogue_year": "1643",
+      "catalogue_url": "https://ci.nii.ac.jp/ncid/BA74417817",
+      "known_limit": "既有馆目；旧OPAC失败，目标原页未获，本轮未外访。"
+    },
+    {
+      "source_id": "MH-S-0222",
+      "holding": "关西大学L23 C937/206581858",
+      "catalogue_year": "1670",
+      "catalogue_url": "https://ci.nii.ac.jp/ncid/BA74416858",
+      "known_limit": "既有馆目；旧OPAC失败，不能与另一C6710记录直接合并，本轮未外访。"
+    },
+    {
+      "source_id": "MH-S-1700",
+      "holding": "关西大学C936/206581840",
+      "catalogue_year": "1709",
+      "catalogue_url": "https://ci.nii.ac.jp/ncid/BA74416031",
+      "known_limit": "既有馆目，目标原页未获；不与作者私藏1709本判同物，本轮未外访。"
+    }
+  ],
+  "ledger_increment": {
+    "sources_added": 0,
+    "sources_updated": [
+      "MH-S-0036",
+      "MH-S-0004",
+      "MH-S-2416",
+      "MH-S-0286"
+    ],
+    "questions_added": 0,
+    "questions_updated": [
+      "MH-Q-0001"
+    ],
+    "rules_added": 0,
+    "cases_added": 0,
+    "cases_updated": 0,
+    "p0_closed": 0
+  },
+  "review": {
+    "keio_original_pages": "independent first reading completed",
+    "wenming_original_pages": "independent first reading completed with explicitly retained gaps",
+    "artifact_review": {
+      "result": "PASS",
+      "keio": "18原题/编号/栏位/正文起点与独立记录一致；目录缺口、始字疑读和行人原题保留。",
+      "wenming": "18目录/11正文标题/12起点/7标题缺口及三处十八、用體次序、局部一次生产限制一致。",
+      "ledger": "旧NEXT完整后缀、旧fields/order和案例保全；只四旧源及Q0001追加；24旧页与根10子集、九州复用口径正确。"
+    }
+  },
+  "validation": {
+    "local_integrity": {
+      "result": "PASS",
+      "assertion_groups": 45,
+      "checks": [
+        "exact_active_prefix_and_complete_old_NEXT_suffix",
+        "old_NEXT_digest_matches_record",
+        "all_other_state_fields_preserved",
+        "execution_policy_only_anchor_changed",
+        "all_old_work_paths_in_old_order",
+        "work_paths_unique_and_exist",
+        "last_batch_and_small_publish_parameters_bound_to_audit",
+        "active_task_bounded",
+        "MH-S-0004_exact_progress_append",
+        "MH-S-0036_exact_progress_append",
+        "MH-S-0286_exact_progress_append",
+        "MH-S-2416_exact_progress_append",
+        "sources_only_authorized_records_updated",
+        "sources_old_order_fields_and_container_exact",
+        "MH-Q-0001_exact_progress_append",
+        "questions_only_authorized_records_updated",
+        "questions_old_order_fields_and_container_exact",
+        "89_questions_open_and_four_P0_unchanged",
+        "2416_sources_no_additions",
+        "case_registry_byte_identical",
+        "only_five_authorized_document_files",
+        "no_software_changes",
+        "Keio_18_original_titles_exact_sequence_1_to_18",
+        "Keio_school_5_production_6_and_no_duplicate",
+        "Keio_closing_18_18_uncertain_character_retained",
+        "Keio_directory_not_filled_from_body",
+        "Wenming_18_directory_entries_sequence",
+        "Wenming_11_verified_7_unverified_titles",
+        "Wenming_missing_body_titles_and_numbers_null",
+        "Wenming_12_openings_with_lost_object_title_not_invented",
+        "Wenming_partial_body_not_full_chain",
+        "Wenming_closing_three_18_and_yongti_word_order",
+        "Wenming_school_absence_and_production_count_bounded",
+        "literal_directory_intersection_16_no_semantic_merge",
+        "Kyushu_reused_evidence_not_new_image_work",
+        "all_24_image_receipts_match_actual_bytes_and_view_status",
+        "Keio_original_PDF_hash_and_size_match",
+        "image_page_sets_exact_and_not_download_counts",
+        "root_10_review_pages_are_subsets_not_added_coverage",
+        "24_old_pages_zero_new_coverage_and_lineages",
+        "Wenming_image_hashes_not_claimed_as_PDF_hash",
+        "all_relative_report_links_resolve",
+        "public_artifacts_have_no_scratch_paths",
+        "software_and_prediction_and_private_boundaries_retained",
+        "git_diff_check"
+      ],
+      "base_head": "6b97c1490c9360a479fbb3dafddddd36207cd753",
+      "old_next_sha256": "91118ee82e79bb01daf98b0bb19a066eda991451368a638d29237513a61182cb",
+      "new_next_sha256": "5336dc3f56ca15178fa1b6394355772add0f154266e313713b80681f4b59b5ae",
+      "new_next_utf8_bytes": 2284553,
+      "work_paths": 1957,
+      "sources": 2416,
+      "open_questions": 89,
+      "scope": "History preservation, recorded evidence receipts and internal consistency; not a substitute for original-image reading or proof of historical lineage."
+    },
+    "remote_exact_head_ci": "query_after_commit_no_embedded_future_pass_claim"
+  },
+  "summary": "B939完成九州异常驱动的庆应、文明两旧见证定点对校：庆应18原题顺号一至十八，入學第五/生產第六且结语十八/十八；文明目录18条、正文11题及关键屋舍—婚姻—生產链实核，结语三处十八。文明7题正文未核、庆应原目录未取得均保留。九州待人/他本行人不统一，目录原题交集16不作语义归并；形成年代和谱系仍待证。24旧页重核，零新来源/规则/占验，四P0和软件冻结保持。",
+  "next": "B940沿本轮差异追书目—实物—原页证据链：定向核既有0220关西1643本、0222关西1670前川本、1700关西1709出雲寺本与奈良場C/D所指见证是否可对应，寻找新的官方数字原页入口或作者已公开目标图，比较刊记、目录57条、入學/生產题号及结语；不得以同年同书判同册，不以馆目年充目验刊记。完成身份/特征/原页可得性表及竞争解释更新；无新入口则明确缺口并结束该检索包，不循环旧失败OPAC或文明64/68/69截图。B939庆应目录未核、文明7题未核保留，只在新增条件下补；二三字赋值仍按B936独立证据条件重开，《发微》录文、字声赋权、私人余项、四P0及完整历史NEXT保持，软件不解冻。"
+}
