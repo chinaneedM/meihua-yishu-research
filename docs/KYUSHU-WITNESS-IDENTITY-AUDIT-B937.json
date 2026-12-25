@@ -1,0 +1,1079 @@
+{
+  "schema": "meihua-kyushu-witness-identity-and-contents-r1",
+  "batch": "B937",
+  "date": "2026-12-25",
+  "summary": "B937完成九州7390498已登记见证的序首/序末、目录、尾题与末页纪年核验，新增7幅覆盖、复读2旧图；原页景泰/京北与馆目景秦/京兆有别，署名劉剡经区域复核。末页延寶八歳为纪年墨记，未证刊记性质；目录57条及内序18项可定位，正文末段16/17与目录17/18及十七章/十八占差异保留。0新来源/独立古本/规则/占验，四P0及软件冻结不变。",
+  "work_package": {
+    "start_utc": "2026-12-25T13:26:50Z",
+    "objective": "从既有九州实物的官方原图核序首、序末、目录、尾题及刊记线索，建立可引用定位和后续对校范围。",
+    "deliverables": [
+      "docs/KYUSHU-WITNESS-IDENTITY-AUDIT-B937.json",
+      "docs/batches/B937-KYUSHU-WITNESS-IDENTITY-AND-CONTENTS.md"
+    ],
+    "acceptance": [
+      "新图实际目验和出处、摘要值可追溯",
+      "馆目/原页录字分别保留",
+      "馆目年/墨记/序年/成书年分层",
+      "完整目录结构可查询且不偷换正文完整性",
+      "独立复核及差异处理",
+      "旧历史/台账/权限无损",
+      "远端保存、读回及新提交适用CI"
+    ],
+    "stop_condition": "完成本见证身份与目录证据包、复核、保存及验收；正文18类编号逐项核对明确交下一工作包，不无限扩为全文校勘。",
+    "software_changed": false,
+    "new_numerical_research_probe": false,
+    "private_manuscript_read_this_batch": false,
+    "old_private_reading_status_preserved": true,
+    "reader_trial_performed": false,
+    "whole_project_completed": false
+  },
+  "baseline": {
+    "remote_head": "83a2c97df092cfa2b311bf6b7e80f67826901649",
+    "local_head": "33758b990d82b797c36565ff2215402173b96a3f",
+    "tree": "71d4296b99d259348ae3a07d19f4266bc3ea6277",
+    "local_tree_matches_remote": true,
+    "local_commit_is_not_remote_commit": true,
+    "recent_commits_checked": 3,
+    "open_prs": 0,
+    "recursive_tree_entries": 1974,
+    "tree_truncated": false,
+    "exact_head_ci": [
+      {
+        "id": 51791582532,
+        "name": "Exact-head context recovery",
+        "result": "success"
+      },
+      {
+        "id": 51791582447,
+        "name": "Structure reference checks",
+        "result": "success"
+      }
+    ],
+    "source_count": 2416,
+    "question_count": 89,
+    "open_question_count": 89,
+    "current_work_paths": 1951,
+    "p0_open": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "next_utf8_bytes": 2280541,
+    "next_sha256": "b7e7e7ee1b18f3be8e4ab0c813598f7d87dc254882085c8d5986487041289100",
+    "startup_integrity": "远端HEAD/tree/近期提交/PR/精确HEAD CI已核；R3/R4运行于同树本地基线并PASS；三台账随后由连接器固定远端HEAD取得，使用白名单投影，不输出完整NEXT。",
+    "protocol_blobs_unchanged": {
+      "R1": "6ae2bf52eff4e3f1e2fe015e8f6a9354f61b7de2",
+      "R2": "88c84342ddfec9fb689368efc8846e8282f3ecef",
+      "work_package": "eba6c2a3d69c76d991c364e492689733bd0b649f",
+      "R4": "2944092e96f2db796b8c5b975680f01d39a56b1a",
+      "charter": "f5312c268594e9e5aa01de374c289306365dfe10"
+    },
+    "all_historical_obligations_semantically_reread": false
+  },
+  "witness_identity": {
+    "source_id": "MH-S-2416",
+    "related_ids": [
+      "MH-S-0003",
+      "MH-S-1160",
+      "MH-S-1715",
+      "MH-S-2178"
+    ],
+    "ncid": "BA80804385",
+    "library": "九州大学中央图书馆",
+    "call_number": "148/シ-1/1",
+    "holding_number": "068031480578678",
+    "catalogue_relation": "https://hdl.handle.net/2324/1001308269",
+    "digital_object": "7390498",
+    "relation_status": "B936已据官方清单Relation及封面藏号桥接；本包复用，不计新实物或新数字载体记录。",
+    "title_levels": {
+      "catalogue": "邵康節先生心易梅花数",
+      "catalogue_title_basis": "序首",
+      "preface_heading": "邵康節先生心易梅花數序",
+      "running_title": "梅花",
+      "tail_title_with_end_marker": "邵康節先生心易卦數終"
+    },
+    "title_limit": "同册内部题名有别；不因梅花數/卦數拆作两部独立作品，不由题名邵康節裁作者。"
+  },
+  "access_and_coverage": {
+    "manifest_url": "https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/7390498.json",
+    "manifest_retrieved_in": "B936",
+    "manifest_retrieved_again_this_batch": false,
+    "manifest_bytes": 46694,
+    "manifest_sha256": "b8e6f30eb8d5cd84dc8bf5a1bd7b66cb31a777b25aa6868373dd69beea998627",
+    "manifest_canvas_count": 46,
+    "access_method": "复用B936官方清单，从其中既有服务URL用标准urllib正常HTTPS取得7幅指定图；view_image逐图目验。另取得并目验canvas04署名及06第32目录条两个区域；未禁用证书验证。",
+    "rights_metadata": "Public Domain；仓库仅保存引用、录字、结构和摘要值，原图留本轮临时阅读目录。",
+    "new_images": [
+      {
+        "canvas": 2,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p2",
+        "role": "preface_heading_and_item_label",
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330407.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "retrieved_bytes": 1535528,
+        "retrieved_sha256": "946debc2a0b8d3c0bdbd2ce8744a074eac643b36ce950998f4ab216dea755dfb",
+        "actually_viewed": true,
+        "new_canvas_coverage": true,
+        "observation": "左页序题邵康節先生心易梅花數序；右为衬页及馆藏标签。"
+      },
+      {
+        "canvas": 3,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p3",
+        "role": "preface_continuation",
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330408.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "retrieved_bytes": 1537433,
+        "retrieved_sha256": "dab34f49064a629d06743ca1b6bbff5a15a53363440e45970e6749af4b8480f8",
+        "actually_viewed": true,
+        "new_canvas_coverage": true,
+        "observation": "右、左为同一序文续页，版心一、二；左亦见大明景泰甲戌，不在本包逐字校定序中间隔数字。"
+      },
+      {
+        "canvas": 4,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p4",
+        "role": "preface_date_and_signature",
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330409.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "retrieved_bytes": 1488254,
+        "retrieved_sha256": "d1643f756d37a5bfef9210e5074d6bcd18a9cde758731027c0a8c8e8747f1425",
+        "actually_viewed": true,
+        "new_canvas_coverage": true,
+        "observation": "右序二、左序三；左序末大明景泰甲戌仲冬日南至屏山，下一列後人京北劉剡書；署名行另以官方区域图复核。"
+      },
+      {
+        "canvas": 6,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p6",
+        "role": "middle_contents_faces",
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330411.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "retrieved_bytes": 1489033,
+        "retrieved_sha256": "c02771ab644e5262c62f95098ebe91d24f06f1702839475da7ec1df1bda299a4",
+        "actually_viewed": true,
+        "new_canvas_coverage": true,
+        "observation": "右目录16—31，左32—47；左版心二ノ三。"
+      },
+      {
+        "canvas": 44,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p44",
+        "role": "body_last_topic_headings",
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330452.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "retrieved_bytes": 1618443,
+        "retrieved_sha256": "6aa967498103ec5f244096433f90ec348838543aa3aa8a6d4b1ed5b024b1a57e",
+        "actually_viewed": true,
+        "new_canvas_coverage": true,
+        "observation": "右正文版心四十一、左四十二；左官訟占第十六、墳墓占第十七。"
+      },
+      {
+        "canvas": 45,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p45",
+        "role": "tail_title_and_dated_ink_note",
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330453.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "retrieved_bytes": 1511711,
+        "retrieved_sha256": "7b410e1781d0be9f6e9a3251f1d23ea22f5a96afbaf606ab31249008792418c0",
+        "actually_viewed": true,
+        "new_canvas_coverage": true,
+        "observation": "右版心四十二，尾题邵康節先生心易卦數終；尾题左下有延寶八歳、申、七月等手写形态墨记；结语有十七章及十八占。左为衬页/纸背。"
+      },
+      {
+        "canvas": 46,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p46",
+        "role": "back_cover",
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330454.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "retrieved_bytes": 1554400,
+        "retrieved_sha256": "6ff48f17d96f9a283e4858a734a13c6d34eb9f8da83c7cddf8229140a705c41e",
+        "actually_viewed": true,
+        "new_canvas_coverage": true,
+        "observation": "外封底，有模糊墨痕，本包不释；未取得可确定的另列刊记。"
+      }
+    ],
+    "old_images_rechecked": [
+      {
+        "canvas": 5,
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330410.tiff/full/2000,/0/default.jpg",
+        "retrieved_in": "B936",
+        "retrieved_bytes": 821639,
+        "retrieved_sha256": "f1467ca72d653288a853f4134db50ddb9751edfd433500f1bd5890c4451d75ce",
+        "actually_viewed_this_batch": true,
+        "new_canvas_coverage": false,
+        "scope": "左目录1—15，右序三背面"
+      },
+      {
+        "canvas": 7,
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330412.tiff/full/2000,/0/default.jpg",
+        "retrieved_in": "B936",
+        "retrieved_bytes": 888858,
+        "retrieved_sha256": "61dac84ecd3501a5076b505b5c632a9b53a3638bcc7e4e6b7d2a91c6fb8d33ac",
+        "actually_viewed_this_batch": true,
+        "new_canvas_coverage": false,
+        "scope": "右目录48—57，左正文卦數起例、版心四"
+      }
+    ],
+    "same_canvas_region_checks": [
+      {
+        "canvas": 4,
+        "role": "signature_reading_check",
+        "region_pixels": [
+          1770,
+          780,
+          850,
+          2200
+        ],
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330409.tiff/1770,780,850,2200/max/0/default.jpg",
+        "retrieved_bytes": 440731,
+        "retrieved_sha256": "4441e20a874142fb49e57ed8b535f4285407246300f80f297d50eadd59c1e455",
+        "actually_viewed_by_root_and_independent_reviewer": true,
+        "new_canvas_coverage": false,
+        "reading": "後人京北劉剡書",
+        "method": "公开IIIF区域，标准HTTPS；非生成图，未作本地改图。"
+      },
+      {
+        "canvas": 6,
+        "role": "entry32_character_check",
+        "region_pixels": [
+          3040,
+          1080,
+          260,
+          1500
+        ],
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330411.tiff/3040,1080,260,1500/max/0/default.jpg",
+        "retrieved_bytes": 135541,
+        "retrieved_sha256": "074dd1d8c5249dcb288d2c27facb376f31b086f789d78fdbada6d57ecf23f504",
+        "actually_viewed_by_root_and_independent_reviewer": true,
+        "new_canvas_coverage": false,
+        "reading": "次看尅應",
+        "method": "公开IIIF原尺寸区域，标准HTTPS，尅字右旁寸可见。"
+      }
+    ],
+    "new_canvas_coverage": 7,
+    "old_canvas_coverage_rechecked": 2,
+    "this_batch_unique_canvases_viewed": 9,
+    "cumulative_unique_canvases_with_B936": 12,
+    "cumulative_canvas_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      44,
+      45,
+      46
+    ],
+    "all_46_canvases_read": false,
+    "all_body_sections_read": false,
+    "display_incident": "首个02/03/04合并图像返回触发显示截断；根代理随后逐图单独展示并核读，未把截断输出当作已读内容。一次脚本与工具说明合并返回亦有显示截断，所需字段另以限定输出补读。"
+  },
+  "catalogue_comparison": {
+    "checked_this_batch": true,
+    "cinii_url": "https://ci.nii.ac.jp/ncid/BA80804385?l=ja",
+    "ndl_url": "https://ndlsearch.ndl.go.jp/books/R100000136-I1971149384838540198",
+    "web_receipts": [
+      "turn105173551view0",
+      "turn105173551view1"
+    ],
+    "shared_record_origin": "NDL明列CiNii Books为提供元，同NCID；不是独立实物见证。",
+    "differences": [
+      {
+        "field": "preface_era_characters",
+        "catalogue_reading": "景秦",
+        "image_reading": "景泰",
+        "locator": "canvas04左，序三；canvas03左亦见",
+        "status": "本轮原页读法清楚，与馆目录字不同；旧著录不覆写"
+      },
+      {
+        "field": "preface_signature_place_characters",
+        "catalogue_reading": "京兆",
+        "image_reading": "京北",
+        "locator": "canvas04左，序三，署名行；官方区域另核",
+        "status": "本轮原页读法清楚；不把文字校读提升为人物籍贯判断"
+      },
+      {
+        "field": "preface_signature_person_characters",
+        "catalogue_reading": "劉剡",
+        "image_reading": "劉剡",
+        "locator": "同上",
+        "status": "先保留小字疑读，官方原尺寸区域复核后确认本页读字；人物身份仍未考定"
+      }
+    ],
+    "catalogue_unchanged_fields": {
+      "date": "延寶8[1680][刊]",
+      "extent": "3, 42丁",
+      "contents_conjoined_folio_note": "合丁あり[目録二ノ三とあり]"
+    },
+    "unavailable_route": {
+      "url": "https://catalog.lib.kyushu-u.ac.jp/opac_openurl/?ncid=BA80804385",
+      "attempts_this_batch": 1,
+      "result": "独立馆目复核的Web访问不可得，未重试；不影响已取得官方IIIF原图。"
+    }
+  },
+  "date_evidence_levels": [
+    {
+      "level": "catalogue_metadata",
+      "observed": "延寶8[1680][刊]；manifest Date1680",
+      "allows": "准确报告馆方著录",
+      "does_not_allow": "称本包已目验印刷刊记或确定初刻年"
+    },
+    {
+      "level": "item_ink_note",
+      "observed_fragments": [
+        "延寶八歳",
+        "申",
+        "七月"
+      ],
+      "locator": "canvas45右，尾题左下墨记",
+      "appearance": "字形、墨色与行列异于正文刻字，呈手写墨记",
+      "event_type": "undetermined",
+      "unseen_characters_not_supplied": [
+        "庚"
+      ],
+      "allows": "本册有延宝八岁纪年墨记，与馆目1680相照",
+      "does_not_allow": "把墨记事件指定为刊刻、购藏、抄记或读毕"
+    },
+    {
+      "level": "preface_internal_date_and_signature",
+      "observed": "大明景泰甲戌仲冬日南至屏山／後人京北劉剡書",
+      "locator": "canvas04左，序三",
+      "slash_means": "原列换行，不是原文标点",
+      "allows": "本册所载序的纪年及署名文字",
+      "does_not_allow": "据序年直接定现册印年、作品成书年、序的真实撰写时间或邵雍作者身份"
+    },
+    {
+      "level": "work_composition_and_transmission",
+      "status": "open",
+      "allows": "列出待证问题和可引用原页",
+      "does_not_allow": "由早年序文、同题或同文判祖本和直接传承"
+    }
+  ],
+  "colophon_search_scope": {
+    "new_canvases_examined": [
+      2,
+      3,
+      4,
+      6,
+      44,
+      45,
+      46
+    ],
+    "result": "在本包所核序末、末段、尾题、衬页及封底未取得明确印刷刊记；实见纪年墨记。",
+    "absence_limit": "不声称未核各页绝无刊记；不否定馆目1680，只将其依据层级保持为馆目。"
+  },
+  "contents_register": {
+    "total_entries": 57,
+    "continuous_directory_orders": true,
+    "faces": [
+      {
+        "canvas": 5,
+        "side": "left",
+        "directory_orders": [
+          1,
+          15
+        ],
+        "new_coverage": false
+      },
+      {
+        "canvas": 6,
+        "side": "right",
+        "directory_orders": [
+          16,
+          31
+        ],
+        "new_coverage": true
+      },
+      {
+        "canvas": 6,
+        "side": "left",
+        "directory_orders": [
+          32,
+          47
+        ],
+        "new_coverage": true
+      },
+      {
+        "canvas": 7,
+        "side": "right",
+        "directory_orders": [
+          48,
+          57
+        ],
+        "new_coverage": false
+      }
+    ],
+    "internal_series": {
+      "directory_orders": [
+        40,
+        57
+      ],
+      "internal_orders": [
+        1,
+        18
+      ],
+      "continuous": true
+    },
+    "folio_markers_observed": [
+      "一",
+      "二ノ三"
+    ],
+    "boundaries": "canvas05左目錄起，canvas07右57条止；05右为序页背，07左进入卦數起例正文。",
+    "entries": [
+      {
+        "directory_order": 1,
+        "title_reading": "卦數起例",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 5,
+        "image_side": "left",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 2,
+        "title_reading": "物數占",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 5,
+        "image_side": "left",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 3,
+        "title_reading": "聲音占",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 5,
+        "image_side": "left",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 4,
+        "title_reading": "字占",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 5,
+        "image_side": "left",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 5,
+        "title_reading": "一字占",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 5,
+        "image_side": "left",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 6,
+        "title_reading": "為人占",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 5,
+        "image_side": "left",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 7,
+        "title_reading": "占自己",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 5,
+        "image_side": "left",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 8,
+        "title_reading": "占動物",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 5,
+        "image_side": "left",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 9,
+        "title_reading": "占靜物",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 5,
+        "image_side": "left",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 10,
+        "title_reading": "端法後天卦數",
+        "attached_text": "并物外起例",
+        "internal_order": null,
+        "canvas": 5,
+        "image_side": "left",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 11,
+        "title_reading": "八卦萬物屬類並為上卦",
+        "attached_text": "并凡見所屬之物就起上卦",
+        "internal_order": null,
+        "canvas": 5,
+        "image_side": "left",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 12,
+        "title_reading": "八卦方位並為下卦",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 5,
+        "image_side": "left",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 13,
+        "title_reading": "並起作卦加時數取爻",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 5,
+        "image_side": "left",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 14,
+        "title_reading": "觀梅占",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 5,
+        "image_side": "left",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 15,
+        "title_reading": "牡丹占",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 5,
+        "image_side": "left",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 16,
+        "title_reading": "聞聲占例",
+        "attached_text": "并夜扣門借物占",
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "right",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 17,
+        "title_reading": "聲音占例",
+        "attached_text": "并今日動靜如何",
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "right",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 18,
+        "title_reading": "字畫占例",
+        "attached_text": "并西林寺額占",
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "right",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 19,
+        "title_reading": "端法後天占",
+        "attached_text": "并老人有憂色占",
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "right",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 20,
+        "title_reading": "少年有喜色占",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "right",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 21,
+        "title_reading": "牛哀鳴占",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "right",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 22,
+        "title_reading": "鷄悲鳴占",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "right",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 23,
+        "title_reading": "枯枝墜地占",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "right",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 24,
+        "title_reading": "風覺鳥占",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "right",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 25,
+        "title_reading": "風覺占",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "right",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 26,
+        "title_reading": "鳥占",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "right",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 27,
+        "title_reading": "聽聲音占",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "right",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 28,
+        "title_reading": "形占",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "right",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 29,
+        "title_reading": "色占",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "right",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 30,
+        "title_reading": "心易卦數",
+        "attached_text": "并心易占卜玄機",
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "right",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 31,
+        "title_reading": "占卜總說",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "right",
+        "catalog_folio_reading": "一"
+      },
+      {
+        "directory_order": 32,
+        "title_reading": "次看尅應",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "left",
+        "catalog_folio_reading": "二ノ三",
+        "reading_note": "初读克/尅保留候选；官方原尺寸区域复核见尅字右旁寸，最终依本页录尅。",
+        "initial_reading_candidates": [
+          "次看克應",
+          "次看尅應"
+        ],
+        "reading_receipt_locator": "access_and_coverage.same_canvas_region_checks: canvas=6, role=entry32_character_check"
+      },
+      {
+        "directory_order": 33,
+        "title_reading": "占卜論理訣",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "left",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 34,
+        "title_reading": "先後天論",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "left",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 35,
+        "title_reading": "卦斷遺論",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "left",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 36,
+        "title_reading": "八卦所屬內外動靜之圖",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "left",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 37,
+        "title_reading": "八卦萬物類占",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "left",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 38,
+        "title_reading": "心易八卦體用訣",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "left",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 39,
+        "title_reading": "體用總訣",
+        "attached_text": null,
+        "internal_order": null,
+        "canvas": 6,
+        "image_side": "left",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 40,
+        "title_reading": "天時占",
+        "attached_text": null,
+        "internal_order": 1,
+        "canvas": 6,
+        "image_side": "left",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 41,
+        "title_reading": "人事占",
+        "attached_text": null,
+        "internal_order": 2,
+        "canvas": 6,
+        "image_side": "left",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 42,
+        "title_reading": "家宅占",
+        "attached_text": null,
+        "internal_order": 3,
+        "canvas": 6,
+        "image_side": "left",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 43,
+        "title_reading": "婚姻占",
+        "attached_text": null,
+        "internal_order": 4,
+        "canvas": 6,
+        "image_side": "left",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 44,
+        "title_reading": "入學占",
+        "attached_text": null,
+        "internal_order": 5,
+        "canvas": 6,
+        "image_side": "left",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 45,
+        "title_reading": "生產占",
+        "attached_text": null,
+        "internal_order": 6,
+        "canvas": 6,
+        "image_side": "left",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 46,
+        "title_reading": "飲食占",
+        "attached_text": null,
+        "internal_order": 7,
+        "canvas": 6,
+        "image_side": "left",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 47,
+        "title_reading": "求謀占",
+        "attached_text": null,
+        "internal_order": 8,
+        "canvas": 6,
+        "image_side": "left",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 48,
+        "title_reading": "求名占",
+        "attached_text": null,
+        "internal_order": 9,
+        "canvas": 7,
+        "image_side": "right",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 49,
+        "title_reading": "求財占",
+        "attached_text": null,
+        "internal_order": 10,
+        "canvas": 7,
+        "image_side": "right",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 50,
+        "title_reading": "交易占",
+        "attached_text": null,
+        "internal_order": 11,
+        "canvas": 7,
+        "image_side": "right",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 51,
+        "title_reading": "出行占",
+        "attached_text": null,
+        "internal_order": 12,
+        "canvas": 7,
+        "image_side": "right",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 52,
+        "title_reading": "待人占",
+        "attached_text": null,
+        "internal_order": 13,
+        "canvas": 7,
+        "image_side": "right",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 53,
+        "title_reading": "謁見占",
+        "attached_text": null,
+        "internal_order": 14,
+        "canvas": 7,
+        "image_side": "right",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 54,
+        "title_reading": "失物占",
+        "attached_text": null,
+        "internal_order": 15,
+        "canvas": 7,
+        "image_side": "right",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 55,
+        "title_reading": "疾病占",
+        "attached_text": null,
+        "internal_order": 16,
+        "canvas": 7,
+        "image_side": "right",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 56,
+        "title_reading": "官訟占",
+        "attached_text": null,
+        "internal_order": 17,
+        "canvas": 7,
+        "image_side": "right",
+        "catalog_folio_reading": "二ノ三"
+      },
+      {
+        "directory_order": 57,
+        "title_reading": "墳墓占",
+        "attached_text": null,
+        "internal_order": 18,
+        "canvas": 7,
+        "image_side": "right",
+        "catalog_folio_reading": "二ノ三"
+      }
+    ],
+    "numbering_limit": "目录总序、18类内序、版心叶号、46个扫描画布分开；57条连续只证明目录编号连续，不证明正文57篇俱全。",
+    "extent_limit": "馆目3,42丁、目录合丁二ノ三和46画布按各自层级登记；本轮未逐叶重建全册，不用相加凑数断完整性。",
+    "important_readings": [
+      "24風覺鳥占",
+      "29色占",
+      "31占卜總說，非自动改總訣",
+      "32次看尅應，尅字经官方原尺寸区域复核"
+    ],
+    "explicit_volume_group_headings_seen": false,
+    "research_groupings_are_not_original_headings": true
+  },
+  "body_directory_numbering_tension": {
+    "comparisons": [
+      {
+        "topic": "官訟占",
+        "directory_order": 56,
+        "directory_internal_order": 17,
+        "directory_canvas": 7,
+        "directory_side": "right",
+        "body_internal_order": 16,
+        "body_canvas": 44,
+        "body_side": "left",
+        "body_folio": "四十二"
+      },
+      {
+        "topic": "墳墓占",
+        "directory_order": 57,
+        "directory_internal_order": 18,
+        "directory_canvas": 7,
+        "directory_side": "right",
+        "body_internal_order": 17,
+        "body_canvas": 44,
+        "body_side": "left",
+        "body_folio": "四十二"
+      }
+    ],
+    "closing_text_fragments": [
+      {
+        "text": "十七章",
+        "canvas": 45,
+        "side": "right"
+      },
+      {
+        "text": "十八占",
+        "canvas": 45,
+        "side": "right"
+      }
+    ],
+    "conclusion": "存在本册目录、正文末标题及结语之间的计数差异。",
+    "not_concluded": [
+      "缺少一篇",
+      "刻工误刻的具体位置",
+      "目录或正文何者更早",
+      "删增方向或传承关系"
+    ],
+    "next_discriminating_work": "核18类正文实际标题、编号和顺序，并区分无编号、并条、不同计数口径与真正缺题等候选；未读处不预填。"
+  },
+  "review": {
+    "metadata_review": "独立代理核现CiNii/NDL和既有五源角色，未先看新图；发现同源目录数据不可倍计。",
+    "image_review": "独立代理先于根代理释文提交实际查看02/03/04/44/45/46的结果；根代理逐图复核，采纳墨记非刊记、京北字形和17/18计数边界。",
+    "signature_resolution": "原页小字初读保留疑问；公开原尺寸区域独立代理与根代理均目验后确定本页劉剡，不据人名常识填字。",
+    "directory_review": "独立代理逐条登记05/06/07四个目录面；根代理重新查看三图复核，旧05/07不增计；第32条经官方原尺寸区域双人复核录次看尅應。",
+    "artifact_review": "PASS；独立目录代理逐项核57条标题/附文/内序/图位一致；馆目代理核纪年层级、同物计数及源台账仅追加5项、问题仅追加3项。唯一发布问题为第32条临时回执路径，已改审计内部定位；无实质结论修订。"
+  },
+  "increment": {
+    "new_source_records": 0,
+    "updated_source_records": 5,
+    "new_physical_witnesses": 0,
+    "new_independent_lineages": 0,
+    "new_questions": 0,
+    "updated_questions": 3,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_teaching_drafts": 0,
+    "new_canvas_coverage": 7,
+    "new_contents_faces": 2,
+    "old_canvases_rechecked": 2,
+    "predictive_validation": false
+  },
+  "validation": {
+    "local_integrity": {
+      "result": "PASS",
+      "assertion_groups": 21,
+      "checks": [
+        "complete_old_NEXT_exact_suffix",
+        "baseline_NEXT_digest",
+        "all_other_old_state_fields_unchanged",
+        "permissions_software_private_history_unchanged",
+        "old_work_paths_preserved_and_new_paths_exist",
+        "sources_all_old_fields_order_preserved_five_progress_appends",
+        "questions_all_old_fields_order_status_preserved_three_appends",
+        "four_P0_remain_open",
+        "only_five_authorized_document_files_changed",
+        "all_relative_links_resolve",
+        "case_registry_byte_identical",
+        "new_coverage_seven_exact_images",
+        "old_rechecks_and_cumulative_coverage_separate",
+        "manifest_reused_hash_and_46_canvases",
+        "all_full_image_receipts_and_official_URLs_match",
+        "two_region_receipts_no_duplicate_coverage",
+        "directory_57_and_internal_18_continuous",
+        "directory_image_face_ranges_exact",
+        "resolved_reading_and_evidence_limits_present",
+        "public_new_artifacts_have_no_scratch_paths",
+        "git_diff_check"
+      ],
+      "relative_links_checked": 2,
+      "old_next_sha256": "b7e7e7ee1b18f3be8e4ab0c813598f7d87dc254882085c8d5986487041289100",
+      "new_next_sha256": "5deb04a1d6544dffeb47d031ee88157e49fd952af1f8faaac6a20f2d7b58708d",
+      "new_next_utf8_bytes": 2281902,
+      "sources": 2416,
+      "open_questions": 89,
+      "work_paths": 1953,
+      "software_changed": false,
+      "base_local_commit": "33758b990d82b797c36565ff2215402173b96a3f",
+      "base_remote_head": "83a2c97df092cfa2b311bf6b7e80f67826901649",
+      "base_tree_match": true
+    },
+    "remote_exact_head_ci": "query after commit; no embedded future success claim",
+    "local_structure_test": {
+      "command": "node tests/structure.test.mjs",
+      "exit_code": 0,
+      "result": "PASS",
+      "scope": "现有结构与参考实现检查；不作为文献释读或预测效验的证明。"
+    }
+  },
+  "next": "B938承接九州7390498目录结构，完成末段18类事占的目录—正文标题定位核验：优先定位天时起首、连续编号及官讼/坟墓收尾，逐项记录是否有标题、是否编号和图页位置，解释目录第一至第十八与正文末段第十六/十七、结语十七章/十八占的对应范围；只取必要未核原图，不把目录有条目直接当正文俱全，不先判缺篇或删增方向，不扩为全书逐字校勘。纪年墨记事件性质、序署名人物身份与文本谱系继续待证；既有出处和官方原页足以引用时不循环旧失败入口。二三字默认赋值只按B936新独立证据条件重开，《发微》录文差异及字声赋权保留。B934/B935为局部可修订稿，私人书稿既有复读和残余复核记录保持，本轮未专题对读；四P0、完整旧NEXT及软件扩展冻结保留。"
+}
