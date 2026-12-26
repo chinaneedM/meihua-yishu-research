@@ -1,0 +1,1016 @@
+{
+  "schema": "MH-HETU-ARMS-CUBE-COUNTING-STRUCTURE-V1",
+  "date": "2026-12-26",
+  "baseline": {
+    "head": "ed9bb47cb26f4fd006152ba9c03f43bce07e82db",
+    "tree": "7570e0378b06235f62f031de08b3e772fb2ebaa1",
+    "ci": [
+      51950986893,
+      51950986867
+    ],
+    "last_completed": "B951",
+    "pending": "B952",
+    "recovery": "same-head prior completed exact CI and unchanged R1; no local script run"
+  },
+  "source_counts": {
+    "before": 2551,
+    "after": 2554,
+    "new_ids": [
+      "MH-S-2552",
+      "MH-S-2553",
+      "MH-S-2554"
+    ]
+  },
+  "prior_rechecked": [
+    {
+      "id": "MH-S-0352",
+      "refs": [
+        "turn569741view3",
+        "turn833625search5",
+        "turn833625search8",
+        "turn569741view4",
+        "turn569741view5"
+      ]
+    },
+    {
+      "id": "MH-S-0018",
+      "ref": "turn882567search0",
+      "scope": "same-work search excerpt; direct open failed turn279784view3"
+    },
+    {
+      "id": "MH-S-1056",
+      "ref": "turn279784view2",
+      "scope": "L80–94"
+    },
+    {
+      "id": "MH-S-1304",
+      "ref": "turn279784view1",
+      "scope": "same article simplified version L48–62"
+    },
+    {
+      "id": "MH-S-1368",
+      "ref": "turn607869search4",
+      "scope": "abstract"
+    },
+    {
+      "id": "MH-S-1725",
+      "ref": "turn168991search0",
+      "scope": "related Tai Xuan commentary textual search excerpt, not same original witness; direct access failed turn730820view1"
+    },
+    {
+      "id": "MH-S-1830",
+      "ref": "turn882567search8",
+      "scope": "same work text excerpt"
+    }
+  ],
+  "prior_models": [
+    "B681",
+    "B703",
+    "B705",
+    "B721",
+    "B724",
+    "RGB cube and diagonal research"
+  ],
+  "math": {
+    "coordinateConvention": "N,E,S,W as q=0,1,2,3; l=0 inner,1 outer; labels [1,3,2,4]+5l; same layer has equal assigned radius; graph edges defined as ring neighbors and same-direction across layers",
+    "stats": {
+      "all": 24,
+      "oppositeParity": 16,
+      "oppositeExact": 8,
+      "arms": 8,
+      "exactAndArms": 8
+    },
+    "layouts": [
+      {
+        "p": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "parity": false,
+        "exact": false,
+        "arms": false,
+        "steps": [
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "p": [
+          1,
+          2,
+          4,
+          3
+        ],
+        "parity": true,
+        "exact": false,
+        "arms": false,
+        "steps": [
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "p": [
+          1,
+          3,
+          2,
+          4
+        ],
+        "parity": true,
+        "exact": true,
+        "arms": true,
+        "steps": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "p": [
+          1,
+          3,
+          4,
+          2
+        ],
+        "parity": true,
+        "exact": false,
+        "arms": false,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "p": [
+          1,
+          4,
+          2,
+          3
+        ],
+        "parity": true,
+        "exact": true,
+        "arms": true,
+        "steps": [
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "p": [
+          1,
+          4,
+          3,
+          2
+        ],
+        "parity": false,
+        "exact": false,
+        "arms": false,
+        "steps": [
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "p": [
+          2,
+          1,
+          3,
+          4
+        ],
+        "parity": true,
+        "exact": false,
+        "arms": false,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "p": [
+          2,
+          1,
+          4,
+          3
+        ],
+        "parity": false,
+        "exact": false,
+        "arms": false,
+        "steps": [
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "p": [
+          2,
+          3,
+          1,
+          4
+        ],
+        "parity": true,
+        "exact": true,
+        "arms": true,
+        "steps": [
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "p": [
+          2,
+          3,
+          4,
+          1
+        ],
+        "parity": false,
+        "exact": false,
+        "arms": false,
+        "steps": [
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "p": [
+          2,
+          4,
+          1,
+          3
+        ],
+        "parity": true,
+        "exact": true,
+        "arms": true,
+        "steps": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "p": [
+          2,
+          4,
+          3,
+          1
+        ],
+        "parity": true,
+        "exact": false,
+        "arms": false,
+        "steps": [
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "p": [
+          3,
+          1,
+          2,
+          4
+        ],
+        "parity": true,
+        "exact": false,
+        "arms": false,
+        "steps": [
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "p": [
+          3,
+          1,
+          4,
+          2
+        ],
+        "parity": true,
+        "exact": true,
+        "arms": true,
+        "steps": [
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "p": [
+          3,
+          2,
+          1,
+          4
+        ],
+        "parity": false,
+        "exact": false,
+        "arms": false,
+        "steps": [
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "p": [
+          3,
+          2,
+          4,
+          1
+        ],
+        "parity": true,
+        "exact": true,
+        "arms": true,
+        "steps": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "p": [
+          3,
+          4,
+          1,
+          2
+        ],
+        "parity": false,
+        "exact": false,
+        "arms": false,
+        "steps": [
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "p": [
+          3,
+          4,
+          2,
+          1
+        ],
+        "parity": true,
+        "exact": false,
+        "arms": false,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "p": [
+          4,
+          1,
+          2,
+          3
+        ],
+        "parity": false,
+        "exact": false,
+        "arms": false,
+        "steps": [
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "p": [
+          4,
+          1,
+          3,
+          2
+        ],
+        "parity": true,
+        "exact": true,
+        "arms": true,
+        "steps": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "p": [
+          4,
+          2,
+          1,
+          3
+        ],
+        "parity": true,
+        "exact": false,
+        "arms": false,
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "p": [
+          4,
+          2,
+          3,
+          1
+        ],
+        "parity": true,
+        "exact": true,
+        "arms": true,
+        "steps": [
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "p": [
+          4,
+          3,
+          1,
+          2
+        ],
+        "parity": true,
+        "exact": false,
+        "arms": false,
+        "steps": [
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "p": [
+          4,
+          3,
+          2,
+          1
+        ],
+        "parity": false,
+        "exact": false,
+        "arms": false,
+        "steps": [
+          2,
+          1,
+          2
+        ]
+      }
+    ],
+    "vertices": [
+      {
+        "k": 0,
+        "l": 0,
+        "n": 1,
+        "code": 0,
+        "odd": 1
+      },
+      {
+        "k": 0,
+        "l": 1,
+        "n": 6,
+        "code": 1,
+        "odd": 0
+      },
+      {
+        "k": 1,
+        "l": 0,
+        "n": 3,
+        "code": 2,
+        "odd": 1
+      },
+      {
+        "k": 1,
+        "l": 1,
+        "n": 8,
+        "code": 3,
+        "odd": 0
+      },
+      {
+        "k": 2,
+        "l": 0,
+        "n": 2,
+        "code": 6,
+        "odd": 0
+      },
+      {
+        "k": 2,
+        "l": 1,
+        "n": 7,
+        "code": 7,
+        "odd": 1
+      },
+      {
+        "k": 3,
+        "l": 0,
+        "n": 4,
+        "code": 4,
+        "odd": 0
+      },
+      {
+        "k": 3,
+        "l": 1,
+        "n": 9,
+        "code": 5,
+        "odd": 1
+      }
+    ],
+    "edges": [
+      {
+        "numbers": [
+          1,
+          3
+        ],
+        "hamming": 1,
+        "colorChange": false
+      },
+      {
+        "numbers": [
+          1,
+          6
+        ],
+        "hamming": 1,
+        "colorChange": true
+      },
+      {
+        "numbers": [
+          6,
+          8
+        ],
+        "hamming": 1,
+        "colorChange": false
+      },
+      {
+        "numbers": [
+          2,
+          3
+        ],
+        "hamming": 1,
+        "colorChange": true
+      },
+      {
+        "numbers": [
+          3,
+          8
+        ],
+        "hamming": 1,
+        "colorChange": true
+      },
+      {
+        "numbers": [
+          7,
+          8
+        ],
+        "hamming": 1,
+        "colorChange": true
+      },
+      {
+        "numbers": [
+          2,
+          4
+        ],
+        "hamming": 1,
+        "colorChange": false
+      },
+      {
+        "numbers": [
+          2,
+          7
+        ],
+        "hamming": 1,
+        "colorChange": true
+      },
+      {
+        "numbers": [
+          7,
+          9
+        ],
+        "hamming": 1,
+        "colorChange": false
+      },
+      {
+        "numbers": [
+          1,
+          4
+        ],
+        "hamming": 1,
+        "colorChange": true
+      },
+      {
+        "numbers": [
+          4,
+          9
+        ],
+        "hamming": 1,
+        "colorChange": true
+      },
+      {
+        "numbers": [
+          6,
+          9
+        ],
+        "hamming": 1,
+        "colorChange": true
+      }
+    ],
+    "transforms": [
+      {
+        "n": 1,
+        "code": 0,
+        "odd": 1,
+        "R": 2,
+        "L": 6,
+        "RL": 7,
+        "xor": [
+          6,
+          1,
+          7
+        ],
+        "colorR": true,
+        "colorL": true,
+        "colorRL": true
+      },
+      {
+        "n": 6,
+        "code": 1,
+        "odd": 0,
+        "R": 7,
+        "L": 1,
+        "RL": 2,
+        "xor": [
+          6,
+          1,
+          7
+        ],
+        "colorR": true,
+        "colorL": true,
+        "colorRL": true
+      },
+      {
+        "n": 3,
+        "code": 2,
+        "odd": 1,
+        "R": 4,
+        "L": 8,
+        "RL": 9,
+        "xor": [
+          6,
+          1,
+          7
+        ],
+        "colorR": true,
+        "colorL": true,
+        "colorRL": true
+      },
+      {
+        "n": 8,
+        "code": 3,
+        "odd": 0,
+        "R": 9,
+        "L": 3,
+        "RL": 4,
+        "xor": [
+          6,
+          1,
+          7
+        ],
+        "colorR": true,
+        "colorL": true,
+        "colorRL": true
+      },
+      {
+        "n": 2,
+        "code": 6,
+        "odd": 0,
+        "R": 1,
+        "L": 7,
+        "RL": 6,
+        "xor": [
+          6,
+          1,
+          7
+        ],
+        "colorR": true,
+        "colorL": true,
+        "colorRL": true
+      },
+      {
+        "n": 7,
+        "code": 7,
+        "odd": 1,
+        "R": 6,
+        "L": 2,
+        "RL": 1,
+        "xor": [
+          6,
+          1,
+          7
+        ],
+        "colorR": true,
+        "colorL": true,
+        "colorRL": true
+      },
+      {
+        "n": 4,
+        "code": 4,
+        "odd": 0,
+        "R": 3,
+        "L": 9,
+        "RL": 8,
+        "xor": [
+          6,
+          1,
+          7
+        ],
+        "colorR": true,
+        "colorL": true,
+        "colorRL": true
+      },
+      {
+        "n": 9,
+        "code": 5,
+        "odd": 1,
+        "R": 8,
+        "L": 4,
+        "RL": 3,
+        "xor": [
+          6,
+          1,
+          7
+        ],
+        "colorR": true,
+        "colorL": true,
+        "colorRL": true
+      }
+    ],
+    "generalized": [
+      {
+        "m": 1,
+        "odd": 0,
+        "even": 0,
+        "total": 3,
+        "parityFlip": true
+      },
+      {
+        "m": 2,
+        "odd": 4,
+        "even": 0,
+        "total": 10,
+        "parityFlip": false
+      },
+      {
+        "m": 3,
+        "odd": 6,
+        "even": 6,
+        "total": 21,
+        "parityFlip": true
+      },
+      {
+        "m": 4,
+        "odd": 16,
+        "even": 8,
+        "total": 36,
+        "parityFlip": false
+      },
+      {
+        "m": 5,
+        "odd": 20,
+        "even": 20,
+        "total": 55,
+        "parityFlip": true
+      },
+      {
+        "m": 6,
+        "odd": 36,
+        "even": 24,
+        "total": 78,
+        "parityFlip": false
+      },
+      {
+        "m": 7,
+        "odd": 42,
+        "even": 42,
+        "total": 105,
+        "parityFlip": true
+      },
+      {
+        "m": 8,
+        "odd": 64,
+        "even": 48,
+        "total": 136,
+        "parityFlip": false
+      },
+      {
+        "m": 9,
+        "odd": 72,
+        "even": 72,
+        "total": 171,
+        "parityFlip": true
+      },
+      {
+        "m": 10,
+        "odd": 100,
+        "even": 80,
+        "total": 210,
+        "parityFlip": false
+      },
+      {
+        "m": 11,
+        "odd": 110,
+        "even": 110,
+        "total": 253,
+        "parityFlip": true
+      },
+      {
+        "m": 12,
+        "odd": 144,
+        "even": 120,
+        "total": 300,
+        "parityFlip": false
+      },
+      {
+        "m": 13,
+        "odd": 156,
+        "even": 156,
+        "total": 351,
+        "parityFlip": true
+      },
+      {
+        "m": 14,
+        "odd": 196,
+        "even": 168,
+        "total": 406,
+        "parityFlip": false
+      },
+      {
+        "m": 15,
+        "odd": 210,
+        "even": 210,
+        "total": 465,
+        "parityFlip": true
+      },
+      {
+        "m": 16,
+        "odd": 256,
+        "even": 224,
+        "total": 528,
+        "parityFlip": false
+      },
+      {
+        "m": 17,
+        "odd": 272,
+        "even": 272,
+        "total": 595,
+        "parityFlip": true
+      },
+      {
+        "m": 18,
+        "odd": 324,
+        "even": 288,
+        "total": 666,
+        "parityFlip": false
+      },
+      {
+        "m": 19,
+        "odd": 342,
+        "even": 342,
+        "total": 741,
+        "parityFlip": true
+      },
+      {
+        "m": 20,
+        "odd": 400,
+        "even": 360,
+        "total": 820,
+        "parityFlip": false
+      },
+      {
+        "m": 21,
+        "odd": 420,
+        "even": 420,
+        "total": 903,
+        "parityFlip": true
+      },
+      {
+        "m": 22,
+        "odd": 484,
+        "even": 440,
+        "total": 990,
+        "parityFlip": false
+      },
+      {
+        "m": 23,
+        "odd": 506,
+        "even": 506,
+        "total": 1081,
+        "parityFlip": true
+      },
+      {
+        "m": 24,
+        "odd": 576,
+        "even": 528,
+        "total": 1176,
+        "parityFlip": false
+      },
+      {
+        "m": 25,
+        "odd": 600,
+        "even": 600,
+        "total": 1275,
+        "parityFlip": true
+      },
+      {
+        "m": 26,
+        "odd": 676,
+        "even": 624,
+        "total": 1378,
+        "parityFlip": false
+      },
+      {
+        "m": 27,
+        "odd": 702,
+        "even": 702,
+        "total": 1485,
+        "parityFlip": true
+      },
+      {
+        "m": 28,
+        "odd": 784,
+        "even": 728,
+        "total": 1596,
+        "parityFlip": false
+      },
+      {
+        "m": 29,
+        "odd": 812,
+        "even": 812,
+        "total": 1711,
+        "parityFlip": true
+      },
+      {
+        "m": 30,
+        "odd": 900,
+        "even": 840,
+        "total": 1830,
+        "parityFlip": false
+      },
+      {
+        "m": 31,
+        "odd": 930,
+        "even": 930,
+        "total": 1953,
+        "parityFlip": true
+      },
+      {
+        "m": 32,
+        "odd": 1024,
+        "even": 960,
+        "total": 2080,
+        "parityFlip": false
+      }
+    ],
+    "peripheralSums": {
+      "odd": 20,
+      "even": 20
+    },
+    "central": [
+      5,
+      10
+    ],
+    "total": {
+      "odd": 25,
+      "even": 30,
+      "all": 55
+    },
+    "graph": {
+      "vertices": 8,
+      "edges": 12,
+      "singleBitEdges": 12,
+      "colorChangingEdges": 8,
+      "sameColorEdges": 4,
+      "riverOddParity": "1 xor high direction bit xor layer bit",
+      "cubeAntipodePreservesRiverParity": true,
+      "absoluteOrientationNotUnique": true
+    }
+  },
+  "limits": {
+    "new_ancient_original_images": 0,
+    "new_meihua_witnesses": 0,
+    "new_cases": 0,
+    "new_rules": 0,
+    "new_primary_package_page_coverage": 0,
+    "source_video_unidentified": true,
+    "actual_dynamics_or_higher_dimensional_physics_verified": false,
+    "rod_notation_causal_source_verified": false
+  },
+  "report": "docs/research/Q0029-Q0082-Q0085-HETU-ARMS-CUBE-AND-COUNTING-STRUCTURE-20261226.md"
+}
