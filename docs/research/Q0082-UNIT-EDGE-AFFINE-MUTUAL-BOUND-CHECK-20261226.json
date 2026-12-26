@@ -1,0 +1,165 @@
+{
+  "schema": "MH-Q0082-UNIT-EDGE-AFFINE-MUTUAL-BOUND-V1",
+  "date": "2026-12-26",
+  "baseline": {
+    "head": "df9947050061662db27fc282811acf905f45b57d",
+    "tree": "6c5ba3ae204a8c656f6e27ebf7ba233ac4b22c72",
+    "last_completed_batch": "B951",
+    "pending_package": "B952",
+    "exact_push_ci": [
+      51909047163,
+      51909047176
+    ]
+  },
+  "scope": "research_only; ordinary mechanical mutual; no historical or predictive validation",
+  "dependencies": [
+    "B678",
+    "B578",
+    "B105",
+    "B139",
+    "B693–697",
+    "B905",
+    "Q0082-CUBE-SCREENSHOT-NOTE-20261226"
+  ],
+  "encoding": {
+    "order": "initial_to_top",
+    "yin": 0,
+    "yang": 1,
+    "mutual_zero_based": [
+      1,
+      2,
+      3,
+      2,
+      3,
+      4
+    ]
+  },
+  "script": {
+    "path": "scripts/audit-unit-edge-affine-mutual-20261226.py",
+    "git_blob": "a544b2fe810677ca9d4010e61980a20bb0b1707b",
+    "sha256": "8634182badf2930f60f22c14694e2841e8e769cb7610c70d1d93e7a161c726e6",
+    "local_run": "PASS"
+  },
+  "python_result": {
+    "vectors": [
+      [
+        7,
+        24
+      ],
+      [
+        15,
+        20
+      ],
+      [
+        20,
+        15
+      ],
+      [
+        20,
+        -15
+      ],
+      [
+        15,
+        -20
+      ],
+      [
+        7,
+        -24
+      ]
+    ],
+    "vertices": 64,
+    "unordered_pairs_checked": 2016,
+    "signed_differences_checked": 729,
+    "edge_length": 50,
+    "pairs_by_hamming_distance": {
+      "1": 192,
+      "2": 480,
+      "3": 640,
+      "4": 480,
+      "5": 192,
+      "6": 32
+    },
+    "nonedges_shorter_than_edge_by_hamming": {
+      "2": 144,
+      "3": 160,
+      "4": 92,
+      "5": 32,
+      "6": 5
+    },
+    "nonedges_shorter_than_edge": 433,
+    "min_squared_pair_distance": 64,
+    "complement_and_reversal_checks": 128,
+    "full_mutual_fiber_squares": 16,
+    "mutual_image_fiber_squares": 4,
+    "mutual_image_counts": [
+      64,
+      16,
+      4
+    ],
+    "stable_points": [
+      "000000",
+      "111111",
+      "101010",
+      "010101"
+    ],
+    "stable_action": [
+      "000000",
+      "111111",
+      "010101",
+      "101010"
+    ],
+    "standard_embedding_pairs_checked": 2016,
+    "scope": "FINITE_COMBINATORIAL_PREMISES_AND_EXPLICIT_CONSTRUCTIONS_ONLY",
+    "result": "PASS"
+  },
+  "independent_js_result": {
+    "implementation": "integer bit-mask",
+    "vertices": 64,
+    "pairs": 2016,
+    "edges": 192,
+    "nonedges_shorter": 433,
+    "min_squared_distance": 64,
+    "mutual_images": [
+      64,
+      16,
+      4
+    ],
+    "full_fiber_squares": 16,
+    "image_fiber_squares": 4,
+    "result": "PASS",
+    "independence": "algorithmic, same assistant"
+  },
+  "theorem": {
+    "hypotheses": [
+      "F injective on 64 binary states",
+      "uniform positive Euclidean length for every H=1 pair",
+      "one real affine T with T(F(x))=F(M(x)) for all x"
+    ],
+    "proof_dimension_bounds": {
+      "kernel_A_at_least": 2,
+      "kernel_A_intersect_image_A_at_least": 2,
+      "kernel_A_squared_at_least": 4,
+      "stable_difference_space_at_least": 2,
+      "intersection_with_kernel_A_squared": "zero"
+    },
+    "weak_min_dimension": 2,
+    "strong_min_dimension": 6,
+    "strong_upper_bound": "F(x)=x, coordinate-copy M",
+    "proof": "docs/research/Q0082-UNIT-EDGE-AFFINE-MUTUAL-BOUND-20261226.md",
+    "proof_type": "analytic; finite checks do not prove universal statement"
+  },
+  "counts": {
+    "new_historical_pages": 0,
+    "new_sources": 0,
+    "new_questions": 0,
+    "new_cases": 0,
+    "product_rule_changes": 0
+  },
+  "limits": [
+    "pure hexagram mutual exception not resolved",
+    "no external peer review",
+    "no empirical efficacy claim",
+    "no physical dimension claim",
+    "B952 original image access not retried; checkpoint retained"
+  ]
+}
