@@ -1,0 +1,121 @@
+{
+  "schema": "MH-Q0064-HK-1904-TIME-CONVENTION-V1",
+  "date": "2026-12-26",
+  "baseline": {
+    "head": "41255a5f4a1f96107031ad4b2e606ec440ebaa58",
+    "tree": "a52afe8b20fe5dc04d843ef2811c8ac6d2e95516",
+    "last_completed_batch": "B951",
+    "pending_package": "B952",
+    "push_ci": [
+      51911200473,
+      51911200569
+    ]
+  },
+  "sources": [
+    "MH-S-2434",
+    "MH-S-2435",
+    "MH-S-2436",
+    "MH-S-2437",
+    "MH-S-2438",
+    "MH-S-2439",
+    "MH-S-2440",
+    "MH-S-2441",
+    "MH-S-2442"
+  ],
+  "existing_rechecked": [
+    "MH-S-2433"
+  ],
+  "source_counts": {
+    "before": 2433,
+    "after": 2442
+  },
+  "evidence": {
+    "actual_pdf_screenshot_units": 8,
+    "actual_historical_1904_notice_images": 0,
+    "secondary_lead": [
+      "MH-S-2442"
+    ],
+    "originals_unobtained": [
+      "London Gazette 27744 p8647",
+      "London Gazette 27891 p1544",
+      "Hollis 1905",
+      "1904 observatory logs",
+      "1904 Weekly Press notice",
+      "Claxton 1914 report"
+    ],
+    "historical_offsets": {
+      "old": [
+        "7:36:41.86",
+        "7:36:41.75"
+      ],
+      "new": "8:00:00",
+      "difference_seconds": [
+        "1398.14",
+        "1398.25"
+      ]
+    }
+  },
+  "models": {
+    "coordinate": "modern midnight-origin equivalent; not actual 1904 UTC",
+    "old_rounded_seconds": 27402,
+    "new_seconds": 28800,
+    "A": {
+      "role": "database",
+      "transition": "1904-10-29T17:00:00+00:00",
+      "local_jump": "00:36:42 to 01:00:00"
+    },
+    "B": {
+      "role": "conditional afternoon transition, not verified legal boundary",
+      "transition": "1904-10-30T05:00:00+00:00",
+      "local_jump": "12:36:42 to 13:00:00"
+    },
+    "difference_hours": 12
+  },
+  "python": {
+    "script": "scripts/audit-hk-time-1904.py",
+    "git_blob": "39de61205db0f9853dbff7a0a5a5a6b1fb45d664",
+    "sha256": "7eefb60c283e552d8ae31751d142ce4ec25f3429af6b8322824ce3c3539af01c",
+    "tzdata": "2025b",
+    "clock_labels_checked": 86400,
+    "counts": {
+      "A_gap_B_valid": 1398,
+      "A_valid_B_gap": 1398,
+      "both_valid_different": 41802,
+      "both_valid_same": 41802,
+      "ordinary_day_branch_changed": 16776,
+      "ordinary_day_civil_date_changed": 1398,
+      "ordinary_day_late_zi_date_changed": 1398
+    },
+    "result": "PASS"
+  },
+  "js": {
+    "implementation": "integer interval and day-index comparisons",
+    "clock_labels_checked": 86400,
+    "counts": {
+      "A_gap_B_valid": 1398,
+      "A_valid_B_gap": 1398,
+      "both_valid_different": 41802,
+      "both_valid_same": 41802,
+      "ordinary_day_branch_changed": 16776,
+      "ordinary_day_civil_date_changed": 1398,
+      "ordinary_day_late_zi_date_changed": 1398
+    },
+    "result": "PASS",
+    "independence": "algorithmic, same assistant"
+  },
+  "example": {
+    "wall": "1904-10-30 10:50:00",
+    "A_standard": "10:50:00",
+    "B_standard": "11:13:18",
+    "A_branch": "巳",
+    "B_branch": "午"
+  },
+  "limits": [
+    "no contemporary original verified",
+    "not proof of tzdb error",
+    "not personal clock compliance or predictive probability",
+    "no selection of casting time basis",
+    "B952 original images not retried"
+  ],
+  "report": "docs/research/Q0064-HK-1904-TIME-CONVENTION-20261226.md"
+}
