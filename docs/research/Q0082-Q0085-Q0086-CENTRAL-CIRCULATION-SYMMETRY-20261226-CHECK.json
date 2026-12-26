@@ -1,0 +1,275 @@
+{
+  "schema": "MH-CENTRAL-CIRCULATION-SYMMETRY-V1",
+  "date": "2026-12-26",
+  "baseline": {
+    "head": "787386e82caf30e9149593c5c8bb93979223167a",
+    "tree": "cbc1bf0961160b9530efbe0097a89f4b47cc9e3e",
+    "recovery_run": 51955676498,
+    "structure_run": 51955676580
+  },
+  "scope": "conditional mathematical proof; not historical, physical, or predictive validation",
+  "source": "MH-S-2563",
+  "grid": {
+    "denominator": 8,
+    "p_numerators": [
+      1,
+      2
+    ],
+    "q_numerators": [
+      1,
+      8
+    ],
+    "a_b": "nonnegative integers with q+a+b<=8",
+    "counts": {
+      "total": 240,
+      "clockwise": 100,
+      "counterclockwise": 100,
+      "zero": 40
+    },
+    "failures": 0
+  },
+  "paired_walk": {
+    "pairs": [
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "graphs": [
+      {
+        "twist": 0,
+        "degree": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          5,
+          4,
+          4,
+          4,
+          4
+        ],
+        "numerators": [
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "denominators": [
+          4,
+          4,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "twist": 1,
+        "degree": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          5,
+          4,
+          4,
+          4,
+          4
+        ],
+        "numerators": [
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "denominators": [
+          4,
+          4,
+          4,
+          4,
+          5
+        ]
+      }
+    ],
+    "stationary_quotient_numerators": [
+      4,
+      4,
+      4,
+      4,
+      5
+    ],
+    "denominator": 21
+  },
+  "rotation_average": {
+    "cycles": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        0,
+        4
+      ],
+      [
+        2,
+        3,
+        0,
+        1,
+        4
+      ],
+      [
+        3,
+        0,
+        1,
+        2,
+        4
+      ]
+    ],
+    "numerators": [
+      [
+        0,
+        3,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "denominator": 4,
+    "uniform_stationary": true,
+    "spoke_net": 0,
+    "rim_net": "3/20 each clockwise"
+  },
+  "implementation": {
+    "python": "container inline, fractions and integer enumeration, 240 grids/2 graphs/4 cycles PASS",
+    "javascript": "separate integer enumeration and graph aggregation, PASS",
+    "independent_peer_review": false
+  },
+  "main_package": {
+    "last_complete": "B951",
+    "current": "B952",
+    "status": "PARTIAL",
+    "new_original_pages": 0,
+    "new_cases": 0,
+    "software_frozen": true
+  },
+  "limitations": [
+    "stationary invariant law or irreducible quotient assumed",
+    "edge support and linear stochastic transition are hypothetical",
+    "zero net flow not zero individual transition or gross flux",
+    "nonstationary, driven, nonlinear, time varying or hidden state mechanisms not ruled out"
+  ]
+}
