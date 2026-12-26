@@ -1,0 +1,215 @@
+{
+  "schema": "MH-TWILIGHT-CROSSCHECK-V1",
+  "date": "2026-12-26",
+  "baseline": {
+    "head": "11bee1e2438c965f9de84714260a7b825e1074d1",
+    "tree": "416d910d6591129c513cdf1ff0ddd6d0e3d3abe1",
+    "ci": [
+      51938147902,
+      51938147941
+    ],
+    "batch": "B951",
+    "pending": "B952",
+    "recovery": "unchanged R1; previous exact-head receipt reused; both workflows success"
+  },
+  "sources": {
+    "before": 2519,
+    "after": 2527,
+    "new_ids": [
+      "MH-S-2520",
+      "MH-S-2521",
+      "MH-S-2522",
+      "MH-S-2523",
+      "MH-S-2524",
+      "MH-S-2525",
+      "MH-S-2526",
+      "MH-S-2527"
+    ],
+    "rechecked": [
+      "MH-S-0096",
+      "MH-S-2507",
+      "MH-S-2510",
+      "MH-S-2514",
+      "MH-S-2515",
+      "MH-S-2517",
+      "MH-S-2491"
+    ],
+    "new_original_images": 0
+  },
+  "math": {
+    "units": "minutes, degrees; ideal local apparent noon 720; geometric sunset; fixed declination; symmetric night; no refraction/time equation",
+    "joseon": {
+      "phi": 37.65416666666667,
+      "eps": 23.5,
+      "rows": [
+        {
+          "label": "winter",
+          "declination": -23.5,
+          "old_dusk": 1037.5867735743616,
+          "new_dusk": 1100.6795639984562,
+          "shift": 63.092790424094574,
+          "old_step": 32.19305811405107,
+          "new_step": 27.145634880123506,
+          "new_first_after_one": 1127.8251988785796
+        },
+        {
+          "label": "ninth",
+          "declination": -17.785811163638304,
+          "old_dusk": 1058.6752653016122,
+          "new_dusk": 1117.3802077590228,
+          "shift": 58.70494245741065,
+          "old_step": 30.505978775871025,
+          "new_step": 25.809583379278173,
+          "new_first_after_one": 1143.189791138301
+        },
+        {
+          "label": "summer",
+          "declination": 23.5,
+          "old_dusk": 1194.4132264256384,
+          "new_dusk": 1278.2525268085774,
+          "shift": 83.83930038293897,
+          "old_step": 19.646941885948927,
+          "new_step": 12.93979785531381,
+          "new_first_after_one": 1291.1923246638912
+        }
+      ]
+    },
+    "beijing": {
+      "phi": 39.916666666666664,
+      "eps": 23.491666666666667,
+      "rows": [
+        {
+          "label": "equinox",
+          "computedH": 113.75970688945569,
+          "printedH": 113.76,
+          "angleResidualArcsec": -1.055197959550469,
+          "computedTwilightMinutes": 95.03882755782274,
+          "printedTwilightMinutes": 95
+        },
+        {
+          "label": "winter",
+          "computedH": 94.34046673487407,
+          "printedH": 94.335,
+          "angleResidualArcsec": 19.680245546675224,
+          "computedTwilightMinutes": 102.6550112803211,
+          "printedTwilightMinutes": 102
+        },
+        {
+          "label": "summer",
+          "computedH": 143.41203670177586,
+          "printedH": 143.38472222222222,
+          "angleResidualArcsec": 98.3321263930975,
+          "computedTwilightMinutes": 128.35500246627862,
+          "printedTwilightMinutes": 129
+        }
+      ]
+    },
+    "ninth": {
+      "data": [
+        [
+          1,
+          1143
+        ],
+        [
+          2,
+          1166
+        ],
+        [
+          5,
+          1236
+        ],
+        [
+          6,
+          1259
+        ],
+        [
+          7,
+          1282
+        ],
+        [
+          10,
+          1352
+        ],
+        [
+          21,
+          1606
+        ],
+        [
+          22,
+          1629
+        ],
+        [
+          25,
+          1699
+        ]
+      ],
+      "source": "MH-S-2514 modern secondary reported entries, not original table",
+      "slopeOpen": [
+        23.130434782608695,
+        23.166666666666668
+      ],
+      "slope": 23.14855072463768,
+      "intercept": 1143.2572463768115,
+      "roundFit": true
+    },
+    "winter": {
+      "data": [
+        1122,
+        1147,
+        1172,
+        1196,
+        1221,
+        1246,
+        1271,
+        1296,
+        1320
+      ],
+      "source": "previous audit, not newly reread image",
+      "reportedSlope": 24.8
+    },
+    "summer": {
+      "reported": 1278,
+      "winter": 1122,
+      "difference": 156,
+      "statedDifference": 210,
+      "residual": 54,
+      "requiredSummerIfClaim": 1332,
+      "original_unseen": true
+    },
+    "epoch": {
+      "reported1783vs1784": true,
+      "approximatePrecessionArcsecYear": 50,
+      "years": [
+        39,
+        40,
+        45,
+        46
+      ],
+      "degrees": [
+        0.5416666666666666,
+        0.5555555555555556,
+        0.625,
+        0.6388888888888888
+      ],
+      "not_clock_error": true
+    }
+  },
+  "limits": {
+    "new_meihua_witnesses": 0,
+    "new_rules": 0,
+    "new_cases": 0,
+    "primary_package_page_coverage": 0,
+    "full_arrow_table_verified": false,
+    "summer_discrepancy_resolved": false,
+    "epoch_discrepancy_resolved": false,
+    "failed": [
+      "turn299871view0",
+      "turn706891view0",
+      "turn101074view0",
+      "turn685258view1",
+      "turn685258view0",
+      "turn624594view0"
+    ]
+  },
+  "report": "docs/research/Q0064-Q0065-TWILIGHT-MODELS-AND-JOSEON-TABLE-CROSSCHECK-20261226.md"
+}
