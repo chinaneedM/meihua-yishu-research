@@ -6,7 +6,7 @@
 <!-- MH-ACTIVE-GOVERNANCE-END -->
 
 ## 每轮最小恢复
-1. 固定远端HEAD/tree，核近期提交、开放PR及精确HEAD适用Actions；本入口完整读取。执行 `python3 scripts/context-startup-r5.py --head <完整SHA>`，一次取得当前完整任务、开放P0原问题、历史定位及结构回执，默认≤4096 UTF-8字节。PAGED_REQUIRED按`--page`完整取页、核绑定和连续偏移；清单不等已读。
+1. 固定远端HEAD/tree，核近期提交、开放PR及精确HEAD适用Actions；本入口完整读取。执行 `python3 scripts/context-startup-r5.py --head <完整SHA>`，一次取得当前完整任务、开放P0原问题、历史定位、结构回执及未完包定位（如有），默认≤4096 UTF-8字节。PAGED_REQUIRED按`--page`完整取页、核绑定和连续偏移；清单不等已读。
 2. 当前任务由state.last_batch.public_audit.next给出。按引用定向读章程、来源、问题及工作文件。当前NEXT、完整NEXT历史与未决分层；历史原文全保留，不把所有旧断点当本轮待办，不把机器校验等同语义核读。[R2](PROJECT-CONTINUITY-PROTOCOL-R2.md)、[R5细则](CONTEXT-INHERITANCE-R5.md)及工作包全文在变更、冲突或专项需要时展开，不重复加载全部治理文档。
 3. 精确ID查询默认仅必要字段；历史进展显式选字段和页号。禁止整份状态、P0整行历史、全部键/台账/分页合集及工具重复包装回显。先算输出字节；截断即改精确选择，不重复大输出。同对话仅复用仍可见、blob一致且无冲突的已读内容；提交后核差异，继续包内工作。
 4. B948及以前完整NEXT以固定来源、摘要、长度无损归档；以后批次用不可改audit引用接续，当前NEXT不拼旧全文。缺文件、绑定错、链删改、访问受限即失败关闭。旧SHA按[R4](CONTEXT-STARTUP-R4.md)复核；不能运行时依精确CI及同HEAD数据层核验并明示方式，不伪造回执。

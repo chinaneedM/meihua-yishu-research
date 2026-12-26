@@ -7,6 +7,7 @@ import subprocess
 from pathlib import Path
 
 from context_history import FROZEN, STATE, check_transition, digest, require, validate
+from context_checkpoint import load_checkpoint, guard_transition, tree_blob, POINTER
 
 LIMIT = 4096
 
@@ -123,6 +124,10 @@ def packet(head, page=None, history_offset=None):
         "history": {"path": FROZEN["path"], "sha256": FROZEN["sha256"],
                     "utf8_bytes": FROZEN["utf8_bytes"], "post_archive_audits": len(checked["chain"])},
     }
+    pending = load_checkpoint(state["last_batch"]["id"], checked["audit"]["next"], read,
+                              lambda path: tree_blob(git, head, path))
+    if pending is not None:
+        content["partial_checkpoint"] = pending
     return render(meta, content, page)
 
 
@@ -136,7 +141,15 @@ def transition(base, head):
                 "migration source tree mismatch")
         require(git("rev-parse", base + ":" + STATE).decode().strip() == FROZEN["source_state_blob"],
                 "migration source state blob mismatch")
-    check_transition(before, after, read_before, read_after, base)
+    checked = check_transition(before, after, read_before, read_after, base)
+    lookup_before = lambda path: tree_blob(git, base, path)
+    lookup_after = lambda path: tree_blob(git, head, path)
+    old_pending = None
+    if lookup_before(POINTER) is not None:
+        old_audit = json.loads(read_before(before["last_batch"]["public_audit"]))
+        old_pending = load_checkpoint(before["last_batch"]["id"], old_audit["next"], read_before, lookup_before)
+    new_pending = load_checkpoint(after["last_batch"]["id"], checked["audit"]["next"], read_after, lookup_after)
+    guard_transition(old_pending, new_pending, before["last_batch"]["id"], after["last_batch"]["id"], lookup_after)
     return wire({"schema": "MH-R5-TRANSITION-V1", "head": head, "base": base,
                  "result": "PASS", "scope": "LOSSLESS_ARCHIVE_AND_APPEND_ONLY_AUDIT_CHAIN"})
 
