@@ -1,0 +1,134 @@
+{
+  "schema": "MH-Q0082-Q0086-TRANSIENT-CHANNEL-IDENTIFIABILITY-V1",
+  "date": "2026-12-26",
+  "baseline": {
+    "head": "15bbacd34dc03fe6f3d349d8181ea8f0b36f345e",
+    "tree": "a380e7a1cf648daa31343e26db0024c7c6c14026",
+    "last_completed_batch": "B951",
+    "pending": "B952",
+    "ci": [
+      51921738572,
+      51921738556
+    ]
+  },
+  "sources": {
+    "new": [
+      "MH-S-2459",
+      "MH-S-2460"
+    ],
+    "count_before": 2458,
+    "count_after": 2460,
+    "opened": [
+      "turn912304view0",
+      "turn699104view1"
+    ],
+    "access_failures": [
+      "turn699104view0",
+      "turn699104view2"
+    ],
+    "original_images": 0
+  },
+  "model": {
+    "output": "g(1-p^t)-h(1-q^t)",
+    "assumptions": [
+      "integer t>=0",
+      "known p,q in [0,1)",
+      "known zero initial condition and unit step",
+      "two opposite additive channels"
+    ],
+    "determinant_t1_t2": "(1-p)(1-q)(p-q)",
+    "steady_state": "g-h",
+    "p": "1/4",
+    "q": "3/4",
+    "parameter_sets": [
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "curves_approx": [
+      [
+        0,
+        1.25,
+        1.4375,
+        1.390625,
+        1.30859375,
+        1.2353515625,
+        1.177490234375,
+        1.13336181640625,
+        1.1000823974609375,
+        1.0750770568847656,
+        1.0563116073608398,
+        1.0422346591949463,
+        1.0316762328147888
+      ],
+      [
+        0,
+        2.25,
+        2.4375,
+        2.203125,
+        1.93359375,
+        1.7080078125,
+        1.532958984375,
+        1.40020751953125,
+        1.3002777099609375,
+        1.2252388000488281,
+        1.1689367294311523,
+        1.126704454421997,
+        1.095028817653656
+      ]
+    ]
+  },
+  "design": {
+    "grid": [
+      1,
+      12
+    ],
+    "choose": 2,
+    "pairs_checked": 66,
+    "criterion": "absolute determinant; equal independent measurement noise",
+    "best_pairs": [
+      [
+        1,
+        12
+      ]
+    ],
+    "best_abs_det": "15980055/33554432",
+    "t1_t2_abs_det": "3/32",
+    "close_rates": [
+      "1/2",
+      "51/100"
+    ],
+    "close_abs_det": "49/20000",
+    "det_ratio": "1875/49"
+  },
+  "validation": {
+    "python": {
+      "script": "scripts/audit-transient-channel-identifiability.py",
+      "git_blob": "bb1aed47cdcd938fd0a5fcf768b534da4c79a136",
+      "sha256": "08b939abe6f9c4e35be90d40175d31b61ece07b6fd1ab34757e7f728842789d2",
+      "rate_parameter_checks": 200,
+      "pairs_checked": 66,
+      "result": "PASS"
+    },
+    "js": {
+      "method": "two state recurrences, pair scan",
+      "pairs_checked": 66,
+      "best_pairs": [
+        [
+          1,
+          12
+        ]
+      ],
+      "best_abs_det": 0.4762427508831024,
+      "result": "PASS"
+    },
+    "independence": "two implementations, same assistant"
+  },
+  "scope": "synthetic conditional observation design; no actual trial, measured Five Phase mechanism, empirical fitting or rule adoption",
+  "report": "docs/research/Q0082-Q0086-TRANSIENT-CHANNEL-IDENTIFIABILITY-20261226.md"
+}
