@@ -1,0 +1,88 @@
+{
+  "schema": "MH-CONTEXT-INHERITANCE-AUDIT-R5",
+  "date": "2026-12-26",
+  "kind": "governance_not_research_batch",
+  "user_report": {
+    "single_turn_context_limit": true,
+    "basis": "explicit_user_report_about_previous_turn",
+    "platform_telemetry_available": false,
+    "root_cause": "not_established"
+  },
+  "baseline": {
+    "schema": "MH-NEXT-HISTORY-R5-V1",
+    "path": "docs/history/PROJECT-NEXT-THROUGH-B948.txt",
+    "source_head": "474efeb917304f1368886ce26990ff0522eb9285",
+    "source_tree": "c6085aeb1163d7707f19d372fb36d38b517b96c8",
+    "source_state_blob": "a3f5164b0bdc01a0eefab1b965fa1e93a60aabb4",
+    "through_batch": "B948",
+    "sha256": "1afd4b1ef328cb4a480a03b5794c90ac070fa690015b848c38070a75e29ff10e",
+    "utf8_bytes": 2298643,
+    "codepoints": 932342,
+    "state_utf8_bytes": 2948358,
+    "state_top_level_fields": 678,
+    "history_markers": 554,
+    "active_prefix_utf8_bytes": 1423,
+    "task_utf8_bytes": 939,
+    "work_paths": 1975,
+    "sources": 2420,
+    "open_questions": 89,
+    "p0_open": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "exact_push_ci_success": [
+      51823685156,
+      51823685244
+    ],
+    "r3_receipt_utf8_bytes": 1686,
+    "r4_projection_utf8_bytes": 1642
+  },
+  "changes": {
+    "state_utf8_bytes_after_migration": 651936,
+    "current_next_utf8_bytes": 1423,
+    "frozen_history_retained_verbatim": true,
+    "future_history": "append_only_full_audit_digests_and_paths",
+    "default_recovery": "one_derived_packet_max_4096_utf8_bytes",
+    "query_defaults": "exact_id_safe_scalar_fields_or_exact_state_field",
+    "query_total_default_bytes": 4096,
+    "query_explicit_max_bytes": 8192,
+    "progression": "complete_work_package_preserved"
+  },
+  "migration_validation": {
+    "source_binding": "PASS",
+    "archive_byte_equality": "PASS",
+    "allowed_state_field_deep_comparison": "PASS",
+    "source_question_case_and_B948_bytes_unchanged": "PASS",
+    "historical_obligations_semantically_all_reviewed": false
+  },
+  "tests": {
+    "local_guard_tests": 51,
+    "result": "PASS",
+    "coverage": [
+      "archive_tampering_and_loss",
+      "manifest_provenance_and_removal",
+      "future_audit_chain_and_batch_order",
+      "full_audit_mutation",
+      "safe_query_defaults",
+      "whole_response_byte_budget",
+      "unicode_escaping_and_newline",
+      "page_binding_missing_reordering",
+      "complete_P0_question_projection"
+    ]
+  },
+  "observed_execution_defects": [
+    "startup_tool_inventory_and_workspace_scan_combined_output_truncated",
+    "P0_whole_record_included_progress_history_and_truncated",
+    "combined_code_diff_and_governance_tail_exceeded_tool_output_budget"
+  ],
+  "limitations": [
+    "tool_output_budget_is_not_platform_token_telemetry",
+    "automatic_memory_and_platform_compaction_not_controlled_by_repo",
+    "no_new_chat_stability_acceptance_claim",
+    "history_integrity_is_not_complete_semantic_obligation_review"
+  ],
+  "verification_policy": "query_exact_new_HEAD_actions_after_commit; do_not_embed_future_pass_claim",
+  "research_continuation": "B949三册家宅婚姻原图对校另行记录，不计入本治理迁移"
+}

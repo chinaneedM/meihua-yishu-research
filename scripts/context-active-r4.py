@@ -6,6 +6,8 @@ import re
 import subprocess
 import unittest
 
+from context_history import validate as validate_history
+
 LIMIT = 4096
 STATE = "docs/PROJECT-CURRENT-STATE-R1.json"
 BOUNDARY = " 保留旧主线与完整未决"
@@ -91,7 +93,11 @@ def projection(head, page_index=None):
     path = state["last_batch"]["public_audit"]
     require(isinstance(path, str) and path.startswith("docs/") and path.endswith(".json"),
             "invalid active audit path")
-    active, history, task = split(state, read(path))
+    if "next_history" in state:
+        checked = validate_history(state, lambda name: git("show", head + ":" + name))
+        active, history, task = checked["active"], checked["archive"], checked["audit"]["next"]
+    else:
+        active, history, task = split(state, read(path))
     full = state["next"]
     return render_task({
         "schema": "MH-R4-ACTIVE-PROJECTION-V1", "head": head,

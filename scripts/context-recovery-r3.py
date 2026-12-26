@@ -5,6 +5,8 @@ import json
 import re
 import subprocess
 
+from context_history import validate as validate_history
+
 STATE = "docs/PROJECT-CURRENT-STATE-R1.json"
 QUESTIONS = "docs/OPEN-QUESTIONS-R1.json"
 SOURCES = "docs/SOURCE-REGISTRY-R1.json"
@@ -39,6 +41,8 @@ def receipt(head):
     def read(path):
         return json.loads(git("cat-file", "blob", tree[path]))
     state = read(STATE)
+    if "next_history" in state:
+        validate_history(state, lambda path: git("cat-file", "blob", tree[path]))
     paths = state["current_work_files"]
     require(isinstance(paths, list) and all(isinstance(p, str) for p in paths),
             "invalid work path list")

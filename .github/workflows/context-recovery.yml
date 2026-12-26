@@ -37,6 +37,16 @@ jobs:
             git fetch --no-tags --depth=1 origin "$base"
           fi
           python3 scripts/check-context-entry-r3.py "$GITHUB_SHA" --base "$base"
+      - name: Verify lossless NEXT migration and bounded inheritance guards
+        run: |
+          set -eu
+          anchor=474efeb917304f1368886ce26990ff0522eb9285
+          if ! git cat-file -e "$anchor^{commit}" 2>/dev/null; then
+            git fetch --no-tags --depth=1 origin "$anchor"
+          fi
+          PYTHONPATH=scripts python3 -m unittest discover -s tests -p 'test_context_*.py'
+          python3 scripts/context-startup-r5.py --head "$GITHUB_SHA" --check-transition
+          python3 scripts/context-startup-r5.py --head "$GITHUB_SHA"
       - name: Verify exact-head lossless ledger selection and paging
         run: python3 scripts/context-query-r3.py --head "$GITHUB_SHA" --verify
       - name: Verify bounded active-task projection and exact history split

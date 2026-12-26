@@ -1,4 +1,4 @@
-# 连续性与上下文治理 R2｜当前规则（2026-12-25）
+# 连续性与上下文治理 R2｜当前规则（2026-12-26）
 
 执行入口为[R1](PROJECT-CONTINUITY-PROTOCOL-R1.md)，单轮组织按[完整工作包规范](PROJECT-WORK-PACKAGE-EXECUTION-R1.md)。用户于2026-12-25明确要求将已观察到的长工作包方式推广并修改旧方案。本次直接清理当前规则；旧版本仍由Git历史及追加式治理记录保存，未改研究成果。
 
@@ -12,12 +12,12 @@
 
 ## 恢复与有限输出
 
-固定HEAD/tree、近期提交、开放PR和适用CI；只读取当前目标、完整NEXT的结构绑定、当前相关未决及P0。必要资料按义务定向展开；检查全文完整性不等于已逐条语义核读历史。禁止整篇状态、全部键、台账全集或历史分页合集回显。采用[R4](CONTEXT-STARTUP-R4.md)白名单投影；截断或绑定不符立即改成精确选择与有界分页，不重复同一大输出。
+固定HEAD/tree、近期提交、开放PR和适用CI；先读R1，使用[R5](CONTEXT-INHERITANCE-R5.md)单包恢复当前目标、完整历史绑定及P0。必要资料按义务定向展开；机器完整性不等于逐条语义核读。禁止整篇状态、全部键、P0整行历史、台账全集或历史分页合集回显。R2及治理细则仅按变更、冲突或审计需要展开；截断或绑定不符立即改精确选择，不重复大输出。
 
-现有工具继续使用：
+常规入口为 `python3 scripts/context-startup-r5.py --head <完整SHA>`。B948旧NEXT原字节归档，后续audit引用追加；当前NEXT只含最新summary与next。旧工具保留专项和旧HEAD兼容：
 
 - `python3 scripts/context-recovery-r3.py --head <完整SHA>`：绑定、路径、ID、P0与NEXT摘要检查。
-- `python3 scripts/context-query-r3.py --head <完整SHA> --kind state|source|question|case`：精确选择及完整分页校验。
+- `python3 scripts/context-query-r3.py --head <完整SHA> --kind question --id <精确ID>`：必要字段投影；state须`--field`，历史须显式字段与页号，不能用无ID/全集键名读取。
 - `python3 scripts/context-active-r4.py --head <完整SHA>`：当前任务与历史边界核对；长任务按`--task-page`逐页读取。
 
 连接器不能运行脚本时，使用已核实的精确CI回执与同一HEAD数据层核验，明示实际执行方式，不伪造命令运行。无回执、失败、访问受限时回退权威源，不能把旧CI算当前验收。保持4096字节回执上限及原有结构CI。
