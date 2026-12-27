@@ -2183,9 +2183,12 @@
     "docs/batches/B965-LEAP-MONTH-AND-SEASON-COMMENTARIES.md",
     "scripts/audit-leap-and-hour-controls-b965.py",
     "docs/CLOCK-BOUNDARY-AND-SOLAR-CALENDAR-EXAMPLES-B966.json",
-    "docs/batches/B966-CLOCK-BOUNDARY-AND-SOLAR-CALENDAR-EXAMPLES.md"
+    "docs/batches/B966-CLOCK-BOUNDARY-AND-SOLAR-CALENDAR-EXAMPLES.md",
+    "docs/PEONY-TIME-AND-PLACE-WITNESSES-B967.json",
+    "docs/batches/B967-PEONY-TIME-AND-PLACE-WITNESSES.md",
+    "scripts/audit-peony-b967.py"
   ],
-  "next": "B966 1922《即座考》明确可择历并固定。阳历三月十五19时仍取酉十，渐三，若取戌则观四且体用改变。另一10时巳六例同页六四/九四冲突。仅定示例点，19时后首个戌分仍有60个模型候选。 B967 对读牡丹卯时起数、午时推断和事后时词。核两日注与即座考、四库本嬾真子与山堂肆考、墨莊漫錄实物、司马光园记及邵雍唱和的地点边界，回到梅花时基并验收。保留B966时界、B965土用、B964至历次未决，四P0开放，软件冻结。",
+  "next": "B967 1922本印194应优先读三月〔首横残淡〕，撤回叙二算三为确定异文的判断。卯四入数与午时推断分列。两日注前后均称午时，四库嬾真子等无独立报午，地点未定。B963–967时基工作包收束。 B968 续查梅花起数与卦气的月界。先核两日注同书异处、所引历注及有明确历日的实算，找交节或入土用前后明记取月与盛衰对象的判别例，兼核闰月、晦日。只有历法旁证不移植。若无判别例，转查非整点且明记报时方法的起例。沿B967校读，不复用旧二月为定文。保留B966时界、B965土用、B964及以前未决，四P0开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2271,16 +2274,16 @@
     }
   },
   "last_batch": {
-    "id": "B966",
-    "kind": "clock_boundary_and_solar_calendar_examples",
-    "public_audit": "docs/CLOCK-BOUNDARY-AND-SOLAR-CALENDAR-EXAMPLES-B966.json",
-    "new_sources": 0,
-    "updated_sources": 1,
+    "id": "B967",
+    "kind": "peony_time_and_place_witnesses",
+    "public_audit": "docs/PEONY-TIME-AND-PLACE-WITNESSES-B967.json",
+    "new_sources": 5,
+    "updated_sources": 7,
     "new_questions": 0,
-    "updated_questions": 3,
+    "updated_questions": 8,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 6,
+    "new_page_coverage": 16,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "ndl_cumulative_unique_canvases": 47,
@@ -2288,7 +2291,9 @@
     "full_annotation_transcription_completed": false,
     "wenming_remaining_heading_gaps": 0,
     "ci": "query_exact_main_commit_actions_no_future_pass_claim",
-    "printed_clock_examples": 2
+    "reviewed_canvas_105": true,
+    "package_range": "B963–B967",
+    "package_new_target_pages": 81
   },
   "execution_policy": {
     "version": "R1",
@@ -2299,7 +2304,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B966 1922《即座考》明确可择历并固定。阳历三月十五19时仍取酉十，渐三，若取戌则观四且体用改变。另一10时巳六例同页六四/九四冲突。仅定示例点，19时后首个戌分仍有60个模型候选。",
+    "current_research_anchor": "B967 1922本印194应优先读三月〔首横残淡〕，撤回叙二算三为确定异文的判断。卯四入数与午时推断分列。两日注前后均称午时，四库嬾真子等无独立报午，地点未定。B963–967时基工作包收束。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -3412,6 +3417,12 @@
         "audit": "docs/CLOCK-BOUNDARY-AND-SOLAR-CALENDAR-EXAMPLES-B966.json",
         "active_sha256": "c07d0d1de500f3f445fa5f0d56e31cf4096b27d997cc35427dc430fd21206736",
         "audit_sha256": "7e6fc8dfb972ae3719eb20e60b921551b53833112d6b92442f964b3c9ddc55ab"
+      },
+      {
+        "batch": "B967",
+        "audit": "docs/PEONY-TIME-AND-PLACE-WITNESSES-B967.json",
+        "active_sha256": "46999c0aa9ff46cd7494e9d10b2734566448d341db2bfcc1f9fbcf1e3bac94fa",
+        "audit_sha256": "065cba3add48d27b8116477af97d6cf6d89188a6f7a3fc0c74a42fdb11be849f"
       }
     ]
   }
