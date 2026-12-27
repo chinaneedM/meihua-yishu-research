@@ -2194,9 +2194,11 @@
     "scripts/audit-doyo-b969.py",
     "docs/INCENSE-CHRONOLOGY-AND-MUTUALS-B970.json",
     "docs/batches/B970-INCENSE-CHRONOLOGY-AND-MUTUALS.md",
-    "scripts/audit-incense-b970.py"
+    "scripts/audit-incense-b970.py",
+    "docs/HOUR-INPUT-DUE-DATE-AND-KETTLE-B971.json",
+    "docs/batches/B971-HOUR-INPUT-DUE-DATE-AND-KETTLE.md"
   ],
-  "next": "B970 买香占三本对读。1922本的本互既济、变互蹇可确分。明道二年条件历日两种月数同八，1957普通八月与闰八月给出同年分歧对照。 B971 续核《即座考》报时、用时和应期。重点看第十三章离的巳午字例与正文、夜借物和附录辰时三爻，区分输入、支象、应日及后验。跟进同本月卦表与换月限制，四P0及B969等未决保留，软件冻结。",
+  "next": "B971 《即座考》离时表四见巳，问日与配支两处用午。七项加时复算与附录釜鸣不合，1914传记月份与取卦法又异。 B972 复核《即座考》消息、冬至与六十卦用事表。对B776两种日分实证四正前邻与时间分歧，查《唐书》原图，回到同一时点梅花取数、卦气、应期边界做整包验收。保留B971两处异读、B969土用、四P0及既往未决，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2282,16 +2284,16 @@
     }
   },
   "last_batch": {
-    "id": "B970",
-    "kind": "incense_chronology_and_mutuals",
-    "public_audit": "docs/INCENSE-CHRONOLOGY-AND-MUTUALS-B970.json",
-    "new_sources": 1,
-    "updated_sources": 5,
+    "id": "B971",
+    "kind": "hour_input_due_date_and_kettle",
+    "public_audit": "docs/HOUR-INPUT-DUE-DATE-AND-KETTLE-B971.json",
+    "new_sources": 2,
+    "updated_sources": 1,
     "new_questions": 0,
     "updated_questions": 6,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 3,
+    "new_page_coverage": 21,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "ndl_cumulative_unique_canvases": 47,
@@ -2309,7 +2311,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B970 买香占三本对读。1922本的本互既济、变互蹇可确分。明道二年条件历日两种月数同八，1957普通八月与闰八月给出同年分歧对照。",
+    "current_research_anchor": "B971 《即座考》离时表四见巳，问日与配支两处用午。七项加时复算与附录釜鸣不合，1914传记月份与取卦法又异。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -3446,6 +3448,12 @@
         "audit": "docs/INCENSE-CHRONOLOGY-AND-MUTUALS-B970.json",
         "active_sha256": "5f8a1f6e1d7853ae0863bfab7ecd8b22ac850122356cbd293f68fcc8e93dbe9c",
         "audit_sha256": "472a6e133f932b1f3c8bdd2a7455e4a3ff63ca78833aca9b61974bb8efe18ce3"
+      },
+      {
+        "batch": "B971",
+        "audit": "docs/HOUR-INPUT-DUE-DATE-AND-KETTLE-B971.json",
+        "active_sha256": "d9b88ef067d6eb1e5915b820604b3633f16e055065be29613bbde00fe220f02d",
+        "audit_sha256": "4ded0332cdf9b85bddf2508369f1c78f619588ae630812bdba2000dadd54bacf"
       }
     ]
   }
