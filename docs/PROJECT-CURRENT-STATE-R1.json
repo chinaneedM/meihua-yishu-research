@@ -2154,9 +2154,11 @@
     "docs/batches/B953-FOUR-WITNESS-CLOSINGS-AND-CHAPTER-COUNTS.md",
     "docs/KEIO-YEAR-INPUT-AND-HOUR-SEPARATION-B954.json",
     "docs/batches/B954-KEIO-YEAR-INPUT-AND-HOUR-SEPARATION.md",
-    "scripts/audit-keio-year-input-b954.py"
+    "scripts/audit-keio-year-input-b954.py",
+    "docs/WEATHER-CHAPTER-AND-YEAR-MARGINS-B955.json",
+    "docs/batches/B955-WEATHER-CHAPTER-AND-YEAR-MARGINS.md"
   ],
-  "next": "B954庆应正文、前置说明、眉批与终题后附记分层。取人年时不再置当年是有文字支持的条件候选。牡丹原算复现，固定月日下年时144对映128组三值。 B955 以三册天时篇全文及人事接缝核年数眉批和取体范围。国会/九州36左8题至37右3题、庆应28右6至左2，文明物理63列9至65列7另核；兼查家宅题上栏（两刊39、庆应30、文明66）。不以附记反填正文。继承人事、生产、饮食全文待办及B954人年指代、时字与附记归属、B953及前批旧疑，四P0、全历史未决及软件冻结。",
+  "next": "B955四册天时38列980位及三题上栏复核，三短文见正月与冬震尅体，文明长文不分体用、秋冬无制，条件不可串读。 B956 四册人事正文与家宅题界，国会、九州37右3至39右2，庆应28左2至30右8，文明65列7至66列1。核体用主应、八卦分项、无生克后处理及其年／其人起点。随后生产、饮食与求谋接缝验收十八对应位置。B954附记归属与年支所指、B955正月等疑读及所有旧疑、四P0保留，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2242,13 +2244,13 @@
     }
   },
   "last_batch": {
-    "id": "B954",
-    "kind": "keio_year_input_and_hour_separation",
-    "public_audit": "docs/KEIO-YEAR-INPUT-AND-HOUR-SEPARATION-B954.json",
+    "id": "B955",
+    "kind": "weather_chapter_and_year_margins",
+    "public_audit": "docs/WEATHER-CHAPTER-AND-YEAR-MARGINS-B955.json",
     "new_sources": 0,
-    "updated_sources": 1,
+    "updated_sources": 4,
     "new_questions": 0,
-    "updated_questions": 3,
+    "updated_questions": 4,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
@@ -2259,12 +2261,11 @@
     "full_annotation_transcription_completed": false,
     "wenming_remaining_heading_gaps": 0,
     "ci": "query_exact_main_commit_actions_no_future_pass_claim",
-    "old_physical_pages_rechecked": 17,
-    "current_original_image_witnesses": 1,
-    "year_hour_pairs_per_sum": 144,
-    "distinct_output_triples_per_sum": 128,
-    "conditional_year_input": true,
-    "empirical_examples_added": 0
+    "old_physical_pages_rechecked": 12,
+    "current_original_image_witnesses": 4,
+    "principal_columns": 38,
+    "principal_positions": 980,
+    "three_witness_topics_since_b945": 15
   },
   "execution_policy": {
     "version": "R1",
@@ -2275,7 +2276,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B955 三册天时篇与文明原页，复核题眉的年份来源、天时取体界线与接缝。",
+    "current_research_anchor": "B956 三册人事篇与文明对校，核主应/主宾、分项归属与无生克。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -3316,6 +3317,12 @@
         "audit": "docs/KEIO-YEAR-INPUT-AND-HOUR-SEPARATION-B954.json",
         "active_sha256": "7ff9b44b589a92b7d39c97554568e93b4658c6f13e0e768ef2e80b4f3b939082",
         "audit_sha256": "ef3c3dd41c84fef83965e0f0b2e66b75433d16ca7d234751445b7f9993a9a2c0"
+      },
+      {
+        "batch": "B955",
+        "audit": "docs/WEATHER-CHAPTER-AND-YEAR-MARGINS-B955.json",
+        "active_sha256": "2a8ef2f177cad055a732320a5386bfb22fe57a6d69db2b267fe5e1a6d695075f",
+        "audit_sha256": "8ae70df29623a66d7df383c90dc15671e1e3bfff7c7fc864db86b6edc75602d4"
       }
     ]
   }
