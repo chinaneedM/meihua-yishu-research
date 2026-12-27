@@ -2186,9 +2186,11 @@
     "docs/batches/B966-CLOCK-BOUNDARY-AND-SOLAR-CALENDAR-EXAMPLES.md",
     "docs/PEONY-TIME-AND-PLACE-WITNESSES-B967.json",
     "docs/batches/B967-PEONY-TIME-AND-PLACE-WITNESSES.md",
-    "scripts/audit-peony-b967.py"
+    "scripts/audit-peony-b967.py",
+    "docs/SEASON-AND-HOUR-IN-JAPANESE-ANNOTATIONS-B968.json",
+    "docs/batches/B968-SEASON-AND-HOUR-IN-JAPANESE-ANNOTATIONS.md"
   ],
-  "next": "B967 1922本印194应优先读三月〔首横残淡〕，撤回叙二算三为确定异文的判断。卯四入数与午时推断分列。两日注前后均称午时，四库嬾真子等无独立报午，地点未定。B963–967时基工作包收束。 B968 续查梅花起数与卦气的月界。先核两日注同书异处、所引历注及有明确历日的实算，找交节或入土用前后明记取月与盛衰对象的判别例，兼核闰月、晦日。只有历法旁证不移植。若无判别例，转查非整点且明记报时方法的起例。沿B967校读，不复用旧二月为定文。保留B966时界、B965土用、B964及以前未决，四P0开放，软件冻结。",
+  "next": "B968 对校日注《生产占》五旺四衰、用卦决期与跨年临月，拆录评注八卦时序。观梅月十二，附录酉刻半未入时数。 B969 查日注土用可取哪些历书边界。核原历、季节算法与具体异日，不把历注移作卦规。随后回看纪年占例及时支。沿B967三月校读，四P0与B966及以前未决保留，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2274,26 +2276,23 @@
     }
   },
   "last_batch": {
-    "id": "B967",
-    "kind": "peony_time_and_place_witnesses",
-    "public_audit": "docs/PEONY-TIME-AND-PLACE-WITNESSES-B967.json",
-    "new_sources": 5,
-    "updated_sources": 7,
+    "id": "B968",
+    "kind": "season_and_hour_in_japanese_annotations",
+    "public_audit": "docs/SEASON-AND-HOUR-IN-JAPANESE-ANNOTATIONS-B968.json",
+    "new_sources": 0,
+    "updated_sources": 2,
     "new_questions": 0,
-    "updated_questions": 8,
+    "updated_questions": 6,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 16,
+    "new_page_coverage": 38,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "ndl_cumulative_unique_canvases": 47,
     "kyushu_cumulative_unique_canvases": 46,
     "full_annotation_transcription_completed": false,
     "wenming_remaining_heading_gaps": 0,
-    "ci": "query_exact_main_commit_actions_no_future_pass_claim",
-    "reviewed_canvas_105": true,
-    "package_range": "B963–B967",
-    "package_new_target_pages": 81
+    "ci": "query_exact_main_commit_actions_no_future_pass_claim"
   },
   "execution_policy": {
     "version": "R1",
@@ -2304,7 +2303,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B967 1922本印194应优先读三月〔首横残淡〕，撤回叙二算三为确定异文的判断。卯四入数与午时推断分列。两日注前后均称午时，四库嬾真子等无独立报午，地点未定。B963–967时基工作包收束。",
+    "current_research_anchor": "B968 对校日注《生产占》五旺四衰、用卦决期与跨年临月，拆录评注八卦时序。观梅月十二，附录酉刻半未入时数。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -3423,6 +3422,12 @@
         "audit": "docs/PEONY-TIME-AND-PLACE-WITNESSES-B967.json",
         "active_sha256": "46999c0aa9ff46cd7494e9d10b2734566448d341db2bfcc1f9fbcf1e3bac94fa",
         "audit_sha256": "065cba3add48d27b8116477af97d6cf6d89188a6f7a3fc0c74a42fdb11be849f"
+      },
+      {
+        "batch": "B968",
+        "audit": "docs/SEASON-AND-HOUR-IN-JAPANESE-ANNOTATIONS-B968.json",
+        "active_sha256": "839e3aafca06770633d1ed2f75b20815c16c7d40db59d131d4b2643bb1210703",
+        "audit_sha256": "a139b54feeb11aedea4fdcc3ad297f5f9144487fca97042ab82ccbe0e5f1d887"
       }
     ]
   }
