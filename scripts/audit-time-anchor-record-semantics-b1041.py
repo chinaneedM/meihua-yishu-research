@@ -32,7 +32,7 @@ endpoint = S["$defs"]["endpoint"]["properties"]
 outcome = S["$defs"]["outcome"]["properties"]
 observation = S["$defs"]["observation"]["properties"]
 
-test("schema_version_unchanged", S["schema_version"] == "meihua-prospective-case-record-b1034")
+test("schema_version_unchanged", S["schema"] == "meihua-prospective-case-record-b1034")
 test("schema_has_no_new_proposal_fields", not {"time_use_roles","time_expression_form","house_origin_event_kind"}.intersection(anchor_def))
 test("legacy_template_unchanged", "time_anchors" not in P or "observation_selection" not in P["casting_input"])
 test("legacy_record_no_migration", A["compatibility"]["old_b1034_records_without_proposed_fields"] == "remain valid; no migration")
@@ -53,9 +53,9 @@ test("observation_selection_is_not_time_use_role", "observation_selection" in ro
 test("chronological_stage_boundary_uses_existing_fields", "chronological_stage_boundary" in roles["excludes"] and "chart_frozen_at" in A["semantic_findings"][6]["rules"][0])
 test("house_established_or_created_rejected", A["semantic_findings"][3]["decision"] == "reject_compound_label")
 test("house_origin_neutral_candidate", house["anchor_type"] == "house_origin")
-test("legacy_house_construction_start_preserved", "house_construction_start" in house["legacy_preserved"])
-test("house_origin_subtype_not_inferred", "unspecified_by_source" in house["event_kind_values"] and "仅在来源明确时" in A["semantic_findings"][3]["invariant"])
-test("relative_horizon_is_legacy_only", "relative_horizon" in legacy_precision and "relative_horizon" in expr["precision_policy"])
+test("legacy_house_construction_start_preserved", "house_construction_start" in proposal["anchor_type_additions"]["legacy_preserved"] and "house_construction_start" in legacy_anchor_types)
+test("house_origin_subtype_not_inferred", "unspecified_by_source" in house["values"] and "仅在来源明确时" in A["semantic_findings"][3]["invariant"])
+test("relative_horizon_is_legacy_only", "relative_horizon" in legacy_precision and any("relative_horizon" in x for x in A["semantic_findings"][4]["legacy_handling"]))
 test("time_expression_form_separates_expression_type", "time_expression_form" in A["semantic_findings"][4]["candidate"])
 test("relative_day_part_supported", "relative_day_part" in expr["values"])
 test("relative_duration_supported", "relative_duration" in expr["values"])
@@ -63,7 +63,7 @@ test("compound_season_hour_preserves_raw", "冬夕酉时" in A["semantic_finding
 test("relative_expression_not_normalized_without_anchor", A["semantic_findings"][4]["examples"][0]["normalized_local_datetime"] is None)
 test("forecast_window_uses_endpoint_observation_window", "prediction.endpoints[].observation_window.start/end" == forecast["forecast"])
 test("actual_occurrence_uses_event_occurrence_target", "event_occurrence" in forecast["actual_event_time"])
-test("outcome_observed_at_is_observation_time", "结果被观察/核实的时点" in forecast["result_observation_time"])
+test("outcome_observed_at_is_observation_time", "结果被观察/核实的时点" in A["semantic_findings"][5]["rules"][3] and "observed_at" in outcome)
 test("followup_cutoff_separate", forecast["followup_cutoff"] == "outcome.followup_cutoff")
 test("chart_frozen_at_vs_record_freeze_separate", "chart.chart_frozen_at" in A["semantic_findings"][6]["rules"][0] and "freeze.frozen_at" in A["semantic_findings"][6]["rules"][2])
 test("no_default_clock_source", E["design_boundaries"][0].startswith("不选择民用标准时"))
