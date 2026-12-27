@@ -2156,9 +2156,11 @@
     "docs/batches/B954-KEIO-YEAR-INPUT-AND-HOUR-SEPARATION.md",
     "scripts/audit-keio-year-input-b954.py",
     "docs/WEATHER-CHAPTER-AND-YEAR-MARGINS-B955.json",
-    "docs/batches/B955-WEATHER-CHAPTER-AND-YEAR-MARGINS.md"
+    "docs/batches/B955-WEATHER-CHAPTER-AND-YEAR-MARGINS.md",
+    "docs/AFFAIRS-CHAPTER-AND-REFERENCE-TO-PRIOR-TEXT-B956.json",
+    "docs/batches/B956-AFFAIRS-CHAPTER-AND-REFERENCE-TO-PRIOR-TEXT.md"
   ],
-  "next": "B955四册天时38列980位及三题上栏复核，三短文见正月与冬震尅体，文明长文不分体用、秋冬无制，条件不可串读。 B956 四册人事正文与家宅题界，国会、九州37右3至39右2，庆应28左2至30右8，文明65列7至66列1。核体用主应、八卦分项、无生克后处理及其年／其人起点。随后生产、饮食与求谋接缝验收十八对应位置。B954附记归属与年支所指、B955正月等疑读及所有旧疑、四P0保留，软件冻结。",
+  "next": "B956四册人事132列2377位及文明前章32列680位。三册本篇与文明前章各十六项同序，巽方位、宫商音与末句分读。 B957 四册生产、饮食到求谋题，复核同号重题、日期取数与卦气、兑鱼或食、席上人事问法。重点校庆应32右2有无占字，向B939、B944及B953追加校记，按B945以来原审计验收三册十八处对应主文。不计作全册定本。保留人事末句逢／進、B954人年与附记、B955正月及诸批旧疑、四P0和全历史未决，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2244,13 +2246,13 @@
     }
   },
   "last_batch": {
-    "id": "B955",
-    "kind": "weather_chapter_and_year_margins",
-    "public_audit": "docs/WEATHER-CHAPTER-AND-YEAR-MARGINS-B955.json",
+    "id": "B956",
+    "kind": "affairs_chapter_and_reference_to_prior_text",
+    "public_audit": "docs/AFFAIRS-CHAPTER-AND-REFERENCE-TO-PRIOR-TEXT-B956.json",
     "new_sources": 0,
     "updated_sources": 4,
     "new_questions": 0,
-    "updated_questions": 4,
+    "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
@@ -2261,11 +2263,13 @@
     "full_annotation_transcription_completed": false,
     "wenming_remaining_heading_gaps": 0,
     "ci": "query_exact_main_commit_actions_no_future_pass_claim",
-    "old_physical_pages_rechecked": 12,
+    "old_physical_pages_rechecked": 18,
     "current_original_image_witnesses": 4,
-    "principal_columns": 38,
-    "principal_positions": 980,
-    "three_witness_topics_since_b945": 15
+    "principal_columns": 132,
+    "principal_positions": 2377,
+    "wenming_other_columns": 32,
+    "wenming_other_positions": 680,
+    "three_witness_topics_since_b945": 16
   },
   "execution_policy": {
     "version": "R1",
@@ -2276,7 +2280,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B956 三册人事篇与文明对校，核主应/主宾、分项归属与无生克。",
+    "current_research_anchor": "B957 生产、饮食至求谋题及三册十八处主文验收，追校庆应题字。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -3323,6 +3327,12 @@
         "audit": "docs/WEATHER-CHAPTER-AND-YEAR-MARGINS-B955.json",
         "active_sha256": "2a8ef2f177cad055a732320a5386bfb22fe57a6d69db2b267fe5e1a6d695075f",
         "audit_sha256": "8ae70df29623a66d7df383c90dc15671e1e3bfff7c7fc864db86b6edc75602d4"
+      },
+      {
+        "batch": "B956",
+        "audit": "docs/AFFAIRS-CHAPTER-AND-REFERENCE-TO-PRIOR-TEXT-B956.json",
+        "active_sha256": "8bcdf91c481888333527486607568efa9c0704f9cfc3bd3173ba381819b5d650",
+        "audit_sha256": "7030e7f727bae52b0db19f8e149abba60144313f264ca5ae47df675ca1e5ad9d"
       }
     ]
   }
