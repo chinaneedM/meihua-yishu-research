@@ -1,0 +1,601 @@
+{
+  "schema": "meihua-time-anchor-case-collation-r1",
+  "batch": "B1037",
+  "date": "2026-12-27",
+  "title": "梅花易数具体时间锚点跨见证对校",
+  "summary": "B1037完成具体时间锚点的跨见证对校：观梅、牡丹、夜扣门及今日动静对照，连同动物初生/初次置买、屋宅初创、树木初植、器物置成规则。庆应写本物理10、12–16、18–19页在本轮重新目验；NDL N10–19与九州Q11–20沿用B958/B960既有原图及字节校验，不计新增覆盖。明确对象起源时点、事象/观察/问卦输入和应期不可互换；观梅完整日期不能补入庆应本，动物出生与置买的时间粒度不同。提出B1034可选time_anchors数组及selected_time_anchor_ids的向后兼容增补建议；不修改现行Schema、不做预测效验、不改排盘软件。",
+  "next": "B1038把B1037提出的time_anchors最小扩展做向后兼容原型：定义原始时间文字、标准化时间、精度、历法标签、参照角色、证据等级和所选输入锚点；用合成夹具验证动物出生/置买、静物初创/置成、声音占、远程发送/接收、观梅/牡丹响应期限等多锚点记录。保留B1034旧记录零迁移也能读取；不选定民用标准时/地方平太阳时/地方真太阳时，不做真实预测效验，不解冻软件。",
+  "baseline": {
+    "head": "4728d95800034b17e99080d8e31e5d06699325d7",
+    "tree": "07e5f353f243b7c13568e6e1b6ea458c318a6db3",
+    "batch": "B1036",
+    "source_count": 2656,
+    "question_count": 89,
+    "open_questions": 89,
+    "work_paths": 2374,
+    "history_chain": 88,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "exact_head_ci": [
+      "recovery",
+      "structure",
+      "browser",
+      "temporal-reference",
+      "prospective-record",
+      "prospective-record-boundaries"
+    ],
+    "all_previous_checks": "PASS"
+  },
+  "scope": {
+    "goal": "把B1036抽象时间角色落实到具体早期占例与对象占法；区分叙事、观察、输入、对象起源、目标发生和应期。",
+    "dependencies": [
+      "B958",
+      "B959",
+      "B960",
+      "B100",
+      "B1030",
+      "B1034",
+      "B1035",
+      "B1036"
+    ],
+    "stop_condition": "完成原图定位和可核对读法；明确哪些见证缺文、哪些页面只有定位而未逐字复校；形成最小Schema增补建议与机器边界校验；精确HEAD适用CI通过。",
+    "excluded": [
+      "不重复下载已校验原图",
+      "不循环尝试B1030已失败的NDL画布7–10入口",
+      "不推定庆应缺叶内容",
+      "不裁定唯一钟源/换日/历日",
+      "不做预测准确率检验",
+      "不改排盘软件"
+    ]
+  },
+  "evidence": {
+    "keio": {
+      "source_id": "MH-S-0036",
+      "witness": "庆应义塾大学藏《家傳邵康節先生心易卦數（序）》132X@32/4@1",
+      "catalogue_dating": "室町後期写（馆目鉴定）；序纪景泰甲戌1454。馆目年代、序文纪年、故事叙事日期不可互代。",
+      "reopened_existing_physical_pages": [
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19
+      ],
+      "current_turn_receipts": [
+        {
+          "physical_page": 10,
+          "receipt": "turn719512view0",
+          "scope": "自己占、动物初生/初置买、静物起占条件"
+        },
+        {
+          "physical_page": 12,
+          "receipt": "turn998357view1",
+          "scope": "牡丹占、夜扣门借物占所在"
+        },
+        {
+          "physical_page": 13,
+          "receipt": "turn998357view2",
+          "scope": "今日动静、声音占及相邻段"
+        },
+        {
+          "physical_page": 14,
+          "receipt": "turn998357view3",
+          "scope": "相邻占例及后续段"
+        },
+        {
+          "physical_page": 15,
+          "receipt": "turn988446view0",
+          "scope": "少年、牛哀鸣、鸡悲鸣等例"
+        },
+        {
+          "physical_page": 16,
+          "receipt": "turn988446view1",
+          "scope": "枯枝堕地与后续解释"
+        },
+        {
+          "physical_page": 18,
+          "receipt": "turn137088view0",
+          "scope": "颜色、卦数及花占回述段"
+        },
+        {
+          "physical_page": 19,
+          "receipt": "turn137088view1",
+          "scope": "续论及相邻卦例"
+        }
+      ],
+      "inherited_image_checksums": {
+        "K10": "58a9da000f6a675a43ac5991402aae6e3ca157259b80923ab4b1722e5bd0b5c7",
+        "K12": "1806a680ac08e362e49611859ad13ff4fbf85a607ff131c1cdfb478307ab8fc4",
+        "K15": "af8a233ac5501c66114f1cfe3c378d08f96751323ee2c61febf5c3e612e66de3",
+        "K16": "644a9914912e8ef3e174edbed93a0150c43b2a3d8f4cf5b0a6a52cbcefbf0712",
+        "K18": "2cafdd684948f5654d592697c365540057b5756a449331a473c5f76ab20e436",
+        "K19": "5bc477c6a58d25a9cbc5f69c55a36d571e3378bcbb1178f9899e8e4bf4b50768"
+      },
+      "coverage_note": "本轮重新显示的是既有PDF原页，不新增物理页或文本见证；PDF清单011→013的页码跳接沿B958/B100保留，不推断原抄缺叶或猜补缺幅。"
+    },
+    "ndl": {
+      "source_id": "MH-S-2418",
+      "witness": "国立国会图书馆特2-1429《家傳邵康節先生心易梅花數1卷》",
+      "catalogue_date": "馆目1643；原刊记寛永廿〔癸未〕年八月吉祥日。馆目/刊记不等于现存纸本实际刷印日或文本初撰年。",
+      "inherited_pages": "B958 N10；B960 N11–19，均为已取得的原图页位与图像字节校验；本轮不重新下载。",
+      "selected_image_checksums": {
+        "N10": "b4ed9bd7a0bd4f9c79bbd865297b69b2d0b20ad543e70a39f15c441efbde077b",
+        "N11": "b518e7cc4a8b90ab6d79725875f1b832cfc52a9476e36862fa680004caf771ab",
+        "N12": "c2917145eed17e38a9d0658d0ca0ab019c9752f8c3604a8ea85291302796df00"
+      },
+      "locations": {
+        "plum": "N11R3",
+        "peony": "N11L8",
+        "knock": "N12R10",
+        "today_motion": "N12L12",
+        "ox": "N15R6",
+        "chicken": "N15L2",
+        "branch": "N15L11"
+      },
+      "limits": "原图已在B958/B960取得；本轮沿用图像哈希与页位，不宣称重新目验NDL原图。N10规则段的逐栏文字对校仍需按既有图像定位复读。"
+    },
+    "kyushu": {
+      "source_id": "MH-S-2416",
+      "witness": "九州大学7390498《邵康節先生心易梅花数》",
+      "catalogue_date": "馆目1680；本轮未核刊记。",
+      "inherited_pages": "B958 Q11；B960 Q12–20，均为已取得的原图页位与图像字节校验；本轮不重新下载。",
+      "selected_image_checksums": {
+        "Q11": "18fcb3594e9367bbb55ce02220d7739eb76c9a8ff3eddb351f96faa8fdd42026",
+        "Q12": "ca7ce28052f38fc8d5b01722ff548875eebd254a5d640576a429864754aed95d",
+        "Q13": "1d6ef6433d6f4a20aac838d6220960a0e4f58097c3fa475e464ec91adfecae12"
+      },
+      "locations": {
+        "plum": "Q12R3",
+        "peony": "Q12L8",
+        "knock": "Q13R10",
+        "today_motion": "Q13L12",
+        "ox": "Q16R6",
+        "chicken": "Q16L2",
+        "branch": "Q16L11"
+      },
+      "limits": "原图已在B958/B960取得；本轮沿用图像哈希与页位，不宣称重新目验九州原图。Q11规则段逐栏文字对校仍需按既有图像定位复读。"
+    },
+    "later_witness": {
+      "source_id": "MH-S-0004",
+      "witness": "1925年11月文明书局本",
+      "pages": "B958 W21c6–22；B960 W23–32；B1036重新目验PDF物理页19、20及其他相关页",
+      "role": "用于与早期写本/两馆本比较的较晚印本；不得当作早期独立谱系。"
+    },
+    "transcription": {
+      "source_id": "MH-S-0006",
+      "witness": "现代维基文库录文",
+      "locators": "卷一L321–358（自己占、动物初生/置买、静物）；L394–439（观梅、牡丹、夜扣门、今日动静、牛鸡等例）",
+      "role": "检索导航与术语定位；不替代原图，不以录文补庆应残段。"
+    }
+  },
+  "case_matrix": [
+    {
+      "id": "C01_PLUM",
+      "case": "观梅占",
+      "locations": {
+        "ndl": "N11R3",
+        "kyushu": "Q12R3",
+        "keio": "K12R1仅尾句；K14L10、K18L8–K19R1回述",
+        "later_print": "W23c2"
+      },
+      "narrative_time": "辰年十二月十七日申时",
+      "casting_input": {
+        "source_status": "NDL/九州原图叙述与取数栏可定位",
+        "parts": [
+          5,
+          12,
+          17,
+          9
+        ],
+        "sum": 43,
+        "formula_note": "B960既有复算；本批次不重做卦算"
+      },
+      "observation_trigger": "雀争枝坠地/观梅触发，按B960条文定位。",
+      "target_and_response": "文本分列明日晚及次日晚相关应验叙述；目标事件与起卦输入不是同一时点。",
+      "keio_date_status": "未见完整年月日时；不得从NDL/九州或文明本补入庆应。",
+      "confidence": "NDL/九州日期有既有原图定位；庆应仅残句/回述，不能形成三见证日期互证。"
+    },
+    {
+      "id": "C02_PEONY",
+      "case": "牡丹占",
+      "locations": {
+        "ndl": "N11L8",
+        "kyushu": "Q12L8",
+        "keio": "K12R2–R10",
+        "later_print": "W24c1"
+      },
+      "narrative_time_variants": [
+        "NDL/九州整理主读：巳年三月十六日卯时",
+        "庆应写本：己巳三月十六日卯时（巳字形需保留原貌审读）"
+      ],
+      "casting_input": {
+        "source_status": "三见证均有时间锚点定位",
+        "parts": [
+          6,
+          3,
+          16,
+          4
+        ],
+        "sum": 29,
+        "primary": "姤",
+        "moving_line": 5,
+        "changed": "鼎",
+        "formula_note": "B960既有复算；本批次不重做卦算"
+      },
+      "observation_trigger": "洛中与客共观牡丹、花开盛；叙事日期/时刻与例中取数时标相连，但没有分钟级间隔记录。",
+      "target_and_response": "明日午时为目标/应期；不是卯时输入的替代值。",
+      "textual_note": "文明本另以午时取离明之象作解释线索，属后续解释层，不回填起卦输入。",
+      "confidence": "三见证均可定位牡丹段；异体字不擅自统一为无异文。"
+    },
+    {
+      "id": "C03_NIGHT_KNOCK",
+      "case": "邻夜扣门/夜扣门借物占",
+      "locations": {
+        "ndl": "N12R10",
+        "kyushu": "Q13R10",
+        "keio": "K12L3",
+        "later_print": "W24c11"
+      },
+      "narrative_time": "冬夕酉时",
+      "casting_input": {
+        "sound_counts": [
+          1,
+          5
+        ],
+        "hour_branch": "酉",
+        "hour_number": 10,
+        "total": 16,
+        "primary": "姤",
+        "moving_line": 4,
+        "changed": "巽",
+        "formula_note": "B960既有复算；本批次不重做卦算"
+      },
+      "observation_trigger": "夜间扣门及所闻声次。",
+      "calendar_precision": "冬夕是季节/场景限定；酉时是时支。文本未给出数字月份或完整年月日。",
+      "target_and_response": "所借物/借物问占的对象语义依原段保留；本批次不扩写成一个未来发生日期。",
+      "confidence": "三见证可定位；不把冬夕擅换成十一月或冬至月。"
+    },
+    {
+      "id": "C04_TODAY_MOTION",
+      "case": "今日动静如何",
+      "locations": {
+        "ndl": "N12L12",
+        "kyushu": "Q13L12",
+        "keio": "K13R5",
+        "later_print": "W25c8"
+      },
+      "phrase": "今日动静如何",
+      "casting_input": {
+        "parts": [
+          8,
+          5
+        ],
+        "sum": 13,
+        "primary": "升",
+        "moving_line": 1,
+        "changed": "泰",
+        "formula_note": "B960既有复算"
+      },
+      "temporal_classification": "“今日”属于问句语词；此例按两组声调/字句数取数，不把“日”字解析为历日输入，也无额外加时。",
+      "role": "作为日期字面误判的反例/负控制。"
+    },
+    {
+      "id": "C05_ANIMAL_BIRTH",
+      "case": "动物初生",
+      "keio_location": "K10L8–11L10",
+      "later_print_location": "W21c6–22",
+      "ndl_location": "N10（B958既有原图页位；逐栏字句未在本批次重新目验）",
+      "kyushu_location": "Q11（B958既有原图页位；逐栏字句未在本批次重新目验）",
+      "anchor": "动物初生时",
+      "raw_text": "犬马牛豕之类初生则可年月日时占之",
+      "precision": "年月日时四层明示",
+      "interpretation": "出生是对象生命周期锚点；不能用当前观察/来占时间代替。"
+    },
+    {
+      "id": "C06_ANIMAL_PURCHASE",
+      "case": "动物初次置买",
+      "keio_location": "K10L8–11L10",
+      "later_print_location": "W21c6–22",
+      "ndl_location": "N10（页位已登记，逐字未复核）",
+      "kyushu_location": "Q11（页位已登记，逐字未复核）",
+      "anchor": "初次置买时",
+      "raw_text": "或置买等之物亦可以初置买年月日照推之",
+      "precision": "年月日明示；原句未明写时",
+      "interpretation": "与动物初生是两个不同候选锚点，不能自动补成年月日时。"
+    },
+    {
+      "id": "C07_HOUSE_CONSTRUCTION",
+      "case": "屋宅初创",
+      "keio_location": "K10L8–11L10",
+      "later_print_location": "W21c6–22",
+      "ndl_location": "N10（页位已登记，逐字未复核）",
+      "kyushu_location": "Q11（页位已登记，逐字未复核）",
+      "anchor": "屋宅初创时",
+      "raw_text": "屋宅初创之时",
+      "precision": "事件锚点明示；具体历法粒度未详"
+    },
+    {
+      "id": "C08_TREE_PLANTING",
+      "case": "树木初植",
+      "keio_location": "K10L8–11L10",
+      "later_print_location": "W21c6–22",
+      "ndl_location": "N10（页位已登记，逐字未复核）",
+      "kyushu_location": "Q11（页位已登记，逐字未复核）",
+      "anchor": "树木初植时",
+      "raw_text": "树木初植之时",
+      "precision": "事件锚点明示；具体历法粒度未详"
+    },
+    {
+      "id": "C09_UTENSIL_COMPLETION",
+      "case": "器物置成",
+      "keio_location": "K10L8–11L10",
+      "later_print_location": "W21c6–22",
+      "ndl_location": "N10（页位已登记，逐字未复核）",
+      "kyushu_location": "Q11（页位已登记，逐字未复核）",
+      "anchor": "器物置成时",
+      "raw_text": "凡置成器物之时",
+      "precision": "事件锚点明示；“置成”究竟是完成、安置还是置办，语义仍待校",
+      "interpretation": "不擅改为器物制作完成日，也不统一成购入日。"
+    },
+    {
+      "id": "C10_OX_CALL",
+      "case": "牛哀鸣占",
+      "locations": {
+        "ndl": "N15R6",
+        "kyushu": "Q16R6",
+        "keio": "K15R8",
+        "later_print": "W28c9"
+      },
+      "narrative_time": "癸卯日午时",
+      "temporal_classification": "牛哀鸣被听闻/占问的当前事件时点，不是牛出生或初次购买时点。",
+      "response_horizon": "两刊/文明本二十一日内，庆应二十日内；叙事称二十日购牛，宰杀实际发生日未独立记录。",
+      "caution": "不把购牛目标事件反向当作对象起源时间。"
+    },
+    {
+      "id": "C11_CHICKEN_CALL",
+      "case": "鸡悲鸣占",
+      "locations": {
+        "ndl": "N15L2",
+        "kyushu": "Q16L2",
+        "keio": "K15L5",
+        "later_print": "W29c2"
+      },
+      "narrative_time": "甲申日卯时",
+      "temporal_classification": "鸡悲鸣被听闻/占问的当前事件时点，不是鸡初生/置买时点。",
+      "response_horizon": "两刊/庆应十日内；文明本作十日当烹。"
+    },
+    {
+      "id": "C12_DEAD_BRANCH",
+      "case": "枯枝堕地占",
+      "locations": {
+        "ndl": "N15L11",
+        "kyushu": "Q16L11",
+        "keio": "K16R2",
+        "later_print": "W29c8"
+      },
+      "narrative_time": "戊子日辰时",
+      "temporal_classification": "枯枝堕地的事象/观察时间，不是树木初植时间。",
+      "response_horizon": "文明本另有十日伐枝叙述；与起卦输入分开。"
+    }
+  ],
+  "time_anchor_findings": [
+    "同一叙事时间可以同时作为观察场景和例中历日输入，但原文没有给出两者的分钟级间隔；记录应保留双角色，不把它们合并为同一个事实字段。",
+    "观梅日期在NDL/九州有定位，庆应只有尾句与回述；不可将三本都写成完整同文日期。",
+    "牡丹例的卯时是例中时间输入，明日午时是目标/应期；二者不可互换。",
+    "夜扣门例的冬夕是场景限定，酉时和声次才进入数值结构；不补数字月。",
+    "动物初生年月日时与初置买年月日有明确精度差异；两种对象起源锚点不能混用。",
+    "屋宅初创、树木初植、器物置成是不同对象生命周期事件；“置成”含义未定。",
+    "牛鸡哀鸣、枯枝堕地例使用事象/闻见场景时间，不是对象起源锚点。",
+    "“今日动静如何”中的今日不是历日输入；按声句/字数取数，不能由字面“日”推入年月日公式。"
+  ],
+  "cross_witness_limits": [
+    "观梅：NDL N11R3与九州Q12R3有日期和取数定位；庆应K12R1仅尾句、K14L10及K18L8–K19R1回述，不能补日期。",
+    "牡丹：NDL N11L8、九州Q12L8、庆应K12R2–R10均有时间锚点；庆应己/巳字形保留原貌，读法不静默统一。",
+    "夜扣门：三见证均有段落定位；冬夕不转成数字月，酉时与声次数值分开。",
+    "动物初生/置买及静物初创/置成：庆应K10本轮实际重看；NDL N10与九州Q11有B958原图定位与图像哈希，B958只将其标为同段短表/以物起上卦区域，当前未完成逐栏同文复校，故不作三本逐字同文结论。",
+    "文明书局1925本W21c6–22可作较晚印本对照，不等于早期独立谱系。"
+  ],
+  "schema_gap": {
+    "existing_fields": [
+      "observation.event_observed_at",
+      "observation.first_observed_at",
+      "observation.recorded_at",
+      "calendar_representation.civil_datetime",
+      "calendar_representation.iana_timezone",
+      "calendar_representation.utc_offset",
+      "calendar_representation.dst_fold",
+      "casting_input.raw_inputs.date_time_input",
+      "chart.chart_frozen_at",
+      "outcome.followup_cutoff",
+      "outcome.observed_at"
+    ],
+    "gap": "现有字段可保存多个日期时间值，但不能统一标明每个值究竟是事件、观察、起念、对象起源、发送/接收、起卦输入、目标发生还是首次知悉；也不能标明部分日期只有年月日、季节+时支或相对期限。",
+    "recommendation": "增加可选time_anchors数组，并在casting_input增加selected_time_anchor_ids；保留B1034既有字段及旧记录兼容，不为旧记录自动推断锚点类型。"
+  },
+  "schema_addition_proposal": {
+    "compatibility": "仅建议；本批次不修改PROSPECTIVE-CASE-RECORD-SCHEMA-B1034.json。新字段全部optional，旧记录不迁移也仍有效。",
+    "top_level_field": "time_anchors",
+    "array_item": {
+      "required": [
+        "anchor_id",
+        "anchor_type",
+        "raw_time_text",
+        "precision",
+        "reference_role",
+        "evidence_status"
+      ],
+      "properties": {
+        "anchor_id": "稳定的记录内锚点ID",
+        "anchor_type": [
+          "event_occurrence",
+          "first_observed",
+          "question_formed",
+          "casting_started",
+          "object_birth",
+          "object_purchase",
+          "house_construction_start",
+          "tree_planting",
+          "object_completed_or_placed",
+          "message_sent",
+          "message_received",
+          "target_event",
+          "result_first_known",
+          "recorded",
+          "other",
+          "unknown"
+        ],
+        "raw_time_text": "原文/原始记录中的时间字样；如“冬夕酉时”原样保存",
+        "normalized_local_datetime": "可转换时填写；无法唯一转换则null，不补造公历时间",
+        "precision": [
+          "year",
+          "month",
+          "day",
+          "hour",
+          "minute",
+          "second",
+          "season_and_hour",
+          "relative_horizon",
+          "interval",
+          "approximate",
+          "unknown"
+        ],
+        "calendar_basis": [
+          "traditional_lunisolar",
+          "sexagenary_label",
+          "seasonal_phrase",
+          "gregorian_civil",
+          "other",
+          "unknown"
+        ],
+        "reference_role": [
+          "querent",
+          "observer",
+          "target",
+          "object",
+          "event_location",
+          "sender",
+          "receiver",
+          "record_keeper",
+          "unknown"
+        ],
+        "iana_timezone": "可证时填写；历史时区未知时null",
+        "utc_offset": "可证时填写；未知时null",
+        "dst_fold": "仅重复民用钟面时刻需要0/1；否则null",
+        "evidence_status": [
+          "original_page_explicit",
+          "inherited_original_page",
+          "modern_transcription",
+          "documented",
+          "reported",
+          "inferred",
+          "unknown"
+        ],
+        "source_ref": "原页/记录定位；未知可null"
+      }
+    },
+    "casting_input_field": {
+      "name": "selected_time_anchor_ids",
+      "type": "array of anchor_id",
+      "purpose": "明确哪一个或哪些锚点实际进入起卦数值映射；没有时间输入的方法允许为空数组。"
+    },
+    "minimality_rationale": [
+      "用一个数组容纳事件、观察、起念、对象起源、发送/接收、目标及知悉等不同时间，不为每一种占法增设独立顶层字段。",
+      "用selected_time_anchor_ids把时间锚点与实际算法输入连接，避免叙事时间自动成为起卦输入。",
+      "保留raw_time_text和precision，避免将“冬夕酉时”或“初置买年月日”强行转换成完整年月日时。",
+      "保留reference_role和可选时区字段，未来远程占可区分发送者、接收者、目标对象及事件地点。",
+      "旧B1034字段不删除、不覆盖、不自动迁移；先在B1038用合成夹具验证兼容性。"
+    ],
+    "not_decided": [
+      "不选择民用标准时、地方平太阳时或地方真太阳时为默认",
+      "不选择官颁历日、地方历日或独立重算历日为唯一历日",
+      "不规定动物初生、置买、建置和器物置成的统一时间粒度",
+      "不将季节词换算成数字月份",
+      "不把对象起源时间等同当前观察/提问时间"
+    ]
+  },
+  "limits": [
+    "本轮新目验庆应既有PDF物理页8页，均为既有覆盖，不新增实物、页面覆盖或独立文本谱系。",
+    "NDL N10–19、九州Q11–20沿用B958/B960既有图像字节校验；本轮未重新下载或重新目验两馆原图。",
+    "NDL N10与九州Q11规则段只有页位/短表定位，尚未完成逐栏同文复校；不宣称动物/静物规则三本逐字一致。",
+    "观梅完整日期不能补入庆应；庆应页码011→013的跳接不推断缺叶或缺文。",
+    "文明书局1925本是较晚印本，不作早期独立谱系或原始文本证据。",
+    "所有卦数复算沿用B960既有结果，本轮不重复计为新复算或新预测验证。",
+    "无真实个案、无前瞻预测、无预测准确率检验、无私人书稿复读、无个人资料采集、无排盘软件修改。"
+  ],
+  "ledger": {
+    "source_ids": [
+      "MH-S-0036",
+      "MH-S-2418",
+      "MH-S-2416",
+      "MH-S-0004",
+      "MH-S-0006"
+    ],
+    "new_sources": 0,
+    "updated_sources": 5,
+    "question_ids": [
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066",
+      "MH-Q-0071",
+      "MH-Q-0032"
+    ],
+    "new_questions": 0,
+    "updated_questions": 5,
+    "reopened_existing_keio_pages": [
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19
+    ],
+    "inherited_ndl_pages": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "inherited_kyushu_pages": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "new_page_coverage": 0,
+    "new_physical_items": 0,
+    "new_independent_lineages": 0,
+    "new_cases": 0,
+    "new_rules": 0,
+    "new_predictive_validation": 0,
+    "real_case_data_collected": false,
+    "private_manuscript_read": false,
+    "personal_data_collected": false,
+    "production_software_changed": false
+  },
+  "validation": {
+    "script": "scripts/audit-time-anchor-case-collation-b1037.py",
+    "workflow": ".github/workflows/time-anchor-case-collation-b1037.yml",
+    "planned_assertions": 26,
+    "remote_exact_head_ci": "query after commit; no pass assumed"
+  }
+}

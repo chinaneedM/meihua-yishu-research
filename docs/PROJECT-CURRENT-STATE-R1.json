@@ -2377,9 +2377,14 @@
     "docs/MEIHUA-TEMPORAL-REFERENCE-AND-INPUT-MAPPING-B1036.json",
     "docs/batches/B1036-MEIHUA-TEMPORAL-REFERENCE-AND-INPUT-MAPPING.md",
     "scripts/audit-meihua-temporal-reference-b1036.py",
-    ".github/workflows/meihua-temporal-reference-b1036.yml"
+    ".github/workflows/meihua-temporal-reference-b1036.yml",
+    "docs/MEIHUA-TIME-ANCHOR-CASE-COLLATION-B1037.json",
+    "docs/batches/B1037-TIME-ANCHOR-CASE-COLLATION.md",
+    "docs/PROSPECTIVE-TIME-ANCHOR-FIELD-PROPOSAL-B1037.json",
+    "scripts/audit-time-anchor-case-collation-b1037.py",
+    ".github/workflows/time-anchor-case-collation-b1037.yml"
   ],
-  "next": "B1036将原典中年月日时、声音、外物、对象出生/置买/建置、静占、动静向背、万物赋、观物克应、十应及克应应期拆为不同时间角色。实际目验既有1925年文明书局本12个PDF页；确认十应总目原图有“方应”，现代维基录文总目漏列，但后续方应专节仍在。原典未指定地方平太阳时、真太阳时、标准钟面、远程发送/接收或统一参照者；不选定唯一时基，不新增预测规则或效验。 B1037把B1036的分法用于一项有具体历史时间输入的占例与早期见证对校：优先核《观梅》《牡丹》《邻夜扣门》及动物初生/置买、静物初创/置成的时间锚点在庆应早期抄本与NDL/九州现有原图中的对应；区分叙事时间、起卦输入时间和应期语义。只重开有可用原图的既有页，不循环失败入口；再据对校结果提出B1034记录Schema的最小字段增补建议。继续把民用标准时、地方平太阳时、地方真太阳时、官历日期、远程参照者作为竞争候选，不预设答案；不做预测效验、不改排盘软件。",
+  "next": "B1037完成具体时间锚点的跨见证对校：观梅、牡丹、夜扣门及今日动静对照，连同动物初生/初次置买、屋宅初创、树木初植、器物置成规则。庆应写本物理10、12–16、18–19页在本轮重新目验；NDL N10–19与九州Q11–20沿用B958/B960既有原图及字节校验，不计新增覆盖。明确对象起源时点、事象/观察/问卦输入和应期不可互换；观梅完整日期不能补入庆应本，动物出生与置买的时间粒度不同。提出B1034可选time_anchors数组及selected_time_anchor_ids的向后兼容增补建议；不修改现行Schema、不做预测效验、不改排盘软件。 B1038把B1037提出的time_anchors最小扩展做向后兼容原型：定义原始时间文字、标准化时间、精度、历法标签、参照角色、证据等级和所选输入锚点；用合成夹具验证动物出生/置买、静物初创/置成、声音占、远程发送/接收、观梅/牡丹响应期限等多锚点记录。保留B1034旧记录零迁移也能读取；不选定民用标准时/地方平太阳时/地方真太阳时，不做真实预测效验，不解冻软件。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2465,25 +2470,59 @@
     }
   },
   "last_batch": {
-    "id": "B1036",
-    "kind": "meihua_temporal_reference_and_casting_input_mapping",
-    "public_audit": "docs/MEIHUA-TEMPORAL-REFERENCE-AND-INPUT-MAPPING-B1036.json",
+    "id": "B1037",
+    "kind": "historical_time_anchor_case_collation",
+    "public_audit": "docs/MEIHUA-TIME-ANCHOR-CASE-COLLATION-B1037.json",
     "new_sources": 0,
-    "updated_sources": 2,
+    "updated_sources": 5,
     "new_questions": 0,
     "updated_questions": 5,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 12,
+    "new_page_coverage": 0,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "methods": 19,
-    "temporal_roles": 11,
-    "clock_candidates": 9,
-    "transcription_discrepancies": 1,
+    "reopened_existing_keio_pages": [
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19
+    ],
+    "inherited_ndl_pages": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "inherited_kyushu_pages": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "schema_field_proposal_only": true,
+    "existing_b1034_schema_modified": false,
+    "validation_checks": 26,
     "real_case_data_collected": false,
     "private_manuscript_read": false,
+    "personal_data_collected": false,
     "production_software_changed": false,
     "ci": "query exact main commit actions; no future pass claim"
   },
@@ -4029,6 +4068,12 @@
         "audit": "docs/MEIHUA-TEMPORAL-REFERENCE-AND-INPUT-MAPPING-B1036.json",
         "active_sha256": "3674862f3bc196da8c51091dacd447eff494a23c98cd7baebb3f43f5ffc09afa",
         "audit_sha256": "dd380ff8c7a6f1a97f9869d944f8e0e3a934d40b693659852f901c90a77545b9"
+      },
+      {
+        "batch": "B1037",
+        "audit": "docs/MEIHUA-TIME-ANCHOR-CASE-COLLATION-B1037.json",
+        "active_sha256": "ffb3ec1f3c601863a85de02ab9e93dbbc0cd1514e0cf8009574457a4cd53e05e",
+        "audit_sha256": "03a4455d036e7bc595a621370c56acb50b152c6fd313f4728113c967c462765e"
       }
     ]
   }
