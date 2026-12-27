@@ -36,7 +36,7 @@ test("schema_version_unchanged", E["versioning"]["record_schema_version_unchange
 test("schema_has_no_new_proposal_fields", not {"time_use_roles","time_expression_form","house_origin_event_kind"}.intersection(anchor_def))
 test("legacy_template_unchanged", "time_anchors" not in P or "observation_selection" not in P["casting_input"])
 test("legacy_record_no_migration", A["compatibility"]["old_b1034_records_without_proposed_fields"] == "remain valid; no migration")
-test("selected_time_anchor_ids_numeric_only", "真正进入起卦数值映射" in E["semantics"]["selected_time_anchor_ids"])
+test("selected_time_anchor_ids_numeric_only", "实际进入起卦数值映射" in E["semantics"]["selected_time_anchor_ids"])
 test("time_use_roles_excludes_numeric_casting", "numeric_casting_input" in roles["excludes"])
 test("last_observed_is_distinct_from_last_heard", "末后所闻一句" in A["semantic_findings"][0]["not_equivalent_to"])
 test("last_observed_means_actual_observation_endpoint", "实际发生的最后一次观察时点" in A["semantic_findings"][0]["definition"])
