@@ -1,0 +1,255 @@
+{
+  "schema": "meihua-marriage-institutions-and-endpoints-b402",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "0feff9ac83d554a357d117eb101f7c98abdb4934",
+    "tree": "a9803fa7f67d92d6d08dbfa23ccd8640ec3f5639",
+    "tree_entries": 894,
+    "open_pr": 0,
+    "ci": [
+      49470299416,
+      49470299428
+    ],
+    "conclusion": "success",
+    "recovery_job": 152288661089,
+    "bindingsMatched": 8,
+    "paths": 875,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "29c43129e37a4cc50be2caca1510c0eb5926ff7c31938ad15ac0774aca08cf4c",
+    "scope": "精确HEAD、完整树、双CI、恢复日志、八绑定、完整NEXT及四P0身份与问题正文核读；摘要未独立重算。首次输出过宽截断后定向重获完整NEXT/P0。治理记录末段已读。"
+  },
+  "prior_dependencies": [
+    "B339",
+    "B392",
+    "B401"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0006",
+      "locator": "turn810828view0 L290–292",
+      "scope": "两段体用参照不同；第一段婚成易难、迟、损益，第二段所占之家与所婚之家、门第财物及相就主动方向；或字保留条件与不确定性。L294–308容貌人格条款不作为现代人物认定。"
+    },
+    {
+      "id": "MH-S-0715",
+      "locator": "turn499662view0 L134",
+      "scope": "先两家允、婚帖与议亲人资产职务、媒人传语、财礼、婚期、迎娶及后续礼俗；记述京城特定习俗，且有贫富差异和可选环节。"
+    },
+    {
+      "id": "MH-S-0752",
+      "locator": "turn589487view3 L153–159,303–319",
+      "scope": "纳吉、纳征皮帛、请期与亲迎前准备不同步骤；经文与后世章句解释分开，礼制规范不等于实际婚俗或梅花取象源流。"
+    },
+    {
+      "id": "MH-S-0753",
+      "locator": "turn810828view1 L244–266",
+      "scope": "婚书、私约、受聘财与更许他人及婚已成/未成分层；酒食和以财物代酒食的规则不同。唐律文本非普遍历史实践，不将其中性别不对等规范用于现代。"
+    },
+    {
+      "id": "MH-S-0751",
+      "locator": "turn810828view2（同一官方公布文本，既有链接）; turn589487view4 L7450–7483（统计局同法对照）",
+      "scope": "民法典1046/1049/1050/1052自愿、登记、家庭归属可约定及胁迫可撤销；制度对照，仅指中国大陆法律，不用于个案法律判断或卦象效验。"
+    }
+  ],
+  "new_sources": [
+    "MH-S-0752",
+    "MH-S-0753"
+  ],
+  "rows": [
+    {
+      "id": "M1",
+      "facts": [
+        "媒人介绍",
+        "双方尚未同意"
+      ],
+      "endpoint": "介绍",
+      "notEstablished": [
+        "双方同意",
+        "法律婚姻"
+      ],
+      "synthetic": true,
+      "assignedTrigram": null
+    },
+    {
+      "id": "M2",
+      "facts": [
+        "双方父母同意",
+        "当事人拒绝"
+      ],
+      "endpoint": "家庭态度",
+      "notEstablished": [
+        "双方同意",
+        "法律婚姻"
+      ],
+      "synthetic": true,
+      "assignedTrigram": null
+    },
+    {
+      "id": "M3",
+      "facts": [
+        "双方自愿",
+        "没有举行婚礼",
+        "完成合法结婚登记"
+      ],
+      "endpoint": "法律婚姻",
+      "notEstablished": [
+        "婚礼举行",
+        "婚后质量"
+      ],
+      "synthetic": true,
+      "assignedTrigram": null
+    },
+    {
+      "id": "M4",
+      "facts": [
+        "举办婚宴",
+        "未登记"
+      ],
+      "endpoint": "婚礼举行",
+      "notEstablished": [
+        "法律婚姻",
+        "婚后质量"
+      ],
+      "synthetic": true,
+      "assignedTrigram": null
+    },
+    {
+      "id": "M5",
+      "facts": [
+        "男方给女方财物",
+        "用途明确为聘礼"
+      ],
+      "endpoint": "财物往来",
+      "notEstablished": [
+        "双方同意",
+        "法律婚姻"
+      ],
+      "synthetic": true,
+      "assignedTrigram": null
+    },
+    {
+      "id": "M6",
+      "facts": [
+        "宴客酒食",
+        "没有以财物代酒食"
+      ],
+      "endpoint": "宴饮支出",
+      "notEstablished": [
+        "聘财",
+        "法律婚姻"
+      ],
+      "synthetic": true,
+      "assignedTrigram": null
+    },
+    {
+      "id": "M7",
+      "facts": [
+        "女方家庭主动求婚",
+        "未有本人回应"
+      ],
+      "endpoint": "家庭主动方向",
+      "notEstablished": [
+        "本人意愿",
+        "法律婚姻"
+      ],
+      "synthetic": true,
+      "assignedTrigram": null
+    },
+    {
+      "id": "M8",
+      "facts": [
+        "已登记",
+        "发生后续争执"
+      ],
+      "endpoint": "婚后状态",
+      "notEstablished": [
+        "婚姻从未成立",
+        "最终离婚"
+      ],
+      "synthetic": true,
+      "assignedTrigram": null
+    },
+    {
+      "id": "M9",
+      "facts": [
+        "无嫁奁",
+        "双方自愿",
+        "完成合法结婚登记"
+      ],
+      "endpoint": "法律婚姻",
+      "notEstablished": [
+        "嫁奁所得",
+        "婚后质量"
+      ],
+      "synthetic": true,
+      "assignedTrigram": null
+    }
+  ],
+  "checks": [
+    {
+      "id": "id_unique",
+      "pass": true
+    },
+    {
+      "id": "no_trigram_assignment",
+      "pass": true
+    },
+    {
+      "id": "all_synthetic",
+      "pass": true
+    },
+    {
+      "id": "introduction_not_consent",
+      "pass": true
+    },
+    {
+      "id": "family_not_consent",
+      "pass": true
+    },
+    {
+      "id": "registration_without_ceremony",
+      "pass": true
+    },
+    {
+      "id": "banquet_not_registration",
+      "pass": true
+    },
+    {
+      "id": "gift_not_consent",
+      "pass": true
+    },
+    {
+      "id": "meal_not_betrothal",
+      "pass": true
+    },
+    {
+      "id": "family_initiative_not_individual",
+      "pass": true
+    },
+    {
+      "id": "conflict_not_final_divorce",
+      "pass": true
+    },
+    {
+      "id": "dowry_not_registration_condition",
+      "pass": true
+    }
+  ],
+  "findings": [
+    "梅花卷二婚姻占首段以婚姻为用，第二段改以所婚之家为用，不能自动把家庭资财替换为个人感情。体克用可成但迟，体生用难成或损失；或字不能推定多个结果必同现。",
+    "唐律175条对答婚书、约定、聘财及另许婚姻作规范，明确未成与已成及普通酒食和以财代酒食区别；礼制、法律、城市婚俗三个证据层不互相代替。",
+    "东京梦华录先两家允，后贴子、财礼、报日、迎娶及婚后礼俗；非所有地区或阶层统一。所占之家视角不能默认为男方或本人。",
+    "现代中国大陆双方完全自愿与完成登记是独立核查事项；家长同意、婚礼、聘礼不替代登记，婚后状态另定观察期。只做研究端点区分，不判断个案法律效力。",
+    "未来效验需在断语前冻结对象（个人/两家）、事件、日期窗口、已知状态及结果来源。财物和情感意愿分别记录，未知不能当作否定；不得从卦认定对方意愿或劝迫婚。"
+  ],
+  "limits": [
+    "仅电子录文与官方法条，原图0；古代规范不等于实际普遍婚俗，不据此裁断梅花成书时代或直接源流。",
+    "9合成记录与12检查仅检验编码内部一致性，不是真实占例、算法准确率、历史事实独立验证。B339/B392/B401既有成果不重计。",
+    "软件冻结、私人研读进度不动；本轮无新私人材料实际核读。前对话触限据用户固定启动语自报，未关联具体治理样本，未裁平台稳定性。"
+  ],
+  "next": "下一轮优先主动扫描卷一、卷二交易占及古代市场交易制度（牙人、质库、契券等仅在实际文献出现时纳入）；区分洽谈、契约、交付、支付、净收益及争议，先查B339/B396及既有求财交易工作，不重复统计。婚姻占早本及术语异文、地域习俗与效验待证。"
+}

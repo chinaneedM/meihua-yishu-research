@@ -1,0 +1,307 @@
+{
+  "schema": "meihua-food-endpoint-rule-conflict-b286",
+  "date": "2026-12-14",
+  "prior": {
+    "head": "40490b28f74a791713622189af2655f8fe6c7aa4",
+    "tree": "1bf755049953e23c82d5be4a6e19483ec8a48d7f",
+    "tree_entries": 658,
+    "open_pr": 0,
+    "ci": [
+      49251965207,
+      49251965220
+    ],
+    "conclusion": "success"
+  },
+  "recovery": {
+    "job": 151524035228,
+    "bindingsMatched": 8,
+    "paths": 643,
+    "nextDigest": "f615fccc823c5ebeac7d1526196b58c24af92f5b5430e2b21a7544257833112f",
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "scope": "CI log actual and 8 bindings independently matched; complete NEXT and P0 questions read; no independent digest recalculation"
+  },
+  "evidence": [
+    {
+      "id": "MH-S-0036",
+      "refs": [
+        "turn790260view3 PDF zero31 physical32",
+        "turn177682view4 PDF zero12 physical13"
+      ],
+      "finding": "实际两幅庆应影像：饮食占有兑则有魚、无坎无兑酒食俱无、全卦；今日动静例无坎解释酒无醉，未明确判无酒；人物互卦。非新实物。"
+    },
+    {
+      "id": "MH-S-0006",
+      "refs": [
+        "turn790260view0 L315–321",
+        "turn790260view1 L567–572",
+        "turn790260view2 L273–289",
+        "turn139193view0 L332–334",
+        "turn139193view1 L202,211",
+        "turn139193view2 L419–421"
+      ],
+      "finding": "卷二体用五关系、有坎酒有兑食与共同缺失；体用论直接制约；卷三饮食互上酒下食、歌诀克用必无与散文有阻不等价、坎兑酒震鱼；论理诀震龙代鲤鱼；今日动静无坎不醉，非专问饮食。"
+    },
+    {
+      "id": "MH-S-0032",
+      "refs": [
+        "turn579253view1 L177–180,365–371",
+        "turn177682view0 L92–94"
+      ],
+      "finding": "饮食占兑食、体用论直接制约、论理诀震取鲤鱼；现代录文底本未知。"
+    },
+    {
+      "id": "MH-S-0154",
+      "refs": [
+        "turn579253view2 L194–201,266–270"
+      ],
+      "finding": "互上酒下食、互客体字样与维基互克体有异，歌诀克用必无、坎兑酒震鱼；不擅改字。"
+    },
+    {
+      "id": "MH-S-0004",
+      "refs": [
+        "turn177682view3",
+        "turn688282view3"
+      ],
+      "finding": "Commons馆目成功、原PDF直开失败；本轮未复现文明原图，不将B193旧图作为当前证据。"
+    }
+  ],
+  "priorScope": "B193已明确邀请/取得/醉饱/品类、位置以及兑鱼暂读；B285重读兑鱼；本轮不重复计为新发现。新增定向冲突见证及联合否定逻辑的限定。",
+  "endpoints": [
+    [
+      "相请",
+      "事件邀请",
+      "不等同到场或进食"
+    ],
+    [
+      "饮食取得",
+      "是否实际取得",
+      "不等同丰足"
+    ],
+    [
+      "饮食丰足",
+      "量/满足程度",
+      "不由食物种类自动推定"
+    ],
+    [
+      "酒/鱼/食",
+      "品类或广义存在",
+      "鱼是食的子类，不由无鱼推无食"
+    ],
+    [
+      "不醉",
+      "摄入结果",
+      "不能推出未饮酒"
+    ],
+    [
+      "席上人物",
+      "人事类象",
+      "互卦角色不同于饮食上下互"
+    ],
+    [
+      "宴席时间",
+      "日時",
+      "不等同实际发生或数量"
+    ]
+  ],
+  "logic": {
+    "jointAbsence": "无坎无兑为合取前件，不能单由无坎推出无酒、单由无兑推出无食，亦不能由鱼缺失推出食物缺失；文中未明确完整充要条件。正向有坎酒/有兑鱼或食又有受制例，非全局无条件规则。",
+    "verseProse": "卷三歌诀克用必无，卷二散文体克用有阻；有阻不等于必无。原文并列保留，不采用统一优先级。",
+    "fish": "庆应兑鱼、论理诀震取鲤鱼、卷三歌诀震鱼及饮食篇坎水族/巽鱼均不提供一物一卦的排他映射。不能从某一卦未见推定没有该物。",
+    "conflicts": [
+      {
+        "case": "山地剥三动",
+        "description": "比和丰足与共同缺坎兑皆无同时触发；如均解释实际同一顿餐，则需优先级或条件，古文未裁。"
+      },
+      {
+        "case": "地风升初动",
+        "description": "古籍叙事有请，不醉，不多，非饮食专占；用克体与兑出现同时成立，不是独立效验。"
+      },
+      {
+        "case": "火风鼎上动",
+        "description": "兑出现与离制约兑；互上兑而互下乾，说明出现位置与互卦职能不同。"
+      },
+      {
+        "case": "地水师三动",
+        "description": "体克用有阻与歌诀克用必无；坎存在同时有土，酒象制约候选。"
+      },
+      {
+        "case": "水泽节初动",
+        "description": "用生体丰足、坎兑俱见、土制坎候选共存；丰足不能自动推出有酒。"
+      }
+    ]
+  },
+  "formal": {
+    "scope": "5 targeted single-moving ordinary-mutual hexagrams; whole six slots include repeated unchanged trigram, only presence flags used; relation checks dual implementations; research conflict witnesses, not predictions or newly verified cases",
+    "rows": [
+      {
+        "name": "山地剥",
+        "m": 3,
+        "body": "艮",
+        "use": "坤",
+        "mut": [
+          "坤",
+          "坤"
+        ],
+        "changed": [
+          "艮",
+          "艮"
+        ],
+        "slots": [
+          "艮",
+          "坤",
+          "坤",
+          "坤",
+          "艮",
+          "艮"
+        ],
+        "relation": "比和",
+        "kan": false,
+        "dui": false,
+        "earth": true,
+        "li": false,
+        "mutUpper": "坤",
+        "mutLower": "坤"
+      },
+      {
+        "name": "地风升",
+        "m": 1,
+        "body": "坤",
+        "use": "巽",
+        "mut": [
+          "震",
+          "兑"
+        ],
+        "changed": [
+          "坤",
+          "乾"
+        ],
+        "slots": [
+          "坤",
+          "巽",
+          "震",
+          "兑",
+          "坤",
+          "乾"
+        ],
+        "relation": "用克体",
+        "kan": false,
+        "dui": true,
+        "earth": true,
+        "li": false,
+        "mutUpper": "震",
+        "mutLower": "兑"
+      },
+      {
+        "name": "火风鼎",
+        "m": 6,
+        "body": "巽",
+        "use": "离",
+        "mut": [
+          "兑",
+          "乾"
+        ],
+        "changed": [
+          "震",
+          "巽"
+        ],
+        "slots": [
+          "离",
+          "巽",
+          "兑",
+          "乾",
+          "震",
+          "巽"
+        ],
+        "relation": "体生用",
+        "kan": false,
+        "dui": true,
+        "earth": false,
+        "li": true,
+        "mutUpper": "兑",
+        "mutLower": "乾"
+      },
+      {
+        "name": "地水师",
+        "m": 3,
+        "body": "坤",
+        "use": "坎",
+        "mut": [
+          "坤",
+          "震"
+        ],
+        "changed": [
+          "坤",
+          "巽"
+        ],
+        "slots": [
+          "坤",
+          "坎",
+          "坤",
+          "震",
+          "坤",
+          "巽"
+        ],
+        "relation": "体克用",
+        "kan": true,
+        "dui": false,
+        "earth": true,
+        "li": false,
+        "mutUpper": "坤",
+        "mutLower": "震"
+      },
+      {
+        "name": "水泽节",
+        "m": 1,
+        "body": "坎",
+        "use": "兑",
+        "mut": [
+          "艮",
+          "震"
+        ],
+        "changed": [
+          "坎",
+          "坎"
+        ],
+        "slots": [
+          "坎",
+          "兑",
+          "艮",
+          "震",
+          "坎",
+          "坎"
+        ],
+        "relation": "用生体",
+        "kan": true,
+        "dui": true,
+        "earth": true,
+        "li": false,
+        "mutUpper": "艮",
+        "mutLower": "震"
+      }
+    ],
+    "checks": {
+      "dual": true,
+      "five": true,
+      "unique": true,
+      "absenceVersusHarmony": true,
+      "sheng": true,
+      "duiAndLi": true,
+      "kanAndEarth": true,
+      "kanDuiAndSupport": true,
+      "roleMismatch": true,
+      "allSlots": true
+    }
+  },
+  "limits": "2 actual Keio images; 4 sources with target text including two modern sites, one catalogue only; no new independent witness, no civil or Korean target, no new rules, no predictive validation, no private reading/software change. Full timing measured first tool to readback; readback not stored before commit. Korean no new legal entrance, not retried.",
+  "timing": {
+    "firstToolUtc": "2026-12-14T09:18:03.271Z",
+    "initialRecoveryUtc": "2026-12-14T09:18:06.300Z",
+    "bindingCheckUtc": "2026-12-14T09:18:51.511Z",
+    "precommitUtc": "2026-12-14T09:20:47.145Z"
+  }
+}

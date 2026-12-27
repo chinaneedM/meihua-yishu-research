@@ -1,0 +1,825 @@
+{
+  "schema": "meihua-object-feature-dependence-and-ranking-b323",
+  "date": "2026-12-14",
+  "prior": {
+    "head": "c2786eadf25c2de170900c3bf48e4fa362f2c496",
+    "tree": "bbc494716f099f044d15d132bcbedcf5caa99eb6",
+    "ci": [
+      49307278575,
+      49307278399
+    ],
+    "job": 151715019522,
+    "bindings": 8,
+    "paths": 717,
+    "query": [
+      1024,
+      1228
+    ],
+    "nextDigestIndependentlyRecomputed": false
+  },
+  "priorDependencies": [
+    "B110",
+    "B195",
+    "B220",
+    "B221",
+    "B222",
+    "B241",
+    "B281",
+    "B309",
+    "B316"
+  ],
+  "passages": [
+    {
+      "source": "MH-S-0006",
+      "ref": "turn280288view1",
+      "locator": "卷一 L325–337",
+      "finding": "为人占按人品、身体、持物、服色、外物分输入"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn280288view0",
+      "locator": "卷一 L373–387",
+      "finding": "端法物类大赤乾与红赤紫离、黄坤艮、黑坤坎并列"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn836203view3",
+      "locator": "卷一 L496–526",
+      "finding": "形占和验色各自明列；简类象范围不同"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn280288view0",
+      "locator": "卷一 L412–414",
+      "finding": "斧锄共享金木结构，夜晚用途为叙事理筛选；异文依B309"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn836203view5",
+      "locator": "卷三 L388–392",
+      "finding": "爻辞不足察八卦，刚柔、用途、颜色、数量分角色"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn280288view2",
+      "locator": "卷三 L405–429",
+      "finding": "戏验乾白与验色兑白不同；泰例色青根黄非全物单色，鼎例异文保留"
+    },
+    {
+      "source": "MH-S-0014",
+      "ref": "turn836203view0",
+      "locator": "说卦 L211–238",
+      "finding": "大赤乾、地黑坤、白巽、在人赤坎均有上下文"
+    }
+  ],
+  "whiteContexts": [
+    [
+      "验色占",
+      "兑",
+      "卷一502"
+    ],
+    [
+      "万物戏验",
+      "乾",
+      "卷三429"
+    ],
+    [
+      "说卦列象",
+      "巽",
+      "第十一章223"
+    ]
+  ],
+  "model": {
+    "purpose": "只检验候选排序敏感性，非古法或占验模型",
+    "rules": {
+      "round": "乾",
+      "hard": "兑",
+      "square": "坤",
+      "long": "巽",
+      "soft": "巽",
+      "red": "离",
+      "yellow": "坤",
+      "white": "兑",
+      "black": "坎",
+      "bluegreen": "震"
+    },
+    "weights": {
+      "equal": {
+        "shape": 1,
+        "texture": 1,
+        "color": 1
+      },
+      "shapeFirst": {
+        "shape": 3,
+        "texture": 1,
+        "color": 1
+      },
+      "colorFirst": {
+        "shape": 1,
+        "texture": 1,
+        "color": 3
+      }
+    },
+    "scope": "固定卷一形物及验色局部规则，不纳入材质用途；不证明权重或独立性",
+    "dedup": "同一观测维度与同一值视为同一记录；不同维度不当然独立",
+    "missing": "未知不计票、不推定反面，可拒判"
+  },
+  "results": [
+    {
+      "id": "S1",
+      "description": "圆硬红物",
+      "obs": [
+        [
+          "shape",
+          "round"
+        ],
+        [
+          "texture",
+          "hard"
+        ],
+        [
+          "color",
+          "red"
+        ]
+      ],
+      "rawEqual": {
+        "score": {
+          "乾": 1,
+          "兑": 1,
+          "离": 1
+        },
+        "top": [
+          "乾",
+          "兑",
+          "离"
+        ]
+      },
+      "rank": {
+        "equal": {
+          "score": {
+            "乾": 1,
+            "兑": 1,
+            "离": 1
+          },
+          "top": [
+            "乾",
+            "兑",
+            "离"
+          ]
+        },
+        "shapeFirst": {
+          "score": {
+            "乾": 3,
+            "兑": 1,
+            "离": 1
+          },
+          "top": [
+            "乾"
+          ]
+        },
+        "colorFirst": {
+          "score": {
+            "乾": 1,
+            "兑": 1,
+            "离": 3
+          },
+          "top": [
+            "离"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S2",
+      "description": "同S1重复圆形三次",
+      "obs": [
+        [
+          "shape",
+          "round"
+        ],
+        [
+          "shape",
+          "round"
+        ],
+        [
+          "shape",
+          "round"
+        ],
+        [
+          "texture",
+          "hard"
+        ],
+        [
+          "color",
+          "red"
+        ]
+      ],
+      "rawEqual": {
+        "score": {
+          "乾": 3,
+          "兑": 1,
+          "离": 1
+        },
+        "top": [
+          "乾"
+        ]
+      },
+      "rank": {
+        "equal": {
+          "score": {
+            "乾": 1,
+            "兑": 1,
+            "离": 1
+          },
+          "top": [
+            "乾",
+            "兑",
+            "离"
+          ]
+        },
+        "shapeFirst": {
+          "score": {
+            "乾": 3,
+            "兑": 1,
+            "离": 1
+          },
+          "top": [
+            "乾"
+          ]
+        },
+        "colorFirst": {
+          "score": {
+            "乾": 1,
+            "兑": 1,
+            "离": 3
+          },
+          "top": [
+            "离"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S3",
+      "description": "方硬黄物",
+      "obs": [
+        [
+          "shape",
+          "square"
+        ],
+        [
+          "texture",
+          "hard"
+        ],
+        [
+          "color",
+          "yellow"
+        ]
+      ],
+      "rawEqual": {
+        "score": {
+          "坤": 2,
+          "兑": 1
+        },
+        "top": [
+          "坤"
+        ]
+      },
+      "rank": {
+        "equal": {
+          "score": {
+            "坤": 2,
+            "兑": 1
+          },
+          "top": [
+            "坤"
+          ]
+        },
+        "shapeFirst": {
+          "score": {
+            "坤": 4,
+            "兑": 1
+          },
+          "top": [
+            "坤"
+          ]
+        },
+        "colorFirst": {
+          "score": {
+            "坤": 4,
+            "兑": 1
+          },
+          "top": [
+            "坤"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S4",
+      "description": "方硬白物",
+      "obs": [
+        [
+          "shape",
+          "square"
+        ],
+        [
+          "texture",
+          "hard"
+        ],
+        [
+          "color",
+          "white"
+        ]
+      ],
+      "rawEqual": {
+        "score": {
+          "坤": 1,
+          "兑": 2
+        },
+        "top": [
+          "兑"
+        ]
+      },
+      "rank": {
+        "equal": {
+          "score": {
+            "坤": 1,
+            "兑": 2
+          },
+          "top": [
+            "兑"
+          ]
+        },
+        "shapeFirst": {
+          "score": {
+            "坤": 3,
+            "兑": 2
+          },
+          "top": [
+            "坤"
+          ]
+        },
+        "colorFirst": {
+          "score": {
+            "坤": 1,
+            "兑": 4
+          },
+          "top": [
+            "兑"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S5",
+      "description": "长柔青绿物",
+      "obs": [
+        [
+          "shape",
+          "long"
+        ],
+        [
+          "texture",
+          "soft"
+        ],
+        [
+          "color",
+          "bluegreen"
+        ]
+      ],
+      "rawEqual": {
+        "score": {
+          "巽": 2,
+          "震": 1
+        },
+        "top": [
+          "巽"
+        ]
+      },
+      "rank": {
+        "equal": {
+          "score": {
+            "巽": 2,
+            "震": 1
+          },
+          "top": [
+            "巽"
+          ]
+        },
+        "shapeFirst": {
+          "score": {
+            "巽": 4,
+            "震": 1
+          },
+          "top": [
+            "巽"
+          ]
+        },
+        "colorFirst": {
+          "score": {
+            "巽": 2,
+            "震": 3
+          },
+          "top": [
+            "震"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S6",
+      "description": "同S5颜色未知",
+      "obs": [
+        [
+          "shape",
+          "long"
+        ],
+        [
+          "texture",
+          "soft"
+        ]
+      ],
+      "rawEqual": {
+        "score": {
+          "巽": 2
+        },
+        "top": [
+          "巽"
+        ]
+      },
+      "rank": {
+        "equal": {
+          "score": {
+            "巽": 2
+          },
+          "top": [
+            "巽"
+          ]
+        },
+        "shapeFirst": {
+          "score": {
+            "巽": 4
+          },
+          "top": [
+            "巽"
+          ]
+        },
+        "colorFirst": {
+          "score": {
+            "巽": 2
+          },
+          "top": [
+            "巽"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S7",
+      "description": "圆硬白物",
+      "obs": [
+        [
+          "shape",
+          "round"
+        ],
+        [
+          "texture",
+          "hard"
+        ],
+        [
+          "color",
+          "white"
+        ]
+      ],
+      "rawEqual": {
+        "score": {
+          "乾": 1,
+          "兑": 2
+        },
+        "top": [
+          "兑"
+        ]
+      },
+      "rank": {
+        "equal": {
+          "score": {
+            "乾": 1,
+            "兑": 2
+          },
+          "top": [
+            "兑"
+          ]
+        },
+        "shapeFirst": {
+          "score": {
+            "乾": 3,
+            "兑": 2
+          },
+          "top": [
+            "乾"
+          ]
+        },
+        "colorFirst": {
+          "score": {
+            "乾": 1,
+            "兑": 4
+          },
+          "top": [
+            "兑"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S8",
+      "description": "同S7颜色未知",
+      "obs": [
+        [
+          "shape",
+          "round"
+        ],
+        [
+          "texture",
+          "hard"
+        ]
+      ],
+      "rawEqual": {
+        "score": {
+          "乾": 1,
+          "兑": 1
+        },
+        "top": [
+          "乾",
+          "兑"
+        ]
+      },
+      "rank": {
+        "equal": {
+          "score": {
+            "乾": 1,
+            "兑": 1
+          },
+          "top": [
+            "乾",
+            "兑"
+          ]
+        },
+        "shapeFirst": {
+          "score": {
+            "乾": 3,
+            "兑": 1
+          },
+          "top": [
+            "乾"
+          ]
+        },
+        "colorFirst": {
+          "score": {
+            "乾": 1,
+            "兑": 1
+          },
+          "top": [
+            "乾",
+            "兑"
+          ]
+        }
+      }
+    }
+  ],
+  "checks": [
+    {
+      "label": "S1 equal",
+      "actual": [
+        "乾",
+        "兑",
+        "离"
+      ],
+      "expected": [
+        "乾",
+        "兑",
+        "离"
+      ]
+    },
+    {
+      "label": "S2 raw duplication",
+      "actual": [
+        "乾"
+      ],
+      "expected": [
+        "乾"
+      ]
+    },
+    {
+      "label": "S1 raw",
+      "actual": [
+        "乾",
+        "兑",
+        "离"
+      ],
+      "expected": [
+        "乾",
+        "兑",
+        "离"
+      ]
+    },
+    {
+      "label": "duplicate invariant equal",
+      "actual": {
+        "score": {
+          "乾": 1,
+          "兑": 1,
+          "离": 1
+        },
+        "top": [
+          "乾",
+          "兑",
+          "离"
+        ]
+      },
+      "expected": {
+        "score": {
+          "乾": 1,
+          "兑": 1,
+          "离": 1
+        },
+        "top": [
+          "乾",
+          "兑",
+          "离"
+        ]
+      }
+    },
+    {
+      "label": "duplicate invariant shapeFirst",
+      "actual": {
+        "score": {
+          "乾": 3,
+          "兑": 1,
+          "离": 1
+        },
+        "top": [
+          "乾"
+        ]
+      },
+      "expected": {
+        "score": {
+          "乾": 3,
+          "兑": 1,
+          "离": 1
+        },
+        "top": [
+          "乾"
+        ]
+      }
+    },
+    {
+      "label": "duplicate invariant colorFirst",
+      "actual": {
+        "score": {
+          "乾": 1,
+          "兑": 1,
+          "离": 3
+        },
+        "top": [
+          "离"
+        ]
+      },
+      "expected": {
+        "score": {
+          "乾": 1,
+          "兑": 1,
+          "离": 3
+        },
+        "top": [
+          "离"
+        ]
+      }
+    },
+    {
+      "label": "S1 shape",
+      "actual": [
+        "乾"
+      ],
+      "expected": [
+        "乾"
+      ]
+    },
+    {
+      "label": "S1 color",
+      "actual": [
+        "离"
+      ],
+      "expected": [
+        "离"
+      ]
+    },
+    {
+      "label": "S3 equal",
+      "actual": [
+        "坤"
+      ],
+      "expected": [
+        "坤"
+      ]
+    },
+    {
+      "label": "S4 equal",
+      "actual": [
+        "兑"
+      ],
+      "expected": [
+        "兑"
+      ]
+    },
+    {
+      "label": "S3 shape",
+      "actual": [
+        "坤"
+      ],
+      "expected": [
+        "坤"
+      ]
+    },
+    {
+      "label": "S4 shape",
+      "actual": [
+        "坤"
+      ],
+      "expected": [
+        "坤"
+      ]
+    },
+    {
+      "label": "S5 equal",
+      "actual": [
+        "巽"
+      ],
+      "expected": [
+        "巽"
+      ]
+    },
+    {
+      "label": "S5 color",
+      "actual": [
+        "震"
+      ],
+      "expected": [
+        "震"
+      ]
+    },
+    {
+      "label": "S6 unknown",
+      "actual": [
+        "巽"
+      ],
+      "expected": [
+        "巽"
+      ]
+    },
+    {
+      "label": "S7 equal",
+      "actual": [
+        "兑"
+      ],
+      "expected": [
+        "兑"
+      ]
+    },
+    {
+      "label": "S8 equal",
+      "actual": [
+        "乾",
+        "兑"
+      ],
+      "expected": [
+        "乾",
+        "兑"
+      ]
+    },
+    {
+      "label": "white contexts",
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "label": "fixed role",
+      "actual": "兑",
+      "expected": "兑"
+    }
+  ],
+  "findings": [
+    "同一圆形描述三次抄录使原始等权三方并列变为乾唯一；去重保持三种权重结果不变。",
+    "同一输入改权重会改变领先候选，不能凭合成测试择最佳。",
+    "方硬黄与方硬白等权领先互换，形状优先不变。",
+    "白在验色兑、戏验乾、说卦巽，不能跨任务合票。",
+    "用途筛选须冻结可得时刻、事前情境与对象角色；材质、功能和加工依赖待查。"
+  ],
+  "limits": [
+    "三个既有电子录文，无原图、独立历史见证、真实占验。",
+    "八情境人工构造，未采纳权重或正式规则。",
+    "旧属性冲突不重计；本轮新增重复计票、权重和颜色角色的形式比较。",
+    "首次检查因兑的繁简字面不一致被拦截，统一字符后复算，非术理错误；软件及私人材料未变。"
+  ],
+  "next": "B323重核维基梅花卷一三、说卦七目标段，八合成物性情境及三假设权重，重复记录计票失真、形色权重反转、缺色扩大并列、颜色跨任务范围隔离；既有B195/B220/B221/B222/B241/B316不重计。下一轮优先核观物用途筛选的事前可得性：比较斧锄与其他器物案例的普通情境基线、条件不足或相反时能否保留并列，区分直接观察与预测；定向查卷二论理诀及卷三案例，若只有旧材料转新增原典问题，不再泛化枚举，不移植周易数。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "meihua-body-change-relation-sensitivity-r1",
+  "scope": "64 ordered upper/lower trigram pairs ×6 moving lines; standard unmoved body; no empirical cases",
+  "sources": [
+    "MH-S-0006"
+  ],
+  "rule_ids": [
+    "MH-R-0013",
+    "MH-R-0014",
+    "MH-R-0015"
+  ],
+  "encoding": {
+    "乾": "111",
+    "兑": "110",
+    "离": "101",
+    "震": "100",
+    "巽": "011",
+    "坎": "010",
+    "艮": "001",
+    "坤": "000"
+  },
+  "encoding_order": "bottom to top",
+  "method": "For each ordered pair and each line flip, keep nonmoving trigram as body, compare initial moving trigram and changed moving trigram with body in wood-fire-earth-metal-water cycle. No repeated body counted as independent evidence.",
+  "counts": {
+    "total": 384,
+    "initial_relations": {
+      "比和": 84,
+      "体生用": 72,
+      "体克用": 78,
+      "用克体": 78,
+      "用生体": 72
+    },
+    "changed_relation": 320,
+    "unchanged_relation": 64,
+    "opposite_direct_generation_control": 28
+  },
+  "limits": "Finite input enumeration, not frequency of actual casting, not validity, not probability of success, not a new divination rule. Excludes month strength and mutual/outer response."
+}

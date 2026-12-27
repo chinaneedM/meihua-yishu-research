@@ -1,0 +1,421 @@
+{
+  "schema": "meihua-return-date-negation-scope-b350",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "a0b257be59e852dd44fb4a907d12dbf1aa26e6f5",
+    "tree": "eb13cddd74a300a977a550fc5a22c50d5b03c60e",
+    "ci": [
+      {
+        "id": 49336454300,
+        "name": "Structure reference checks",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 49336454229,
+        "name": "Exact-head context recovery",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "recovery_job": 151819499614,
+    "bindings": 8,
+    "paths": 771,
+    "query": [
+      1106,
+      1327
+    ],
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "open_prs": 0,
+    "full_ci_pass": true
+  },
+  "priorDependencies": [
+    "B159",
+    "B273",
+    "B297",
+    "B349"
+  ],
+  "images": [
+    {
+      "zero": 112,
+      "print": "卷三11",
+      "ref": "turn671467view5",
+      "scope": "克应章首",
+      "source": "MH-S-0004"
+    },
+    {
+      "zero": 113,
+      "print": "卷三12",
+      "ref": "turn671467view4",
+      "scope": "吉期并列、任务时间尺度",
+      "source": "MH-S-0004"
+    },
+    {
+      "zero": 114,
+      "print": "卷三13",
+      "ref": "turn671467view3",
+      "scope": "行人归期及圈点",
+      "source": "MH-S-0004"
+    },
+    {
+      "zero": 69,
+      "print": "卷二16",
+      "ref": "turn454421view0",
+      "scope": "行人五关系",
+      "source": "MH-S-0004"
+    },
+    {
+      "zero": 122,
+      "print": "卷三21",
+      "ref": "turn454421view1",
+      "scope": "响应歌行人",
+      "source": "MH-S-0004"
+    }
+  ],
+  "rows": [
+    {
+      "id": "C1",
+      "source": "MH-S-0004",
+      "ref": "turn671467view3",
+      "text": "無生體比和之日。則歸期遲。",
+      "scope": "日后有圈点，生体和比和之间无圈点；既有B273 A4重核"
+    },
+    {
+      "id": "C2",
+      "source": "MH-S-0006",
+      "ref": "turn671467view0",
+      "text": "無生體比和之日，則歸必遲",
+      "scope": "录文末句异文"
+    },
+    {
+      "id": "C3",
+      "source": "MH-S-0339",
+      "ref": "turn671467view1",
+      "text": "无生体比和之日，当见归迟",
+      "scope": "录文末句异文"
+    },
+    {
+      "id": "C4",
+      "source": "MH-S-0154",
+      "ref": "turn671467view2",
+      "text": "无生体比和之日，当见归迟",
+      "scope": "录文末句异文，独立性未证"
+    },
+    {
+      "id": "C5",
+      "source": "MH-S-0004",
+      "ref": "turn671467view4",
+      "text": "生體及比和之年月為吉期",
+      "scope": "一般吉凶之期，及字支持并列但非行人具体日"
+    },
+    {
+      "id": "C6",
+      "source": "MH-S-0004",
+      "ref": "turn454421view0",
+      "text": "用生體。行人即歸。體用比和。歸期不日矣。",
+      "scope": "卦内体用，非直接日期运算"
+    },
+    {
+      "id": "C7",
+      "source": "MH-S-0004",
+      "ref": "turn454421view1",
+      "text": "行人剋用必來遲。生體比和人即至。",
+      "scope": "歌诀并列近归，非日期日支算法"
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "A",
+      "claim": "无（生体或比和）日则迟",
+      "support": "同句圈点及上文及字、卷二歌诀",
+      "limit": "未给日期候选域，非充分归期公式"
+    },
+    {
+      "id": "B",
+      "claim": "无生体则用比和日",
+      "support": "同篇一般吉期包含比和，可作解释候选",
+      "limit": "行人句未明说回退，且无生体比和之日后圈点不支持断开为明确指令"
+    },
+    {
+      "id": "C",
+      "claim": "比和仅说明归期较近，具体日仍需他证",
+      "support": "卷二即归和不日区分关系与状态",
+      "limit": "不是唯一古意，具体时间尚未给出"
+    }
+  ],
+  "truth": [
+    {
+      "S": false,
+      "H": false,
+      "neither": true,
+      "notSheng": true,
+      "bothAbsent": true,
+      "statusOnly": false
+    },
+    {
+      "S": false,
+      "H": true,
+      "neither": false,
+      "notSheng": true,
+      "bothAbsent": false,
+      "statusOnly": true
+    },
+    {
+      "S": true,
+      "H": false,
+      "neither": false,
+      "notSheng": false,
+      "bothAbsent": false,
+      "statusOnly": true
+    },
+    {
+      "S": true,
+      "H": true,
+      "neither": false,
+      "notSheng": false,
+      "bothAbsent": false,
+      "statusOnly": true
+    }
+  ],
+  "samples": [
+    {
+      "body": "金",
+      "start": "申",
+      "n": 2,
+      "sheng": [],
+      "bi": [
+        1,
+        2
+      ],
+      "neither": false,
+      "shengOnlyFirst": null,
+      "unionFirst": 1,
+      "conditionalFirst": 1
+    },
+    {
+      "body": "金",
+      "start": "申",
+      "n": 4,
+      "sheng": [
+        3
+      ],
+      "bi": [
+        1,
+        2
+      ],
+      "neither": false,
+      "shengOnlyFirst": 3,
+      "unionFirst": 1,
+      "conditionalFirst": 3
+    },
+    {
+      "body": "金",
+      "start": "戌",
+      "n": 2,
+      "sheng": [
+        1
+      ],
+      "bi": [],
+      "neither": false,
+      "shengOnlyFirst": 1,
+      "unionFirst": 1,
+      "conditionalFirst": 1
+    },
+    {
+      "body": "金",
+      "start": "寅",
+      "n": 2,
+      "sheng": [],
+      "bi": [],
+      "neither": true,
+      "shengOnlyFirst": null,
+      "unionFirst": null,
+      "conditionalFirst": null
+    },
+    {
+      "body": "木",
+      "start": "寅",
+      "n": 3,
+      "sheng": [],
+      "bi": [
+        1,
+        2
+      ],
+      "neither": false,
+      "shengOnlyFirst": null,
+      "unionFirst": 1,
+      "conditionalFirst": 1
+    },
+    {
+      "body": "木",
+      "start": "寅",
+      "n": 12,
+      "sheng": [
+        10,
+        11
+      ],
+      "bi": [
+        1,
+        2
+      ],
+      "neither": false,
+      "shengOnlyFirst": 10,
+      "unionFirst": 1,
+      "conditionalFirst": 10
+    },
+    {
+      "body": "火",
+      "start": "巳",
+      "n": 12,
+      "sheng": [
+        10,
+        11
+      ],
+      "bi": [
+        1,
+        2
+      ],
+      "neither": false,
+      "shengOnlyFirst": 10,
+      "unionFirst": 1,
+      "conditionalFirst": 10
+    },
+    {
+      "body": "土",
+      "start": "丑",
+      "n": 12,
+      "sheng": [
+        5,
+        6
+      ],
+      "bi": [
+        1,
+        4,
+        7,
+        10
+      ],
+      "neither": false,
+      "shengOnlyFirst": 5,
+      "unionFirst": 1,
+      "conditionalFirst": 5
+    },
+    {
+      "body": "水",
+      "start": "子",
+      "n": 12,
+      "sheng": [
+        9,
+        10
+      ],
+      "bi": [
+        1,
+        12
+      ],
+      "neither": false,
+      "shengOnlyFirst": 9,
+      "unionFirst": 1,
+      "conditionalFirst": 9
+    }
+  ],
+  "fullcycleCounts": [
+    {
+      "body": "木",
+      "S": 2,
+      "H": 2
+    },
+    {
+      "body": "火",
+      "S": 2,
+      "H": 2
+    },
+    {
+      "body": "土",
+      "S": 2,
+      "H": 4
+    },
+    {
+      "body": "金",
+      "S": 4,
+      "H": 2
+    },
+    {
+      "body": "水",
+      "S": 2,
+      "H": 2
+    }
+  ],
+  "modelScope": "人为假设每日一个地支元素、循环12日、五行生序；不含日干、卦气筛选、月令、互变、起算点、真实行人事件。三种日期选择仅竞争形式模型。",
+  "checks": {
+    "actual_js_checks": 14,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "T01",
+        "pass": true
+      },
+      {
+        "id": "T02",
+        "pass": true
+      },
+      {
+        "id": "T03",
+        "pass": true
+      },
+      {
+        "id": "T04",
+        "pass": true
+      },
+      {
+        "id": "T05",
+        "pass": true
+      },
+      {
+        "id": "T06",
+        "pass": true
+      },
+      {
+        "id": "T07",
+        "pass": true
+      },
+      {
+        "id": "T08",
+        "pass": true
+      },
+      {
+        "id": "T09",
+        "pass": true
+      },
+      {
+        "id": "T10",
+        "pass": true
+      },
+      {
+        "id": "T11",
+        "pass": true
+      },
+      {
+        "id": "T12",
+        "pass": true
+      },
+      {
+        "id": "T13",
+        "pass": true
+      },
+      {
+        "id": "T14",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "未增独立古本，B273旧原图中的庆应本未重获；不追认旧回执。",
+    "正文没有确定候选窗口、首个日的选择规则或比和日独立精确取期；完整12日存在性反例只针对假设。",
+    "未进行现实预测或占验，不作为失踪人员搜寻或安全判断；无软件或私人进度。"
+  ],
+  "next": "B350实得文明卷三11–13、21及卷二16五既有原页、维基卷二三与舒淡典藏录文；B273 A4重核不重计，7语句4真值9窗口及14检查。无同时支配生体比和的读法较有文脉支持，但只明示生体日为归期，比和日是否具体取期、何为候选日范围及卦气映射仍未决；十二支元素只是反事实假设，不能推广或用于现实寻人。下一轮核卷二求名无克体与庆应无生体异文、卦体/用卦时序参照和成功条件，先取原页及具体上下文，勿重复B159既有分类。德聚堂/铸记目标页封存待新入口。未找到独立跨术数同段，日辰操作数、姿态主体未闭合，不建算法。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和的时间候选域与比和日具体取期未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}

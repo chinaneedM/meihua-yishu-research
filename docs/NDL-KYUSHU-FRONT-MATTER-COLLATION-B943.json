@@ -1,0 +1,1515 @@
+{
+  "schema": "MH-NDL-KYUSHU-FRONT-MATTER-COLLATION-B943-V1",
+  "batch": "B943",
+  "date": "2026-12-25",
+  "timezone": "Asia/Shanghai",
+  "status": "bounded_image_collation_and_independent_review_complete; exact_resulting_commit_CI_to_be_observed_after_publication",
+  "baseline": {
+    "batch": "B943",
+    "date": "2026-12-25",
+    "timezone": "Asia/Shanghai",
+    "head": "fd533a1f2f0f237c1e141de7c46d5d9394105768",
+    "tree": "e42535bfb9400623692dd4aafde8a15bc7ed65c5",
+    "source_count": 2420,
+    "question_count": 89,
+    "work_file_count": 1963,
+    "old_next_sha256": "6778f6d0c27d64c68f07adc5f9acc581e8b91096fef6d011ebcaae901cf5f401",
+    "old_next_bytes": 2288433,
+    "previous_batch": "B942",
+    "recorded_at_utc": "2026-12-25T15:35:56.937809+00:00",
+    "ci": [
+      {
+        "id": 51806196185,
+        "name": "Exact-head context recovery",
+        "conclusion": "success"
+      },
+      {
+        "id": 51806196279,
+        "name": "Structure reference checks",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "summary": "B943完成NDL与九州书前连续结构对校：13整图及6区域实读，12旧页复核、NDL6新增1页，累计17/47与23/46。两册荊山序同题同署且段落对应，NDL三百七十八/九州二百七十八原字异文确立，不作逐字同文；京北劉剡与景泰署记分层保存。NDL另有家傳序、附评及周易卦數/起卦/互卦例，九州序后接57条目录；共同卦數起例定位NDL6左/九州7左。不由组件有无、署年或数字异文定删增方向、印年及祖本；旧B558/B886算术与校记不重报新发现。0新增来源，2420源89开放问题，四P0及软件冻结保持。",
+  "next": "B944推进文明书局末段18类事占标题缺口包：承接B939已核11题及7题缺口，先查真实新合法入口或可证的访问条件变化；旧Commons PDF曾403，未有已确认可用的新馆方接口，不能重复旧失败即称恢复。只补必要未核原页，定位余题标题、原号、正文起点与相邻接缝；与NDL、九州、庆应既有完整链合表，明确本轮新读和继承证据。不由目录反造正文，不以题名相同定同板或祖本，不循环无新入口的失败资源；若实际访问受阻，完成可独立推进的对校并保留准确缺口。形成差异表、竞争解释、独立审读、台账及精确提交验收后收尾。庆应目录、关西原页、1972影印来源、荊山序异文形成方向及未核细字保留；人物支线依B885封存待新证，不重复旧年数算术。二三字按B936条件重开，《发微》、字声赋权、私人复读余项、四P0与完整历史NEXT保持，软件不解冻。",
+  "work_package": {
+    "goal": "两册序题、署记、起讫、目录与共同正文入口的连续结构对校，并区分同署、段落对应和逐字同文。",
+    "delivery": [
+      "docs/NDL-KYUSHU-FRONT-MATTER-COLLATION-B943.json",
+      "docs/batches/B943-NDL-KYUSHU-FRONT-MATTER-COLLATION.md",
+      "来源与问题进展",
+      "当前状态及完整历史NEXT",
+      "独立审读与适用精确提交验收"
+    ],
+    "initial_range": "NDL1–5与九州1–7；均已有覆盖。",
+    "necessary_extension": "九州7左正文入口是卦數起例，需补NDL6以越过前置数例说明并闭合共同起点，新增1幅。",
+    "finish_condition": "实际图像回执和视读、连续结构与异文定位、限定否定结论、既有研究查重、复审、历史保全、安全提交及适用Actions。",
+    "software_changed": false,
+    "predictive_validation": false,
+    "private_manuscript_read_this_batch": false,
+    "whole_project_completed": false
+  },
+  "witness_identity": [
+    {
+      "key": "ndl",
+      "source_id": "MH-S-2418",
+      "holder": "国立国会図書館",
+      "call_number": "特2-1429",
+      "pid": "14488297",
+      "manifest_url": "https://dl.ndl.go.jp/api/iiif/14488297/manifest.json",
+      "identity_basis": "B940已核官方馆目/manifest/藏号；本轮从同一对象URL重取原图，不将失败馆目打开算作当前著录复核。"
+    },
+    {
+      "key": "kyushu",
+      "source_id": "MH-S-2416",
+      "holder": "九州大学中央图书馆",
+      "call_number": "148/シ-1/1",
+      "object_id": "7390498",
+      "manifest_url": "https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/7390498.json",
+      "identity_basis": "B937已核同一实物多层记录；本轮manifest重新取得，字节与摘要仍与旧回执相同。"
+    }
+  ],
+  "image_receipts": [
+    {
+      "witness": "NDL 特2-1429/PID14488297",
+      "canvas_position": 1,
+      "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/1",
+      "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000001/full/2400,/0/default.jpg",
+      "final_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000001/full/2400,/0/default.jpg",
+      "request_utc": "2026-12-25T15:34:39.320929+00:00",
+      "completed_utc": "2026-12-25T15:34:45.615683+00:00",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 409162,
+      "sha256": "9f5dd74dae0b55c7352d798821f7b4fa14486f3e95abc0c307b2e10f267da936",
+      "dimensions": [
+        2400,
+        1764
+      ],
+      "actually_viewed": true,
+      "coverage": "old_canvas_recheck",
+      "new_unique_canvas_count": 0,
+      "prior_receipt_file": "docs/WITNESS-IDENTITY-AND-NDL-1643-B940.json",
+      "prior_same_sha256_bytes": true,
+      "view_method": "functions tools.view_image; 原始整图实际目验，非OCR替代",
+      "reviewer": "/root/b943_ndl",
+      "view_confirmed_utc": "2026-12-25T15:39:41.123236+00:00",
+      "witness_key": "ndl",
+      "source_id": "MH-S-2418",
+      "canvas": 1,
+      "record_role": "whole",
+      "local_filename_at_review": "ndl-01.jpg",
+      "new_page_coverage": 0,
+      "root_independently_viewed": false
+    },
+    {
+      "witness": "NDL 特2-1429/PID14488297",
+      "canvas_position": 2,
+      "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/2",
+      "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000002/full/2400,/0/default.jpg",
+      "final_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000002/full/2400,/0/default.jpg",
+      "request_utc": "2026-12-25T15:34:45.615773+00:00",
+      "completed_utc": "2026-12-25T15:34:50.278432+00:00",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 787879,
+      "sha256": "c3376efe3c2ab8f2c0e865637bda0ae8db468e91db8eed8301ad12a2ebb496a8",
+      "dimensions": [
+        2400,
+        1760
+      ],
+      "actually_viewed": true,
+      "coverage": "old_canvas_recheck",
+      "new_unique_canvas_count": 0,
+      "prior_receipt_file": "docs/WITNESS-IDENTITY-AND-NDL-1643-B940.json",
+      "prior_same_sha256_bytes": true,
+      "view_method": "functions tools.view_image; 原始整图实际目验，非OCR替代",
+      "reviewer": "/root/b943_ndl",
+      "view_confirmed_utc": "2026-12-25T15:39:41.123236+00:00",
+      "witness_key": "ndl",
+      "source_id": "MH-S-2418",
+      "canvas": 2,
+      "record_role": "whole",
+      "local_filename_at_review": "ndl-02.jpg",
+      "new_page_coverage": 0,
+      "root_independently_viewed": false
+    },
+    {
+      "witness": "NDL 特2-1429/PID14488297",
+      "canvas_position": 3,
+      "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/3",
+      "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000003/full/2400,/0/default.jpg",
+      "final_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000003/full/2400,/0/default.jpg",
+      "request_utc": "2026-12-25T15:34:50.278696+00:00",
+      "completed_utc": "2026-12-25T15:34:53.663512+00:00",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 810683,
+      "sha256": "b5e460ce852dffeef3ae3c18bef2c9febf4b43234910ea9afc9d2ebb3ac62282",
+      "dimensions": [
+        2400,
+        1764
+      ],
+      "actually_viewed": true,
+      "coverage": "old_canvas_recheck",
+      "new_unique_canvas_count": 0,
+      "prior_receipt_file": "docs/WITNESS-IDENTITY-AND-NDL-1643-B940.json",
+      "prior_same_sha256_bytes": true,
+      "view_method": "functions tools.view_image; 原始整图实际目验，非OCR替代",
+      "reviewer": "/root/b943_ndl",
+      "view_confirmed_utc": "2026-12-25T15:39:41.123236+00:00",
+      "witness_key": "ndl",
+      "source_id": "MH-S-2418",
+      "canvas": 3,
+      "record_role": "whole",
+      "local_filename_at_review": "ndl-03.jpg",
+      "new_page_coverage": 0,
+      "root_independently_viewed": true
+    },
+    {
+      "witness": "NDL 特2-1429/PID14488297",
+      "canvas_position": 4,
+      "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/4",
+      "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000004/full/2400,/0/default.jpg",
+      "final_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000004/full/2400,/0/default.jpg",
+      "request_utc": "2026-12-25T15:34:53.663590+00:00",
+      "completed_utc": "2026-12-25T15:34:59.528923+00:00",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 1178228,
+      "sha256": "b943ba27645ba31f8bcea9785035de5073a8b838dedbe9686852d8ee2b26a28f",
+      "dimensions": [
+        2400,
+        1764
+      ],
+      "actually_viewed": true,
+      "coverage": "old_canvas_recheck",
+      "new_unique_canvas_count": 0,
+      "prior_receipt_file": "docs/WITNESS-IDENTITY-AND-NDL-1643-B940.json",
+      "prior_same_sha256_bytes": true,
+      "view_method": "functions tools.view_image; 原始整图实际目验，非OCR替代",
+      "reviewer": "/root/b943_ndl",
+      "view_confirmed_utc": "2026-12-25T15:39:41.123236+00:00",
+      "witness_key": "ndl",
+      "source_id": "MH-S-2418",
+      "canvas": 4,
+      "record_role": "whole",
+      "local_filename_at_review": "ndl-04.jpg",
+      "new_page_coverage": 0,
+      "root_independently_viewed": true
+    },
+    {
+      "witness": "NDL 特2-1429/PID14488297",
+      "canvas_position": 5,
+      "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/5",
+      "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000005/full/2400,/0/default.jpg",
+      "final_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000005/full/2400,/0/default.jpg",
+      "request_utc": "2026-12-25T15:34:59.528985+00:00",
+      "completed_utc": "2026-12-25T15:35:03.128650+00:00",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 1231763,
+      "sha256": "d7778c316ee1d2a7482e1a73835b9f33ac41bac9ef7048622f3f930c448608c9",
+      "dimensions": [
+        2400,
+        1764
+      ],
+      "actually_viewed": true,
+      "coverage": "old_canvas_recheck",
+      "new_unique_canvas_count": 0,
+      "prior_receipt_file": "docs/WITNESS-IDENTITY-AND-NDL-1643-B940.json",
+      "prior_same_sha256_bytes": true,
+      "view_method": "functions tools.view_image; 原始整图实际目验，非OCR替代",
+      "reviewer": "/root/b943_ndl",
+      "view_confirmed_utc": "2026-12-25T15:39:41.123236+00:00",
+      "witness_key": "ndl",
+      "source_id": "MH-S-2418",
+      "canvas": 5,
+      "record_role": "whole",
+      "local_filename_at_review": "ndl-05.jpg",
+      "new_page_coverage": 0,
+      "root_independently_viewed": true
+    },
+    {
+      "witness": "NDL 特2-1429/PID14488297",
+      "canvas_position": 6,
+      "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/6",
+      "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000006/full/2400,/0/default.jpg",
+      "final_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000006/full/2400,/0/default.jpg",
+      "request_utc": "2026-12-25T15:37:21.128755+00:00",
+      "completed_utc": "2026-12-25T15:37:29.560640+00:00",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 1102260,
+      "sha256": "884a33336a481e6fc885daa80e128a4f44e6e5495143ac2f7e818d482cd735e9",
+      "dimensions": [
+        2400,
+        1764
+      ],
+      "actually_viewed": true,
+      "coverage": "new_canvas",
+      "new_unique_canvas_count": 1,
+      "prior_receipt_file": null,
+      "prior_same_sha256_bytes": null,
+      "view_method": "functions tools.view_image; 原始整图实际目验，非OCR替代",
+      "reviewer": "/root/b943_ndl",
+      "view_confirmed_utc": "2026-12-25T15:39:41.123236+00:00",
+      "witness_key": "ndl",
+      "source_id": "MH-S-2418",
+      "canvas": 6,
+      "record_role": "whole",
+      "local_filename_at_review": "ndl-06.jpg",
+      "new_page_coverage": 1,
+      "root_independently_viewed": true
+    },
+    {
+      "witness": "kyushu",
+      "canvas": 1,
+      "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p1",
+      "role": "whole",
+      "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330406.tiff/full/2000,/0/default.jpg",
+      "requested_utc": "2026-12-25T15:35:23.770513+00:00",
+      "source_dimensions": [
+        6592,
+        4672
+      ],
+      "new_canvas_coverage": 0,
+      "actually_viewed": true,
+      "http_status": 200,
+      "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330406.tiff/full/2000,/0/default.jpg",
+      "completed_utc": "2026-12-25T15:35:31.884820+00:00",
+      "bytes": 853000,
+      "sha256": "e79f52f8bcf91ccd9f33af105f687bb88af9d274acab7b7dd0c5e18c6503aa90",
+      "retrieved_dimensions": [
+        2000,
+        1417
+      ],
+      "view_confirmed_utc": "2026-12-25T15:37:01.758024+00:00",
+      "view_method": "tools.view_image actual full image displayed and inspected in B943 by b943_kyushu",
+      "prior_coverage_audit": "docs/TWO-THREE-CHARACTER-ASSIGNMENT-EVIDENCE-B936.json",
+      "identical_previous_rendition_receipt": true,
+      "prior_receipt_file": "docs/TWO-THREE-CHARACTER-ASSIGNMENT-EVIDENCE-B936.json",
+      "same_sha256_and_bytes": true,
+      "witness_key": "kyushu",
+      "source_id": "MH-S-2416",
+      "record_role": "whole",
+      "local_filename_at_review": "kyushu-01-whole.jpg",
+      "new_page_coverage": 0,
+      "root_independently_viewed": false
+    },
+    {
+      "witness": "kyushu",
+      "canvas": 2,
+      "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p2",
+      "role": "whole",
+      "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330407.tiff/full/2800,/0/default.jpg",
+      "requested_utc": "2026-12-25T15:35:23.771377+00:00",
+      "source_dimensions": [
+        6592,
+        4672
+      ],
+      "new_canvas_coverage": 0,
+      "actually_viewed": true,
+      "http_status": 200,
+      "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330407.tiff/full/2800,/0/default.jpg",
+      "completed_utc": "2026-12-25T15:35:31.984539+00:00",
+      "bytes": 1535528,
+      "sha256": "946debc2a0b8d3c0bdbd2ce8744a074eac643b36ce950998f4ab216dea755dfb",
+      "retrieved_dimensions": [
+        2800,
+        1984
+      ],
+      "view_confirmed_utc": "2026-12-25T15:37:01.758024+00:00",
+      "view_method": "tools.view_image actual full image displayed and inspected in B943 by b943_kyushu",
+      "prior_coverage_audit": "docs/KYUSHU-WITNESS-IDENTITY-AUDIT-B937.json",
+      "identical_previous_rendition_receipt": true,
+      "prior_receipt_file": "docs/KYUSHU-WITNESS-IDENTITY-AUDIT-B937.json",
+      "same_sha256_and_bytes": true,
+      "witness_key": "kyushu",
+      "source_id": "MH-S-2416",
+      "record_role": "whole",
+      "local_filename_at_review": "kyushu-02-whole.jpg",
+      "new_page_coverage": 0,
+      "root_independently_viewed": true
+    },
+    {
+      "witness": "kyushu",
+      "canvas": 3,
+      "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p3",
+      "role": "whole",
+      "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330408.tiff/full/2800,/0/default.jpg",
+      "requested_utc": "2026-12-25T15:35:23.772474+00:00",
+      "source_dimensions": [
+        6592,
+        4672
+      ],
+      "new_canvas_coverage": 0,
+      "actually_viewed": true,
+      "http_status": 200,
+      "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330408.tiff/full/2800,/0/default.jpg",
+      "completed_utc": "2026-12-25T15:35:32.009117+00:00",
+      "bytes": 1537433,
+      "sha256": "dab34f49064a629d06743ca1b6bbff5a15a53363440e45970e6749af4b8480f8",
+      "retrieved_dimensions": [
+        2800,
+        1984
+      ],
+      "view_confirmed_utc": "2026-12-25T15:37:01.758024+00:00",
+      "view_method": "tools.view_image actual full image displayed and inspected in B943 by b943_kyushu",
+      "prior_coverage_audit": "docs/KYUSHU-WITNESS-IDENTITY-AUDIT-B937.json",
+      "identical_previous_rendition_receipt": true,
+      "prior_receipt_file": "docs/KYUSHU-WITNESS-IDENTITY-AUDIT-B937.json",
+      "same_sha256_and_bytes": true,
+      "witness_key": "kyushu",
+      "source_id": "MH-S-2416",
+      "record_role": "whole",
+      "local_filename_at_review": "kyushu-03-whole.jpg",
+      "new_page_coverage": 0,
+      "root_independently_viewed": true
+    },
+    {
+      "witness": "kyushu",
+      "canvas": 4,
+      "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p4",
+      "role": "whole",
+      "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330409.tiff/full/2800,/0/default.jpg",
+      "requested_utc": "2026-12-25T15:35:31.904269+00:00",
+      "source_dimensions": [
+        6592,
+        4672
+      ],
+      "new_canvas_coverage": 0,
+      "actually_viewed": true,
+      "http_status": 200,
+      "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330409.tiff/full/2800,/0/default.jpg",
+      "completed_utc": "2026-12-25T15:35:37.316374+00:00",
+      "bytes": 1488254,
+      "sha256": "d1643f756d37a5bfef9210e5074d6bcd18a9cde758731027c0a8c8e8747f1425",
+      "retrieved_dimensions": [
+        2800,
+        1984
+      ],
+      "view_confirmed_utc": "2026-12-25T15:37:01.758024+00:00",
+      "view_method": "tools.view_image actual full image displayed and inspected in B943 by b943_kyushu",
+      "prior_coverage_audit": "docs/KYUSHU-WITNESS-IDENTITY-AUDIT-B937.json",
+      "identical_previous_rendition_receipt": true,
+      "prior_receipt_file": "docs/KYUSHU-WITNESS-IDENTITY-AUDIT-B937.json",
+      "same_sha256_and_bytes": true,
+      "witness_key": "kyushu",
+      "source_id": "MH-S-2416",
+      "record_role": "whole",
+      "local_filename_at_review": "kyushu-04-whole.jpg",
+      "new_page_coverage": 0,
+      "root_independently_viewed": true
+    },
+    {
+      "witness": "kyushu",
+      "canvas": 5,
+      "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p5",
+      "role": "whole",
+      "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330410.tiff/full/2800,/0/default.jpg",
+      "requested_utc": "2026-12-25T15:35:31.986241+00:00",
+      "source_dimensions": [
+        6592,
+        4672
+      ],
+      "new_canvas_coverage": 0,
+      "actually_viewed": true,
+      "http_status": 200,
+      "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330410.tiff/full/2800,/0/default.jpg",
+      "completed_utc": "2026-12-25T15:35:39.486799+00:00",
+      "bytes": 1409737,
+      "sha256": "0daf3cbeadde12eb86a1555a60505a6648aa8f90d402e4bde7b779536747f797",
+      "retrieved_dimensions": [
+        2800,
+        1984
+      ],
+      "view_confirmed_utc": "2026-12-25T15:37:01.758024+00:00",
+      "view_method": "tools.view_image actual full image displayed and inspected in B943 by b943_kyushu",
+      "prior_coverage_audit": "docs/TWO-THREE-CHARACTER-ASSIGNMENT-EVIDENCE-B936.json",
+      "identical_previous_rendition_receipt": false,
+      "same_sha256_and_bytes": null,
+      "rendition_note": "B936同画布为2000宽，本轮为2800宽；新清晰度不计新页。",
+      "witness_key": "kyushu",
+      "source_id": "MH-S-2416",
+      "record_role": "whole",
+      "local_filename_at_review": "kyushu-05-whole.jpg",
+      "new_page_coverage": 0,
+      "root_independently_viewed": true
+    },
+    {
+      "witness": "kyushu",
+      "canvas": 6,
+      "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p6",
+      "role": "whole",
+      "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330411.tiff/full/2800,/0/default.jpg",
+      "requested_utc": "2026-12-25T15:35:32.010893+00:00",
+      "source_dimensions": [
+        6592,
+        4672
+      ],
+      "new_canvas_coverage": 0,
+      "actually_viewed": true,
+      "http_status": 200,
+      "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330411.tiff/full/2800,/0/default.jpg",
+      "completed_utc": "2026-12-25T15:35:37.336636+00:00",
+      "bytes": 1489033,
+      "sha256": "c02771ab644e5262c62f95098ebe91d24f06f1702839475da7ec1df1bda299a4",
+      "retrieved_dimensions": [
+        2800,
+        1984
+      ],
+      "view_confirmed_utc": "2026-12-25T15:37:01.758024+00:00",
+      "view_method": "tools.view_image actual full image displayed and inspected in B943 by b943_kyushu",
+      "prior_coverage_audit": "docs/KYUSHU-WITNESS-IDENTITY-AUDIT-B937.json",
+      "identical_previous_rendition_receipt": true,
+      "prior_receipt_file": "docs/KYUSHU-WITNESS-IDENTITY-AUDIT-B937.json",
+      "same_sha256_and_bytes": true,
+      "witness_key": "kyushu",
+      "source_id": "MH-S-2416",
+      "record_role": "whole",
+      "local_filename_at_review": "kyushu-06-whole.jpg",
+      "new_page_coverage": 0,
+      "root_independently_viewed": true
+    },
+    {
+      "witness": "kyushu",
+      "canvas": 7,
+      "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p7",
+      "role": "whole",
+      "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330412.tiff/full/2800,/0/default.jpg",
+      "requested_utc": "2026-12-25T15:35:37.317704+00:00",
+      "source_dimensions": [
+        6592,
+        4672
+      ],
+      "new_canvas_coverage": 0,
+      "actually_viewed": true,
+      "http_status": 200,
+      "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330412.tiff/full/2800,/0/default.jpg",
+      "completed_utc": "2026-12-25T15:35:45.687469+00:00",
+      "bytes": 1506840,
+      "sha256": "10bb7f4408d272b4e8f725fa6d29305d1c523958611ba8000148efd6784a0967",
+      "retrieved_dimensions": [
+        2800,
+        1984
+      ],
+      "view_confirmed_utc": "2026-12-25T15:37:01.758024+00:00",
+      "view_method": "tools.view_image actual full image displayed and inspected in B943 by b943_kyushu",
+      "prior_coverage_audit": "docs/TWO-THREE-CHARACTER-ASSIGNMENT-EVIDENCE-B936.json",
+      "identical_previous_rendition_receipt": false,
+      "same_sha256_and_bytes": null,
+      "rendition_note": "B936同画布为2000宽，本轮为2800宽；新清晰度不计新页。",
+      "witness_key": "kyushu",
+      "source_id": "MH-S-2416",
+      "record_role": "whole",
+      "local_filename_at_review": "kyushu-07-whole.jpg",
+      "new_page_coverage": 0,
+      "root_independently_viewed": true
+    }
+  ],
+  "official_region_receipts": [
+    {
+      "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000004/3660,1345,2196,3067/full/0/default.jpg",
+      "final_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000004/3660,1345,2196,3067/full/0/default.jpg",
+      "request_utc": "2026-12-25T15:36:01.356750+00:00",
+      "completed_utc": "2026-12-25T15:36:06.689079+00:00",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 2031295,
+      "sha256": "87a8c3eb829748adaa78179ad846610fe1352bc8df171be2e6ee0c0e9dae0ad3",
+      "kind": "official_iiif_region",
+      "canvas_position": 4,
+      "native_region": [
+        3660,
+        1345,
+        2196,
+        3067
+      ],
+      "dimensions": [
+        2196,
+        3067
+      ],
+      "actually_viewed": true,
+      "coverage": "old_canvas_region_recheck",
+      "new_unique_canvas_count": 0,
+      "view_method": "functions tools.view_image; 官方IIIF区域实际目验",
+      "reviewer": "/root/b943_ndl",
+      "view_confirmed_utc": "2026-12-25T15:39:41.123236+00:00",
+      "witness_key": "ndl",
+      "source_id": "MH-S-2418",
+      "canvas": 4,
+      "record_role": "region",
+      "local_filename_at_review": "ndl-04-region.jpg",
+      "new_page_coverage": 0,
+      "root_independently_viewed": true
+    },
+    {
+      "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000005/1390,1345,2196,3067/full/0/default.jpg",
+      "final_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000005/1390,1345,2196,3067/full/0/default.jpg",
+      "request_utc": "2026-12-25T15:36:00.537452+00:00",
+      "completed_utc": "2026-12-25T15:36:05.783111+00:00",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 2043227,
+      "sha256": "798607b69683a12474c6344fb1011b21984af99203c7313f125d8e9cd67e0e36",
+      "kind": "official_iiif_region",
+      "canvas_position": 5,
+      "native_region": [
+        1390,
+        1345,
+        2196,
+        3067
+      ],
+      "dimensions": [
+        2196,
+        3067
+      ],
+      "actually_viewed": true,
+      "coverage": "old_canvas_region_recheck",
+      "new_unique_canvas_count": 0,
+      "view_method": "functions tools.view_image; 官方IIIF区域实际目验",
+      "reviewer": "/root/b943_ndl",
+      "view_confirmed_utc": "2026-12-25T15:39:41.123236+00:00",
+      "witness_key": "ndl",
+      "source_id": "MH-S-2418",
+      "canvas": 5,
+      "record_role": "region",
+      "local_filename_at_review": "ndl-05-region.jpg",
+      "new_page_coverage": 0,
+      "root_independently_viewed": true
+    },
+    {
+      "kind": "official_iiif_region",
+      "canvas_position": 4,
+      "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000004/3940,3500,650,950/full/0/default.jpg",
+      "final_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000004/3940,3500,650,950/full/0/default.jpg",
+      "request_utc": "2026-12-25T15:36:41.957536+00:00",
+      "completed_utc": "2026-12-25T15:36:47.087208+00:00",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 152235,
+      "sha256": "6794f5cfbaecd10289e596a4221d462c88f736ad8967a2f0473aaf4bfae429b1",
+      "native_region": [
+        3940,
+        3500,
+        650,
+        950
+      ],
+      "dimensions": [
+        650,
+        950
+      ],
+      "actually_viewed": true,
+      "coverage": "old_canvas_region_recheck",
+      "new_unique_canvas_count": 0,
+      "view_method": "functions tools.view_image; 官方IIIF区域实际目验",
+      "reviewer": "/root/b943_ndl",
+      "view_confirmed_utc": "2026-12-25T15:39:41.123236+00:00",
+      "witness_key": "ndl",
+      "source_id": "MH-S-2418",
+      "canvas": 4,
+      "record_role": "region",
+      "local_filename_at_review": "ndl-04-signature-region.jpg",
+      "new_page_coverage": 0,
+      "root_independently_viewed": true
+    },
+    {
+      "kind": "official_iiif_region",
+      "canvas_position": 4,
+      "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000004/5300,2080,620,1350/full/0/default.jpg",
+      "final_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000004/5300,2080,620,1350/full/0/default.jpg",
+      "request_utc": "2026-12-25T15:37:50.908455+00:00",
+      "completed_utc": "2026-12-25T15:37:56.676580+00:00",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 283981,
+      "sha256": "0a405aadbd5812df27e22c3c8c09b2a0d5ac06788ef8bd8bf977dd2641a261a4",
+      "native_region": [
+        5300,
+        2080,
+        620,
+        1350
+      ],
+      "dimensions": [
+        620,
+        1350
+      ],
+      "actually_viewed": true,
+      "coverage": "old_canvas_region_recheck",
+      "new_unique_canvas_count": 0,
+      "view_method": "functions tools.view_image; 官方IIIF区域实际目验",
+      "reviewer": "/root/b943_ndl",
+      "view_confirmed_utc": "2026-12-25T15:39:41.123236+00:00",
+      "witness_key": "ndl",
+      "source_id": "MH-S-2418",
+      "canvas": 4,
+      "record_role": "region",
+      "local_filename_at_review": "ndl-04-interval-region.jpg",
+      "new_page_coverage": 0,
+      "root_independently_viewed": true
+    },
+    {
+      "witness": "kyushu",
+      "canvas": 4,
+      "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p4",
+      "role": "signature-date",
+      "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330409.tiff/1770,780,850,3500/max/0/default.jpg",
+      "requested_utc": "2026-12-25T15:36:49.575932+00:00",
+      "source_dimensions": [
+        6592,
+        4672
+      ],
+      "new_canvas_coverage": 0,
+      "actually_viewed": true,
+      "http_status": 200,
+      "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330409.tiff/1770,780,850,3500/max/0/default.jpg",
+      "completed_utc": "2026-12-25T15:36:56.058214+00:00",
+      "bytes": 653524,
+      "sha256": "c1568ccaca89c937a6cf18ec7e9d737108eff27ea5a6107846e261397b9e64e8",
+      "retrieved_dimensions": [
+        850,
+        3500
+      ],
+      "view_confirmed_utc": "2026-12-25T15:38:17.608823+00:00",
+      "view_method": "tools.view_image actual official IIIF region displayed and inspected by b943_kyushu",
+      "witness_key": "kyushu",
+      "source_id": "MH-S-2416",
+      "record_role": "region",
+      "local_filename_at_review": "kyushu-04-signature-date.jpg",
+      "new_page_coverage": 0,
+      "root_independently_viewed": true
+    },
+    {
+      "witness": "kyushu",
+      "canvas": 3,
+      "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p3",
+      "role": "interval-claim",
+      "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330408.tiff/1000,850,1500,3400/max/0/default.jpg",
+      "requested_utc": "2026-12-25T15:36:49.576774+00:00",
+      "source_dimensions": [
+        6592,
+        4672
+      ],
+      "new_canvas_coverage": 0,
+      "actually_viewed": true,
+      "http_status": 200,
+      "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330408.tiff/1000,850,1500,3400/max/0/default.jpg",
+      "completed_utc": "2026-12-25T15:36:57.411758+00:00",
+      "bytes": 1110290,
+      "sha256": "3d9c18eeba210c3ea8617dfb38c053df2afd0226bcb5c88e39cac93e521a4c94",
+      "retrieved_dimensions": [
+        1500,
+        3400
+      ],
+      "view_confirmed_utc": "2026-12-25T15:38:17.608823+00:00",
+      "view_method": "tools.view_image actual official IIIF region displayed and inspected by b943_kyushu",
+      "witness_key": "kyushu",
+      "source_id": "MH-S-2416",
+      "record_role": "region",
+      "local_filename_at_review": "kyushu-03-interval-claim.jpg",
+      "new_page_coverage": 0,
+      "root_independently_viewed": true
+    }
+  ],
+  "metadata_request_receipts": [
+    {
+      "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000004/info.json",
+      "final_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000004/info.json",
+      "request_utc": "2026-12-25T15:35:55.421832+00:00",
+      "completed_utc": "2026-12-25T15:36:01.355361+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 610,
+      "sha256": "bb1d402a4a43025625f47e349a94785a665d34a66512a4fa6a0467fb49662db7",
+      "kind": "image_info",
+      "canvas_position": 4,
+      "dimensions": [
+        7321,
+        5381
+      ],
+      "local_filename_at_review": "ndl-04-info.json",
+      "not_an_original_page": true
+    },
+    {
+      "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000005/info.json",
+      "final_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000005/info.json",
+      "request_utc": "2026-12-25T15:35:55.423783+00:00",
+      "completed_utc": "2026-12-25T15:36:00.536794+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 610,
+      "sha256": "c03b100447a7ce97955fd33676ec5f276ad09276d77d2f57cc71193f72ea1f55",
+      "kind": "image_info",
+      "canvas_position": 5,
+      "dimensions": [
+        7321,
+        5381
+      ],
+      "local_filename_at_review": "ndl-05-info.json",
+      "not_an_original_page": true
+    },
+    {
+      "url": "https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/7390498.json",
+      "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/7390498.json",
+      "requested_utc": "2026-12-25T15:34:55.226196+00:00",
+      "completed_utc": "2026-12-25T15:35:01.559762+00:00",
+      "http_status": 200,
+      "bytes": 46694,
+      "sha256": "b8e6f30eb8d5cd84dc8bf5a1bd7b66cb31a777b25aa6868373dd69beea998627",
+      "not_an_original_page": true
+    }
+  ],
+  "viewing_scope": {
+    "image_agents": {
+      "b943_ndl": {
+        "whole": 6,
+        "regions": 4
+      },
+      "b943_kyushu": {
+        "whole": 7,
+        "regions": 2
+      }
+    },
+    "root_independent_whole_canvases": {
+      "ndl": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "kyushu": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "root_independent_region_count": 6,
+    "root_confirmation_recorded_utc": "2026-12-25T15:44:35.110917+00:00",
+    "confirmation_time_note": "为实际显示后确认时间，不冒充工具每次显示开始的逐秒日志。",
+    "evidence_audit_agent_original_image_views": 0,
+    "not_full_volume_read": true,
+    "not_complete_diplomatic_transcription": true
+  },
+  "component_comparison": [
+    {
+      "id": "FM01",
+      "component": "封面及序前空面",
+      "ndl": "1外封题签；2内封手写题；3右空面",
+      "kyushu": "1外封；2右衬面与藏票",
+      "limit": "封面、手写题、藏票与原刻正文分别记录，不由装潢定年代。"
+    },
+    {
+      "id": "FM02",
+      "component": "荊山序",
+      "ndl": "3左题起，4右终并署记",
+      "kyushu": "2左题起，经3右/左、4右，4左终并署记",
+      "limit": "同题、同署及段落对应；字体大小、分列、分面不同，不能据页数差判文字缺失。"
+    },
+    {
+      "id": "FM03",
+      "component": "另题家傳序及附评",
+      "ndl": "4左另题，5右续，5左第6主列止於物乎；第7–9主列下移附评",
+      "kyushu": "在1–7连续开头范围未见；4左序末之后5右为有框空正文面",
+      "limit": "限定窗口的有无；不推出九州全册绝无相应文字、缺叶或删序方向。"
+    },
+    {
+      "id": "FM04",
+      "component": "目录",
+      "ndl": "1–6连续开头窗口未见独立目录",
+      "kyushu": "5左第1–15条；6右16–31；6左32–47；7右48–57",
+      "limit": "九州57条计数复核；NDL不由正文反造目录，不将窗口未见扩大为全书缺目。"
+    },
+    {
+      "id": "FM05",
+      "component": "共同起例之前的数例说明",
+      "ndl": "5左周易卦數，继起卦；6右续起卦/起爻及互卦例",
+      "kyushu": "目录末7右直接接7左卦數起例；这一接缝未见同组前置组件",
+      "limit": "组件编排差别，不裁定抄补、删除、移置或出版先后。"
+    },
+    {
+      "id": "FM06",
+      "component": "共同正文起例",
+      "ndl": "6左第1主列卦數起例；第2主列年月日為上卦…，同面后接物數占",
+      "kyushu": "7左卦數起例，年月日為上卦…，同面后接物數占",
+      "limit": "标题和起句已联合原图核定，未扩作全篇逐字校勘或新软件规则。"
+    }
+  ],
+  "preface_alignment": [
+    {
+      "id": "PA01",
+      "topic": "序题",
+      "ndl_locator": "3左题列",
+      "kyushu_locator": "2左题列",
+      "ndl_text": "邵康節先生心易梅花數序",
+      "kyushu_text": "邵康節先生心易梅花數序",
+      "finding": "题名对应"
+    },
+    {
+      "id": "PA02",
+      "topic": "起句及珍宝譬喻",
+      "ndl_locator": "3左正文起",
+      "kyushu_locator": "2左正文起",
+      "shared_short_anchor": "荊山之璞天下之寶也",
+      "finding": "起句及和氏/豐城/雷氏叙述次序对应；不以该短句代替全文一致性检查"
+    },
+    {
+      "id": "PA03",
+      "topic": "先后天及用卦论述",
+      "ndl_locator": "3左中段",
+      "kyushu_locator": "3右",
+      "shared_short_anchor": "專用其卦不用其蓍",
+      "finding": "伏羲、文王及用卦不用蓍的对应段落可定位"
+    },
+    {
+      "id": "PA04",
+      "topic": "朱夫子及观梅易数段",
+      "ndl_locator": "3左末惟觀梅→4右首易數自邵子…",
+      "kyushu_locator": "3左中段",
+      "shared_short_anchor": "本義啓蒙之書",
+      "finding": "段落顺序对应；NDL在觀梅/易數之间换面，不能误拆作品名称"
+    },
+    {
+      "id": "PA05",
+      "topic": "序中年距数词",
+      "ndl_locator": "4右第2主列，官方窄区域",
+      "kyushu_locator": "3左第6主列，官方区域",
+      "ndl_text": "三百七十八年",
+      "kyushu_text": "二百七十八年",
+      "normalized_values_for_lookup_only": [
+        378,
+        278
+      ],
+      "finding": "本两件实物影像有可复核数词异文，不能录为全文逐字相同；形成原因与方向未定",
+      "ndl_preceding_glyph": "刻形近九；可能按文意录凡，但本轮不强行裁定，不影响清晰数字的记录"
+    },
+    {
+      "id": "PA06",
+      "topic": "通州守及校书叙述",
+      "ndl_locator": "4右中段",
+      "kyushu_locator": "3左末順天府通州→4右",
+      "shared_short_anchor": "順天府通州",
+      "finding": "通州守、夏公、胡公、校正及刊行叙述的段落位置对应；不借旧人物研究补定本轮未逐字校清的名讳"
+    },
+    {
+      "id": "PA07",
+      "topic": "收束及署记",
+      "ndl_locator": "4右末",
+      "kyushu_locator": "4左末",
+      "shared_short_anchor": "為天下之至寶矣夫",
+      "normalized_signature": "大明景泰甲戌仲冬日南至屏山後人京北劉剡書",
+      "finding": "完整署记字串对应；原列换行和小字剡分别保存，同署不证明署者身份、实际写作时间或全书作者"
+    }
+  ],
+  "signature_layout": {
+    "ndl": {
+      "locator": "4右末独立长列",
+      "text": "大明景泰甲戌仲冬日南至屏山後人京北劉剡書",
+      "small_character": "剡"
+    },
+    "kyushu": {
+      "locator": "canvas04 left, 序三",
+      "text_in_original_columns": [
+        "大明景泰甲戌仲冬日南至屏山",
+        "後人京北劉剡書"
+      ],
+      "reading_status": "本轮整图与官方区域实读；景泰、京北、劉剡可辨。",
+      "does_not_establish": [
+        "该署名者实际撰写时间",
+        "该人身份或籍贯",
+        "全书作者",
+        "作品成书年",
+        "现存本印年"
+      ]
+    },
+    "reading_resolution": "NDL代理初看京下字疑兆，官方窄区域与根代理独立复核后采用北；不将初疑登记为已证异文或B940勘误。",
+    "date_layers": [
+      "序内部署年",
+      "故事叙述时间",
+      "书尾刊记或墨记",
+      "现存纸本实际刷印时间"
+    ],
+    "external_identity_or_chronology_newly_verified": false
+  },
+  "ndl_second_preface": {
+    "title": "家傳邵康節先生心易卦數序",
+    "range": "4左—5左第6主列",
+    "opening": "宋慶曆間先生隱居山林留心學易冬不爐夏不扇",
+    "joins": [
+      {
+        "from": "4左末",
+        "text": "乃易書也",
+        "to": "5右首",
+        "continuation": "就以此例卜其家"
+      },
+      {
+        "from": "5右末",
+        "text": "置一椅就以所置年月日時",
+        "to": "5左首",
+        "continuation": "推卜之書於椅底"
+      }
+    ],
+    "ending": "雖鬼神莫逃而況於人乎況於物乎",
+    "closing_note_locator": "5左第7–9主列，下移另段",
+    "closing_note": "右易觀梅之學窮至精之變至微之理非庸占俗卜可比論也得此道者至誠取應無不神效不可目之以淺近而輕忽也",
+    "closing_note_label": "附评为本报告按功能使用的描述，不是原书另印篇名。",
+    "independent_signature_observed": false,
+    "limits": "宋慶曆是故事时间；无独立署名不能据前序署名合并作者；故事与神效表述不充作独立占验。"
+  },
+  "common_body_entry": {
+    "ndl_locator": "6左第1主列卦數起例；第2主列起",
+    "kyushu_locator": "7左卦數起例，正文起",
+    "shared_start": "年月日為上卦年月日加時為下卦復以年月日時",
+    "following_title_in_both_same_faces": "物數占",
+    "scope": "标题、正文起句及相邻题名对应，未逐字校定两面所有正文、训点或字形；不新增规则。"
+  },
+  "foliation_policy": {
+    "canvas_is_not_leaf_number": true,
+    "ndl_independently_visible_left_numbers": {
+      "3": "一",
+      "4": "二",
+      "5": "三",
+      "6": "四"
+    },
+    "kyushu_observed_labels": {
+      "2左/3右": "序一",
+      "3左/4右": "序二",
+      "4左/5右": "序三",
+      "5左/6右": "目錄一",
+      "6左/7右": "目錄二ノ三",
+      "7左": "梅花四"
+    },
+    "limits": "版心分组、扫描序号、左右面和拍摄编号分开；右面配对不冒充NDL未独立读清的新增叶码，二ノ三不单独证明缺叶或重叶。"
+  },
+  "competing_explanations": [
+    {
+      "claim": "两册首序逐字相同",
+      "status": "not_supported_by_visible_text",
+      "evidence": "PA05的三百/二百异文使当前影像录文无法逐字等同；未穷尽其他细字。"
+    },
+    {
+      "claim": "两册包含同一篇序的对应文本",
+      "status": "supported_at_named_structural_and_textual_anchors",
+      "evidence": "同题、同起讫、连续相同叙述次序及同署；不提升为同一雕版、同一作者真迹或独立传承。"
+    },
+    {
+      "claim": "NDL与九州开头组件编排相同",
+      "status": "not_supported_in_examined_opening_window",
+      "evidence": "家傳序/附评/数例前置段与独立目录的分布不同，共同卦數起例的起点已定位。"
+    },
+    {
+      "claim": "九州删掉了第二序或NDL删掉了目录",
+      "status": "undetermined",
+      "evidence": "所见组件有无不能确定原始状态、操作主体或变化方向；另有不同底本、移置、重组、补入等候选。"
+    },
+    {
+      "claim": "年距由278改为378，或两本相隔100年",
+      "status": "undetermined_or_invalid_inference",
+      "evidence": "观察仅为两个对应数词；不包含改动事件记录，数值差不是两册印刷年差。"
+    },
+    {
+      "claim": "相同正文入口与旧B942局部版式对应证明全书同板",
+      "status": "undetermined",
+      "evidence": "首序分面分列本已不同；正文入口对应不扩张为全书同板，旧同板/覆刻问题继续开放。"
+    }
+  ],
+  "prior_research_reuse": {
+    "B937": "九州既有题署/57条目录，本轮重新目验；旧稿明确未专题校间隔数字，故本轮278实读不是覆盖旧结论。",
+    "B940": "NDL已有1–5书前观察，本轮连续细读并增6；保留B940京北旧读，不作无依据勘误。",
+    "B942": "局部版式共同性与同板/覆刻未决承接；B942书前内容是继承证据，不能冒充B942原图新读。",
+    "B558": {
+      "audit": "docs/KEIO-PREFACE-EDITOR-IDENTITY-AND-WITNESS-LAYERS-B558.json",
+      "reuse": "1077至1454差377、含首尾378已有审计，本轮不重算、不重报；人物初查也非空白。"
+    },
+    "B886": {
+      "audit": "docs/KEIO-TWO-PREFACES-AND-OPENING-LAYERS-B886.json",
+      "reuse": "庆应第一序三百七十八、两序/附评/数例层次已核；现代大字本278订378校记仅当时检索提取，薮田1972也已有相关讨论。此处只作旧研究边界，不冒充本轮新读庆应或现代全文。"
+    },
+    "current_increment": "对两件已定位实物提供同题同署序的278/378原字配对及连续组件对应，补共同正文入口；不宣称首次发现年数问题。",
+    "person_branch": "依B885既有决定封存待新证，不据本次署名字串重开人物身份或作者归属。"
+  },
+  "next_work_package_dependencies": {
+    "source_id": "MH-S-0004",
+    "baseline_audit": "docs/INDEPENDENT-WITNESS-TOPIC-COMPARISON-B939.json",
+    "known_directory_target_labels_not_verified_body_headings": [
+      "人事占第二",
+      "求財占第十",
+      "交易占第十一",
+      "出行占第十二",
+      "行人占第十三",
+      "謁見占第十四",
+      "失物占第十五"
+    ],
+    "missing_pdf_zero_indices": [
+      64,
+      68,
+      69
+    ],
+    "missing_physical_page_numbers": [
+      65,
+      69,
+      70
+    ],
+    "missing_body_headings_must_remain_null_until_viewed": true,
+    "access_state": "既有国图来源的Commons转存PDF；B939直接PDF403且目标截图/查看器/缩略图失败，当前未确认新可用馆方接口。",
+    "resume_condition": "实际找到新合法入口或证实访问条件变化，再取得并目验原页；不循环旧失败资源。",
+    "next_target_audit_sha256": "e40628e50ed7a156a3c2e983181ac2eedea745af7d5055f34f81fbbf5f543426",
+    "preface_and_person_dedup_sha256": "88406a89224c8a45175be82a34ccbb1330b6806e3f6218ef056e25a51bf97df4"
+  },
+  "coverage_accounting": {
+    "whole_images_actually_viewed": 13,
+    "old_canvases_rechecked": 12,
+    "new_unique_original_canvases": 1,
+    "new_canvas_identity": {
+      "source_id": "MH-S-2418",
+      "canvas": 6
+    },
+    "official_regions_actually_viewed": 6,
+    "regions_additional_page_count": 0,
+    "metadata_requests": 3,
+    "metadata_additional_page_count": 0,
+    "successful_recorded_http_requests": 22,
+    "previous_unique_canvases": {
+      "ndl": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "kyushu": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        30,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ]
+    },
+    "current_unique_canvases": {
+      "ndl": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "kyushu": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        30,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ]
+    },
+    "ndl_total_manifest_canvases": 47,
+    "kyushu_total_manifest_canvases": 46,
+    "ndl_cumulative_unique_canvases": 17,
+    "kyushu_cumulative_unique_canvases": 23,
+    "same_rendition_old_whole_receipts": 10,
+    "changed_rendition_still_old_canvases": [
+      {
+        "witness": "kyushu",
+        "canvas": 5,
+        "width_from": 2000,
+        "width_to": 2800
+      },
+      {
+        "witness": "kyushu",
+        "canvas": 7,
+        "width_from": 2000,
+        "width_to": 2800
+      }
+    ]
+  },
+  "access_outcomes": {
+    "original_images": "22次记录完整的普通公开HTTPS请求成功：13整图、6官方区域、2图像info、1九州manifest。图像全部实际观看。",
+    "web_catalogue_attempts": [
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000007566482",
+        "result": "web_open_internal_error; no_content_obtained",
+        "ref": "turn532126575view0"
+      },
+      {
+        "url": "https://hdl.handle.net/2324/1001308269",
+        "result": "web_open_internal_error; no_content_obtained",
+        "ref": "turn532126575view1"
+      },
+      {
+        "url": "https://catalog.lib.kyushu-u.ac.jp/ja/recordID/7390498/",
+        "result": "web_open_internal_error; no_content_obtained",
+        "ref": "turn532126575view2"
+      }
+    ],
+    "failed_catalogue_attempts_not_new_sources": true,
+    "raw_images_committed": false,
+    "restricted_access_bypassed": false
+  },
+  "ledger_increment": {
+    "sources_added": 0,
+    "sources_updated": 2,
+    "sources_total": 2420,
+    "questions_added": 0,
+    "questions_updated": 1,
+    "questions_total": 89,
+    "questions_open": 89,
+    "p0_open": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "new_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "rules_added": 0,
+    "cases_added": 0
+  },
+  "independent_input_reviews": [
+    {
+      "agent": "b943_ndl",
+      "file": "ndl-review.json",
+      "sha256": "722f5d2834d40ec8258d43f6ae5852e8db8caf407ae971ff87811af9d431add0",
+      "scope": "NDL连续原图与局部核字"
+    },
+    {
+      "agent": "b943_kyushu",
+      "file": "kyushu-review.json",
+      "sha256": "63f3aec1cfcb76e5b293e949a1eec7bb58e606d212bbb0b393f564e1759ba4f1",
+      "scope": "九州连续原图与局部核字"
+    },
+    {
+      "agent": "b943_audit",
+      "file": "prior-audit.json",
+      "sha256": "fb3b75e06dfadbacd54cfe6c6fc4951f235b5c27ab85151f1bff85c54fea994f",
+      "scope": "既有记录、覆盖与推论边界；原图0"
+    }
+  ],
+  "independent_final_reviews": [
+    {
+      "role": "ndl",
+      "review_receipt_sha256": "d2a726b01952d57642a4525893778fab7d1a54ab13422b416f90b275d14d984c",
+      "review": {
+        "schema": "MH-B943-INDEPENDENT-FINAL-REVIEW-V1",
+        "batch": "B943",
+        "reviewer": "/root/b943_ndl",
+        "reviewed_utc": "2026-12-25T15:45:51.392991+00:00",
+        "reviewed_files": [
+          {
+            "path": "docs/batches/B943-NDL-KYUSHU-FRONT-MATTER-COLLATION.md",
+            "sha256": "180691cf016f2765a35e9d72be3fa90d2abc43b36aa11399861400ddf5718502",
+            "bytes": 11668,
+            "actually_read": true
+          },
+          {
+            "path": "docs/NDL-KYUSHU-FRONT-MATTER-COLLATION-B943.json",
+            "sha256": "14b81b27d78ee9efe9854c681643bb8a65011c94426fb909624f4aa7be2763b6",
+            "bytes": 49228,
+            "actually_read": true
+          }
+        ],
+        "result": "PASS",
+        "blocking_issues": [],
+        "resolved_comments": [
+          {
+            "location": "MD 第二节连续组件表附评行",
+            "initial_text": "首序后的附评",
+            "requested_text": "家傳序后的附评",
+            "resolution": "已实际读取并确认修正；避免误认为附评紧接第一篇荊山序。"
+          }
+        ],
+        "checked_facts": [
+          "NDL数字画布1–6连续窗口，首序3左—4右，家傳序4左—5左第6主列，附评5左第7–9主列，下移另段。",
+          "首序三百七十八年明确；前字凡/九原形疑读另记，未按年代算术强改。",
+          "署记采用京北劉剡，较小字剡与初疑京兆过程保留，未把初疑当已证异文或B940勘误。",
+          "5左周易卦數/起卦—6右续文及互卦例—6左卦數起例的接续定位；本面后接物數占。",
+          "数字画布、左右面、拍摄号和独立可读原书叶码分开；NDL仅实录左一、二、三、四，右背面导航不冒充独立辨清。",
+          "在所审连续开头窗口未见独立目录的范围限定，未上推整书无目录或删增方向。",
+          "本代理6整图、4官方区域均实际视读，2info请求单列；12份回执关键字段逐项与原输入一致，实际本地字节数与SHA256均复核匹配。",
+          "新增画布仅6，新增1，5旧画布复核；累计16/47→17/47；局部区域与元数据不叠加页数。"
+        ],
+        "receipt_verification": {
+          "actual_file_bytes_sha256_checked": 12,
+          "receipt_fields_equal_input": true,
+          "whole_images": 6,
+          "official_regions": 4,
+          "metadata_info_requests": 2,
+          "new_unique_canvas": 1,
+          "all_actual_image_view_flags_true": true
+        },
+        "scope_limits": [
+          "复审仅对本代理NDL原图事实、图证及其在两份合成稿中的表达负责；九州全部原图由另一图像代理与根代理独立审读。",
+          "本次未增加新的原图下载或视读；使用本轮此前实际视读且字节已绑定的6整图4区域。",
+          "不是整书逐字校勘、署者身份鉴定、写作年/刷印年鉴定、同板或祖本判断。",
+          "view_confirmed_utc为实际显示后确认时间，不是逐次工具显示开始日志。",
+          "本复审绑定上述两份内容；后续仅追加复审/验证回执时应注明追加范围，不能把未审语义改动自动纳入本结论。"
+        ]
+      }
+    },
+    {
+      "role": "kyushu",
+      "review_receipt_sha256": "ace6e443717434b8db4c75460b154a3b77ce22e370e151209942aa71bc38fa52",
+      "review": {
+        "schema": "B943-KYUSHU-FINAL-REVIEW-V1",
+        "reviewer": "b943_kyushu",
+        "reviewed_at_utc": "2026-12-25T15:46:05.226414+00:00",
+        "result": "PASS",
+        "bindings": [
+          {
+            "path": "docs/batches/B943-NDL-KYUSHU-FRONT-MATTER-COLLATION.md",
+            "sha256": "180691cf016f2765a35e9d72be3fa90d2abc43b36aa11399861400ddf5718502",
+            "bytes": 11668
+          },
+          {
+            "path": "docs/NDL-KYUSHU-FRONT-MATTER-COLLATION-B943.json",
+            "sha256": "14b81b27d78ee9efe9854c681643bb8a65011c94426fb909624f4aa7be2763b6",
+            "bytes": 49228
+          }
+        ],
+        "blocking_issues": [],
+        "semantic_checks": [
+          "2左题起，3右/左与4右连续续文，4左收束署记准确。",
+          "4左景泰甲戌、京北、劉剡及原列换行准确；署年署名不被提升为撰作、作者或刷印的外部史实。",
+          "3左第6主列二百七十八年已按实际区域原字保留，不用年代算术改为三百；原字观察、形成原因和方向分开。",
+          "5右有框空正文面与透字的处理准确，没有把透字当当前另一序文。",
+          "5左至7右57条目录的面范围与7左卦數起例/物數占入口准确。",
+          "原书部类/叶码和数字画布分开；序一/二/三及目录一/二ノ三、正文四的归组准确。",
+          "九州7整图+2区域均与代理实读回执URL、字节、SHA一致，旧页复核、新增覆盖0准确。",
+          "同题同署与连续段落对应支持对应文本比较，存在数字异文而不宣称逐字同文，表述不过推。",
+          "开头组件未见限定在1–7范围，没有扩作全册绝无、缺页、删序或直接祖本结论。",
+          "末次修订仅将表头首序后的附评改为家傳序后的附评，已实际读取该行并通过反向替换恢复前版摘要核实其余文字不变。"
+        ],
+        "scope_limitations": [
+          "本代理实际原图视读仅为九州7整图及2区域；未把NDL代理的实读归为自己的独立图像核证。",
+          "合成稿NDL事实由NDL代理及根代理负责；本次对双册对应结论的审查侧重与九州事实相容及推论边界。",
+          "不是整册逐字校勘，不校定全部训点、异体字或未读正文，不复核1972全文等未取得外部材料。",
+          "不以本审读代替完整台账语义保全审计、最终发布HEAD或远端CI验收。"
+        ],
+        "read_method": "完整阅读中文报告；JSON定向阅读身份、相关实读回执、组件表、首序对应、署记、正文入口、叶码、竞争解释、计数和增量字段，并与九州原审读文件逐项比对。"
+      }
+    },
+    {
+      "role": "audit",
+      "review_receipt_sha256": "6c69199fec6982d8df2969abcc064415407c958daa4793d6426ac5c387095c33",
+      "review": {
+        "schema": "MH-B943-FINAL-EVIDENCE-LEDGER-REVIEW-V1",
+        "reviewer": "b943_audit",
+        "baseline_head": "fd533a1f2f0f237c1e141de7c46d5d9394105768",
+        "reviewed_utc": "2026-12-25T15:47:22.508979+00:00",
+        "scope": "synthesis semantics, prior evidence reuse, source/question/state semantic diff and byte receipts; no original image viewing or new historical-person research by this reviewer",
+        "original_image_views_by_reviewer": 0,
+        "reviewed_files": [
+          {
+            "path": "docs/batches/B943-NDL-KYUSHU-FRONT-MATTER-COLLATION.md",
+            "sha256": "180691cf016f2765a35e9d72be3fa90d2abc43b36aa11399861400ddf5718502",
+            "bytes": 11668
+          },
+          {
+            "path": "docs/NDL-KYUSHU-FRONT-MATTER-COLLATION-B943.json",
+            "sha256": "14b81b27d78ee9efe9854c681643bb8a65011c94426fb909624f4aa7be2763b6",
+            "bytes": 49228
+          },
+          {
+            "path": "docs/SOURCE-REGISTRY-R1.json",
+            "sha256": "5857803a14df9d65f4eb6afe48a9461cd98ccbce463c4e10f675cf1e6fcb2f7c",
+            "bytes": 2274896
+          },
+          {
+            "path": "docs/OPEN-QUESTIONS-R1.json",
+            "sha256": "21311a052907913a2f962614870f01931c16f06fe3759acce3b375d075c6c2ce",
+            "bytes": 1875021
+          },
+          {
+            "path": "docs/PROJECT-CURRENT-STATE-R1.json",
+            "sha256": "d5d98675819b5e5738cf401682d4ecbf1a77b46a7cac28b3351dd3d41c9c0261",
+            "bytes": 2931798
+          }
+        ],
+        "checks": {
+          "source_count_unchanged_2420": true,
+          "source_ids_and_order_preserved": true,
+          "source_only_two_expected_records_changed": true,
+          "source_only_progress_B943_added": true,
+          "source_top_metadata_unchanged": true,
+          "questions_count_89_and_all_open": true,
+          "question_ids_and_order_preserved": true,
+          "only_question_0001_changed": true,
+          "q1_only_progress_and_two_source_appends": true,
+          "question_top_metadata_unchanged": true,
+          "four_p0_unchanged": true,
+          "old_next_exact_suffix": true,
+          "new_active_prefix_exact": true,
+          "work_files_strict_append_two": true,
+          "state_only_expected_fields_change": true,
+          "execution_policy_only_anchor_changed": true,
+          "13_whole_6_regions_3_metadata": true,
+          "12_old_1_new_only_NDL6": true,
+          "all_image_receipts_200_and_record_viewed": true,
+          "metadata_not_counted_as_page": true,
+          "regions_not_counted_as_page": true,
+          "cumulative_sets_17_and_23": true,
+          "root_review_counts_10_whole_6_regions": true,
+          "seven_preface_anchors": true,
+          "MD_component_label_fixed": true,
+          "prior_dedup_boundaries_recorded": true,
+          "initial_zhao_doubt_not_false_erratum": true,
+          "next_wenming_missing_headings_not_filled": true,
+          "all_22_receipts_match_local_bytes_and_sha256": true
+        },
+        "check_count": 29,
+        "all_checks_pass": true,
+        "resolved_findings": [
+          {
+            "id": "B943-AUD-F01",
+            "severity": "wording_affects_component_attachment",
+            "original": "组件表首序后的附评与位置不合；实际附评在家傳序后。",
+            "resolution": "根代理将标签改为家傳序后的附评；当前MD已验证。",
+            "resolved": true
+          }
+        ],
+        "open_findings": [],
+        "counts": {
+          "sources": 2420,
+          "source_updates": 2,
+          "questions": 89,
+          "question_updates": 1,
+          "p0_open": 4,
+          "whole_images": 13,
+          "old_whole_canvases": 12,
+          "new_canvases": 1,
+          "official_regions": 6,
+          "metadata": 3,
+          "ndL_cumulative": 17,
+          "kyushu_cumulative": 23,
+          "work_paths": 1965
+        },
+        "old_next_binding": {
+          "sha256": "6778f6d0c27d64c68f07adc5f9acc581e8b91096fef6d011ebcaae901cf5f401",
+          "utf8_bytes": 2288433,
+          "strict_suffix_preserved": true
+        },
+        "semantic_conclusions": [
+          "明确分离同题同署与逐字同文；278/378差异不用于直接裁印年、作者或谱系。",
+          "NDL京下字初疑兆未被当成勘误；本稿保留图像审读员与根复核后的北。",
+          "B558/B886算术、庆应年数与现代校记归入继承层；人物支线封存待新证。",
+          "NDL与九州组件有无结论限定所审窗口，不外推整书缺席或删改方向。",
+          "B944缺口七题与三图及旧访问失败明确，新官方接口未获确认；未知正文未补。",
+          "原图视读事实来自两名图像审读者及根代理；本审计只校回执、计数、结论边界及账本完整性。"
+        ],
+        "result": "no_blocking_issue_found_in_reviewed_draft",
+        "publication_boundary": "当前稿仍明确最终审读汇总及精确提交CI待执行；可追加真实审读回执及实际验证结果，不能预写未来CI成功。"
+      }
+    }
+  ],
+  "validation_scope": "原图限定范围、账本与历史保全；软件检验不证明版本解释、作者归属或预测效力。",
+  "local_validation": {
+    "record_integrity": {
+      "batch": "B943",
+      "result": "PASS",
+      "changed_paths": 5,
+      "sources": 2420,
+      "open_questions": 89,
+      "p0_open": 4,
+      "whole_images": 13,
+      "old_canvases": 12,
+      "new_canvases": 1,
+      "official_regions": 6,
+      "metadata_requests": 3,
+      "current_work_files": 1965,
+      "full_old_next_exact_suffix": true,
+      "all_old_ledger_content_preserved": true,
+      "new_question_source_ids_only_appended": true,
+      "software_changed": false,
+      "scope": "record_integrity_and_coverage_not_historical_proof"
+    },
+    "structure_test": {
+      "command": "node tests/structure.test.mjs",
+      "exit_code": 0,
+      "observed_output": {
+        "structureInputs": 384,
+        "policyRequests": 2304,
+        "pureInputs": 12,
+        "pureDifferent": 8,
+        "ledgerRows": 15,
+        "ledgerExpectedFull": 10,
+        "ledgerExpectedPartial": 4,
+        "ledgerExpectedConflict": 1,
+        "invalidRequests": 16,
+        "anchors": 4
+      }
+    },
+    "scope": "实际本地记录保全和结构检验；精确提交的R3/R4/分页与远端Actions在提交后另行核查。"
+  },
+  "post_review_update_scope": {
+    "reviewed_evidence_draft_sha256": "14b81b27d78ee9efe9854c681643bb8a65011c94426fb909624f4aa7be2763b6",
+    "reviewed_report_sha256_unchanged": "180691cf016f2765a35e9d72be3fa90d2abc43b36aa11399861400ddf5718502",
+    "changes_after_review": [
+      "status由待审改为完成",
+      "嵌入三份审读回执",
+      "追加实际本地验证结果",
+      "追加本范围说明"
+    ],
+    "historical_evidence_and_counts_changed_after_review": false,
+    "ledger_and_next_changed_after_review": false
+  }
+}

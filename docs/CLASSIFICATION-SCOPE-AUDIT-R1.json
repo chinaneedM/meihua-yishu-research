@@ -1,0 +1,443 @@
+{
+  "schema": "meihua-classification-scope-r1",
+  "sources": [
+    "MH-S-0004",
+    "MH-S-0006"
+  ],
+  "scope": "文明本卷二印页13–20，PDF物理67–74；复核印页12(PDF66)、卷三印页7(PDF109)。传统文本解释的摘要，不是预测、医疗或法律建议；非逐字校勘。",
+  "new_pages_1based": [
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+  ],
+  "rechecked_pages_1based": [
+    66,
+    109
+  ],
+  "column_order": [
+    "number",
+    "section",
+    "body_role",
+    "use_role",
+    "body_controls_use",
+    "use_controls_body",
+    "body_generates_use",
+    "use_generates_body",
+    "same_element"
+  ],
+  "classification": [
+    [
+      5,
+      "婚姻",
+      "所占者/其家",
+      "婚姻/对方家",
+      "可成但迟",
+      "不成或有害",
+      "难成或损失",
+      "易成或有得",
+      "相就"
+    ],
+    [
+      6,
+      "生产",
+      "母",
+      "生/子",
+      "不利子",
+      "不利母",
+      "利子",
+      "利母",
+      "顺快"
+    ],
+    [
+      7,
+      "饮食",
+      "主",
+      "饮食",
+      "有阻",
+      "无",
+      "难就",
+      "丰",
+      "丰足"
+    ],
+    [
+      8,
+      "求谋",
+      "主",
+      "所谋之应",
+      "可成但迟",
+      "不成或有害",
+      "多谋少遂",
+      "不谋而成",
+      "称意"
+    ],
+    [
+      9,
+      "求名",
+      "主",
+      "名",
+      "可成但迟",
+      "不可成",
+      "不就或有丧",
+      "易成或有得",
+      "称意"
+    ],
+    [
+      10,
+      "求财",
+      "主",
+      "财",
+      "有财",
+      "无财",
+      "损耗",
+      "进益",
+      "利"
+    ],
+    [
+      11,
+      "交易",
+      "主",
+      "交易之应",
+      "成迟",
+      "不成",
+      "难成或失",
+      "成且有财",
+      "易成"
+    ],
+    [
+      12,
+      "出行",
+      "主",
+      "所行之应",
+      "可行",
+      "有祸",
+      "破耗",
+      "意外之财",
+      "顺快"
+    ],
+    [
+      13,
+      "行人",
+      "主",
+      "行人",
+      "归迟",
+      "不归",
+      "未归",
+      "即归",
+      "不日归"
+    ],
+    [
+      14,
+      "谒见",
+      "主",
+      "所见之人",
+      "可见",
+      "不见",
+      "难见或无益",
+      "可见有得",
+      "欢然相见"
+    ],
+    [
+      15,
+      "失物",
+      "主",
+      "失物",
+      "可寻迟得",
+      "不可寻",
+      "难见",
+      "易寻",
+      "物不失"
+    ],
+    [
+      16,
+      "疾病",
+      "病人",
+      "病症",
+      "易安",
+      "不利",
+      "难愈",
+      "愈",
+      "易安"
+    ],
+    [
+      17,
+      "官讼",
+      "主",
+      "对辞之人/官讼之应",
+      "己胜",
+      "人胜",
+      "失理或有丧",
+      "得理或有所得",
+      "最吉"
+    ],
+    [
+      18,
+      "坟墓",
+      "主",
+      "坟墓",
+      "吉",
+      "凶",
+      "冷退",
+      "兴隆",
+      "吉"
+    ]
+  ],
+  "variant": {
+    "section": "交易占",
+    "image": "用为交易之应；体克用交易成迟",
+    "transcription": "用为财；体克用有财",
+    "locator": "文明本卷二印页15（PDF69）；维基文库卷二交易占",
+    "status": "未裁决，不合并为唯一语义"
+  },
+  "cross_role_diagnostics": [
+    {
+      "id": "MH-C-0008",
+      "roles": {
+        "body": "离",
+        "use": "艮",
+        "body_mutual": "坎",
+        "use_mutual": "震",
+        "changed_use": "巽"
+      },
+      "edges": [
+        {
+          "from": "body",
+          "to": "use",
+          "relation": "生"
+        },
+        {
+          "from": "body",
+          "to": "body_mutual",
+          "relation": "被克"
+        },
+        {
+          "from": "body",
+          "to": "use_mutual",
+          "relation": "被生"
+        },
+        {
+          "from": "body",
+          "to": "changed_use",
+          "relation": "被生"
+        },
+        {
+          "from": "use",
+          "to": "body",
+          "relation": "被生"
+        },
+        {
+          "from": "use",
+          "to": "body_mutual",
+          "relation": "克"
+        },
+        {
+          "from": "use",
+          "to": "use_mutual",
+          "relation": "被克"
+        },
+        {
+          "from": "use",
+          "to": "changed_use",
+          "relation": "被克"
+        },
+        {
+          "from": "body_mutual",
+          "to": "body",
+          "relation": "克"
+        },
+        {
+          "from": "body_mutual",
+          "to": "use",
+          "relation": "被克"
+        },
+        {
+          "from": "body_mutual",
+          "to": "use_mutual",
+          "relation": "生"
+        },
+        {
+          "from": "body_mutual",
+          "to": "changed_use",
+          "relation": "生"
+        },
+        {
+          "from": "use_mutual",
+          "to": "body",
+          "relation": "生"
+        },
+        {
+          "from": "use_mutual",
+          "to": "use",
+          "relation": "克"
+        },
+        {
+          "from": "use_mutual",
+          "to": "body_mutual",
+          "relation": "被生"
+        },
+        {
+          "from": "use_mutual",
+          "to": "changed_use",
+          "relation": "比和"
+        },
+        {
+          "from": "changed_use",
+          "to": "body",
+          "relation": "生"
+        },
+        {
+          "from": "changed_use",
+          "to": "use",
+          "relation": "克"
+        },
+        {
+          "from": "changed_use",
+          "to": "body_mutual",
+          "relation": "被生"
+        },
+        {
+          "from": "changed_use",
+          "to": "use_mutual",
+          "relation": "比和"
+        }
+      ]
+    },
+    {
+      "id": "MH-C-0009",
+      "roles": {
+        "body": "坤",
+        "use": "坎",
+        "body_mutual": "坤",
+        "use_mutual": "震",
+        "changed_use": "巽"
+      },
+      "edges": [
+        {
+          "from": "body",
+          "to": "use",
+          "relation": "克"
+        },
+        {
+          "from": "body",
+          "to": "body_mutual",
+          "relation": "比和"
+        },
+        {
+          "from": "body",
+          "to": "use_mutual",
+          "relation": "被克"
+        },
+        {
+          "from": "body",
+          "to": "changed_use",
+          "relation": "被克"
+        },
+        {
+          "from": "use",
+          "to": "body",
+          "relation": "被克"
+        },
+        {
+          "from": "use",
+          "to": "body_mutual",
+          "relation": "被克"
+        },
+        {
+          "from": "use",
+          "to": "use_mutual",
+          "relation": "生"
+        },
+        {
+          "from": "use",
+          "to": "changed_use",
+          "relation": "生"
+        },
+        {
+          "from": "body_mutual",
+          "to": "body",
+          "relation": "比和"
+        },
+        {
+          "from": "body_mutual",
+          "to": "use",
+          "relation": "克"
+        },
+        {
+          "from": "body_mutual",
+          "to": "use_mutual",
+          "relation": "被克"
+        },
+        {
+          "from": "body_mutual",
+          "to": "changed_use",
+          "relation": "被克"
+        },
+        {
+          "from": "use_mutual",
+          "to": "body",
+          "relation": "克"
+        },
+        {
+          "from": "use_mutual",
+          "to": "use",
+          "relation": "被生"
+        },
+        {
+          "from": "use_mutual",
+          "to": "body_mutual",
+          "relation": "克"
+        },
+        {
+          "from": "use_mutual",
+          "to": "changed_use",
+          "relation": "比和"
+        },
+        {
+          "from": "changed_use",
+          "to": "body",
+          "relation": "克"
+        },
+        {
+          "from": "changed_use",
+          "to": "use",
+          "relation": "被生"
+        },
+        {
+          "from": "changed_use",
+          "to": "body_mutual",
+          "relation": "克"
+        },
+        {
+          "from": "changed_use",
+          "to": "use_mutual",
+          "relation": "比和"
+        }
+      ]
+    }
+  ],
+  "interpretation": [
+    "同一体克用关系在不同分类下语义不一：婚姻与求谋可成但迟，饮食有阻，生产不利子。疾病、生育、官讼等传统断语只保留史料，不用于实际医疗或法律决策。",
+    "卷二体用节、体用论明确支持用与用之间的生克制约；无统一权重或抵消算法。",
+    "少年例体互坎克离同时坎生震，震与巽生离；牛例本用坎生震巽，震巽克坤，另有体互坤比和。仅证明关系并存；不能证明链式抵消或原文俱字的唯一解释。",
+    "卷三印页7观梅恒、互兑乾疑文复见，不裁决。"
+  ],
+  "unresolved": [
+    "第三独立见证",
+    "应期",
+    "不同分类的生克权重",
+    "互变俱生/克的含义",
+    "交易占异文",
+    "三要十应待连续研读"
+  ],
+  "checks": {
+    "classification_rows": 14,
+    "relation_columns_per_row": 5,
+    "case_directed_edges": 40,
+    "edge_reciprocity_pass": true,
+    "scope": "仅结构和五行关系核对，不是效验"
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "schema": "meihua-research-audit-b722",
+  "batch": "B722",
+  "date": "2026-12-20",
+  "prior": {
+    "head": "c8dd3528eada8fabdfd2bfe12be6d36e0a51bbd0",
+    "tree": "c78a2e39b144eacb196bacb6729772b66d428485",
+    "ci": [
+      50644046444,
+      50644046388
+    ],
+    "recovery_job": 156270527852
+  },
+  "evidence": [
+    {
+      "source": "MH-S-1830",
+      "locator": "turn689670view0 L38–104",
+      "assessment": "韩邦奇分相得（数次）与有合（同方生成），再区分质之生序与气之行序；四时水木火金循环，土寄四季。图版链接4及3访问失败，非原页。"
+    },
+    {
+      "source": "MH-S-1054",
+      "locator": "turn941500view1 L87–139",
+      "assessment": "朱熹录文明确五生成数同处方位，另有数字脱讹；未核原页。"
+    },
+    {
+      "source": "MH-S-1832",
+      "locator": "turn689670view1 L42–99,180–204,252–275",
+      "assessment": "《易学本原启蒙意见》NA00557另一数字版本录文，涉及初始方位、合后易位、质生序、四时进退；OCR有明显脱讹，版本刊刻及图版尚待原页核验；与同作者文本不算独立思想证据。"
+    }
+  ],
+  "model": {
+    "status": "modern_construct_not_historical_reconstruction",
+    "A": "adjacent parity pairing",
+    "G": "candidate generation pairing",
+    "C": "G after A",
+    "D": "A after G = inverse C",
+    "rows": [
+      {
+        "upper": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "cycles": [
+          [
+            1,
+            7,
+            3,
+            9,
+            5
+          ],
+          [
+            2,
+            6,
+            10,
+            4,
+            8
+          ]
+        ],
+        "labels": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            2,
+            1,
+            5,
+            4,
+            3
+          ]
+        ],
+        "inverse": true,
+        "descends_to_five_pairs": false
+      },
+      {
+        "upper": [
+          6,
+          9,
+          8,
+          7,
+          10
+        ],
+        "cycles": [
+          [
+            1,
+            9,
+            5
+          ],
+          [
+            2,
+            6,
+            10
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        "labels": [
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            2,
+            1,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "inverse": true,
+        "descends_to_five_pairs": false
+      },
+      {
+        "upper": [
+          8,
+          7,
+          6,
+          9,
+          10
+        ],
+        "cycles": [
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            9,
+            5
+          ],
+          [
+            4,
+            6,
+            10
+          ]
+        ],
+        "labels": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            4,
+            3,
+            5
+          ]
+        ],
+        "inverse": true,
+        "descends_to_five_pairs": false
+      },
+      {
+        "upper": [
+          8,
+          9,
+          6,
+          7,
+          10
+        ],
+        "cycles": [
+          [
+            1,
+            9,
+            5,
+            3,
+            7
+          ],
+          [
+            2,
+            8,
+            4,
+            6,
+            10
+          ]
+        ],
+        "labels": [
+          [
+            1,
+            2,
+            5,
+            3,
+            4
+          ],
+          [
+            2,
+            1,
+            4,
+            3,
+            5
+          ]
+        ],
+        "inverse": true,
+        "descends_to_five_pairs": false
+      }
+    ],
+    "selection": "Only traditional candidate has odd orbit starting at 1 labeled 1,2,3,4,5; conditional on chosen origin, orientation, labels. No history or physical proof.",
+    "sequence_comparison": {
+      "quality_generation": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "seasonal_cycle": [
+        "water",
+        "wood",
+        "fire",
+        "metal"
+      ],
+      "earth": "distributed seasonal transitions, not a single fifth season",
+      "modern_cycle": "two opposite five-cycles for traditional pairing"
+    },
+    "proof": "A^2=G^2=id, hence (GA)^-1=AG; GCG=AG. C has a well-defined quotient on G pairs only if both representatives map to the same pair; fails all four candidates."
+  },
+  "checks": {
+    "actual_js_checks": 1,
+    "failed": 0,
+    "exact_four_candidates": true
+  },
+  "limits": {
+    "ancient_images": 0,
+    "image_attempts_failed": 2,
+    "physical_tests": 0,
+    "predictions": 0,
+    "historical_next_semantic_review": false
+  },
+  "summary": "B722基线c8dd3528eada8fabdfd2bfe12be6d36e0a51bbd0/tree c78a2e39b144eacb196bacb6729772b66d428485，双CI50644046444/50644046388 success，job156270527852实读R3/R4及3191页校验；1515路径、1831来源、89开放、四P0，NEXT活跃段匹配。Q0085/Q0086新增NA00557录文见证1、重核2。韩邦奇区分数次相得、同方有合、质之生序（1至10）与气之行序（水木火金四时循环、土寄旺四季），NA00557另有初始方位及合后易位叙述，录文脱讹及版本未核原页，不能强作同义；两次图版访问失败。设A相得、G有合、C=G∘A，则反序D=A∘G=C逆，周期谱不区分先后。实际JS复算四中心固定候选：双五循环2个；传统配对从奇数1起的五方标签为1,2,3,4,5，竞争双五循环为1,2,5,3,4；因此若另要求该起点、方向及生数标签顺序，四候选中仅传统满足，但该约束系现代选定，非独立历史证明。四候选均不能将C直接降为生成数对的单值置换（同一对两端映射至不同对）；传统模型奇偶两轨的五方顺序相反，不能任意舍去一轨当作四时运行。传统质生序十项、气行序四季及中央寄旺与现代五周期分层，不假定物理机制、空间结构或古人使用置换。无古籍原页、自然测量及预测；历史NEXT未逐条语义重审。",
+  "next": "B723继续Q0085/Q0086：检验韩邦奇初始数位与合后方位转换的候选映射，分别比较同方生成、五方标签与四时循环，验证是否须增加状态或方向变量才能保持两类次序；定向核NA00557、NCL版本及朱熹图版，录文疑误不自行补造。保留非空间、未知结构及无统一原型假设；四P0、完整历史NEXT、私人主线、软件冻结保持。"
+}

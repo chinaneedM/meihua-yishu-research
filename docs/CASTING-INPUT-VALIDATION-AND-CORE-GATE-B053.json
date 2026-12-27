@@ -1,0 +1,1654 @@
+{
+  "schema": "meihua-casting-input-validation-and-core-gate-b053",
+  "date": "2026-12-11",
+  "status": "research_contract_gate_proposal_not_product_release",
+  "evidence": {
+    "date": "2026-12-11",
+    "transcriptions": [
+      {
+        "source": "MH-S-0006",
+        "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+        "refs": [
+          "turn408606view0",
+          "turn223241view0",
+          "turn223241view1"
+        ],
+        "lines": "176–220,245–318,324–367",
+        "scope": "trigram numbers, elements, ordinary mutual and casting rules"
+      },
+      {
+        "source": "MH-S-0006",
+        "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+        "ref": "turn723558view0",
+        "lines": "190–211,221–224,265–266",
+        "scope": "先后天及天时不分体用"
+      },
+      {
+        "source": "MH-S-0006",
+        "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+        "refs": [
+          "turn408606view1",
+          "turn223241view2"
+        ],
+        "lines": "175–179,218–231",
+        "scope": "常规体用及互变"
+      }
+    ],
+    "manuscript": {
+      "source": "MH-S-0036",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "pdf": "turn223241view3",
+      "pages": [
+        {
+          "physical_1based": 7,
+          "ref": "turn173795view0",
+          "finding": "整八为坤；六除取零数为爻未明确整六取上；乾坤互其变卦，中四爻分卦；年月日时与物数条。"
+        },
+        {
+          "physical_1based": 9,
+          "ref": "turn173795view1",
+          "finding": "十一字以上至百余字；奇数上少下多；尺寸合数取爻，分数不系，无加时文字。"
+        },
+        {
+          "physical_1based": 21,
+          "ref": "turn173795view2",
+          "finding": "先天断卦凶吉止以卦论不用易爻之辞，与卷二L206不甚用有程度差异；不在计算核心内。"
+        }
+      ]
+    },
+    "limits": "Three pages freshly returned and visually examined in B053; no retroactive confirmation of B041 retrieval. Same witness, no additional independent physical item."
+  },
+  "profiles": [
+    {
+      "id": "datetime",
+      "input": "y,m,d,t",
+      "formula": "r8(y+m+d),r8(y+m+d+t),r6(y+m+d+t)",
+      "rule": "MH-R-0005",
+      "status": "explicit ordinal input only; calendar conversion not approved",
+      "locator": "vol1 年月日時起例 L264",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0027"
+      ],
+      "ordered_numeric_fields": [
+        {
+          "name": "year",
+          "min": 1,
+          "max": 12
+        },
+        {
+          "name": "month",
+          "min": 1,
+          "max": 12
+        },
+        {
+          "name": "day",
+          "min": 1,
+          "max": 30
+        },
+        {
+          "name": "hour",
+          "min": 1,
+          "max": 12
+        }
+      ],
+      "explicit_branch_choices": [
+        "fixed"
+      ],
+      "comparison_allowed": false
+    },
+    {
+      "id": "object_count",
+      "input": "count,time",
+      "formula": "r8(c),r8(t),r6(c+t) or r6(r8(c)+t)",
+      "rule": "MH-R-0007",
+      "status": "raw/reduced candidate; no default",
+      "locator": "vol1 物數占例 L270",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0012",
+        "MH-Q-0013"
+      ],
+      "ordered_numeric_fields": [
+        {
+          "name": "count",
+          "min": 1,
+          "max": 9007199254740991
+        },
+        {
+          "name": "hour",
+          "min": 1,
+          "max": 12
+        }
+      ],
+      "explicit_branch_choices": [
+        "raw",
+        "reduced"
+      ],
+      "comparison_allowed": true
+    },
+    {
+      "id": "single_sound",
+      "input": "count,time",
+      "formula": "r8(c),r8(c+t),r6(c+t) or r6(r8(c)+t)",
+      "rule": "MH-R-0007",
+      "status": "moving formula inference; no default",
+      "locator": "vol1 聲音占例 L276 and general L251",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0009",
+        "MH-Q-0012"
+      ],
+      "ordered_numeric_fields": [
+        {
+          "name": "count",
+          "min": 1,
+          "max": 9007199254740991
+        },
+        {
+          "name": "hour",
+          "min": 1,
+          "max": 12
+        }
+      ],
+      "explicit_branch_choices": [
+        "raw",
+        "reduced"
+      ],
+      "comparison_allowed": true
+    },
+    {
+      "id": "two_sound_groups",
+      "input": "first,second,time",
+      "formula": "r8(a),r8(b),r6(a+b+t) or r6(r8(a)+r8(b)+t)",
+      "rule": "MH-R-0006",
+      "status": "only known case small counts; no default beyond evidence",
+      "locator": "vol1 鄰夜扣門 L411",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0009",
+        "MH-Q-0012"
+      ],
+      "ordered_numeric_fields": [
+        {
+          "name": "first",
+          "min": 1,
+          "max": 9007199254740991
+        },
+        {
+          "name": "second",
+          "min": 1,
+          "max": 9007199254740991
+        },
+        {
+          "name": "hour",
+          "min": 1,
+          "max": 12
+        }
+      ],
+      "explicit_branch_choices": [
+        "raw",
+        "reduced"
+      ],
+      "comparison_allowed": true
+    },
+    {
+      "id": "stroke_groups",
+      "input": "manually assigned two positive stroke counts",
+      "formula": "r8(a),r8(b),r6(a+b)",
+      "rule": "MH-R-0009",
+      "status": "only known grouped stroke method; no automatic glyph counting",
+      "locator": "vol1 L287–291,425–429",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0014",
+        "MH-Q-0050"
+      ],
+      "ordered_numeric_fields": [
+        {
+          "name": "upper_strokes",
+          "min": 1,
+          "max": 9007199254740991
+        },
+        {
+          "name": "lower_strokes",
+          "min": 1,
+          "max": 9007199254740991
+        }
+      ],
+      "explicit_branch_choices": [
+        "fixed"
+      ],
+      "comparison_allowed": false
+    },
+    {
+      "id": "tone_groups",
+      "input": "manually assigned positive group sums",
+      "formula": "r8(a),r8(b),r6(a+b)",
+      "rule": "MH-R-0008",
+      "status": "no automated historical tone inference; limited case",
+      "locator": "vol1 L293–305,418",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0014"
+      ],
+      "ordered_numeric_fields": [
+        {
+          "name": "upper_sum",
+          "min": 1,
+          "max": 9007199254740991
+        },
+        {
+          "name": "lower_sum",
+          "min": 1,
+          "max": 9007199254740991
+        }
+      ],
+      "explicit_branch_choices": [
+        "fixed"
+      ],
+      "comparison_allowed": false
+    },
+    {
+      "id": "character_count",
+      "input": "integer 11..100",
+      "formula": "r8(floor(n/2)),r8(ceil(n/2)),r6(n)",
+      "rule": "MH-R-0008",
+      "status": "combine general split and specific long-text rule; candidate",
+      "locator": "vol1 L282,307",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0014"
+      ],
+      "ordered_numeric_fields": [
+        {
+          "name": "count",
+          "min": 11,
+          "max": 100
+        }
+      ],
+      "explicit_branch_choices": [
+        "fixed"
+      ],
+      "comparison_allowed": false
+    },
+    {
+      "id": "zhang_chi",
+      "input": "positive zhang,chi",
+      "formula": "r8(a),r8(b),r6(a+b)",
+      "rule": "MH-R-0010",
+      "status": "no unit conversion or zero components; raw candidate",
+      "locator": "vol1 L313",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0013"
+      ],
+      "ordered_numeric_fields": [
+        {
+          "name": "zhang",
+          "min": 1,
+          "max": 9007199254740991
+        },
+        {
+          "name": "chi",
+          "min": 1,
+          "max": 9007199254740991
+        }
+      ],
+      "explicit_branch_choices": [
+        "fixed"
+      ],
+      "comparison_allowed": false
+    },
+    {
+      "id": "chi_cun",
+      "input": "positive chi,cun,time",
+      "formula": "r8(a),r8(b),r6(a+b+t) or r6(a+b)",
+      "rule": "MH-R-0010",
+      "status": "electronic text adds hour; older reported variant requires new image check",
+      "locator": "vol1 L318",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0058"
+      ],
+      "ordered_numeric_fields": [
+        {
+          "name": "chi",
+          "min": 1,
+          "max": 9007199254740991
+        },
+        {
+          "name": "cun",
+          "min": 1,
+          "max": 9007199254740991
+        },
+        {
+          "name": "hour",
+          "min": 1,
+          "max": 12
+        }
+      ],
+      "explicit_branch_choices": [
+        "with_hour",
+        "without_hour"
+      ],
+      "comparison_allowed": true
+    },
+    {
+      "id": "object_direction_hour",
+      "input": "selected trigram index 1..8, direction trigram index 1..8,time",
+      "formula": "u,l,r6(u+l+t)",
+      "rule": "MH-R-0011",
+      "status": "manual classification; no automatic unique image mapping",
+      "locator": "vol1 L367,436–464",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0016",
+        "MH-Q-0028"
+      ],
+      "ordered_numeric_fields": [
+        {
+          "name": "object_trigram",
+          "min": 1,
+          "max": 8
+        },
+        {
+          "name": "direction_trigram",
+          "min": 1,
+          "max": 8
+        },
+        {
+          "name": "hour",
+          "min": 1,
+          "max": 12
+        }
+      ],
+      "explicit_branch_choices": [
+        "fixed"
+      ],
+      "comparison_allowed": false
+    },
+    {
+      "id": "datetime_name",
+      "input": "y,m,d,t,manually assigned feature count",
+      "formula": "r8(y+m+d+f),r8(y+m+d+f+t),r6(y+m+d+f+t)",
+      "rule": "MH-R-0012",
+      "status": "candidate; explicit count; Wang textual conflict",
+      "locator": "vol2 L652–660",
+      "source": "MH-S-0006",
+      "questions": [
+        "MH-Q-0015"
+      ],
+      "ordered_numeric_fields": [
+        {
+          "name": "year",
+          "min": 1,
+          "max": 12
+        },
+        {
+          "name": "month",
+          "min": 1,
+          "max": 12
+        },
+        {
+          "name": "day",
+          "min": 1,
+          "max": 30
+        },
+        {
+          "name": "hour",
+          "min": 1,
+          "max": 12
+        },
+        {
+          "name": "feature",
+          "min": 1,
+          "max": 9007199254740991
+        }
+      ],
+      "explicit_branch_choices": [
+        "fixed"
+      ],
+      "comparison_allowed": false
+    }
+  ],
+  "design_decisions": [
+    "No automatic selection for disputed branches; preserve both labels even if outputs agree. No default residue or pure mutual policy.",
+    "If multiple of six and policy unresolved: retain main only; no moving/changed/role output in this conservative prototype.",
+    "Use positive safe integers and exact BigInt intermediate sum with overflow check; reject unsupported zero, negative, fractional, strings and range/arity errors. Engineering restrictions not historical assertions.",
+    "Character count 11..100 conservative supported subset; no historical claim that 101+ is invalid. For chi_cun comparison hour required even when no-hour branch ignores it; standalone no-hour schema still to refine.",
+    "Raw date ordinals are not verified calendar dates; no automatic glyph, tone, direction or calendar classification."
+  ],
+  "checks": {
+    "method_fixtures": [
+      {
+        "method": "datetime",
+        "input": [
+          5,
+          12,
+          17,
+          9
+        ],
+        "p": "fixed",
+        "expected": [
+          2,
+          3,
+          1
+        ],
+        "actual": [
+          2,
+          3,
+          1
+        ]
+      },
+      {
+        "method": "object_count",
+        "input": [
+          9,
+          3
+        ],
+        "p": "raw",
+        "expected": [
+          1,
+          3,
+          6
+        ],
+        "actual": [
+          1,
+          3,
+          6
+        ]
+      },
+      {
+        "method": "single_sound",
+        "input": [
+          9,
+          3
+        ],
+        "p": "raw",
+        "expected": [
+          1,
+          4,
+          6
+        ],
+        "actual": [
+          1,
+          4,
+          6
+        ]
+      },
+      {
+        "method": "two_sound_groups",
+        "input": [
+          9,
+          5,
+          10
+        ],
+        "p": "raw",
+        "expected": [
+          1,
+          5,
+          6
+        ],
+        "actual": [
+          1,
+          5,
+          6
+        ]
+      },
+      {
+        "method": "stroke_groups",
+        "input": [
+          7,
+          10
+        ],
+        "p": "fixed",
+        "expected": [
+          7,
+          2,
+          5
+        ],
+        "actual": [
+          7,
+          2,
+          5
+        ]
+      },
+      {
+        "method": "tone_groups",
+        "input": [
+          8,
+          5
+        ],
+        "p": "fixed",
+        "expected": [
+          8,
+          5,
+          1
+        ],
+        "actual": [
+          8,
+          5,
+          1
+        ]
+      },
+      {
+        "method": "character_count",
+        "input": [
+          11
+        ],
+        "p": "fixed",
+        "expected": [
+          5,
+          6,
+          5
+        ],
+        "actual": [
+          5,
+          6,
+          5
+        ]
+      },
+      {
+        "method": "character_count",
+        "input": [
+          100
+        ],
+        "p": "fixed",
+        "expected": [
+          2,
+          2,
+          4
+        ],
+        "actual": [
+          2,
+          2,
+          4
+        ]
+      },
+      {
+        "method": "zhang_chi",
+        "input": [
+          1,
+          2
+        ],
+        "p": "fixed",
+        "expected": [
+          1,
+          2,
+          3
+        ],
+        "actual": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "method": "chi_cun",
+        "input": [
+          2,
+          3,
+          4
+        ],
+        "p": "with_hour",
+        "expected": [
+          2,
+          3,
+          3
+        ],
+        "actual": [
+          2,
+          3,
+          3
+        ]
+      },
+      {
+        "method": "object_direction_hour",
+        "input": [
+          1,
+          5,
+          4
+        ],
+        "p": "fixed",
+        "expected": [
+          1,
+          5,
+          4
+        ],
+        "actual": [
+          1,
+          5,
+          4
+        ]
+      },
+      {
+        "method": "datetime_name",
+        "input": [
+          3,
+          12,
+          1,
+          7,
+          4
+        ],
+        "p": "fixed",
+        "expected": [
+          4,
+          3,
+          3
+        ],
+        "actual": [
+          4,
+          3,
+          3
+        ]
+      }
+    ],
+    "comparison_fixtures": [
+      {
+        "method": "object_count",
+        "input": [
+          9,
+          3
+        ],
+        "expected": [
+          6,
+          4
+        ],
+        "result": {
+          "method": "object_count",
+          "input": [
+            9,
+            3
+          ],
+          "selection": "compare",
+          "status": "comparison",
+          "candidates": [
+            {
+              "branch": "raw",
+              "raw": {
+                "upper_total": 9,
+                "lower_total": 3,
+                "moving_total": 12
+              },
+              "main": [
+                1,
+                3
+              ],
+              "moving": 6,
+              "changed": [
+                2,
+                3
+              ],
+              "mutuals": [
+                {
+                  "policy": "ordinary",
+                  "upper_lower": [
+                    1,
+                    5
+                  ]
+                }
+              ],
+              "roles": {
+                "body": 3,
+                "use": 1
+              },
+              "status": "calculated"
+            },
+            {
+              "branch": "reduced",
+              "raw": {
+                "upper_total": 9,
+                "lower_total": 3,
+                "moving_total": 4
+              },
+              "main": [
+                1,
+                3
+              ],
+              "moving": 4,
+              "changed": [
+                5,
+                3
+              ],
+              "mutuals": [
+                {
+                  "policy": "ordinary",
+                  "upper_lower": [
+                    1,
+                    5
+                  ]
+                }
+              ],
+              "roles": {
+                "body": 3,
+                "use": 1
+              },
+              "status": "calculated"
+            }
+          ]
+        }
+      },
+      {
+        "method": "single_sound",
+        "input": [
+          9,
+          3
+        ],
+        "expected": [
+          6,
+          4
+        ],
+        "result": {
+          "method": "single_sound",
+          "input": [
+            9,
+            3
+          ],
+          "selection": "compare",
+          "status": "comparison",
+          "candidates": [
+            {
+              "branch": "raw",
+              "raw": {
+                "upper_total": 9,
+                "lower_total": 12,
+                "moving_total": 12
+              },
+              "main": [
+                1,
+                4
+              ],
+              "moving": 6,
+              "changed": [
+                2,
+                4
+              ],
+              "mutuals": [
+                {
+                  "policy": "ordinary",
+                  "upper_lower": [
+                    5,
+                    7
+                  ]
+                }
+              ],
+              "roles": {
+                "body": 4,
+                "use": 1
+              },
+              "status": "calculated"
+            },
+            {
+              "branch": "reduced",
+              "raw": {
+                "upper_total": 9,
+                "lower_total": 12,
+                "moving_total": 4
+              },
+              "main": [
+                1,
+                4
+              ],
+              "moving": 4,
+              "changed": [
+                5,
+                4
+              ],
+              "mutuals": [
+                {
+                  "policy": "ordinary",
+                  "upper_lower": [
+                    5,
+                    7
+                  ]
+                }
+              ],
+              "roles": {
+                "body": 4,
+                "use": 1
+              },
+              "status": "calculated"
+            }
+          ]
+        }
+      },
+      {
+        "method": "two_sound_groups",
+        "input": [
+          9,
+          5,
+          10
+        ],
+        "expected": [
+          6,
+          4
+        ],
+        "result": {
+          "method": "two_sound_groups",
+          "input": [
+            9,
+            5,
+            10
+          ],
+          "selection": "compare",
+          "status": "comparison",
+          "candidates": [
+            {
+              "branch": "raw",
+              "raw": {
+                "upper_total": 9,
+                "lower_total": 5,
+                "moving_total": 24
+              },
+              "main": [
+                1,
+                5
+              ],
+              "moving": 6,
+              "changed": [
+                2,
+                5
+              ],
+              "mutuals": [
+                {
+                  "policy": "ordinary",
+                  "upper_lower": [
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "roles": {
+                "body": 5,
+                "use": 1
+              },
+              "status": "calculated"
+            },
+            {
+              "branch": "reduced",
+              "raw": {
+                "upper_total": 9,
+                "lower_total": 5,
+                "moving_total": 16
+              },
+              "main": [
+                1,
+                5
+              ],
+              "moving": 4,
+              "changed": [
+                5,
+                5
+              ],
+              "mutuals": [
+                {
+                  "policy": "ordinary",
+                  "upper_lower": [
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "roles": {
+                "body": 5,
+                "use": 1
+              },
+              "status": "calculated"
+            }
+          ]
+        }
+      },
+      {
+        "method": "chi_cun",
+        "input": [
+          2,
+          3,
+          4
+        ],
+        "expected": [
+          3,
+          5
+        ],
+        "result": {
+          "method": "chi_cun",
+          "input": [
+            2,
+            3,
+            4
+          ],
+          "selection": "compare",
+          "status": "comparison",
+          "candidates": [
+            {
+              "branch": "with_hour",
+              "raw": {
+                "upper_total": 2,
+                "lower_total": 3,
+                "moving_total": 9
+              },
+              "main": [
+                2,
+                3
+              ],
+              "moving": 3,
+              "changed": [
+                2,
+                4
+              ],
+              "mutuals": [
+                {
+                  "policy": "ordinary",
+                  "upper_lower": [
+                    1,
+                    5
+                  ]
+                }
+              ],
+              "roles": {
+                "body": 2,
+                "use": 3
+              },
+              "status": "calculated"
+            },
+            {
+              "branch": "without_hour",
+              "raw": {
+                "upper_total": 2,
+                "lower_total": 3,
+                "moving_total": 5
+              },
+              "main": [
+                2,
+                3
+              ],
+              "moving": 5,
+              "changed": [
+                4,
+                3
+              ],
+              "mutuals": [
+                {
+                  "policy": "ordinary",
+                  "upper_lower": [
+                    1,
+                    5
+                  ]
+                }
+              ],
+              "roles": {
+                "body": 3,
+                "use": 2
+              },
+              "status": "calculated"
+            }
+          ]
+        }
+      },
+      {
+        "method": "two_sound_groups",
+        "input": [
+          1,
+          5,
+          10
+        ],
+        "expected": [
+          4,
+          4
+        ],
+        "result": {
+          "method": "two_sound_groups",
+          "input": [
+            1,
+            5,
+            10
+          ],
+          "selection": "compare",
+          "status": "comparison",
+          "candidates": [
+            {
+              "branch": "raw",
+              "raw": {
+                "upper_total": 1,
+                "lower_total": 5,
+                "moving_total": 16
+              },
+              "main": [
+                1,
+                5
+              ],
+              "moving": 4,
+              "changed": [
+                5,
+                5
+              ],
+              "mutuals": [
+                {
+                  "policy": "ordinary",
+                  "upper_lower": [
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "roles": {
+                "body": 5,
+                "use": 1
+              },
+              "status": "calculated"
+            },
+            {
+              "branch": "reduced",
+              "raw": {
+                "upper_total": 1,
+                "lower_total": 5,
+                "moving_total": 16
+              },
+              "main": [
+                1,
+                5
+              ],
+              "moving": 4,
+              "changed": [
+                5,
+                5
+              ],
+              "mutuals": [
+                {
+                  "policy": "ordinary",
+                  "upper_lower": [
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "roles": {
+                "body": 5,
+                "use": 1
+              },
+              "status": "calculated"
+            }
+          ]
+        }
+      }
+    ],
+    "invalid_requests": [
+      {
+        "method": "datetime",
+        "input": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "policy": "fixed",
+        "expected": "INPUT_DOMAIN",
+        "actual": "INPUT_DOMAIN"
+      },
+      {
+        "method": "datetime",
+        "input": [
+          1,
+          13,
+          1,
+          1
+        ],
+        "policy": "fixed",
+        "expected": "INPUT_DOMAIN",
+        "actual": "INPUT_DOMAIN"
+      },
+      {
+        "method": "datetime",
+        "input": [
+          1,
+          1,
+          31,
+          1
+        ],
+        "policy": "fixed",
+        "expected": "INPUT_DOMAIN",
+        "actual": "INPUT_DOMAIN"
+      },
+      {
+        "method": "datetime",
+        "input": [
+          1,
+          1,
+          1,
+          13
+        ],
+        "policy": "fixed",
+        "expected": "INPUT_DOMAIN",
+        "actual": "INPUT_DOMAIN"
+      },
+      {
+        "method": "datetime",
+        "input": [
+          1,
+          1,
+          1
+        ],
+        "policy": "fixed",
+        "expected": "INPUT_DOMAIN",
+        "actual": "INPUT_DOMAIN"
+      },
+      {
+        "method": "datetime",
+        "input": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "policy": "fixed",
+        "expected": "INPUT_DOMAIN",
+        "actual": "INPUT_DOMAIN"
+      },
+      {
+        "method": "object_count",
+        "input": [
+          0,
+          1
+        ],
+        "policy": "raw",
+        "expected": "INPUT_DOMAIN",
+        "actual": "INPUT_DOMAIN"
+      },
+      {
+        "method": "single_sound",
+        "input": [
+          -1,
+          1
+        ],
+        "policy": "raw",
+        "expected": "INPUT_DOMAIN",
+        "actual": "INPUT_DOMAIN"
+      },
+      {
+        "method": "two_sound_groups",
+        "input": [
+          1.5,
+          1,
+          1
+        ],
+        "policy": "raw",
+        "expected": "INPUT_DOMAIN",
+        "actual": "INPUT_DOMAIN"
+      },
+      {
+        "method": "stroke_groups",
+        "input": [
+          "7",
+          10
+        ],
+        "policy": "fixed",
+        "expected": "INPUT_DOMAIN",
+        "actual": "INPUT_DOMAIN"
+      },
+      {
+        "method": "tone_groups",
+        "input": [
+          1,
+          0
+        ],
+        "policy": "fixed",
+        "expected": "INPUT_DOMAIN",
+        "actual": "INPUT_DOMAIN"
+      },
+      {
+        "method": "character_count",
+        "input": [
+          10
+        ],
+        "policy": "fixed",
+        "expected": "INPUT_DOMAIN",
+        "actual": "INPUT_DOMAIN"
+      },
+      {
+        "method": "character_count",
+        "input": [
+          101
+        ],
+        "policy": "fixed",
+        "expected": "INPUT_DOMAIN",
+        "actual": "INPUT_DOMAIN"
+      },
+      {
+        "method": "zhang_chi",
+        "input": [
+          1,
+          0
+        ],
+        "policy": "fixed",
+        "expected": "INPUT_DOMAIN",
+        "actual": "INPUT_DOMAIN"
+      },
+      {
+        "method": "chi_cun",
+        "input": [
+          2,
+          3,
+          0
+        ],
+        "policy": "with_hour",
+        "expected": "INPUT_DOMAIN",
+        "actual": "INPUT_DOMAIN"
+      },
+      {
+        "method": "object_direction_hour",
+        "input": [
+          9,
+          1,
+          1
+        ],
+        "policy": "fixed",
+        "expected": "INPUT_DOMAIN",
+        "actual": "INPUT_DOMAIN"
+      },
+      {
+        "method": "datetime_name",
+        "input": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "policy": "fixed",
+        "expected": "INPUT_DOMAIN",
+        "actual": "INPUT_DOMAIN"
+      },
+      {
+        "method": "object_count",
+        "input": [
+          9007199254740991,
+          1
+        ],
+        "policy": "raw",
+        "expected": "SUM_OVERFLOW",
+        "actual": "SUM_OVERFLOW"
+      },
+      {
+        "method": "two_sound_groups",
+        "input": [
+          1,
+          5,
+          10
+        ],
+        "policy": null,
+        "expected": "METHOD_POLICY",
+        "actual": "METHOD_POLICY"
+      },
+      {
+        "method": "datetime",
+        "input": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "policy": "compare",
+        "expected": "METHOD_POLICY",
+        "actual": "METHOD_POLICY"
+      },
+      {
+        "method": "unknown",
+        "input": [
+          1
+        ],
+        "policy": "fixed",
+        "expected": "UNKNOWN_METHOD",
+        "actual": "UNKNOWN_METHOD"
+      }
+    ],
+    "unresolved_residue_fixture": {
+      "method": "object_count",
+      "input": [
+        9,
+        3
+      ],
+      "selection": "compare",
+      "status": "comparison",
+      "candidates": [
+        {
+          "branch": "raw",
+          "raw": {
+            "upper_total": 9,
+            "lower_total": 3,
+            "moving_total": 12
+          },
+          "main": [
+            1,
+            3
+          ],
+          "status": "unresolved_moving",
+          "moving": null,
+          "changed": null,
+          "mutuals": null,
+          "roles": null
+        },
+        {
+          "branch": "reduced",
+          "raw": {
+            "upper_total": 9,
+            "lower_total": 3,
+            "moving_total": 4
+          },
+          "main": [
+            1,
+            3
+          ],
+          "moving": 4,
+          "changed": [
+            5,
+            3
+          ],
+          "mutuals": [
+            {
+              "policy": "ordinary",
+              "upper_lower": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roles": {
+            "body": 3,
+            "use": 1
+          },
+          "status": "calculated"
+        }
+      ]
+    },
+    "ordinary_structure_invariants": {
+      "inputs": 384,
+      "errors": 0
+    },
+    "pure_mutual_comparison": [
+      {
+        "upper": 1,
+        "lower": 1,
+        "moving": 1,
+        "mutuals": [
+          {
+            "policy": "ordinary",
+            "upper_lower": [
+              1,
+              1
+            ]
+          },
+          {
+            "policy": "changed_if_pure",
+            "upper_lower": [
+              1,
+              1
+            ]
+          }
+        ],
+        "different": false
+      },
+      {
+        "upper": 1,
+        "lower": 1,
+        "moving": 2,
+        "mutuals": [
+          {
+            "policy": "ordinary",
+            "upper_lower": [
+              1,
+              1
+            ]
+          },
+          {
+            "policy": "changed_if_pure",
+            "upper_lower": [
+              1,
+              5
+            ]
+          }
+        ],
+        "different": true
+      },
+      {
+        "upper": 1,
+        "lower": 1,
+        "moving": 3,
+        "mutuals": [
+          {
+            "policy": "ordinary",
+            "upper_lower": [
+              1,
+              1
+            ]
+          },
+          {
+            "policy": "changed_if_pure",
+            "upper_lower": [
+              5,
+              3
+            ]
+          }
+        ],
+        "different": true
+      },
+      {
+        "upper": 1,
+        "lower": 1,
+        "moving": 4,
+        "mutuals": [
+          {
+            "policy": "ordinary",
+            "upper_lower": [
+              1,
+              1
+            ]
+          },
+          {
+            "policy": "changed_if_pure",
+            "upper_lower": [
+              3,
+              2
+            ]
+          }
+        ],
+        "different": true
+      },
+      {
+        "upper": 1,
+        "lower": 1,
+        "moving": 5,
+        "mutuals": [
+          {
+            "policy": "ordinary",
+            "upper_lower": [
+              1,
+              1
+            ]
+          },
+          {
+            "policy": "changed_if_pure",
+            "upper_lower": [
+              2,
+              1
+            ]
+          }
+        ],
+        "different": true
+      },
+      {
+        "upper": 1,
+        "lower": 1,
+        "moving": 6,
+        "mutuals": [
+          {
+            "policy": "ordinary",
+            "upper_lower": [
+              1,
+              1
+            ]
+          },
+          {
+            "policy": "changed_if_pure",
+            "upper_lower": [
+              1,
+              1
+            ]
+          }
+        ],
+        "different": false
+      },
+      {
+        "upper": 8,
+        "lower": 8,
+        "moving": 1,
+        "mutuals": [
+          {
+            "policy": "ordinary",
+            "upper_lower": [
+              8,
+              8
+            ]
+          },
+          {
+            "policy": "changed_if_pure",
+            "upper_lower": [
+              8,
+              8
+            ]
+          }
+        ],
+        "different": false
+      },
+      {
+        "upper": 8,
+        "lower": 8,
+        "moving": 2,
+        "mutuals": [
+          {
+            "policy": "ordinary",
+            "upper_lower": [
+              8,
+              8
+            ]
+          },
+          {
+            "policy": "changed_if_pure",
+            "upper_lower": [
+              8,
+              4
+            ]
+          }
+        ],
+        "different": true
+      },
+      {
+        "upper": 8,
+        "lower": 8,
+        "moving": 3,
+        "mutuals": [
+          {
+            "policy": "ordinary",
+            "upper_lower": [
+              8,
+              8
+            ]
+          },
+          {
+            "policy": "changed_if_pure",
+            "upper_lower": [
+              4,
+              6
+            ]
+          }
+        ],
+        "different": true
+      },
+      {
+        "upper": 8,
+        "lower": 8,
+        "moving": 4,
+        "mutuals": [
+          {
+            "policy": "ordinary",
+            "upper_lower": [
+              8,
+              8
+            ]
+          },
+          {
+            "policy": "changed_if_pure",
+            "upper_lower": [
+              6,
+              7
+            ]
+          }
+        ],
+        "different": true
+      },
+      {
+        "upper": 8,
+        "lower": 8,
+        "moving": 5,
+        "mutuals": [
+          {
+            "policy": "ordinary",
+            "upper_lower": [
+              8,
+              8
+            ]
+          },
+          {
+            "policy": "changed_if_pure",
+            "upper_lower": [
+              7,
+              8
+            ]
+          }
+        ],
+        "different": true
+      },
+      {
+        "upper": 8,
+        "lower": 8,
+        "moving": 6,
+        "mutuals": [
+          {
+            "policy": "ordinary",
+            "upper_lower": [
+              8,
+              8
+            ]
+          },
+          {
+            "policy": "changed_if_pure",
+            "upper_lower": [
+              8,
+              8
+            ]
+          }
+        ],
+        "different": false
+      }
+    ],
+    "role_none_check": true
+  },
+  "gate": {
+    "scope": "explicit upper/lower trigram indices, explicit moving line, ordinary mutual or explicitly chosen pure-hexagram policy; optional conventional roles",
+    "research_preconditions": {
+      "source_locator": true,
+      "conditional_contract": true,
+      "formal_examples_and_boundary_checks": true,
+      "unresolved_policies_exposed": true
+    },
+    "recommendation": "eligible to prepare narrow reference implementation in next batch, not authorized release or full method approval",
+    "deferred": [
+      "Production implementation and independent persistent test suite; CI; no automatic defaults; no calendar or interpretation; independent early witness and source coverage pending"
+    ]
+  },
+  "limits": [
+    "One same historical manuscript, three pages, not a full collation.",
+    "Research checks executed in tool session, not persistent product test runner.",
+    "No new sources, adopted historical rules, prediction or production code."
+  ]
+}

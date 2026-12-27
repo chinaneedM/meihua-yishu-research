@@ -1,0 +1,477 @@
+{
+  "schema": "meihua-missing-feedback-abstention-and-paired-bounds-b304",
+  "date": "2026-12-14",
+  "status": "draft_not_preregistered_not_executed",
+  "prior": {
+    "head": "1451d8a81516d96139de98967ca754a207fcc639",
+    "tree": "fcb46f8fc49a8a5a59fe5e840cea6b9863beade9",
+    "ci": [
+      49286740402,
+      49286740347
+    ],
+    "conclusion": "success"
+  },
+  "recovery": {
+    "job": 151643289029,
+    "bindingsMatched": 8,
+    "workPaths": 679,
+    "missing": 0,
+    "sourceCount": 628,
+    "openQuestions": 79,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "fullNextRead": true,
+    "digestIndependentlyRecomputed": false,
+    "query": [
+      984,
+      1171
+    ],
+    "scope": "同对话未变协议、章程、路线、案例与前瞻设计依blob复用；本轮核状态、来源、问题、B277、精确HEAD双CI及日志"
+  },
+  "evidence": [
+    {
+      "source": "MH-S-0629",
+      "title": "Cochrane Handbook: Chapter 8, Assessing risk of bias in a randomized trial",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08",
+      "receipt": "turn785792search1; turn836929view0",
+      "scope": "实际网页8.5目标节选，缺失机制、无统一安全比例及敏感性分析；医学方法参考，不移植医学因果假设"
+    },
+    {
+      "source": "MH-S-0630",
+      "title": "Strategy for intention to treat analysis in randomised trials with missing outcome data",
+      "url": "https://www.bmj.com/content/342/bmj.d40",
+      "receipt": "turn785792search3; turn836929view1",
+      "scope": "搜索返回正文节选，直开失败；最好最坏情境与敏感性分析，非全文核读"
+    },
+    {
+      "source": "MH-S-0631",
+      "title": "On the Foundations of Noise-free Selective Classification",
+      "url": "https://www.jmlr.org/beta/papers/v11/el-yaniv10a.html",
+      "receipt": "turn836929search0; turn836929search1",
+      "scope": "书目及摘要节选，风险-覆盖折衷；仅概念借鉴，不声称机器学习理论适用于术数"
+    }
+  ],
+  "priorWork": [
+    "docs/RECOVERY-FOLLOWUP-AND-TIMING-WINDOW-B277.json",
+    "docs/PROSPECTIVE-EVALUATION-DESIGN-R1.json",
+    "docs/STOPPING-RULES-AND-SELECTIVE-REPORTING-B303.json"
+  ],
+  "countDefinitions": {
+    "h": "已作答且已核实命中",
+    "m": "已作答且已核实错误",
+    "u": "已作答但目标未知",
+    "a": "弃答且目标已核",
+    "b": "弃答且目标未知",
+    "n": "全部事前符合条件且进入分析的事件；不含预定资格排除，必须另记",
+    "conditional": "h/(h+m)",
+    "coverage": "(h+m+u)/n",
+    "knownFeedback": "(h+m+a)/n",
+    "knownCoverage": "(h+m)/(h+m+a)",
+    "knownYield": "h/(h+m+a)",
+    "answerBounds": "[h,h+u]/(h+m+u)",
+    "eligibleYieldBounds": "[h,h+u]/n；弃答不计命中也不当错误断语；分母为0返回null"
+  },
+  "grid": [
+    {
+      "h": 60,
+      "m": 20,
+      "u": 10,
+      "a": 10,
+      "b": 0,
+      "n": 100,
+      "answered": 90,
+      "known": 90,
+      "conditional": 0.75,
+      "coverage": 0.9,
+      "knownCoverage": 0.8888888888888888,
+      "knownYield": 0.6666666666666666,
+      "answerBounds": [
+        0.6666666666666666,
+        0.7777777777777778
+      ],
+      "eligibleYieldBounds": [
+        0.6,
+        0.7
+      ],
+      "knownFeedback": 0.9
+    },
+    {
+      "h": 20,
+      "m": 0,
+      "u": 0,
+      "a": 0,
+      "b": 80,
+      "n": 100,
+      "answered": 20,
+      "known": 20,
+      "conditional": 1,
+      "coverage": 0.2,
+      "knownCoverage": 1,
+      "knownYield": 1,
+      "answerBounds": [
+        1,
+        1
+      ],
+      "eligibleYieldBounds": [
+        0.2,
+        0.2
+      ],
+      "knownFeedback": 0.2
+    },
+    {
+      "h": 40,
+      "m": 10,
+      "u": 30,
+      "a": 10,
+      "b": 10,
+      "n": 100,
+      "answered": 80,
+      "known": 60,
+      "conditional": 0.8,
+      "coverage": 0.8,
+      "knownCoverage": 0.8333333333333334,
+      "knownYield": 0.6666666666666666,
+      "answerBounds": [
+        0.5,
+        0.875
+      ],
+      "eligibleYieldBounds": [
+        0.4,
+        0.7
+      ],
+      "knownFeedback": 0.6
+    },
+    {
+      "h": 0,
+      "m": 0,
+      "u": 0,
+      "a": 100,
+      "b": 0,
+      "n": 100,
+      "answered": 0,
+      "known": 100,
+      "conditional": null,
+      "coverage": 0,
+      "knownCoverage": 0,
+      "knownYield": 0,
+      "answerBounds": [
+        null,
+        null
+      ],
+      "eligibleYieldBounds": [
+        0,
+        0
+      ],
+      "knownFeedback": 1
+    },
+    {
+      "h": 0,
+      "m": 0,
+      "u": 100,
+      "a": 0,
+      "b": 0,
+      "n": 100,
+      "answered": 100,
+      "known": 0,
+      "conditional": null,
+      "coverage": 1,
+      "knownCoverage": null,
+      "knownYield": null,
+      "answerBounds": [
+        0,
+        1
+      ],
+      "eligibleYieldBounds": [
+        0,
+        1
+      ],
+      "knownFeedback": 0
+    },
+    {
+      "h": 40,
+      "m": 40,
+      "u": 0,
+      "a": 20,
+      "b": 0,
+      "n": 100,
+      "answered": 80,
+      "known": 100,
+      "conditional": 0.5,
+      "coverage": 0.8,
+      "knownCoverage": 0.8,
+      "knownYield": 0.4,
+      "answerBounds": [
+        0.5,
+        0.5
+      ],
+      "eligibleYieldBounds": [
+        0.4,
+        0.4
+      ],
+      "knownFeedback": 1
+    },
+    {
+      "h": 0,
+      "m": 0,
+      "u": 0,
+      "a": 0,
+      "b": 100,
+      "n": 100,
+      "answered": 0,
+      "known": 0,
+      "conditional": null,
+      "coverage": 0,
+      "knownCoverage": null,
+      "knownYield": null,
+      "answerBounds": [
+        null,
+        null
+      ],
+      "eligibleYieldBounds": [
+        0,
+        0
+      ],
+      "knownFeedback": 0
+    },
+    {
+      "h": 5,
+      "m": 5,
+      "u": 5,
+      "a": 3,
+      "b": 2,
+      "n": 20,
+      "answered": 15,
+      "known": 13,
+      "conditional": 0.5,
+      "coverage": 0.75,
+      "knownCoverage": 0.7692307692307693,
+      "knownYield": 0.38461538461538464,
+      "answerBounds": [
+        0.3333333333333333,
+        0.6666666666666666
+      ],
+      "eligibleYieldBounds": [
+        0.25,
+        0.5
+      ],
+      "knownFeedback": 0.65
+    }
+  ],
+  "paired": [
+    {
+      "rows": [
+        {
+          "A": 1,
+          "B": 1,
+          "y": 1
+        },
+        {
+          "A": 1,
+          "B": 0,
+          "y": 1
+        },
+        {
+          "A": 0,
+          "B": 1,
+          "y": null
+        },
+        {
+          "A": 1,
+          "B": 1,
+          "y": null
+        }
+      ],
+      "knownDifference": 1,
+      "bounds": [
+        0,
+        0.5
+      ],
+      "enumeratedCompletions": 4
+    },
+    {
+      "rows": [
+        {
+          "A": 1,
+          "B": 0,
+          "y": 1
+        },
+        {
+          "A": 0,
+          "B": 1,
+          "y": 1
+        },
+        {
+          "A": 1,
+          "B": 0,
+          "y": null
+        },
+        {
+          "A": 1,
+          "B": 0,
+          "y": null
+        }
+      ],
+      "knownDifference": 0,
+      "bounds": [
+        -0.5,
+        0.5
+      ],
+      "enumeratedCompletions": 4
+    },
+    {
+      "rows": [
+        {
+          "A": 1,
+          "B": 1,
+          "y": 1
+        },
+        {
+          "A": 1,
+          "B": 1,
+          "y": null
+        },
+        {
+          "A": null,
+          "B": 0,
+          "y": null
+        },
+        {
+          "A": 0,
+          "B": null,
+          "y": null
+        }
+      ],
+      "knownDifference": 0,
+      "bounds": [
+        -0.25,
+        0.25
+      ],
+      "enumeratedCompletions": 8
+    }
+  ],
+  "pairedAssumptions": "同一事件的两个二元预测共享唯一真实标签，允许事前弃答null，命中记1否则0；弃答0为全样本命中产出指标，并非错误断语；对缺失标签联合枚举而非独立补全两臂。每事件一个固定标签，未建跨事件约束。界为完整数据描述差值，不是统计显著性、置信区间或因果效果。",
+  "horizon": 7,
+  "timing": [
+    {
+      "lo": 2,
+      "hi": 2,
+      "lastFree": 0,
+      "assessmentDay": 5,
+      "expected": "yes",
+      "actual": "yes"
+    },
+    {
+      "lo": 8,
+      "hi": 8,
+      "lastFree": 7,
+      "assessmentDay": 9,
+      "expected": "no",
+      "actual": "no"
+    },
+    {
+      "lo": null,
+      "hi": null,
+      "lastFree": 7,
+      "assessmentDay": 9,
+      "expected": "no",
+      "actual": "no"
+    },
+    {
+      "lo": null,
+      "hi": null,
+      "lastFree": 3,
+      "assessmentDay": 9,
+      "expected": "unknown",
+      "actual": "unknown"
+    },
+    {
+      "lo": 5,
+      "hi": 9,
+      "lastFree": 4,
+      "assessmentDay": 10,
+      "expected": "unknown",
+      "actual": "unknown"
+    },
+    {
+      "lo": 4,
+      "hi": 6,
+      "lastFree": 3,
+      "assessmentDay": 8,
+      "expected": "yes",
+      "actual": "yes"
+    },
+    {
+      "lo": null,
+      "hi": null,
+      "lastFree": 9,
+      "assessmentDay": 10,
+      "expected": "no",
+      "actual": "no"
+    },
+    {
+      "lo": null,
+      "hi": null,
+      "lastFree": null,
+      "assessmentDay": 10,
+      "expected": "unknown",
+      "actual": "unknown"
+    },
+    {
+      "lo": 7,
+      "hi": 7,
+      "lastFree": 6,
+      "assessmentDay": 12,
+      "expected": "yes",
+      "actual": "yes"
+    },
+    {
+      "lo": 3,
+      "hi": 3,
+      "lastFree": 2,
+      "assessmentDay": 12,
+      "expected": "yes",
+      "actual": "yes"
+    },
+    {
+      "lo": null,
+      "hi": null,
+      "lastFree": 5,
+      "assessmentDay": 5,
+      "expected": "pending",
+      "actual": "pending"
+    },
+    {
+      "lo": 8,
+      "hi": 10,
+      "lastFree": 2,
+      "assessmentDay": 11,
+      "expected": "no",
+      "actual": "no"
+    }
+  ],
+  "timingAssumptions": "合成7日为事前固定首个目标事件的包端点期限；lo/hi是可信首次发生的上下界，不是反馈时间；lastFree为可信未发生至该日，assessmentDay为评估日；无冲突输入，区间跨界且期限已过为未知，未到期限为pending；期限后实际发生且可确认首次时间不等于永不发生；晚反馈可确认期限内发生，更新证据版本不修改冻结预测；固定期限结局与事件发生日期及反馈时间分离。未定义复发、多事件、竞争风险或相互矛盾记录规则。",
+  "checks": {
+    "countGrid": 32,
+    "pairedEnumeration": 3,
+    "timingLabels": 12,
+    "explicitExpectations": 6,
+    "total": 53,
+    "scope": "JS实际重复运行；未独立Python复算。本轮保存脚本初次总数误设45被53实际检查拦截，无写入，改正总计53。"
+  },
+  "protocolCandidates": [
+    "所有符合条件事件及弃答、失访、不可核、未到期、期限内已知结果分别记账；以固定时点冻结主要分析，后来核实另做版本化补充。",
+    "报告作答覆盖率与已核实反馈率，不能仅展示已回答已反馈准确率；未知范围与合理敏感性假设分开；不把反馈缺失默认随机。",
+    "公平配对共享目标及统一截止规则，若两规则同断则未知标签对其命中差贡献为0；若相反断则差可变号。",
+    "按B303事前确定缺失处理、判定标准及报告窗口；不按结果择取时间窗或改题。"
+  ],
+  "limits": [
+    "无古籍新原图、真实试验、私人余项推进或软件改动。",
+    "3方法来源中BMJ直开失败仅返回节选，JMLR仅书目摘要；不冒充全文。",
+    "合成计算不是效验，7日不是传统期限，未预注册；未设正式优劣权重。"
+  ],
+  "next": "B304核B277与R1前瞻设计及3现代方法来源，8分母3配对12期限合成情境、53检查；未知标签边界、弃答覆盖率、配对共享结果约束、发生与知悉分立，未做真实试验。下一轮优先复查卷二体用总诀及分类占、卷三体用之诀中吉凶目标是否可统一，结合既有体用争议及效验分层，按目标/迟速/成本/外应建立多维评价的明确反例；先核实际可达录文或新原页，不强行合并、不新增默认规则。早本歌诀及韩国正文仅新合法入口再开，不复跑枚举。失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}

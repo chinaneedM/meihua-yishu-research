@@ -1,0 +1,5658 @@
+{
+  "schema": "meihua-case-registry-r1",
+  "cases": [
+    {
+      "id": "MH-C-0001",
+      "title": "观梅占",
+      "p": [
+        23
+      ],
+      "method": "datetime",
+      "input": [
+        5,
+        12,
+        17,
+        9
+      ],
+      "expected": {
+        "upper": 2,
+        "lower": 3,
+        "moving": 1,
+        "changed_upper": 2,
+        "changed_lower": 7,
+        "mutual_upper": 1,
+        "mutual_lower": 5
+      },
+      "source_id": "MH-S-0004",
+      "pdf_pages_1based": [
+        23
+      ],
+      "computed": {
+        "upper": 2,
+        "lower": 3,
+        "moving": 1,
+        "changed_upper": 2,
+        "changed_lower": 7,
+        "mutual_upper": 1,
+        "mutual_lower": 5
+      },
+      "calculation_match": true,
+      "historical_event_verified": false,
+      "predictive_efficacy": "not_assessed",
+      "total": 43,
+      "discrepancies": [],
+      "witness_status": "image_verified_computation",
+      "review_B021": "原记录已有影像页定位及复算；补齐字段，未声称本轮重验该例全页。",
+      "recheck_B133": {
+        "formal": {
+          "id": "MH-C-0001",
+          "title": "观梅占",
+          "upper": 2,
+          "lower": 3,
+          "moving": 1,
+          "b": "兑",
+          "roles": [
+            {
+              "role": "use",
+              "trigram": "离",
+              "rel": "克体",
+              "attacked": false
+            },
+            {
+              "role": "bodyMutual",
+              "trigram": "乾",
+              "rel": "比和",
+              "attacked": true
+            },
+            {
+              "role": "useMutual",
+              "trigram": "巽",
+              "rel": "体克",
+              "attacked": true
+            },
+            {
+              "role": "changed",
+              "trigram": "艮",
+              "rel": "生体",
+              "attacked": true
+            }
+          ],
+          "scores": {
+            "useOnly": "负",
+            "bodyMutualOnly": "正",
+            "useMutualOnly": "正",
+            "changedOnly": "正",
+            "unanimity": "冲突",
+            "equalVote": "正",
+            "priorityVote": "正",
+            "oneStepAttenuation": "正"
+          },
+          "strictSupport": true,
+          "strictController": true
+        },
+        "scope": "mechanical sensitivity, no rule adopted"
+      },
+      "recheck_B134": {
+        "formal": {
+          "id": "MH-C-0001",
+          "title": "观梅占",
+          "body": "兑",
+          "roles": [
+            {
+              "trigram": "离",
+              "relation": "克体"
+            },
+            {
+              "trigram": "乾",
+              "relation": "比和"
+            },
+            {
+              "trigram": "巽",
+              "relation": "体克"
+            },
+            {
+              "trigram": "艮",
+              "relation": "生体"
+            }
+          ],
+          "stage": [
+            {
+              "support": false,
+              "controller": true
+            },
+            {
+              "support": false,
+              "controller": false
+            },
+            {
+              "support": true,
+              "controller": false
+            }
+          ],
+          "support": true,
+          "controller": true,
+          "change": "生体"
+        },
+        "annotation": {
+          "id": "MH-C-0001",
+          "task": "异常触发；原问未预先明定",
+          "target": "女子受伤与危险程度，事前是否确定未知",
+          "prediction": "受伤但无严重危险",
+          "narrative": "卷一该段仅断语，未单独记反馈",
+          "test": "与变生体救危一致；不算独立实证"
+        },
+        "scope": "retrospective textual illustration, no predictive validation"
+      },
+      "recheck_B138": {
+        "formal": {
+          "id": "MH-C-0001",
+          "title": "观梅占",
+          "moving": 1,
+          "originalMutual": [
+            "乾",
+            "巽"
+          ],
+          "changedMutual": [
+            "乾",
+            "巽"
+          ],
+          "changedHexagram": [
+            "兑",
+            "艮"
+          ],
+          "same": true,
+          "sameUnordered": true,
+          "delta": 0,
+          "changedPure": false
+        },
+        "scope": "形式复算；若无textObservation则本轮未重取对应原页"
+      },
+      "recheck_B144": {
+        "formal": {
+          "id": "MH-C-0001",
+          "title": "观梅占",
+          "upper": "兑",
+          "lower": "离",
+          "moving": 1,
+          "body": "兑",
+          "roles": [
+            {
+              "trigram": "离",
+              "relation": "克体"
+            },
+            {
+              "trigram": "乾",
+              "relation": "比和"
+            },
+            {
+              "trigram": "巽",
+              "relation": "体克"
+            },
+            {
+              "trigram": "艮",
+              "relation": "生体"
+            }
+          ],
+          "narrow": false,
+          "broad": false,
+          "directNarrow": false,
+          "directBroad": false,
+          "indirectActive": true
+        },
+        "scope": "formal retrospective; no new case feedback"
+      },
+      "recheck_B159": {
+        "scope": "historical timing endpoint, not efficacy",
+        "data": {
+          "id": "MH-C-0001",
+          "method": "先得数",
+          "total": 43,
+          "prediction": "明晚",
+          "explicitTimeRule": null,
+          "reportedFeedback": null
+        }
+      },
+      "recheck_B223": {
+        "trigger": "二雀争枝墜地，怪",
+        "target": "观梅现场及由此占问的事",
+        "method": "datetime",
+        "actual": {
+          "upper": "兑",
+          "lower": "离",
+          "moving": 1,
+          "changed": [
+            "兑",
+            "艮"
+          ],
+          "total": 43
+        },
+        "alternative": null,
+        "refs": [
+          "turn277819view1",
+          "turn257101view3",
+          "turn914004view1 L398"
+        ],
+        "scope": "雀数2与实际上卦兑偶合，原文明确以年月日数34取兑，不可反推使用鸟数；坠地者具体指涉保留"
+      },
+      "recheck_B226": {
+        "audit": "docs/JIBEN-CASE-COLLATION-B226.json",
+        "locator": "季本L490–492/CADAL L235–236；文明22；庆应11首",
+        "sourceIds": [
+          "MH-S-0308",
+          "MH-S-0450",
+          "MH-S-0004",
+          "MH-S-0036"
+        ],
+        "scope": "既有叙事同源候选；原始输入复算，非新例或独立效验",
+        "variant": "邻女伤股；季本两录另见预先告诫勿惊，文明叙事紧接园丁追逐，无明确告诫；庆应仅结尾可见"
+      },
+      "recheck_B271": {
+        "source": "MH-S-0006",
+        "receipt": "turn823132view4 L398–414",
+        "scope": "不能将雀坠地当作女子坠地的实际反馈",
+        "feedbackStatus": "not_reported_in_passage",
+        "audit": "docs/OBSERVATION-ROLE-AND-INFORMATION-TIME-B271.json"
+      },
+      "recheck_B272": {
+        "source": "MH-S-0006",
+        "receipt": "turn850181view0 L398–400",
+        "scope": "未来断语，当前维基段无明示后验，雀坠非女子坠的反馈",
+        "audit": "docs/TARGET-TIME-AND-KNOWLEDGE-BOUNDARY-B272.json"
+      },
+      "recheck_B313": {
+        "target": "次晚女子折花、追逐惊跌、伤股、不至危重；各谓词分别记",
+        "feedback": [
+          {
+            "source": "MH-S-0006",
+            "status": "absent",
+            "detail": "断语及解释；无独立事后句"
+          },
+          {
+            "source": "MH-S-0308",
+            "status": "partial_explicit",
+            "detail": "记次晚邻女折花、追逐、伤股；告诫先于叙事，生死在解释中而非独立随访"
+          },
+          {
+            "source": "MH-S-0348",
+            "status": "absent",
+            "detail": "断语及解释；无独立事后句"
+          }
+        ],
+        "note": "预警不等于成功阻止；园童不知。无伤势长期结局；不能把断语复述转成实证。",
+        "audit": "docs/CASE-PREDICATE-FEEDBACK-STATE-B313.json"
+      }
+    },
+    {
+      "id": "MH-C-0002",
+      "title": "牡丹占",
+      "p": [
+        24
+      ],
+      "method": "datetime",
+      "input": [
+        6,
+        3,
+        16,
+        4
+      ],
+      "expected": {
+        "upper": 1,
+        "lower": 5,
+        "moving": 5,
+        "changed_upper": 3,
+        "changed_lower": 5,
+        "mutual_upper": 1,
+        "mutual_lower": 1
+      },
+      "source_id": "MH-S-0004",
+      "pdf_pages_1based": [
+        24
+      ],
+      "computed": {
+        "upper": 1,
+        "lower": 5,
+        "moving": 5,
+        "changed_upper": 3,
+        "changed_lower": 5,
+        "mutual_upper": 1,
+        "mutual_lower": 1
+      },
+      "calculation_match": true,
+      "historical_event_verified": false,
+      "predictive_efficacy": "not_assessed",
+      "total": 29,
+      "discrepancies": [],
+      "witness_status": "image_verified_computation",
+      "review_B021": "原记录已有影像页定位及复算；补齐字段，未声称本轮重验该例全页。",
+      "recheck_B047": {
+        "source": "MH-S-0036",
+        "page_1based": 12,
+        "ref": "turn327126view1",
+        "verified_fields": "counts and moving line only",
+        "rawMoving": 5,
+        "reducedMoving": 5,
+        "discriminating": false,
+        "limits": "not historical or predictive verification"
+      },
+      "recheck_B080": {
+        "status": "historical_narrative_layer_comparison",
+        "sources": [
+          "MH-S-0108",
+          "MH-S-0109",
+          "MH-S-0110",
+          "MH-S-0036",
+          "MH-S-0006"
+        ],
+        "imageReceipt": "turn647730view5",
+        "input": [
+          6,
+          3,
+          16,
+          4
+        ],
+        "limits": "宋人笔记与后本共享母题但地点、方法、时间信息有差异，不当独立占验或时基验证；不能以晚本新增输入反推宋人时制。"
+      },
+      "recheck_B133": {
+        "formal": {
+          "id": "MH-C-0002",
+          "title": "牡丹占",
+          "upper": 1,
+          "lower": 5,
+          "moving": 5,
+          "b": "巽",
+          "roles": [
+            {
+              "role": "use",
+              "trigram": "乾",
+              "rel": "克体",
+              "attacked": true
+            },
+            {
+              "role": "bodyMutual",
+              "trigram": "乾",
+              "rel": "克体",
+              "attacked": true
+            },
+            {
+              "role": "useMutual",
+              "trigram": "乾",
+              "rel": "克体",
+              "attacked": true
+            },
+            {
+              "role": "changed",
+              "trigram": "离",
+              "rel": "体生",
+              "attacked": false
+            }
+          ],
+          "scores": {
+            "useOnly": "负",
+            "bodyMutualOnly": "负",
+            "useMutualOnly": "负",
+            "changedOnly": "负",
+            "unanimity": "负",
+            "equalVote": "负",
+            "priorityVote": "负",
+            "oneStepAttenuation": "负"
+          },
+          "strictSupport": false,
+          "strictController": true
+        },
+        "scope": "mechanical sensitivity, no rule adopted"
+      },
+      "recheck_B134": {
+        "formal": {
+          "id": "MH-C-0002",
+          "title": "牡丹占",
+          "body": "巽",
+          "roles": [
+            {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            {
+              "trigram": "离",
+              "relation": "体生"
+            }
+          ],
+          "stage": [
+            {
+              "support": false,
+              "controller": true
+            },
+            {
+              "support": false,
+              "controller": true
+            },
+            {
+              "support": false,
+              "controller": false
+            }
+          ],
+          "support": false,
+          "controller": true,
+          "change": "体生"
+        },
+        "annotation": {
+          "id": "MH-C-0002",
+          "task": "观花问数，未明问吉凶",
+          "target": "花是否毁坏",
+          "prediction": "花受毁",
+          "narrative": "记载被践毁",
+          "test": "无生有克相符；目标回顾性"
+        },
+        "scope": "retrospective textual illustration, no predictive validation"
+      },
+      "recheck_B138": {
+        "formal": {
+          "id": "MH-C-0002",
+          "title": "牡丹占",
+          "moving": 5,
+          "originalMutual": [
+            "乾",
+            "乾"
+          ],
+          "changedMutual": [
+            "兑",
+            "乾"
+          ],
+          "changedHexagram": [
+            "离",
+            "巽"
+          ],
+          "same": false,
+          "sameUnordered": false,
+          "delta": 1,
+          "changedPure": false
+        },
+        "scope": "形式复算；若无textObservation则本轮未重取对应原页"
+      },
+      "recheck_B144": {
+        "formal": {
+          "id": "MH-C-0002",
+          "title": "牡丹占",
+          "upper": "乾",
+          "lower": "巽",
+          "moving": 5,
+          "body": "巽",
+          "roles": [
+            {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            {
+              "trigram": "离",
+              "relation": "体生"
+            }
+          ],
+          "narrow": false,
+          "broad": false,
+          "directNarrow": false,
+          "directBroad": false,
+          "indirectActive": true
+        },
+        "scope": "formal retrospective; no new case feedback"
+      },
+      "recheck_B159": {
+        "scope": "historical timing endpoint, not efficacy",
+        "data": {
+          "id": "MH-C-0002",
+          "method": "先得数",
+          "total": 29,
+          "prediction": "明日午时",
+          "explicitTimeRule": "离明取午",
+          "daySelection": "未明具体日期算法；端法附论花期短",
+          "reportedFeedback": "同篇叙事次日午时"
+        }
+      },
+      "recheck_B223": {
+        "trigger": "客问花盛是否有数",
+        "target": "牡丹",
+        "method": "datetime",
+        "actual": {
+          "upper": "乾",
+          "lower": "巽",
+          "moving": 5,
+          "changed": [
+            "离",
+            "巽"
+          ],
+          "total": 29
+        },
+        "alternative": null,
+        "refs": [
+          "turn277819view2",
+          "turn277819view4",
+          "turn571726view4",
+          "turn965994view2 L405"
+        ],
+        "scope": "因问可占的明示例；静态植物本身未见异常动作也可因问启动，不将不动不占当绝对字面禁令"
+      },
+      "recheck_B226": {
+        "audit": "docs/JIBEN-CASE-COLLATION-B226.json",
+        "locator": "季本497–499/CADAL237；文明23；庆应11",
+        "sourceIds": [
+          "MH-S-0308",
+          "MH-S-0450",
+          "MH-S-0004",
+          "MH-S-0036"
+        ],
+        "scope": "既有叙事同源候选；原始输入复算，非新例或独立效验",
+        "variant": "叙述马斗践花；季本主录内文十日十六数、CADAL十六日十六数，后者与文明及庆应日期相容；地点文明司马公家，季本/庆应洛中"
+      },
+      "recheck_B270": {
+        "receipt": "turn526134view0 L405–407",
+        "scope": "克体多为传统判断；三个乾共享爻位，马与克体由同一乾象解释。实际牡丹史事未独立验证。",
+        "provenanceAudit": "docs/CLASSICAL-INDICATOR-PROVENANCE-B270.json"
+      },
+      "recheck_B271": {
+        "source": "MH-S-0006",
+        "receipt": "turn823132view4 L398–414",
+        "scope": "问句触发不代表字声数输入",
+        "feedbackStatus": "narrated",
+        "audit": "docs/OBSERVATION-ROLE-AND-INFORMATION-TIME-B271.json"
+      },
+      "recheck_B272": {
+        "source": "MH-S-0006",
+        "receipt": "turn340379view3 L405–407",
+        "scope": "未来践毁及午时，叙事称相合，独立历史事件未验证",
+        "audit": "docs/TARGET-TIME-AND-KNOWLEDGE-BOUNDARY-B272.json"
+      },
+      "recheck_B313": {
+        "target": "次日午时、牡丹为马践毁",
+        "feedback": [
+          {
+            "source": "MH-S-0006",
+            "status": "explicit",
+            "detail": "记次日午、马践毁"
+          },
+          {
+            "source": "MH-S-0308",
+            "status": "explicit",
+            "detail": "记次日午、马践毁"
+          },
+          {
+            "source": "MH-S-0348",
+            "status": "explicit",
+            "detail": "记次日午、马践毁"
+          }
+        ],
+        "note": "贵官及两马相斗是反馈附加细节，不是原先明确断语。",
+        "audit": "docs/CASE-PREDICATE-FEEDBACK-STATE-B313.json"
+      }
+    },
+    {
+      "id": "MH-C-0003",
+      "title": "邻夜叩门借物占",
+      "p": [
+        24,
+        25
+      ],
+      "method": "two_sound_groups",
+      "input": [
+        1,
+        5,
+        10
+      ],
+      "expected": {
+        "upper": 1,
+        "lower": 5,
+        "moving": 4,
+        "changed_upper": 5,
+        "changed_lower": 5,
+        "mutual_upper": 1,
+        "mutual_lower": 1
+      },
+      "source_id": "MH-S-0004",
+      "pdf_pages_1based": [
+        24,
+        25
+      ],
+      "computed": {
+        "upper": 1,
+        "lower": 5,
+        "moving": 4,
+        "changed_upper": 5,
+        "changed_lower": 5,
+        "mutual_upper": 1,
+        "mutual_lower": 1
+      },
+      "calculation_match": true,
+      "historical_event_verified": false,
+      "predictive_efficacy": "not_assessed",
+      "total": 16,
+      "discrepancies": [],
+      "witness_status": "image_verified_computation",
+      "review_B021": "原记录已有影像页定位及复算；补齐字段，未声称本轮重验该例全页。",
+      "recheck_B047": {
+        "source": "MH-S-0036",
+        "page_1based": 12,
+        "ref": "turn327126view1",
+        "verified_fields": "counts and moving line only",
+        "rawMoving": 4,
+        "reducedMoving": 4,
+        "discriminating": false,
+        "limits": "not historical or predictive verification"
+      },
+      "recheck_B133": {
+        "formal": {
+          "id": "MH-C-0003",
+          "title": "邻夜叩门借物占",
+          "upper": 1,
+          "lower": 5,
+          "moving": 4,
+          "b": "巽",
+          "roles": [
+            {
+              "role": "use",
+              "trigram": "乾",
+              "rel": "克体",
+              "attacked": false
+            },
+            {
+              "role": "bodyMutual",
+              "trigram": "乾",
+              "rel": "克体",
+              "attacked": false
+            },
+            {
+              "role": "useMutual",
+              "trigram": "乾",
+              "rel": "克体",
+              "attacked": false
+            },
+            {
+              "role": "changed",
+              "trigram": "巽",
+              "rel": "比和",
+              "attacked": true
+            }
+          ],
+          "scores": {
+            "useOnly": "负",
+            "bodyMutualOnly": "负",
+            "useMutualOnly": "负",
+            "changedOnly": "正",
+            "unanimity": "冲突",
+            "equalVote": "负",
+            "priorityVote": "负",
+            "oneStepAttenuation": "负"
+          },
+          "strictSupport": false,
+          "strictController": true
+        },
+        "scope": "mechanical sensitivity, no rule adopted"
+      },
+      "recheck_B134": {
+        "formal": {
+          "id": "MH-C-0003",
+          "title": "邻夜叩门借物占",
+          "body": "巽",
+          "roles": [
+            {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            {
+              "trigram": "巽",
+              "relation": "比和"
+            }
+          ],
+          "stage": [
+            {
+              "support": false,
+              "controller": true
+            },
+            {
+              "support": false,
+              "controller": true
+            },
+            {
+              "support": false,
+              "controller": false
+            }
+          ],
+          "support": false,
+          "controller": true,
+          "change": "比和"
+        },
+        "annotation": {
+          "id": "MH-C-0003",
+          "task": "借何物",
+          "target": "物件身份",
+          "prediction": "斧而非锄",
+          "narrative": "记载借斧",
+          "test": "吉凶规则不适用；同结构老人，语境选择"
+        },
+        "scope": "retrospective textual illustration, no predictive validation"
+      },
+      "recheck_B138": {
+        "formal": {
+          "id": "MH-C-0003",
+          "title": "邻夜叩门借物占",
+          "moving": 4,
+          "originalMutual": [
+            "乾",
+            "乾"
+          ],
+          "changedMutual": [
+            "离",
+            "兑"
+          ],
+          "changedHexagram": [
+            "巽",
+            "巽"
+          ],
+          "same": false,
+          "sameUnordered": false,
+          "delta": 2,
+          "changedPure": false
+        },
+        "scope": "形式复算；若无textObservation则本轮未重取对应原页"
+      },
+      "recheck_B144": {
+        "formal": {
+          "id": "MH-C-0003",
+          "title": "邻夜叩门借物占",
+          "upper": "乾",
+          "lower": "巽",
+          "moving": 4,
+          "body": "巽",
+          "roles": [
+            {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            {
+              "trigram": "巽",
+              "relation": "比和"
+            }
+          ],
+          "narrow": false,
+          "broad": false,
+          "directNarrow": false,
+          "directBroad": false,
+          "indirectActive": true
+        },
+        "scope": "formal retrospective; no new case feedback"
+      },
+      "recheck_B224": {
+        "actual": {
+          "upper": "乾",
+          "lower": "巽",
+          "total": 16,
+          "moving": 4,
+          "changed": [
+            "巽",
+            "巽"
+          ],
+          "mutual": [
+            "乾",
+            "乾"
+          ],
+          "body": "巽"
+        },
+        "segmentation": [
+          {
+            "groups": [
+              1,
+              5
+            ],
+            "upper": "乾",
+            "lower": "巽",
+            "total": 16,
+            "moving": 4,
+            "changed": [
+              "巽",
+              "巽"
+            ],
+            "mutual": [
+              "乾",
+              "乾"
+            ],
+            "body": "巽"
+          },
+          {
+            "groups": [
+              2,
+              4
+            ],
+            "upper": "兑",
+            "lower": "震",
+            "total": 16,
+            "moving": 4,
+            "changed": [
+              "坎",
+              "震"
+            ],
+            "mutual": [
+              "巽",
+              "艮"
+            ],
+            "body": "震"
+          },
+          {
+            "groups": [
+              3,
+              3
+            ],
+            "upper": "离",
+            "lower": "离",
+            "total": 16,
+            "moving": 4,
+            "changed": [
+              "艮",
+              "离"
+            ],
+            "mutual": [
+              "兑",
+              "巽"
+            ],
+            "body": "离"
+          },
+          {
+            "groups": [
+              4,
+              2
+            ],
+            "upper": "震",
+            "lower": "兑",
+            "total": 16,
+            "moving": 4,
+            "changed": [
+              "坤",
+              "兑"
+            ],
+            "mutual": [
+              "坎",
+              "离"
+            ],
+            "body": "兑"
+          },
+          {
+            "groups": [
+              5,
+              1
+            ],
+            "upper": "巽",
+            "lower": "乾",
+            "total": 16,
+            "moving": 4,
+            "changed": [
+              "乾",
+              "乾"
+            ],
+            "mutual": [
+              "离",
+              "兑"
+            ],
+            "body": "乾"
+          }
+        ],
+        "counts": [
+          {
+            "mode": "本卦＋两互",
+            "slots": [
+              "乾",
+              "巽",
+              "乾",
+              "乾"
+            ],
+            "count": {
+              "乾": 3,
+              "巽": 1
+            }
+          },
+          {
+            "mode": "本卦＋两互＋变用",
+            "slots": [
+              "乾",
+              "巽",
+              "乾",
+              "乾",
+              "巽"
+            ],
+            "count": {
+              "乾": 3,
+              "巽": 2
+            }
+          },
+          {
+            "mode": "本卦＋两互＋变卦上下",
+            "slots": [
+              "乾",
+              "巽",
+              "乾",
+              "乾",
+              "巽",
+              "巽"
+            ],
+            "count": {
+              "乾": 3,
+              "巽": 3
+            }
+          },
+          {
+            "mode": "本卦＋相同本互仅计一次＋变用",
+            "slots": [
+              "乾",
+              "巽",
+              "乾",
+              "巽"
+            ],
+            "count": {
+              "乾": 2,
+              "巽": 2
+            }
+          }
+        ],
+        "scope": "实际两组、酉时、金木文字异文及斧锄竞争；替代分段非占验",
+        "receipts": [
+          "turn379910view5",
+          "turn379910view6",
+          "turn379910view11",
+          "turn762607view4"
+        ]
+      },
+      "recheck_B225": {
+        "id": "MH-C-0003",
+        "knownBefore": [
+          "冬夕酉时",
+          "拥炉",
+          "已知来人借物",
+          "一声停继五声"
+        ],
+        "unknownBefore": [
+          "所借物名",
+          "实际用途（原叙事据场景推知）"
+        ],
+        "target": "物件身份",
+        "input": [
+          1,
+          5,
+          10
+        ],
+        "computed": {
+          "upper": "乾",
+          "lower": "巽",
+          "total": 16,
+          "moving": 4,
+          "mutual": [
+            "乾",
+            "乾"
+          ],
+          "changed": [
+            "巽",
+            "巽"
+          ],
+          "body": "巽"
+        },
+        "interpretation": [
+          "乾金巽木",
+          "金短木长",
+          "斧锄均可",
+          "冬夜炉火用斧较合理"
+        ],
+        "predictions": [
+          {
+            "speaker": "子",
+            "claim": "锄",
+            "narrativeMatch": false
+          },
+          {
+            "speaker": "先生",
+            "claim": "斧",
+            "narrativeMatch": true
+          }
+        ],
+        "feedback": "古籍叙称借斧；无独立记录",
+        "explicitLineQuote": false,
+        "limit": "用途推断本身可作非卦象基线；夜间并非绝对不能借锄，不将事后结果用作输入",
+        "scope": "本轮文明庆应原页及既有季本录文对照，非真实占验"
+      },
+      "recheck_B226": {
+        "audit": "docs/JIBEN-CASE-COLLATION-B226.json",
+        "locator": "季本504/CADAL240；文明23–24；庆应11–12",
+        "sourceIds": [
+          "MH-S-0308",
+          "MH-S-0450",
+          "MH-S-0004",
+          "MH-S-0036"
+        ],
+        "scope": "既有叙事同源候选；原始输入复算，非新例或独立效验",
+        "variant": "叙述借斧；季本两录与庆应二乾二巽，文明三乾二巽；不自动统一计数"
+      },
+      "recheck_B269": {
+        "source": "MH-S-0006",
+        "receipt": "turn467248view0 L412–414",
+        "assessment": "冬夕拥炉为占者背景；来客实际用途未直接确认，劈柴为解释，先锄后斧均保留。四臂增量设计见B269；历史事件及效验仍未核证。"
+      },
+      "recheck_B271": {
+        "source": "MH-S-0006",
+        "receipt": "turn823132view4 L398–414",
+        "scope": "先锄后斧，不能把揭晓当辅助",
+        "feedbackStatus": "narrated",
+        "audit": "docs/OBSERVATION-ROLE-AND-INFORMATION-TIME-B271.json"
+      },
+      "recheck_B272": {
+        "source": "MH-S-0006",
+        "receipt": "turn340379view3 L412–414",
+        "scope": "来客已称借物，物名为断前隐藏目标，断后获知非未来事件",
+        "audit": "docs/TARGET-TIME-AND-KNOWLEDGE-BOUNDARY-B272.json"
+      },
+      "recheck_B308": {
+        "audit": "docs/PREDICTION-REVISION-AND-REVEAL-BOUNDARY-B308.json",
+        "variant": "庆应物理12–13未见明确结果揭示句；文明印13问之果借斧、维基L414闻之果借斧。保留首断锄与改断斧，不将借物者的实际用途推定为已核事实；不裁增删方向或独立真实效验。",
+        "refs": [
+          "turn314844view3",
+          "turn314844view4",
+          "turn798616view1",
+          "turn314844view0"
+        ]
+      },
+      "recheck_B309": {
+        "audit": "docs/JIBEN-NEIGHBOUR-FEEDBACK-AND-COUNT-VARIANTS-B309.json",
+        "variant": "庆应物理12–13：二乾二巽、改断后未见明确揭示；季本两录：二乾二巽、问之果借斧；文明印13：三乾二巽、问之；维基闻之。两录不当独立实物，交叉异文不裁谱系；事理解释在子问后叙述，真实时间未独立核证。",
+        "refs": [
+          "turn229750view0",
+          "turn229750view1",
+          "turn229750view3",
+          "turn901350view0",
+          "turn901350view1",
+          "turn901350view2"
+        ]
+      },
+      "recheck_B313": {
+        "target": "借物请求对象；子断锄、先生断斧",
+        "feedback": [
+          {
+            "source": "MH-S-0006",
+            "status": "explicit_request",
+            "detail": "听知借斧"
+          },
+          {
+            "source": "MH-S-0308",
+            "status": "explicit_request",
+            "detail": "询知借斧"
+          },
+          {
+            "source": "MH-S-0348",
+            "status": "explicit_request",
+            "detail": "询知借斧"
+          }
+        ],
+        "note": "请求种类与物品实际借出分开；后者无记录。首断终断分记，非新增B308/B309版本或计数。",
+        "audit": "docs/CASE-PREDICATE-FEEDBACK-STATE-B313.json"
+      }
+    },
+    {
+      "id": "MH-C-0004",
+      "title": "今日动静如何",
+      "method": "tone_groups",
+      "input": [
+        8,
+        5
+      ],
+      "source_id": "MH-S-0006",
+      "loc": "卷一 今日動靜如何",
+      "witness_status": "transcription_only",
+      "expected": {
+        "upper": 8,
+        "lower": 5,
+        "moving": 1,
+        "changed_upper": 8,
+        "changed_lower": 1,
+        "mutual_upper": 4,
+        "mutual_lower": 2
+      },
+      "computed": {
+        "upper": 8,
+        "lower": 5,
+        "moving": 1,
+        "changed_upper": 8,
+        "changed_lower": 1,
+        "mutual_upper": 4,
+        "mutual_lower": 2
+      },
+      "total": 13,
+      "comparison": "compare only explicitly stated or implied by named hexagrams; null = not stated",
+      "discrepancies": [],
+      "calculation_match": true,
+      "historical_event_verified": false,
+      "predictive_efficacy": "not_assessed",
+      "note": "B003 reports image has missing 兑; this comparison uses transcription only; keep cross-witness question open.",
+      "recheck_B046": {
+        "source_id": "MH-S-0036",
+        "page_1based": 13,
+        "receipt": "turn294489view3",
+        "observed": "8/5/13, 升初变泰，互见震兑",
+        "computed": {
+          "upper": 8,
+          "lower": 5,
+          "moving": 1,
+          "changed_upper": 8,
+          "changed_lower": 1,
+          "mutual_upper": 4,
+          "mutual_lower": 2
+        },
+        "match": true,
+        "limits": "文明本未复验，历史事件和效验不变"
+      },
+      "recheck_B047": {
+        "source": "MH-S-0036",
+        "page_1based": 13,
+        "ref": "turn329257view2",
+        "verified_fields": "counts and moving line only",
+        "rawMoving": 1,
+        "reducedMoving": 1,
+        "discriminating": false,
+        "limits": "not historical or predictive verification"
+      },
+      "recheck_B133": {
+        "formal": {
+          "id": "MH-C-0004",
+          "title": "今日动静如何",
+          "upper": 8,
+          "lower": 5,
+          "moving": 1,
+          "b": "坤",
+          "roles": [
+            {
+              "role": "use",
+              "trigram": "巽",
+              "rel": "克体",
+              "attacked": true
+            },
+            {
+              "role": "bodyMutual",
+              "trigram": "震",
+              "rel": "克体",
+              "attacked": true
+            },
+            {
+              "role": "useMutual",
+              "trigram": "兑",
+              "rel": "体生",
+              "attacked": false
+            },
+            {
+              "role": "changed",
+              "trigram": "乾",
+              "rel": "体生",
+              "attacked": false
+            }
+          ],
+          "scores": {
+            "useOnly": "负",
+            "bodyMutualOnly": "负",
+            "useMutualOnly": "负",
+            "changedOnly": "负",
+            "unanimity": "负",
+            "equalVote": "负",
+            "priorityVote": "负",
+            "oneStepAttenuation": "负"
+          },
+          "strictSupport": false,
+          "strictController": true
+        },
+        "scope": "mechanical sensitivity, no rule adopted"
+      },
+      "recheck_B134": {
+        "formal": {
+          "id": "MH-C-0004",
+          "title": "今日动静如何",
+          "body": "坤",
+          "roles": [
+            {
+              "trigram": "巽",
+              "relation": "克体"
+            },
+            {
+              "trigram": "震",
+              "relation": "克体"
+            },
+            {
+              "trigram": "兑",
+              "relation": "体生"
+            },
+            {
+              "trigram": "乾",
+              "relation": "体生"
+            }
+          ],
+          "stage": [
+            {
+              "support": false,
+              "controller": true
+            },
+            {
+              "support": false,
+              "controller": true
+            },
+            {
+              "support": false,
+              "controller": false
+            }
+          ],
+          "support": false,
+          "controller": true,
+          "change": "体生"
+        },
+        "annotation": {
+          "id": "MH-C-0004",
+          "task": "今日动静",
+          "target": "邀约、人数、酒食分别",
+          "prediction": "有邀约、少客、不醉、食不丰",
+          "narrative": "笼统果然",
+          "test": "邀请有无与丰足不同终点；不能用饮食量替代邀请"
+        },
+        "scope": "retrospective textual illustration, no predictive validation"
+      },
+      "recheck_B138": {
+        "formal": {
+          "id": "MH-C-0004",
+          "title": "今日动静如何",
+          "moving": 1,
+          "originalMutual": [
+            "震",
+            "兑"
+          ],
+          "changedMutual": [
+            "震",
+            "兑"
+          ],
+          "changedHexagram": [
+            "坤",
+            "乾"
+          ],
+          "same": true,
+          "sameUnordered": true,
+          "delta": 0,
+          "changedPure": false
+        },
+        "textObservation": {
+          "id": 4,
+          "pair": [
+            "震",
+            "兑"
+          ],
+          "scope": "今日动静，东西席；文明零基25",
+          "source": "turn647969view3",
+          "caseId": "MH-C-0004",
+          "originalMatch": true,
+          "changedMatch": true,
+          "tag": "both"
+        },
+        "scope": "形式复算；若无textObservation则本轮未重取对应原页"
+      },
+      "recheck_B144": {
+        "formal": {
+          "id": "MH-C-0004",
+          "title": "今日动静如何",
+          "upper": "坤",
+          "lower": "巽",
+          "moving": 1,
+          "body": "坤",
+          "roles": [
+            {
+              "trigram": "巽",
+              "relation": "克体"
+            },
+            {
+              "trigram": "震",
+              "relation": "克体"
+            },
+            {
+              "trigram": "兑",
+              "relation": "体生"
+            },
+            {
+              "trigram": "乾",
+              "relation": "体生"
+            }
+          ],
+          "narrow": false,
+          "broad": false,
+          "directNarrow": false,
+          "directBroad": false,
+          "indirectActive": true
+        },
+        "scope": "formal retrospective; no new case feedback"
+      },
+      "recheck_B165": {
+        "scope": "historical phonetic category sensitivity not efficacy",
+        "models": [
+          {
+            "id": "recorded",
+            "weights": [
+              1,
+              4,
+              3,
+              3,
+              1,
+              1
+            ],
+            "upperSum": 8,
+            "lowerSum": 5,
+            "total": 13,
+            "main": [
+              "坤",
+              "巽"
+            ],
+            "mainName": "地风升",
+            "moving": 1,
+            "movingIfZeroUnresolved": 1,
+            "mutual": [
+              "震",
+              "兑"
+            ],
+            "changed": [
+              "坤",
+              "乾"
+            ],
+            "changedName": "地天泰",
+            "body": "坤",
+            "changingSide": "lower"
+          },
+          {
+            "id": "zhongyuan_retained_entering",
+            "weights": [
+              1,
+              4,
+              3,
+              3,
+              1,
+              1
+            ],
+            "upperSum": 8,
+            "lowerSum": 5,
+            "total": 13,
+            "main": [
+              "坤",
+              "巽"
+            ],
+            "mainName": "地风升",
+            "moving": 1,
+            "movingIfZeroUnresolved": 1,
+            "mutual": [
+              "震",
+              "兑"
+            ],
+            "changed": [
+              "坤",
+              "乾"
+            ],
+            "changedName": "地天泰",
+            "body": "坤",
+            "changingSide": "lower"
+          },
+          {
+            "id": "zhongyuan_assigned_tone",
+            "weights": [
+              1,
+              3,
+              3,
+              3,
+              1,
+              1
+            ],
+            "upperSum": 7,
+            "lowerSum": 5,
+            "total": 12,
+            "main": [
+              "艮",
+              "巽"
+            ],
+            "mainName": "山风蛊",
+            "moving": 6,
+            "movingIfZeroUnresolved": null,
+            "mutual": [
+              "震",
+              "兑"
+            ],
+            "changed": [
+              "坤",
+              "巽"
+            ],
+            "changedName": "地风升",
+            "body": "巽",
+            "changingSide": "upper"
+          },
+          {
+            "id": "older_tone_partial_sensitivity",
+            "weights": [
+              1,
+              4,
+              2,
+              2,
+              1,
+              1
+            ],
+            "upperSum": 7,
+            "lowerSum": 4,
+            "total": 11,
+            "main": [
+              "艮",
+              "震"
+            ],
+            "mainName": "山雷颐",
+            "moving": 5,
+            "movingIfZeroUnresolved": 5,
+            "mutual": [
+              "坤",
+              "坤"
+            ],
+            "changed": [
+              "巽",
+              "震"
+            ],
+            "changedName": "风雷益",
+            "body": "震",
+            "changingSide": "upper"
+          }
+        ],
+        "images": [
+          {
+            "source": "MH-S-0004",
+            "pageIndex": 24,
+            "physicalPage": 25,
+            "receipt": "turn872876view0",
+            "scope": "文明印13：六字例、互见震卦"
+          },
+          {
+            "source": "MH-S-0004",
+            "pageIndex": 25,
+            "physicalPage": 26,
+            "receipt": "turn872876view3",
+            "scope": "文明印14：断语解释互震兑"
+          },
+          {
+            "source": "MH-S-0036",
+            "pageIndex": 12,
+            "physicalPage": 13,
+            "receipt": "turn872876view4",
+            "scope": "庆应六字例互见震兑"
+          }
+        ]
+      },
+      "recheck_B166": {
+        "scope": "external historical phonetic reference, not proof of casting era or efficacy",
+        "source": "MH-S-0271",
+        "lexical": [
+          {
+            "source": "MH-S-0271",
+            "char": "今",
+            "pageIndex": 35,
+            "physicalPage": 36,
+            "receipt": "turn410551view7",
+            "rhyme": "侵寻",
+            "category": "阴平",
+            "locator": "右半金今衿襟禁"
+          },
+          {
+            "source": "MH-S-0271",
+            "char": "日",
+            "pageIndex": 17,
+            "physicalPage": 18,
+            "receipt": "turn410551view1",
+            "rhyme": "齐微",
+            "category": "入声作去声",
+            "locator": "左半标题入声作去声，下日入"
+          },
+          {
+            "source": "MH-S-0271",
+            "char": "動",
+            "pageIndex": 12,
+            "physicalPage": 13,
+            "receipt": "turn410551view0",
+            "rhyme": "东钟",
+            "category": "去声",
+            "locator": "左半去声，洞動棟凍"
+          },
+          {
+            "source": "MH-S-0271",
+            "char": "靜",
+            "pageIndex": 33,
+            "physicalPage": 34,
+            "receipt": "turn410551view6",
+            "rhyme": "庚青",
+            "category": "去声",
+            "locator": "右半去声起，左半净靜一组"
+          },
+          {
+            "source": "MH-S-0271",
+            "char": "如",
+            "pageIndex": 18,
+            "physicalPage": 19,
+            "receipt": "turn410551view2",
+            "rhyme": "鱼模",
+            "category": "阳平",
+            "locator": "左半阳标题，如茹鴽儒"
+          },
+          {
+            "source": "MH-S-0271",
+            "char": "何",
+            "pageIndex": 28,
+            "physicalPage": 29,
+            "receipt": "turn410551view5",
+            "rhyme": "歌戈",
+            "category": "阳平",
+            "locator": "左半歌戈平声阳，何河荷苛渮"
+          }
+        ]
+      },
+      "recheck_B193": {
+        "images": [
+          {
+            "source": "MH-S-0004",
+            "zero": 24,
+            "receipt": "turn667543view3",
+            "scope": "卷一印13 今日动静数及互见震卦"
+          },
+          {
+            "source": "MH-S-0004",
+            "zero": 25,
+            "receipt": "turn236134view3",
+            "scope": "印14 今日动静断语及解释互震兑、无坎酒不醉"
+          },
+          {
+            "source": "MH-S-0004",
+            "zero": 57,
+            "receipt": "turn236134view4",
+            "scope": "卷二印4 卦断遗论同例无饮食而有请、如何二字带口"
+          }
+        ],
+        "formal": {
+          "name": "地风升",
+          "upper": "坤",
+          "lower": "巽",
+          "moving": 1,
+          "body": "坤",
+          "use": "巽",
+          "mutualUpper": "震",
+          "mutualLower": "兑",
+          "changedUse": "乾",
+          "changed": [
+            "坤",
+            "乾"
+          ],
+          "relation": "K",
+          "relations": [
+            "K",
+            "K",
+            "D",
+            "D"
+          ],
+          "wholeKan": false,
+          "wholeDui": true,
+          "mutualUpperKan": false,
+          "mutualLowerDui": true,
+          "wholeSupport": false,
+          "bodyIsLower": false,
+          "independentMatch": true
+        },
+        "scope": "原例声数不重新研究；无坎、互兑及原用克体、无生体复现。叙述邀请与不醉、量少不等于实际独立反馈；非专问饮食，不能裁绝对坎酒规则。"
+      },
+      "recheck_B224": {
+        "actual": {
+          "upper": "坤",
+          "lower": "巽",
+          "total": 13,
+          "moving": 1,
+          "changed": [
+            "坤",
+            "乾"
+          ],
+          "mutual": [
+            "震",
+            "兑"
+          ],
+          "body": "坤"
+        },
+        "scope": "三本原例声类8/5、无时数明载、后文震兑；笼统果然，不等于各端点独立反馈",
+        "receipts": [
+          "turn379910view6",
+          "turn379910view7",
+          "turn379910view12",
+          "turn762607view5"
+        ]
+      },
+      "recheck_B226": {
+        "audit": "docs/JIBEN-CASE-COLLATION-B226.json",
+        "locator": "季本509–511/CADAL241；文明24–25；庆应12",
+        "sourceIds": [
+          "MH-S-0308",
+          "MH-S-0450",
+          "MH-S-0004",
+          "MH-S-0036"
+        ],
+        "scope": "既有叙事同源候选；原始输入复算，非新例或独立效验",
+        "variant": "叙述当晚果然；无细项独立记录，声调不按现代普通话替换"
+      },
+      "recheck_B313": {
+        "target": "当日被请、客少、酒不醉、鸡黍四项",
+        "feedback": [
+          {
+            "source": "MH-S-0006",
+            "status": "aggregate",
+            "detail": "晚间总括应验，四项无各自记录"
+          },
+          {
+            "source": "MH-S-0308",
+            "status": "aggregate",
+            "detail": "晚间总括应验，四项无各自记录"
+          },
+          {
+            "source": "MH-S-0348",
+            "status": "aggregate",
+            "detail": "晚间总括应验，四项无各自记录"
+          }
+        ],
+        "note": "不拆总括为四次独立命中；客少阈值不明，酒不醉主体需预先规定。",
+        "audit": "docs/CASE-PREDICATE-FEEDBACK-STATE-B313.json"
+      }
+    },
+    {
+      "id": "MH-C-0005",
+      "title": "西林寺牌额占（原）",
+      "method": "stroke_groups",
+      "input": [
+        7,
+        8
+      ],
+      "source_id": "MH-S-0006",
+      "loc": "卷一 西林寺牌額占",
+      "witness_status": "transcription_only",
+      "expected": {
+        "upper": 7,
+        "lower": 8,
+        "moving": 3,
+        "changed_upper": 7,
+        "changed_lower": 7,
+        "mutual_upper": 8,
+        "mutual_lower": 8
+      },
+      "computed": {
+        "upper": 7,
+        "lower": 8,
+        "moving": 3,
+        "changed_upper": 7,
+        "changed_lower": 7,
+        "mutual_upper": 8,
+        "mutual_lower": 8
+      },
+      "total": 15,
+      "comparison": "compare only explicitly stated or implied by named hexagrams; null = not stated",
+      "discrepancies": [],
+      "calculation_match": true,
+      "historical_event_verified": false,
+      "predictive_efficacy": "not_assessed",
+      "recheck_B047": {
+        "source": "MH-S-0036",
+        "page_1based": 13,
+        "ref": "turn329257view2",
+        "verified_fields": "counts and moving line only",
+        "rawMoving": 3,
+        "reducedMoving": 3,
+        "discriminating": false,
+        "limits": "not historical or predictive verification"
+      },
+      "recheck_B130": {
+        "witnesses": [
+          {
+            "source": "MH-S-0036",
+            "pageIndex": 12,
+            "physicalPage": 13,
+            "receipt": "turn770327view3",
+            "observation": "西7林8总15，剥六三变艮"
+          },
+          {
+            "source": "MH-S-0036",
+            "pageIndex": 13,
+            "physicalPage": 14,
+            "receipt": "turn641800view2",
+            "observation": "添林两钩为10，除8余2，山泽损；互见坤震、始用互俱生体，未见明确改例动爻或变卦"
+          },
+          {
+            "source": "MH-S-0004",
+            "pageIndex": 25,
+            "physicalPage": 26,
+            "receipt": "turn641800view3",
+            "observation": "原西7林8，添钩林10，损"
+          },
+          {
+            "source": "MH-S-0004",
+            "pageIndex": 26,
+            "physicalPage": 27,
+            "receipt": "turn770327view4",
+            "observation": "改例第五爻动中孚，互坤震，用互俱生体"
+          },
+          {
+            "source": "MH-S-0038",
+            "pageIndex": 45,
+            "physicalPage": 46,
+            "receipt": "turn908814view1",
+            "observation": "原西7林8总15剥三变艮；小字改例林10、兌损、五爻变，细字中孚及互卦字形待进一步校；不冒称完整字句"
+          }
+        ],
+        "assessment": "三实物西7林8总15及剥三变艮实见",
+        "modernCountEvidence": [
+          "MH-S-0216",
+          "MH-S-0217",
+          "MH-S-0218",
+          "MH-S-0219"
+        ],
+        "historicalEventVerified": false
+      },
+      "recheck_B131": {
+        "correction": "B131 本轮庆应PDF零基13（turn186698view0）右页明确见「變中孚互見坤震」；B130称未见明确变卦系漏读，撤回该判断；未见直接第五爻编号，依损到中孚可反推动五，不等于明载。韩国零基45（turn186698view1）小字可辨第五爻动变为及用互俱生体，细小中孚字暂不强定。",
+        "formal": {
+          "upper": "艮",
+          "lower": "坤",
+          "moving": 3,
+          "body": "艮",
+          "use": "坤",
+          "mutualUpper": "坤",
+          "mutualLower": "坤",
+          "bodyMutual": "坤",
+          "useMutual": "坤",
+          "changed": "艮",
+          "relations": {
+            "use": "比和",
+            "mutualUpper": "比和",
+            "mutualLower": "比和",
+            "changed": "比和"
+          }
+        },
+        "interpretation_status": "open",
+        "historical_event_verified": false,
+        "predictive_efficacy": "not_assessed"
+      },
+      "recheck_B132": {
+        "formal": {
+          "id": "MH-C-0005",
+          "title": "西林寺牌额占（原）",
+          "moving": 3,
+          "body": "艮",
+          "roles": {
+            "use": {
+              "trigram": "坤",
+              "relation": "比和"
+            },
+            "bodyMutual": {
+              "trigram": "坤",
+              "relation": "比和"
+            },
+            "useMutual": {
+              "trigram": "坤",
+              "relation": "比和"
+            },
+            "changed": {
+              "trigram": "艮",
+              "relation": "比和"
+            }
+          },
+          "indirect": {
+            "useControlsBodyMutual": false,
+            "bodyMutualGeneratesUseMutual": false,
+            "useGeneratesUseMutual": false,
+            "useMutualGeneratesBodyMutual": false
+          }
+        },
+        "scope": "structural relation only"
+      },
+      "recheck_B133": {
+        "formal": {
+          "id": "MH-C-0005",
+          "title": "西林寺牌额占（原）",
+          "upper": 7,
+          "lower": 8,
+          "moving": 3,
+          "b": "艮",
+          "roles": [
+            {
+              "role": "use",
+              "trigram": "坤",
+              "rel": "比和",
+              "attacked": false
+            },
+            {
+              "role": "bodyMutual",
+              "trigram": "坤",
+              "rel": "比和",
+              "attacked": false
+            },
+            {
+              "role": "useMutual",
+              "trigram": "坤",
+              "rel": "比和",
+              "attacked": false
+            },
+            {
+              "role": "changed",
+              "trigram": "艮",
+              "rel": "比和",
+              "attacked": false
+            }
+          ],
+          "scores": {
+            "useOnly": "正",
+            "bodyMutualOnly": "正",
+            "useMutualOnly": "正",
+            "changedOnly": "正",
+            "unanimity": "正",
+            "equalVote": "正",
+            "priorityVote": "正",
+            "oneStepAttenuation": "正"
+          },
+          "strictSupport": false,
+          "strictController": false
+        },
+        "scope": "mechanical sensitivity, no rule adopted"
+      },
+      "recheck_B134": {
+        "formal": {
+          "id": "MH-C-0005",
+          "title": "西林寺牌额占（原）",
+          "body": "艮",
+          "roles": [
+            {
+              "trigram": "坤",
+              "relation": "比和"
+            },
+            {
+              "trigram": "坤",
+              "relation": "比和"
+            },
+            {
+              "trigram": "坤",
+              "relation": "比和"
+            },
+            {
+              "trigram": "艮",
+              "relation": "比和"
+            }
+          ],
+          "stage": [
+            {
+              "support": false,
+              "controller": false
+            },
+            {
+              "support": false,
+              "controller": false
+            },
+            {
+              "support": false,
+              "controller": false
+            }
+          ],
+          "support": false,
+          "controller": false,
+          "change": "比和"
+        },
+        "annotation": {
+          "id": "MH-C-0005",
+          "task": "见牌额异常",
+          "target": "寺中不利情形",
+          "prediction": "有祸",
+          "narrative": "询之果然，非独立资料",
+          "test": "无生无克仍断凶，卦象与事理例外；历史性别观不作为现代规范"
+        },
+        "scope": "retrospective textual illustration, no predictive validation"
+      },
+      "recheck_B138": {
+        "formal": {
+          "id": "MH-C-0005",
+          "title": "西林寺牌额占（原）",
+          "moving": 3,
+          "originalMutual": [
+            "坤",
+            "坤"
+          ],
+          "changedMutual": [
+            "震",
+            "坎"
+          ],
+          "changedHexagram": [
+            "艮",
+            "艮"
+          ],
+          "same": false,
+          "sameUnordered": false,
+          "delta": 2,
+          "changedPure": false
+        },
+        "textObservation": {
+          "id": 5,
+          "pair": [
+            "坤",
+            "坤"
+          ],
+          "scope": "西林原额",
+          "source": "turn647969view3",
+          "caseId": "MH-C-0005",
+          "originalMatch": true,
+          "changedMatch": false,
+          "tag": "original_only"
+        },
+        "scope": "形式复算；若无textObservation则本轮未重取对应原页"
+      },
+      "recheck_B144": {
+        "formal": {
+          "id": "MH-C-0005",
+          "title": "西林寺牌额占（原）",
+          "upper": "艮",
+          "lower": "坤",
+          "moving": 3,
+          "body": "艮",
+          "roles": [
+            {
+              "trigram": "坤",
+              "relation": "比和"
+            },
+            {
+              "trigram": "坤",
+              "relation": "比和"
+            },
+            {
+              "trigram": "坤",
+              "relation": "比和"
+            },
+            {
+              "trigram": "艮",
+              "relation": "比和"
+            }
+          ],
+          "narrow": true,
+          "broad": true,
+          "directNarrow": true,
+          "directBroad": true,
+          "indirectActive": false
+        },
+        "scope": "formal retrospective; no new case feedback"
+      },
+      "recheck_B226": {
+        "audit": "docs/JIBEN-CASE-COLLATION-B226.json",
+        "locator": "季本516/CADAL244；文明25；庆应12–13",
+        "sourceIds": [
+          "MH-S-0308",
+          "MH-S-0450",
+          "MH-S-0004",
+          "MH-S-0036"
+        ],
+        "scope": "既有叙事同源候选；原始输入复算，非新例或独立效验",
+        "variant": "原断与干预同时叙述，不能作为未干预的自然预测命中"
+      },
+      "recheck_B314": {
+        "event": "TEMPLE",
+        "target": "原额对应寺中阴人之祸，时段及具体事件未明",
+        "feedback": [
+          {
+            "source": "MH-S-0006",
+            "status": "unspecific_confirmation",
+            "detail": "通行文叙询问后总括确认，未列祸事、日期及其相对断语的时间"
+          },
+          {
+            "source": "MH-S-0308",
+            "status": "no_initial_confirmation",
+            "detail": "季本文直接进入改字建议，未见询问及原祸确认句"
+          },
+          {
+            "source": "MH-S-0348",
+            "status": "unspecific_confirmation",
+            "detail": "叙询问总括确认，具体祸事不明"
+          }
+        ],
+        "note": "同一事件前段；不能认定已发生的祸或未来祸。传统性别象义仅作文本记载，不用于现实归因。",
+        "audit": "docs/INTERVENTION-MODALITY-AND-ENTITY-FEEDBACK-B314.json"
+      }
+    },
+    {
+      "id": "MH-C-0006",
+      "title": "西林寺牌额占（改）",
+      "method": "stroke_groups",
+      "input": [
+        7,
+        10
+      ],
+      "source_id": "MH-S-0006",
+      "loc": "卷一 西林寺牌額占",
+      "witness_status": "transcription_only",
+      "expected": {
+        "upper": 7,
+        "lower": 2,
+        "moving": 5,
+        "changed_upper": 5,
+        "changed_lower": 2,
+        "mutual_upper": 8,
+        "mutual_lower": 4
+      },
+      "computed": {
+        "upper": 7,
+        "lower": 2,
+        "moving": 5,
+        "changed_upper": 5,
+        "changed_lower": 2,
+        "mutual_upper": 8,
+        "mutual_lower": 4
+      },
+      "total": 17,
+      "comparison": "compare only explicitly stated or implied by named hexagrams; null = not stated",
+      "discrepancies": [],
+      "calculation_match": true,
+      "historical_event_verified": false,
+      "predictive_efficacy": "not_assessed",
+      "note": "Raw 7+10=17 => 5; reduced 7+2=9 => 3. Distinguishes aggregation; no hour provided.",
+      "recheck_B130": {
+        "witnesses": [
+          {
+            "source": "MH-S-0036",
+            "pageIndex": 12,
+            "physicalPage": 13,
+            "receipt": "turn770327view3",
+            "observation": "西7林8总15，剥六三变艮"
+          },
+          {
+            "source": "MH-S-0036",
+            "pageIndex": 13,
+            "physicalPage": 14,
+            "receipt": "turn641800view2",
+            "observation": "添林两钩为10，除8余2，山泽损；互见坤震、始用互俱生体，未见明确改例动爻或变卦"
+          },
+          {
+            "source": "MH-S-0004",
+            "pageIndex": 25,
+            "physicalPage": 26,
+            "receipt": "turn641800view3",
+            "observation": "原西7林8，添钩林10，损"
+          },
+          {
+            "source": "MH-S-0004",
+            "pageIndex": 26,
+            "physicalPage": 27,
+            "receipt": "turn770327view4",
+            "observation": "改例第五爻动中孚，互坤震，用互俱生体"
+          },
+          {
+            "source": "MH-S-0038",
+            "pageIndex": 45,
+            "physicalPage": 46,
+            "receipt": "turn908814view1",
+            "observation": "原西7林8总15剥三变艮；小字改例林10、兌损、五爻变，细字中孚及互卦字形待进一步校；不冒称完整字句"
+          }
+        ],
+        "assessment": "三本林添两钩10及损；文明明确五爻中孚，庆应核所列段未见明确改例动爻变卦，韩小字尚未细校。原17与归约9的区分由文明明示动爻支持；不证明历史牌额。",
+        "modernCountEvidence": [
+          "MH-S-0216",
+          "MH-S-0217",
+          "MH-S-0218",
+          "MH-S-0219"
+        ],
+        "historicalEventVerified": false
+      },
+      "recheck_B131": {
+        "correction": "B131 本轮庆应PDF零基13（turn186698view0）右页明确见「變中孚互見坤震」；B130称未见明确变卦系漏读，撤回该判断；未见直接第五爻编号，依损到中孚可反推动五，不等于明载。韩国零基45（turn186698view1）小字可辨第五爻动变为及用互俱生体，细小中孚字暂不强定。",
+        "formal": {
+          "upper": "艮",
+          "lower": "兑",
+          "moving": 5,
+          "body": "兑",
+          "use": "艮",
+          "mutualUpper": "坤",
+          "mutualLower": "震",
+          "bodyMutual": "震",
+          "useMutual": "坤",
+          "changed": "巽",
+          "relations": {
+            "use": "生体",
+            "mutualUpper": "生体",
+            "mutualLower": "体克",
+            "changed": "体克"
+          }
+        },
+        "interpretation_status": "open",
+        "historical_event_verified": false,
+        "predictive_efficacy": "not_assessed"
+      },
+      "recheck_B132": {
+        "formal": {
+          "id": "MH-C-0006",
+          "title": "西林寺牌额占（改）",
+          "moving": 5,
+          "body": "兑",
+          "roles": {
+            "use": {
+              "trigram": "艮",
+              "relation": "生体"
+            },
+            "bodyMutual": {
+              "trigram": "震",
+              "relation": "体克"
+            },
+            "useMutual": {
+              "trigram": "坤",
+              "relation": "生体"
+            },
+            "changed": {
+              "trigram": "巽",
+              "relation": "体克"
+            }
+          },
+          "indirect": {
+            "useControlsBodyMutual": false,
+            "bodyMutualGeneratesUseMutual": false,
+            "useGeneratesUseMutual": false,
+            "useMutualGeneratesBodyMutual": false
+          }
+        },
+        "scope": "structural relation only"
+      },
+      "recheck_B133": {
+        "formal": {
+          "id": "MH-C-0006",
+          "title": "西林寺牌额占（改）",
+          "upper": 7,
+          "lower": 2,
+          "moving": 5,
+          "b": "兑",
+          "roles": [
+            {
+              "role": "use",
+              "trigram": "艮",
+              "rel": "生体",
+              "attacked": true
+            },
+            {
+              "role": "bodyMutual",
+              "trigram": "震",
+              "rel": "体克",
+              "attacked": false
+            },
+            {
+              "role": "useMutual",
+              "trigram": "坤",
+              "rel": "生体",
+              "attacked": true
+            },
+            {
+              "role": "changed",
+              "trigram": "巽",
+              "rel": "体克",
+              "attacked": false
+            }
+          ],
+          "scores": {
+            "useOnly": "正",
+            "bodyMutualOnly": "正",
+            "useMutualOnly": "正",
+            "changedOnly": "正",
+            "unanimity": "正",
+            "equalVote": "正",
+            "priorityVote": "正",
+            "oneStepAttenuation": "正"
+          },
+          "strictSupport": true,
+          "strictController": false
+        },
+        "scope": "mechanical sensitivity, no rule adopted"
+      },
+      "recheck_B134": {
+        "formal": {
+          "id": "MH-C-0006",
+          "title": "西林寺牌额占（改）",
+          "body": "兑",
+          "roles": [
+            {
+              "trigram": "艮",
+              "relation": "生体"
+            },
+            {
+              "trigram": "坤",
+              "relation": "生体"
+            },
+            {
+              "trigram": "震",
+              "relation": "体克"
+            },
+            {
+              "trigram": "巽",
+              "relation": "体克"
+            }
+          ],
+          "stage": [
+            {
+              "support": true,
+              "controller": false
+            },
+            {
+              "support": true,
+              "controller": false
+            },
+            {
+              "support": false,
+              "controller": false
+            }
+          ],
+          "support": true,
+          "controller": false,
+          "change": "体克"
+        },
+        "annotation": {
+          "id": "MH-C-0006",
+          "task": "改额后的安宁",
+          "target": "有无原类不利事件",
+          "prediction": "得安",
+          "narrative": "记载无事，期限未知",
+          "test": "无克有生但无对照，不能证改字因果"
+        },
+        "scope": "retrospective textual illustration, no predictive validation"
+      },
+      "recheck_B138": {
+        "formal": {
+          "id": "MH-C-0006",
+          "title": "西林寺牌额占（改）",
+          "moving": 5,
+          "originalMutual": [
+            "坤",
+            "震"
+          ],
+          "changedMutual": [
+            "艮",
+            "震"
+          ],
+          "changedHexagram": [
+            "巽",
+            "兑"
+          ],
+          "same": false,
+          "sameUnordered": false,
+          "delta": 1,
+          "changedPure": false
+        },
+        "textObservation": {
+          "id": 6,
+          "pair": [
+            "坤",
+            "震"
+          ],
+          "scope": "西林改额",
+          "source": "turn647969view4;turn946868view1",
+          "caseId": "MH-C-0006",
+          "originalMatch": true,
+          "changedMatch": false,
+          "tag": "original_only"
+        },
+        "scope": "形式复算；若无textObservation则本轮未重取对应原页"
+      },
+      "recheck_B144": {
+        "formal": {
+          "id": "MH-C-0006",
+          "title": "西林寺牌额占（改）",
+          "upper": "艮",
+          "lower": "兑",
+          "moving": 5,
+          "body": "兑",
+          "roles": [
+            {
+              "trigram": "艮",
+              "relation": "生体"
+            },
+            {
+              "trigram": "坤",
+              "relation": "生体"
+            },
+            {
+              "trigram": "震",
+              "relation": "体克"
+            },
+            {
+              "trigram": "巽",
+              "relation": "体克"
+            }
+          ],
+          "narrow": false,
+          "broad": false,
+          "directNarrow": false,
+          "directBroad": false,
+          "indirectActive": true
+        },
+        "scope": "formal retrospective; no new case feedback"
+      },
+      "recheck_B226": {
+        "audit": "docs/JIBEN-CASE-COLLATION-B226.json",
+        "locator": "季本516/CADAL244；文明25–26；庆应13",
+        "sourceIds": [
+          "MH-S-0308",
+          "MH-S-0450",
+          "MH-S-0004",
+          "MH-S-0036"
+        ],
+        "scope": "既有叙事同源候选；原始输入复算，非新例或独立效验",
+        "variant": "叙称无事，未给观察窗及对照；季本只叙变中孚，庆应同，文明明列第五爻；不据反馈证明干预有效"
+      },
+      "recheck_B314": {
+        "event": "TEMPLE",
+        "target": "改字后不再有原断之祸",
+        "feedback": [
+          {
+            "source": "MH-S-0006",
+            "status": "post_intervention_unspecified_window",
+            "detail": "记僧改字、寺无事，观察期未给"
+          },
+          {
+            "source": "MH-S-0308",
+            "status": "post_intervention_unspecified_window",
+            "detail": "记僧改字、自此无事，观察期未给"
+          },
+          {
+            "source": "MH-S-0348",
+            "status": "post_intervention_unspecified_window",
+            "detail": "记僧改字、寺无事，观察期未给"
+          }
+        ],
+        "note": "改字是实际叙述的干预；未改字反事实未知；原祸基线、随访窗口及其他因素未记录。两结构同一事件，不作两次独立命中。",
+        "audit": "docs/INTERVENTION-MODALITY-AND-ENTITY-FEEDBACK-B314.json"
+      }
+    },
+    {
+      "id": "MH-C-0007",
+      "title": "老人有忧色占",
+      "method": "object_direction_hour",
+      "input": [
+        1,
+        5,
+        4
+      ],
+      "source_id": "MH-S-0006",
+      "loc": "卷一 老人有憂色占",
+      "witness_status": "transcription_only",
+      "expected": {
+        "upper": 1,
+        "lower": 5,
+        "moving": 4,
+        "changed_upper": null,
+        "changed_lower": null,
+        "mutual_upper": 1,
+        "mutual_lower": 1
+      },
+      "computed": {
+        "upper": 1,
+        "lower": 5,
+        "moving": 4,
+        "changed_upper": 5,
+        "changed_lower": 5,
+        "mutual_upper": 1,
+        "mutual_lower": 1
+      },
+      "total": 10,
+      "comparison": "compare only explicitly stated or implied by named hexagrams; null = not stated",
+      "discrepancies": [],
+      "calculation_match": true,
+      "historical_event_verified": false,
+      "predictive_efficacy": "not_assessed",
+      "recheck_B118": {
+        "keio": {
+          "source": "MH-S-0036",
+          "index": 13,
+          "receipt": "turn659322view4",
+          "reading": "从巽方来"
+        },
+        "korean": {
+          "source": "MH-S-0038",
+          "index": 46,
+          "receipt": "turn211157view4",
+          "reading": "往巽方"
+        },
+        "civilization": {
+          "source": "MH-S-0004",
+          "index": 26,
+          "receipt": "turn211157view6",
+          "reading": "往巽方"
+        },
+        "assessment": "三实物均巽下卦、乾上卦、卯四、总十、四爻；方向语义应分见证。B115 destination_heading 仅适用于所用今本措辞，不能视为实测运动方向或唯一古法。保留原卦包和旧记录。"
+      },
+      "recheck_B132": {
+        "formal": {
+          "id": "MH-C-0007",
+          "title": "老人有忧色占",
+          "moving": 4,
+          "body": "巽",
+          "roles": {
+            "use": {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            "bodyMutual": {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            "useMutual": {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            "changed": {
+              "trigram": "巽",
+              "relation": "比和"
+            }
+          },
+          "indirect": {
+            "useControlsBodyMutual": false,
+            "bodyMutualGeneratesUseMutual": false,
+            "useGeneratesUseMutual": false,
+            "useMutualGeneratesBodyMutual": false
+          }
+        },
+        "scope": "structural relation only"
+      },
+      "recheck_B133": {
+        "formal": {
+          "id": "MH-C-0007",
+          "title": "老人有忧色占",
+          "upper": 1,
+          "lower": 5,
+          "moving": 4,
+          "b": "巽",
+          "roles": [
+            {
+              "role": "use",
+              "trigram": "乾",
+              "rel": "克体",
+              "attacked": false
+            },
+            {
+              "role": "bodyMutual",
+              "trigram": "乾",
+              "rel": "克体",
+              "attacked": false
+            },
+            {
+              "role": "useMutual",
+              "trigram": "乾",
+              "rel": "克体",
+              "attacked": false
+            },
+            {
+              "role": "changed",
+              "trigram": "巽",
+              "rel": "比和",
+              "attacked": true
+            }
+          ],
+          "scores": {
+            "useOnly": "负",
+            "bodyMutualOnly": "负",
+            "useMutualOnly": "负",
+            "changedOnly": "正",
+            "unanimity": "冲突",
+            "equalVote": "负",
+            "priorityVote": "负",
+            "oneStepAttenuation": "负"
+          },
+          "strictSupport": false,
+          "strictController": true
+        },
+        "scope": "mechanical sensitivity, no rule adopted"
+      },
+      "recheck_B134": {
+        "formal": {
+          "id": "MH-C-0007",
+          "title": "老人有忧色占",
+          "body": "巽",
+          "roles": [
+            {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            {
+              "trigram": "巽",
+              "relation": "比和"
+            }
+          ],
+          "stage": [
+            {
+              "support": false,
+              "controller": true
+            },
+            {
+              "support": false,
+              "controller": true
+            },
+            {
+              "support": false,
+              "controller": false
+            }
+          ],
+          "support": false,
+          "controller": true,
+          "change": "比和"
+        },
+        "annotation": {
+          "id": "MH-C-0007",
+          "task": "老人忧色",
+          "target": "重祸",
+          "prediction": "五日内重祸",
+          "narrative": "记载死亡",
+          "test": "无生有克；末比和非明确生体，不以末吉覆盖重祸"
+        },
+        "scope": "retrospective textual illustration, no predictive validation"
+      },
+      "recheck_B138": {
+        "formal": {
+          "id": "MH-C-0007",
+          "title": "老人有忧色占",
+          "moving": 4,
+          "originalMutual": [
+            "乾",
+            "乾"
+          ],
+          "changedMutual": [
+            "离",
+            "兑"
+          ],
+          "changedHexagram": [
+            "巽",
+            "巽"
+          ],
+          "same": false,
+          "sameUnordered": false,
+          "delta": 2,
+          "changedPure": false
+        },
+        "textObservation": {
+          "id": 7,
+          "pair": [
+            "乾",
+            "乾"
+          ],
+          "scope": "老人忧色",
+          "source": "turn647969view4;turn946868view1",
+          "caseId": "MH-C-0007",
+          "originalMatch": true,
+          "changedMatch": false,
+          "tag": "original_only"
+        },
+        "scope": "形式复算；若无textObservation则本轮未重取对应原页"
+      },
+      "recheck_B144": {
+        "formal": {
+          "id": "MH-C-0007",
+          "title": "老人有忧色占",
+          "upper": "乾",
+          "lower": "巽",
+          "moving": 4,
+          "body": "巽",
+          "roles": [
+            {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            {
+              "trigram": "乾",
+              "relation": "克体"
+            },
+            {
+              "trigram": "巽",
+              "relation": "比和"
+            }
+          ],
+          "narrow": false,
+          "broad": false,
+          "directNarrow": false,
+          "directBroad": false,
+          "indirectActive": true
+        },
+        "scope": "formal retrospective; no new case feedback"
+      },
+      "recheck_B159": {
+        "scope": "historical timing endpoint, not efficacy",
+        "data": {
+          "id": "MH-C-0007",
+          "title": "老人有忧色占",
+          "origin": "己丑",
+          "total": 10,
+          "civil": {
+            "n": 5,
+            "type": "within"
+          },
+          "keio": {
+            "n": 5,
+            "type": "within"
+          },
+          "feedback": 5,
+          "posture": "walking",
+          "roleRelation": "克体",
+          "roleTrigrams": [
+            "乾",
+            "乾",
+            "乾"
+          ],
+          "labelSets": {
+            "elementStem": [
+              "庚",
+              "辛"
+            ],
+            "elementBranch": [
+              "申",
+              "酉"
+            ],
+            "trigramBranch": [
+              "戌",
+              "亥"
+            ]
+          },
+          "dateArithmetic": {
+            "exclusive": {
+              "day": "甲午",
+              "elementStem": false,
+              "elementBranch": false,
+              "trigramBranch": false
+            },
+            "inclusive": {
+              "day": "癸巳",
+              "elementStem": false,
+              "elementBranch": false,
+              "trigramBranch": false
+            }
+          },
+          "windowCounts": {
+            "civil": {
+              "elementStem": 2,
+              "elementBranch": 0,
+              "trigramBranch": 0
+            },
+            "keio": {
+              "elementStem": 2,
+              "elementBranch": 0,
+              "trigramBranch": 0
+            }
+          }
+        }
+      },
+      "recheck_B173": {
+        "refs": [
+          {
+            "source": "MH-S-0232",
+            "page": 4
+          },
+          {
+            "source": "MH-S-0244",
+            "part": "760711",
+            "page": 4
+          }
+        ],
+        "observation": "图明确巽为风与乾互；不回填其他传本未列变卦字段",
+        "computed": {
+          "upper": 1,
+          "lower": 5,
+          "moving": 4,
+          "changed_upper": 5,
+          "changed_lower": 5,
+          "mutual_upper": 1,
+          "mutual_lower": 1
+        },
+        "scope": "same historical narratives, new witness only; no verified feedback"
+      },
+      "recheck_B174": {
+        "source_id": "MH-S-0288",
+        "pages": [
+          3,
+          4
+        ],
+        "receipts": [
+          "turn256955view0",
+          "turn175459view0"
+        ],
+        "observation": "老人姤四，互乾、变巽；动静应期细则见原页",
+        "computed": {
+          "upper": 1,
+          "lower": 5,
+          "moving": 4,
+          "changed_upper": 5,
+          "changed_lower": 5,
+          "mutual_upper": 1,
+          "mutual_lower": 1
+        },
+        "scope": "同叙事新增早期版本见证，非独立事件或效验"
+      },
+      "recheck_B225": {
+        "id": "MH-C-0007",
+        "knownBefore": [
+          "途中行",
+          "老人忧色",
+          "巽方（方向异文）",
+          "卯时"
+        ],
+        "unknownBefore": [
+          "忧因",
+          "是否及何种祸事发生"
+        ],
+        "target": "人事吉凶及应期",
+        "input": [
+          1,
+          5,
+          4
+        ],
+        "computed": {
+          "upper": "乾",
+          "lower": "巽",
+          "total": 10,
+          "moving": 4,
+          "mutual": [
+            "乾",
+            "乾"
+          ],
+          "changed": [
+            "巽",
+            "巽"
+          ],
+          "body": "巽"
+        },
+        "interpretation": [
+          "九四引辞",
+          "巽体乾克",
+          "互重乾",
+          "行取总数之半"
+        ],
+        "predictions": [
+          {
+            "speaker": "先生",
+            "claim": "五日内重祸",
+            "narrativeMatch": "文本相容，不等于具体死因已预测"
+          }
+        ],
+        "feedback": "古籍叙称五日后因鱼而终；非独立事实或医学证据",
+        "explicitLineQuote": true,
+        "limit": "原文未事前断言具体死亡方式；不将鱼字和后述死因回填为精确预测",
+        "scope": "本轮文明庆应原页及既有季本录文对照，非真实占验"
+      },
+      "recheck_B226": {
+        "audit": "docs/JIBEN-CASE-COLLATION-B226.json",
+        "locator": "季本522–524/CADAL246；文明26；庆应13",
+        "sourceIds": [
+          "MH-S-0308",
+          "MH-S-0450",
+          "MH-S-0004",
+          "MH-S-0036"
+        ],
+        "scope": "既有叙事同源候选；原始输入复算，非新例或独立效验",
+        "variant": "叙述五日后因鱼而终；CADAL己丑、主录丑日，文明己丑；季本两录风天姤，计算天风姤；庆应从巽、文明往巽；鱼前疑字不裁"
+      },
+      "recheck_B271": {
+        "source": "MH-S-0006",
+        "receipt": "turn534302view2 L437–439",
+        "scope": "先知忧色不等于先知死因",
+        "feedbackStatus": "narrated",
+        "audit": "docs/OBSERVATION-ROLE-AND-INFORMATION-TIME-B271.json"
+      },
+      "recheck_B314": {
+        "event": "ELDER",
+        "target": "五日内重祸；分别记录风险措辞、建议、实际行动、结果",
+        "feedback": [
+          {
+            "source": "MH-S-0006",
+            "status": "risk_warning_severe_event",
+            "detail": "提醒谨慎出入及可能重祸；第五日赴席因鱼骨而终，未明遵从情况"
+          },
+          {
+            "source": "MH-S-0308",
+            "status": "assertion_severe_event",
+            "detail": "五日内有重祸的直陈，未见通行本谨慎出入措辞；第五日赴席食鱼而终，鱼后疑字不校"
+          },
+          {
+            "source": "MH-S-0348",
+            "status": "risk_warning_severe_event",
+            "detail": "提醒谨慎出入及可能重祸；第五日赴席因鱼骨而终"
+          }
+        ],
+        "note": "重祸可包含死亡，但具体死亡方式只见事后叙述；无预设概率及风险阈值，不能按必然性准确率评分。谨慎出入也非明确禁止赴席。不得据占断代替医疗或现实安全措施。",
+        "audit": "docs/INTERVENTION-MODALITY-AND-ENTITY-FEEDBACK-B314.json"
+      },
+      "recheck_B889": {
+        "source": "MH-S-0038",
+        "zero": [
+          46,
+          47
+        ],
+        "refs": [
+          "turn567443view3",
+          "turn567443view4"
+        ],
+        "reading": "包無魚凶；二花皆朝夕之故",
+        "keio": {
+          "source": "MH-S-0036",
+          "zero": 13,
+          "ref": "turn614967view4",
+          "reading": "包〔疑有〕魚起凶",
+          "status": "单人暂读，B217已登记"
+        },
+        "civilization": {
+          "source": "MH-S-0004",
+          "zero": 27,
+          "ref": "turn567443view2",
+          "reading": "二花皆朝夕之故",
+          "line_quotation": "本轮零基26失败，旧记录不提升"
+        },
+        "assessment": "原卦与旧案例记录保留；原文与标准经文分开；不计真实新占验、不改规则。"
+      }
+    },
+    {
+      "id": "MH-C-0008",
+      "title": "少年有喜色占",
+      "method": "object_direction_hour",
+      "input": [
+        7,
+        3,
+        7
+      ],
+      "source_id": "MH-S-0006",
+      "loc": "卷一 少年有喜色占",
+      "witness_status": "transcription_only",
+      "expected": {
+        "upper": 7,
+        "lower": 3,
+        "moving": 5,
+        "changed_upper": 5,
+        "changed_lower": 3,
+        "mutual_upper": 4,
+        "mutual_lower": 6
+      },
+      "computed": {
+        "upper": 7,
+        "lower": 3,
+        "moving": 5,
+        "changed_upper": 5,
+        "changed_lower": 3,
+        "mutual_upper": 4,
+        "mutual_lower": 6
+      },
+      "total": 17,
+      "comparison": "compare only explicitly stated or implied by named hexagrams; null = not stated",
+      "discrepancies": [],
+      "calculation_match": true,
+      "historical_event_verified": false,
+      "predictive_efficacy": "not_assessed",
+      "recheck_B132": {
+        "formal": {
+          "id": "MH-C-0008",
+          "title": "少年有喜色占",
+          "moving": 5,
+          "body": "离",
+          "roles": {
+            "use": {
+              "trigram": "艮",
+              "relation": "体生"
+            },
+            "bodyMutual": {
+              "trigram": "坎",
+              "relation": "克体"
+            },
+            "useMutual": {
+              "trigram": "震",
+              "relation": "生体"
+            },
+            "changed": {
+              "trigram": "巽",
+              "relation": "生体"
+            }
+          },
+          "indirect": {
+            "useControlsBodyMutual": true,
+            "bodyMutualGeneratesUseMutual": true,
+            "useGeneratesUseMutual": false,
+            "useMutualGeneratesBodyMutual": false
+          }
+        },
+        "scope": "structural relation only"
+      },
+      "recheck_B133": {
+        "formal": {
+          "id": "MH-C-0008",
+          "title": "少年有喜色占",
+          "upper": 7,
+          "lower": 3,
+          "moving": 5,
+          "b": "离",
+          "roles": [
+            {
+              "role": "use",
+              "trigram": "艮",
+              "rel": "体生",
+              "attacked": true
+            },
+            {
+              "role": "bodyMutual",
+              "trigram": "坎",
+              "rel": "克体",
+              "attacked": true
+            },
+            {
+              "role": "useMutual",
+              "trigram": "震",
+              "rel": "生体",
+              "attacked": false
+            },
+            {
+              "role": "changed",
+              "trigram": "巽",
+              "rel": "生体",
+              "attacked": false
+            }
+          ],
+          "scores": {
+            "useOnly": "负",
+            "bodyMutualOnly": "负",
+            "useMutualOnly": "正",
+            "changedOnly": "正",
+            "unanimity": "冲突",
+            "equalVote": "平",
+            "priorityVote": "负",
+            "oneStepAttenuation": "正"
+          },
+          "strictSupport": true,
+          "strictController": true
+        },
+        "scope": "mechanical sensitivity, no rule adopted"
+      },
+      "recheck_B134": {
+        "formal": {
+          "id": "MH-C-0008",
+          "title": "少年有喜色占",
+          "body": "离",
+          "roles": [
+            {
+              "trigram": "艮",
+              "relation": "体生"
+            },
+            {
+              "trigram": "震",
+              "relation": "生体"
+            },
+            {
+              "trigram": "坎",
+              "relation": "克体"
+            },
+            {
+              "trigram": "巽",
+              "relation": "生体"
+            }
+          ],
+          "stage": [
+            {
+              "support": false,
+              "controller": false
+            },
+            {
+              "support": true,
+              "controller": true
+            },
+            {
+              "support": true,
+              "controller": false
+            }
+          ],
+          "support": true,
+          "controller": true,
+          "change": "生体"
+        },
+        "annotation": {
+          "id": "MH-C-0008",
+          "task": "少年喜色",
+          "target": "定亲",
+          "prediction": "十七日内聘喜",
+          "narrative": "记载定亲；未记阻节",
+          "test": "生克并见但阻节字段缺失，既非支持亦非反例；吝终吉是爻辞不是反馈"
+        },
+        "scope": "retrospective textual illustration, no predictive validation"
+      },
+      "recheck_B138": {
+        "formal": {
+          "id": "MH-C-0008",
+          "title": "少年有喜色占",
+          "moving": 5,
+          "originalMutual": [
+            "震",
+            "坎"
+          ],
+          "changedMutual": [
+            "离",
+            "坎"
+          ],
+          "changedHexagram": [
+            "巽",
+            "离"
+          ],
+          "same": false,
+          "sameUnordered": false,
+          "delta": 1,
+          "changedPure": false
+        },
+        "textObservation": {
+          "id": 8,
+          "pair": [
+            "震",
+            "坎"
+          ],
+          "scope": "少年喜色",
+          "source": "turn647969view5;turn946868view2",
+          "caseId": "MH-C-0008",
+          "originalMatch": true,
+          "changedMatch": false,
+          "tag": "original_only"
+        },
+        "scope": "形式复算；若无textObservation则本轮未重取对应原页"
+      },
+      "recheck_B144": {
+        "formal": {
+          "id": "MH-C-0008",
+          "title": "少年有喜色占",
+          "upper": "艮",
+          "lower": "离",
+          "moving": 5,
+          "body": "离",
+          "roles": [
+            {
+              "trigram": "艮",
+              "relation": "体生"
+            },
+            {
+              "trigram": "震",
+              "relation": "生体"
+            },
+            {
+              "trigram": "坎",
+              "relation": "克体"
+            },
+            {
+              "trigram": "巽",
+              "relation": "生体"
+            }
+          ],
+          "narrow": false,
+          "broad": false,
+          "directNarrow": true,
+          "directBroad": false,
+          "indirectActive": true
+        },
+        "scope": "formal retrospective; no new case feedback"
+      },
+      "recheck_B159": {
+        "scope": "historical timing endpoint, not efficacy",
+        "data": {
+          "id": "MH-C-0008",
+          "title": "少年有喜色占",
+          "origin": "壬申",
+          "total": 17,
+          "civil": {
+            "n": 17,
+            "type": "within"
+          },
+          "keio": {
+            "n": 17,
+            "type": "within"
+          },
+          "feedback": null,
+          "posture": "unknown",
+          "roleRelation": "生体",
+          "roleTrigrams": [
+            "震",
+            "巽"
+          ],
+          "labelSets": {
+            "elementStem": [
+              "甲",
+              "乙"
+            ],
+            "elementBranch": [
+              "寅",
+              "卯"
+            ],
+            "trigramBranch": [
+              "卯",
+              "辰",
+              "巳"
+            ]
+          },
+          "dateArithmetic": null,
+          "windowCounts": {
+            "civil": {
+              "elementStem": 4,
+              "elementBranch": 2,
+              "trigramBranch": 3
+            },
+            "keio": {
+              "elementStem": 4,
+              "elementBranch": 2,
+              "trigramBranch": 3
+            }
+          }
+        }
+      },
+      "recheck_B173": {
+        "refs": [
+          {
+            "source": "MH-S-0232",
+            "page": 5
+          },
+          {
+            "source": "MH-S-0244",
+            "part": "760711",
+            "page": 5
+          }
+        ],
+        "observation": "两图同山火贲五、雷水解互、风火家人变；正文另释坎水生震巽而减势",
+        "computed": {
+          "upper": 7,
+          "lower": 3,
+          "moving": 5,
+          "changed_upper": 5,
+          "changed_lower": 3,
+          "mutual_upper": 4,
+          "mutual_lower": 6
+        },
+        "scope": "same historical narratives, new witness only; no verified feedback"
+      },
+      "recheck_B174": {
+        "source_id": "MH-S-0288",
+        "pages": [
+          5
+        ],
+        "receipts": [
+          "turn642721view0"
+        ],
+        "observation": "少年贲五、互解、变家人；坎水生震巽而势弱不足克体",
+        "computed": {
+          "upper": 7,
+          "lower": 3,
+          "moving": 5,
+          "changed_upper": 5,
+          "changed_lower": 3,
+          "mutual_upper": 4,
+          "mutual_lower": 6
+        },
+        "scope": "同叙事新增早期版本见证，非独立事件或效验"
+      },
+      "recheck_B226": {
+        "audit": "docs/JIBEN-CASE-COLLATION-B226.json",
+        "locator": "季本529–531/CADAL249；文明27；庆应14",
+        "sourceIds": [
+          "MH-S-0308",
+          "MH-S-0450",
+          "MH-S-0004",
+          "MH-S-0036"
+        ],
+        "scope": "既有叙事同源候选；原始输入复算，非新例或独立效验",
+        "variant": "叙述定婚；主录互见震逗号坎离为体有歧义，CADAL无此逗号，文明/庆应坎震互、离体相容"
+      },
+      "recheck_B314": {
+        "event": "YOUTH",
+        "target": "十七日内聘币之喜；订婚语义与礼物实际交付分层",
+        "feedback": [
+          {
+            "source": "MH-S-0006",
+            "status": "broader_event_reported",
+            "detail": "至期定亲，未叙具体聘礼或交付"
+          },
+          {
+            "source": "MH-S-0308",
+            "status": "broader_event_reported",
+            "detail": "至期定婚，未叙具体聘礼或交付"
+          },
+          {
+            "source": "MH-S-0348",
+            "status": "broader_event_reported",
+            "detail": "至期定亲，未叙具体聘礼或交付"
+          }
+        ],
+        "note": "聘币之喜可作婚约的习惯性表达，亦可按实际聘礼细义；前者叙事相符，后者未明，不能事后选择评分粒度；定亲非结婚完成。至期是叙述用语，未给独立日期。",
+        "audit": "docs/INTERVENTION-MODALITY-AND-ENTITY-FEEDBACK-B314.json"
+      }
+    },
+    {
+      "id": "MH-C-0009",
+      "title": "牛哀鸣占",
+      "method": "object_direction_hour",
+      "input": [
+        8,
+        6,
+        7
+      ],
+      "source_id": "MH-S-0006",
+      "loc": "卷一 牛哀鳴占",
+      "witness_status": "transcription_only",
+      "expected": {
+        "upper": 8,
+        "lower": 6,
+        "moving": 3,
+        "changed_upper": 8,
+        "changed_lower": 5,
+        "mutual_upper": 8,
+        "mutual_lower": 4
+      },
+      "computed": {
+        "upper": 8,
+        "lower": 6,
+        "moving": 3,
+        "changed_upper": 8,
+        "changed_lower": 5,
+        "mutual_upper": 8,
+        "mutual_lower": 4
+      },
+      "total": 21,
+      "comparison": "compare only explicitly stated or implied by named hexagrams; null = not stated",
+      "discrepancies": [],
+      "calculation_match": true,
+      "historical_event_verified": false,
+      "predictive_efficacy": "not_assessed",
+      "recheck_B132": {
+        "formal": {
+          "id": "MH-C-0009",
+          "title": "牛哀鸣占",
+          "moving": 3,
+          "body": "坤",
+          "roles": {
+            "use": {
+              "trigram": "坎",
+              "relation": "体克"
+            },
+            "bodyMutual": {
+              "trigram": "坤",
+              "relation": "比和"
+            },
+            "useMutual": {
+              "trigram": "震",
+              "relation": "克体"
+            },
+            "changed": {
+              "trigram": "巽",
+              "relation": "克体"
+            }
+          },
+          "indirect": {
+            "useControlsBodyMutual": false,
+            "bodyMutualGeneratesUseMutual": false,
+            "useGeneratesUseMutual": true,
+            "useMutualGeneratesBodyMutual": false
+          }
+        },
+        "scope": "structural relation only",
+        "timingVariant": "庆应零基14二十日内，文明零基28二十一日内；后第二十日叙事均兼容。韩小字未判。"
+      },
+      "recheck_B133": {
+        "formal": {
+          "id": "MH-C-0009",
+          "title": "牛哀鸣占",
+          "upper": 8,
+          "lower": 6,
+          "moving": 3,
+          "b": "坤",
+          "roles": [
+            {
+              "role": "use",
+              "trigram": "坎",
+              "rel": "体克",
+              "attacked": true
+            },
+            {
+              "role": "bodyMutual",
+              "trigram": "坤",
+              "rel": "比和",
+              "attacked": true
+            },
+            {
+              "role": "useMutual",
+              "trigram": "震",
+              "rel": "克体",
+              "attacked": false
+            },
+            {
+              "role": "changed",
+              "trigram": "巽",
+              "rel": "克体",
+              "attacked": false
+            }
+          ],
+          "scores": {
+            "useOnly": "正",
+            "bodyMutualOnly": "正",
+            "useMutualOnly": "负",
+            "changedOnly": "负",
+            "unanimity": "冲突",
+            "equalVote": "平",
+            "priorityVote": "正",
+            "oneStepAttenuation": "负"
+          },
+          "strictSupport": false,
+          "strictController": true
+        },
+        "scope": "mechanical sensitivity, no rule adopted",
+        "timingVariant": "韩国本牛例二十一日内，文明和电子录文同；庆应二十日内；均称后二十日，窗口覆盖不能裁定计数规则。"
+      },
+      "recheck_B134": {
+        "formal": {
+          "id": "MH-C-0009",
+          "title": "牛哀鸣占",
+          "body": "坤",
+          "roles": [
+            {
+              "trigram": "坎",
+              "relation": "体克"
+            },
+            {
+              "trigram": "坤",
+              "relation": "比和"
+            },
+            {
+              "trigram": "震",
+              "relation": "克体"
+            },
+            {
+              "trigram": "巽",
+              "relation": "克体"
+            }
+          ],
+          "stage": [
+            {
+              "support": false,
+              "controller": false
+            },
+            {
+              "support": false,
+              "controller": true
+            },
+            {
+              "support": false,
+              "controller": true
+            }
+          ],
+          "support": false,
+          "controller": true,
+          "change": "克体"
+        },
+        "annotation": {
+          "id": "MH-C-0009",
+          "task": "牛哀鸣",
+          "target": "屠宰",
+          "prediction": "期限内遭屠",
+          "narrative": "记载被屠",
+          "test": "无生有克与文本方向一致"
+        },
+        "scope": "retrospective textual illustration, no predictive validation"
+      },
+      "recheck_B138": {
+        "formal": {
+          "id": "MH-C-0009",
+          "title": "牛哀鸣占",
+          "moving": 3,
+          "originalMutual": [
+            "坤",
+            "震"
+          ],
+          "changedMutual": [
+            "震",
+            "兑"
+          ],
+          "changedHexagram": [
+            "坤",
+            "巽"
+          ],
+          "same": false,
+          "sameUnordered": false,
+          "delta": 2,
+          "changedPure": false
+        },
+        "textObservation": {
+          "id": 9,
+          "pair": [
+            "坤",
+            "震"
+          ],
+          "scope": "牛哀鸣（庆应顺序震坤）",
+          "source": "turn647969view5;turn946868view2",
+          "caseId": "MH-C-0009",
+          "originalMatch": true,
+          "changedMatch": false,
+          "tag": "original_only"
+        },
+        "scope": "形式复算；若无textObservation则本轮未重取对应原页"
+      },
+      "recheck_B144": {
+        "formal": {
+          "id": "MH-C-0009",
+          "title": "牛哀鸣占",
+          "upper": "坤",
+          "lower": "坎",
+          "moving": 3,
+          "body": "坤",
+          "roles": [
+            {
+              "trigram": "坎",
+              "relation": "体克"
+            },
+            {
+              "trigram": "坤",
+              "relation": "比和"
+            },
+            {
+              "trigram": "震",
+              "relation": "克体"
+            },
+            {
+              "trigram": "巽",
+              "relation": "克体"
+            }
+          ],
+          "narrow": false,
+          "broad": false,
+          "directNarrow": true,
+          "directBroad": false,
+          "indirectActive": true
+        },
+        "scope": "formal retrospective; no new case feedback"
+      },
+      "recheck_B159": {
+        "scope": "historical timing endpoint, not efficacy",
+        "data": {
+          "id": "MH-C-0009",
+          "title": "牛哀鸣占",
+          "origin": "癸卯",
+          "total": 21,
+          "civil": {
+            "n": 21,
+            "type": "within"
+          },
+          "keio": {
+            "n": 20,
+            "type": "within"
+          },
+          "feedback": 20,
+          "posture": "unknown",
+          "roleRelation": "克体",
+          "roleTrigrams": [
+            "震",
+            "巽"
+          ],
+          "labelSets": {
+            "elementStem": [
+              "甲",
+              "乙"
+            ],
+            "elementBranch": [
+              "寅",
+              "卯"
+            ],
+            "trigramBranch": [
+              "卯",
+              "辰",
+              "巳"
+            ]
+          },
+          "dateArithmetic": {
+            "exclusive": {
+              "day": "癸亥",
+              "elementStem": false,
+              "elementBranch": false,
+              "trigramBranch": false
+            },
+            "inclusive": {
+              "day": "壬戌",
+              "elementStem": false,
+              "elementBranch": false,
+              "trigramBranch": false
+            }
+          },
+          "windowCounts": {
+            "civil": {
+              "elementStem": 5,
+              "elementBranch": 2,
+              "trigramBranch": 5
+            },
+            "keio": {
+              "elementStem": 4,
+              "elementBranch": 2,
+              "trigramBranch": 5
+            }
+          }
+        }
+      },
+      "recheck_B173": {
+        "refs": [
+          {
+            "source": "MH-S-0244",
+            "part": "760711",
+            "page": 6
+          }
+        ],
+        "observation": "地水师三、地雷复互、地风升变；正文巽震克体并无生体",
+        "computed": {
+          "upper": 8,
+          "lower": 6,
+          "moving": 3,
+          "changed_upper": 8,
+          "changed_lower": 5,
+          "mutual_upper": 8,
+          "mutual_lower": 4
+        },
+        "scope": "same historical narratives, new witness only; no verified feedback"
+      },
+      "recheck_B174": {
+        "source_id": "MH-S-0288",
+        "pages": [
+          5,
+          6
+        ],
+        "receipts": [
+          "turn642721view0",
+          "turn384924view0"
+        ],
+        "observation": "牛师三、互复、变升；巽震克坤、无生体",
+        "computed": {
+          "upper": 8,
+          "lower": 6,
+          "moving": 3,
+          "changed_upper": 8,
+          "changed_lower": 5,
+          "mutual_upper": 8,
+          "mutual_lower": 4
+        },
+        "scope": "同叙事新增早期版本见证，非独立事件或效验"
+      },
+      "recheck_B223": {
+        "trigger": "牛鸣声极悲",
+        "target": "该牛",
+        "method": "object_direction_hour",
+        "actual": {
+          "upper": "坤",
+          "lower": "坎",
+          "moving": 3,
+          "changed": [
+            "坤",
+            "巽"
+          ],
+          "total": 21
+        },
+        "alternative": {
+          "kind": "若误将口出之声兑当端法上卦",
+          "upper": "兑",
+          "lower": "坎",
+          "moving": 3,
+          "changed": [
+            "兑",
+            "巽"
+          ],
+          "total": 15
+        },
+        "refs": [
+          "turn257101view1",
+          "turn257101view2",
+          "turn914004view6"
+        ],
+        "scope": "声音情态为触发，牛种坤为实际输入；替代仅反事实"
+      },
+      "recheck_B226": {
+        "audit": "docs/JIBEN-CASE-COLLATION-B226.json",
+        "locator": "季本537–539/CADAL253；文明27–28；庆应14",
+        "sourceIds": [
+          "MH-S-0308",
+          "MH-S-0450",
+          "MH-S-0004",
+          "MH-S-0036"
+        ],
+        "scope": "既有叙事同源候选；原始输入复算，非新例或独立效验",
+        "variant": "季本两录均后20日，买者三/二；庆应一人，文明仅有人；人数不是事前断语"
+      },
+      "recheck_B313": {
+        "target": "二十一日内该牛遭屠杀",
+        "feedback": [
+          {
+            "source": "MH-S-0006",
+            "status": "explicit",
+            "detail": "二十日买并杀以犒众"
+          },
+          {
+            "source": "MH-S-0308",
+            "status": "precursor",
+            "detail": "二十日买牛牵以犒匠众，屠杀未明说"
+          },
+          {
+            "source": "MH-S-0348",
+            "status": "explicit",
+            "detail": "二十日买并杀以犒众"
+          }
+        ],
+        "note": "季本目的可暗示屠宰但不作明确完成记录；三人非原断。",
+        "audit": "docs/CASE-PREDICATE-FEEDBACK-STATE-B313.json"
+      }
+    },
+    {
+      "id": "MH-C-0010",
+      "title": "鸡悲鸣占",
+      "method": "object_direction_hour",
+      "input": [
+        5,
+        1,
+        4
+      ],
+      "source_id": "MH-S-0006",
+      "loc": "卷一 雞悲鳴占",
+      "witness_status": "transcription_and_image_verified",
+      "expected": {
+        "upper": 5,
+        "lower": 1,
+        "moving": 4,
+        "changed_upper": 1,
+        "changed_lower": 1,
+        "mutual_upper": 3,
+        "mutual_lower": 2
+      },
+      "computed": {
+        "upper": 5,
+        "lower": 1,
+        "moving": 4,
+        "changed_upper": 1,
+        "changed_lower": 1,
+        "mutual_upper": 3,
+        "mutual_lower": 2
+      },
+      "total": 10,
+      "comparison": "compare only explicitly stated or implied by named hexagrams; null = not stated",
+      "discrepancies": [],
+      "calculation_match": true,
+      "historical_event_verified": false,
+      "predictive_efficacy": "not_assessed",
+      "additional_witness_B011": {
+        "source_id": "MH-S-0004",
+        "loc": "卷一印页17 / PDF29",
+        "status": "image_verified_computation",
+        "recomputed": {
+          "upper": 5,
+          "lower": 1,
+          "moving": 4,
+          "changed_upper": 1,
+          "changed_lower": 1,
+          "mutual_upper": 3,
+          "mutual_lower": 2
+        }
+      },
+      "recheck_B132": {
+        "formal": {
+          "id": "MH-C-0010",
+          "title": "鸡悲鸣占",
+          "moving": 4,
+          "body": "乾",
+          "roles": {
+            "use": {
+              "trigram": "巽",
+              "relation": "体克"
+            },
+            "bodyMutual": {
+              "trigram": "兑",
+              "relation": "比和"
+            },
+            "useMutual": {
+              "trigram": "离",
+              "relation": "克体"
+            },
+            "changed": {
+              "trigram": "乾",
+              "relation": "比和"
+            }
+          },
+          "indirect": {
+            "useControlsBodyMutual": false,
+            "bodyMutualGeneratesUseMutual": false,
+            "useGeneratesUseMutual": true,
+            "useMutualGeneratesBodyMutual": false
+          }
+        },
+        "scope": "structural relation only"
+      },
+      "recheck_B133": {
+        "formal": {
+          "id": "MH-C-0010",
+          "title": "鸡悲鸣占",
+          "upper": 5,
+          "lower": 1,
+          "moving": 4,
+          "b": "乾",
+          "roles": [
+            {
+              "role": "use",
+              "trigram": "巽",
+              "rel": "体克",
+              "attacked": true
+            },
+            {
+              "role": "bodyMutual",
+              "trigram": "兑",
+              "rel": "比和",
+              "attacked": true
+            },
+            {
+              "role": "useMutual",
+              "trigram": "离",
+              "rel": "克体",
+              "attacked": false
+            },
+            {
+              "role": "changed",
+              "trigram": "乾",
+              "rel": "比和",
+              "attacked": true
+            }
+          ],
+          "scores": {
+            "useOnly": "正",
+            "bodyMutualOnly": "正",
+            "useMutualOnly": "负",
+            "changedOnly": "正",
+            "unanimity": "冲突",
+            "equalVote": "正",
+            "priorityVote": "正",
+            "oneStepAttenuation": "正"
+          },
+          "strictSupport": false,
+          "strictController": true
+        },
+        "scope": "mechanical sensitivity, no rule adopted"
+      },
+      "recheck_B134": {
+        "formal": {
+          "id": "MH-C-0010",
+          "title": "鸡悲鸣占",
+          "body": "乾",
+          "roles": [
+            {
+              "trigram": "巽",
+              "relation": "体克"
+            },
+            {
+              "trigram": "离",
+              "relation": "克体"
+            },
+            {
+              "trigram": "兑",
+              "relation": "比和"
+            },
+            {
+              "trigram": "乾",
+              "relation": "比和"
+            }
+          ],
+          "stage": [
+            {
+              "support": false,
+              "controller": false
+            },
+            {
+              "support": false,
+              "controller": true
+            },
+            {
+              "support": false,
+              "controller": false
+            }
+          ],
+          "support": false,
+          "controller": true,
+          "change": "比和"
+        },
+        "annotation": {
+          "id": "MH-C-0010",
+          "task": "鸡悲鸣",
+          "target": "烹鸡",
+          "prediction": "十日被烹",
+          "narrative": "记载被烹",
+          "test": "末比和仍有凶断；主体与终点必须先定"
+        },
+        "scope": "retrospective textual illustration, no predictive validation"
+      },
+      "recheck_B138": {
+        "formal": {
+          "id": "MH-C-0010",
+          "title": "鸡悲鸣占",
+          "moving": 4,
+          "originalMutual": [
+            "离",
+            "兑"
+          ],
+          "changedMutual": [
+            "乾",
+            "乾"
+          ],
+          "changedHexagram": [
+            "乾",
+            "乾"
+          ],
+          "same": false,
+          "sameUnordered": false,
+          "delta": 2,
+          "changedPure": true
+        },
+        "textObservation": {
+          "id": 10,
+          "pair": [
+            "离",
+            "兑"
+          ],
+          "scope": "鸡悲鸣，变乾；变互纯卦机械值只为对照",
+          "source": "turn647969view6;turn946868view2",
+          "caseId": "MH-C-0010",
+          "originalMatch": true,
+          "changedMatch": false,
+          "tag": "original_only"
+        },
+        "scope": "形式复算；若无textObservation则本轮未重取对应原页"
+      },
+      "recheck_B144": {
+        "formal": {
+          "id": "MH-C-0010",
+          "title": "鸡悲鸣占",
+          "upper": "巽",
+          "lower": "乾",
+          "moving": 4,
+          "body": "乾",
+          "roles": [
+            {
+              "trigram": "巽",
+              "relation": "体克"
+            },
+            {
+              "trigram": "离",
+              "relation": "克体"
+            },
+            {
+              "trigram": "兑",
+              "relation": "比和"
+            },
+            {
+              "trigram": "乾",
+              "relation": "比和"
+            }
+          ],
+          "narrow": false,
+          "broad": false,
+          "directNarrow": true,
+          "directBroad": false,
+          "indirectActive": true
+        },
+        "scope": "formal retrospective; no new case feedback"
+      },
+      "recheck_B159": {
+        "scope": "historical timing endpoint, not efficacy",
+        "data": {
+          "id": "MH-C-0010",
+          "title": "鸡悲鸣占",
+          "origin": "甲申",
+          "total": 10,
+          "civil": {
+            "n": 10,
+            "type": "point"
+          },
+          "keio": {
+            "n": 10,
+            "type": "within"
+          },
+          "feedback": 10,
+          "posture": "unknown",
+          "roleRelation": "克体",
+          "roleTrigrams": [
+            "离"
+          ],
+          "labelSets": {
+            "elementStem": [
+              "丙",
+              "丁"
+            ],
+            "elementBranch": [
+              "巳",
+              "午"
+            ],
+            "trigramBranch": [
+              "午"
+            ]
+          },
+          "dateArithmetic": {
+            "exclusive": {
+              "day": "甲午",
+              "elementStem": false,
+              "elementBranch": true,
+              "trigramBranch": true
+            },
+            "inclusive": {
+              "day": "癸巳",
+              "elementStem": false,
+              "elementBranch": true,
+              "trigramBranch": false
+            }
+          },
+          "windowCounts": {
+            "civil": {
+              "elementStem": 2,
+              "elementBranch": 2,
+              "trigramBranch": 1
+            },
+            "keio": {
+              "elementStem": 2,
+              "elementBranch": 2,
+              "trigramBranch": 1
+            }
+          }
+        }
+      },
+      "recheck_B174": {
+        "source_id": "MH-S-0288",
+        "pages": [
+          6,
+          7
+        ],
+        "receipts": [
+          "turn384924view0",
+          "turn468272view0"
+        ],
+        "observation": "鸡小畜四、互睽、变乾；巽木生离火，如薪助火克乾，非普遍增益系数",
+        "computed": {
+          "upper": 5,
+          "lower": 1,
+          "moving": 4,
+          "changed_upper": 1,
+          "changed_lower": 1,
+          "mutual_upper": 3,
+          "mutual_lower": 2
+        },
+        "scope": "同叙事新增早期版本见证，非独立事件或效验"
+      },
+      "recheck_B223": {
+        "trigger": "鸡鸣声极悲怆",
+        "target": "该鸡",
+        "method": "object_direction_hour",
+        "actual": {
+          "upper": "巽",
+          "lower": "乾",
+          "moving": 4,
+          "changed": [
+            "乾",
+            "乾"
+          ],
+          "total": 10
+        },
+        "alternative": {
+          "kind": "若误将口出之声兑当端法上卦",
+          "upper": "兑",
+          "lower": "乾",
+          "moving": 1,
+          "changed": [
+            "兑",
+            "巽"
+          ],
+          "total": 7
+        },
+        "refs": [
+          "turn277819view3",
+          "turn257101view2",
+          "turn965994view3 L457"
+        ],
+        "scope": "鸟/声类均不必强制作为上卦，实际鸡巽；替代仅反事实"
+      },
+      "recheck_B226": {
+        "audit": "docs/JIBEN-CASE-COLLATION-B226.json",
+        "locator": "季本544–546/CADAL255；文明28；庆应14–15",
+        "sourceIds": [
+          "MH-S-0308",
+          "MH-S-0450",
+          "MH-S-0004",
+          "MH-S-0036"
+        ],
+        "scope": "既有叙事同源候选；原始输入复算，非新例或独立效验",
+        "variant": "叙述十日客至；古引辞惕/扬及庆应疑字保留，未核季本原页"
+      },
+      "recheck_B270": {
+        "receipt": "turn350840view3 L457–467",
+        "scope": "悲声在叙事中为触发，未明确再作独立吉凶外应；不能补造第二观测。",
+        "provenanceAudit": "docs/CLASSICAL-INDICATOR-PROVENANCE-B270.json"
+      },
+      "recheck_B314": {
+        "event": "CHICKEN",
+        "target": "所见该鸡被烹；精确第十日或十日内分别记录",
+        "feedback": [
+          {
+            "source": "MH-S-0006",
+            "status": "class_match_identity_unspecified",
+            "detail": "断第十日；反馈第十日客至有烹鸡，未明确同一只"
+          },
+          {
+            "source": "MH-S-0308",
+            "status": "anaphoric_identity_narrative",
+            "detail": "断十日内；反馈第十日客至，炰而食之，代词语境支持原鸡，未有独立个体标识"
+          },
+          {
+            "source": "MH-S-0348",
+            "status": "class_match_identity_unspecified",
+            "detail": "断第十日；反馈第十日客至有烹鸡，未明确同一只"
+          }
+        ],
+        "note": "代词回指是文本层同一性候选而非独立追踪。客来与吃鸡属附带情节，未明事先断出；第十日与十日内兼容，不等同预测窗口。",
+        "audit": "docs/INTERVENTION-MODALITY-AND-ENTITY-FEEDBACK-B314.json"
+      }
+    },
+    {
+      "id": "MH-C-0011",
+      "title": "枯枝坠地占",
+      "method": "object_direction_hour",
+      "input": [
+        3,
+        2,
+        5
+      ],
+      "source_id": "MH-S-0006",
+      "loc": "卷一 枯枝墜地占",
+      "witness_status": "transcription_and_image_verified",
+      "expected": {
+        "upper": 3,
+        "lower": 2,
+        "moving": 4,
+        "changed_upper": 7,
+        "changed_lower": 2,
+        "mutual_upper": 6,
+        "mutual_lower": 3
+      },
+      "computed": {
+        "upper": 3,
+        "lower": 2,
+        "moving": 4,
+        "changed_upper": 7,
+        "changed_lower": 2,
+        "mutual_upper": 6,
+        "mutual_lower": 3
+      },
+      "total": 10,
+      "comparison": "compare only explicitly stated or implied by named hexagrams; null = not stated",
+      "discrepancies": [],
+      "calculation_match": true,
+      "historical_event_verified": false,
+      "predictive_efficacy": "not_assessed",
+      "additional_witness_B011": {
+        "source_id": "MH-S-0004",
+        "loc": "卷一印页17–18 / PDF29–30",
+        "status": "image_verified_computation",
+        "recomputed": {
+          "upper": 3,
+          "lower": 2,
+          "moving": 4,
+          "changed_upper": 7,
+          "changed_lower": 2,
+          "mutual_upper": 6,
+          "mutual_lower": 3
+        }
+      },
+      "recheck_B132": {
+        "formal": {
+          "id": "MH-C-0011",
+          "title": "枯枝坠地占",
+          "moving": 4,
+          "body": "兑",
+          "roles": {
+            "use": {
+              "trigram": "离",
+              "relation": "克体"
+            },
+            "bodyMutual": {
+              "trigram": "离",
+              "relation": "克体"
+            },
+            "useMutual": {
+              "trigram": "坎",
+              "relation": "体生"
+            },
+            "changed": {
+              "trigram": "艮",
+              "relation": "生体"
+            }
+          },
+          "indirect": {
+            "useControlsBodyMutual": false,
+            "bodyMutualGeneratesUseMutual": false,
+            "useGeneratesUseMutual": false,
+            "useMutualGeneratesBodyMutual": false
+          }
+        },
+        "scope": "structural relation only"
+      },
+      "recheck_B133": {
+        "formal": {
+          "id": "MH-C-0011",
+          "title": "枯枝坠地占",
+          "upper": 3,
+          "lower": 2,
+          "moving": 4,
+          "b": "兑",
+          "roles": [
+            {
+              "role": "use",
+              "trigram": "离",
+              "rel": "克体",
+              "attacked": true
+            },
+            {
+              "role": "bodyMutual",
+              "trigram": "离",
+              "rel": "克体",
+              "attacked": true
+            },
+            {
+              "role": "useMutual",
+              "trigram": "坎",
+              "rel": "体生",
+              "attacked": true
+            },
+            {
+              "role": "changed",
+              "trigram": "艮",
+              "rel": "生体",
+              "attacked": false
+            }
+          ],
+          "scores": {
+            "useOnly": "负",
+            "bodyMutualOnly": "负",
+            "useMutualOnly": "负",
+            "changedOnly": "正",
+            "unanimity": "冲突",
+            "equalVote": "负",
+            "priorityVote": "负",
+            "oneStepAttenuation": "负"
+          },
+          "strictSupport": true,
+          "strictController": true
+        },
+        "scope": "mechanical sensitivity, no rule adopted"
+      },
+      "recheck_B134": {
+        "formal": {
+          "id": "MH-C-0011",
+          "title": "枯枝坠地占",
+          "body": "兑",
+          "roles": [
+            {
+              "trigram": "离",
+              "relation": "克体"
+            },
+            {
+              "trigram": "坎",
+              "relation": "体生"
+            },
+            {
+              "trigram": "离",
+              "relation": "克体"
+            },
+            {
+              "trigram": "艮",
+              "relation": "生体"
+            }
+          ],
+          "stage": [
+            {
+              "support": false,
+              "controller": true
+            },
+            {
+              "support": false,
+              "controller": true
+            },
+            {
+              "support": true,
+              "controller": false
+            }
+          ],
+          "support": true,
+          "controller": true,
+          "change": "生体"
+        },
+        "annotation": {
+          "id": "MH-C-0011",
+          "task": "枯枝坠地",
+          "target": "原树是否被伐",
+          "prediction": "十日被伐",
+          "narrative": "记载被伐",
+          "test": "变生体但不能据此断原树免伐；对占不吉必救的普遍读法构成反例候选，目标为回顾性，不以另改主体修复"
+        },
+        "scope": "retrospective textual illustration, no predictive validation"
+      },
+      "recheck_B138": {
+        "formal": {
+          "id": "MH-C-0011",
+          "title": "枯枝坠地占",
+          "moving": 4,
+          "originalMutual": [
+            "坎",
+            "离"
+          ],
+          "changedMutual": [
+            "坤",
+            "震"
+          ],
+          "changedHexagram": [
+            "艮",
+            "兑"
+          ],
+          "same": false,
+          "sameUnordered": false,
+          "delta": 2,
+          "changedPure": false
+        },
+        "textObservation": {
+          "id": 11,
+          "pair": [
+            "坎",
+            "离"
+          ],
+          "scope": "枯枝坠地",
+          "source": "turn647969view6;turn946868view3",
+          "caseId": "MH-C-0011",
+          "originalMatch": true,
+          "changedMatch": false,
+          "tag": "original_only"
+        },
+        "scope": "形式复算；若无textObservation则本轮未重取对应原页"
+      },
+      "recheck_B144": {
+        "formal": {
+          "id": "MH-C-0011",
+          "title": "枯枝坠地占",
+          "upper": "离",
+          "lower": "兑",
+          "moving": 4,
+          "body": "兑",
+          "roles": [
+            {
+              "trigram": "离",
+              "relation": "克体"
+            },
+            {
+              "trigram": "坎",
+              "relation": "体生"
+            },
+            {
+              "trigram": "离",
+              "relation": "克体"
+            },
+            {
+              "trigram": "艮",
+              "relation": "生体"
+            }
+          ],
+          "narrow": false,
+          "broad": false,
+          "directNarrow": false,
+          "directBroad": false,
+          "indirectActive": true
+        },
+        "scope": "formal retrospective; no new case feedback"
+      },
+      "recheck_B159": {
+        "scope": "historical timing endpoint, not efficacy",
+        "data": {
+          "id": "MH-C-0011",
+          "title": "枯枝坠地占",
+          "origin": "戊子",
+          "total": 10,
+          "civil": {
+            "n": 10,
+            "type": "point"
+          },
+          "keio": {
+            "n": 10,
+            "type": "point"
+          },
+          "feedback": 10,
+          "posture": "walking",
+          "roleRelation": "克体",
+          "roleTrigrams": [
+            "离",
+            "离"
+          ],
+          "labelSets": {
+            "elementStem": [
+              "丙",
+              "丁"
+            ],
+            "elementBranch": [
+              "巳",
+              "午"
+            ],
+            "trigramBranch": [
+              "午"
+            ]
+          },
+          "dateArithmetic": {
+            "exclusive": {
+              "day": "戊戌",
+              "elementStem": false,
+              "elementBranch": false,
+              "trigramBranch": false
+            },
+            "inclusive": {
+              "day": "丁酉",
+              "elementStem": true,
+              "elementBranch": false,
+              "trigramBranch": false
+            }
+          },
+          "windowCounts": {
+            "civil": {
+              "elementStem": 2,
+              "elementBranch": 2,
+              "trigramBranch": 1
+            },
+            "keio": {
+              "elementStem": 2,
+              "elementBranch": 2,
+              "trigramBranch": 1
+            }
+          }
+        }
+      },
+      "recheck_B174": {
+        "source_id": "MH-S-0288",
+        "pages": [
+          7,
+          8
+        ],
+        "receipts": [
+          "turn468272view0",
+          "turn961333view0"
+        ],
+        "observation": "枯枝睽四、互既济、变损；原用离克体兑，睽损名取伤残象",
+        "computed": {
+          "upper": 3,
+          "lower": 2,
+          "moving": 4,
+          "changed_upper": 7,
+          "changed_lower": 2,
+          "mutual_upper": 6,
+          "mutual_lower": 3
+        },
+        "scope": "同叙事新增早期版本见证，非独立事件或效验"
+      },
+      "recheck_B223": {
+        "trigger": "无风而枯枝自坠",
+        "target": "树",
+        "method": "object_direction_hour",
+        "actual": {
+          "upper": "离",
+          "lower": "兑",
+          "moving": 4,
+          "changed": [
+            "艮",
+            "兑"
+          ],
+          "total": 10
+        },
+        "alternative": {
+          "kind": "若按一般树类震取上卦",
+          "upper": "震",
+          "lower": "兑",
+          "moving": 5,
+          "changed": [
+            "兑",
+            "兑"
+          ],
+          "total": 11
+        },
+        "refs": [
+          "turn277819view3",
+          "turn277819view5",
+          "turn965994view3 L465"
+        ],
+        "scope": "触发是落枝，实际上卦槁木离，目标为树；不得自动由树一般类象覆盖枯槁条件"
+      },
+      "recheck_B226": {
+        "audit": "docs/JIBEN-CASE-COLLATION-B226.json",
+        "locator": "季本552–554/CADAL258；文明28–29；庆应15",
+        "sourceIds": [
+          "MH-S-0308",
+          "MH-S-0450",
+          "MH-S-0004",
+          "MH-S-0036"
+        ],
+        "scope": "既有叙事同源候选；原始输入复算，非新例或独立效验",
+        "variant": "主录欲伐、CADAL砍伐、文明伐树、庆应欲伐；元夫为后述匠名/字，不是事前明确预言"
+      },
+      "recheck_B270": {
+        "receipt": "turn350840view3 L457–467",
+        "scope": "枯枝为起卦对象及树况，原文并非单凭卦得知树已枯。匠者名字系后叙，不回填原预测。",
+        "provenanceAudit": "docs/CLASSICAL-INDICATOR-PROVENANCE-B270.json"
+      },
+      "recheck_B313": {
+        "target": "该树十日当伐",
+        "feedback": [
+          {
+            "source": "MH-S-0006",
+            "status": "explicit",
+            "detail": "十日伐树"
+          },
+          {
+            "source": "MH-S-0308",
+            "status": "intention",
+            "detail": "十日有人欲伐"
+          },
+          {
+            "source": "MH-S-0348",
+            "status": "explicit",
+            "detail": "十日伐树"
+          }
+        ],
+        "note": "意向不是执行；未记录执行不等于明确没有伐。匠名/字是反馈附加，所引爻辞不等于事前明确姓名断语。",
+        "audit": "docs/CASE-PREDICATE-FEEDBACK-STATE-B313.json"
+      }
+    },
+    {
+      "id": "MH-C-0012",
+      "title": "起屋加姓（王）",
+      "method": "datetime_name",
+      "input": [
+        3,
+        12,
+        1,
+        7,
+        4
+      ],
+      "source_id": "MH-S-0006",
+      "loc": "卷二 起卦加數例",
+      "witness_status": "transcription_only",
+      "expected": {
+        "upper": 4,
+        "lower": 3,
+        "moving": 1,
+        "changed_upper": 4,
+        "changed_lower": 4,
+        "mutual_upper": 2,
+        "mutual_lower": 5
+      },
+      "computed": {
+        "upper": 4,
+        "lower": 3,
+        "moving": 3,
+        "changed_upper": 4,
+        "changed_lower": 4,
+        "mutual_upper": 2,
+        "mutual_lower": 5
+      },
+      "total": 27,
+      "comparison": "compare only explicitly stated or implied by named hexagrams; null = not stated",
+      "discrepancies": [
+        "moving"
+      ],
+      "calculation_match": false,
+      "historical_event_verified": false,
+      "predictive_efficacy": "not_assessed",
+      "note": "原文余三却称初爻，丰变震对应三爻动而非初爻。保留原称初爻，不改写。",
+      "recheck_B051": {
+        "source_id": "MH-S-0006",
+        "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+        "lines": "652–659",
+        "receipt": "turn208935view5",
+        "computed": {
+          "main": {
+            "upper": "震",
+            "lower": "离"
+          },
+          "total": 27,
+          "remainder": 3,
+          "first": {
+            "upper": "震",
+            "lower": "艮"
+          },
+          "third": {
+            "upper": "震",
+            "lower": "震"
+          },
+          "ordinary_mutual": {
+            "upper": "兑",
+            "lower": "巽"
+          }
+        },
+        "limits": "电子录文内部冲突，未核古本或效验。"
+      },
+      "recheck_B133": {
+        "formal": {
+          "id": "MH-C-0012",
+          "title": "起屋加姓（王）",
+          "upper": 4,
+          "lower": 3,
+          "moving": 3,
+          "b": "震",
+          "roles": [
+            {
+              "role": "use",
+              "trigram": "离",
+              "rel": "体生",
+              "attacked": false
+            },
+            {
+              "role": "bodyMutual",
+              "trigram": "兑",
+              "rel": "克体",
+              "attacked": true
+            },
+            {
+              "role": "useMutual",
+              "trigram": "巽",
+              "rel": "比和",
+              "attacked": true
+            },
+            {
+              "role": "changed",
+              "trigram": "震",
+              "rel": "比和",
+              "attacked": true
+            }
+          ],
+          "scores": {
+            "useOnly": "负",
+            "bodyMutualOnly": "负",
+            "useMutualOnly": "正",
+            "changedOnly": "正",
+            "unanimity": "冲突",
+            "equalVote": "平",
+            "priorityVote": "负",
+            "oneStepAttenuation": "负"
+          },
+          "strictSupport": false,
+          "strictController": true
+        },
+        "scope": "mechanical sensitivity, no rule adopted"
+      },
+      "recheck_B134": {
+        "formal": {
+          "id": "MH-C-0012",
+          "title": "起屋加姓（王）",
+          "body": "震",
+          "roles": [
+            {
+              "trigram": "离",
+              "relation": "体生"
+            },
+            {
+              "trigram": "兑",
+              "relation": "克体"
+            },
+            {
+              "trigram": "巽",
+              "relation": "比和"
+            },
+            {
+              "trigram": "震",
+              "relation": "比和"
+            }
+          ],
+          "stage": [
+            {
+              "support": false,
+              "controller": false
+            },
+            {
+              "support": false,
+              "controller": true
+            },
+            {
+              "support": false,
+              "controller": false
+            }
+          ],
+          "support": false,
+          "controller": true,
+          "change": "比和"
+        },
+        "scope": "retrospective textual illustration, no predictive validation"
+      },
+      "recheck_B138": {
+        "formal": {
+          "id": "MH-C-0012",
+          "title": "起屋加姓（王）",
+          "moving": 3,
+          "originalMutual": [
+            "兑",
+            "巽"
+          ],
+          "changedMutual": [
+            "坎",
+            "艮"
+          ],
+          "changedHexagram": [
+            "震",
+            "震"
+          ],
+          "same": false,
+          "sameUnordered": false,
+          "delta": 2,
+          "changedPure": false
+        },
+        "scope": "形式复算；若无textObservation则本轮未重取对应原页"
+      },
+      "recheck_B144": {
+        "formal": {
+          "id": "MH-C-0012",
+          "title": "起屋加姓（王）",
+          "upper": "震",
+          "lower": "离",
+          "moving": 3,
+          "body": "震",
+          "roles": [
+            {
+              "trigram": "离",
+              "relation": "体生"
+            },
+            {
+              "trigram": "兑",
+              "relation": "克体"
+            },
+            {
+              "trigram": "巽",
+              "relation": "比和"
+            },
+            {
+              "trigram": "震",
+              "relation": "比和"
+            }
+          ],
+          "narrow": false,
+          "broad": false,
+          "directNarrow": true,
+          "directBroad": false,
+          "indirectActive": true
+        },
+        "scope": "formal retrospective; no new case feedback"
+      },
+      "recheck_B218": {
+        "source": "MH-S-0004",
+        "receipts": [
+          "turn646425view2",
+          "turn944758view3",
+          "turn944758view4"
+        ],
+        "formal": {
+          "id": "MH-C-0012",
+          "name": "王",
+          "stroke": 4,
+          "upperSum": 20,
+          "total": 27,
+          "stated": 22,
+          "main": [
+            4,
+            3
+          ],
+          "moving": 3,
+          "mutual": [
+            2,
+            5
+          ],
+          "changed": [
+            4,
+            4
+          ],
+          "changedMutual": [
+            6,
+            7
+          ],
+          "body": 4,
+          "use": 3,
+          "roles": [
+            {
+              "trigram": "离",
+              "relation": "体生"
+            },
+            {
+              "trigram": "兑",
+              "relation": "克体"
+            },
+            {
+              "trigram": "巽",
+              "relation": "比和"
+            },
+            {
+              "trigram": "震",
+              "relation": "比和"
+            }
+          ],
+          "sixSum": 22
+        },
+        "scope": "原图实际复核、形式计算；非独立占验",
+        "correction": {
+          "id": "MH-C-0012",
+          "prior": "B051维基余三为初爻",
+          "current": "文明印41相应文字零三为爻，无初字；数字及卦变均支持三爻。",
+          "receipt": "turn646425view2; turn944758view0 L652",
+          "limit": "维基错误候选局限该录文，不能归因或裁其他古本；旧expected保留"
+        }
+      },
+      "recheck_B315": {
+        "id": "MH-C-0012",
+        "event": "HOUSE-WANG",
+        "cluster": "HOUSE-SAME-TIME",
+        "claims": [
+          "财耗、家庭争执、特定年月财益、长子助力",
+          "二十二年后火焚"
+        ],
+        "observations": [
+          "篇首合称三家皆验",
+          "王家段无逐项事后叙述"
+        ],
+        "status": "aggregate_only",
+        "limit": "时间起点及毁损程度尚待规定；现有文本不能核二十二年实际火灾。",
+        "sources": [
+          "MH-S-0006",
+          "MH-S-0442"
+        ],
+        "audit": "docs/CASE-FEEDBACK-COVERAGE-MATRIX-B315.json"
+      }
+    },
+    {
+      "id": "MH-C-0013",
+      "title": "起屋加姓（田）",
+      "method": "datetime_name",
+      "input": [
+        3,
+        12,
+        1,
+        7,
+        6
+      ],
+      "source_id": "MH-S-0006",
+      "loc": "卷二 起卦加數例",
+      "witness_status": "transcription_only",
+      "expected": {
+        "upper": 6,
+        "lower": 5,
+        "moving": null,
+        "changed_upper": 8,
+        "changed_lower": 5,
+        "mutual_upper": 3,
+        "mutual_lower": 2
+      },
+      "computed": {
+        "upper": 6,
+        "lower": 5,
+        "moving": 5,
+        "changed_upper": 8,
+        "changed_lower": 5,
+        "mutual_upper": 3,
+        "mutual_lower": 2
+      },
+      "total": 29,
+      "comparison": "compare only explicitly stated or implied by named hexagrams; null = not stated",
+      "discrepancies": [],
+      "calculation_match": true,
+      "historical_event_verified": false,
+      "predictive_efficacy": "not_assessed",
+      "recheck_B133": {
+        "formal": {
+          "id": "MH-C-0013",
+          "title": "起屋加姓（田）",
+          "upper": 6,
+          "lower": 5,
+          "moving": 5,
+          "b": "巽",
+          "roles": [
+            {
+              "role": "use",
+              "trigram": "坎",
+              "rel": "生体",
+              "attacked": true
+            },
+            {
+              "role": "bodyMutual",
+              "trigram": "兑",
+              "rel": "克体",
+              "attacked": true
+            },
+            {
+              "role": "useMutual",
+              "trigram": "离",
+              "rel": "体生",
+              "attacked": true
+            },
+            {
+              "role": "changed",
+              "trigram": "坤",
+              "rel": "体克",
+              "attacked": false
+            }
+          ],
+          "scores": {
+            "useOnly": "正",
+            "bodyMutualOnly": "负",
+            "useMutualOnly": "负",
+            "changedOnly": "正",
+            "unanimity": "冲突",
+            "equalVote": "平",
+            "priorityVote": "平",
+            "oneStepAttenuation": "正"
+          },
+          "strictSupport": true,
+          "strictController": true
+        },
+        "scope": "mechanical sensitivity, no rule adopted"
+      },
+      "recheck_B134": {
+        "formal": {
+          "id": "MH-C-0013",
+          "title": "起屋加姓（田）",
+          "body": "巽",
+          "roles": [
+            {
+              "trigram": "坎",
+              "relation": "生体"
+            },
+            {
+              "trigram": "离",
+              "relation": "体生"
+            },
+            {
+              "trigram": "兑",
+              "relation": "克体"
+            },
+            {
+              "trigram": "坤",
+              "relation": "体克"
+            }
+          ],
+          "stage": [
+            {
+              "support": true,
+              "controller": false
+            },
+            {
+              "support": false,
+              "controller": true
+            },
+            {
+              "support": false,
+              "controller": false
+            }
+          ],
+          "support": true,
+          "controller": true,
+          "change": "体克"
+        },
+        "scope": "retrospective textual illustration, no predictive validation"
+      },
+      "recheck_B138": {
+        "formal": {
+          "id": "MH-C-0013",
+          "title": "起屋加姓（田）",
+          "moving": 5,
+          "originalMutual": [
+            "离",
+            "兑"
+          ],
+          "changedMutual": [
+            "震",
+            "兑"
+          ],
+          "changedHexagram": [
+            "坤",
+            "巽"
+          ],
+          "same": false,
+          "sameUnordered": false,
+          "delta": 1,
+          "changedPure": false
+        },
+        "scope": "形式复算；若无textObservation则本轮未重取对应原页"
+      },
+      "recheck_B144": {
+        "formal": {
+          "id": "MH-C-0013",
+          "title": "起屋加姓（田）",
+          "upper": "坎",
+          "lower": "巽",
+          "moving": 5,
+          "body": "巽",
+          "roles": [
+            {
+              "trigram": "坎",
+              "relation": "生体"
+            },
+            {
+              "trigram": "离",
+              "relation": "体生"
+            },
+            {
+              "trigram": "兑",
+              "relation": "克体"
+            },
+            {
+              "trigram": "坤",
+              "relation": "体克"
+            }
+          ],
+          "narrow": false,
+          "broad": false,
+          "directNarrow": false,
+          "directBroad": false,
+          "indirectActive": true
+        },
+        "scope": "formal retrospective; no new case feedback"
+      },
+      "recheck_B218": {
+        "source": "MH-S-0004",
+        "receipts": [
+          "turn646425view2",
+          "turn944758view3",
+          "turn944758view4"
+        ],
+        "formal": {
+          "id": "MH-C-0013",
+          "name": "田",
+          "stroke": 6,
+          "upperSum": 22,
+          "total": 29,
+          "stated": 29,
+          "main": [
+            6,
+            5
+          ],
+          "moving": 5,
+          "mutual": [
+            3,
+            2
+          ],
+          "changed": [
+            8,
+            5
+          ],
+          "changedMutual": [
+            4,
+            2
+          ],
+          "body": 5,
+          "use": 6,
+          "roles": [
+            {
+              "trigram": "坎",
+              "relation": "生体"
+            },
+            {
+              "trigram": "离",
+              "relation": "体生"
+            },
+            {
+              "trigram": "兑",
+              "relation": "克体"
+            },
+            {
+              "trigram": "坤",
+              "relation": "体克"
+            }
+          ],
+          "sixSum": 29
+        },
+        "scope": "原图实际复核、形式计算；非独立占验",
+        "correction": {
+          "id": "MH-C-0013",
+          "prior": "B105田例坎生體用/巽疑字",
+          "current": "文明印42可读坎生體用也，维基坎生體巽也；两者不静改，前文用卦坎水生也已明关系。",
+          "receipt": "turn944758view3; turn944758view0 L657"
+        }
+      },
+      "recheck_B315": {
+        "id": "MH-C-0013",
+        "event": "HOUSE-TIAN",
+        "cluster": "HOUSE-SAME-TIME",
+        "claims": [
+          "损失忧虑、财益、家宅口舌及发旺",
+          "二十九年后屋毁"
+        ],
+        "observations": [
+          "篇首合称三家皆验",
+          "田家段无逐项事后叙述"
+        ],
+        "status": "aggregate_only",
+        "limit": "不将条件或假设的再二十九年无恙当实际反馈。",
+        "sources": [
+          "MH-S-0006",
+          "MH-S-0442"
+        ],
+        "audit": "docs/CASE-FEEDBACK-COVERAGE-MATRIX-B315.json"
+      }
+    },
+    {
+      "id": "MH-C-0014",
+      "title": "起屋加姓（韩）",
+      "method": "datetime_name",
+      "input": [
+        3,
+        12,
+        1,
+        7,
+        21
+      ],
+      "source_id": "MH-S-0006",
+      "loc": "卷二 起卦加數例",
+      "witness_status": "transcription_only",
+      "expected": {
+        "upper": 5,
+        "lower": 4,
+        "moving": null,
+        "changed_upper": 5,
+        "changed_lower": 2,
+        "mutual_upper": 7,
+        "mutual_lower": 8
+      },
+      "computed": {
+        "upper": 5,
+        "lower": 4,
+        "moving": 2,
+        "changed_upper": 5,
+        "changed_lower": 2,
+        "mutual_upper": 7,
+        "mutual_lower": 8
+      },
+      "total": 44,
+      "comparison": "compare only explicitly stated or implied by named hexagrams; null = not stated",
+      "discrepancies": [],
+      "calculation_match": true,
+      "historical_event_verified": false,
+      "predictive_efficacy": "not_assessed",
+      "note": "按原文韩字21画，3+12+1+21=37, +7=44；计算五巽四震、二爻动。原文称益变中孚，变下兑对应二爻。",
+      "recheck_B133": {
+        "formal": {
+          "id": "MH-C-0014",
+          "title": "起屋加姓（韩）",
+          "upper": 5,
+          "lower": 4,
+          "moving": 2,
+          "b": "巽",
+          "roles": [
+            {
+              "role": "use",
+              "trigram": "震",
+              "rel": "比和",
+              "attacked": true
+            },
+            {
+              "role": "bodyMutual",
+              "trigram": "艮",
+              "rel": "体克",
+              "attacked": true
+            },
+            {
+              "role": "useMutual",
+              "trigram": "坤",
+              "rel": "体克",
+              "attacked": true
+            },
+            {
+              "role": "changed",
+              "trigram": "兑",
+              "rel": "克体",
+              "attacked": false
+            }
+          ],
+          "scores": {
+            "useOnly": "正",
+            "bodyMutualOnly": "正",
+            "useMutualOnly": "正",
+            "changedOnly": "负",
+            "unanimity": "冲突",
+            "equalVote": "正",
+            "priorityVote": "正",
+            "oneStepAttenuation": "正"
+          },
+          "strictSupport": false,
+          "strictController": true
+        },
+        "scope": "mechanical sensitivity, no rule adopted"
+      },
+      "recheck_B134": {
+        "formal": {
+          "id": "MH-C-0014",
+          "title": "起屋加姓（韩）",
+          "body": "巽",
+          "roles": [
+            {
+              "trigram": "震",
+              "relation": "比和"
+            },
+            {
+              "trigram": "艮",
+              "relation": "体克"
+            },
+            {
+              "trigram": "坤",
+              "relation": "体克"
+            },
+            {
+              "trigram": "兑",
+              "relation": "克体"
+            }
+          ],
+          "stage": [
+            {
+              "support": false,
+              "controller": false
+            },
+            {
+              "support": false,
+              "controller": false
+            },
+            {
+              "support": false,
+              "controller": true
+            }
+          ],
+          "support": false,
+          "controller": true,
+          "change": "克体"
+        },
+        "scope": "retrospective textual illustration, no predictive validation"
+      },
+      "recheck_B138": {
+        "formal": {
+          "id": "MH-C-0014",
+          "title": "起屋加姓（韩）",
+          "moving": 2,
+          "originalMutual": [
+            "艮",
+            "坤"
+          ],
+          "changedMutual": [
+            "艮",
+            "震"
+          ],
+          "changedHexagram": [
+            "巽",
+            "兑"
+          ],
+          "same": false,
+          "sameUnordered": false,
+          "delta": 1,
+          "changedPure": false
+        },
+        "scope": "形式复算；若无textObservation则本轮未重取对应原页"
+      },
+      "recheck_B144": {
+        "formal": {
+          "id": "MH-C-0014",
+          "title": "起屋加姓（韩）",
+          "upper": "巽",
+          "lower": "震",
+          "moving": 2,
+          "body": "巽",
+          "roles": [
+            {
+              "trigram": "震",
+              "relation": "比和"
+            },
+            {
+              "trigram": "艮",
+              "relation": "体克"
+            },
+            {
+              "trigram": "坤",
+              "relation": "体克"
+            },
+            {
+              "trigram": "兑",
+              "relation": "克体"
+            }
+          ],
+          "narrow": false,
+          "broad": false,
+          "directNarrow": true,
+          "directBroad": true,
+          "indirectActive": true
+        },
+        "scope": "formal retrospective; no new case feedback"
+      },
+      "recheck_B218": {
+        "source": "MH-S-0004",
+        "receipts": [
+          "turn646425view2",
+          "turn944758view3",
+          "turn944758view4"
+        ],
+        "formal": {
+          "id": "MH-C-0014",
+          "name": "韩",
+          "stroke": 21,
+          "upperSum": 37,
+          "total": 44,
+          "stated": 31,
+          "main": [
+            5,
+            4
+          ],
+          "moving": 2,
+          "mutual": [
+            7,
+            8
+          ],
+          "changed": [
+            5,
+            2
+          ],
+          "changedMutual": [
+            7,
+            4
+          ],
+          "body": 5,
+          "use": 4,
+          "roles": [
+            {
+              "trigram": "震",
+              "relation": "比和"
+            },
+            {
+              "trigram": "艮",
+              "relation": "体克"
+            },
+            {
+              "trigram": "坤",
+              "relation": "体克"
+            },
+            {
+              "trigram": "兑",
+              "relation": "克体"
+            }
+          ],
+          "sixSum": 31
+        },
+        "scope": "原图实际复核、形式计算；非独立占验",
+        "timing": {
+          "base": "寅年（仅地支，不定公历年）",
+          "inclusive": {
+            "k": 31,
+            "branch": "酉"
+          },
+          "strict": {
+            "k": 42,
+            "branch": "申"
+          },
+          "ordinal31": "申",
+          "limit": "按周年偏移与仅年序计数的形式差异；历年边界、何为之后及反馈未明，不采用任何默认"
+        }
+      },
+      "recheck_B315": {
+        "id": "MH-C-0014",
+        "event": "HOUSE-HAN",
+        "cluster": "HOUSE-SAME-TIME",
+        "claims": [
+          "官讼、患病、寅卯时段转佳",
+          "三十一年之后遇申酉年屋毁"
+        ],
+        "observations": [
+          "篇首合称三家皆验",
+          "韩家段无逐项事后叙述"
+        ],
+        "status": "aggregate_only",
+        "limit": "三十一年后另有地支条件；不能将31周年、31年内及下一申酉年混同。",
+        "sources": [
+          "MH-S-0006",
+          "MH-S-0442"
+        ],
+        "audit": "docs/CASE-FEEDBACK-COVERAGE-MATRIX-B315.json"
+      }
+    },
+    {
+      "id": "MH-C-0015",
+      "title": "买香占",
+      "method": "datetime",
+      "input": [
+        10,
+        8,
+        25,
+        7
+      ],
+      "source_id": "MH-S-0004",
+      "loc": "卷五印页11 / PDF199",
+      "witness_status": "image_verified_computation",
+      "expected": {
+        "upper": 3,
+        "lower": 2,
+        "moving": null,
+        "changed_upper": 3,
+        "changed_lower": 4,
+        "mutual_upper": 6,
+        "mutual_lower": 3
+      },
+      "computed": {
+        "upper": 3,
+        "lower": 2,
+        "moving": 2,
+        "changed_upper": 3,
+        "changed_lower": 4,
+        "mutual_upper": 6,
+        "mutual_lower": 3
+      },
+      "total": 50,
+      "comparison": "卦名隐含上下卦及动爻；原文未直接给动爻编号。另核变卦上互坎下互艮。",
+      "discrepancies": [],
+      "calculation_match": true,
+      "historical_event_verified": false,
+      "predictive_efficacy": "not_assessed",
+      "changed_mutual": {
+        "mutual_upper": 6,
+        "mutual_lower": 7
+      },
+      "recheck_B133": {
+        "formal": {
+          "id": "MH-C-0015",
+          "title": "买香占",
+          "upper": 3,
+          "lower": 2,
+          "moving": 2,
+          "b": "离",
+          "roles": [
+            {
+              "role": "use",
+              "trigram": "兑",
+              "rel": "体克",
+              "attacked": true
+            },
+            {
+              "role": "bodyMutual",
+              "trigram": "坎",
+              "rel": "克体",
+              "attacked": false
+            },
+            {
+              "role": "useMutual",
+              "trigram": "离",
+              "rel": "比和",
+              "attacked": true
+            },
+            {
+              "role": "changed",
+              "trigram": "震",
+              "rel": "生体",
+              "attacked": true
+            }
+          ],
+          "scores": {
+            "useOnly": "正",
+            "bodyMutualOnly": "负",
+            "useMutualOnly": "正",
+            "changedOnly": "正",
+            "unanimity": "冲突",
+            "equalVote": "正",
+            "priorityVote": "正",
+            "oneStepAttenuation": "正"
+          },
+          "strictSupport": true,
+          "strictController": true
+        },
+        "scope": "mechanical sensitivity, no rule adopted"
+      },
+      "recheck_B134": {
+        "formal": {
+          "id": "MH-C-0015",
+          "title": "买香占",
+          "body": "离",
+          "roles": [
+            {
+              "trigram": "兑",
+              "relation": "体克"
+            },
+            {
+              "trigram": "坎",
+              "relation": "克体"
+            },
+            {
+              "trigram": "离",
+              "relation": "比和"
+            },
+            {
+              "trigram": "震",
+              "relation": "生体"
+            }
+          ],
+          "stage": [
+            {
+              "support": false,
+              "controller": false
+            },
+            {
+              "support": false,
+              "controller": true
+            },
+            {
+              "support": true,
+              "controller": false
+            }
+          ],
+          "support": true,
+          "controller": true,
+          "change": "生体"
+        },
+        "scope": "retrospective textual illustration, no predictive validation"
+      },
+      "recheck_B138": {
+        "formal": {
+          "id": "MH-C-0015",
+          "title": "买香占",
+          "moving": 2,
+          "originalMutual": [
+            "坎",
+            "离"
+          ],
+          "changedMutual": [
+            "坎",
+            "艮"
+          ],
+          "changedHexagram": [
+            "离",
+            "震"
+          ],
+          "same": false,
+          "sameUnordered": false,
+          "delta": 1,
+          "changedPure": false
+        },
+        "scope": "本轮原页明确双源，复算年月日时"
+      },
+      "recheck_B144": {
+        "formal": {
+          "id": "MH-C-0015",
+          "title": "买香占",
+          "upper": "离",
+          "lower": "兑",
+          "moving": 2,
+          "body": "离",
+          "roles": [
+            {
+              "trigram": "兑",
+              "relation": "体克"
+            },
+            {
+              "trigram": "坎",
+              "relation": "克体"
+            },
+            {
+              "trigram": "离",
+              "relation": "比和"
+            },
+            {
+              "trigram": "震",
+              "relation": "生体"
+            }
+          ],
+          "narrow": false,
+          "broad": false,
+          "directNarrow": true,
+          "directBroad": false,
+          "indirectActive": true
+        },
+        "scope": "formal retrospective; no new case feedback"
+      },
+      "recheck_B172": {
+        "source_id": "MH-S-0244",
+        "physicalPages": [
+          42,
+          43
+        ],
+        "receipts": [
+          "turn576207view0",
+          "turn711302view2"
+        ],
+        "observation": "沈香占年月日时叙事及本卦火泽睽、变火雷噬嗑、互水火既济、变互水山蹇图，变爻旁标与二爻相符。古例既有计算匹配，不登记新占例；新增1888后出图文见证。细字暂读，不以图中标注反填文明底本。",
+        "computed": {
+          "upper": 3,
+          "lower": 2,
+          "moving": 2,
+          "changed_upper": 3,
+          "changed_lower": 4,
+          "mutual_upper": 6,
+          "mutual_lower": 3,
+          "changed_mutual_upper": 6,
+          "changed_mutual_lower": 7
+        },
+        "scope": "历史文本再见证，非独立事件、非效验。"
+      },
+      "recheck_B218": {
+        "source": "MH-S-0004",
+        "receipt": "turn944758view7",
+        "formal": {
+          "id": "MH-C-0015",
+          "main": [
+            3,
+            2
+          ],
+          "moving": 2,
+          "mutual": [
+            6,
+            3
+          ],
+          "changed": [
+            3,
+            4
+          ],
+          "changedMutual": [
+            6,
+            7
+          ],
+          "body": 3,
+          "use": 2,
+          "roles": [
+            {
+              "trigram": "兑",
+              "relation": "体克"
+            },
+            {
+              "trigram": "坎",
+              "relation": "克体"
+            },
+            {
+              "trigram": "离",
+              "relation": "比和"
+            },
+            {
+              "trigram": "震",
+              "relation": "生体"
+            }
+          ],
+          "sixSum": 21,
+          "lineRole": "无明引动爻；原文明确本互及变互"
+        },
+        "scope": "既有物性例复核，反馈叙事非独立材料检验"
+      },
+      "recheck_B315": {
+        "id": "MH-C-0015",
+        "event": "INCENSE",
+        "cluster": "INCENSE",
+        "claims": [
+          {
+            "key": "authenticity",
+            "target": "当时所售香并非真沉香",
+            "status": "reported_indirect_support",
+            "observed": "半月后宾朋转述另一场合的香伪且不香；询问后叙称同一卖者",
+            "limit": "未证明同一批次、同一实物；无材质鉴定或样品追踪"
+          },
+          {
+            "key": "manufacturing",
+            "target": "久阴木材经汤药煮制（原文为疑测）",
+            "status": "unverified_specific_hypothesis",
+            "observed": "仅原断与末尾解释；没有独立制法查证",
+            "limit": "香不香或伪香不推出特定工艺"
+          },
+          {
+            "key": "seller",
+            "target": "询问后验证卖者身份",
+            "status": "narrative_identity_report",
+            "observed": "记所问果是杨客",
+            "limit": "问询前虽称已知但未独立封存具体身份断语；属叙事内身份线索，不算独立先验命中"
+          },
+          {
+            "key": "lag",
+            "target": "半月后",
+            "status": "observed_followup_not_prediction",
+            "observed": "叙事后续时间",
+            "limit": "并非事先预言的应期"
+          }
+        ],
+        "status": "partial_indirect_feedback",
+        "sources": [
+          "MH-S-0004",
+          "MH-S-0633"
+        ],
+        "audit": "docs/CASE-FEEDBACK-COVERAGE-MATRIX-B315.json"
+      },
+      "recheck_B454": {
+        "audit": "docs/FAN-ANALOGY-AND-INCENSE-MATERIAL-EVIDENCE-B454.json",
+        "scope": "material_context_and_textual_boundaries_only",
+        "sources": [
+          "MH-S-0004",
+          "MH-S-0633",
+          "MH-S-0877"
+        ],
+        "finding": "陈氏香谱沉香修治水煮记载，不能据加工单断材质；水泽/西泽异文、香坠触发及时间数分开；继承B315非同样品与工艺未证，不改computed、历史事件及效验状态。"
+      }
+    }
+  ]
+}

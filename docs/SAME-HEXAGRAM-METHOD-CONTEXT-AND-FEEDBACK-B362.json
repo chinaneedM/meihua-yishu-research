@@ -1,0 +1,487 @@
+{
+  "schema": "meihua-same-hexagram-method-context-and-feedback-b362",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "35007f120ef0811282dccdd5e45ba91d3e3d2f47",
+    "tree": "9ca39c1dae99891315989ecc8191c81052c5ee0d",
+    "ci": [
+      49344684515,
+      49344684514
+    ],
+    "recovery_job": 151849171785,
+    "bindings": 8,
+    "paths": 795,
+    "query": [
+      1119,
+      1341
+    ],
+    "open_prs": 0,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "priorDependencies": [
+    "B217",
+    "B225",
+    "B278",
+    "B309",
+    "B361"
+  ],
+  "images": [
+    {
+      "source": "MH-S-0004",
+      "zero": 23,
+      "ref": "turn511726view0",
+      "scope": "冬夕酉时一声后五声、令勿言"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 24,
+      "ref": "turn511726view1",
+      "scope": "三乾二巽、锄/斧二断、明确果借斧"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 26,
+      "ref": "turn511726view2",
+      "scope": "先天总括，老人往巽方、包无鱼凶、10半5"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 56,
+      "ref": "turn511726view3",
+      "scope": "先后天论：后天加时与近远应期"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 11,
+      "ref": "turn511726view4",
+      "scope": "缓言、二乾二巽、初断锄"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 12,
+      "ref": "turn511726view5",
+      "scope": "改断斧及问故，未见明文揭晓物名的反馈句"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 13,
+      "ref": "turn511726view6",
+      "scope": "老人从巽方来，鱼前字似有，五日叙述"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 19,
+      "ref": "turn511726view7",
+      "scope": "先后天论右面；左首叠贴遮字"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 20,
+      "ref": "turn511726view8",
+      "scope": "重复右面，左面先天数及加时续文"
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "ref": "turn606833view0",
+      "loc": "卷一412–439"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn606833view2",
+      "loc": "卷二203–206"
+    },
+    {
+      "source": "MH-S-0400",
+      "ref": "turn134521view4",
+      "loc": "L118–136"
+    }
+  ],
+  "pair": [
+    {
+      "id": "MH-C-0003",
+      "title": "邻夜叩门借物占",
+      "input": [
+        1,
+        5,
+        10
+      ],
+      "method": "two_sound_groups",
+      "total": 16,
+      "computed": {
+        "upper": 1,
+        "lower": 5,
+        "moving": 4,
+        "changed_upper": 5,
+        "changed_lower": 5,
+        "mutual_upper": 1,
+        "mutual_lower": 1
+      },
+      "structureKey": "{\"upper\":1,\"lower\":5,\"moving\":4,\"changed_upper\":5,\"changed_lower\":5,\"mutual_upper\":1,\"mutual_lower\":1}",
+      "target": "borrowed_object_identity",
+      "methodClass": "先天",
+      "before": [
+        "冬夕",
+        "酉时",
+        "拥炉",
+        "两段敲门",
+        "来者明说借物"
+      ],
+      "explicitLine": false,
+      "claims": [
+        {
+          "speaker": "子",
+          "endpoint": "borrowed_object_identity",
+          "value": "锄"
+        },
+        {
+          "speaker": "先生",
+          "endpoint": "borrowed_object_identity",
+          "value": "斧"
+        }
+      ],
+      "feedback": {
+        "civil": "明确叙称借斧",
+        "keio": "未见明示揭晓反馈句，改断后接问故",
+        "independent": null
+      },
+      "verified": false
+    },
+    {
+      "id": "MH-C-0007",
+      "title": "老人有忧色占",
+      "input": [
+        1,
+        5,
+        4
+      ],
+      "method": "object_direction_hour",
+      "total": 10,
+      "computed": {
+        "upper": 1,
+        "lower": 5,
+        "moving": 4,
+        "changed_upper": 5,
+        "changed_lower": 5,
+        "mutual_upper": 1,
+        "mutual_lower": 1
+      },
+      "structureKey": "{\"upper\":1,\"lower\":5,\"moving\":4,\"changed_upper\":5,\"changed_lower\":5,\"mutual_upper\":1,\"mutual_lower\":1}",
+      "target": "adverse_event_within_window",
+      "methodClass": "后天",
+      "before": [
+        "己丑日",
+        "卯时",
+        "占者途中行",
+        "老人忧色",
+        "巽方（去向/来向异文）"
+      ],
+      "explicitLine": true,
+      "claims": [
+        {
+          "speaker": "先生",
+          "endpoint": "adverse_event_within_window",
+          "value": "重祸",
+          "windowDays": 5
+        }
+      ],
+      "feedback": {
+        "civil": "叙称第五日因鱼骨而终",
+        "keio": "同类叙述",
+        "independent": null
+      },
+      "verified": false
+    }
+  ],
+  "variants": [
+    {
+      "field": "金木计数",
+      "civil": "三乾金二巽木",
+      "keio": "二乾金二巽木二體而已",
+      "status": "B225旧异文重核；不裁槽位"
+    },
+    {
+      "field": "所借物名披露",
+      "civil": "令勿言",
+      "keio": "令緩言所借（缓字暂读）",
+      "status": "不证明现实盲法"
+    },
+    {
+      "field": "借物反馈",
+      "civil": "聞之果借斧",
+      "keio": null,
+      "status": "现查物理12–13改断后直接问故；非反馈反证，B309旧范围"
+    },
+    {
+      "field": "老人方向",
+      "civil": "往巽方",
+      "keio": "從巽方來",
+      "status": "去向与来源不可互换，原叙事皆取巽"
+    },
+    {
+      "field": "姤九四",
+      "civil": "包無魚凶",
+      "keio": "包〔似有〕魚起凶",
+      "canonical": "包无魚，起凶",
+      "status": "鱼前手写字不强定；B217旧疑"
+    },
+    {
+      "field": "后天加时",
+      "civil": "後天起卦定爻必加時而後可",
+      "keio": "後天卦之爻既定必加以時而後可也（句读暂定）",
+      "status": "两本均反对不加时；非全部方法共用一加时规则"
+    }
+  ],
+  "projections": [
+    {
+      "id": "G1",
+      "fields": [
+        "structureKey"
+      ],
+      "equal": true,
+      "limit": "无法区分占法、时数、目标"
+    },
+    {
+      "id": "G2",
+      "fields": [
+        "structureKey",
+        "total"
+      ],
+      "equal": false,
+      "limit": "可区别两记录但不能反推方法或任务"
+    },
+    {
+      "id": "G3",
+      "fields": [
+        "structureKey",
+        "method"
+      ],
+      "equal": false,
+      "limit": "方法标记不产生现场事实"
+    },
+    {
+      "id": "G4",
+      "fields": [
+        "structureKey",
+        "target"
+      ],
+      "equal": false,
+      "limit": "输出类型可区别但不保证断语正确"
+    }
+  ],
+  "cross": [
+    {
+      "method": "two_sound_groups",
+      "target": "borrowed_object_identity",
+      "hour": 4,
+      "total": 10,
+      "moving": 4,
+      "sameAsObserved": false,
+      "status": "synthetic_counterfactual",
+      "forecast": null
+    },
+    {
+      "method": "two_sound_groups",
+      "target": "borrowed_object_identity",
+      "hour": 10,
+      "total": 16,
+      "moving": 4,
+      "sameAsObserved": true,
+      "status": "observed_input",
+      "forecast": null
+    },
+    {
+      "method": "object_direction_hour",
+      "target": "adverse_event_within_window",
+      "hour": 4,
+      "total": 10,
+      "moving": 4,
+      "sameAsObserved": true,
+      "status": "observed_input",
+      "forecast": null
+    },
+    {
+      "method": "object_direction_hour",
+      "target": "adverse_event_within_window",
+      "hour": 10,
+      "total": 16,
+      "moving": 4,
+      "sameAsObserved": false,
+      "status": "synthetic_counterfactual",
+      "forecast": null
+    }
+  ],
+  "timing": [
+    {
+      "id": "T1",
+      "case": "MH-C-0003",
+      "total": 16,
+      "observerState": "拥炉，具体坐立未明",
+      "task": "物名",
+      "applicable": false,
+      "day": null
+    },
+    {
+      "id": "T2",
+      "case": "MH-C-0007",
+      "total": 10,
+      "observerState": "途中行",
+      "task": "期限",
+      "applicable": true,
+      "day": 5
+    },
+    {
+      "id": "T3",
+      "case": "synthetic",
+      "total": 16,
+      "observerState": "假设行",
+      "task": "假设期限",
+      "applicable": null,
+      "day": 8
+    },
+    {
+      "id": "T4",
+      "case": "synthetic",
+      "total": 10,
+      "observerState": "假设立",
+      "task": "假设期限",
+      "applicable": null,
+      "day": 10
+    }
+  ],
+  "predChecks": [
+    {
+      "id": "P1",
+      "endpoint": "borrowed_object_identity",
+      "prediction": "锄",
+      "civilOutcome": "斧",
+      "civilNarrativeMatch": false,
+      "keioOutcome": null,
+      "keioNarrativeMatch": null
+    },
+    {
+      "id": "P2",
+      "endpoint": "borrowed_object_identity",
+      "prediction": "斧",
+      "civilOutcome": "斧",
+      "civilNarrativeMatch": true,
+      "keioOutcome": null,
+      "keioNarrativeMatch": null
+    },
+    {
+      "id": "P3",
+      "endpoint": "adverse_event_within_window",
+      "prediction": "五日内重祸",
+      "civilOutcome": "叙称第五日严重事件",
+      "civilNarrativeMatch": "compatible_in_text",
+      "keioOutcome": "同类叙述",
+      "keioNarrativeMatch": "compatible_in_text"
+    },
+    {
+      "id": "P4",
+      "endpoint": "specific_cause",
+      "prediction": null,
+      "civilOutcome": "叙称鱼骨梗塞",
+      "civilNarrativeMatch": null,
+      "keioOutcome": "同类叙述",
+      "keioNarrativeMatch": null
+    }
+  ],
+  "findings": [
+    "同结构与两组原输入已见B225，本轮按起卦方法、任务端点、现场信息、预测者及反馈版本分列；交叉时数在两个方法下形式同卦，不证明任一实际场景可交换。",
+    "两本均强调后天加时避免定卦定爻，不能据此将所有方法统一为同一输入合同。原借物未设应期，不能以16自动计算8日；老人半10为5，日的单位和所问任务需原文限定。",
+    "文明借物保留子锄、先生斧及果借斧，庆应改断斧后接问故，当前所见无明确反馈句；旧B309重核，不推原本一定无反馈或现实盲法。",
+    "老人叙事预先说五日内重祸，后述死因不是事前独立断语；引辞鱼字不得自动计作精确命中。两个事件均无独立验证。",
+    "庆应19/20右叶重复，两个PDF索引不同并非两份独立证据；左叶20补足19叠贴部分。"
+  ],
+  "checks": {
+    "actual_js_checks": 18,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "C01",
+        "pass": true
+      },
+      {
+        "id": "C02",
+        "pass": true
+      },
+      {
+        "id": "C03",
+        "pass": true
+      },
+      {
+        "id": "C04",
+        "pass": true
+      },
+      {
+        "id": "C05",
+        "pass": true
+      },
+      {
+        "id": "C06",
+        "pass": true
+      },
+      {
+        "id": "C07",
+        "pass": true
+      },
+      {
+        "id": "C08",
+        "pass": true
+      },
+      {
+        "id": "C09",
+        "pass": true
+      },
+      {
+        "id": "C10",
+        "pass": true
+      },
+      {
+        "id": "C11",
+        "pass": true
+      },
+      {
+        "id": "C12",
+        "pass": true
+      },
+      {
+        "id": "C13",
+        "pass": true
+      },
+      {
+        "id": "C14",
+        "pass": true
+      },
+      {
+        "id": "C15",
+        "pass": true
+      },
+      {
+        "id": "C16",
+        "pass": true
+      },
+      {
+        "id": "C17",
+        "pass": true
+      },
+      {
+        "id": "C18",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "9影像均既有实物页，不算新见证；B225/B309异文不重计。庆应缓及鱼前字、先后天加时句读仍暂读。",
+    "本轮两组交叉时数及条件探针仅逻辑比较，不重跑12时/372全域，不做真实预测或医学解释。",
+    "首工具时间未可靠采集；未改软件、私人书稿或正式规则；此前批次外部引用未逐项独立复核。"
+  ],
+  "next": "B362实际文明23/24/26/56四幅、庆应11/12/13/19/20五幅（19/20右叶重复）、维基卷一二及姤经；2旧例6异文4投影4交叉输入4时间条件4断语反馈记录18检查。B225/B309旧同卦与反馈差不重计，先后天加时独立，16/10同结构但方法任务不同；两声借物锄与斧分别保留，庆应未见明示借斧反馈不作命中，老人具体死因仅后述；无独立效验。下一轮转《占卜论理诀》《心易占卜玄机》与类象多义性：以夜借物斧锄、观梅兑少女、牡丹乾马及冬震风雷为定向例，拆分任务可行性、场景先验与卦象新增信息，建立事前候选限制及不可用事后反馈回填的研究合同，不重复B110/B225旧案例。德聚堂/铸记目标页封存待新入口。未找到独立跨术数同段，日辰操作数、姿态主体未闭合，不建算法。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和的时间候选域与比和日具体取期未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}

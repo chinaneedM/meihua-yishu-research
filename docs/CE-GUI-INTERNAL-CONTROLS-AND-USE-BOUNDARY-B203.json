@@ -1,0 +1,247 @@
+{
+  "schema": "meihua-ce-gui-internal-controls-and-use-boundary-b203",
+  "date": "2026-12-13",
+  "base": "cfef8374ac7fce1bab201dfa283a54f78ccc4431",
+  "priorCI": {
+    "run": 49112071355,
+    "conclusion": "success"
+  },
+  "images": [],
+  "reads": [
+    {
+      "source": "MH-S-0341",
+      "receipt": "turn662820view2 L164–186; turn776674view0 L186–224; turn776674view1 L214–240; turn776674view2 L264–306; turn788499view1 L285–307",
+      "scope": "轨术、表、推厄同卷内部数值复核"
+    },
+    {
+      "source": "MH-S-0339",
+      "receipt": "turn929048view1 L61–73; turn309760view1 L157–195; turn662820view0 L369–392; turn662820view1 L378–397; turn776674view5 L445–468; turn929048view2–6; turn788499view2 L686–733,779–781",
+      "scope": "数序、体用、克应、观物、卦应及策轨定向核读"
+    },
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn130454view1/2; turn662820view4 L393–424",
+      "scope": "卷三軌词负检索（缺详目）及观物段"
+    },
+    {
+      "source": "MH-S-0345",
+      "receipt": "turn155185view0 L104–118",
+      "scope": "已知影印目录"
+    }
+  ],
+  "newLocator": {
+    "source": "MH-S-0347",
+    "status": "index_only_screenshot_unavailable",
+    "search": "turn155185search38",
+    "extraction": "turn309494view0",
+    "failedScreens": "turn531647view0–7",
+    "failedFull": "turn788499view0; turn309760view0"
+  },
+  "findings": [
+    {
+      "topic": "内部文本对照",
+      "tableNeedGui": 1474,
+      "exampleNeedGui": 1472,
+      "computedNeedGui": 1472,
+      "locator": "MH-S-0341 L186,L292",
+      "limit": "同一录文内部支持，非独立版本，不能裁原刻"
+    },
+    {
+      "topic": "遯例",
+      "printed": "24除6商4、乘2得6、半之",
+      "computed": "4×2=8、半4",
+      "locator": "MH-S-0341 L282–284",
+      "limit": "非更改原文，校勘候选；未裁术法及其他变量"
+    },
+    {
+      "topic": "累积校核",
+      "totals": {
+        "literalIndividualCe": 11720,
+        "literalIndividualGui": 46092,
+        "literalPairCe": 11720,
+        "literalPairGui": 47082,
+        "algorithmCe": 11520,
+        "algorithmGui": 46080,
+        "proseGui": 41080
+      },
+      "limit": "对B202已存转录数据的复算，非本轮重新逐读全部32对；表中分项和、印合数和、正文总数、算法总数四种对象不得混合"
+    },
+    {
+      "topic": "数术功能隔离",
+      "observation": "梅花观梅数诀序列先天数，万物赋具体卦日示例用1–8，观物类例有互数、旺衰及体用条件；卦应中策轨作为类别条目出现；所核段未见据策轨推具体数量或应期的操作式。八卦先天序数与策轨候选不可逆等价；允许其他输入辅助，但尚无证据。"
+    }
+  ],
+  "formal": {
+    "records": [
+      {
+        "name": "乾",
+        "ordinal": 1,
+        "yang": 3,
+        "ce": 216,
+        "gui": 768
+      },
+      {
+        "name": "兑",
+        "ordinal": 2,
+        "yang": 2,
+        "ce": 192,
+        "gui": 736
+      },
+      {
+        "name": "离",
+        "ordinal": 3,
+        "yang": 2,
+        "ce": 192,
+        "gui": 736
+      },
+      {
+        "name": "震",
+        "ordinal": 4,
+        "yang": 1,
+        "ce": 168,
+        "gui": 704
+      },
+      {
+        "name": "巽",
+        "ordinal": 5,
+        "yang": 2,
+        "ce": 192,
+        "gui": 736
+      },
+      {
+        "name": "坎",
+        "ordinal": 6,
+        "yang": 1,
+        "ce": 168,
+        "gui": 704
+      },
+      {
+        "name": "艮",
+        "ordinal": 7,
+        "yang": 1,
+        "ce": 168,
+        "gui": 704
+      },
+      {
+        "name": "坤",
+        "ordinal": 8,
+        "yang": 0,
+        "ce": 144,
+        "gui": 672
+      }
+    ],
+    "groups": [
+      {
+        "gui": 672,
+        "ce": 144,
+        "ordinals": [
+          8
+        ],
+        "names": [
+          "坤"
+        ]
+      },
+      {
+        "gui": 704,
+        "ce": 168,
+        "ordinals": [
+          4,
+          6,
+          7
+        ],
+        "names": [
+          "震",
+          "坎",
+          "艮"
+        ]
+      },
+      {
+        "gui": 736,
+        "ce": 192,
+        "ordinals": [
+          2,
+          3,
+          5
+        ],
+        "names": [
+          "兑",
+          "离",
+          "巽"
+        ]
+      },
+      {
+        "gui": 768,
+        "ce": 216,
+        "ordinals": [
+          1
+        ],
+        "names": [
+          "乾"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "name": "需讼表合1474与后文1472差2",
+        "pass": true
+      },
+      {
+        "name": "需讼逐卦候选736",
+        "pass": true
+      },
+      {
+        "name": "遯例四乘二非六、半数四非三",
+        "pass": true
+      },
+      {
+        "name": "贲例按本文三十六除九乘三半为六",
+        "pass": true
+      },
+      {
+        "name": "乾坤正文轨和1440表分项1430",
+        "pass": true
+      },
+      {
+        "name": "192阳192阴合384，轨总46080",
+        "pass": true
+      },
+      {
+        "name": "先天序数八个独立值",
+        "pass": true
+      },
+      {
+        "name": "算法策轨仅四个联合值",
+        "pass": true
+      },
+      {
+        "name": "两个三卦碰撞组",
+        "pass": true
+      },
+      {
+        "name": "按轨映射无法恢复先天序数",
+        "pass": true
+      },
+      {
+        "name": "前批策数合计分项和与配对表一致",
+        "pass": true
+      },
+      {
+        "name": "前批轨表分项和与配对合数不一致",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "本轮实际成功截图0；新索引不是已读原页，不依搜索抽取的错误数字作校勘。",
+    "未获其他梅花卷三独立实物，未证策轨用途或源流；维基负检索受缺文影响，不能全称否定。",
+    "未重新检索其他两仓库，本轮不计跨库新成果；不变更生产软件、算法或效验。",
+    "既有B202转录表复算只算内部检查，非本轮原页或重新转录。"
+  ],
+  "execution": {
+    "t0": "2026-12-13T12:57:19.277Z",
+    "recovery": "2026-12-13T12:57:22.863Z",
+    "sealed": "2026-12-13T12:59:20.938Z",
+    "note": "连接器时钟，非纯推理时长"
+  },
+  "next": "B203已核需讼合轨表1474与后文1472、遯例乘法异值及策轨/先天序数的非等价；目标原页仍受阻，暂封存策轨专题（开放MH-Q-0077，遇新实物再复核）。下轮回归卦应类象与古籍版本主线，优先核卷一坎动物、震巽时序的其他传本、卦应原栏及上下位置条件，定向利用六壬月将/时辰与天问历法既有记录。软件冻结，六虚未决，私人研习独立。"
+}

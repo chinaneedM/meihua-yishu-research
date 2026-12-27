@@ -1,0 +1,514 @@
+{
+  "schema": "meihua-weather-quantity-repetition-purity-b415",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "83e55468b3a074ce9509afbe6fbbf0f93fc25262",
+    "tree": "847148bf8762397481dc238d70fe4dfe65e4f075",
+    "tree_entries": 920,
+    "open_pr": 0,
+    "ci": [
+      49482919897,
+      49482919838
+    ],
+    "conclusion": "success",
+    "recovery_job": 152330593489,
+    "bindingsMatched": 8,
+    "paths": 901,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "5dff1a26172de1a68e5740d8eeb184515a7c22fa0a608378280481c940b6a90c",
+    "scope": "精确HEAD、tree、日志、8绑定、路径及完整NEXT/P0；摘要未独立重算；同对话协议同blob"
+  },
+  "dependencies": [
+    "B282",
+    "B283",
+    "B284",
+    "B368",
+    "B414"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0004",
+      "locator": "文明卷二印9、10、11，PDF零基62–64",
+      "refs": [
+        "turn348438view1",
+        "turn209054view2",
+        "turn209054view3"
+      ],
+      "scope": "本轮实际截图；多、无制、有佐、两逢、八纯；印11虹霞乃见（纠正B414虹霓暂读），印10雷止仍暂读；不取得独立早本"
+    },
+    {
+      "id": "MH-S-0006",
+      "locator": "turn209054view0 L265–266; turn348438view0 L567–577",
+      "scope": "天时占及体用、体用论、衰旺论；不同段落规则层级分离"
+    },
+    {
+      "id": "MH-S-0032",
+      "locator": "turn209054view1 L136–137",
+      "scope": "天时占；虹霞、当止、八纯、多雨录文"
+    }
+  ],
+  "correction": {
+    "target": "B414 evidence虹霓/虹霞",
+    "prior": "文明虹霓乃见",
+    "current": "文明印11虹霞乃见（本轮目验）",
+    "ref": "turn209054view3",
+    "status": "withdraw prior confirmed variant; historical record preserved",
+    "other": "印10则雷止仍暂读，未裁"
+  },
+  "clauses": [
+    {
+      "term": "多",
+      "example": "离多主晴、坎多主雨",
+      "candidates": "绝对出现数/相对数/频度",
+      "limit": "不定义统一阈值"
+    },
+    {
+      "term": "重坎重离",
+      "example": "时晴时雨",
+      "candidates": "两卦分别重复/纯坎纯离同现",
+      "limit": "非同义"
+    },
+    {
+      "term": "重逢",
+      "example": "震卦重逢",
+      "candidates": "出现次数/跨阶段",
+      "limit": "需保留未动侧政策"
+    },
+    {
+      "term": "叠见",
+      "example": "坎爻叠见",
+      "candidates": "经卦或爻字义",
+      "limit": "不把坎爻等同单根阴阳爻"
+    },
+    {
+      "term": "两逢",
+      "example": "卦体之两逢",
+      "candidates": "双类型或同类型复现",
+      "limit": "邻文既有异类重会又有同类重逢"
+    },
+    {
+      "term": "纯",
+      "example": "八纯离、八纯坎",
+      "candidates": "阶段内上下同卦",
+      "limit": "不等于六槽多数"
+    },
+    {
+      "term": "无制",
+      "example": "秋冬震多无制",
+      "candidates": "制约存在或实际有效",
+      "limit": "不以出现直接裁旺衰"
+    },
+    {
+      "term": "有佐",
+      "example": "有巽佐之",
+      "candidates": "存在或有效协助",
+      "limit": "不自动数量加权"
+    },
+    {
+      "term": "无",
+      "example": "夏离多无坎、冬坎多无离",
+      "candidates": "出现零次与克制后无效",
+      "limit": "不能合并"
+    }
+  ],
+  "formal": {
+    "bits": {
+      "乾": "111",
+      "兑": "110",
+      "离": "101",
+      "震": "100",
+      "巽": "011",
+      "坎": "010",
+      "艮": "001",
+      "坤": "000"
+    },
+    "lineOrder": "bottom_to_top",
+    "scope": "384单动爻结构；六槽本互变上下；五槽仅合并本卦变卦未动一侧，非一般重复消除；阶段计数以出现该经卦的六爻卦数；纯=任一阶段上下同一经卦；绝对多数>3；不含外应、旺衰权重或八宫",
+    "stats": [
+      {
+        "g": "离",
+        "slots2": 68,
+        "dedup2": 44,
+        "stage2": 68,
+        "pureStage": 12,
+        "majority": 0,
+        "duplicateOnly": 24,
+        "example": {
+          "u": "乾",
+          "l": "离",
+          "m": 4,
+          "p": [
+            [
+              "乾",
+              "离"
+            ],
+            [
+              "乾",
+              "巽"
+            ],
+            [
+              "巽",
+              "离"
+            ]
+          ],
+          "flat": [
+            "乾",
+            "离",
+            "乾",
+            "巽",
+            "巽",
+            "离"
+          ],
+          "dedup": [
+            "乾",
+            "离",
+            "乾",
+            "巽",
+            "巽"
+          ]
+        }
+      },
+      {
+        "g": "坎",
+        "slots2": 68,
+        "dedup2": 44,
+        "stage2": 68,
+        "pureStage": 12,
+        "majority": 0,
+        "duplicateOnly": 24,
+        "example": {
+          "u": "乾",
+          "l": "坎",
+          "m": 4,
+          "p": [
+            [
+              "乾",
+              "坎"
+            ],
+            [
+              "巽",
+              "离"
+            ],
+            [
+              "巽",
+              "坎"
+            ]
+          ],
+          "flat": [
+            "乾",
+            "坎",
+            "巽",
+            "离",
+            "巽",
+            "坎"
+          ],
+          "dedup": [
+            "乾",
+            "坎",
+            "巽",
+            "离",
+            "巽"
+          ]
+        }
+      },
+      {
+        "g": "震",
+        "slots2": 60,
+        "dedup2": 24,
+        "stage2": 60,
+        "pureStage": 12,
+        "majority": 0,
+        "duplicateOnly": 36,
+        "example": {
+          "u": "乾",
+          "l": "震",
+          "m": 4,
+          "p": [
+            [
+              "乾",
+              "震"
+            ],
+            [
+              "巽",
+              "艮"
+            ],
+            [
+              "巽",
+              "震"
+            ]
+          ],
+          "flat": [
+            "乾",
+            "震",
+            "巽",
+            "艮",
+            "巽",
+            "震"
+          ],
+          "dedup": [
+            "乾",
+            "震",
+            "巽",
+            "艮",
+            "巽"
+          ]
+        }
+      },
+      {
+        "g": "巽",
+        "slots2": 60,
+        "dedup2": 24,
+        "stage2": 60,
+        "pureStage": 12,
+        "majority": 0,
+        "duplicateOnly": 36,
+        "example": {
+          "u": "乾",
+          "l": "巽",
+          "m": 5,
+          "p": [
+            [
+              "乾",
+              "巽"
+            ],
+            [
+              "乾",
+              "乾"
+            ],
+            [
+              "离",
+              "巽"
+            ]
+          ],
+          "flat": [
+            "乾",
+            "巽",
+            "乾",
+            "乾",
+            "离",
+            "巽"
+          ],
+          "dedup": [
+            "乾",
+            "巽",
+            "乾",
+            "乾",
+            "离"
+          ]
+        }
+      },
+      {
+        "g": "艮",
+        "slots2": 60,
+        "dedup2": 24,
+        "stage2": 60,
+        "pureStage": 12,
+        "majority": 0,
+        "duplicateOnly": 36,
+        "example": {
+          "u": "乾",
+          "l": "艮",
+          "m": 4,
+          "p": [
+            [
+              "乾",
+              "艮"
+            ],
+            [
+              "乾",
+              "巽"
+            ],
+            [
+              "巽",
+              "艮"
+            ]
+          ],
+          "flat": [
+            "乾",
+            "艮",
+            "乾",
+            "巽",
+            "巽",
+            "艮"
+          ],
+          "dedup": [
+            "乾",
+            "艮",
+            "乾",
+            "巽",
+            "巽"
+          ]
+        }
+      },
+      {
+        "g": "兑",
+        "slots2": 60,
+        "dedup2": 24,
+        "stage2": 60,
+        "pureStage": 12,
+        "majority": 0,
+        "duplicateOnly": 36,
+        "example": {
+          "u": "乾",
+          "l": "兑",
+          "m": 4,
+          "p": [
+            [
+              "乾",
+              "兑"
+            ],
+            [
+              "巽",
+              "离"
+            ],
+            [
+              "巽",
+              "兑"
+            ]
+          ],
+          "flat": [
+            "乾",
+            "兑",
+            "巽",
+            "离",
+            "巽",
+            "兑"
+          ],
+          "dedup": [
+            "乾",
+            "兑",
+            "巽",
+            "离",
+            "巽"
+          ]
+        }
+      }
+    ],
+    "combined": {
+      "bothSlots": 20,
+      "bothDedup": 16,
+      "bothPure": 0,
+      "example": {
+        "u": "乾",
+        "l": "坎",
+        "m": 5,
+        "p": [
+          [
+            "乾",
+            "坎"
+          ],
+          [
+            "巽",
+            "离"
+          ],
+          [
+            "离",
+            "坎"
+          ]
+        ],
+        "flat": [
+          "乾",
+          "坎",
+          "巽",
+          "离",
+          "离",
+          "坎"
+        ],
+        "dedup": [
+          "乾",
+          "坎",
+          "巽",
+          "离",
+          "离"
+        ]
+      }
+    }
+  },
+  "checks": [
+    {
+      "id": "domain384",
+      "pass": true
+    },
+    {
+      "id": "unique384",
+      "pass": true
+    },
+    {
+      "id": "slots6",
+      "pass": true
+    },
+    {
+      "id": "dedup5",
+      "pass": true
+    },
+    {
+      "id": "oneUnchanged",
+      "pass": true
+    },
+    {
+      "id": "reproduceB283",
+      "pass": true
+    },
+    {
+      "id": "dedupCounts",
+      "pass": true
+    },
+    {
+      "id": "pureCounts",
+      "pass": true
+    },
+    {
+      "id": "stageCounts",
+      "pass": true
+    },
+    {
+      "id": "majorityZero",
+      "pass": true
+    },
+    {
+      "id": "difference",
+      "pass": true
+    },
+    {
+      "id": "pureSubset",
+      "pass": true
+    },
+    {
+      "id": "bothSlots20",
+      "pass": true
+    },
+    {
+      "id": "bothPureZero",
+      "pass": true
+    },
+    {
+      "id": "bothDedupSubset",
+      "pass": true
+    },
+    {
+      "id": "exampleCorrect",
+      "pass": true
+    },
+    {
+      "id": "termsUnique",
+      "pass": true
+    },
+    {
+      "id": "sourceIds",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "B283六槽≥2为旧数复现不是新结论",
+    "未动侧合并为研究者候选，不认其他互卦重叠为独立证据",
+    "六槽>3零只限此结构模型和六种经卦",
+    "不等于天气概率、实际预测或规则批准",
+    "无独立早本新证；不改软件/私人材料"
+  ],
+  "next": "下一轮优先复核天气专占秋冬震多无制/有巽佐之与体用论制金木、衰旺论旺衰条件之间的规则范围；针对制约存在、季节旺衰、多个制约路径及协助是否独立做有限反例，先读B282–284、B368及B184/B263/B295，避免重计旧结果。B414虹霞勘误生效，雷/当止、B413老阳等异文、Q0043及所有旧未决保留；唐六典封存、软件冻结。"
+}

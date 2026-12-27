@@ -1,0 +1,405 @@
+{
+  "schema": "meihua-case-feedback-coverage-matrix-b315",
+  "date": "2026-12-14",
+  "status": "documentary_coverage_not_predictive_validation",
+  "prior": {
+    "head": "792c66b7d8bd29ab5d38b8c494f96ee37def4534",
+    "tree": "f780c735ce70eba0aa65b94a4f97ae1060b051d4",
+    "ci": [
+      49296106271,
+      49296106369
+    ],
+    "conclusion": "success"
+  },
+  "recovery": {
+    "job": 151675821800,
+    "bindingsMatched": 8,
+    "workPaths": 701,
+    "missing": 0,
+    "sourceCount": 632,
+    "openQuestions": 79,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "query": [
+      999,
+      1199
+    ],
+    "fullNextRead": true,
+    "digestIndependentlyRecomputed": false,
+    "scope": "同对话未变协议章程路线复用；实际核台账及两批审计和B226案例映射，精确双CI"
+  },
+  "sources": [
+    {
+      "id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "loc": "L648–660",
+      "receipts": [
+        "turn297951view0"
+      ],
+      "scope": "起卦加数例及屋宅占诀实读"
+    },
+    {
+      "id": "MH-S-0442",
+      "url": "https://www.xbxxsy.cn/guji/%E6%98%93%E8%97%8F/%E6%9C%AF%E6%95%B0/%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B0.html",
+      "loc": "L108",
+      "receipts": [
+        "turn297951view1"
+      ],
+      "scope": "同类通行录文，谱系未证"
+    },
+    {
+      "id": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "loc": "物理199（零基198）印卷五11；相邻物理200印12",
+      "receipts": [
+        "turn264707view0",
+        "turn264707view1"
+      ],
+      "scope": "实见一目标原页、一相邻上下文页；买香全文在目标页"
+    },
+    {
+      "id": "MH-S-0633",
+      "url": "https://zh.wikisource.org/zh-hans/欽定古今圖書集成/博物彙編/藝術典/第748卷",
+      "loc": "L984–988",
+      "receipts": [
+        "turn277480view0",
+        "turn277480view2"
+      ],
+      "scope": "集成卷748新录文定位；非原图、非新独立历史事件"
+    }
+  ],
+  "failed": [
+    {
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷五",
+      "receipt": "turn190374view1"
+    },
+    {
+      "url": "https://www.211cn.ca/book/plum-blossom-yi-numbers-gugong-edition/?amp=1&c=6",
+      "receipt": "turn277480view1"
+    }
+  ],
+  "household": [
+    {
+      "id": "MH-C-0012",
+      "event": "HOUSE-WANG",
+      "cluster": "HOUSE-SAME-TIME",
+      "claims": [
+        "财耗、家庭争执、特定年月财益、长子助力",
+        "二十二年后火焚"
+      ],
+      "observations": [
+        "篇首合称三家皆验",
+        "王家段无逐项事后叙述"
+      ],
+      "status": "aggregate_only",
+      "limit": "时间起点及毁损程度尚待规定；现有文本不能核二十二年实际火灾。"
+    },
+    {
+      "id": "MH-C-0013",
+      "event": "HOUSE-TIAN",
+      "cluster": "HOUSE-SAME-TIME",
+      "claims": [
+        "损失忧虑、财益、家宅口舌及发旺",
+        "二十九年后屋毁"
+      ],
+      "observations": [
+        "篇首合称三家皆验",
+        "田家段无逐项事后叙述"
+      ],
+      "status": "aggregate_only",
+      "limit": "不将条件或假设的再二十九年无恙当实际反馈。"
+    },
+    {
+      "id": "MH-C-0014",
+      "event": "HOUSE-HAN",
+      "cluster": "HOUSE-SAME-TIME",
+      "claims": [
+        "官讼、患病、寅卯时段转佳",
+        "三十一年之后遇申酉年屋毁"
+      ],
+      "observations": [
+        "篇首合称三家皆验",
+        "韩家段无逐项事后叙述"
+      ],
+      "status": "aggregate_only",
+      "limit": "三十一年后另有地支条件；不能将31周年、31年内及下一申酉年混同。"
+    }
+  ],
+  "incense": {
+    "id": "MH-C-0015",
+    "event": "INCENSE",
+    "cluster": "INCENSE",
+    "claims": [
+      {
+        "key": "authenticity",
+        "target": "当时所售香并非真沉香",
+        "status": "reported_indirect_support",
+        "observed": "半月后宾朋转述另一场合的香伪且不香；询问后叙称同一卖者",
+        "limit": "未证明同一批次、同一实物；无材质鉴定或样品追踪"
+      },
+      {
+        "key": "manufacturing",
+        "target": "久阴木材经汤药煮制（原文为疑测）",
+        "status": "unverified_specific_hypothesis",
+        "observed": "仅原断与末尾解释；没有独立制法查证",
+        "limit": "香不香或伪香不推出特定工艺"
+      },
+      {
+        "key": "seller",
+        "target": "询问后验证卖者身份",
+        "status": "narrative_identity_report",
+        "observed": "记所问果是杨客",
+        "limit": "问询前虽称已知但未独立封存具体身份断语；属叙事内身份线索，不算独立先验命中"
+      },
+      {
+        "key": "lag",
+        "target": "半月后",
+        "status": "observed_followup_not_prediction",
+        "observed": "叙事后续时间",
+        "limit": "并非事先预言的应期"
+      }
+    ],
+    "status": "partial_indirect_feedback"
+  },
+  "matrix": [
+    {
+      "id": "MH-C-0001",
+      "title": "观梅占",
+      "event": "MH-C-0001",
+      "cluster": "MH-C-0001",
+      "feedback": "版本间有无事后叙述",
+      "evidenceStatus": "inherited_audit_not_fresh_full_verification",
+      "priorAudit": "meihua-case-predicate-feedback-state-b313",
+      "priorRows": 3,
+      "independentHistoricalVerification": false,
+      "prospectiveValidation": false
+    },
+    {
+      "id": "MH-C-0002",
+      "title": "牡丹占",
+      "event": "MH-C-0002",
+      "cluster": "MH-C-0002",
+      "feedback": "事后叙述含时间与行为",
+      "evidenceStatus": "inherited_audit_not_fresh_full_verification",
+      "priorAudit": "meihua-case-predicate-feedback-state-b313",
+      "priorRows": 3,
+      "independentHistoricalVerification": false,
+      "prospectiveValidation": false
+    },
+    {
+      "id": "MH-C-0003",
+      "title": "邻夜叩门借物占",
+      "event": "MH-C-0003",
+      "cluster": "MH-C-0003",
+      "feedback": "借物请求有叙述；交付缺失",
+      "evidenceStatus": "inherited_audit_not_fresh_full_verification",
+      "priorAudit": "meihua-case-predicate-feedback-state-b313",
+      "priorRows": 3,
+      "independentHistoricalVerification": false,
+      "prospectiveValidation": false
+    },
+    {
+      "id": "MH-C-0004",
+      "title": "今日动静如何",
+      "event": "MH-C-0004",
+      "cluster": "MH-C-0004",
+      "feedback": "总括反馈，逐项缺失",
+      "evidenceStatus": "inherited_audit_not_fresh_full_verification",
+      "priorAudit": "meihua-case-predicate-feedback-state-b313",
+      "priorRows": 3,
+      "independentHistoricalVerification": false,
+      "prospectiveValidation": false
+    },
+    {
+      "id": "MH-C-0005",
+      "title": "西林寺牌额占（原）",
+      "event": "TEMPLE",
+      "cluster": "TEMPLE",
+      "feedback": "原祸询问有无差异",
+      "evidenceStatus": "inherited_audit_not_fresh_full_verification",
+      "priorAudit": "meihua-intervention-modality-and-entity-feedback-b314",
+      "priorRows": 3,
+      "independentHistoricalVerification": false,
+      "prospectiveValidation": false
+    },
+    {
+      "id": "MH-C-0006",
+      "title": "西林寺牌额占（改）",
+      "event": "TEMPLE",
+      "cluster": "TEMPLE",
+      "feedback": "改字后叙无事，窗口与反事实缺失",
+      "evidenceStatus": "inherited_audit_not_fresh_full_verification",
+      "priorAudit": "meihua-intervention-modality-and-entity-feedback-b314",
+      "priorRows": 3,
+      "independentHistoricalVerification": false,
+      "prospectiveValidation": false
+    },
+    {
+      "id": "MH-C-0007",
+      "title": "老人有忧色占",
+      "event": "MH-C-0007",
+      "cluster": "MH-C-0007",
+      "feedback": "风险警告/直陈，死因事后叙述",
+      "evidenceStatus": "inherited_audit_not_fresh_full_verification",
+      "priorAudit": "meihua-intervention-modality-and-entity-feedback-b314",
+      "priorRows": 3,
+      "independentHistoricalVerification": false,
+      "prospectiveValidation": false
+    },
+    {
+      "id": "MH-C-0008",
+      "title": "少年有喜色占",
+      "event": "MH-C-0008",
+      "cluster": "MH-C-0008",
+      "feedback": "定亲叙述，实际聘礼缺失",
+      "evidenceStatus": "inherited_audit_not_fresh_full_verification",
+      "priorAudit": "meihua-intervention-modality-and-entity-feedback-b314",
+      "priorRows": 3,
+      "independentHistoricalVerification": false,
+      "prospectiveValidation": false
+    },
+    {
+      "id": "MH-C-0009",
+      "title": "牛哀鸣占",
+      "event": "MH-C-0009",
+      "cluster": "MH-C-0009",
+      "feedback": "买牵/屠杀分层",
+      "evidenceStatus": "inherited_audit_not_fresh_full_verification",
+      "priorAudit": "meihua-case-predicate-feedback-state-b313",
+      "priorRows": 3,
+      "independentHistoricalVerification": false,
+      "prospectiveValidation": false
+    },
+    {
+      "id": "MH-C-0010",
+      "title": "鸡悲鸣占",
+      "event": "MH-C-0010",
+      "cluster": "MH-C-0010",
+      "feedback": "烹鸡叙述；个体身份有限",
+      "evidenceStatus": "inherited_audit_not_fresh_full_verification",
+      "priorAudit": "meihua-intervention-modality-and-entity-feedback-b314",
+      "priorRows": 3,
+      "independentHistoricalVerification": false,
+      "prospectiveValidation": false
+    },
+    {
+      "id": "MH-C-0011",
+      "title": "枯枝坠地占",
+      "event": "MH-C-0011",
+      "cluster": "MH-C-0011",
+      "feedback": "欲伐/实际伐分层",
+      "evidenceStatus": "inherited_audit_not_fresh_full_verification",
+      "priorAudit": "meihua-case-predicate-feedback-state-b313",
+      "priorRows": 3,
+      "independentHistoricalVerification": false,
+      "prospectiveValidation": false
+    },
+    {
+      "id": "MH-C-0012",
+      "title": "起屋加姓（王）",
+      "event": "HOUSE-WANG",
+      "cluster": "HOUSE-SAME-TIME",
+      "feedback": "总括皆验，个案逐项无反馈",
+      "evidenceStatus": "current_text_review",
+      "independentHistoricalVerification": false,
+      "prospectiveValidation": false
+    },
+    {
+      "id": "MH-C-0013",
+      "title": "起屋加姓（田）",
+      "event": "HOUSE-TIAN",
+      "cluster": "HOUSE-SAME-TIME",
+      "feedback": "总括皆验，个案逐项无反馈",
+      "evidenceStatus": "current_text_review",
+      "independentHistoricalVerification": false,
+      "prospectiveValidation": false
+    },
+    {
+      "id": "MH-C-0014",
+      "title": "起屋加姓（韩）",
+      "event": "HOUSE-HAN",
+      "cluster": "HOUSE-SAME-TIME",
+      "feedback": "总括皆验，个案逐项无反馈",
+      "evidenceStatus": "current_text_review",
+      "independentHistoricalVerification": false,
+      "prospectiveValidation": false
+    },
+    {
+      "id": "MH-C-0015",
+      "title": "买香占",
+      "event": "INCENSE",
+      "cluster": "INCENSE",
+      "feedback": "真伪间接反馈，工艺缺失，同卖者非同实物",
+      "evidenceStatus": "current_text_review",
+      "independentHistoricalVerification": false,
+      "prospectiveValidation": false
+    }
+  ],
+  "coverage": {
+    "records": 15,
+    "narrativeEventCandidates": 14,
+    "sharedContextClusters": 12,
+    "priorRows": 11,
+    "currentReviewedRows": 4,
+    "independentVerified": 0,
+    "prospectivelyValidated": 0,
+    "scope": "西林原改共一事件；三家同一时间及叙述组但不同目标对象；按事件及共享上下文双键组织，不等于随机独立试次。"
+  },
+  "fixtures": [
+    {
+      "target": "specific_event",
+      "observation": "aggregate",
+      "expected": "not_item_verified"
+    },
+    {
+      "target": "same_sample",
+      "observation": "same_seller",
+      "expected": "unresolved"
+    },
+    {
+      "target": "manufacture",
+      "observation": "fake_report",
+      "expected": "unresolved"
+    },
+    {
+      "target": "authenticity",
+      "observation": "third_party_report_other_sample",
+      "expected": "indirect"
+    },
+    {
+      "target": "authenticity",
+      "observation": "same_sample_lab",
+      "expected": "direct_test"
+    },
+    {
+      "target": "duration",
+      "observation": "observed_lag_only",
+      "expected": "not_prediction"
+    },
+    {
+      "target": "specific_event",
+      "observation": "explicit_opposite",
+      "expected": "narrative_conflict"
+    },
+    {
+      "target": "manufacture",
+      "observation": "missing",
+      "expected": "unresolved"
+    }
+  ],
+  "checks": {
+    "actualJS": 19,
+    "synthetic": 8
+  },
+  "limits": [
+    "卷一11结构据既有B313/B314研究记录及B226映射汇总，未逐条重获原文与外部回执；本轮虽重获卷一及季本入口（turn630498view0/1），不据入口声称全篇核读。",
+    "文明目标图实取，集成仅录文，版本谱系及目标原刻未核；不作新增独立实物或历史见证计数。",
+    "起屋三家总括皆验仅为叙事，详细反馈未列；不能断言实际失败。买香真假、同卖者及工艺分层，无材质科学鉴定。",
+    "8情境工具层JS检查，不是软件或真实预测效验；既有15案例也不是全书占例总数。"
+  ],
+  "next": "B315实核卷二两录文、集成748新增录文、文明卷五1目标1上下文图；剩余4案例的目标反馈及15案例覆盖矩阵、8合成情境及19检查；14叙事事件候选、12共享上下文组不是独立样本。起屋总括皆验无逐项、买香同卖者非同香材批次、工艺未证、半月后非预测应期。下一轮优先审古籍自身关于变通与应验的限制：卷二心易占卜玄机观梅牡丹反问、卦断遗论、观物洞玄歌及季本批评的目标粒度、候选选择、事后改释，核本轮可达相关录文，拟与既有前瞻登记和遮蔽基线衔接；不得重复古例覆盖或宣称效验。早本歌诀及韩国正文仅新合法入口再开，不复跑枚举。失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}

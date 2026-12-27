@@ -1,0 +1,136 @@
+{
+  "schema": "MH-RESEARCH-TIME-TRANSLATION-MINIMAL-STATE-V1",
+  "date": "2026-12-27",
+  "baseline": {
+    "head": "830638ae3941f846427ea46623c12deafd978760",
+    "tree": "c051c0ca51e268177062a60f023aff0fbb2bc800",
+    "structure_ci": 51970710428,
+    "recovery_ci": 51970710376,
+    "recovery_job": 160684742802,
+    "local_startup": false
+  },
+  "prior": {
+    "last_completed_batch": "B951",
+    "current_package": "B952",
+    "status": "PARTIAL",
+    "source_count": 2600,
+    "open_questions": 89,
+    "p0": 4
+  },
+  "model": {
+    "casting": "datetime positive residues, zero moving residue -> 6",
+    "S": "sum of three date numbers mod 24; ordinary within-month increments only",
+    "h": "1+floor(t/120)",
+    "day_minutes": 1440,
+    "clock_resolution_minutes": 1,
+    "day_boundary": "artificially aligned with start of first branch",
+    "state": "1440*S+t mod 34560",
+    "observed": "r8(S),r8(S+h),r6(S+h)",
+    "shift": "add k mod 34560",
+    "excluded": [
+      "real calendar month/year transitions",
+      "unmatched hour/day boundaries",
+      "physical coordinate mechanisms",
+      "independent extra input",
+      "prediction"
+    ]
+  },
+  "theorems": {
+    "factorable_iff": "k mod 1440=0",
+    "minimal_classes": "24*(1440/g) for g dividing 120",
+    "signature": "current chart plus number of g-steps to first upper-number change",
+    "factorability_branch_grid": {
+      "factorable": 24,
+      "nonfactorable": 264
+    }
+  },
+  "results": {
+    "status": "PASS",
+    "period_min": 34560,
+    "charts": 192,
+    "grid": [
+      {
+        "step_min": 120,
+        "classes": 288,
+        "chart_fiber_histogram": {
+          "1": 96,
+          "2": 96
+        }
+      },
+      {
+        "step_min": 60,
+        "classes": 576,
+        "chart_fiber_histogram": {
+          "2": 96,
+          "4": 96
+        }
+      },
+      {
+        "step_min": 30,
+        "classes": 1152,
+        "chart_fiber_histogram": {
+          "4": 96,
+          "8": 96
+        }
+      },
+      {
+        "step_min": 15,
+        "classes": 2304,
+        "chart_fiber_histogram": {
+          "8": 96,
+          "16": 96
+        }
+      },
+      {
+        "step_min": 1,
+        "classes": 34560,
+        "chart_fiber_histogram": {
+          "120": 96,
+          "240": 96
+        }
+      }
+    ],
+    "minute_shifts": {
+      "factorable": 24,
+      "nonfactorable": 34536
+    },
+    "example": [
+      "8,4,6",
+      "8,4,6",
+      "1,2,2",
+      "8,5,1"
+    ]
+  },
+  "validation": {
+    "python": "Actual container run: reverse scan of actual transition orbits; exhaustive 288 branch offsets; witness search for all 1439 intraday offsets and verification all minute offsets; all 24*34560 whole-day transitions. Saved script has small cleanup/extra asserts, not yet rerun as saved file.",
+    "js": "Actual connector code mode execution: constructive witness, CRT reconstruction, boundary checks; repeated before save; function same as saved.",
+    "scripts": [
+      "scripts/audit-time-translation-minimal-state-20261227.py",
+      "scripts/audit-time-translation-minimal-state-20261227.js"
+    ]
+  },
+  "inherited_checks": [
+    "docs/DATE-HOUR-CAST-DAY-RESPONSE-COLLISION-B851.json",
+    "docs/INFORMATION-OBSERVABILITY-B768.json",
+    "docs/RULE-SCOPE-AND-DERIVED-INFORMATION-AUDIT-B042.json",
+    "docs/HEXAGRAM-CYCLE-QUOTIENT-AND-CREATIVE-HYPOTHESES-B598.json",
+    "docs/EARLY-SHAO-SCHOOL-TRANSMISSION-AND-HEXAGRAM-OPERATORS-B630.json"
+  ],
+  "counts": {
+    "new_sources": 0,
+    "new_images": 0,
+    "new_cases": 0,
+    "new_rules": 0,
+    "open_questions": 89,
+    "source_count": 2600,
+    "p0": 4
+  },
+  "limits": [
+    "Finite synthetic cyclic state; not real lunar calendar",
+    "Not a prediction rate",
+    "Not proof of correct solar-time policy",
+    "No physical extra dimensions inferred",
+    "No software unfreeze",
+    "B952 main package still incomplete"
+  ]
+}

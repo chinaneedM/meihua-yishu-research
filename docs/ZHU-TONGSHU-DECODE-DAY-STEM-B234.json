@@ -1,0 +1,735 @@
+{
+  "schema": "meihua-zhu-tongshu-decode-day-stem-b234",
+  "date": "2026-12-14",
+  "base": "c2ad055436e09d254f75db9d63fcea4f005a7393",
+  "priorCI": {
+    "run": 49207364531,
+    "conclusion": "success"
+  },
+  "sources": [
+    "MH-S-0507",
+    "MH-S-0508",
+    "MH-S-0509",
+    "MH-S-0510",
+    "MH-S-0511"
+  ],
+  "images": [
+    {
+      "source": "MH-S-0503",
+      "zero": 11,
+      "receipt": "turn810717view1",
+      "scope": "昼夜贵人例",
+      "role": "recheck"
+    },
+    {
+      "source": "MH-S-0503",
+      "zero": 12,
+      "receipt": "turn810717view2",
+      "scope": "甲夜未及寅申、课体九宗门",
+      "role": "recheck"
+    },
+    {
+      "source": "MH-S-0503",
+      "zero": 13,
+      "receipt": "turn810717view3",
+      "scope": "九宗门纲、元首",
+      "role": "new"
+    },
+    {
+      "source": "MH-S-0503",
+      "zero": 14,
+      "receipt": "turn810717view4",
+      "scope": "元首上下克及条件",
+      "role": "new"
+    },
+    {
+      "source": "MH-S-0503",
+      "zero": 15,
+      "receipt": "turn810717view5",
+      "scope": "元首歌、重审开篇",
+      "role": "new"
+    },
+    {
+      "source": "MH-S-0503",
+      "zero": 16,
+      "receipt": "turn332329view4",
+      "scope": "重审非一概凶",
+      "role": "new"
+    },
+    {
+      "source": "MH-S-0509",
+      "zero": 80,
+      "receipt": "turn486692view1",
+      "scope": "清隐山房丛书光绪九年戊集",
+      "role": "new"
+    }
+  ],
+  "failed": [
+    "turn810717view6",
+    "turn332329view5",
+    "turn332329view6",
+    "turn734575view2",
+    "turn734575view3"
+  ],
+  "claims": [
+    {
+      "topic": "贵人日干归属",
+      "refs": [
+        "MH-S-0503"
+      ],
+      "finding": "影印零基11–12明确甲日夜贵在未，次日子丑寅仍取甲日贵人，不取来日乙贵。原文属昼夜贵人例，日出后今日/未出昨夜；尚无完整课例区分四课日干是否随同回拨。",
+      "status": "confirmed_local_scope"
+    },
+    {
+      "topic": "时支与日出",
+      "refs": [
+        "MH-S-0503"
+      ],
+      "finding": "同段既列寅为夜贵，又言寅申分昼夜；不能把分界词机械解释为寅初及申初，也不能自动代换为现代当地日出时刻。",
+      "status": "unresolved_boundary"
+    },
+    {
+      "topic": "课体层次",
+      "refs": [
+        "MH-S-0503"
+      ],
+      "finding": "零基13叙五十四课与九宗门，课名可交互；零基14元首上下克、零基15–16重审，不把一课名等同唯一吉凶。此轮仅首二门有关页，不裁其他宗门。",
+      "status": "bounded_facsimile"
+    },
+    {
+      "topic": "表内解码",
+      "refs": [
+        "MH-S-0507",
+        "MH-S-0508",
+        "MH-S-0495",
+        "MH-S-0497"
+      ],
+      "finding": "集成通数中万位左右十万位、千位；按先天一至八与九复乾，固定8×8卦名表，16/16复算；72有序数位对作负对照，仅此16项表内结果，非外部泛化。",
+      "status": "bounded_formal"
+    },
+    {
+      "topic": "完整生成算法",
+      "refs": [
+        "MH-S-0507",
+        "MH-S-0495"
+      ],
+      "finding": "两录文元之元置数后除数一/二、虚张阴阳先后存在差异且集成明确有阙，通数289816576与表中289811744差4832，无法据此补生成步骤。",
+      "status": "blocked"
+    },
+    {
+      "topic": "皇极日界",
+      "refs": [
+        "MH-S-0508"
+      ],
+      "finding": "四库录文大运元起子中，小时元起寅初；为皇极运算不同层，不直接当作所有民用历法或梅花换日规则。",
+      "status": "textual_scope"
+    },
+    {
+      "topic": "清隐山房目录",
+      "refs": [
+        "MH-S-0509",
+        "MH-S-0511",
+        "MH-S-0502"
+      ],
+      "finding": "目录影像光绪九年刊、戊集六壬大占宋祝秘；目录不等于书本刊记，目标影像索引直开失败。",
+      "status": "bibliographical"
+    },
+    {
+      "topic": "何梦华旧钞",
+      "refs": [
+        "MH-S-0510"
+      ],
+      "finding": "邵懿辰书目记旧钞本，前行明郭氏刊本未绑定本书；实物待定位。",
+      "status": "lead"
+    }
+  ],
+  "decode": {
+    "rows": [
+      {
+        "position": "元之元",
+        "value": 289811744,
+        "expected": "泰",
+        "line": 361,
+        "upperDigit": 8,
+        "lowerDigit": 1,
+        "upper": "坤",
+        "lower": "乾",
+        "result": "泰",
+        "matches": true
+      },
+      {
+        "position": "元之会",
+        "value": 289712552,
+        "expected": "损",
+        "line": 365,
+        "upperDigit": 7,
+        "lowerDigit": 2,
+        "upper": "艮",
+        "lower": "兑",
+        "result": "损",
+        "matches": true
+      },
+      {
+        "position": "元之运",
+        "value": 289701872,
+        "expected": "大畜",
+        "line": 369,
+        "upperDigit": 7,
+        "lowerDigit": 1,
+        "upper": "艮",
+        "lower": "乾",
+        "result": "大畜",
+        "matches": true
+      },
+      {
+        "position": "元之世",
+        "value": 289612808,
+        "expected": "节",
+        "line": 373,
+        "upperDigit": 6,
+        "lowerDigit": 2,
+        "upper": "坎",
+        "lower": "兑",
+        "result": "节",
+        "matches": true
+      },
+      {
+        "position": "会之元",
+        "value": 289601808,
+        "expected": "需",
+        "line": 377,
+        "upperDigit": 6,
+        "lowerDigit": 1,
+        "upper": "坎",
+        "lower": "乾",
+        "result": "需",
+        "matches": true
+      },
+      {
+        "position": "会之会",
+        "value": 289512664,
+        "expected": "中孚",
+        "line": 381,
+        "upperDigit": 5,
+        "lowerDigit": 2,
+        "upper": "巽",
+        "lower": "兑",
+        "result": "中孚",
+        "matches": true
+      },
+      {
+        "position": "会之运",
+        "value": 289509904,
+        "expected": "小畜",
+        "line": 385,
+        "upperDigit": 5,
+        "lowerDigit": 9,
+        "upper": "巽",
+        "lower": "乾",
+        "result": "小畜",
+        "matches": true
+      },
+      {
+        "position": "会之世",
+        "value": 289412856,
+        "expected": "归妹",
+        "line": 389,
+        "upperDigit": 4,
+        "lowerDigit": 2,
+        "upper": "震",
+        "lower": "兑",
+        "result": "归妹",
+        "matches": true
+      },
+      {
+        "position": "运之元",
+        "value": 289401872,
+        "expected": "大壮",
+        "line": 393,
+        "upperDigit": 4,
+        "lowerDigit": 1,
+        "upper": "震",
+        "lower": "乾",
+        "result": "大壮",
+        "matches": true
+      },
+      {
+        "position": "运之会",
+        "value": 289312776,
+        "expected": "睽",
+        "line": 397,
+        "upperDigit": 3,
+        "lowerDigit": 2,
+        "upper": "离",
+        "lower": "兑",
+        "result": "睽",
+        "matches": true
+      },
+      {
+        "position": "运之运",
+        "value": 289301936,
+        "expected": "大有",
+        "line": 401,
+        "upperDigit": 3,
+        "lowerDigit": 1,
+        "upper": "离",
+        "lower": "乾",
+        "result": "大有",
+        "matches": true
+      },
+      {
+        "position": "运之世",
+        "value": 289212904,
+        "expected": "兑",
+        "line": 405,
+        "upperDigit": 2,
+        "lowerDigit": 2,
+        "upper": "兑",
+        "lower": "兑",
+        "result": "兑",
+        "matches": true
+      },
+      {
+        "position": "世之元",
+        "value": 289201936,
+        "expected": "夬",
+        "line": 409,
+        "upperDigit": 2,
+        "lowerDigit": 1,
+        "upper": "兑",
+        "lower": "乾",
+        "result": "夬",
+        "matches": true
+      },
+      {
+        "position": "世之会",
+        "value": 289112888,
+        "expected": "履",
+        "line": 413,
+        "upperDigit": 1,
+        "lowerDigit": 2,
+        "upper": "乾",
+        "lower": "兑",
+        "result": "履",
+        "matches": true
+      },
+      {
+        "position": "世之运",
+        "value": 289101968,
+        "expected": "乾",
+        "line": 416,
+        "upperDigit": 1,
+        "lowerDigit": 1,
+        "upper": "乾",
+        "lower": "乾",
+        "result": "乾",
+        "matches": true
+      },
+      {
+        "position": "世之世",
+        "value": 288216984,
+        "expected": "困",
+        "line": 420,
+        "upperDigit": 2,
+        "lowerDigit": 6,
+        "upper": "兑",
+        "lower": "坎",
+        "result": "困",
+        "matches": true
+      }
+    ],
+    "rule": "upper=10^5 digit, lower=10^3 digit; 9=>1; other digits 1–8, 0 undefined; name table separately specified",
+    "competitors": [
+      {
+        "upperPower": 5,
+        "lowerPower": 3,
+        "matches": 16
+      },
+      {
+        "upperPower": 5,
+        "lowerPower": 6,
+        "matches": 8
+      },
+      {
+        "upperPower": 5,
+        "lowerPower": 8,
+        "matches": 7
+      },
+      {
+        "upperPower": 5,
+        "lowerPower": 2,
+        "matches": 4
+      },
+      {
+        "upperPower": 8,
+        "lowerPower": 3,
+        "matches": 3
+      },
+      {
+        "upperPower": 1,
+        "lowerPower": 3,
+        "matches": 2
+      },
+      {
+        "upperPower": 1,
+        "lowerPower": 6,
+        "matches": 2
+      },
+      {
+        "upperPower": 3,
+        "lowerPower": 5,
+        "matches": 2
+      },
+      {
+        "upperPower": 6,
+        "lowerPower": 3,
+        "matches": 2
+      },
+      {
+        "upperPower": 1,
+        "lowerPower": 2,
+        "matches": 1
+      },
+      {
+        "upperPower": 2,
+        "lowerPower": 3,
+        "matches": 1
+      },
+      {
+        "upperPower": 2,
+        "lowerPower": 5,
+        "matches": 1
+      },
+      {
+        "upperPower": 2,
+        "lowerPower": 6,
+        "matches": 1
+      },
+      {
+        "upperPower": 3,
+        "lowerPower": 2,
+        "matches": 1
+      },
+      {
+        "upperPower": 3,
+        "lowerPower": 6,
+        "matches": 1
+      },
+      {
+        "upperPower": 3,
+        "lowerPower": 8,
+        "matches": 1
+      },
+      {
+        "upperPower": 4,
+        "lowerPower": 3,
+        "matches": 1
+      },
+      {
+        "upperPower": 4,
+        "lowerPower": 8,
+        "matches": 1
+      },
+      {
+        "upperPower": 5,
+        "lowerPower": 0,
+        "matches": 1
+      },
+      {
+        "upperPower": 5,
+        "lowerPower": 4,
+        "matches": 1
+      },
+      {
+        "upperPower": 6,
+        "lowerPower": 2,
+        "matches": 1
+      },
+      {
+        "upperPower": 6,
+        "lowerPower": 5,
+        "matches": 1
+      },
+      {
+        "upperPower": 6,
+        "lowerPower": 8,
+        "matches": 1
+      },
+      {
+        "upperPower": 7,
+        "lowerPower": 3,
+        "matches": 1
+      },
+      {
+        "upperPower": 7,
+        "lowerPower": 4,
+        "matches": 1
+      },
+      {
+        "upperPower": 7,
+        "lowerPower": 6,
+        "matches": 1
+      },
+      {
+        "upperPower": 8,
+        "lowerPower": 2,
+        "matches": 1
+      },
+      {
+        "upperPower": 8,
+        "lowerPower": 5,
+        "matches": 1
+      },
+      {
+        "upperPower": 8,
+        "lowerPower": 6,
+        "matches": 1
+      },
+      {
+        "upperPower": 0,
+        "lowerPower": 1,
+        "matches": 0
+      },
+      {
+        "upperPower": 0,
+        "lowerPower": 2,
+        "matches": 0
+      },
+      {
+        "upperPower": 0,
+        "lowerPower": 3,
+        "matches": 0
+      },
+      {
+        "upperPower": 0,
+        "lowerPower": 4,
+        "matches": 0
+      },
+      {
+        "upperPower": 0,
+        "lowerPower": 5,
+        "matches": 0
+      },
+      {
+        "upperPower": 0,
+        "lowerPower": 6,
+        "matches": 0
+      },
+      {
+        "upperPower": 0,
+        "lowerPower": 7,
+        "matches": 0
+      },
+      {
+        "upperPower": 0,
+        "lowerPower": 8,
+        "matches": 0
+      },
+      {
+        "upperPower": 1,
+        "lowerPower": 0,
+        "matches": 0
+      },
+      {
+        "upperPower": 1,
+        "lowerPower": 4,
+        "matches": 0
+      },
+      {
+        "upperPower": 1,
+        "lowerPower": 5,
+        "matches": 0
+      },
+      {
+        "upperPower": 1,
+        "lowerPower": 7,
+        "matches": 0
+      },
+      {
+        "upperPower": 1,
+        "lowerPower": 8,
+        "matches": 0
+      },
+      {
+        "upperPower": 2,
+        "lowerPower": 0,
+        "matches": 0
+      },
+      {
+        "upperPower": 2,
+        "lowerPower": 1,
+        "matches": 0
+      },
+      {
+        "upperPower": 2,
+        "lowerPower": 4,
+        "matches": 0
+      },
+      {
+        "upperPower": 2,
+        "lowerPower": 7,
+        "matches": 0
+      },
+      {
+        "upperPower": 2,
+        "lowerPower": 8,
+        "matches": 0
+      },
+      {
+        "upperPower": 3,
+        "lowerPower": 0,
+        "matches": 0
+      },
+      {
+        "upperPower": 3,
+        "lowerPower": 1,
+        "matches": 0
+      },
+      {
+        "upperPower": 3,
+        "lowerPower": 4,
+        "matches": 0
+      },
+      {
+        "upperPower": 3,
+        "lowerPower": 7,
+        "matches": 0
+      },
+      {
+        "upperPower": 4,
+        "lowerPower": 0,
+        "matches": 0
+      },
+      {
+        "upperPower": 4,
+        "lowerPower": 1,
+        "matches": 0
+      },
+      {
+        "upperPower": 4,
+        "lowerPower": 2,
+        "matches": 0
+      },
+      {
+        "upperPower": 4,
+        "lowerPower": 5,
+        "matches": 0
+      },
+      {
+        "upperPower": 4,
+        "lowerPower": 6,
+        "matches": 0
+      },
+      {
+        "upperPower": 4,
+        "lowerPower": 7,
+        "matches": 0
+      },
+      {
+        "upperPower": 5,
+        "lowerPower": 1,
+        "matches": 0
+      },
+      {
+        "upperPower": 5,
+        "lowerPower": 7,
+        "matches": 0
+      },
+      {
+        "upperPower": 6,
+        "lowerPower": 0,
+        "matches": 0
+      },
+      {
+        "upperPower": 6,
+        "lowerPower": 1,
+        "matches": 0
+      },
+      {
+        "upperPower": 6,
+        "lowerPower": 4,
+        "matches": 0
+      },
+      {
+        "upperPower": 6,
+        "lowerPower": 7,
+        "matches": 0
+      },
+      {
+        "upperPower": 7,
+        "lowerPower": 0,
+        "matches": 0
+      },
+      {
+        "upperPower": 7,
+        "lowerPower": 1,
+        "matches": 0
+      },
+      {
+        "upperPower": 7,
+        "lowerPower": 2,
+        "matches": 0
+      },
+      {
+        "upperPower": 7,
+        "lowerPower": 5,
+        "matches": 0
+      },
+      {
+        "upperPower": 7,
+        "lowerPower": 8,
+        "matches": 0
+      },
+      {
+        "upperPower": 8,
+        "lowerPower": 0,
+        "matches": 0
+      },
+      {
+        "upperPower": 8,
+        "lowerPower": 1,
+        "matches": 0
+      },
+      {
+        "upperPower": 8,
+        "lowerPower": 4,
+        "matches": 0
+      },
+      {
+        "upperPower": 8,
+        "lowerPower": 7,
+        "matches": 0
+      }
+    ],
+    "source": "turn949849view0 L361–422",
+    "generation": "blocked",
+    "limits": "same-table replay; not independent historical observations or validation of 256 positions; no forecasting claims"
+  },
+  "crossTradition": {
+    "repo": "chinaneedM/daliuren-research",
+    "commit": "651dd00fc4b2ff39a8d81f14530aa34645e8a203",
+    "path": "study/SESSION-1293-SHISI-TRUE-CLOCK-NOBLE-BOUNDARY-R1.md",
+    "sourceIds": [
+      "WIT2811",
+      "WIT2813"
+    ],
+    "scope": "定向读回视斯实际昼夜/活时贵人分轨；与祝泌夜贵取前一日干比较是不同维度，不能视为同一算法",
+    "mutation": "none"
+  },
+  "checks": {
+    "uniqueSourceIds": true,
+    "claimRefs": true,
+    "questionRefs": true,
+    "all16": true,
+    "nineCase": true,
+    "negativeControls": true,
+    "imageRoles": true
+  },
+  "timing": {
+    "firstToolUTC": "2026-12-14T03:48:57.507Z",
+    "recoveryUTC": "2026-12-14T03:49:09.788Z",
+    "sealingUTC": "2026-12-14T03:52:07.871Z",
+    "scope": "connector environment timestamps; includes tool calls/wait; not pure reasoning, no artificial waits"
+  },
+  "next": "B234集成理数钤16表项通数实际读得，按十万/千位及九复乾16/16表内相合，72数位对负对照；原生成算法有缺字及一/二、阴阳次序异文，尚未闭合。下一轮优先找集成原版对应页影与NGJ附录原图，核289816576到289811744的中间操作，另取第二组16位/挂一图做外部检验，不以原表回代为全算法；六壬大占续核13–16与清隐目录影像，甲日夜贵未已明确，实际日出及四课取日待夜间实例；1883及何梦华旧钞仅新入口。保留黄瑞节、季本原页、B226异文，软件冻结、六虚未决、韩国后册仅新入口、私人研习独立。"
+}

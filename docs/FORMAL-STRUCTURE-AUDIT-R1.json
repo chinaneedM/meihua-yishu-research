@@ -1,0 +1,479 @@
+{
+  "schema": "meihua-formal-structure-audit-r1",
+  "scope": "modern formal comparison only, not a historical or interpretive rule approval",
+  "line_order": "bottom_to_top",
+  "domain": "six binary lines",
+  "checks": [
+    {
+      "name": "complement_involution",
+      "pass": true,
+      "inputs": 64
+    },
+    {
+      "name": "reverse_involution",
+      "pass": true,
+      "inputs": 64
+    },
+    {
+      "name": "swap_involution",
+      "pass": true,
+      "inputs": 64
+    },
+    {
+      "name": "complement_reverse_commute",
+      "pass": true,
+      "inputs": 64
+    },
+    {
+      "name": "mutual_complement_commute",
+      "pass": true,
+      "inputs": 64
+    },
+    {
+      "name": "mutual_reverse_commute",
+      "pass": true,
+      "inputs": 64
+    },
+    {
+      "name": "single_line_flip_involution",
+      "pass": true,
+      "inputs": 384
+    }
+  ],
+  "ordinary_mutual_unique": 16,
+  "pure_hexagram_mutual_candidates": [
+    {
+      "base": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "moving": 1,
+      "changed": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ordinary_mutual": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_mutual": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "different": false
+    },
+    {
+      "base": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "moving": 2,
+      "changed": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ordinary_mutual": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_mutual": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "different": true
+    },
+    {
+      "base": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "moving": 3,
+      "changed": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "ordinary_mutual": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_mutual": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "different": true
+    },
+    {
+      "base": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "moving": 4,
+      "changed": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "ordinary_mutual": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_mutual": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "different": true
+    },
+    {
+      "base": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "moving": 5,
+      "changed": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "ordinary_mutual": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_mutual": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "different": true
+    },
+    {
+      "base": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "moving": 6,
+      "changed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "ordinary_mutual": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_mutual": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "different": false
+    },
+    {
+      "base": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "moving": 1,
+      "changed": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "ordinary_mutual": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "changed_mutual": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "different": false
+    },
+    {
+      "base": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "moving": 2,
+      "changed": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "ordinary_mutual": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "changed_mutual": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "different": true
+    },
+    {
+      "base": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "moving": 3,
+      "changed": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "ordinary_mutual": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "changed_mutual": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "different": true
+    },
+    {
+      "base": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "moving": 4,
+      "changed": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "ordinary_mutual": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "changed_mutual": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "different": true
+    },
+    {
+      "base": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "moving": 5,
+      "changed": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "ordinary_mutual": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "changed_mutual": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "different": true
+    },
+    {
+      "base": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "moving": 6,
+      "changed": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ordinary_mutual": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "changed_mutual": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "different": false
+    }
+  ],
+  "notes": "纯乾坤取本卦互与取变卦互分支差异仅作数学检查；原典依据仍待其他见证。错、综、交换是形式变换，历史术语及实际断法选用不由数学关系证明。"
+}

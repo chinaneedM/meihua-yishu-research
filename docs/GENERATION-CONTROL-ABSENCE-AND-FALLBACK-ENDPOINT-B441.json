@@ -1,0 +1,460 @@
+{
+  "schema": "meihua-generation-control-absence-and-fallback-endpoint-b441",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "188f5b18f5c8d5bd5764656f08b60b3b4d088015",
+    "tree": "2f7aa7e1433d85c461460e652d25a52e50ed540e",
+    "tree_entries": 972,
+    "ci": [
+      49511994362,
+      49511994304
+    ],
+    "recovery_job": 152428859813,
+    "bindingsMatched": 8,
+    "paths": 953,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "c4991df8a0ddf1fd31d7ce3738cf3569ca14c8d94e9552e18b6ebe0fd7671a73",
+    "scope": "同对话定向恢复；完整NEXT程序保留、现行段核读，旧尾未逐项复审；摘要取CI未独立重算；首工具时间未可靠采集。"
+  },
+  "dependencies": [
+    "B144",
+    "B145",
+    "B181",
+    "B263",
+    "B359",
+    "MH-Q-0034",
+    "MH-Q-0076"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0004",
+      "pdf": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "ref": "turn429841view4",
+      "pages": [
+        {
+          "zero": 60,
+          "volume": 2,
+          "print": 7,
+          "ref": "turn524012view2",
+          "target": true
+        },
+        {
+          "zero": 61,
+          "volume": 2,
+          "print": 8,
+          "ref": "turn380365view2",
+          "target": true
+        },
+        {
+          "zero": 62,
+          "volume": 2,
+          "print": 9,
+          "ref": "turn852568view2",
+          "target": true
+        },
+        {
+          "zero": 64,
+          "volume": 2,
+          "print": 11,
+          "ref": "turn852568view3",
+          "target": true
+        },
+        {
+          "zero": 106,
+          "volume": 3,
+          "print": 5,
+          "ref": "turn852568view4",
+          "target": false
+        },
+        {
+          "zero": 107,
+          "volume": 3,
+          "print": 6,
+          "ref": "turn852568view5",
+          "target": true
+        },
+        {
+          "zero": 108,
+          "volume": 3,
+          "print": 7,
+          "ref": "turn380365view3",
+          "target": true
+        }
+      ]
+    },
+    {
+      "id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "locator": "turn380365view0 L224–257; turn852568view0 L271–273,319,333"
+    },
+    {
+      "id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+      "locator": "turn429841view2 L211–226"
+    },
+    {
+      "id": "MH-S-0032",
+      "locator": "turn380365view1 L105–133; turn852568view1 L116–142"
+    },
+    {
+      "id": "MH-S-0154",
+      "locator": "turn429841view3 L108–119"
+    },
+    {
+      "id": "MH-S-0125",
+      "locator": "turn524012view1 L462–464; modern paraphrase"
+    }
+  ],
+  "failed": [
+    {
+      "url": "https://ctext.org/wiki.pl?chapter=475043&if=en",
+      "ref": "turn524012view0",
+      "search": "turn380365search3",
+      "status": "摘要有同段，正文直开失败，不算核读或独立见证"
+    }
+  ],
+  "rows": [
+    {
+      "id": "R1",
+      "loc": "文明卷二印7–9；维基257；舒淡116–133",
+      "type": "fallback",
+      "content": "全卦生体类象、克体类象后，生克不逢止随本卦；原页圈点在不逢后。",
+      "boundary": "与前面两个定向类象模块相邻，局部停止为可检验解释，不是已证唯一原意。"
+    },
+    {
+      "id": "R2",
+      "loc": "文明卷二印11；维基271–273；舒淡140–142",
+      "type": "fallback",
+      "content": "人事先明确互变与盛衰，后复述生体克体类象并以无生克止断本卦结尾。",
+      "boundary": "回退触发、回退作用域、普通过程/终点输出分别判断；不得删去前段。"
+    },
+    {
+      "id": "R3",
+      "loc": "文明卷三印6；维基211；舒淡108",
+      "type": "desirable_event",
+      "content": "所问吉事有生体则速，有克体兼见则阻，无生体且有克体不谐；无克体则可成。",
+      "boundary": "无克体句的独立/承前辖域需保留，不能据此给无生体分支补出明确应日；原页好中不足，维基好中不足产，多一产字不取。"
+    },
+    {
+      "id": "R4",
+      "loc": "文明卷三印6；维基213；舒淡110",
+      "type": "undesirable_event",
+      "content": "所问不吉之事有生体则有救，缺生体则不吉。",
+      "boundary": "有救/不吉与所欲吉事成功不是同一端点；不作为现实风险或医学判断。"
+    },
+    {
+      "id": "R5",
+      "loc": "文明卷三印6–7；维基218–222；舒淡113–117",
+      "type": "stage_endpoint",
+      "content": "用、互、变分别有即、中、终应；变生体或比和是终应条款。",
+      "boundary": "未证缺生克时终应全失效；不能以阶段性吉利替代事成，也不以比和当生体。"
+    },
+    {
+      "id": "R6",
+      "loc": "维基卷二333",
+      "type": "task_timing",
+      "content": "求名无克体另以体卦时序定日期，并另以变卦方道定职任处。",
+      "boundary": "本条只作既有录文定向对照；无克体换时间输入不是无互变或通用应期算法。"
+    },
+    {
+      "id": "R7",
+      "loc": "维基卷二319；Libo462–464",
+      "type": "task_image",
+      "content": "饮食占另以互卦推席上人；现代Libo把无生克释为按本卦卦义断。",
+      "boundary": "不同任务的输出独立，现代释义非古本；不能据现代释义裁定全局停止。"
+    }
+  ],
+  "variants": [
+    {
+      "loc": "卷二印9",
+      "civil": "生尅不逢。止隨本卦而論之。",
+      "wiki": "生克不逢，則止以本卦而論之。",
+      "shudan": "生克不逢，止随本卦而论之。",
+      "limit": "既有词差重核，不判祖本"
+    },
+    {
+      "loc": "卷三印6",
+      "civil": "好中不足。",
+      "wiki": "好中不足產。",
+      "shudan": "好中不足。",
+      "limit": "原页不见產；保留网络录文差异，不认定历史异文"
+    }
+  ],
+  "synthetic": {
+    "scope": "8抽象关系向量非声称都可构造实际卦；固定体参照的记录逻辑，不重做历史枚举；unknown为信息缺失非古法类别；goodTask/badTask仅记录对应条文，不输出统一预测或现实风险判断。",
+    "fixtures": [
+      {
+        "id": "P1",
+        "relations": [
+          "比和",
+          "比和",
+          "比和",
+          "比和"
+        ],
+        "complete": true,
+        "S": false,
+        "K": false,
+        "absenceBoth": true,
+        "allHarmony": true,
+        "mainHarmony": true,
+        "incomingTiming": "no_support_trigram",
+        "goodTask": "no_control_clause_scope_pending",
+        "badTask": "no_rescue_clause",
+        "terminal": "terminal_favorable_clause"
+      },
+      {
+        "id": "P2",
+        "relations": [
+          "体生",
+          "比和",
+          "体生",
+          "体克"
+        ],
+        "complete": true,
+        "S": false,
+        "K": false,
+        "absenceBoth": true,
+        "allHarmony": false,
+        "mainHarmony": false,
+        "incomingTiming": "no_support_trigram",
+        "goodTask": "no_control_clause_scope_pending",
+        "badTask": "no_rescue_clause",
+        "terminal": "other_or_unknown"
+      },
+      {
+        "id": "P3",
+        "relations": [
+          "体克",
+          "比和",
+          "比和",
+          "比和"
+        ],
+        "complete": true,
+        "S": false,
+        "K": false,
+        "absenceBoth": true,
+        "allHarmony": false,
+        "mainHarmony": false,
+        "incomingTiming": "no_support_trigram",
+        "goodTask": "no_control_clause_scope_pending",
+        "badTask": "no_rescue_clause",
+        "terminal": "terminal_favorable_clause"
+      },
+      {
+        "id": "P4",
+        "relations": [
+          "比和",
+          "生体",
+          "比和",
+          "体生"
+        ],
+        "complete": true,
+        "S": true,
+        "K": false,
+        "absenceBoth": false,
+        "allHarmony": false,
+        "mainHarmony": true,
+        "incomingTiming": "support_trigram_available",
+        "goodTask": "support_present",
+        "badTask": "rescue_clause",
+        "terminal": "other_or_unknown"
+      },
+      {
+        "id": "P5",
+        "relations": [
+          "比和",
+          "比和",
+          "克体",
+          "比和"
+        ],
+        "complete": true,
+        "S": false,
+        "K": true,
+        "absenceBoth": false,
+        "allHarmony": false,
+        "mainHarmony": true,
+        "incomingTiming": "no_support_trigram",
+        "goodTask": "not_smooth",
+        "badTask": "no_rescue_clause",
+        "terminal": "terminal_favorable_clause"
+      },
+      {
+        "id": "P6",
+        "relations": [
+          "生体",
+          "比和",
+          "克体",
+          "比和"
+        ],
+        "complete": true,
+        "S": true,
+        "K": true,
+        "absenceBoth": false,
+        "allHarmony": false,
+        "mainHarmony": false,
+        "incomingTiming": "support_trigram_available",
+        "goodTask": "mixed_obstruction",
+        "badTask": "rescue_clause",
+        "terminal": "terminal_favorable_clause"
+      },
+      {
+        "id": "P7",
+        "relations": [
+          "比和",
+          null,
+          "比和",
+          "比和"
+        ],
+        "complete": false,
+        "S": null,
+        "K": null,
+        "absenceBoth": null,
+        "allHarmony": null,
+        "mainHarmony": true,
+        "incomingTiming": "unknown",
+        "goodTask": "unknown",
+        "badTask": "unknown",
+        "terminal": "terminal_favorable_clause"
+      },
+      {
+        "id": "P8",
+        "relations": [
+          "比和",
+          "比和",
+          "比和",
+          "克体"
+        ],
+        "complete": true,
+        "S": false,
+        "K": true,
+        "absenceBoth": false,
+        "allHarmony": false,
+        "mainHarmony": true,
+        "incomingTiming": "no_support_trigram",
+        "goodTask": "not_smooth",
+        "badTask": "no_rescue_clause",
+        "terminal": "terminal_adverse_clause"
+      }
+    ],
+    "timing": [
+      {
+        "id": "Y1",
+        "task": "吉事",
+        "S": true,
+        "K": false,
+        "claim": "有生体可选该卦时序",
+        "noDateFromAbsence": false
+      },
+      {
+        "id": "Y2",
+        "task": "吉事",
+        "S": false,
+        "K": false,
+        "claim": "无克体成事条候选；无生体不能直接选生体时序",
+        "noDateFromAbsence": true
+      },
+      {
+        "id": "Y3",
+        "task": "求名",
+        "S": false,
+        "K": false,
+        "claim": "特定条款以体卦时序",
+        "noDateFromAbsence": false
+      },
+      {
+        "id": "Y4",
+        "task": "未知",
+        "S": null,
+        "K": null,
+        "claim": "缺证不得视为无生克",
+        "noDateFromAbsence": true
+      }
+    ],
+    "checks": [
+      {
+        "id": "receipt",
+        "pass": true
+      },
+      {
+        "id": "paths",
+        "pass": true
+      },
+      {
+        "id": "p0",
+        "pass": true
+      },
+      {
+        "id": "images",
+        "pass": true
+      },
+      {
+        "id": "context",
+        "pass": true
+      },
+      {
+        "id": "rows",
+        "pass": true
+      },
+      {
+        "id": "patterns",
+        "pass": true
+      },
+      {
+        "id": "allHarmony",
+        "pass": true
+      },
+      {
+        "id": "weakNotStrict",
+        "pass": true
+      },
+      {
+        "id": "mainNotAll",
+        "pass": true
+      },
+      {
+        "id": "onlyOutgoing",
+        "pass": true
+      },
+      {
+        "id": "missingNotAbsent",
+        "pass": true
+      },
+      {
+        "id": "stageConflict",
+        "pass": true
+      },
+      {
+        "id": "mixed",
+        "pass": true
+      },
+      {
+        "id": "taskDifferent",
+        "pass": true
+      },
+      {
+        "id": "noTimingFromAbsence",
+        "pass": true
+      },
+      {
+        "id": "taskSpecific",
+        "pass": true
+      },
+      {
+        "id": "allRelations",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "六目标及一上下文均同一既有文明本；未取得其他独立版本原图。",
+    "CTP正文未得；Libo为现代解释。先前庆应卦气异文仅旧研究记录，未重获原图不追认。",
+    "现有研究不能裁定无生克触发域、局部停止与全局回退的原意；合成记录只检逻辑标注，无新规则/真实占验。",
+    "软件冻结，源表、问题及案例台账未改；完整旧NEXT保留。"
+  ],
+  "next": "B442沿B441‘无克体可成但无生体卦气可取期’转应期缺省规则：核卷二求名无克体止看卦体时序、行人无生体比和之日则归迟及卷三占卦诀/克应诀，先查B155/B156/B159/B273/B350/B377/B379既有记录，区分有结果但无明确日期、候选日期条件未满足、时间单位及预测失败；优先实际原页/录文，不重跑旧周期或硬设替代日期。B441本卦回退作用域等待独立版本或可辨例，不强裁；B440术语封存、B438试点封存未实施；古四声、十一字/百餘上界、双钩、4 P0、时间月界、媒介资格、唐六典封存、卷四及全部旧未决保留。"
+}

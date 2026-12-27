@@ -1,0 +1,62 @@
+{
+  "schema": "meihua-structure-runtime-ci-b055",
+  "date": "2026-12-11",
+  "baseline": {
+    "head": "e0dcb816778511f8080d0d27b3a6694dc16b5ad6",
+    "tree": "97d3ce0dcde1e8530882f718de3141e48945c5c7",
+    "tree_entries": 113,
+    "open_prs": 0,
+    "push_actions": 0
+  },
+  "runtime": "Node.js v22.16.0",
+  "local_execution": {
+    "status": "passed_with_projected_ledger",
+    "git_blob_matches": {
+      "src/structure.mjs": "765861ebfd72fff76e557e1119305ad1a46a685e",
+      "scripts/structure-cli.mjs": "2d72afb61b3a2036f1ae1d61344047df810d9a8c",
+      "tests/structure.test.mjs": "8026a4696ff6dd390f726d33599523ab164c0bbc"
+    },
+    "new_cli_test_local_blob": "888239e31dc734cb1ccfc911d3ced8334464a669",
+    "ledger": "Container raw.githubusercontent.com DNS failed; projected 15 rows from connector-visible id/expected/computed fields. All fields used by test present, but full source ledger bytes not reproduced or hash checked. GitHub CI to use actual checkout.",
+    "checks": {
+      "structureInputs": 384,
+      "policyRequests": 2304,
+      "pureInputs": 12,
+      "pureDifferent": 8,
+      "ledgerRows": 15,
+      "ledgerExpectedFull": 10,
+      "ledgerExpectedPartial": 4,
+      "ledgerExpectedConflict": 1,
+      "invalidRequests": 16,
+      "anchors": 4,
+      "validCliRequests": 2,
+      "invalidCliRequests": 7
+    },
+    "cli_smoke": {
+      "main": "山泽损",
+      "changed": "风泽中孚",
+      "mutual": "地雷复",
+      "relation": "用生体",
+      "invalid_moving_exit": 1,
+      "invalid_moving_error": "STRUCTURE_DOMAIN"
+    }
+  },
+  "ci": {
+    "file": ".github/workflows/structure.yml",
+    "status_at_commit": "configuration_prepared_run_receipt_pending",
+    "triggers": [
+      "push main",
+      "pull_request main",
+      "workflow_dispatch"
+    ],
+    "node": "22",
+    "actions_pins": {
+      "checkout": "11bd71901bbe5b1630ceea73d27597364c9af683",
+      "setup_node": "49933ea5288caeca8642d1e84afbd3f7d6820020"
+    },
+    "pins_verified_by": "GitHub API tag refs v4.2.2 and v4.4.0",
+    "permissions": "contents read; checkout persist-credentials false",
+    "limits": "No settings or branch protection changes; exact commit run receipt required."
+  },
+  "scope": "No core algorithm change; narrow explicit structure only. No calendar, name table, casting adapters, prediction or fresh historical evidence. Source-specific historical provenance limitations retained."
+}

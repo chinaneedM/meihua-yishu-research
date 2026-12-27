@@ -1,0 +1,329 @@
+{
+  "schema": "meihua-calendar-input-boundary-audit-b050",
+  "date": "2026-12-11",
+  "status": "conditional_comparison_not_adopted",
+  "baseline": {
+    "head": "eefef4612bcc7ae2fcff7305c1fc468c9f75297c",
+    "tree": "fc328d7a5433ba1e77665496e6f2154623cf241e",
+    "open_prs": 0,
+    "push_actions": 0
+  },
+  "sources": [
+    "MH-S-0006",
+    "MH-S-0023",
+    "MH-S-0054",
+    "MH-S-0055",
+    "MH-S-0056",
+    "MH-S-0057",
+    "MH-S-0058"
+  ],
+  "evidence": {
+    "meihua": {
+      "date": "2026-12-11",
+      "locations": [
+        {
+          "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+          "ref": "turn924506view2",
+          "lines": "245–264"
+        },
+        {
+          "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+          "ref": "turn108028view1",
+          "lines": "397–406"
+        },
+        {
+          "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+          "ref": "turn983498view0",
+          "lines": "513–517"
+        },
+        {
+          "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+          "ref": "turn983498view1",
+          "lines": "227–231"
+        },
+        {
+          "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+          "ref": "turn983498view2",
+          "lines": "481–503"
+        }
+      ],
+      "finding": "时间起例未规定年界闰月日界；观梅牡丹仅年支月日时，不能区分历法边界；卷二月日得令、卷三衰旺条件重获；论日辰秘文实为行立坐卧等分类，不能凭篇名作月日权重证据。"
+    },
+    "calendar2025": "turn924506view3",
+    "calendar2026": "turn924506view4",
+    "hko_year": "turn924506view0 L13–17",
+    "hko_hour": "turn924506view1 L23–38",
+    "shiji": "turn181399view1 L344",
+    "standard_catalog": "turn181399view0 L5–26,41–43"
+  },
+  "assumptions": "Hong Kong civil calendar UTC+08; given lunar dates visually checked; year branch indices; r8/r6 positive residue conventions; single moving line; no astronomical calendar engine or divination trial. 23h alternative advances lunar date as a whole, including its named year/month at rollover, only as a declared candidate.",
+  "cases": [
+    {
+      "id": "Y25",
+      "date": "2025-01-30 12:00 +08:00",
+      "topic": "year boundary",
+      "a": {
+        "input": [
+          6,
+          1,
+          2,
+          7
+        ],
+        "sum": 16,
+        "upper": "乾",
+        "lower": "坤",
+        "moving": 4,
+        "changed_upper": "巽",
+        "changed_lower": "坤",
+        "body": "坤",
+        "use": "乾"
+      },
+      "b": {
+        "input": [
+          5,
+          1,
+          2,
+          7
+        ],
+        "sum": 15,
+        "upper": "坤",
+        "lower": "艮",
+        "moving": 3,
+        "changed_upper": "坤",
+        "changed_lower": "坤",
+        "body": "坤",
+        "use": "艮"
+      },
+      "labels": [
+        "正月初一年界",
+        "立春年界"
+      ],
+      "note": "正月初二，立春未至；仅更改年支，不改农历月日"
+    },
+    {
+      "id": "Y26",
+      "date": "2026-02-10 12:00 +08:00",
+      "topic": "year boundary",
+      "a": {
+        "input": [
+          6,
+          12,
+          23,
+          7
+        ],
+        "sum": 48,
+        "upper": "乾",
+        "lower": "坤",
+        "moving": 6,
+        "changed_upper": "兑",
+        "changed_lower": "坤",
+        "body": "坤",
+        "use": "乾"
+      },
+      "b": {
+        "input": [
+          7,
+          12,
+          23,
+          7
+        ],
+        "sum": 49,
+        "upper": "兑",
+        "lower": "乾",
+        "moving": 1,
+        "changed_upper": "兑",
+        "changed_lower": "巽",
+        "body": "兑",
+        "use": "乾"
+      },
+      "labels": [
+        "正月初一年界",
+        "立春年界"
+      ],
+      "note": "十二月廿三，立春已过；仅改变年支"
+    },
+    {
+      "id": "L25",
+      "date": "2025-08-08 12:00 +08:00",
+      "topic": "leap month",
+      "a": {
+        "input": [
+          6,
+          6,
+          15,
+          7
+        ],
+        "sum": 34,
+        "upper": "离",
+        "lower": "兑",
+        "moving": 4,
+        "changed_upper": "艮",
+        "changed_lower": "兑",
+        "body": "兑",
+        "use": "离"
+      },
+      "b": {
+        "input": [
+          6,
+          7,
+          15,
+          7
+        ],
+        "sum": 35,
+        "upper": "震",
+        "lower": "离",
+        "moving": 5,
+        "changed_upper": "兑",
+        "changed_lower": "离",
+        "body": "离",
+        "use": "震"
+      },
+      "labels": [
+        "重复月名六",
+        "闰月取七候选"
+      ],
+      "note": "不是认定闰月取七，更非节月日历"
+    },
+    {
+      "id": "D25",
+      "date": "2025-08-08 23:30 +08:00",
+      "topic": "late zi",
+      "a": {
+        "input": [
+          6,
+          6,
+          15,
+          1
+        ],
+        "sum": 28,
+        "upper": "离",
+        "lower": "震",
+        "moving": 4,
+        "changed_upper": "艮",
+        "changed_lower": "震",
+        "body": "震",
+        "use": "离"
+      },
+      "b": {
+        "input": [
+          6,
+          6,
+          16,
+          1
+        ],
+        "sum": 29,
+        "upper": "震",
+        "lower": "巽",
+        "moving": 5,
+        "changed_upper": "兑",
+        "changed_lower": "巽",
+        "body": "巽",
+        "use": "震"
+      },
+      "labels": [
+        "零时换起卦日期",
+        "23时换起卦日期"
+      ],
+      "note": "保持子时一，日数按两种候选"
+    },
+    {
+      "id": "M25",
+      "date": "2025-08-22 23:30 +08:00",
+      "topic": "late zi at lunar month end",
+      "a": {
+        "input": [
+          6,
+          6,
+          29,
+          1
+        ],
+        "sum": 42,
+        "upper": "乾",
+        "lower": "兑",
+        "moving": 6,
+        "changed_upper": "兑",
+        "changed_lower": "兑",
+        "body": "兑",
+        "use": "乾"
+      },
+      "b": {
+        "input": [
+          6,
+          7,
+          1,
+          1
+        ],
+        "sum": 15,
+        "upper": "坎",
+        "lower": "艮",
+        "moving": 3,
+        "changed_upper": "坎",
+        "changed_lower": "坤",
+        "body": "坎",
+        "use": "艮"
+      },
+      "labels": [
+        "零时换起卦日期",
+        "23时换起卦日期"
+      ],
+      "note": "闰六月廿九次日七月初一，月日须同步更新"
+    },
+    {
+      "id": "N25",
+      "date": "2025-01-28 23:30 +08:00",
+      "topic": "late zi at lunar year end",
+      "a": {
+        "input": [
+          5,
+          12,
+          29,
+          1
+        ],
+        "sum": 47,
+        "upper": "坎",
+        "lower": "艮",
+        "moving": 5,
+        "changed_upper": "坤",
+        "changed_lower": "艮",
+        "body": "艮",
+        "use": "坎"
+      },
+      "b": {
+        "input": [
+          6,
+          1,
+          1,
+          1
+        ],
+        "sum": 9,
+        "upper": "坤",
+        "lower": "乾",
+        "moving": 3,
+        "changed_upper": "坤",
+        "changed_lower": "兑",
+        "body": "坤",
+        "use": "乾"
+      },
+      "labels": [
+        "零时换起卦日期",
+        "23时换起卦日期及农历年"
+      ],
+      "note": "次日正月初一；此候选统一推进农历日期与年界，非唯一晚子时方案"
+    }
+  ],
+  "formal_day_increment": {
+    "domain": "year=1,month=1,day=1..24,time=1..12; compare day+1 (not month rollover)",
+    "total": 288,
+    "upper_diff": 288,
+    "lower_diff": 288,
+    "moving_diff": 288,
+    "moving_side_diff": 96
+  },
+  "limits": [
+    "No ancient image obtained this batch.",
+    "Standard catalog only, not full standard.",
+    "Earlier B034–B049 historical external receipts are not independently traceable in current context; do not treat as new or standalone evidence; reverified current passages and two calendar images only. Historical source-specific coverage remains pending.",
+    "No new adopted rule, case, software, CI or efficacy."
+  ],
+  "next": "Review source receipt provenance and prioritize genuinely discriminating early examples; continue year/day/time boundary research without forcing default."
+}

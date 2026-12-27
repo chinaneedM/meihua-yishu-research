@@ -1,0 +1,48 @@
+{
+  "schema": "meihua-numeric-plan-b057",
+  "baseline": {
+    "head": "121fedd7b6a6c508ad5947b9ef97d0d4e0cfa6f8",
+    "tree": "e4edcb72018abb06c9ab5879a6d6faf2df7daf37",
+    "entries": 123,
+    "open_prs": 0
+  },
+  "priorCi": {
+    "commit": "121fedd7b6a6c508ad5947b9ef97d0d4e0cfa6f8",
+    "run_id": 48599332560,
+    "job_id": 149340839280,
+    "conclusion": "success",
+    "node": "v22.23.5",
+    "counts": {
+      "names": 64,
+      "uniqueOrders": 64,
+      "requests": 2304,
+      "identities": 7680,
+      "invalidIdentity": 4,
+      "ledgerRows": 15
+    }
+  },
+  "methods": [
+    "datetime",
+    "object_count",
+    "single_sound",
+    "two_sound_groups",
+    "stroke_groups",
+    "tone_groups",
+    "character_count",
+    "zhang_chi",
+    "chi_cun",
+    "object_direction_hour",
+    "datetime_name"
+  ],
+  "checks": {
+    "ledgerRows": 15,
+    "fixtures": 12,
+    "comparisons": 5,
+    "invalid": 11,
+    "countHour": 576,
+    "unresolved": 1
+  },
+  "execution": "Identical planNumeric and checkPlans function bodies executed in JS tool with connector-returned ledger. Persistent Node suite and integration not yet executed.",
+  "limitations": "Conditional formulas from B053 only. No historical default chosen; missing moving line remains null; safe integers and explicit policy required. chi_cun still requires hour even when ignored; date ordinal validation not actual calendar validation. No new external evidence or prediction.",
+  "publication_note": "Initial commit object with workflow modification was created, but main ref update failed twice with generic Action failed. Reason unknown. Retry with unchanged workflow; numeric tests not run by existing CI, and must not claim CI acceptance."
+}

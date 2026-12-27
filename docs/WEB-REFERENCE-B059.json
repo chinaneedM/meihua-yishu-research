@@ -1,0 +1,76 @@
+{
+  "schema": "meihua-web-reference-b059",
+  "baseline": {
+    "head": "5cbf886a5f3c9df63abf78ef925d82cdca193745",
+    "tree": "202f21c6d6e54e309926b14da990a8420c309c5e",
+    "entries": 133,
+    "open_prs": 0
+  },
+  "verifiedCI": [
+    {
+      "batch": "B057",
+      "commit": "f198f6734dee3a8435dfe6eea8d80bd16b6ca6a6",
+      "run": 48601456930,
+      "job": 149348899506,
+      "conclusion": "success",
+      "node": "v22.23.5",
+      "counts": {
+        "ledgerRows": 15,
+        "fixtures": 12,
+        "comparisons": 5,
+        "invalid": 11,
+        "countHour": 576,
+        "unresolved": 1
+      }
+    },
+    {
+      "batch": "B058",
+      "commit": "5cbf886a5f3c9df63abf78ef925d82cdca193745",
+      "run": 48601863155,
+      "job": 149350425922,
+      "conclusion": "success",
+      "node": "v22.23.5",
+      "counts": {
+        "ledgerRows": 15,
+        "fixtures": 11,
+        "comparisons": 5,
+        "unresolved": 1,
+        "pure": 1,
+        "soundNames": 1,
+        "cliValid": 2,
+        "cliInvalid": 3
+      }
+    }
+  ],
+  "web": {
+    "version": "R0.4.0",
+    "source": "web/index.html",
+    "offlineBuilder": "scripts/build-offline.mjs",
+    "design": "no external dependencies or network calls in page; dynamically reads numeric profile copy from core; preserves explicit policies and candidate labels, no automatic date conversion or interpretation"
+  },
+  "localBrowser": {
+    "runtime": "Chromium 144.0.7559.96",
+    "method": "Playwright set_content of standalone HTML, bundled from local sources matching old core blobs; localhost navigation blocked by administrator, so ordinary module-serving route not tested. Initial standalone naming collision corrected, final test passed.",
+    "testedBlobs": {
+      "src/numeric-plan.mjs": "0044f0e7a1fbfdd2c05aec7d90552fb7af4ffa82",
+      "web/index.html": "fdd5dc2e3f59644639734181fa2e12dcef263a6c"
+    },
+    "checks": [
+      "11 methods at minimum inputs",
+      "two sound candidates",
+      "unresolved residue",
+      "invalidate old results on change",
+      "moving line highlights",
+      "no roles",
+      "390px viewport no horizontal overflow",
+      "no page errors"
+    ],
+    "visualInspection": "desktop screenshot reviewed"
+  },
+  "limits": "New remote workflow, standalone builder and browser module-serving path not yet independently verified; browser smoke check not yet part of CI; no historical source claims.",
+  "concurrentUpdate": {
+    "head": "03266e0981edc0cbc7b9713b4458c67d80c77da5",
+    "reason": "Preflight detected concurrent R2-only policy update; verified disjoint changed paths, retained the new policy and reapplied B059 file blobs to its tree. No force push.",
+    "timing": "New protocol obtained during batch; initial t0 not recorded, do not retroactively infer elapsed time."
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "schema": "meihua-water-boundary-and-well-state-b419",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "48bd1fa88a8f668178aa74b4c5a851e208475c2e",
+    "tree": "31ebb42c7dbac10870e6776050eb934a93dc782a",
+    "open_pr": 0,
+    "ci": [
+      49487826222,
+      49487826149
+    ],
+    "conclusion": "success",
+    "recovery_job": 152346791074,
+    "paths": 909,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "6e8cfc575d26daf186c8579063073ecd782e079fad1d5fd6c8bd931ade93baec",
+    "scope": "精确HEAD双CI及恢复日志、完整NEXT读取；摘要未独立重算；未逐一重新读取全部历史工作文件"
+  },
+  "dependencies": [
+    "B152",
+    "B204",
+    "B400",
+    "B418"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0004",
+      "target": [
+        [
+          "turn650807view5",
+          83
+        ],
+        [
+          "turn881860view0",
+          43
+        ],
+        [
+          "turn514170view1",
+          50
+        ]
+      ],
+      "context": [
+        [
+          "turn514170view0",
+          44
+        ],
+        [
+          "turn620053view1",
+          45
+        ],
+        [
+          "turn620053view2",
+          51
+        ]
+      ],
+      "scope": "文明原页；岩穴为坎再目验，坎卑湿，兑刚卤；抽取文本旱湿、乱岗不作真实异文。卷一有小字沟渎池沼凡有水处。"
+    },
+    {
+      "id": "MH-S-0038",
+      "target": [
+        [
+          "turn514170view2",
+          66
+        ],
+        [
+          "turn514170view3",
+          74
+        ]
+      ],
+      "scope": "韩国第一册坎兑目标，兑水际缺池废井，坎泉井卑湿及水域小字；非首次取得或独立谱系裁定。"
+    },
+    {
+      "id": "MH-S-0127",
+      "access": [
+        "turn650807view2",
+        "turn931528view3"
+      ],
+      "scope": "馆目107页，原PDF不可访问；未取得岩穴页。"
+    },
+    {
+      "id": "MH-S-0006",
+      "locator": "turn314375view1 L778–780; turn931528view1 L949–972; turn314375view2 L502–506",
+      "scope": "卷一坎与兑同词跨域，卷二岩穴艮。录文不裁底本。"
+    },
+    {
+      "id": "MH-S-0802",
+      "locator": "turn650807view0 L44–52",
+      "scope": "馆方展览说明，宫署遗址各朝代逾500口井；说明聚居、生活取水语境，不代表全部同时使用；未核实物原图。"
+    },
+    {
+      "id": "MH-S-0803",
+      "locator": "turn650807view1 L8",
+      "scope": "文章述生活、园圃灌溉、不同井壁材料及坍塌湮废，属现代综述；古代传说及个别断代不作独立事实认定。"
+    },
+    {
+      "id": "MH-S-0804",
+      "locator": "turn931528view2 L43–70",
+      "scope": "报道现场初步研判，宋代至明清生活遗址及另明清井口下可见水面；不把新闻标题当正式发掘定年，不证明井现可饮用。"
+    }
+  ],
+  "new_sources": [
+    "MH-S-0802",
+    "MH-S-0803",
+    "MH-S-0804"
+  ],
+  "rows": [
+    {
+      "id": "W1",
+      "term": "江湖、溪涧",
+      "kan": "direct",
+      "dui": "not_excluded",
+      "axis": "水体与地貌"
+    },
+    {
+      "id": "W2",
+      "term": "泉井",
+      "kan": "direct",
+      "dui": "conditional",
+      "axis": "取水设施与实际水况"
+    },
+    {
+      "id": "W3",
+      "term": "池沼",
+      "kan": "direct",
+      "dui": "conditional",
+      "axis": "水体与设施完整性"
+    },
+    {
+      "id": "W4",
+      "term": "泽",
+      "kan": "contextual",
+      "dui": "direct",
+      "axis": "水域；卷二江湖河池川泽归坎"
+    },
+    {
+      "id": "W5",
+      "term": "水际",
+      "kan": "contextual",
+      "dui": "direct",
+      "axis": "水陆边界而非整个水体"
+    },
+    {
+      "id": "W6",
+      "term": "缺池",
+      "kan": "conditional",
+      "dui": "direct",
+      "axis": "缺损与实际蓄水独立"
+    },
+    {
+      "id": "W7",
+      "term": "废井",
+      "kan": "conditional",
+      "dui": "direct",
+      "axis": "停用与实际水况独立"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S1",
+      "type": "synthetic",
+      "water": true,
+      "edge": false,
+      "damaged": false,
+      "retired": false,
+      "focus": "水体",
+      "candidates": [
+        "坎"
+      ]
+    },
+    {
+      "id": "S2",
+      "type": "synthetic",
+      "water": true,
+      "edge": true,
+      "damaged": false,
+      "retired": false,
+      "focus": "水岸",
+      "candidates": [
+        "坎",
+        "兑"
+      ]
+    },
+    {
+      "id": "S3",
+      "type": "synthetic",
+      "water": true,
+      "edge": false,
+      "damaged": true,
+      "retired": false,
+      "focus": "残缺池",
+      "candidates": [
+        "坎",
+        "兑"
+      ]
+    },
+    {
+      "id": "S4",
+      "type": "synthetic",
+      "water": false,
+      "edge": false,
+      "damaged": false,
+      "retired": true,
+      "focus": "废井",
+      "candidates": [
+        "兑"
+      ]
+    },
+    {
+      "id": "S5",
+      "type": "synthetic",
+      "water": true,
+      "edge": false,
+      "damaged": false,
+      "retired": true,
+      "focus": "停用但仍有水的井",
+      "candidates": [
+        "坎",
+        "兑"
+      ]
+    },
+    {
+      "id": "S6",
+      "type": "synthetic",
+      "water": null,
+      "edge": false,
+      "damaged": false,
+      "retired": null,
+      "focus": "井口照片（井内及使用状态未知）",
+      "candidates": []
+    },
+    {
+      "id": "S7",
+      "type": "synthetic",
+      "water": false,
+      "edge": false,
+      "damaged": false,
+      "retired": false,
+      "focus": "暂时干涸、仍在使用的池",
+      "candidates": []
+    }
+  ],
+  "checks": [
+    {
+      "id": "sevenDistinctTerms",
+      "pass": true
+    },
+    {
+      "id": "zeOverlap",
+      "pass": true
+    },
+    {
+      "id": "wellDirect",
+      "pass": true
+    },
+    {
+      "id": "retiredCanContainWater",
+      "pass": true
+    },
+    {
+      "id": "damageCanContainWater",
+      "pass": true
+    },
+    {
+      "id": "dryNotNecessarilyRetired",
+      "pass": true
+    },
+    {
+      "id": "unknownNotFalse",
+      "pass": true
+    },
+    {
+      "id": "boundaryNotAllWater",
+      "pass": true
+    },
+    {
+      "id": "noNewSourceDuplicate",
+      "pass": true
+    },
+    {
+      "id": "sevenScenarios",
+      "pass": true
+    },
+    {
+      "id": "sourceIdsUnique",
+      "pass": true
+    },
+    {
+      "id": "noNewWorkPathDuplicate",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "现代语境文献不证明古籍规则成因或预测效验；无新独立岩穴原页。",
+    "场景候选只作观察字段压力测试，不是归卦算法；未知不补断。",
+    "园林人工水域历史材料下一轮继续；未核实物原图；不改软件或公开私人材料。",
+    "恢复时首次不当回显长台账被截断，已改用完整NEXT专门读取和定向P0；未独立重算摘要，不宣称治理稳定。"
+  ],
+  "next": "下一轮优先水利园林及人工水域的复合用途（取水、灌溉、航运、观赏、蓄洪分别记录），优先实际可得历史原典或考古报告；再核卷三地理应与方应观察参照、土瓦五金作业。韩国第二册岩穴早本暂封存，出现新合法原页再开；保留B418及此前全部未决、P0及软件冻结。"
+}

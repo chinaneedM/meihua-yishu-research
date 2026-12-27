@@ -1,0 +1,258 @@
+{
+  "schema": "MH-Q0082-Q0086-TYPED-FIVE-PHASE-AND-SPATIAL-CONSTRAINTS-V1",
+  "date": "2026-12-26",
+  "baseline": {
+    "head": "4b68528f74ce6d0637c0a73da21513419c1b6b6d",
+    "tree": "72fc0247786136af22f7881a391de3a09a2a955c",
+    "last_completed_batch": "B951",
+    "pending": "B952",
+    "ci": [
+      51919960757,
+      51919960670
+    ]
+  },
+  "previous_uncommitted": {
+    "source_blob": "da218f0a45aed004d5795347a184800831c9e8a0",
+    "simple_script_blob": "649831c04a5ffa4b1f73652d7ab8da93a44fa28d",
+    "integrated_in_expanded_script": true
+  },
+  "sources": {
+    "new": [
+      "MH-S-2456",
+      "MH-S-2457",
+      "MH-S-2458"
+    ],
+    "rechecked": [
+      "MH-S-0019",
+      "MH-S-0053",
+      "MH-S-2456",
+      "MH-S-2457",
+      "MH-S-2458"
+    ],
+    "before": 2455,
+    "after": 2458,
+    "current_refs": [
+      "turn697988view0",
+      "turn697988view1",
+      "turn637482view2",
+      "turn637482view3",
+      "turn511175view0",
+      "turn511175view1",
+      "turn637482view1",
+      "turn511175view3",
+      "turn637482search0",
+      "turn511175view2"
+    ],
+    "failed": [
+      "turn637482view0",
+      "turn697988view2"
+    ],
+    "actual_new_images": 0
+  },
+  "typed_relations": {
+    "rows": [
+      {
+        "from": "木",
+        "to": "火",
+        "type": "生"
+      },
+      {
+        "from": "木",
+        "to": "土",
+        "type": "克"
+      },
+      {
+        "from": "木",
+        "to": "水",
+        "type": "扶"
+      },
+      {
+        "from": "木",
+        "to": "火",
+        "type": "抑"
+      },
+      {
+        "from": "火",
+        "to": "土",
+        "type": "生"
+      },
+      {
+        "from": "火",
+        "to": "金",
+        "type": "克"
+      },
+      {
+        "from": "火",
+        "to": "木",
+        "type": "扶"
+      },
+      {
+        "from": "火",
+        "to": "土",
+        "type": "抑"
+      },
+      {
+        "from": "土",
+        "to": "金",
+        "type": "生"
+      },
+      {
+        "from": "土",
+        "to": "水",
+        "type": "克"
+      },
+      {
+        "from": "土",
+        "to": "火",
+        "type": "扶"
+      },
+      {
+        "from": "土",
+        "to": "金",
+        "type": "抑"
+      },
+      {
+        "from": "金",
+        "to": "水",
+        "type": "生"
+      },
+      {
+        "from": "金",
+        "to": "木",
+        "type": "克"
+      },
+      {
+        "from": "金",
+        "to": "土",
+        "type": "扶"
+      },
+      {
+        "from": "金",
+        "to": "水",
+        "type": "抑"
+      },
+      {
+        "from": "水",
+        "to": "木",
+        "type": "生"
+      },
+      {
+        "from": "水",
+        "to": "火",
+        "type": "克"
+      },
+      {
+        "from": "水",
+        "to": "金",
+        "type": "扶"
+      },
+      {
+        "from": "水",
+        "to": "木",
+        "type": "抑"
+      }
+    ],
+    "unique_ordered_pairs": 15,
+    "collisions": [
+      {
+        "pair": "木→火",
+        "types": [
+          "生",
+          "抑"
+        ]
+      },
+      {
+        "pair": "火→土",
+        "types": [
+          "生",
+          "抑"
+        ]
+      },
+      {
+        "pair": "土→金",
+        "types": [
+          "生",
+          "抑"
+        ]
+      },
+      {
+        "pair": "金→水",
+        "types": [
+          "生",
+          "抑"
+        ]
+      },
+      {
+        "pair": "水→木",
+        "types": [
+          "生",
+          "抑"
+        ]
+      }
+    ],
+    "unrepresented_nonself_pairs": 5,
+    "arrow_semantics": "text label orientation, not measured causal direction"
+  },
+  "model": {
+    "assumptions": [
+      "chosen homogeneous linear signed difference operators",
+      "g,k,f,h nonnegative",
+      "same operator for generation and restraint, opposite sign",
+      "same initial condition and input for trajectory comparison"
+    ],
+    "generator": "g(S-I)-k(S^2-I)+f(S^-1-I)-h(S-I)",
+    "rank": 3,
+    "parameter_count": 4,
+    "kernel": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "parameter_sets": [
+      [
+        2,
+        1,
+        1,
+        1
+      ],
+      [
+        4,
+        1,
+        1,
+        3
+      ]
+    ],
+    "equal_generator": true,
+    "rank_with_independent_h_observation": 4,
+    "selective_h_zero_differs": true
+  },
+  "validation": {
+    "python": {
+      "result": "PASS",
+      "script": "scripts/audit-typed-five-phase-identifiability.py",
+      "git_blob": "b0cb9a67494b7338d55f283f2dc9228847dd4977",
+      "sha256": "784d746ecfd7dfaa6fdffab6dc3d4c2a177561205ffe14b8252e9225f29d3363",
+      "exact_rational_elimination": true,
+      "equal_euler_steps": 10,
+      "equal_generator_entries": 25
+    },
+    "js": {
+      "result": "PASS",
+      "typed_edges": 20,
+      "ordered_pairs": 15,
+      "collisions": 5,
+      "equal_generator": true,
+      "selective_h_zero_differs": true
+    },
+    "independence": "different algorithms, same assistant"
+  },
+  "limits": [
+    "no empirical fit or intervention",
+    "no historical causal mechanism claim",
+    "no new Meihua witness or predictive rule",
+    "no software changes",
+    "B952 missing originals not retried"
+  ],
+  "report": "docs/research/Q0082-Q0086-TYPED-FIVE-PHASE-AND-SPATIAL-CONSTRAINTS-20261226.md"
+}

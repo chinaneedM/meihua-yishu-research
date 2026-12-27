@@ -1,0 +1,311 @@
+{
+  "schema": "meihua-five-phase-audit-r1",
+  "sources": [
+    "MH-S-0006",
+    "MH-S-0018",
+    "MH-S-0019",
+    "MH-S-0020"
+  ],
+  "cycle": [
+    "木",
+    "火",
+    "土",
+    "金",
+    "水"
+  ],
+  "dominance_matrix": [
+    {
+      "dominant": "木",
+      "states": {
+        "木": "旺",
+        "火": "相",
+        "土": "死",
+        "金": "囚",
+        "水": "休"
+      }
+    },
+    {
+      "dominant": "火",
+      "states": {
+        "木": "休",
+        "火": "旺",
+        "土": "相",
+        "金": "死",
+        "水": "囚"
+      }
+    },
+    {
+      "dominant": "土",
+      "states": {
+        "木": "囚",
+        "火": "休",
+        "土": "旺",
+        "金": "相",
+        "水": "死"
+      }
+    },
+    {
+      "dominant": "金",
+      "states": {
+        "木": "死",
+        "火": "囚",
+        "土": "休",
+        "金": "旺",
+        "水": "相"
+      }
+    },
+    {
+      "dominant": "水",
+      "states": {
+        "木": "相",
+        "火": "死",
+        "土": "囚",
+        "金": "休",
+        "水": "旺"
+      }
+    }
+  ],
+  "checks": {
+    "expected_cells": 25,
+    "matching_cells": 25,
+    "trigram_assignments": {
+      "乾": "金",
+      "兑": "金",
+      "离": "火",
+      "震": "木",
+      "巽": "木",
+      "坎": "水",
+      "艮": "土",
+      "坤": "土"
+    },
+    "note": "comparison to transcribed five phase table; independent computation is not empirical validation"
+  },
+  "timing_candidates": [
+    {
+      "source": "MH-S-0019",
+      "loc": "论生死所",
+      "policy": "四季各十八日（卜筮）"
+    },
+    {
+      "source": "MH-S-0019",
+      "loc": "论生死所、论休王",
+      "policy": "季夏六月（定位王相）"
+    },
+    {
+      "source": "MH-S-0020",
+      "loc": "论五行旺相休囚死并寄生十二宫",
+      "policy": "六月土旺"
+    },
+    {
+      "source": "MH-S-0006",
+      "loc": "卦气旺、卦气衰",
+      "policy": "辰戌丑未月（土旺、水衰）"
+    }
+  ],
+  "eight_trigram_qi_separate": {
+    "source": "MH-S-0019",
+    "loc": "论休王",
+    "example": "春分震王巽相，立秋坤王兑相",
+    "status": "not_adopted_into_meihua_rule"
+  },
+  "prior_chat_label_erratum": {
+    "prior": "B006",
+    "scope": "display labels only; earlier formal bits preserved",
+    "corrections": [
+      {
+        "base": "乾",
+        "moving": 3,
+        "incorrect": "风水涣",
+        "correct": "风火家人"
+      },
+      {
+        "base": "坤",
+        "moving": 3,
+        "incorrect": "雷火丰",
+        "correct": "雷水解"
+      }
+    ],
+    "verified_labels": [
+      {
+        "base": "坤",
+        "moving": 1,
+        "upper": "坤",
+        "lower": "坤",
+        "name": "坤为地",
+        "bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "base": "坤",
+        "moving": 2,
+        "upper": "坤",
+        "lower": "震",
+        "name": "地雷复",
+        "bits": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "base": "坤",
+        "moving": 3,
+        "upper": "震",
+        "lower": "坎",
+        "name": "雷水解",
+        "bits": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "base": "坤",
+        "moving": 4,
+        "upper": "坎",
+        "lower": "艮",
+        "name": "水山蹇",
+        "bits": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "base": "坤",
+        "moving": 5,
+        "upper": "艮",
+        "lower": "坤",
+        "name": "山地剥",
+        "bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "base": "坤",
+        "moving": 6,
+        "upper": "坤",
+        "lower": "坤",
+        "name": "坤为地",
+        "bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "base": "乾",
+        "moving": 1,
+        "upper": "乾",
+        "lower": "乾",
+        "name": "乾为天",
+        "bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "base": "乾",
+        "moving": 2,
+        "upper": "乾",
+        "lower": "巽",
+        "name": "天风姤",
+        "bits": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "base": "乾",
+        "moving": 3,
+        "upper": "巽",
+        "lower": "离",
+        "name": "风火家人",
+        "bits": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "base": "乾",
+        "moving": 4,
+        "upper": "离",
+        "lower": "兑",
+        "name": "火泽睽",
+        "bits": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "base": "乾",
+        "moving": 5,
+        "upper": "兑",
+        "lower": "乾",
+        "name": "泽天夬",
+        "bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "base": "乾",
+        "moving": 6,
+        "upper": "乾",
+        "lower": "乾",
+        "name": "乾为天",
+        "bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "schema": "meihua-research-audit-b535",
+  "batch": "B535",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "b6ddc49788b3c8139f44a5182cb29e8439b56111",
+    "tree": "478598f9f5df867b5cdfe1c24e896f46c12b17c7",
+    "ci": [
+      50091512731,
+      50091512699
+    ],
+    "recovery_job": 154438644570,
+    "tree_entries": 1160,
+    "work_paths": 1141,
+    "open_questions": 80,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "receipt_bindings_match": true
+  },
+  "scope": {
+    "questions": [
+      "MH-Q-0020"
+    ],
+    "prior": [
+      "B524",
+      "B525",
+      "B526",
+      "B533"
+    ],
+    "unchanged_entry_reuse": "同对话R1/R2、章程、治理文件blob一致；完整NEXT读入保留"
+  },
+  "sources": [
+    "MH-S-1128",
+    "MH-S-1129",
+    "MH-S-1130",
+    "MH-S-1131",
+    "MH-S-1132",
+    "MH-S-1133"
+  ],
+  "records": [
+    {
+      "source": "MH-S-1128",
+      "domain": "narrative",
+      "events": [
+        "敬仲婚事龟卜",
+        "观之否筮"
+      ],
+      "limit": "先占与后代叙事分层；不是两个独立成功反馈"
+    },
+    {
+      "source": "MH-S-1129",
+      "domain": "narrative_and_comment",
+      "limit": "归妹睽叙述、人事责任及自然现象解释不可并成单规则"
+    },
+    {
+      "source": "MH-S-1130",
+      "domain": "competing_interpretations",
+      "outcomes": [
+        "史：速出",
+        "穆姜：不得出"
+      ],
+      "retrospective_order": true,
+      "limit": "叙事未提供原始蓍策，八释义未裁"
+    },
+    {
+      "source": "MH-S-1131",
+      "domain": "narrative_and_commentary",
+      "outcomes": [
+        "筮史：不吉",
+        "司空季子：吉"
+      ],
+      "limit": "韦昭注与正文分层，连山归藏推定非当时操作记录"
+    },
+    {
+      "source": "MH-S-1132",
+      "domain": "later_critical_exegesis",
+      "limit": "胡氏批评牵合及文饰为后世观点，非伪造定论"
+    },
+    {
+      "source": "MH-S-1133",
+      "domain": "later_compilation",
+      "limit": "杜孔及他家引用非独立春秋见证"
+    }
+  ],
+  "formal": {
+    "line_order": "bottom_to_top",
+    "cases": [
+      {
+        "name": "观之否",
+        "base": "000011",
+        "other": "000111",
+        "expected": [
+          4
+        ],
+        "kind": "文本称之",
+        "actual": [
+          4
+        ]
+      },
+      {
+        "name": "归妹之睽",
+        "base": "110100",
+        "other": "110101",
+        "expected": [
+          6
+        ],
+        "kind": "文本称之",
+        "actual": [
+          6
+        ]
+      },
+      {
+        "name": "艮之随",
+        "base": "001001",
+        "other": "100110",
+        "expected": [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "kind": "史称艮之随",
+        "actual": [
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "贞屯悔豫",
+        "base": "100010",
+        "other": "000100",
+        "expected": [
+          1,
+          4,
+          5
+        ],
+        "kind": "只比较卦画；不裁动爻",
+        "actual": [
+          1,
+          4,
+          5
+        ]
+      }
+    ],
+    "limit": "两卦结构差异不等原始起筮过程；旧互卦枚举不重计"
+  },
+  "checks": {
+    "bindings": true,
+    "workPaths": true,
+    "sourceIds": true,
+    "p0": true,
+    "allFourDifferences": true,
+    "guanMutual": true,
+    "genUnchangedSecond": true,
+    "tunYuSharedYin": true,
+    "singleVsMultiple": true
+  },
+  "limitations": [
+    "古籍原页0；电子录文非实物",
+    "未得实际蓍数与同期占辞原件",
+    "不判三易操作、皆八唯一义或梅花源流",
+    "不据回顾性叙事计算准确率"
+  ],
+  "next": "B536按B508广度路线转四P0 Q0064–0066的具体历法与地域采用证据，先核B485/B486/B510/B519/B527/B532及台账，择未收录的合法文献，优先朝鲜采用时宪历的实际制度记录与地方日界，区分颁历、换算、实际采用及术者输入；若无增量转Q0001/Q0005低覆盖书目原页。Q0020保留先秦贞悔与八、三易原始操作、出土简帛及秦简数量异文；Q0002/Q0005、Q0021、Q0037、Q0026、Q0077、Q0076仍开放，完整旧NEXT、四P0、软件冻结及私人边界不变。"
+}

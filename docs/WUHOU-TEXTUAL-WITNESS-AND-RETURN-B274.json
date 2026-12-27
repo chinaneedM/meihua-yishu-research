@@ -1,0 +1,114 @@
+{
+  "schema": "meihua-wuhou-textual-witness-and-return-b274",
+  "date": "2026-12-14",
+  "base": "56ab8a61e2e3a1210dfa6dec69f76a863c532652",
+  "priorCI": {
+    "run": 49235781587,
+    "conclusion": "success"
+  },
+  "priorWork": [
+    "docs/RETURN-RECOVERY-TEMPORAL-SEMANTICS-B273.json",
+    "docs/CLASSIFICATION-PROSE-VERSE-AND-OMISSION-B192.json",
+    "docs/KEIO-LEARNING-AND-PROSE-VERSE-ENDPOINTS-B212.json"
+  ],
+  "newSourceIds": [
+    "MH-S-0608",
+    "MH-S-0609",
+    "MH-S-0610"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0608",
+      "receipt": "turn931530view0 L120–149; turn185135view0 L2236–2249",
+      "scope": "馆目自刻本明万历43年（1615），善本12585，数字编号NLC892-411999021629-42052；PDF检索转录行人第十三、失物第十五含物終不失。直接PDF及目标截图失败，封面预览实得非目标；未核目标字形、篇名起止、附录或合订归属，不据目录年代直接断文字年代或传承。"
+    },
+    {
+      "source": "MH-S-0609",
+      "receipt": "turn823665view0 L554–572",
+      "scope": "行人第十三、失物第十五；物終不失、可尋遲得与PDF转录相同；行人比和处不卽归与PDF转录不日即归不同，待校原页。数字标识NGJ89241199902162942052与国家图书馆PDF同号，按同一实物录文处理，不计第二实物。"
+    },
+    {
+      "source": "MH-S-0610",
+      "receipt": "turn562128search1",
+      "scope": "貴 XI-3-A-c-118，一卷，明胡献忠撰，万历四十三年序刊本。仅书目线索，未取得内容影像，不能证明其失物条同文。"
+    },
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn185135view2 L265",
+      "finding": "现行维基仍作无生体比和之日则归必迟，先说生体之日为归期；不能唯一裁并列否定与回退句读；本轮未得第三古本克应原页。"
+    }
+  ],
+  "rows": [
+    {
+      "topic": "失物比和",
+      "pdf": "物終不失",
+      "shidian": "物終不失",
+      "keio": "物终不失（B273旧记录）",
+      "civil": "物不失（B273旧记录）",
+      "status": "新录文支持終字；原页与独立谱系未证"
+    },
+    {
+      "topic": "失物体克用",
+      "pdf": "可尋，遲得",
+      "shidian": "可尋遲得",
+      "status": "支持追寻与得的语义区分，不定期限"
+    },
+    {
+      "topic": "行人体生用",
+      "pdf": "行人未歸",
+      "shidian": "行人未歸",
+      "status": "与庆应旧记未至对照，未与不分开"
+    },
+    {
+      "topic": "行人用生体",
+      "pdf": "行人即至",
+      "shidian": "行人卽至",
+      "status": "字形同义，未定时间阈值"
+    },
+    {
+      "topic": "行人比和",
+      "pdf": "行人不日即歸矣",
+      "shidian": "行人不卽歸矣",
+      "status": "日字有无与语义相反，录文冲突，原页优先，不以多数决"
+    },
+    {
+      "topic": "交易",
+      "pdf": "本轮未单独展开该条",
+      "shidian": "用爲交易之應；體尅用，交易成遲",
+      "status": "与B273及早期文明旧记录同方向，通行本不同；仅识典现见，不新增规则"
+    }
+  ],
+  "boundaries": {
+    "newPhysical": "一新增馆目对应实物线索（国图善本12585），目标文字双录文同一标识，图像未核，不计目标实物见证通过",
+    "other": "东洋文库仅馆目；韩国馆目本轮可开但未重新读目标书影；识典旧梅花卷二打不开。易学网4771检索摘录同终不失但正文失败，未计独立见证。",
+    "chronology": "1615是馆目所载刻本年代，不是本轮已证明的目标文字年代；需检查卷首、相关篇题、版心、相邻页及合订归属，方可明确关系。",
+    "comparisons": "B273古本截图回执属历史登记，本轮不独立重验、不冒充本轮取图。"
+  },
+  "checks": {
+    "prior": true,
+    "uniqueNewIds": true,
+    "questions": true,
+    "sixRows": true,
+    "terminalAgrees": true,
+    "conflictRetained": true,
+    "sourceSameIdentity": true,
+    "thirdCatalogOnly": true,
+    "targetImageNotVerified": true,
+    "noFixedDeadline": true,
+    "clauseUnresolved": true
+  },
+  "limits": "实际新取国图PDF检索转录、识典同号录文、Commons文件元数据、东洋文库书目、维基克应段；目标图0，封面预览1非目标。PDF截图turn562128view0、直接PDF turn602797view0、49页预览turn230042view0均失败；识典旧梅花卷二turn343289view1、易学网正文turn185135view1失败。无第三古本克应原页、无独立实证。未实际重读私人材料，不计私人推进；不改软件、算法、古法。",
+  "questionIds": [
+    "MH-Q-0029",
+    "MH-Q-0032",
+    "MH-Q-0039",
+    "MH-Q-0071"
+  ],
+  "timing": {
+    "firstToolUTC": "2026-12-14T07:33:32.826Z",
+    "recoveryUTC": "2026-12-14T07:33:35.271Z",
+    "sealingUTC": "2026-12-14T07:35:53.299Z",
+    "scope": "工具墙钟非纯推理"
+  },
+  "next": "B274发现国家图书馆12585《重刻校增武侯八门神书》馆目1615及第49页PDF检索转录、识典同号录文，两者均终不失而行人比和不日即归/不即归冲突，目标书影失败；东洋文库同题馆目仅线索。下一轮优先核国图12585目标原页第49页、卷首及十八章起止/版心与归属，明确1615目录与目标文字关系，并核行人日字；仅新合法可用入口，若失败则转具体失物反馈期限及生克日期的记录设计，不重复搜索或枚举。克应无生体比和断句未决；私人余项仅实际可读才计。现实寻人依真实调查与应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}

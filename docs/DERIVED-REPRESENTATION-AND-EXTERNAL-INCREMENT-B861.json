@@ -1,0 +1,207 @@
+{
+  "batch": "B861",
+  "summary": "B861基线c6792829c1b5d7a26103fae4bd0711afed1dc83e/tree77501bb76ca9011c5f5aa0db2d884ee181e46987，双CI51305679447/51305679420 success，job158491612215实读R3/R4 PASS，NEXT2072547字节、活跃前缀及四P0核对。定向核B042/B120/B269/B300/B346/B645/B768/B770旧研究，尤其B768确定性派生不增信息、B770异或联合信息不重计。实际web重读维基卷二心易玄机/总诀/论理/遗论L185–211、三要L412–439、内外动静静占L583–599及卷三真生克L226/动静L236–240。同一触发/输入/解释不计独立证据；形色与实际作用资格仍分开。新增区分信息量与有限解码能力：均匀8态(a,b,e)，派生g=a XOR b、复制d=a，目标Y=g及Z=a XOR e。五组提供原始(a,b)、加g、加d、加外部e、加g和e；枚举最优单特征二元分类与完整特征表分类。Y原始单特征50%/完整100%，加g两者100%，复制不改善；Z原始/加g完整50%，加e完整100%但单特征仍50%。15项实际JS检查通过。此为已知完整玩具总体的最优表示能力，不是训练/留出实测、梅花效验或外应机制；旧XOR不作为新信息理论成果，增量是对照解码限制及表示便利与真正新增观察分离。实际研究应固定事前任务、完整原始输入、共享情境、计算预算、预测者能力与反馈；比较原始、原始加卦象、同成本非术数派生表示及合法新外应，不能从增益直接推断超出输入的信息。复核2旧录文、更新Q0032/Q0041/Q0048；零新原页、独立古本、案例、规则或软件变化。未逐历史义务语义复读，未独立拉取整树。",
+  "next": "B862沿表示便利与真实新增观察分离，核《先天后天论》《观物克应法》《物数为体诀》及B042/B269/B300/B505/B645/B768/B861，研究不同起卦输入的压缩损失、原始信息可重建性与同盘异事下的对照设计；优先可区分竞争解释的新条件或直接文献，避免重复旧同盘枚举、XOR及选择门模型。不把辅助表示增益作超常信息证明，不修改软件。静占年字、王宅年限及失败书影封存待新证，保留此卦指代三候选、静占年轴、B851–861、926/978/918、四P0、完整历史未决、私人主线及软件冻结。",
+  "baseline": {
+    "head": "c6792829c1b5d7a26103fae4bd0711afed1dc83e",
+    "tree": "77501bb76ca9011c5f5aa0db2d884ee181e46987",
+    "ci": [
+      51305679447,
+      51305679420
+    ],
+    "job": 158491612215
+  },
+  "evidence": [
+    {
+      "id": "MH-S-1694",
+      "loc": "turn995041view1 L185–211；turn995041view2 L412–439；turn792317view1 L583–599",
+      "note": "玄机、总诀、三要、内外动静与静占；既有电子录文，非独立古本。"
+    },
+    {
+      "id": "MH-S-1695",
+      "loc": "turn792317view0 L226/236–240",
+      "note": "真生克与动静，区分形色、实际作用及起卦触发；非独立反馈。"
+    }
+  ],
+  "priorDependencies": [
+    "B042",
+    "B120",
+    "B269",
+    "B300",
+    "B346",
+    "B645",
+    "B768",
+    "B770"
+  ],
+  "representationDesign": {
+    "status": "synthetic_method_only",
+    "rows": [
+      {
+        "a": 0,
+        "b": 0,
+        "e": 0,
+        "g": 0,
+        "duplicate": 0,
+        "y": 0,
+        "z": 0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "e": 1,
+        "g": 0,
+        "duplicate": 0,
+        "y": 0,
+        "z": 1
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "e": 0,
+        "g": 1,
+        "duplicate": 0,
+        "y": 1,
+        "z": 0
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "e": 1,
+        "g": 1,
+        "duplicate": 0,
+        "y": 1,
+        "z": 1
+      },
+      {
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "g": 1,
+        "duplicate": 1,
+        "y": 1,
+        "z": 1
+      },
+      {
+        "a": 1,
+        "b": 0,
+        "e": 1,
+        "g": 1,
+        "duplicate": 1,
+        "y": 1,
+        "z": 0
+      },
+      {
+        "a": 1,
+        "b": 1,
+        "e": 0,
+        "g": 0,
+        "duplicate": 1,
+        "y": 0,
+        "z": 1
+      },
+      {
+        "a": 1,
+        "b": 1,
+        "e": 1,
+        "g": 0,
+        "duplicate": 1,
+        "y": 0,
+        "z": 0
+      }
+    ],
+    "arms": [
+      {
+        "name": "raw",
+        "features": [
+          "a",
+          "b"
+        ],
+        "y_stump": 0.5,
+        "y_full": 1,
+        "z_stump": 0.5,
+        "z_full": 0.5
+      },
+      {
+        "name": "derived",
+        "features": [
+          "a",
+          "b",
+          "g"
+        ],
+        "y_stump": 1,
+        "y_full": 1,
+        "z_stump": 0.5,
+        "z_full": 0.5
+      },
+      {
+        "name": "duplicate",
+        "features": [
+          "a",
+          "b",
+          "duplicate"
+        ],
+        "y_stump": 0.5,
+        "y_full": 1,
+        "z_stump": 0.5,
+        "z_full": 0.5
+      },
+      {
+        "name": "new_external",
+        "features": [
+          "a",
+          "b",
+          "e"
+        ],
+        "y_stump": 0.5,
+        "y_full": 1,
+        "z_stump": 0.5,
+        "z_full": 1
+      },
+      {
+        "name": "combined",
+        "features": [
+          "a",
+          "b",
+          "g",
+          "e"
+        ],
+        "y_stump": 1,
+        "y_full": 1,
+        "z_stump": 0.5,
+        "z_full": 1
+      }
+    ],
+    "scoring": "maximum exact classification over entire uniform finite population; single-feature class vs unrestricted feature lookup",
+    "notes": [
+      "g deterministic from full raw input; information set unchanged; restricted decoder can gain convenience without new information.",
+      "e independent uniform bit in constructed population; z target depends on a and e jointly; added observation can yield information while restricted decoder fails to exploit it.",
+      "duplicate and derived controls distinguish repeated observation from useful transform; no claim of actual effectiveness.",
+      "Compare predeclared raw/context baseline and same input plus chart with matched non-divination feature transformation, compute/training budget and identical endpoint. Keep shared trigger present in each relevant arm.",
+      "In real study avoid outcome-derived feature selection, use held-out cases, balanced task allocation and matched access; report coverage/abstention and uncertainty."
+    ]
+  },
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "limits": [
+    "existing transcription only",
+    "no prediction evidence",
+    "population oracle capacities, not generalization performance",
+    "historical obligations not semantically reread",
+    "software frozen"
+  ]
+}

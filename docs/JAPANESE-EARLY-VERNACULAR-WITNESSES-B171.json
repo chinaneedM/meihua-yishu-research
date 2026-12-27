@@ -1,0 +1,132 @@
+{
+  "schema": "meihua-japanese-early-vernacular-witnesses-b171",
+  "date": "2026-12-12",
+  "base": "a2a26b8d60f7d8a1b8c89a54ab9521673dafd46f",
+  "priorCI": {
+    "run": 48987347418,
+    "conclusion": "success"
+  },
+  "newSources": [
+    {
+      "id": "MH-S-0280",
+      "kind": "catalogue_metadata",
+      "receipt": "turn460214view1 L25–123"
+    },
+    {
+      "id": "MH-S-0281",
+      "kind": "catalogue_metadata",
+      "receipt": "turn460214view0 L25–130"
+    },
+    {
+      "id": "MH-S-0282",
+      "kind": "catalogue_search_lead",
+      "receipt": "turn156244search1; turn150650search1; direct turn150650view0 failed"
+    },
+    {
+      "id": "MH-S-0283",
+      "kind": "catalogue_search_lead",
+      "receipt": "turn196994search0; turn649435view0/1"
+    },
+    {
+      "id": "MH-S-0284",
+      "kind": "catalogue_search_lead",
+      "receipt": "turn380124search1; turn956739search0; turn956739view0/1 failed"
+    }
+  ],
+  "verifiedCatalogues": [
+    {
+      "id": "MH-S-0280",
+      "year": 1686,
+      "volumes": 2,
+      "registeredImages": 218,
+      "inspectedImages": 0
+    },
+    {
+      "id": "MH-S-0281",
+      "year": null,
+      "prefaceYear": 1762,
+      "volumes": 1,
+      "registeredImages": 83,
+      "inspectedImages": 0
+    }
+  ],
+  "leads": [
+    {
+      "id": "MH-S-0282",
+      "year": 1697,
+      "level": "search_extract_not_opened"
+    },
+    {
+      "id": "MH-S-0283",
+      "year": 1757,
+      "prefaceYear": 1751,
+      "level": "search_extract_not_opened"
+    },
+    {
+      "id": "MH-S-0284",
+      "level": "index_only",
+      "items": [
+        "CNTS-00047693310",
+        "CNTS-00047693311",
+        "CNTS-00047693312"
+      ]
+    }
+  ],
+  "comparison": [
+    {
+      "question": "马场是否首位日本梅花注释者",
+      "evidence": [
+        "MH-S-0280",
+        "MH-S-0237 L18–22",
+        "MH-S-0235"
+      ],
+      "finding": "早11年的谚解馆目与白蛾所述贞享期间的匿名注释相容。未取正文，不证明馆目对应同一书或可比较的注释体裁。现代研究的首位说降为待查命题。"
+    },
+    {
+      "question": "古易占筮例的实际方法归属",
+      "evidence": [
+        "turn378798view1 L2344–2356",
+        "turn712025search3"
+      ],
+      "finding": "两现代研究分别把附录解释成梅花实践及古易流占断；需逐例核起卦输入、取爻、六十四卦象、三爻互卦、体用和生克，允许混合/不可识别，不因书名决定方法。"
+    },
+    {
+      "question": "1751凡例与1762序的时间关系",
+      "evidence": [
+        "MH-S-0283",
+        "turn378798view0 L12–16"
+      ],
+      "finding": "前者馆目记1751序、1757刊，后者文章将凡例的自引推至1751以前；序年不自动等于全部凡例成文年，需核版次、序、凡例及刊记。"
+    }
+  ],
+  "failures": [
+    "turn168153view0/3 早稻田官网/Commons PDF",
+    "turn474423view0/1 逐页7/8",
+    "turn649435view0/1 古易精义详情/manifest",
+    "turn649435view2 1751本国书入口",
+    "turn166751view0/1 两manifest仅一行",
+    "turn166751view2 逐页目录无实际原图",
+    "turn150650view0 名古屋CiNii直开",
+    "turn649435view3/4 论文171/172截图",
+    "turn956739view0/1 两韩国文件直开"
+  ],
+  "checks": {
+    "sourceIdsUnique": true,
+    "allReferences": true,
+    "earlierYears": true,
+    "allNewNonImage": true,
+    "sameInstitutionDuplicateExcluded": true
+  },
+  "limits": [
+    "无新古籍图或占例，目录登记图数不等于目验数",
+    "新来源5项其中2项直接馆目正文、3项检索/索引线索，不是5个已验版本",
+    "现代论文截图未成功，使用提取正文且原引文待核",
+    "保留既有研究主线及冻结门禁"
+  ],
+  "execution": {
+    "firstToolUtc": "2026-12-12T14:48:08.047Z",
+    "sealUtc": "2026-12-12T14:51:44.601Z",
+    "restoreEnd": "未单独采时"
+  },
+  "next": "继续：优先核1686《心易梅花諺解大全》两馆关联及1642/1684/1686韩国清单线索的真实馆目、刊记和正文；以东北83图白蛾本及名古屋1697本的新入口为候选，按例核附录古易/梅花归属，谨慎复审最早注释者；没有新入口不反复访问失败URL。26理论差分仍待独立古例；零侧、独立星表、韩国二册后续、三要十应疑字保留，软件冻结。"
+}

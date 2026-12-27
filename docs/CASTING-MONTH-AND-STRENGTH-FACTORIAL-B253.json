@@ -1,0 +1,274 @@
+{
+  "schema": "meihua-casting-month-and-strength-factorial-b253",
+  "date": "2026-12-14",
+  "base": "39513c8a242ed019093377b2f17bf2bd21f289d8",
+  "priorCI": {
+    "run": 49221433425,
+    "conclusion": "success"
+  },
+  "evidence": [
+    {
+      "id": "MH-S-0036",
+      "scope": "庆应抄本PDF一基7、27、37（本轮3幅实际影像）",
+      "receipts": [
+        "turn658891view2",
+        "turn658891view3",
+        "turn658891view4"
+      ],
+      "finding": "7卦数起例正月1、二月2至十二月12；27体用总诀四时与四季之月、宜盛不宜衰、体党；37正文后另有八节休旺附记，立春45日艮王震相巽胎，未确认附记与正文同笔或同年代。三段不可合为同一个月界规则。"
+    },
+    {
+      "id": "MH-S-0004",
+      "scope": "文明本PDF一基13、15、84（印卷一1、3及卷二30）3幅实际影像",
+      "receipts": [
+        "turn658891view5",
+        "turn658891view6",
+        "turn658891view7"
+      ],
+      "finding": "卷一卦气旺衰列春夏秋冬与辰戌丑未月；起例列正月至十二月、初一至三十。卷二时令之应明确月日支及五行旺衰，未定换月边界或日月权重。"
+    },
+    {
+      "id": "MH-S-0006",
+      "scope": "卷一L186–215、261–277及卷二L513–523",
+      "receipts": [
+        "turn658891view0",
+        "turn588806view1"
+      ],
+      "finding": "与文明本目标条文一致，月数与月日支分属不同用途。方卦之应还另含空间参照，不能并入月令。录文非独立古本。"
+    },
+    {
+      "id": "MH-S-0007",
+      "scope": "季本梅花数L21–35",
+      "receipts": [
+        "turn142889view4"
+      ],
+      "finding": "数法以正月起一数，论体气另称四季之月土旺。月有三十日是数法概述而非所有月实长；年有十二月也不能单独推出闰月政策。"
+    },
+    {
+      "id": "MH-S-0053",
+      "scope": "五行大义卷二L13–17",
+      "receipts": [
+        "turn588806view0"
+      ],
+      "finding": "卜筮用土分王四季各十八日、定位王相季夏六月，另分五行体、支干与八卦休王；与B246等既有共同文献定位一致，不复计独立传本或裁梅花规则。"
+    },
+    {
+      "id": "MH-S-0353",
+      "scope": "香港天文台2025英文公农历对照表PDF一基1，实际原表截图",
+      "receipts": [
+        "turn887141view0"
+      ],
+      "finding": "复核B048朔月起点与十二节日期；1月1日农历十二月初二，7月25日第二个六月初一，8月7日立秋，8月23日七月初一。仅日期精度，排除交节日。"
+    }
+  ],
+  "findings": [
+    "同本月数起例、月日支旺衰、季节性体气属不同输入用途。无直接明文证实统一朔月或统一节月边界。",
+    "季本年有十二月、月有三十日属取数概述，非断言每年无闰、每月恒30日。未获新的闰月规则古本。",
+    "庆应八节附记与正文五行体气分开；五行大义明确区分三类休王及土王任务，不能把八节附记或他术历法直接当梅花通则。",
+    "独立因素实验可区分卦盘改变及不改卦而月令标签改变；标签一致也不能证明两种规则有效性相同。"
+  ],
+  "formal": {
+    "scope": "2025 HKO实际日期原表重获；B048日级边界；排除12个交节日。固定农历年支、农历日数、十二时支，闰六月取6；只将月数换为同日节月序号作反事实，不称完整节月起卦法。旺为同五行、衰为参照所克、余未明列；只看本卦体用，不引入五等级或吉凶评分。四土月映射是比较假设，月令和月数可独立选择。",
+    "profiles": {
+      "LL": "朔月数+朔月参照",
+      "LS": "朔月数+节月参照",
+      "SL": "节月数+朔月参照",
+      "SS": "节月数+节月参照"
+    },
+    "counts": {
+      "days": 353,
+      "monthDiffDays": 113,
+      "elementDiffDays": 73,
+      "inputs": 4236,
+      "chartOnlyDiff": 480,
+      "refOnlyDiff": 0,
+      "bothInputDiff": 876,
+      "neitherInputDiff": 2880,
+      "castDiff": 1356,
+      "strengthOnlyPairDiff": 792,
+      "strengthOnlyBodyDiff": 640,
+      "castOnlyPairDiff": 986,
+      "castOnlyBodyDiff": 658,
+      "bothPairDiff": 1093,
+      "bothBodyDiff": 763,
+      "castBodyElementDiff": 919,
+      "castUseElementDiff": 940,
+      "mask00": 3037,
+      "mask10": 407,
+      "mask01": 213,
+      "mask11": 579
+    },
+    "perMonth": [
+      {
+        "civilMonth": 1,
+        "days": 30,
+        "castDiff": 84,
+        "refElementDiff": 84,
+        "strengthPairDiffFixedCast": 65
+      },
+      {
+        "civilMonth": 2,
+        "days": 27,
+        "castDiff": 36,
+        "refElementDiff": 24,
+        "strengthPairDiffFixedCast": 21
+      },
+      {
+        "civilMonth": 3,
+        "days": 30,
+        "castDiff": 84,
+        "refElementDiff": 36,
+        "strengthPairDiffFixedCast": 29
+      },
+      {
+        "civilMonth": 4,
+        "days": 29,
+        "castDiff": 72,
+        "refElementDiff": 72,
+        "strengthPairDiffFixedCast": 67
+      },
+      {
+        "civilMonth": 5,
+        "days": 30,
+        "castDiff": 108,
+        "refElementDiff": 48,
+        "strengthPairDiffFixedCast": 48
+      },
+      {
+        "civilMonth": 6,
+        "days": 29,
+        "castDiff": 120,
+        "refElementDiff": 72,
+        "strengthPairDiffFixedCast": 70
+      },
+      {
+        "civilMonth": 7,
+        "days": 30,
+        "castDiff": 72,
+        "refElementDiff": 72,
+        "strengthPairDiffFixedCast": 67
+      },
+      {
+        "civilMonth": 8,
+        "days": 30,
+        "castDiff": 180,
+        "refElementDiff": 180,
+        "strengthPairDiffFixedCast": 178
+      },
+      {
+        "civilMonth": 9,
+        "days": 29,
+        "castDiff": 168,
+        "refElementDiff": 0,
+        "strengthPairDiffFixedCast": 0
+      },
+      {
+        "civilMonth": 10,
+        "days": 30,
+        "castDiff": 144,
+        "refElementDiff": 144,
+        "strengthPairDiffFixedCast": 142
+      },
+      {
+        "civilMonth": 11,
+        "days": 29,
+        "castDiff": 144,
+        "refElementDiff": 144,
+        "strengthPairDiffFixedCast": 105
+      },
+      {
+        "civilMonth": 12,
+        "days": 30,
+        "castDiff": 144,
+        "refElementDiff": 0,
+        "strengthPairDiffFixedCast": 0
+      }
+    ],
+    "example": {
+      "date": "2025-08-08",
+      "y": 6,
+      "day": 15,
+      "h": 7,
+      "lm": 6,
+      "sm": 7,
+      "le": "土",
+      "se": "金",
+      "profiles": {
+        "LL": {
+          "chart": {
+            "u": 3,
+            "l": 2,
+            "v": 4,
+            "body": 2,
+            "use": 3
+          },
+          "labels": [
+            "未明列",
+            "未明列"
+          ]
+        },
+        "LS": {
+          "chart": {
+            "u": 3,
+            "l": 2,
+            "v": 4,
+            "body": 2,
+            "use": 3
+          },
+          "labels": [
+            "旺",
+            "未明列"
+          ]
+        },
+        "SL": {
+          "chart": {
+            "u": 4,
+            "l": 3,
+            "v": 5,
+            "body": 3,
+            "use": 4
+          },
+          "labels": [
+            "未明列",
+            "未明列"
+          ]
+        },
+        "SS": {
+          "chart": {
+            "u": 4,
+            "l": 3,
+            "v": 5,
+            "body": 3,
+            "use": 4
+          },
+          "labels": [
+            "未明列",
+            "衰"
+          ]
+        }
+      }
+    },
+    "checks": {
+      "prior": true,
+      "sourceRefs": true,
+      "questions": true,
+      "b048Days": true,
+      "b048Month": true,
+      "b048Element": true,
+      "denominator": true,
+      "allMonthChanges": true,
+      "chartOnly": true,
+      "referenceSubset": true,
+      "partition": true,
+      "maskPartition": true,
+      "exampleFixed": true,
+      "monthly": true
+    }
+  },
+  "limits": "古籍6幅均既有实物，不新增独立见证；未全本查闰字、无新古本，未取得早期术者真实历书与时钟记录。HKO为现代原表，不能证明古法；合成全时支不等真实事件频率，无真实占验或算法修改。未推进私人余项；计时未采完整阶段。",
+  "timing": {
+    "firstToolUTC": "2026-12-14T05:43:46.780Z",
+    "sealingUTC": "2026-12-14T05:46:16.016Z"
+  },
+  "next": "B253庆应3/文明3既有目标影像、季本/梅花/五行大义录文和HKO2025原表实核；月数与卦气参照2×2因素投影，353日×12时支，窄义旺/衰/未明列，保留节月替换月数的纯反事实边界。下一轮优先从不同古本及具体占例追踪四季之月、辰戌丑未月、按月日支及八节休旺术语，明确是否有节入或朔月明文；区分附记与正文、四土月与四季18日，不从同源五行材料移植其他术数规则。闰月/改闰原页已封存定位；私人研习余项独立复审；六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚仍未决；软件冻结。"
+}

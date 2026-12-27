@@ -1,0 +1,393 @@
+{
+  "schema": "MH-RGB-CUBE-DIAGONAL-BINARY-HISTORY-V1",
+  "date": "2026-12-26",
+  "baseline": {
+    "head": "f77f0541ffd1d17c4397f308b6fecc29bc6c133a",
+    "tree": "6aae0e23262e199a8b31d0835ef9360fbb131874",
+    "ci": [
+      51947282920,
+      51947282956
+    ],
+    "last_completed": "B951",
+    "pending": "B952",
+    "recovery": "unchanged R1; prior exact-head CI verified; no local script run"
+  },
+  "source_counts": {
+    "before": 2546,
+    "after": 2551,
+    "new_ids": [
+      "MH-S-2547",
+      "MH-S-2548",
+      "MH-S-2549",
+      "MH-S-2550",
+      "MH-S-2551"
+    ]
+  },
+  "prior_repo_audits": [
+    "B563 permutation",
+    "B565 384 antipodal layouts",
+    "B693 cube adjacency",
+    "Euler phase side note",
+    "Multiview framework R1"
+  ],
+  "historical": {
+    "direct_archival_original_seen": false,
+    "modern_paper_fig1_seen": "turn907060view0",
+    "paper_chronology_seen": "turn907060view1",
+    "holding": "LBr 105 Bl.27; A I,20 N318/319,533–556",
+    "letter_send": "1701-11-04 in modern chronology",
+    "letter_receive": "1703-04-01 in modern chronology",
+    "reprint_date_variant": "14 November 1701, cause unresolved",
+    "binary_arithmetic_prior": "circa 1679, secondary chronology; primary manuscript not seen",
+    "classical_text": "MH-S-0044 same chapter alternative language URL turn437125search5"
+  },
+  "math": {
+    "rgb": [
+      {
+        "name": "坤",
+        "binary": "000",
+        "complement": "乾",
+        "componentSum": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "艮",
+        "binary": "001",
+        "complement": "兑",
+        "componentSum": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "坎",
+        "binary": "010",
+        "complement": "离",
+        "componentSum": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "巽",
+        "binary": "011",
+        "complement": "震",
+        "componentSum": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "震",
+        "binary": "100",
+        "complement": "巽",
+        "componentSum": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "离",
+        "binary": "101",
+        "complement": "坎",
+        "componentSum": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "兑",
+        "binary": "110",
+        "complement": "艮",
+        "componentSum": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "乾",
+        "binary": "111",
+        "complement": "坤",
+        "componentSum": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "projection": "P=I-11^T/n; key nx-w1, w=sum x",
+    "firstRingNorthClockwise": [
+      "坤",
+      "震",
+      "离",
+      "兑",
+      "乾",
+      "巽",
+      "坎",
+      "艮"
+    ],
+    "laterRingNorthClockwise": [
+      "坎",
+      "艮",
+      "震",
+      "巽",
+      "离",
+      "坤",
+      "兑",
+      "乾"
+    ],
+    "firstAntipodal": {
+      "3": 8
+    },
+    "laterAntipodal": {
+      "1": 6,
+      "3": 2
+    },
+    "permutation": [
+      5,
+      2,
+      4,
+      6,
+      7,
+      3,
+      0,
+      1
+    ],
+    "cycles": [
+      [
+        0,
+        5,
+        3,
+        6
+      ],
+      [
+        1,
+        2,
+        4,
+        7
+      ]
+    ],
+    "order": 4,
+    "priorResultNotNew": true,
+    "outerAfterRemovingQianKun": [
+      "震",
+      "离",
+      "兑",
+      "巽",
+      "坎",
+      "艮"
+    ],
+    "projectedHex": [
+      "震",
+      "兑",
+      "坎",
+      "巽",
+      "艮",
+      "离"
+    ],
+    "sharedEdges": [
+      [
+        "震",
+        "离"
+      ],
+      [
+        "坎",
+        "巽"
+      ]
+    ],
+    "outerHamming": [
+      1,
+      2,
+      2,
+      1,
+      2,
+      2
+    ],
+    "hexHamming": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "radiusSquared": [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666
+    ],
+    "sideSquared": [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666
+    ],
+    "projections": {
+      "cube3": {
+        "distinct": 7,
+        "multiplicities": {
+          "1": 6,
+          "2": 1
+        },
+        "conditionalEntropy": 0.25,
+        "entropy": 2.75,
+        "collisions": [
+          [
+            0,
+            7
+          ]
+        ]
+      },
+      "cube6": {
+        "distinct": 63,
+        "multiplicities": {
+          "1": 62,
+          "2": 1
+        },
+        "conditionalEntropy": 0.03125,
+        "entropy": 5.96875,
+        "collisions": [
+          [
+            0,
+            63
+          ]
+        ]
+      },
+      "split33": {
+        "distinct": 49,
+        "multiplicities": {
+          "1": 36,
+          "2": 12,
+          "4": 1
+        },
+        "conditionalEntropy": 0.5,
+        "entropy": 5.5,
+        "collisions": [
+          [
+            0,
+            7,
+            56,
+            63
+          ],
+          [
+            1,
+            57
+          ],
+          [
+            2,
+            58
+          ],
+          [
+            3,
+            59
+          ],
+          [
+            4,
+            60
+          ],
+          [
+            5,
+            61
+          ],
+          [
+            6,
+            62
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            16,
+            23
+          ],
+          [
+            24,
+            31
+          ],
+          [
+            32,
+            39
+          ],
+          [
+            40,
+            47
+          ],
+          [
+            48,
+            55
+          ]
+        ]
+      },
+      "cube3WithWeight": {
+        "distinct": 8,
+        "multiplicities": {
+          "1": 8
+        },
+        "conditionalEntropy": 0,
+        "entropy": 3,
+        "collisions": []
+      },
+      "cube6WithWeight": {
+        "distinct": 64,
+        "multiplicities": {
+          "1": 64
+        },
+        "conditionalEntropy": 0,
+        "entropy": 6,
+        "collisions": []
+      },
+      "split33WithTotalWeight": {
+        "distinct": 63,
+        "multiplicities": {
+          "1": 62,
+          "2": 1
+        },
+        "conditionalEntropy": 0.03125,
+        "entropy": 5.96875,
+        "collisions": [
+          [
+            7,
+            56
+          ]
+        ]
+      },
+      "split33WithTwoWeights": {
+        "distinct": 64,
+        "multiplicities": {
+          "1": 64
+        },
+        "conditionalEntropy": 0,
+        "entropy": 6,
+        "collisions": []
+      }
+    },
+    "uniformInputEntropyAssumption": true
+  },
+  "limits": {
+    "new_meihua_witnesses": 0,
+    "new_ancient_original_images": 0,
+    "modern_reproduction_pages": 2,
+    "actual_optical_measurements": 0,
+    "real_predictions": 0,
+    "new_rules": 0,
+    "new_primary_package_page_coverage": 0,
+    "physical_higher_dimension_verified": false,
+    "unknown_external_video_not_identified": true
+  },
+  "report": "docs/research/Q0029-Q0081-Q0082-Q0088-RGB-CUBE-DIAGONAL-AND-BINARY-HISTORY-20261226.md"
+}

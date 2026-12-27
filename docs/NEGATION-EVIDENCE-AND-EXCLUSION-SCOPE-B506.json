@@ -1,0 +1,599 @@
+{
+  "schema": "MH-NEGATION-EVIDENCE-AND-EXCLUSION-SCOPE-B506",
+  "date": "2026-12-17",
+  "base": {
+    "head": "72f4597868dc572ea9fe289ef7a59835d768106a",
+    "tree": "3942137b960f84b59f9d0dd366cbb3816f92ac5e",
+    "priorCI": [
+      49717609932,
+      49717609907
+    ],
+    "recoveryJob": 153153078147,
+    "scope": "精确HEAD回执PASS，1083工作路径、8绑定、80开放及4 P0；未独立取得整树列表"
+  },
+  "dependencies": [
+    "B110",
+    "B193",
+    "B225",
+    "B240",
+    "B286",
+    "B350",
+    "B363",
+    "B364",
+    "B367",
+    "B383",
+    "B441",
+    "B505"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "pages": [
+        {
+          "index": 54,
+          "printed": 1,
+          "ref": "turn905664view2",
+          "role": "target"
+        },
+        {
+          "index": 55,
+          "printed": 2,
+          "ref": "turn905664view3",
+          "role": "target"
+        },
+        {
+          "index": 56,
+          "printed": 3,
+          "ref": "turn905664view4",
+          "role": "context"
+        },
+        {
+          "index": 67,
+          "printed": 14,
+          "ref": "turn905664view5",
+          "role": "target"
+        },
+        {
+          "index": 70,
+          "printed": 17,
+          "ref": "turn905664view6",
+          "role": "target"
+        }
+      ]
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "refs": [
+        "turn778550view0",
+        "turn905664view0",
+        "turn905664view1"
+      ],
+      "locator": "L185–206,319–374"
+    }
+  ],
+  "correction": "B505可见前轮工具记录未见实际外部网页/截图回执，不追认其当轮取证计数。此次重新取得文明印14/17并核卷二录文；卷一旧取证未重获。保留B505原历史批次，形式探针可与外部证据分开审计。",
+  "clauses": [
+    {
+      "id": "T1",
+      "loc": "卷二印1",
+      "kind": "nonexclusive",
+      "boundary": "非止女子/马反对固定唯一类象，不是任意改断的许可。"
+    },
+    {
+      "id": "T2",
+      "loc": "印2",
+      "kind": "local_selection",
+      "boundary": "饮食龙非可取是所问任务内的候选替换；不扩到其余任务。"
+    },
+    {
+      "id": "T3",
+      "loc": "印2",
+      "kind": "historical_context",
+      "boundary": "冬月雷声反问属传统情境假设，不作为所有地域时段物理排除；B110已有气象反例，不重计。"
+    },
+    {
+      "id": "T4",
+      "loc": "印14",
+      "kind": "joint_antecedent",
+      "boundary": "无坎无兑皆无；B286已有合取非各自逆推。本批三值编码只针对完整/部分观察的前件真值，不认定现实食酒预测。"
+    },
+    {
+      "id": "T5",
+      "loc": "印14",
+      "kind": "conditional_trigger",
+      "boundary": "求名无克体引体时序候选，与不存在任职或日期无关。B441旧结论不重计。"
+    },
+    {
+      "id": "T6",
+      "loc": "印17",
+      "kind": "open_list",
+      "boundary": "失物多个或列候选；文本未明示穷尽，不排除所有未列类别，不据此定位。"
+    },
+    {
+      "id": "T7",
+      "loc": "印2",
+      "kind": "conflict",
+      "boundary": "有凶有吉要求详审，未给统一排除顺序；B364旧证不重计。"
+    }
+  ],
+  "contract": {
+    "status": "研究标注候选，非古法规则采纳",
+    "fields": [
+      "source and exact clause",
+      "task, endpoint and temporal/spatial scope",
+      "defined slot universe and completeness",
+      "textual selection vs real-world incompatibility vs preference",
+      "evidence time and independence",
+      "frozen candidate and precision",
+      "feedback completeness and fixed scorer"
+    ],
+    "constraints": [
+      "不将未列举当作明确排除",
+      "未检查完整域时缺席为未知",
+      "完整结构域缺席不等于现实缺席",
+      "事后客观限制只能作另记探索",
+      "对已冻结的存在预测，只有同域同粒度、足够完整且独立的否定反馈才可判反证；反证单次预测不自动否定整个术式",
+      "合取前件三值仅用于编码未知，不是古人明示三值逻辑"
+    ]
+  },
+  "truth": [
+    {
+      "kan": "present",
+      "dui": "present",
+      "jointAbsent": "false",
+      "individualAbsenceNotInferred": true
+    },
+    {
+      "kan": "present",
+      "dui": "absent",
+      "jointAbsent": "false",
+      "individualAbsenceNotInferred": true
+    },
+    {
+      "kan": "present",
+      "dui": "unknown",
+      "jointAbsent": "false",
+      "individualAbsenceNotInferred": true
+    },
+    {
+      "kan": "absent",
+      "dui": "present",
+      "jointAbsent": "false",
+      "individualAbsenceNotInferred": true
+    },
+    {
+      "kan": "absent",
+      "dui": "absent",
+      "jointAbsent": "true",
+      "individualAbsenceNotInferred": true
+    },
+    {
+      "kan": "absent",
+      "dui": "unknown",
+      "jointAbsent": "unknown",
+      "individualAbsenceNotInferred": true
+    },
+    {
+      "kan": "unknown",
+      "dui": "present",
+      "jointAbsent": "false",
+      "individualAbsenceNotInferred": true
+    },
+    {
+      "kan": "unknown",
+      "dui": "absent",
+      "jointAbsent": "unknown",
+      "individualAbsenceNotInferred": true
+    },
+    {
+      "kan": "unknown",
+      "dui": "unknown",
+      "jointAbsent": "unknown",
+      "individualAbsenceNotInferred": true
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "F01",
+      "description": "文本仅列举其他类象，待判类象未列",
+      "type": "text_list",
+      "when": "before",
+      "scope": true,
+      "complete": true,
+      "precision": true,
+      "hard": false,
+      "independent": false,
+      "expected": "unlisted_not_excluded",
+      "actual": "unlisted_not_excluded",
+      "independentResult": "unlisted_not_excluded"
+    },
+    {
+      "id": "F02",
+      "description": "原文在特定饮食语境不取龙",
+      "type": "local_text_exclusion",
+      "when": "before",
+      "scope": true,
+      "complete": true,
+      "precision": true,
+      "hard": false,
+      "independent": false,
+      "expected": "local_text_exclusion_only",
+      "actual": "local_text_exclusion_only",
+      "independentResult": "local_text_exclusion_only"
+    },
+    {
+      "id": "F03",
+      "description": "把饮食中的龙排除扩展到无关任务",
+      "type": "local_text_exclusion",
+      "when": "before",
+      "scope": false,
+      "complete": true,
+      "precision": true,
+      "hard": false,
+      "independent": false,
+      "expected": "scope_mismatch",
+      "actual": "scope_mismatch",
+      "independentResult": "scope_mismatch"
+    },
+    {
+      "id": "F04",
+      "description": "已证客观条件与候选不相容，事前有证",
+      "type": "context_constraint",
+      "when": "before",
+      "scope": true,
+      "complete": true,
+      "precision": true,
+      "hard": true,
+      "independent": false,
+      "expected": "context_exclusion",
+      "actual": "context_exclusion",
+      "independentResult": "context_exclusion"
+    },
+    {
+      "id": "F05",
+      "description": "仅因常见习惯而认为不可能",
+      "type": "context_constraint",
+      "when": "before",
+      "scope": true,
+      "complete": true,
+      "precision": true,
+      "hard": false,
+      "independent": false,
+      "expected": "soft_or_unknown",
+      "actual": "soft_or_unknown",
+      "independentResult": "soft_or_unknown"
+    },
+    {
+      "id": "F06",
+      "description": "结果之后才发现客观条件，不回填原候选",
+      "type": "context_constraint",
+      "when": "after",
+      "scope": true,
+      "complete": true,
+      "precision": true,
+      "hard": true,
+      "independent": false,
+      "expected": "posthoc_only",
+      "actual": "posthoc_only",
+      "independentResult": "posthoc_only"
+    },
+    {
+      "id": "F07",
+      "description": "事前明确预测某类物存在，完整独立记录中未见",
+      "type": "feedback",
+      "when": "after",
+      "scope": true,
+      "complete": true,
+      "precision": true,
+      "hard": false,
+      "independent": true,
+      "expected": "contradicted",
+      "actual": "contradicted",
+      "independentResult": "contradicted"
+    },
+    {
+      "id": "F08",
+      "description": "预测某类物存在，反馈名单不完整",
+      "type": "feedback",
+      "when": "after",
+      "scope": true,
+      "complete": false,
+      "precision": true,
+      "hard": false,
+      "independent": true,
+      "expected": "unknown_feedback",
+      "actual": "unknown_feedback",
+      "independentResult": "unknown_feedback"
+    },
+    {
+      "id": "F09",
+      "description": "反馈时窗不同",
+      "type": "feedback",
+      "when": "after",
+      "scope": false,
+      "complete": true,
+      "precision": true,
+      "hard": false,
+      "independent": true,
+      "expected": "scope_mismatch",
+      "actual": "scope_mismatch",
+      "independentResult": "scope_mismatch"
+    },
+    {
+      "id": "F10",
+      "description": "反馈仅同粗类，预测的是具体子类",
+      "type": "feedback",
+      "when": "after",
+      "scope": true,
+      "complete": true,
+      "precision": false,
+      "hard": false,
+      "independent": true,
+      "expected": "precision_mismatch",
+      "actual": "precision_mismatch",
+      "independentResult": "precision_mismatch"
+    },
+    {
+      "id": "F11",
+      "description": "先断某类物存在，记录不能独立确认",
+      "type": "feedback",
+      "when": "after",
+      "scope": true,
+      "complete": true,
+      "precision": true,
+      "hard": false,
+      "independent": false,
+      "expected": "unverified_feedback",
+      "actual": "unverified_feedback",
+      "independentResult": "unverified_feedback"
+    },
+    {
+      "id": "F12",
+      "description": "反馈完整但预测未冻结",
+      "type": "unfrozen_feedback",
+      "when": "after",
+      "scope": true,
+      "complete": true,
+      "precision": true,
+      "hard": false,
+      "independent": true,
+      "expected": "exploratory_only",
+      "actual": "exploratory_only",
+      "independentResult": "exploratory_only"
+    },
+    {
+      "id": "F13",
+      "description": "事前未观察到全部卦槽，查无目标卦",
+      "type": "slot_absence",
+      "when": "before",
+      "scope": true,
+      "complete": false,
+      "precision": true,
+      "hard": false,
+      "independent": false,
+      "expected": "unknown_scope",
+      "actual": "unknown_scope",
+      "independentResult": "unknown_scope"
+    },
+    {
+      "id": "F14",
+      "description": "事前固定槽域完整查无目标卦",
+      "type": "slot_absence",
+      "when": "before",
+      "scope": true,
+      "complete": true,
+      "precision": true,
+      "hard": false,
+      "independent": false,
+      "expected": "structural_absence_only",
+      "actual": "structural_absence_only",
+      "independentResult": "structural_absence_only"
+    },
+    {
+      "id": "F15",
+      "description": "事前固定槽域查无目标卦，事后实际出现对应物",
+      "type": "slot_absence",
+      "when": "before",
+      "scope": true,
+      "complete": true,
+      "precision": true,
+      "hard": false,
+      "independent": true,
+      "expected": "structural_absence_only",
+      "actual": "structural_absence_only",
+      "independentResult": "structural_absence_only"
+    },
+    {
+      "id": "F16",
+      "description": "完整反馈无目标但非事前预测的目标",
+      "type": "feedback",
+      "when": "after",
+      "scope": false,
+      "complete": true,
+      "precision": true,
+      "hard": false,
+      "independent": true,
+      "expected": "scope_mismatch",
+      "actual": "scope_mismatch",
+      "independentResult": "scope_mismatch"
+    },
+    {
+      "id": "F17",
+      "description": "古文含‘或’，未明示穷尽",
+      "type": "text_list",
+      "when": "before",
+      "scope": true,
+      "complete": true,
+      "precision": true,
+      "hard": false,
+      "independent": false,
+      "expected": "unlisted_not_excluded",
+      "actual": "unlisted_not_excluded",
+      "independentResult": "unlisted_not_excluded"
+    },
+    {
+      "id": "F18",
+      "description": "仅看不利条件而转为否定现实存在",
+      "type": "text_list",
+      "when": "before",
+      "scope": true,
+      "complete": true,
+      "precision": true,
+      "hard": false,
+      "independent": false,
+      "expected": "unlisted_not_excluded",
+      "actual": "unlisted_not_excluded",
+      "independentResult": "unlisted_not_excluded"
+    }
+  ],
+  "checks": [
+    {
+      "name": "joint-present-present",
+      "pass": true
+    },
+    {
+      "name": "joint-present-absent",
+      "pass": true
+    },
+    {
+      "name": "joint-present-unknown",
+      "pass": true
+    },
+    {
+      "name": "joint-absent-present",
+      "pass": true
+    },
+    {
+      "name": "joint-absent-absent",
+      "pass": true
+    },
+    {
+      "name": "joint-absent-unknown",
+      "pass": true
+    },
+    {
+      "name": "joint-unknown-present",
+      "pass": true
+    },
+    {
+      "name": "joint-unknown-absent",
+      "pass": true
+    },
+    {
+      "name": "joint-unknown-unknown",
+      "pass": true
+    },
+    {
+      "name": "F01",
+      "pass": true
+    },
+    {
+      "name": "F02",
+      "pass": true
+    },
+    {
+      "name": "F03",
+      "pass": true
+    },
+    {
+      "name": "F04",
+      "pass": true
+    },
+    {
+      "name": "F05",
+      "pass": true
+    },
+    {
+      "name": "F06",
+      "pass": true
+    },
+    {
+      "name": "F07",
+      "pass": true
+    },
+    {
+      "name": "F08",
+      "pass": true
+    },
+    {
+      "name": "F09",
+      "pass": true
+    },
+    {
+      "name": "F10",
+      "pass": true
+    },
+    {
+      "name": "F11",
+      "pass": true
+    },
+    {
+      "name": "F12",
+      "pass": true
+    },
+    {
+      "name": "F13",
+      "pass": true
+    },
+    {
+      "name": "F14",
+      "pass": true
+    },
+    {
+      "name": "F15",
+      "pass": true
+    },
+    {
+      "name": "F16",
+      "pass": true
+    },
+    {
+      "name": "F17",
+      "pass": true
+    },
+    {
+      "name": "F18",
+      "pass": true
+    }
+  ],
+  "integrity": [
+    {
+      "name": "NEXT exact suffix retained",
+      "pass": true
+    },
+    {
+      "name": "old paths exact prefix",
+      "pass": true
+    },
+    {
+      "name": "unique paths",
+      "pass": true
+    },
+    {
+      "name": "software unchanged",
+      "pass": true
+    },
+    {
+      "name": "four P0 preserved",
+      "pass": true
+    },
+    {
+      "name": "80 open",
+      "pass": true
+    },
+    {
+      "name": "986 sources unique",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "无新增独立版本或新来源；四目标为既有本重获，另一个上下文不计目标；其中两页同时承担B505证据补核，不重复计数。",
+    "未重新核实B505卷一、其他旧来源或历史网页回执；不追认旧取证。",
+    "三值表及18探针为合成研究编码，双实现共享预设规则，不是实际占验、统计准确率或古法已被证明。",
+    "完整旧NEXT由工具读取并原样后缀保存；未逐项人工复读历史段落或独立重算摘要，未独立获取整树列表；未可靠采时。",
+    "软件冻结、私人研习与其他仓不改，不进行真实失物定位、任职预测或医学判断。"
+  ],
+  "next": "B507继续D/E/G核心研究：优先核古籍中‘多、或、必、易、难’等断辞强度及条件语境的差异，分离可能性、程度、时间、事成端点与真实概率，不把古文程度词变成数字置信度；先查B339/B365/B286/B363/B506及相关旧证，选择明确增量或独立新见证；保持80开放、4 P0、完整历史NEXT、软件冻结及私人边界。"
+}

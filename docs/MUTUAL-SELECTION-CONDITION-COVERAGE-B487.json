@@ -1,0 +1,11850 @@
+{
+  "schema": "meihua-mutual-selection-condition-coverage-b487",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "8a22c4e17788960eb070dbf25a576409282debaf",
+    "tree": "358c87a1adff5b03af261224faa1191262e0e323",
+    "ci": [
+      49558108044,
+      49558108033
+    ]
+  },
+  "basis": [
+    "docs/MUTUAL-ROLE-LINE-MEMBERSHIP-B384.json",
+    "docs/MUTUAL-FIGURE-SELECTION-AND-RELATION-CONFLICT-B359.json",
+    "docs/BODY-USE-CLASSIFICATION-AND-JUDGMENT-MAP-B469.json"
+  ],
+  "sources": [
+    "MH-S-0004",
+    "MH-S-0006"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "pdf": "turn810860view0",
+      "pages": [
+        {
+          "index": 57,
+          "printed": 4,
+          "ref": "turn686426view1"
+        },
+        {
+          "index": 58,
+          "printed": 5,
+          "ref": "turn686426view2"
+        }
+      ],
+      "note": "卦断遗论少年互变俱生、牛互变俱克，理胜处验之；未说明两个互卦均须同向。"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn810860view2",
+      "lines": "440–452",
+      "note": "少年贲五、牛师三；叙事非独立反馈。"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn553420view2",
+      "lines": "186–224",
+      "note": "总诀、先后天及遗论分语境。"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn686426view0",
+      "lines": "214–222",
+      "note": "体互最紧、用互次之；不能直接视为全局排他选择。"
+    }
+  ],
+  "scope": {
+    "total": 384,
+    "pureExcluded": 12,
+    "eligibleStructures": 372,
+    "body": "静侧",
+    "changed": "变后原动侧",
+    "mutual": "普通中四爻；同侧为体互",
+    "condition": "本用关系不为目标；变用关系等于目标",
+    "candidates": [
+      "任一互",
+      "体互",
+      "用互",
+      "两互皆同向"
+    ],
+    "notProbability": true
+  },
+  "counts": [
+    {
+      "target": "生体",
+      "eligible": 300,
+      "counts": [
+        14,
+        5,
+        9,
+        0
+      ],
+      "opposed": 2,
+      "opposedRows": [
+        {
+          "u": 7,
+          "l": 3,
+          "k": 5,
+          "body": 3,
+          "use": 7,
+          "bm": 6,
+          "um": 4,
+          "change": 5,
+          "rr": [
+            "体生",
+            "克体",
+            "生体",
+            "生体"
+          ],
+          "pred": {
+            "生体": [
+              true,
+              false,
+              true,
+              false
+            ],
+            "克体": [
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          "pure": false
+        },
+        {
+          "u": 8,
+          "l": 3,
+          "k": 4,
+          "body": 3,
+          "use": 8,
+          "bm": 6,
+          "um": 4,
+          "change": 4,
+          "rr": [
+            "体生",
+            "克体",
+            "生体",
+            "生体"
+          ],
+          "pred": {
+            "生体": [
+              true,
+              false,
+              true,
+              false
+            ],
+            "克体": [
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          "pure": false
+        }
+      ]
+    },
+    {
+      "target": "克体",
+      "eligible": 294,
+      "counts": [
+        34,
+        23,
+        15,
+        4
+      ],
+      "opposed": 1,
+      "opposedRows": [
+        {
+          "u": 8,
+          "l": 3,
+          "k": 5,
+          "body": 3,
+          "use": 8,
+          "bm": 6,
+          "um": 4,
+          "change": 6,
+          "rr": [
+            "体生",
+            "克体",
+            "生体",
+            "克体"
+          ],
+          "pred": {
+            "生体": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "克体": [
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          "pure": false
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "u": 7,
+      "l": 3,
+      "k": 5,
+      "body": 3,
+      "use": 7,
+      "bm": 6,
+      "um": 4,
+      "change": 5,
+      "rr": [
+        "体生",
+        "克体",
+        "生体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 6,
+      "k": 3,
+      "body": 8,
+      "use": 6,
+      "bm": 8,
+      "um": 4,
+      "change": 5,
+      "rr": [
+        "体克",
+        "比和",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      "pure": false
+    }
+  ],
+  "rows": [
+    {
+      "u": 1,
+      "l": 2,
+      "k": 1,
+      "body": 1,
+      "use": 2,
+      "bm": 5,
+      "um": 3,
+      "change": 6,
+      "rr": [
+        "比和",
+        "体克",
+        "克体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 2,
+      "k": 2,
+      "body": 1,
+      "use": 2,
+      "bm": 5,
+      "um": 3,
+      "change": 4,
+      "rr": [
+        "比和",
+        "体克",
+        "克体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 2,
+      "k": 3,
+      "body": 1,
+      "use": 2,
+      "bm": 5,
+      "um": 3,
+      "change": 1,
+      "rr": [
+        "比和",
+        "体克",
+        "克体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 2,
+      "k": 4,
+      "body": 2,
+      "use": 1,
+      "bm": 3,
+      "um": 5,
+      "change": 5,
+      "rr": [
+        "比和",
+        "克体",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 2,
+      "k": 5,
+      "body": 2,
+      "use": 1,
+      "bm": 3,
+      "um": 5,
+      "change": 3,
+      "rr": [
+        "比和",
+        "克体",
+        "体克",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 2,
+      "k": 6,
+      "body": 2,
+      "use": 1,
+      "bm": 3,
+      "um": 5,
+      "change": 2,
+      "rr": [
+        "比和",
+        "克体",
+        "体克",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 3,
+      "k": 1,
+      "body": 1,
+      "use": 3,
+      "bm": 1,
+      "um": 5,
+      "change": 7,
+      "rr": [
+        "克体",
+        "比和",
+        "体克",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 3,
+      "k": 2,
+      "body": 1,
+      "use": 3,
+      "bm": 1,
+      "um": 5,
+      "change": 1,
+      "rr": [
+        "克体",
+        "比和",
+        "体克",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 3,
+      "k": 3,
+      "body": 1,
+      "use": 3,
+      "bm": 1,
+      "um": 5,
+      "change": 4,
+      "rr": [
+        "克体",
+        "比和",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 3,
+      "k": 4,
+      "body": 3,
+      "use": 1,
+      "bm": 5,
+      "um": 1,
+      "change": 5,
+      "rr": [
+        "体克",
+        "生体",
+        "体克",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 3,
+      "k": 5,
+      "body": 3,
+      "use": 1,
+      "bm": 5,
+      "um": 1,
+      "change": 3,
+      "rr": [
+        "体克",
+        "生体",
+        "体克",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 3,
+      "k": 6,
+      "body": 3,
+      "use": 1,
+      "bm": 5,
+      "um": 1,
+      "change": 2,
+      "rr": [
+        "体克",
+        "生体",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 4,
+      "k": 1,
+      "body": 1,
+      "use": 4,
+      "bm": 5,
+      "um": 7,
+      "change": 8,
+      "rr": [
+        "体克",
+        "体克",
+        "生体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 4,
+      "k": 2,
+      "body": 1,
+      "use": 4,
+      "bm": 5,
+      "um": 7,
+      "change": 2,
+      "rr": [
+        "体克",
+        "体克",
+        "生体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 4,
+      "k": 3,
+      "body": 1,
+      "use": 4,
+      "bm": 5,
+      "um": 7,
+      "change": 3,
+      "rr": [
+        "体克",
+        "体克",
+        "生体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 4,
+      "k": 4,
+      "body": 4,
+      "use": 1,
+      "bm": 7,
+      "um": 5,
+      "change": 5,
+      "rr": [
+        "克体",
+        "体克",
+        "比和",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 4,
+      "k": 5,
+      "body": 4,
+      "use": 1,
+      "bm": 7,
+      "um": 5,
+      "change": 3,
+      "rr": [
+        "克体",
+        "体克",
+        "比和",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 4,
+      "k": 6,
+      "body": 4,
+      "use": 1,
+      "bm": 7,
+      "um": 5,
+      "change": 2,
+      "rr": [
+        "克体",
+        "体克",
+        "比和",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 5,
+      "k": 1,
+      "body": 1,
+      "use": 5,
+      "bm": 1,
+      "um": 1,
+      "change": 1,
+      "rr": [
+        "体克",
+        "比和",
+        "比和",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 5,
+      "k": 2,
+      "body": 1,
+      "use": 5,
+      "bm": 1,
+      "um": 1,
+      "change": 7,
+      "rr": [
+        "体克",
+        "比和",
+        "比和",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 5,
+      "k": 3,
+      "body": 1,
+      "use": 5,
+      "bm": 1,
+      "um": 1,
+      "change": 6,
+      "rr": [
+        "体克",
+        "比和",
+        "比和",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 5,
+      "k": 4,
+      "body": 5,
+      "use": 1,
+      "bm": 1,
+      "um": 1,
+      "change": 5,
+      "rr": [
+        "克体",
+        "克体",
+        "克体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 5,
+      "k": 5,
+      "body": 5,
+      "use": 1,
+      "bm": 1,
+      "um": 1,
+      "change": 3,
+      "rr": [
+        "克体",
+        "克体",
+        "克体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 5,
+      "k": 6,
+      "body": 5,
+      "use": 1,
+      "bm": 1,
+      "um": 1,
+      "change": 2,
+      "rr": [
+        "克体",
+        "克体",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 6,
+      "k": 1,
+      "body": 1,
+      "use": 6,
+      "bm": 5,
+      "um": 3,
+      "change": 2,
+      "rr": [
+        "体生",
+        "体克",
+        "克体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 6,
+      "k": 2,
+      "body": 1,
+      "use": 6,
+      "bm": 5,
+      "um": 3,
+      "change": 8,
+      "rr": [
+        "体生",
+        "体克",
+        "克体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 6,
+      "k": 3,
+      "body": 1,
+      "use": 6,
+      "bm": 5,
+      "um": 3,
+      "change": 5,
+      "rr": [
+        "体生",
+        "体克",
+        "克体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 6,
+      "k": 4,
+      "body": 6,
+      "use": 1,
+      "bm": 3,
+      "um": 5,
+      "change": 5,
+      "rr": [
+        "生体",
+        "体克",
+        "体生",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 6,
+      "k": 5,
+      "body": 6,
+      "use": 1,
+      "bm": 3,
+      "um": 5,
+      "change": 3,
+      "rr": [
+        "生体",
+        "体克",
+        "体生",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 6,
+      "k": 6,
+      "body": 6,
+      "use": 1,
+      "bm": 3,
+      "um": 5,
+      "change": 2,
+      "rr": [
+        "生体",
+        "体克",
+        "体生",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 7,
+      "k": 1,
+      "body": 1,
+      "use": 7,
+      "bm": 1,
+      "um": 5,
+      "change": 3,
+      "rr": [
+        "生体",
+        "比和",
+        "体克",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 7,
+      "k": 2,
+      "body": 1,
+      "use": 7,
+      "bm": 1,
+      "um": 5,
+      "change": 5,
+      "rr": [
+        "生体",
+        "比和",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 7,
+      "k": 3,
+      "body": 1,
+      "use": 7,
+      "bm": 1,
+      "um": 5,
+      "change": 8,
+      "rr": [
+        "生体",
+        "比和",
+        "体克",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 7,
+      "k": 4,
+      "body": 7,
+      "use": 1,
+      "bm": 5,
+      "um": 1,
+      "change": 5,
+      "rr": [
+        "体生",
+        "克体",
+        "体生",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 7,
+      "k": 5,
+      "body": 7,
+      "use": 1,
+      "bm": 5,
+      "um": 1,
+      "change": 3,
+      "rr": [
+        "体生",
+        "克体",
+        "体生",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 7,
+      "k": 6,
+      "body": 7,
+      "use": 1,
+      "bm": 5,
+      "um": 1,
+      "change": 2,
+      "rr": [
+        "体生",
+        "克体",
+        "体生",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 8,
+      "k": 1,
+      "body": 1,
+      "use": 8,
+      "bm": 5,
+      "um": 7,
+      "change": 4,
+      "rr": [
+        "生体",
+        "体克",
+        "生体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 8,
+      "k": 2,
+      "body": 1,
+      "use": 8,
+      "bm": 5,
+      "um": 7,
+      "change": 6,
+      "rr": [
+        "生体",
+        "体克",
+        "生体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 8,
+      "k": 3,
+      "body": 1,
+      "use": 8,
+      "bm": 5,
+      "um": 7,
+      "change": 7,
+      "rr": [
+        "生体",
+        "体克",
+        "生体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 8,
+      "k": 4,
+      "body": 8,
+      "use": 1,
+      "bm": 7,
+      "um": 5,
+      "change": 5,
+      "rr": [
+        "体生",
+        "比和",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 8,
+      "k": 5,
+      "body": 8,
+      "use": 1,
+      "bm": 7,
+      "um": 5,
+      "change": 3,
+      "rr": [
+        "体生",
+        "比和",
+        "克体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 1,
+      "l": 8,
+      "k": 6,
+      "body": 8,
+      "use": 1,
+      "bm": 7,
+      "um": 5,
+      "change": 2,
+      "rr": [
+        "体生",
+        "比和",
+        "克体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 1,
+      "k": 1,
+      "body": 2,
+      "use": 1,
+      "bm": 1,
+      "um": 1,
+      "change": 5,
+      "rr": [
+        "比和",
+        "比和",
+        "比和",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 1,
+      "k": 2,
+      "body": 2,
+      "use": 1,
+      "bm": 1,
+      "um": 1,
+      "change": 3,
+      "rr": [
+        "比和",
+        "比和",
+        "比和",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 1,
+      "k": 3,
+      "body": 2,
+      "use": 1,
+      "bm": 1,
+      "um": 1,
+      "change": 2,
+      "rr": [
+        "比和",
+        "比和",
+        "比和",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 1,
+      "k": 4,
+      "body": 1,
+      "use": 2,
+      "bm": 1,
+      "um": 1,
+      "change": 6,
+      "rr": [
+        "比和",
+        "比和",
+        "比和",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 1,
+      "k": 5,
+      "body": 1,
+      "use": 2,
+      "bm": 1,
+      "um": 1,
+      "change": 4,
+      "rr": [
+        "比和",
+        "比和",
+        "比和",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 1,
+      "k": 6,
+      "body": 1,
+      "use": 2,
+      "bm": 1,
+      "um": 1,
+      "change": 1,
+      "rr": [
+        "比和",
+        "比和",
+        "比和",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 2,
+      "k": 1,
+      "body": 2,
+      "use": 2,
+      "bm": 5,
+      "um": 3,
+      "change": 6,
+      "rr": [
+        "比和",
+        "体克",
+        "克体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 2,
+      "k": 2,
+      "body": 2,
+      "use": 2,
+      "bm": 5,
+      "um": 3,
+      "change": 4,
+      "rr": [
+        "比和",
+        "体克",
+        "克体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 2,
+      "k": 3,
+      "body": 2,
+      "use": 2,
+      "bm": 5,
+      "um": 3,
+      "change": 1,
+      "rr": [
+        "比和",
+        "体克",
+        "克体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 2,
+      "k": 4,
+      "body": 2,
+      "use": 2,
+      "bm": 3,
+      "um": 5,
+      "change": 6,
+      "rr": [
+        "比和",
+        "克体",
+        "体克",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 2,
+      "k": 5,
+      "body": 2,
+      "use": 2,
+      "bm": 3,
+      "um": 5,
+      "change": 4,
+      "rr": [
+        "比和",
+        "克体",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 2,
+      "k": 6,
+      "body": 2,
+      "use": 2,
+      "bm": 3,
+      "um": 5,
+      "change": 1,
+      "rr": [
+        "比和",
+        "克体",
+        "体克",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 3,
+      "k": 1,
+      "body": 2,
+      "use": 3,
+      "bm": 1,
+      "um": 5,
+      "change": 7,
+      "rr": [
+        "克体",
+        "比和",
+        "体克",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 3,
+      "k": 2,
+      "body": 2,
+      "use": 3,
+      "bm": 1,
+      "um": 5,
+      "change": 1,
+      "rr": [
+        "克体",
+        "比和",
+        "体克",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 3,
+      "k": 3,
+      "body": 2,
+      "use": 3,
+      "bm": 1,
+      "um": 5,
+      "change": 4,
+      "rr": [
+        "克体",
+        "比和",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 3,
+      "k": 4,
+      "body": 3,
+      "use": 2,
+      "bm": 5,
+      "um": 1,
+      "change": 6,
+      "rr": [
+        "体克",
+        "生体",
+        "体克",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 3,
+      "k": 5,
+      "body": 3,
+      "use": 2,
+      "bm": 5,
+      "um": 1,
+      "change": 4,
+      "rr": [
+        "体克",
+        "生体",
+        "体克",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 3,
+      "k": 6,
+      "body": 3,
+      "use": 2,
+      "bm": 5,
+      "um": 1,
+      "change": 1,
+      "rr": [
+        "体克",
+        "生体",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 4,
+      "k": 1,
+      "body": 2,
+      "use": 4,
+      "bm": 5,
+      "um": 7,
+      "change": 8,
+      "rr": [
+        "体克",
+        "体克",
+        "生体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 4,
+      "k": 2,
+      "body": 2,
+      "use": 4,
+      "bm": 5,
+      "um": 7,
+      "change": 2,
+      "rr": [
+        "体克",
+        "体克",
+        "生体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 4,
+      "k": 3,
+      "body": 2,
+      "use": 4,
+      "bm": 5,
+      "um": 7,
+      "change": 3,
+      "rr": [
+        "体克",
+        "体克",
+        "生体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 4,
+      "k": 4,
+      "body": 4,
+      "use": 2,
+      "bm": 7,
+      "um": 5,
+      "change": 6,
+      "rr": [
+        "克体",
+        "体克",
+        "比和",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 4,
+      "k": 5,
+      "body": 4,
+      "use": 2,
+      "bm": 7,
+      "um": 5,
+      "change": 4,
+      "rr": [
+        "克体",
+        "体克",
+        "比和",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 4,
+      "k": 6,
+      "body": 4,
+      "use": 2,
+      "bm": 7,
+      "um": 5,
+      "change": 1,
+      "rr": [
+        "克体",
+        "体克",
+        "比和",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 5,
+      "k": 1,
+      "body": 2,
+      "use": 5,
+      "bm": 1,
+      "um": 1,
+      "change": 1,
+      "rr": [
+        "体克",
+        "比和",
+        "比和",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 5,
+      "k": 2,
+      "body": 2,
+      "use": 5,
+      "bm": 1,
+      "um": 1,
+      "change": 7,
+      "rr": [
+        "体克",
+        "比和",
+        "比和",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 5,
+      "k": 3,
+      "body": 2,
+      "use": 5,
+      "bm": 1,
+      "um": 1,
+      "change": 6,
+      "rr": [
+        "体克",
+        "比和",
+        "比和",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 5,
+      "k": 4,
+      "body": 5,
+      "use": 2,
+      "bm": 1,
+      "um": 1,
+      "change": 6,
+      "rr": [
+        "克体",
+        "克体",
+        "克体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 5,
+      "k": 5,
+      "body": 5,
+      "use": 2,
+      "bm": 1,
+      "um": 1,
+      "change": 4,
+      "rr": [
+        "克体",
+        "克体",
+        "克体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 5,
+      "k": 6,
+      "body": 5,
+      "use": 2,
+      "bm": 1,
+      "um": 1,
+      "change": 1,
+      "rr": [
+        "克体",
+        "克体",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 6,
+      "k": 1,
+      "body": 2,
+      "use": 6,
+      "bm": 5,
+      "um": 3,
+      "change": 2,
+      "rr": [
+        "体生",
+        "体克",
+        "克体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 6,
+      "k": 2,
+      "body": 2,
+      "use": 6,
+      "bm": 5,
+      "um": 3,
+      "change": 8,
+      "rr": [
+        "体生",
+        "体克",
+        "克体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 6,
+      "k": 3,
+      "body": 2,
+      "use": 6,
+      "bm": 5,
+      "um": 3,
+      "change": 5,
+      "rr": [
+        "体生",
+        "体克",
+        "克体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 6,
+      "k": 4,
+      "body": 6,
+      "use": 2,
+      "bm": 3,
+      "um": 5,
+      "change": 6,
+      "rr": [
+        "生体",
+        "体克",
+        "体生",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 6,
+      "k": 5,
+      "body": 6,
+      "use": 2,
+      "bm": 3,
+      "um": 5,
+      "change": 4,
+      "rr": [
+        "生体",
+        "体克",
+        "体生",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 6,
+      "k": 6,
+      "body": 6,
+      "use": 2,
+      "bm": 3,
+      "um": 5,
+      "change": 1,
+      "rr": [
+        "生体",
+        "体克",
+        "体生",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 7,
+      "k": 1,
+      "body": 2,
+      "use": 7,
+      "bm": 1,
+      "um": 5,
+      "change": 3,
+      "rr": [
+        "生体",
+        "比和",
+        "体克",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 7,
+      "k": 2,
+      "body": 2,
+      "use": 7,
+      "bm": 1,
+      "um": 5,
+      "change": 5,
+      "rr": [
+        "生体",
+        "比和",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 7,
+      "k": 3,
+      "body": 2,
+      "use": 7,
+      "bm": 1,
+      "um": 5,
+      "change": 8,
+      "rr": [
+        "生体",
+        "比和",
+        "体克",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 7,
+      "k": 4,
+      "body": 7,
+      "use": 2,
+      "bm": 5,
+      "um": 1,
+      "change": 6,
+      "rr": [
+        "体生",
+        "克体",
+        "体生",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 7,
+      "k": 5,
+      "body": 7,
+      "use": 2,
+      "bm": 5,
+      "um": 1,
+      "change": 4,
+      "rr": [
+        "体生",
+        "克体",
+        "体生",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 7,
+      "k": 6,
+      "body": 7,
+      "use": 2,
+      "bm": 5,
+      "um": 1,
+      "change": 1,
+      "rr": [
+        "体生",
+        "克体",
+        "体生",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 8,
+      "k": 1,
+      "body": 2,
+      "use": 8,
+      "bm": 5,
+      "um": 7,
+      "change": 4,
+      "rr": [
+        "生体",
+        "体克",
+        "生体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 8,
+      "k": 2,
+      "body": 2,
+      "use": 8,
+      "bm": 5,
+      "um": 7,
+      "change": 6,
+      "rr": [
+        "生体",
+        "体克",
+        "生体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 8,
+      "k": 3,
+      "body": 2,
+      "use": 8,
+      "bm": 5,
+      "um": 7,
+      "change": 7,
+      "rr": [
+        "生体",
+        "体克",
+        "生体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 8,
+      "k": 4,
+      "body": 8,
+      "use": 2,
+      "bm": 7,
+      "um": 5,
+      "change": 6,
+      "rr": [
+        "体生",
+        "比和",
+        "克体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 8,
+      "k": 5,
+      "body": 8,
+      "use": 2,
+      "bm": 7,
+      "um": 5,
+      "change": 4,
+      "rr": [
+        "体生",
+        "比和",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 2,
+      "l": 8,
+      "k": 6,
+      "body": 8,
+      "use": 2,
+      "bm": 7,
+      "um": 5,
+      "change": 1,
+      "rr": [
+        "体生",
+        "比和",
+        "克体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 1,
+      "k": 1,
+      "body": 3,
+      "use": 1,
+      "bm": 2,
+      "um": 1,
+      "change": 5,
+      "rr": [
+        "体克",
+        "体克",
+        "体克",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 1,
+      "k": 2,
+      "body": 3,
+      "use": 1,
+      "bm": 2,
+      "um": 1,
+      "change": 3,
+      "rr": [
+        "体克",
+        "体克",
+        "体克",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 1,
+      "k": 3,
+      "body": 3,
+      "use": 1,
+      "bm": 2,
+      "um": 1,
+      "change": 2,
+      "rr": [
+        "体克",
+        "体克",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 1,
+      "k": 4,
+      "body": 1,
+      "use": 3,
+      "bm": 1,
+      "um": 2,
+      "change": 7,
+      "rr": [
+        "克体",
+        "比和",
+        "比和",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 1,
+      "k": 5,
+      "body": 1,
+      "use": 3,
+      "bm": 1,
+      "um": 2,
+      "change": 1,
+      "rr": [
+        "克体",
+        "比和",
+        "比和",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 1,
+      "k": 6,
+      "body": 1,
+      "use": 3,
+      "bm": 1,
+      "um": 2,
+      "change": 4,
+      "rr": [
+        "克体",
+        "比和",
+        "比和",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 2,
+      "k": 1,
+      "body": 3,
+      "use": 2,
+      "bm": 6,
+      "um": 3,
+      "change": 6,
+      "rr": [
+        "体克",
+        "克体",
+        "比和",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 2,
+      "k": 2,
+      "body": 3,
+      "use": 2,
+      "bm": 6,
+      "um": 3,
+      "change": 4,
+      "rr": [
+        "体克",
+        "克体",
+        "比和",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 2,
+      "k": 3,
+      "body": 3,
+      "use": 2,
+      "bm": 6,
+      "um": 3,
+      "change": 1,
+      "rr": [
+        "体克",
+        "克体",
+        "比和",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 2,
+      "k": 4,
+      "body": 2,
+      "use": 3,
+      "bm": 3,
+      "um": 6,
+      "change": 7,
+      "rr": [
+        "克体",
+        "克体",
+        "体生",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 2,
+      "k": 5,
+      "body": 2,
+      "use": 3,
+      "bm": 3,
+      "um": 6,
+      "change": 1,
+      "rr": [
+        "克体",
+        "克体",
+        "体生",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 2,
+      "k": 6,
+      "body": 2,
+      "use": 3,
+      "bm": 3,
+      "um": 6,
+      "change": 4,
+      "rr": [
+        "克体",
+        "克体",
+        "体生",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 3,
+      "k": 1,
+      "body": 3,
+      "use": 3,
+      "bm": 2,
+      "um": 5,
+      "change": 7,
+      "rr": [
+        "比和",
+        "体克",
+        "生体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 3,
+      "k": 2,
+      "body": 3,
+      "use": 3,
+      "bm": 2,
+      "um": 5,
+      "change": 1,
+      "rr": [
+        "比和",
+        "体克",
+        "生体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 3,
+      "k": 3,
+      "body": 3,
+      "use": 3,
+      "bm": 2,
+      "um": 5,
+      "change": 4,
+      "rr": [
+        "比和",
+        "体克",
+        "生体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 3,
+      "k": 4,
+      "body": 3,
+      "use": 3,
+      "bm": 5,
+      "um": 2,
+      "change": 7,
+      "rr": [
+        "比和",
+        "生体",
+        "体克",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 3,
+      "k": 5,
+      "body": 3,
+      "use": 3,
+      "bm": 5,
+      "um": 2,
+      "change": 1,
+      "rr": [
+        "比和",
+        "生体",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 3,
+      "k": 6,
+      "body": 3,
+      "use": 3,
+      "bm": 5,
+      "um": 2,
+      "change": 4,
+      "rr": [
+        "比和",
+        "生体",
+        "体克",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 4,
+      "k": 1,
+      "body": 3,
+      "use": 4,
+      "bm": 6,
+      "um": 7,
+      "change": 8,
+      "rr": [
+        "生体",
+        "克体",
+        "体生",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 4,
+      "k": 2,
+      "body": 3,
+      "use": 4,
+      "bm": 6,
+      "um": 7,
+      "change": 2,
+      "rr": [
+        "生体",
+        "克体",
+        "体生",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 4,
+      "k": 3,
+      "body": 3,
+      "use": 4,
+      "bm": 6,
+      "um": 7,
+      "change": 3,
+      "rr": [
+        "生体",
+        "克体",
+        "体生",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 4,
+      "k": 4,
+      "body": 4,
+      "use": 3,
+      "bm": 7,
+      "um": 6,
+      "change": 7,
+      "rr": [
+        "体生",
+        "体克",
+        "生体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 4,
+      "k": 5,
+      "body": 4,
+      "use": 3,
+      "bm": 7,
+      "um": 6,
+      "change": 1,
+      "rr": [
+        "体生",
+        "体克",
+        "生体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 4,
+      "k": 6,
+      "body": 4,
+      "use": 3,
+      "bm": 7,
+      "um": 6,
+      "change": 4,
+      "rr": [
+        "体生",
+        "体克",
+        "生体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 5,
+      "k": 1,
+      "body": 3,
+      "use": 5,
+      "bm": 2,
+      "um": 1,
+      "change": 1,
+      "rr": [
+        "生体",
+        "体克",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 5,
+      "k": 2,
+      "body": 3,
+      "use": 5,
+      "bm": 2,
+      "um": 1,
+      "change": 7,
+      "rr": [
+        "生体",
+        "体克",
+        "体克",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 5,
+      "k": 3,
+      "body": 3,
+      "use": 5,
+      "bm": 2,
+      "um": 1,
+      "change": 6,
+      "rr": [
+        "生体",
+        "体克",
+        "体克",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 5,
+      "k": 4,
+      "body": 5,
+      "use": 3,
+      "bm": 1,
+      "um": 2,
+      "change": 7,
+      "rr": [
+        "体生",
+        "克体",
+        "克体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 5,
+      "k": 5,
+      "body": 5,
+      "use": 3,
+      "bm": 1,
+      "um": 2,
+      "change": 1,
+      "rr": [
+        "体生",
+        "克体",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 5,
+      "k": 6,
+      "body": 5,
+      "use": 3,
+      "bm": 1,
+      "um": 2,
+      "change": 4,
+      "rr": [
+        "体生",
+        "克体",
+        "克体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 6,
+      "k": 1,
+      "body": 3,
+      "use": 6,
+      "bm": 6,
+      "um": 3,
+      "change": 2,
+      "rr": [
+        "克体",
+        "克体",
+        "比和",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 6,
+      "k": 2,
+      "body": 3,
+      "use": 6,
+      "bm": 6,
+      "um": 3,
+      "change": 8,
+      "rr": [
+        "克体",
+        "克体",
+        "比和",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 6,
+      "k": 3,
+      "body": 3,
+      "use": 6,
+      "bm": 6,
+      "um": 3,
+      "change": 5,
+      "rr": [
+        "克体",
+        "克体",
+        "比和",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 6,
+      "k": 4,
+      "body": 6,
+      "use": 3,
+      "bm": 3,
+      "um": 6,
+      "change": 7,
+      "rr": [
+        "体克",
+        "体克",
+        "比和",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 6,
+      "k": 5,
+      "body": 6,
+      "use": 3,
+      "bm": 3,
+      "um": 6,
+      "change": 1,
+      "rr": [
+        "体克",
+        "体克",
+        "比和",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 6,
+      "k": 6,
+      "body": 6,
+      "use": 3,
+      "bm": 3,
+      "um": 6,
+      "change": 4,
+      "rr": [
+        "体克",
+        "体克",
+        "比和",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 7,
+      "k": 1,
+      "body": 3,
+      "use": 7,
+      "bm": 2,
+      "um": 5,
+      "change": 3,
+      "rr": [
+        "体生",
+        "体克",
+        "生体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 7,
+      "k": 2,
+      "body": 3,
+      "use": 7,
+      "bm": 2,
+      "um": 5,
+      "change": 5,
+      "rr": [
+        "体生",
+        "体克",
+        "生体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 7,
+      "k": 3,
+      "body": 3,
+      "use": 7,
+      "bm": 2,
+      "um": 5,
+      "change": 8,
+      "rr": [
+        "体生",
+        "体克",
+        "生体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 7,
+      "k": 4,
+      "body": 7,
+      "use": 3,
+      "bm": 5,
+      "um": 2,
+      "change": 7,
+      "rr": [
+        "生体",
+        "克体",
+        "体生",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 7,
+      "k": 5,
+      "body": 7,
+      "use": 3,
+      "bm": 5,
+      "um": 2,
+      "change": 1,
+      "rr": [
+        "生体",
+        "克体",
+        "体生",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 7,
+      "k": 6,
+      "body": 7,
+      "use": 3,
+      "bm": 5,
+      "um": 2,
+      "change": 4,
+      "rr": [
+        "生体",
+        "克体",
+        "体生",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 8,
+      "k": 1,
+      "body": 3,
+      "use": 8,
+      "bm": 6,
+      "um": 7,
+      "change": 4,
+      "rr": [
+        "体生",
+        "克体",
+        "体生",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 8,
+      "k": 2,
+      "body": 3,
+      "use": 8,
+      "bm": 6,
+      "um": 7,
+      "change": 6,
+      "rr": [
+        "体生",
+        "克体",
+        "体生",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 8,
+      "k": 3,
+      "body": 3,
+      "use": 8,
+      "bm": 6,
+      "um": 7,
+      "change": 7,
+      "rr": [
+        "体生",
+        "克体",
+        "体生",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 8,
+      "k": 4,
+      "body": 8,
+      "use": 3,
+      "bm": 7,
+      "um": 6,
+      "change": 7,
+      "rr": [
+        "生体",
+        "比和",
+        "体克",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 8,
+      "k": 5,
+      "body": 8,
+      "use": 3,
+      "bm": 7,
+      "um": 6,
+      "change": 1,
+      "rr": [
+        "生体",
+        "比和",
+        "体克",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 3,
+      "l": 8,
+      "k": 6,
+      "body": 8,
+      "use": 3,
+      "bm": 7,
+      "um": 6,
+      "change": 4,
+      "rr": [
+        "生体",
+        "比和",
+        "体克",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 1,
+      "k": 1,
+      "body": 4,
+      "use": 1,
+      "bm": 2,
+      "um": 1,
+      "change": 5,
+      "rr": [
+        "克体",
+        "克体",
+        "克体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 1,
+      "k": 2,
+      "body": 4,
+      "use": 1,
+      "bm": 2,
+      "um": 1,
+      "change": 3,
+      "rr": [
+        "克体",
+        "克体",
+        "克体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 1,
+      "k": 3,
+      "body": 4,
+      "use": 1,
+      "bm": 2,
+      "um": 1,
+      "change": 2,
+      "rr": [
+        "克体",
+        "克体",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 1,
+      "k": 4,
+      "body": 1,
+      "use": 4,
+      "bm": 1,
+      "um": 2,
+      "change": 8,
+      "rr": [
+        "体克",
+        "比和",
+        "比和",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 1,
+      "k": 5,
+      "body": 1,
+      "use": 4,
+      "bm": 1,
+      "um": 2,
+      "change": 2,
+      "rr": [
+        "体克",
+        "比和",
+        "比和",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 1,
+      "k": 6,
+      "body": 1,
+      "use": 4,
+      "bm": 1,
+      "um": 2,
+      "change": 3,
+      "rr": [
+        "体克",
+        "比和",
+        "比和",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 2,
+      "k": 1,
+      "body": 4,
+      "use": 2,
+      "bm": 6,
+      "um": 3,
+      "change": 6,
+      "rr": [
+        "克体",
+        "生体",
+        "体生",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 2,
+      "k": 2,
+      "body": 4,
+      "use": 2,
+      "bm": 6,
+      "um": 3,
+      "change": 4,
+      "rr": [
+        "克体",
+        "生体",
+        "体生",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 2,
+      "k": 3,
+      "body": 4,
+      "use": 2,
+      "bm": 6,
+      "um": 3,
+      "change": 1,
+      "rr": [
+        "克体",
+        "生体",
+        "体生",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 2,
+      "k": 4,
+      "body": 2,
+      "use": 4,
+      "bm": 3,
+      "um": 6,
+      "change": 8,
+      "rr": [
+        "体克",
+        "克体",
+        "体生",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 2,
+      "k": 5,
+      "body": 2,
+      "use": 4,
+      "bm": 3,
+      "um": 6,
+      "change": 2,
+      "rr": [
+        "体克",
+        "克体",
+        "体生",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 2,
+      "k": 6,
+      "body": 2,
+      "use": 4,
+      "bm": 3,
+      "um": 6,
+      "change": 3,
+      "rr": [
+        "体克",
+        "克体",
+        "体生",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 3,
+      "k": 1,
+      "body": 4,
+      "use": 3,
+      "bm": 2,
+      "um": 5,
+      "change": 7,
+      "rr": [
+        "体生",
+        "克体",
+        "比和",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 3,
+      "k": 2,
+      "body": 4,
+      "use": 3,
+      "bm": 2,
+      "um": 5,
+      "change": 1,
+      "rr": [
+        "体生",
+        "克体",
+        "比和",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 3,
+      "k": 3,
+      "body": 4,
+      "use": 3,
+      "bm": 2,
+      "um": 5,
+      "change": 4,
+      "rr": [
+        "体生",
+        "克体",
+        "比和",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 3,
+      "k": 4,
+      "body": 3,
+      "use": 4,
+      "bm": 5,
+      "um": 2,
+      "change": 8,
+      "rr": [
+        "生体",
+        "生体",
+        "体克",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 3,
+      "k": 5,
+      "body": 3,
+      "use": 4,
+      "bm": 5,
+      "um": 2,
+      "change": 2,
+      "rr": [
+        "生体",
+        "生体",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 3,
+      "k": 6,
+      "body": 3,
+      "use": 4,
+      "bm": 5,
+      "um": 2,
+      "change": 3,
+      "rr": [
+        "生体",
+        "生体",
+        "体克",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 4,
+      "k": 1,
+      "body": 4,
+      "use": 4,
+      "bm": 6,
+      "um": 7,
+      "change": 8,
+      "rr": [
+        "比和",
+        "生体",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 4,
+      "k": 2,
+      "body": 4,
+      "use": 4,
+      "bm": 6,
+      "um": 7,
+      "change": 2,
+      "rr": [
+        "比和",
+        "生体",
+        "体克",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 4,
+      "k": 3,
+      "body": 4,
+      "use": 4,
+      "bm": 6,
+      "um": 7,
+      "change": 3,
+      "rr": [
+        "比和",
+        "生体",
+        "体克",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 4,
+      "k": 4,
+      "body": 4,
+      "use": 4,
+      "bm": 7,
+      "um": 6,
+      "change": 8,
+      "rr": [
+        "比和",
+        "体克",
+        "生体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 4,
+      "k": 5,
+      "body": 4,
+      "use": 4,
+      "bm": 7,
+      "um": 6,
+      "change": 2,
+      "rr": [
+        "比和",
+        "体克",
+        "生体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 4,
+      "k": 6,
+      "body": 4,
+      "use": 4,
+      "bm": 7,
+      "um": 6,
+      "change": 3,
+      "rr": [
+        "比和",
+        "体克",
+        "生体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 5,
+      "k": 1,
+      "body": 4,
+      "use": 5,
+      "bm": 2,
+      "um": 1,
+      "change": 1,
+      "rr": [
+        "比和",
+        "克体",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 5,
+      "k": 2,
+      "body": 4,
+      "use": 5,
+      "bm": 2,
+      "um": 1,
+      "change": 7,
+      "rr": [
+        "比和",
+        "克体",
+        "克体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 5,
+      "k": 3,
+      "body": 4,
+      "use": 5,
+      "bm": 2,
+      "um": 1,
+      "change": 6,
+      "rr": [
+        "比和",
+        "克体",
+        "克体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 5,
+      "k": 4,
+      "body": 5,
+      "use": 4,
+      "bm": 1,
+      "um": 2,
+      "change": 8,
+      "rr": [
+        "比和",
+        "克体",
+        "克体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 5,
+      "k": 5,
+      "body": 5,
+      "use": 4,
+      "bm": 1,
+      "um": 2,
+      "change": 2,
+      "rr": [
+        "比和",
+        "克体",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 5,
+      "k": 6,
+      "body": 5,
+      "use": 4,
+      "bm": 1,
+      "um": 2,
+      "change": 3,
+      "rr": [
+        "比和",
+        "克体",
+        "克体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 6,
+      "k": 1,
+      "body": 4,
+      "use": 6,
+      "bm": 6,
+      "um": 3,
+      "change": 2,
+      "rr": [
+        "生体",
+        "生体",
+        "体生",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 6,
+      "k": 2,
+      "body": 4,
+      "use": 6,
+      "bm": 6,
+      "um": 3,
+      "change": 8,
+      "rr": [
+        "生体",
+        "生体",
+        "体生",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 6,
+      "k": 3,
+      "body": 4,
+      "use": 6,
+      "bm": 6,
+      "um": 3,
+      "change": 5,
+      "rr": [
+        "生体",
+        "生体",
+        "体生",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 6,
+      "k": 4,
+      "body": 6,
+      "use": 4,
+      "bm": 3,
+      "um": 6,
+      "change": 8,
+      "rr": [
+        "体生",
+        "体克",
+        "比和",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 6,
+      "k": 5,
+      "body": 6,
+      "use": 4,
+      "bm": 3,
+      "um": 6,
+      "change": 2,
+      "rr": [
+        "体生",
+        "体克",
+        "比和",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 6,
+      "k": 6,
+      "body": 6,
+      "use": 4,
+      "bm": 3,
+      "um": 6,
+      "change": 3,
+      "rr": [
+        "体生",
+        "体克",
+        "比和",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 7,
+      "k": 1,
+      "body": 4,
+      "use": 7,
+      "bm": 2,
+      "um": 5,
+      "change": 3,
+      "rr": [
+        "体克",
+        "克体",
+        "比和",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 7,
+      "k": 2,
+      "body": 4,
+      "use": 7,
+      "bm": 2,
+      "um": 5,
+      "change": 5,
+      "rr": [
+        "体克",
+        "克体",
+        "比和",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 7,
+      "k": 3,
+      "body": 4,
+      "use": 7,
+      "bm": 2,
+      "um": 5,
+      "change": 8,
+      "rr": [
+        "体克",
+        "克体",
+        "比和",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 7,
+      "k": 4,
+      "body": 7,
+      "use": 4,
+      "bm": 5,
+      "um": 2,
+      "change": 8,
+      "rr": [
+        "克体",
+        "克体",
+        "体生",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 7,
+      "k": 5,
+      "body": 7,
+      "use": 4,
+      "bm": 5,
+      "um": 2,
+      "change": 2,
+      "rr": [
+        "克体",
+        "克体",
+        "体生",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 7,
+      "k": 6,
+      "body": 7,
+      "use": 4,
+      "bm": 5,
+      "um": 2,
+      "change": 3,
+      "rr": [
+        "克体",
+        "克体",
+        "体生",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 8,
+      "k": 1,
+      "body": 4,
+      "use": 8,
+      "bm": 6,
+      "um": 7,
+      "change": 4,
+      "rr": [
+        "体克",
+        "生体",
+        "体克",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 8,
+      "k": 2,
+      "body": 4,
+      "use": 8,
+      "bm": 6,
+      "um": 7,
+      "change": 6,
+      "rr": [
+        "体克",
+        "生体",
+        "体克",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 8,
+      "k": 3,
+      "body": 4,
+      "use": 8,
+      "bm": 6,
+      "um": 7,
+      "change": 7,
+      "rr": [
+        "体克",
+        "生体",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 8,
+      "k": 4,
+      "body": 8,
+      "use": 4,
+      "bm": 7,
+      "um": 6,
+      "change": 8,
+      "rr": [
+        "克体",
+        "比和",
+        "体克",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 8,
+      "k": 5,
+      "body": 8,
+      "use": 4,
+      "bm": 7,
+      "um": 6,
+      "change": 2,
+      "rr": [
+        "克体",
+        "比和",
+        "体克",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 4,
+      "l": 8,
+      "k": 6,
+      "body": 8,
+      "use": 4,
+      "bm": 7,
+      "um": 6,
+      "change": 3,
+      "rr": [
+        "克体",
+        "比和",
+        "体克",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 1,
+      "k": 1,
+      "body": 5,
+      "use": 1,
+      "bm": 3,
+      "um": 2,
+      "change": 5,
+      "rr": [
+        "克体",
+        "体生",
+        "克体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 1,
+      "k": 2,
+      "body": 5,
+      "use": 1,
+      "bm": 3,
+      "um": 2,
+      "change": 3,
+      "rr": [
+        "克体",
+        "体生",
+        "克体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 1,
+      "k": 3,
+      "body": 5,
+      "use": 1,
+      "bm": 3,
+      "um": 2,
+      "change": 2,
+      "rr": [
+        "克体",
+        "体生",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 1,
+      "k": 4,
+      "body": 1,
+      "use": 5,
+      "bm": 2,
+      "um": 3,
+      "change": 1,
+      "rr": [
+        "体克",
+        "比和",
+        "克体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 1,
+      "k": 5,
+      "body": 1,
+      "use": 5,
+      "bm": 2,
+      "um": 3,
+      "change": 7,
+      "rr": [
+        "体克",
+        "比和",
+        "克体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 1,
+      "k": 6,
+      "body": 1,
+      "use": 5,
+      "bm": 2,
+      "um": 3,
+      "change": 6,
+      "rr": [
+        "体克",
+        "比和",
+        "克体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 2,
+      "k": 1,
+      "body": 5,
+      "use": 2,
+      "bm": 7,
+      "um": 4,
+      "change": 6,
+      "rr": [
+        "克体",
+        "体克",
+        "比和",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 2,
+      "k": 2,
+      "body": 5,
+      "use": 2,
+      "bm": 7,
+      "um": 4,
+      "change": 4,
+      "rr": [
+        "克体",
+        "体克",
+        "比和",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 2,
+      "k": 3,
+      "body": 5,
+      "use": 2,
+      "bm": 7,
+      "um": 4,
+      "change": 1,
+      "rr": [
+        "克体",
+        "体克",
+        "比和",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 2,
+      "k": 4,
+      "body": 2,
+      "use": 5,
+      "bm": 4,
+      "um": 7,
+      "change": 1,
+      "rr": [
+        "体克",
+        "体克",
+        "生体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 2,
+      "k": 5,
+      "body": 2,
+      "use": 5,
+      "bm": 4,
+      "um": 7,
+      "change": 7,
+      "rr": [
+        "体克",
+        "体克",
+        "生体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 2,
+      "k": 6,
+      "body": 2,
+      "use": 5,
+      "bm": 4,
+      "um": 7,
+      "change": 6,
+      "rr": [
+        "体克",
+        "体克",
+        "生体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 3,
+      "k": 1,
+      "body": 5,
+      "use": 3,
+      "bm": 3,
+      "um": 6,
+      "change": 7,
+      "rr": [
+        "体生",
+        "体生",
+        "生体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 3,
+      "k": 2,
+      "body": 5,
+      "use": 3,
+      "bm": 3,
+      "um": 6,
+      "change": 1,
+      "rr": [
+        "体生",
+        "体生",
+        "生体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 3,
+      "k": 3,
+      "body": 5,
+      "use": 3,
+      "bm": 3,
+      "um": 6,
+      "change": 4,
+      "rr": [
+        "体生",
+        "体生",
+        "生体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 3,
+      "k": 4,
+      "body": 3,
+      "use": 5,
+      "bm": 6,
+      "um": 3,
+      "change": 1,
+      "rr": [
+        "生体",
+        "克体",
+        "比和",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 3,
+      "k": 5,
+      "body": 3,
+      "use": 5,
+      "bm": 6,
+      "um": 3,
+      "change": 7,
+      "rr": [
+        "生体",
+        "克体",
+        "比和",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 3,
+      "k": 6,
+      "body": 3,
+      "use": 5,
+      "bm": 6,
+      "um": 3,
+      "change": 6,
+      "rr": [
+        "生体",
+        "克体",
+        "比和",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 4,
+      "k": 1,
+      "body": 5,
+      "use": 4,
+      "bm": 7,
+      "um": 8,
+      "change": 8,
+      "rr": [
+        "比和",
+        "体克",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 4,
+      "k": 2,
+      "body": 5,
+      "use": 4,
+      "bm": 7,
+      "um": 8,
+      "change": 2,
+      "rr": [
+        "比和",
+        "体克",
+        "体克",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 4,
+      "k": 3,
+      "body": 5,
+      "use": 4,
+      "bm": 7,
+      "um": 8,
+      "change": 3,
+      "rr": [
+        "比和",
+        "体克",
+        "体克",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 4,
+      "k": 4,
+      "body": 4,
+      "use": 5,
+      "bm": 8,
+      "um": 7,
+      "change": 1,
+      "rr": [
+        "比和",
+        "体克",
+        "体克",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 4,
+      "k": 5,
+      "body": 4,
+      "use": 5,
+      "bm": 8,
+      "um": 7,
+      "change": 7,
+      "rr": [
+        "比和",
+        "体克",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 4,
+      "k": 6,
+      "body": 4,
+      "use": 5,
+      "bm": 8,
+      "um": 7,
+      "change": 6,
+      "rr": [
+        "比和",
+        "体克",
+        "体克",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 5,
+      "k": 1,
+      "body": 5,
+      "use": 5,
+      "bm": 3,
+      "um": 2,
+      "change": 1,
+      "rr": [
+        "比和",
+        "体生",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 5,
+      "k": 2,
+      "body": 5,
+      "use": 5,
+      "bm": 3,
+      "um": 2,
+      "change": 7,
+      "rr": [
+        "比和",
+        "体生",
+        "克体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 5,
+      "k": 3,
+      "body": 5,
+      "use": 5,
+      "bm": 3,
+      "um": 2,
+      "change": 6,
+      "rr": [
+        "比和",
+        "体生",
+        "克体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 5,
+      "k": 4,
+      "body": 5,
+      "use": 5,
+      "bm": 2,
+      "um": 3,
+      "change": 1,
+      "rr": [
+        "比和",
+        "克体",
+        "体生",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 5,
+      "k": 5,
+      "body": 5,
+      "use": 5,
+      "bm": 2,
+      "um": 3,
+      "change": 7,
+      "rr": [
+        "比和",
+        "克体",
+        "体生",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 5,
+      "k": 6,
+      "body": 5,
+      "use": 5,
+      "bm": 2,
+      "um": 3,
+      "change": 6,
+      "rr": [
+        "比和",
+        "克体",
+        "体生",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 6,
+      "k": 1,
+      "body": 5,
+      "use": 6,
+      "bm": 7,
+      "um": 4,
+      "change": 2,
+      "rr": [
+        "生体",
+        "体克",
+        "比和",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 6,
+      "k": 2,
+      "body": 5,
+      "use": 6,
+      "bm": 7,
+      "um": 4,
+      "change": 8,
+      "rr": [
+        "生体",
+        "体克",
+        "比和",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 6,
+      "k": 3,
+      "body": 5,
+      "use": 6,
+      "bm": 7,
+      "um": 4,
+      "change": 5,
+      "rr": [
+        "生体",
+        "体克",
+        "比和",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 6,
+      "k": 4,
+      "body": 6,
+      "use": 5,
+      "bm": 4,
+      "um": 7,
+      "change": 1,
+      "rr": [
+        "体生",
+        "体生",
+        "克体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 6,
+      "k": 5,
+      "body": 6,
+      "use": 5,
+      "bm": 4,
+      "um": 7,
+      "change": 7,
+      "rr": [
+        "体生",
+        "体生",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 6,
+      "k": 6,
+      "body": 6,
+      "use": 5,
+      "bm": 4,
+      "um": 7,
+      "change": 6,
+      "rr": [
+        "体生",
+        "体生",
+        "克体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 7,
+      "k": 1,
+      "body": 5,
+      "use": 7,
+      "bm": 3,
+      "um": 6,
+      "change": 3,
+      "rr": [
+        "体克",
+        "体生",
+        "生体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 7,
+      "k": 2,
+      "body": 5,
+      "use": 7,
+      "bm": 3,
+      "um": 6,
+      "change": 5,
+      "rr": [
+        "体克",
+        "体生",
+        "生体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 7,
+      "k": 3,
+      "body": 5,
+      "use": 7,
+      "bm": 3,
+      "um": 6,
+      "change": 8,
+      "rr": [
+        "体克",
+        "体生",
+        "生体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 7,
+      "k": 4,
+      "body": 7,
+      "use": 5,
+      "bm": 6,
+      "um": 3,
+      "change": 1,
+      "rr": [
+        "克体",
+        "体克",
+        "生体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 7,
+      "k": 5,
+      "body": 7,
+      "use": 5,
+      "bm": 6,
+      "um": 3,
+      "change": 7,
+      "rr": [
+        "克体",
+        "体克",
+        "生体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 7,
+      "k": 6,
+      "body": 7,
+      "use": 5,
+      "bm": 6,
+      "um": 3,
+      "change": 6,
+      "rr": [
+        "克体",
+        "体克",
+        "生体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 8,
+      "k": 1,
+      "body": 5,
+      "use": 8,
+      "bm": 7,
+      "um": 8,
+      "change": 4,
+      "rr": [
+        "体克",
+        "体克",
+        "体克",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 8,
+      "k": 2,
+      "body": 5,
+      "use": 8,
+      "bm": 7,
+      "um": 8,
+      "change": 6,
+      "rr": [
+        "体克",
+        "体克",
+        "体克",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 8,
+      "k": 3,
+      "body": 5,
+      "use": 8,
+      "bm": 7,
+      "um": 8,
+      "change": 7,
+      "rr": [
+        "体克",
+        "体克",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 8,
+      "k": 4,
+      "body": 8,
+      "use": 5,
+      "bm": 8,
+      "um": 7,
+      "change": 1,
+      "rr": [
+        "克体",
+        "比和",
+        "比和",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 8,
+      "k": 5,
+      "body": 8,
+      "use": 5,
+      "bm": 8,
+      "um": 7,
+      "change": 7,
+      "rr": [
+        "克体",
+        "比和",
+        "比和",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 5,
+      "l": 8,
+      "k": 6,
+      "body": 8,
+      "use": 5,
+      "bm": 8,
+      "um": 7,
+      "change": 6,
+      "rr": [
+        "克体",
+        "比和",
+        "比和",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 1,
+      "k": 1,
+      "body": 6,
+      "use": 1,
+      "bm": 3,
+      "um": 2,
+      "change": 5,
+      "rr": [
+        "生体",
+        "体克",
+        "生体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 1,
+      "k": 2,
+      "body": 6,
+      "use": 1,
+      "bm": 3,
+      "um": 2,
+      "change": 3,
+      "rr": [
+        "生体",
+        "体克",
+        "生体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 1,
+      "k": 3,
+      "body": 6,
+      "use": 1,
+      "bm": 3,
+      "um": 2,
+      "change": 2,
+      "rr": [
+        "生体",
+        "体克",
+        "生体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 1,
+      "k": 4,
+      "body": 1,
+      "use": 6,
+      "bm": 2,
+      "um": 3,
+      "change": 2,
+      "rr": [
+        "体生",
+        "比和",
+        "克体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 1,
+      "k": 5,
+      "body": 1,
+      "use": 6,
+      "bm": 2,
+      "um": 3,
+      "change": 8,
+      "rr": [
+        "体生",
+        "比和",
+        "克体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 1,
+      "k": 6,
+      "body": 1,
+      "use": 6,
+      "bm": 2,
+      "um": 3,
+      "change": 5,
+      "rr": [
+        "体生",
+        "比和",
+        "克体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 2,
+      "k": 1,
+      "body": 6,
+      "use": 2,
+      "bm": 7,
+      "um": 4,
+      "change": 6,
+      "rr": [
+        "生体",
+        "克体",
+        "体生",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 2,
+      "k": 2,
+      "body": 6,
+      "use": 2,
+      "bm": 7,
+      "um": 4,
+      "change": 4,
+      "rr": [
+        "生体",
+        "克体",
+        "体生",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 2,
+      "k": 3,
+      "body": 6,
+      "use": 2,
+      "bm": 7,
+      "um": 4,
+      "change": 1,
+      "rr": [
+        "生体",
+        "克体",
+        "体生",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 2,
+      "k": 4,
+      "body": 2,
+      "use": 6,
+      "bm": 4,
+      "um": 7,
+      "change": 2,
+      "rr": [
+        "体生",
+        "体克",
+        "生体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 2,
+      "k": 5,
+      "body": 2,
+      "use": 6,
+      "bm": 4,
+      "um": 7,
+      "change": 8,
+      "rr": [
+        "体生",
+        "体克",
+        "生体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 2,
+      "k": 6,
+      "body": 2,
+      "use": 6,
+      "bm": 4,
+      "um": 7,
+      "change": 5,
+      "rr": [
+        "体生",
+        "体克",
+        "生体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 3,
+      "k": 1,
+      "body": 6,
+      "use": 3,
+      "bm": 3,
+      "um": 6,
+      "change": 7,
+      "rr": [
+        "体克",
+        "体克",
+        "比和",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 3,
+      "k": 2,
+      "body": 6,
+      "use": 3,
+      "bm": 3,
+      "um": 6,
+      "change": 1,
+      "rr": [
+        "体克",
+        "体克",
+        "比和",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 3,
+      "k": 3,
+      "body": 6,
+      "use": 3,
+      "bm": 3,
+      "um": 6,
+      "change": 4,
+      "rr": [
+        "体克",
+        "体克",
+        "比和",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 3,
+      "k": 4,
+      "body": 3,
+      "use": 6,
+      "bm": 6,
+      "um": 3,
+      "change": 2,
+      "rr": [
+        "克体",
+        "克体",
+        "比和",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 3,
+      "k": 5,
+      "body": 3,
+      "use": 6,
+      "bm": 6,
+      "um": 3,
+      "change": 8,
+      "rr": [
+        "克体",
+        "克体",
+        "比和",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 3,
+      "k": 6,
+      "body": 3,
+      "use": 6,
+      "bm": 6,
+      "um": 3,
+      "change": 5,
+      "rr": [
+        "克体",
+        "克体",
+        "比和",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 4,
+      "k": 1,
+      "body": 6,
+      "use": 4,
+      "bm": 7,
+      "um": 8,
+      "change": 8,
+      "rr": [
+        "体生",
+        "克体",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 4,
+      "k": 2,
+      "body": 6,
+      "use": 4,
+      "bm": 7,
+      "um": 8,
+      "change": 2,
+      "rr": [
+        "体生",
+        "克体",
+        "克体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 4,
+      "k": 3,
+      "body": 6,
+      "use": 4,
+      "bm": 7,
+      "um": 8,
+      "change": 3,
+      "rr": [
+        "体生",
+        "克体",
+        "克体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 4,
+      "k": 4,
+      "body": 4,
+      "use": 6,
+      "bm": 8,
+      "um": 7,
+      "change": 2,
+      "rr": [
+        "生体",
+        "体克",
+        "体克",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 4,
+      "k": 5,
+      "body": 4,
+      "use": 6,
+      "bm": 8,
+      "um": 7,
+      "change": 8,
+      "rr": [
+        "生体",
+        "体克",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 4,
+      "k": 6,
+      "body": 4,
+      "use": 6,
+      "bm": 8,
+      "um": 7,
+      "change": 5,
+      "rr": [
+        "生体",
+        "体克",
+        "体克",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 5,
+      "k": 1,
+      "body": 6,
+      "use": 5,
+      "bm": 3,
+      "um": 2,
+      "change": 1,
+      "rr": [
+        "体生",
+        "体克",
+        "生体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 5,
+      "k": 2,
+      "body": 6,
+      "use": 5,
+      "bm": 3,
+      "um": 2,
+      "change": 7,
+      "rr": [
+        "体生",
+        "体克",
+        "生体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 5,
+      "k": 3,
+      "body": 6,
+      "use": 5,
+      "bm": 3,
+      "um": 2,
+      "change": 6,
+      "rr": [
+        "体生",
+        "体克",
+        "生体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 5,
+      "k": 4,
+      "body": 5,
+      "use": 6,
+      "bm": 2,
+      "um": 3,
+      "change": 2,
+      "rr": [
+        "生体",
+        "克体",
+        "体生",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 5,
+      "k": 5,
+      "body": 5,
+      "use": 6,
+      "bm": 2,
+      "um": 3,
+      "change": 8,
+      "rr": [
+        "生体",
+        "克体",
+        "体生",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 5,
+      "k": 6,
+      "body": 5,
+      "use": 6,
+      "bm": 2,
+      "um": 3,
+      "change": 5,
+      "rr": [
+        "生体",
+        "克体",
+        "体生",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 6,
+      "k": 1,
+      "body": 6,
+      "use": 6,
+      "bm": 7,
+      "um": 4,
+      "change": 2,
+      "rr": [
+        "比和",
+        "克体",
+        "体生",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 6,
+      "k": 2,
+      "body": 6,
+      "use": 6,
+      "bm": 7,
+      "um": 4,
+      "change": 8,
+      "rr": [
+        "比和",
+        "克体",
+        "体生",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 6,
+      "k": 3,
+      "body": 6,
+      "use": 6,
+      "bm": 7,
+      "um": 4,
+      "change": 5,
+      "rr": [
+        "比和",
+        "克体",
+        "体生",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 6,
+      "k": 4,
+      "body": 6,
+      "use": 6,
+      "bm": 4,
+      "um": 7,
+      "change": 2,
+      "rr": [
+        "比和",
+        "体生",
+        "克体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 6,
+      "k": 5,
+      "body": 6,
+      "use": 6,
+      "bm": 4,
+      "um": 7,
+      "change": 8,
+      "rr": [
+        "比和",
+        "体生",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 6,
+      "k": 6,
+      "body": 6,
+      "use": 6,
+      "bm": 4,
+      "um": 7,
+      "change": 5,
+      "rr": [
+        "比和",
+        "体生",
+        "克体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 7,
+      "k": 1,
+      "body": 6,
+      "use": 7,
+      "bm": 3,
+      "um": 6,
+      "change": 3,
+      "rr": [
+        "克体",
+        "体克",
+        "比和",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 7,
+      "k": 2,
+      "body": 6,
+      "use": 7,
+      "bm": 3,
+      "um": 6,
+      "change": 5,
+      "rr": [
+        "克体",
+        "体克",
+        "比和",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 7,
+      "k": 3,
+      "body": 6,
+      "use": 7,
+      "bm": 3,
+      "um": 6,
+      "change": 8,
+      "rr": [
+        "克体",
+        "体克",
+        "比和",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 7,
+      "k": 4,
+      "body": 7,
+      "use": 6,
+      "bm": 6,
+      "um": 3,
+      "change": 2,
+      "rr": [
+        "体克",
+        "体克",
+        "生体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 7,
+      "k": 5,
+      "body": 7,
+      "use": 6,
+      "bm": 6,
+      "um": 3,
+      "change": 8,
+      "rr": [
+        "体克",
+        "体克",
+        "生体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 7,
+      "k": 6,
+      "body": 7,
+      "use": 6,
+      "bm": 6,
+      "um": 3,
+      "change": 5,
+      "rr": [
+        "体克",
+        "体克",
+        "生体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 8,
+      "k": 1,
+      "body": 6,
+      "use": 8,
+      "bm": 7,
+      "um": 8,
+      "change": 4,
+      "rr": [
+        "克体",
+        "克体",
+        "克体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 8,
+      "k": 2,
+      "body": 6,
+      "use": 8,
+      "bm": 7,
+      "um": 8,
+      "change": 6,
+      "rr": [
+        "克体",
+        "克体",
+        "克体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 8,
+      "k": 3,
+      "body": 6,
+      "use": 8,
+      "bm": 7,
+      "um": 8,
+      "change": 7,
+      "rr": [
+        "克体",
+        "克体",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 8,
+      "k": 4,
+      "body": 8,
+      "use": 6,
+      "bm": 8,
+      "um": 7,
+      "change": 2,
+      "rr": [
+        "体克",
+        "比和",
+        "比和",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 8,
+      "k": 5,
+      "body": 8,
+      "use": 6,
+      "bm": 8,
+      "um": 7,
+      "change": 8,
+      "rr": [
+        "体克",
+        "比和",
+        "比和",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 6,
+      "l": 8,
+      "k": 6,
+      "body": 8,
+      "use": 6,
+      "bm": 8,
+      "um": 7,
+      "change": 5,
+      "rr": [
+        "体克",
+        "比和",
+        "比和",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 1,
+      "k": 1,
+      "body": 7,
+      "use": 1,
+      "bm": 4,
+      "um": 2,
+      "change": 5,
+      "rr": [
+        "体生",
+        "克体",
+        "体生",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 1,
+      "k": 2,
+      "body": 7,
+      "use": 1,
+      "bm": 4,
+      "um": 2,
+      "change": 3,
+      "rr": [
+        "体生",
+        "克体",
+        "体生",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 1,
+      "k": 3,
+      "body": 7,
+      "use": 1,
+      "bm": 4,
+      "um": 2,
+      "change": 2,
+      "rr": [
+        "体生",
+        "克体",
+        "体生",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 1,
+      "k": 4,
+      "body": 1,
+      "use": 7,
+      "bm": 2,
+      "um": 4,
+      "change": 3,
+      "rr": [
+        "生体",
+        "比和",
+        "体克",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 1,
+      "k": 5,
+      "body": 1,
+      "use": 7,
+      "bm": 2,
+      "um": 4,
+      "change": 5,
+      "rr": [
+        "生体",
+        "比和",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 1,
+      "k": 6,
+      "body": 1,
+      "use": 7,
+      "bm": 2,
+      "um": 4,
+      "change": 8,
+      "rr": [
+        "生体",
+        "比和",
+        "体克",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 2,
+      "k": 1,
+      "body": 7,
+      "use": 2,
+      "bm": 8,
+      "um": 4,
+      "change": 6,
+      "rr": [
+        "体生",
+        "比和",
+        "克体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 2,
+      "k": 2,
+      "body": 7,
+      "use": 2,
+      "bm": 8,
+      "um": 4,
+      "change": 4,
+      "rr": [
+        "体生",
+        "比和",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 2,
+      "k": 3,
+      "body": 7,
+      "use": 2,
+      "bm": 8,
+      "um": 4,
+      "change": 1,
+      "rr": [
+        "体生",
+        "比和",
+        "克体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 2,
+      "k": 4,
+      "body": 2,
+      "use": 7,
+      "bm": 4,
+      "um": 8,
+      "change": 3,
+      "rr": [
+        "生体",
+        "体克",
+        "生体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 2,
+      "k": 5,
+      "body": 2,
+      "use": 7,
+      "bm": 4,
+      "um": 8,
+      "change": 5,
+      "rr": [
+        "生体",
+        "体克",
+        "生体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 2,
+      "k": 6,
+      "body": 2,
+      "use": 7,
+      "bm": 4,
+      "um": 8,
+      "change": 8,
+      "rr": [
+        "生体",
+        "体克",
+        "生体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 3,
+      "k": 1,
+      "body": 7,
+      "use": 3,
+      "bm": 4,
+      "um": 6,
+      "change": 7,
+      "rr": [
+        "生体",
+        "克体",
+        "体克",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 3,
+      "k": 2,
+      "body": 7,
+      "use": 3,
+      "bm": 4,
+      "um": 6,
+      "change": 1,
+      "rr": [
+        "生体",
+        "克体",
+        "体克",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 3,
+      "k": 3,
+      "body": 7,
+      "use": 3,
+      "bm": 4,
+      "um": 6,
+      "change": 4,
+      "rr": [
+        "生体",
+        "克体",
+        "体克",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 3,
+      "k": 4,
+      "body": 3,
+      "use": 7,
+      "bm": 6,
+      "um": 4,
+      "change": 3,
+      "rr": [
+        "体生",
+        "克体",
+        "生体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 3,
+      "k": 5,
+      "body": 3,
+      "use": 7,
+      "bm": 6,
+      "um": 4,
+      "change": 5,
+      "rr": [
+        "体生",
+        "克体",
+        "生体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 3,
+      "k": 6,
+      "body": 3,
+      "use": 7,
+      "bm": 6,
+      "um": 4,
+      "change": 8,
+      "rr": [
+        "体生",
+        "克体",
+        "生体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 4,
+      "k": 1,
+      "body": 7,
+      "use": 4,
+      "bm": 8,
+      "um": 8,
+      "change": 8,
+      "rr": [
+        "克体",
+        "比和",
+        "比和",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 4,
+      "k": 2,
+      "body": 7,
+      "use": 4,
+      "bm": 8,
+      "um": 8,
+      "change": 2,
+      "rr": [
+        "克体",
+        "比和",
+        "比和",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 4,
+      "k": 3,
+      "body": 7,
+      "use": 4,
+      "bm": 8,
+      "um": 8,
+      "change": 3,
+      "rr": [
+        "克体",
+        "比和",
+        "比和",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 4,
+      "k": 4,
+      "body": 4,
+      "use": 7,
+      "bm": 8,
+      "um": 8,
+      "change": 3,
+      "rr": [
+        "体克",
+        "体克",
+        "体克",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 4,
+      "k": 5,
+      "body": 4,
+      "use": 7,
+      "bm": 8,
+      "um": 8,
+      "change": 5,
+      "rr": [
+        "体克",
+        "体克",
+        "体克",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 4,
+      "k": 6,
+      "body": 4,
+      "use": 7,
+      "bm": 8,
+      "um": 8,
+      "change": 8,
+      "rr": [
+        "体克",
+        "体克",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 5,
+      "k": 1,
+      "body": 7,
+      "use": 5,
+      "bm": 4,
+      "um": 2,
+      "change": 1,
+      "rr": [
+        "克体",
+        "克体",
+        "体生",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 5,
+      "k": 2,
+      "body": 7,
+      "use": 5,
+      "bm": 4,
+      "um": 2,
+      "change": 7,
+      "rr": [
+        "克体",
+        "克体",
+        "体生",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 5,
+      "k": 3,
+      "body": 7,
+      "use": 5,
+      "bm": 4,
+      "um": 2,
+      "change": 6,
+      "rr": [
+        "克体",
+        "克体",
+        "体生",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 5,
+      "k": 4,
+      "body": 5,
+      "use": 7,
+      "bm": 2,
+      "um": 4,
+      "change": 3,
+      "rr": [
+        "体克",
+        "克体",
+        "比和",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 5,
+      "k": 5,
+      "body": 5,
+      "use": 7,
+      "bm": 2,
+      "um": 4,
+      "change": 5,
+      "rr": [
+        "体克",
+        "克体",
+        "比和",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 5,
+      "k": 6,
+      "body": 5,
+      "use": 7,
+      "bm": 2,
+      "um": 4,
+      "change": 8,
+      "rr": [
+        "体克",
+        "克体",
+        "比和",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 6,
+      "k": 1,
+      "body": 7,
+      "use": 6,
+      "bm": 8,
+      "um": 4,
+      "change": 2,
+      "rr": [
+        "体克",
+        "比和",
+        "克体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 6,
+      "k": 2,
+      "body": 7,
+      "use": 6,
+      "bm": 8,
+      "um": 4,
+      "change": 8,
+      "rr": [
+        "体克",
+        "比和",
+        "克体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 6,
+      "k": 3,
+      "body": 7,
+      "use": 6,
+      "bm": 8,
+      "um": 4,
+      "change": 5,
+      "rr": [
+        "体克",
+        "比和",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 6,
+      "k": 4,
+      "body": 6,
+      "use": 7,
+      "bm": 4,
+      "um": 8,
+      "change": 3,
+      "rr": [
+        "克体",
+        "体生",
+        "克体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 6,
+      "k": 5,
+      "body": 6,
+      "use": 7,
+      "bm": 4,
+      "um": 8,
+      "change": 5,
+      "rr": [
+        "克体",
+        "体生",
+        "克体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 6,
+      "k": 6,
+      "body": 6,
+      "use": 7,
+      "bm": 4,
+      "um": 8,
+      "change": 8,
+      "rr": [
+        "克体",
+        "体生",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 7,
+      "k": 1,
+      "body": 7,
+      "use": 7,
+      "bm": 4,
+      "um": 6,
+      "change": 3,
+      "rr": [
+        "比和",
+        "克体",
+        "体克",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 7,
+      "k": 2,
+      "body": 7,
+      "use": 7,
+      "bm": 4,
+      "um": 6,
+      "change": 5,
+      "rr": [
+        "比和",
+        "克体",
+        "体克",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 7,
+      "k": 3,
+      "body": 7,
+      "use": 7,
+      "bm": 4,
+      "um": 6,
+      "change": 8,
+      "rr": [
+        "比和",
+        "克体",
+        "体克",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 7,
+      "k": 4,
+      "body": 7,
+      "use": 7,
+      "bm": 6,
+      "um": 4,
+      "change": 3,
+      "rr": [
+        "比和",
+        "体克",
+        "克体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 7,
+      "k": 5,
+      "body": 7,
+      "use": 7,
+      "bm": 6,
+      "um": 4,
+      "change": 5,
+      "rr": [
+        "比和",
+        "体克",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 7,
+      "k": 6,
+      "body": 7,
+      "use": 7,
+      "bm": 6,
+      "um": 4,
+      "change": 8,
+      "rr": [
+        "比和",
+        "体克",
+        "克体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 8,
+      "k": 1,
+      "body": 7,
+      "use": 8,
+      "bm": 8,
+      "um": 8,
+      "change": 4,
+      "rr": [
+        "比和",
+        "比和",
+        "比和",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 8,
+      "k": 2,
+      "body": 7,
+      "use": 8,
+      "bm": 8,
+      "um": 8,
+      "change": 6,
+      "rr": [
+        "比和",
+        "比和",
+        "比和",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 8,
+      "k": 3,
+      "body": 7,
+      "use": 8,
+      "bm": 8,
+      "um": 8,
+      "change": 7,
+      "rr": [
+        "比和",
+        "比和",
+        "比和",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 8,
+      "k": 4,
+      "body": 8,
+      "use": 7,
+      "bm": 8,
+      "um": 8,
+      "change": 3,
+      "rr": [
+        "比和",
+        "比和",
+        "比和",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 8,
+      "k": 5,
+      "body": 8,
+      "use": 7,
+      "bm": 8,
+      "um": 8,
+      "change": 5,
+      "rr": [
+        "比和",
+        "比和",
+        "比和",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 7,
+      "l": 8,
+      "k": 6,
+      "body": 8,
+      "use": 7,
+      "bm": 8,
+      "um": 8,
+      "change": 8,
+      "rr": [
+        "比和",
+        "比和",
+        "比和",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 1,
+      "k": 1,
+      "body": 8,
+      "use": 1,
+      "bm": 4,
+      "um": 2,
+      "change": 5,
+      "rr": [
+        "体生",
+        "克体",
+        "体生",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 1,
+      "k": 2,
+      "body": 8,
+      "use": 1,
+      "bm": 4,
+      "um": 2,
+      "change": 3,
+      "rr": [
+        "体生",
+        "克体",
+        "体生",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 1,
+      "k": 3,
+      "body": 8,
+      "use": 1,
+      "bm": 4,
+      "um": 2,
+      "change": 2,
+      "rr": [
+        "体生",
+        "克体",
+        "体生",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 1,
+      "k": 4,
+      "body": 1,
+      "use": 8,
+      "bm": 2,
+      "um": 4,
+      "change": 4,
+      "rr": [
+        "生体",
+        "比和",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 1,
+      "k": 5,
+      "body": 1,
+      "use": 8,
+      "bm": 2,
+      "um": 4,
+      "change": 6,
+      "rr": [
+        "生体",
+        "比和",
+        "体克",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 1,
+      "k": 6,
+      "body": 1,
+      "use": 8,
+      "bm": 2,
+      "um": 4,
+      "change": 7,
+      "rr": [
+        "生体",
+        "比和",
+        "体克",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 2,
+      "k": 1,
+      "body": 8,
+      "use": 2,
+      "bm": 8,
+      "um": 4,
+      "change": 6,
+      "rr": [
+        "体生",
+        "比和",
+        "克体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 2,
+      "k": 2,
+      "body": 8,
+      "use": 2,
+      "bm": 8,
+      "um": 4,
+      "change": 4,
+      "rr": [
+        "体生",
+        "比和",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 2,
+      "k": 3,
+      "body": 8,
+      "use": 2,
+      "bm": 8,
+      "um": 4,
+      "change": 1,
+      "rr": [
+        "体生",
+        "比和",
+        "克体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 2,
+      "k": 4,
+      "body": 2,
+      "use": 8,
+      "bm": 4,
+      "um": 8,
+      "change": 4,
+      "rr": [
+        "生体",
+        "体克",
+        "生体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 2,
+      "k": 5,
+      "body": 2,
+      "use": 8,
+      "bm": 4,
+      "um": 8,
+      "change": 6,
+      "rr": [
+        "生体",
+        "体克",
+        "生体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 2,
+      "k": 6,
+      "body": 2,
+      "use": 8,
+      "bm": 4,
+      "um": 8,
+      "change": 7,
+      "rr": [
+        "生体",
+        "体克",
+        "生体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 3,
+      "k": 1,
+      "body": 8,
+      "use": 3,
+      "bm": 4,
+      "um": 6,
+      "change": 7,
+      "rr": [
+        "生体",
+        "克体",
+        "体克",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 3,
+      "k": 2,
+      "body": 8,
+      "use": 3,
+      "bm": 4,
+      "um": 6,
+      "change": 1,
+      "rr": [
+        "生体",
+        "克体",
+        "体克",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 3,
+      "k": 3,
+      "body": 8,
+      "use": 3,
+      "bm": 4,
+      "um": 6,
+      "change": 4,
+      "rr": [
+        "生体",
+        "克体",
+        "体克",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 3,
+      "k": 4,
+      "body": 3,
+      "use": 8,
+      "bm": 6,
+      "um": 4,
+      "change": 4,
+      "rr": [
+        "体生",
+        "克体",
+        "生体",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 3,
+      "k": 5,
+      "body": 3,
+      "use": 8,
+      "bm": 6,
+      "um": 4,
+      "change": 6,
+      "rr": [
+        "体生",
+        "克体",
+        "生体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 3,
+      "k": 6,
+      "body": 3,
+      "use": 8,
+      "bm": 6,
+      "um": 4,
+      "change": 7,
+      "rr": [
+        "体生",
+        "克体",
+        "生体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 4,
+      "k": 1,
+      "body": 8,
+      "use": 4,
+      "bm": 8,
+      "um": 8,
+      "change": 8,
+      "rr": [
+        "克体",
+        "比和",
+        "比和",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 4,
+      "k": 2,
+      "body": 8,
+      "use": 4,
+      "bm": 8,
+      "um": 8,
+      "change": 2,
+      "rr": [
+        "克体",
+        "比和",
+        "比和",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 4,
+      "k": 3,
+      "body": 8,
+      "use": 4,
+      "bm": 8,
+      "um": 8,
+      "change": 3,
+      "rr": [
+        "克体",
+        "比和",
+        "比和",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 4,
+      "k": 4,
+      "body": 4,
+      "use": 8,
+      "bm": 8,
+      "um": 8,
+      "change": 4,
+      "rr": [
+        "体克",
+        "体克",
+        "体克",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 4,
+      "k": 5,
+      "body": 4,
+      "use": 8,
+      "bm": 8,
+      "um": 8,
+      "change": 6,
+      "rr": [
+        "体克",
+        "体克",
+        "体克",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 4,
+      "k": 6,
+      "body": 4,
+      "use": 8,
+      "bm": 8,
+      "um": 8,
+      "change": 7,
+      "rr": [
+        "体克",
+        "体克",
+        "体克",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 5,
+      "k": 1,
+      "body": 8,
+      "use": 5,
+      "bm": 4,
+      "um": 2,
+      "change": 1,
+      "rr": [
+        "克体",
+        "克体",
+        "体生",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 5,
+      "k": 2,
+      "body": 8,
+      "use": 5,
+      "bm": 4,
+      "um": 2,
+      "change": 7,
+      "rr": [
+        "克体",
+        "克体",
+        "体生",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 5,
+      "k": 3,
+      "body": 8,
+      "use": 5,
+      "bm": 4,
+      "um": 2,
+      "change": 6,
+      "rr": [
+        "克体",
+        "克体",
+        "体生",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 5,
+      "k": 4,
+      "body": 5,
+      "use": 8,
+      "bm": 2,
+      "um": 4,
+      "change": 4,
+      "rr": [
+        "体克",
+        "克体",
+        "比和",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 5,
+      "k": 5,
+      "body": 5,
+      "use": 8,
+      "bm": 2,
+      "um": 4,
+      "change": 6,
+      "rr": [
+        "体克",
+        "克体",
+        "比和",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 5,
+      "k": 6,
+      "body": 5,
+      "use": 8,
+      "bm": 2,
+      "um": 4,
+      "change": 7,
+      "rr": [
+        "体克",
+        "克体",
+        "比和",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 6,
+      "k": 1,
+      "body": 8,
+      "use": 6,
+      "bm": 8,
+      "um": 4,
+      "change": 2,
+      "rr": [
+        "体克",
+        "比和",
+        "克体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 6,
+      "k": 2,
+      "body": 8,
+      "use": 6,
+      "bm": 8,
+      "um": 4,
+      "change": 8,
+      "rr": [
+        "体克",
+        "比和",
+        "克体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 6,
+      "k": 3,
+      "body": 8,
+      "use": 6,
+      "bm": 8,
+      "um": 4,
+      "change": 5,
+      "rr": [
+        "体克",
+        "比和",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 6,
+      "k": 4,
+      "body": 6,
+      "use": 8,
+      "bm": 4,
+      "um": 8,
+      "change": 4,
+      "rr": [
+        "克体",
+        "体生",
+        "克体",
+        "体生"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 6,
+      "k": 5,
+      "body": 6,
+      "use": 8,
+      "bm": 4,
+      "um": 8,
+      "change": 6,
+      "rr": [
+        "克体",
+        "体生",
+        "克体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 6,
+      "k": 6,
+      "body": 6,
+      "use": 8,
+      "bm": 4,
+      "um": 8,
+      "change": 7,
+      "rr": [
+        "克体",
+        "体生",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 7,
+      "k": 1,
+      "body": 8,
+      "use": 7,
+      "bm": 4,
+      "um": 6,
+      "change": 3,
+      "rr": [
+        "比和",
+        "克体",
+        "体克",
+        "生体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 7,
+      "k": 2,
+      "body": 8,
+      "use": 7,
+      "bm": 4,
+      "um": 6,
+      "change": 5,
+      "rr": [
+        "比和",
+        "克体",
+        "体克",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 7,
+      "k": 3,
+      "body": 8,
+      "use": 7,
+      "bm": 4,
+      "um": 6,
+      "change": 8,
+      "rr": [
+        "比和",
+        "克体",
+        "体克",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 7,
+      "k": 4,
+      "body": 7,
+      "use": 8,
+      "bm": 6,
+      "um": 4,
+      "change": 4,
+      "rr": [
+        "比和",
+        "体克",
+        "克体",
+        "克体"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 7,
+      "k": 5,
+      "body": 7,
+      "use": 8,
+      "bm": 6,
+      "um": 4,
+      "change": 6,
+      "rr": [
+        "比和",
+        "体克",
+        "克体",
+        "体克"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    },
+    {
+      "u": 8,
+      "l": 7,
+      "k": 6,
+      "body": 7,
+      "use": 8,
+      "bm": 6,
+      "um": 4,
+      "change": 7,
+      "rr": [
+        "比和",
+        "体克",
+        "克体",
+        "比和"
+      ],
+      "pred": {
+        "生体": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "克体": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "pure": false
+    }
+  ],
+  "limits": [
+    "两个原页是已有文明印本复核，不是新版本；其他卷仅录文。B486原书影未本轮重验，不能独立确认其历史影像计数。",
+    "普通互结构排除乾坤十二个单动结构以免混入互其变卦候选；不裁其余例外。",
+    "四条件只测试互变俱生/克形式语义，不是吉凶模型；体互/用互共享爻，不独立投票。",
+    "未取得新效验、规则裁定或软件改动；旧NEXT完整工具层保存，历史任务未逐条人工复读。"
+  ],
+  "next": "B488按F/G域选择高影响且未实证的取象或外应问题，查B470/B471及最近问题进展，以新文献或可检验反例推进，不重复B487枚举；保留Q0036互变语义、Q0037观梅恒/革异文、体互优先的语境及旺衰/端点，不以两例选通用默认。C域三P0只在具体新证据时重开，全部旧NEXT、四P0、80开放问题、软件冻结及隐私边界保留。",
+  "checks": [
+    {
+      "name": "384唯一",
+      "result": "PASS"
+    },
+    {
+      "name": "372普通",
+      "result": "PASS"
+    },
+    {
+      "name": "12排除",
+      "result": "PASS"
+    },
+    {
+      "name": "生体四计数",
+      "result": "PASS"
+    },
+    {
+      "name": "克体四计数",
+      "result": "PASS"
+    },
+    {
+      "name": "反向2/1",
+      "result": "PASS"
+    },
+    {
+      "name": "少年与牛仅任一/用互",
+      "result": "PASS"
+    },
+    {
+      "name": "原有枚举总数",
+      "result": "PASS"
+    },
+    {
+      "name": "80问题4P0",
+      "result": "PASS"
+    },
+    {
+      "name": "948来源",
+      "result": "PASS"
+    },
+    {
+      "name": "旧NEXT保留",
+      "result": "PASS"
+    },
+    {
+      "name": "路径唯一",
+      "result": "PASS"
+    }
+  ]
+}

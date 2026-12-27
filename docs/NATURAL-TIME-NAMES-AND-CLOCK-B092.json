@@ -1,0 +1,96 @@
+{
+  "schema": "meihua-natural-time-names-and-clock-b092",
+  "date": "2026-12-11",
+  "base": "1cf1d833a1333c7a6acc291c3315078133f9a073",
+  "previous_ci": {
+    "run": 48715723354,
+    "conclusion": "success",
+    "browser": 149749630753,
+    "structure": 149749630959
+  },
+  "sources": [
+    "MH-S-0128",
+    "MH-S-0129",
+    "MH-S-0130",
+    "MH-S-0131",
+    "MH-S-0132",
+    "MH-S-0133"
+  ],
+  "scope": [
+    "自然时称、等分辰刻、地方昼夜时刻、更点、实际测时报时、占者所用时基分别建模",
+    "卷52与卷54/55同一史书内部相互检验，不计独立历史见证",
+    "元代官方算法不自动推广至汉宋明清民间或梅花实践"
+  ],
+  "calculation": {
+    "day_units": 10000,
+    "day_ke": 100,
+    "chen_method": "multiply fraction in day units by 12; divide by 10000; at remainder >=5000 use next branch initial and subtract 5000; otherwise current branch middle; divide remaining by 1200 for fractional ke",
+    "rounding": "nearest integer illustrates agreement with rounded historical summary; original text does not explicitly prescribe nearest rounding",
+    "inputs": [
+      {
+        "season": "winter_solstice",
+        "day_units": 3815.92,
+        "day_ke": 38.1592,
+        "night_ke": 61.8408,
+        "events": [
+          {
+            "fraction_of_day": 0.309204,
+            "modern_minutes_after_local_midnight": 445.25375999999994,
+            "branch": "辰",
+            "phase": "初",
+            "fractional_ke": 1.75373333333333,
+            "nearest_integer_ke": 2
+          },
+          {
+            "fraction_of_day": 0.690796,
+            "modern_minutes_after_local_midnight": 994.7462400000001,
+            "branch": "申",
+            "phase": "正",
+            "fractional_ke": 2.4129333333333367,
+            "nearest_integer_ke": 2
+          }
+        ]
+      },
+      {
+        "season": "summer_solstice",
+        "day_units": 6184.08,
+        "day_ke": 61.8408,
+        "night_ke": 38.1592,
+        "events": [
+          {
+            "fraction_of_day": 0.190796,
+            "modern_minutes_after_local_midnight": 274.74624,
+            "branch": "寅",
+            "phase": "正",
+            "fractional_ke": 2.4129333333333336,
+            "nearest_integer_ke": 2
+          },
+          {
+            "fraction_of_day": 0.809204,
+            "modern_minutes_after_local_midnight": 1165.25376,
+            "branch": "戌",
+            "phase": "初",
+            "fractional_ke": 1.75373333333333,
+            "nearest_integer_ke": 2
+          }
+        ]
+      }
+    ],
+    "comparison": [
+      "辰初2",
+      "申正2",
+      "寅正2",
+      "戌初2"
+    ],
+    "actual_js_checks": 5
+  },
+  "limitations": [
+    "电子录文未核原刻；两网站录文同一史书，识典多处OCR讹误",
+    "元史原页检索 turn246926view0；turn600135view0 截图失败，不当原页证据",
+    "宋代相位论文仅搜索摘要，出版社直开失败",
+    "韩国同一馆藏第一文件三页目验，不含目标异文；第二、三文件未获",
+    "易学网卷三 turn573173search1 仅搜索摘要，直开失败；未获第三独立异文影像",
+    "未改变任何起卦政策或预测效验结论"
+  ],
+  "next": "继续找独立有年款的占例/时基记录；查宋代计时论文全文和五行用事土王策及版本证据；不将自然时称、日出入、固定时辰混同；保持私读与公开研究分离。"
+}

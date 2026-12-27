@@ -1,0 +1,385 @@
+{
+  "schema": "meihua-weather-omen-climate-context-b410",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "53cd5a985e0f583d8430c6c802104832be829e55",
+    "tree": "eae728648d2f00563c37b9ca87e315e0e9a30224",
+    "tree_entries": 910,
+    "open_pr": 0,
+    "ci": [
+      49477624564,
+      49477624522
+    ],
+    "conclusion": "success",
+    "recovery_job": 152312979502,
+    "paths": 891,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "scope": "精确HEAD、tree、双CI、恢复日志及工作路径实核；完整NEXT保留。初期工具输出过宽被截断，后定向取数；未独立重算NEXT摘要。"
+  },
+  "prior_dependencies": [
+    "B110",
+    "B119",
+    "B409",
+    "B068",
+    "B069",
+    "B092"
+  ],
+  "evidence": [
+    {
+      "id": "T1",
+      "text": "卷一风觉占",
+      "role": "casting_and_interpretation",
+      "input": "来向、时、色、声势",
+      "endpoint": "卦与吉凶",
+      "source": "MH-S-0006",
+      "locator": "turn972347view2 L480"
+    },
+    {
+      "id": "T2",
+      "text": "卷一鸟占",
+      "role": "casting_and_interpretation",
+      "input": "数量、方位、声音、毛羽、名义",
+      "endpoint": "卦与吉凶",
+      "source": "MH-S-0006",
+      "locator": "turn141539view2 L485"
+    },
+    {
+      "id": "T3",
+      "text": "卷二天时占",
+      "role": "weather_target",
+      "input": "诸卦及四时",
+      "endpoint": "未来天气",
+      "source": "MH-S-0006",
+      "locator": "turn478744view1 L265–266",
+      "bodyUse": false
+    },
+    {
+      "id": "T4",
+      "text": "卷二复明天时之应",
+      "role": "weather_input",
+      "input": "现场天气与体卦",
+      "endpoint": "吉凶",
+      "source": "MH-S-0006",
+      "locator": "turn141539view1 L500",
+      "bodyUse": true
+    },
+    {
+      "id": "T5",
+      "text": "卷二复明时令之应",
+      "role": "calendar_strength",
+      "input": "月日五行",
+      "endpoint": "生克之气旺衰",
+      "source": "MH-S-0006",
+      "locator": "turn972347view4 L517"
+    },
+    {
+      "id": "T6",
+      "text": "卷三天时应",
+      "role": "weather_input",
+      "input": "现场晴雨风雷与体卦",
+      "endpoint": "吉凶",
+      "source": "MH-S-0006",
+      "locator": "turn972347view5 L471",
+      "bodyUse": true
+    },
+    {
+      "id": "T7",
+      "text": "礼记月令孟春",
+      "role": "historical_calendar_context",
+      "input": "物候、日月、礼制、政令",
+      "endpoint": "历史规范与叙述",
+      "source": "MH-S-0352",
+      "locator": "turn687046view1 L142–143"
+    },
+    {
+      "id": "MH-S-0790",
+      "locator": "turn972347view0 L82–103",
+      "scope": "表3雷暴日、闪电日不同；香港12月雷暴列为横线，未直接赋0；月均雷暴日不是特定日期的事件概率。"
+    },
+    {
+      "id": "MH-S-0791",
+      "locator": "turn478744view0 L124–129; turn687046view2 L125–148",
+      "scope": "1991–2020气候站月平均雷暴日数；整数精度与香港不同，观测标准尚未对齐；不当作古法效验。"
+    },
+    {
+      "id": "MH-S-0792",
+      "locator": "turn972347view1 L28–55",
+      "scope": "雷声、闪电、狂风暴雨可同属天气系统；现代预报使用雷达、卫星、闪电资料等，不是占卜吉凶的验证。"
+    },
+    {
+      "id": "MH-S-0793",
+      "locator": "turn687046view0 L16–44",
+      "scope": "海陆风、季风及季风转换期；同方风的温湿特征受气候与下垫面影响，不能以古代四季描述机械推广。"
+    }
+  ],
+  "new_sources": [
+    "MH-S-0790",
+    "MH-S-0791",
+    "MH-S-0792",
+    "MH-S-0793"
+  ],
+  "rows": [
+    {
+      "id": "T1",
+      "text": "卷一风觉占",
+      "role": "casting_and_interpretation",
+      "input": "来向、时、色、声势",
+      "endpoint": "卦与吉凶",
+      "source": "MH-S-0006",
+      "locator": "turn972347view2 L480"
+    },
+    {
+      "id": "T2",
+      "text": "卷一鸟占",
+      "role": "casting_and_interpretation",
+      "input": "数量、方位、声音、毛羽、名义",
+      "endpoint": "卦与吉凶",
+      "source": "MH-S-0006",
+      "locator": "turn141539view2 L485"
+    },
+    {
+      "id": "T3",
+      "text": "卷二天时占",
+      "role": "weather_target",
+      "input": "诸卦及四时",
+      "endpoint": "未来天气",
+      "source": "MH-S-0006",
+      "locator": "turn478744view1 L265–266",
+      "bodyUse": false
+    },
+    {
+      "id": "T4",
+      "text": "卷二复明天时之应",
+      "role": "weather_input",
+      "input": "现场天气与体卦",
+      "endpoint": "吉凶",
+      "source": "MH-S-0006",
+      "locator": "turn141539view1 L500",
+      "bodyUse": true
+    },
+    {
+      "id": "T5",
+      "text": "卷二复明时令之应",
+      "role": "calendar_strength",
+      "input": "月日五行",
+      "endpoint": "生克之气旺衰",
+      "source": "MH-S-0006",
+      "locator": "turn972347view4 L517"
+    },
+    {
+      "id": "T6",
+      "text": "卷三天时应",
+      "role": "weather_input",
+      "input": "现场晴雨风雷与体卦",
+      "endpoint": "吉凶",
+      "source": "MH-S-0006",
+      "locator": "turn972347view5 L471",
+      "bodyUse": true
+    },
+    {
+      "id": "T7",
+      "text": "礼记月令孟春",
+      "role": "historical_calendar_context",
+      "input": "物候、日月、礼制、政令",
+      "endpoint": "历史规范与叙述",
+      "source": "MH-S-0352",
+      "locator": "turn687046view1 L142–143"
+    }
+  ],
+  "monthly_comparison": {
+    "period": "1991–2020",
+    "metric": "mean monthly thunderstorm days",
+    "locations": [
+      "香港天文台",
+      "新加坡气候站"
+    ],
+    "rows": [
+      {
+        "month": 1,
+        "hk": 0.23,
+        "sg": 6,
+        "difference": 5.77
+      },
+      {
+        "month": 2,
+        "hk": 0.6,
+        "sg": 5,
+        "difference": 4.4
+      },
+      {
+        "month": 3,
+        "hk": 1.37,
+        "sg": 12,
+        "difference": 10.63
+      },
+      {
+        "month": 4,
+        "hk": 3.13,
+        "sg": 20,
+        "difference": 16.87
+      },
+      {
+        "month": 5,
+        "hk": 5.87,
+        "sg": 19,
+        "difference": 13.13
+      },
+      {
+        "month": 6,
+        "hk": 8.13,
+        "sg": 15,
+        "difference": 6.87
+      },
+      {
+        "month": 7,
+        "hk": 7.97,
+        "sg": 13,
+        "difference": 5.03
+      },
+      {
+        "month": 8,
+        "hk": 8.9,
+        "sg": 13,
+        "difference": 4.1
+      },
+      {
+        "month": 9,
+        "hk": 5.07,
+        "sg": 14,
+        "difference": 8.93
+      },
+      {
+        "month": 10,
+        "hk": 0.83,
+        "sg": 17,
+        "difference": 16.17
+      },
+      {
+        "month": 11,
+        "hk": 0.17,
+        "sg": 19,
+        "difference": 18.83
+      },
+      {
+        "month": 12,
+        "hk": null,
+        "sg": 14,
+        "difference": null
+      }
+    ],
+    "limitation": "观测空间与判定口径尚未对齐、显示精度不同；香港12月横线不擅赋值；月平均天数不是具体日概率或术数效果。11个数值可读月项仅描述性比较。"
+  },
+  "synthetic": [
+    {
+      "id": "S1",
+      "observation": "已发生雷暴",
+      "target": "同一场雷暴",
+      "timeRelation": "already_observed",
+      "eligibleAsFutureHit": false,
+      "reason": "已知输入不能算未来命中"
+    },
+    {
+      "id": "S2",
+      "observation": "雷声与闪电及阵风",
+      "target": "短期天气",
+      "timeRelation": "shared_weather_system",
+      "independentVotes": false,
+      "reason": "同源观测需标识，不能按三个独立外应叠加"
+    },
+    {
+      "id": "S3",
+      "observation": "一月雷暴",
+      "target": "无关远期人事",
+      "timeRelation": "future_unrelated",
+      "validatedPrediction": false,
+      "reason": "当地气候常态不能直接证明人事吉凶"
+    },
+    {
+      "id": "S4",
+      "observation": "季风方向",
+      "target": "风觉占",
+      "timeRelation": "present",
+      "calendarLabelSame": true,
+      "weatherStateMayDiffer": true,
+      "reason": "历法季节与实际风候分轴"
+    },
+    {
+      "id": "S5",
+      "observation": "古月令东风解冻",
+      "target": "现代热带当地季候",
+      "timeRelation": "historical_to_modern",
+      "universalTransfer": false,
+      "reason": "物候规律、气候条件及历月标签不能直接等同"
+    }
+  ],
+  "checks": [
+    {
+      "id": "textIdsUnique",
+      "pass": true
+    },
+    {
+      "id": "sourceUnique",
+      "pass": true
+    },
+    {
+      "id": "allMonths",
+      "pass": true
+    },
+    {
+      "id": "missingPreserved",
+      "pass": true
+    },
+    {
+      "id": "janDifference",
+      "pass": true
+    },
+    {
+      "id": "novDifference",
+      "pass": true
+    },
+    {
+      "id": "elevenComparable",
+      "pass": true
+    },
+    {
+      "id": "allElevenSgHigher",
+      "pass": true
+    },
+    {
+      "id": "targetNotInput",
+      "pass": true
+    },
+    {
+      "id": "calendarNotWeather",
+      "pass": true
+    },
+    {
+      "id": "noFeedbackLeak",
+      "pass": true
+    },
+    {
+      "id": "commonCause",
+      "pass": true
+    },
+    {
+      "id": "allSourcesLinked",
+      "pass": true
+    },
+    {
+      "id": "noEffectClaim",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "电子录文非古本原页；原图0",
+    "不将古历季节、月令和现代地方气象常态等同",
+    "不证原典直接承袭月令或现代占验，不裁旺衰月界",
+    "不改软件及规则，不推进私人材料"
+  ],
+  "next": "下一轮优先复核卷二与卷三天时之应的晴明乾/离归属及体卦生克语境：查文明及可得独立早本原页，比较卷二天无云与晴霁日中两个条件、卷三概括晴明为离，结合既有B110/B119与B410，避免擅定优先级；继续辨别天气、季节、物候、远期人事的观察窗口及事前记录。宋书赤乌白乌、喜蟲、古鵙物种及版本异文等全部旧未决保留，唐六典数字封存。"
+}

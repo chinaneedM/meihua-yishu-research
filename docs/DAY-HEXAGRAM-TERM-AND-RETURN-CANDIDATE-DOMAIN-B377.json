@@ -1,0 +1,301 @@
+{
+  "schema": "meihua-day-hexagram-term-return-candidate-domain-b377",
+  "date": "2026-12-15",
+  "base": "121c3e5d4efd48f57f6ddca3046cfd7b2a0ad753",
+  "previousCI": {
+    "structure": 49452342844,
+    "recovery": 49452342850,
+    "job": 152228633023,
+    "receipt": "8 bindings,825 paths,4 P0,1134 values/1360 pages PASS"
+  },
+  "priorDependencies": [
+    "B278",
+    "B350",
+    "B273",
+    "B375",
+    "B376"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "pdf": "turn665710view0",
+      "pages": [
+        {
+          "zero": 113,
+          "print": "卷三12",
+          "ref": "turn148139view3",
+          "reading": "筆墨之小者。即以日卦之可也。",
+          "confidence": "暂读：之与可之间未见清晰數字，细小墨痕不作字；待独立校读"
+        },
+        {
+          "zero": 114,
+          "print": "卷三13",
+          "ref": "turn148139view4",
+          "reading": "以生體之日為歸期。無生體比和之日。則歸期遲。",
+          "confidence": "本轮目验"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "ref": "turn665710view1",
+      "locator": "L265",
+      "reading": "筆墨之小者，以日卦之數可也；則歸必遲"
+    },
+    {
+      "source": "MH-S-0706",
+      "ref": "turn148139view0",
+      "locator": "L123",
+      "scope": "日卦从月卦次加入所求日，满64去之；另论动爻"
+    },
+    {
+      "source": "MH-S-0707",
+      "ref": "turn148139view1",
+      "locator": "L6,8,11,13",
+      "scope": "录文含數，现代注释按日数"
+    },
+    {
+      "source": "MH-S-0125",
+      "ref": "turn591611view3",
+      "locator": "L920–922",
+      "scope": "原文含數，白话按日数"
+    }
+  ],
+  "access": [
+    {
+      "url": "https://ctext.org/wiki.pl?chapter=844453&if=gb",
+      "search": "turn665710search3",
+      "direct": "turn591611view0",
+      "status": "search snippet only; direct inaccessible; not independent image"
+    },
+    {
+      "url": "https://eee-learning.com/article/6299",
+      "search": "turn643752search5",
+      "direct": "turn665710view2",
+      "status": "search snippet only; direct inaccessible"
+    }
+  ],
+  "correction": {
+    "scope": [
+      "B375 findings 3 and clause C6 (civil and wiki same wording)",
+      "B376 clauses 4 and progress (civil supports 日卦之數)"
+    ],
+    "old": "文明和维基均支持日卦之數字面",
+    "new": "文明本113暂读即以日卦之可也，维基L265有數；文明原页未见清楚數字。保留文字差异及可能脱字，不确认祖本。旧报告保留，后续引用以本条勘误为准。",
+    "reason": "本轮可见截图实际逐字核对"
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "claim": "沿上下文全卦按日为单位",
+      "support": "前文有全卦为日期，现代Libo及天机策白话",
+      "limit": "不能解释日卦特定词义；非独立原典"
+    },
+    {
+      "id": "H2",
+      "claim": "按日取得另一卦，再取其数",
+      "support": "易学象数论有日卦术语",
+      "limit": "不同体系，未见梅花同段引用、输入、卦序或取数明文；不采64算法"
+    },
+    {
+      "id": "H3",
+      "claim": "文本缺字或其他异文导致词义不明",
+      "support": "文明与维基字面不同",
+      "limit": "未获另一独立实物，不能恢复作者原意"
+    }
+  ],
+  "candidateDomain": {
+    "scope": "现代资料记录模型，非古法日期选择",
+    "rule": "仅在预先指定候选域且闭合、资格明确时，才能记录在域内无生体或比和候选；空域、未知资格、未封闭域与否定结果不同。不得由此断实际归返。",
+    "results": [
+      {
+        "id": "D1",
+        "closed": true,
+        "days": [
+          {
+            "eligible": true,
+            "rel": "other"
+          },
+          {
+            "eligible": true,
+            "rel": "other"
+          }
+        ],
+        "expect": "confirmed_none_in_domain",
+        "actual": "confirmed_none_in_domain",
+        "predictedReturn": null
+      },
+      {
+        "id": "D2",
+        "closed": false,
+        "days": [
+          {
+            "eligible": true,
+            "rel": "other"
+          }
+        ],
+        "expect": "unknown",
+        "actual": "unknown",
+        "predictedReturn": null
+      },
+      {
+        "id": "D3",
+        "closed": true,
+        "days": [
+          {
+            "eligible": true,
+            "rel": "support"
+          },
+          {
+            "eligible": false,
+            "rel": "same"
+          }
+        ],
+        "expect": "present",
+        "actual": "present",
+        "predictedReturn": null
+      },
+      {
+        "id": "D4",
+        "closed": true,
+        "days": [
+          {
+            "eligible": false,
+            "rel": "support"
+          },
+          {
+            "eligible": true,
+            "rel": "other"
+          }
+        ],
+        "expect": "confirmed_none_in_domain",
+        "actual": "confirmed_none_in_domain",
+        "predictedReturn": null
+      },
+      {
+        "id": "D5",
+        "closed": true,
+        "days": [
+          {
+            "eligible": null,
+            "rel": "support"
+          },
+          {
+            "eligible": true,
+            "rel": "other"
+          }
+        ],
+        "expect": "unknown",
+        "actual": "unknown",
+        "predictedReturn": null
+      },
+      {
+        "id": "D6",
+        "closed": true,
+        "days": [
+          {
+            "eligible": true,
+            "rel": null
+          }
+        ],
+        "expect": "unknown",
+        "actual": "unknown",
+        "predictedReturn": null
+      },
+      {
+        "id": "D7",
+        "closed": true,
+        "days": [
+          {
+            "eligible": false,
+            "rel": "support"
+          }
+        ],
+        "expect": "empty_domain",
+        "actual": "empty_domain",
+        "predictedReturn": null
+      },
+      {
+        "id": "D8",
+        "closed": true,
+        "days": [
+          {
+            "eligible": true,
+            "rel": "same"
+          },
+          {
+            "eligible": true,
+            "rel": "other"
+          }
+        ],
+        "expect": "present",
+        "actual": "present",
+        "predictedReturn": null
+      }
+    ]
+  },
+  "checks": {
+    "actual_js_checks": 12,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "D1",
+        "pass": true
+      },
+      {
+        "id": "D2",
+        "pass": true
+      },
+      {
+        "id": "D3",
+        "pass": true
+      },
+      {
+        "id": "D4",
+        "pass": true
+      },
+      {
+        "id": "D5",
+        "pass": true
+      },
+      {
+        "id": "D6",
+        "pass": true
+      },
+      {
+        "id": "D7",
+        "pass": true
+      },
+      {
+        "id": "D8",
+        "pass": true
+      },
+      {
+        "id": "C9",
+        "pass": true
+      },
+      {
+        "id": "C10",
+        "pass": true
+      },
+      {
+        "id": "C11",
+        "pass": true
+      },
+      {
+        "id": "C12",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "实际2幅同一旧文明本；新登记2电子入口非新增独立古本。CTP及易学网只取检索片段，不计正文或原图。",
+    "日卦的原始含义及數字是否脱漏尚未独立校读。只追加勘误，不默改旧历史。",
+    "8抽象资格情境及4附加检查为现代记录条件，不是古法验证、占验或日期公式。未重跑B350全周期。",
+    "软件、私人资料与其他仓未变；首工具UTC未可靠采集，不宣称CHAT稳定。"
+  ],
+  "next": "B377现场实际文明113/114两目标截图（turn148139view3/4），维基三L265，新增MH-S-0706/0707两电子入口；文明113暂读即以日卦之可也，未见清晰數字，修正B375/B376记录为两本均有數的误述，保留原报告及追加勘误。黄宗羲易学象数论日卦L123月卦次加所求日、满64去之，属另一体系，不移植；Libo/天机策现代按日数解释不能裁操作数，CTP与易学网直开受限。未获独立梅花古本，日卦封存待新合法版本或明确术语证据。文明114无生体比和之日、则归期迟旧证重核；8抽象日期资格/闭合候选域探针及4附加检查共12 PASS，不复跑B350十二日全域。下一轮核行人篇的到达/归返与目标身份、候选日条件，尤其卦内没有生体与未来日历没有生体日的不同含义，对照B350/B356/B273旧证；无新增原典或可区分语义则转开放问题，优先真实可得原页。德聚堂/铸记目标页封存待新入口。未找到独立跨术数同段，日辰操作数、姿态主体未闭合，不建算法。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和的时间候选域与比和日具体取期未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}

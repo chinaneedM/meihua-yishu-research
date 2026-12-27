@@ -1,0 +1,274 @@
+{
+  "schema": "meihua-huangji-rail-internal-arithmetic-stage-review-b189",
+  "date": "2026-12-13",
+  "base": "82e6ce8defbe247a5787d6659020cde7f0a75576",
+  "priorCI": {
+    "run": 49101547590,
+    "conclusion": "success"
+  },
+  "newSources": [
+    "MH-S-0322",
+    "MH-S-0323",
+    "MH-S-0324",
+    "MH-S-0325",
+    "MH-S-0326"
+  ],
+  "updatedSources": [
+    "MH-S-0319"
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0319",
+      "receipt": "turn907200view0 L927–961",
+      "scope": "卷二129及策轨起例"
+    },
+    {
+      "source": "MH-S-0318",
+      "receipt": "turn907200view1 L276–288",
+      "scope": "集成128与正数"
+    },
+    {
+      "source": "MH-S-0322",
+      "receipt": "turn222046view0 L116–120; turn374437view1 L116–122",
+      "scope": "同书末卷录文明确8×4×4=128、7×4×4=112及七类轨数。天地否两策例及后天五爻例合计可复现；后天二爻例分项16570而录文16270，差300，原字待校。非独立实物或效验。"
+    },
+    {
+      "source": "MH-S-0323",
+      "receipt": "turn222046view1 L24–66; turn374437view0 L944–957",
+      "scope": "现代整理者自述以识典CADAL为底本，校勘栏亦改129为128，称据卷一；此为二手编辑判断，不能重复计为古本证据或已核卷一。"
+    },
+    {
+      "source": "MH-S-0324",
+      "receipt": "turn907200view2 L108–169,174–191",
+      "scope": "珍本术数丛书12，1995.7，408,12页，京都女子大学及东京大学馆藏；无正文，不购买，未定底本关系。"
+    },
+    {
+      "source": "MH-S-0325",
+      "receipt": "turn228237view1 L101–107,152–162; turn330368view1",
+      "scope": "812页文件目录明确收心易发微八卷首末及补遗，原缺卷七八；原PDF访问失败，未分析PDF正文或取得原页，未判与1995版相同。"
+    },
+    {
+      "source": "MH-S-0326",
+      "receipt": "turn228237view0 L100–128; turn330368view0",
+      "scope": "135页、北大藏、同书分册；原DJVU不可访问，未定位卷末具体页，无原图。"
+    }
+  ],
+  "formal": {
+    "scope": "卷末天地否三阳三阴、五及二爻动，依列出的乘加分项复算；原文合计与研究者计算分别保留；万位舍去仅按该段算例，不扩为其他情形通则。129替换仅敏感性对照。",
+    "rails": [
+      {
+        "yang": 0,
+        "yin": 6,
+        "calc128": 672,
+        "calc129": 672,
+        "printed": 672
+      },
+      {
+        "yang": 1,
+        "yin": 5,
+        "calc128": 688,
+        "calc129": 689,
+        "printed": 688
+      },
+      {
+        "yang": 2,
+        "yin": 4,
+        "calc128": 704,
+        "calc129": 706,
+        "printed": 704
+      },
+      {
+        "yang": 3,
+        "yin": 3,
+        "calc128": 720,
+        "calc129": 723,
+        "printed": 720
+      },
+      {
+        "yang": 4,
+        "yin": 2,
+        "calc128": 736,
+        "calc129": 740,
+        "printed": 736
+      },
+      {
+        "yang": 5,
+        "yin": 1,
+        "calc128": 752,
+        "calc129": 757,
+        "printed": 752
+      },
+      {
+        "yang": 6,
+        "yin": 0,
+        "calc128": 768,
+        "calc129": 774,
+        "printed": 768
+      }
+    ],
+    "examples": [
+      {
+        "system": "先天策",
+        "moving": 5,
+        "base": 180,
+        "coefficients": [
+          50,
+          1,
+          1
+        ],
+        "add": [
+          1,
+          8,
+          5
+        ],
+        "printed": 9374,
+        "products": [
+          9000,
+          180,
+          180
+        ],
+        "total": 9374,
+        "delta": 0,
+        "printedTail": "9374",
+        "computedTail": "9374",
+        "alternate129": null
+      },
+      {
+        "system": "先天策",
+        "moving": 2,
+        "base": 180,
+        "coefficients": [
+          80,
+          2,
+          1
+        ],
+        "add": [
+          1,
+          8,
+          2
+        ],
+        "printed": 14951,
+        "products": [
+          14400,
+          360,
+          180
+        ],
+        "total": 14951,
+        "delta": 0,
+        "printedTail": "4951",
+        "computedTail": "4951",
+        "alternate129": null
+      },
+      {
+        "system": "后天轨",
+        "moving": 5,
+        "base": 720,
+        "coefficients": [
+          50,
+          6,
+          1
+        ],
+        "add": [
+          6,
+          2,
+          5
+        ],
+        "printed": 41053,
+        "products": [
+          36000,
+          4320,
+          720
+        ],
+        "total": 41053,
+        "delta": 0,
+        "printedTail": "1053",
+        "computedTail": "1053",
+        "alternate129": 41224
+      },
+      {
+        "system": "后天轨",
+        "moving": 2,
+        "base": 720,
+        "coefficients": [
+          20,
+          2,
+          1
+        ],
+        "add": [
+          6,
+          2,
+          2
+        ],
+        "printed": 16270,
+        "products": [
+          14400,
+          1440,
+          720
+        ],
+        "total": 16570,
+        "delta": 300,
+        "printedTail": "6270",
+        "computedTail": "6570",
+        "alternate129": 16639
+      }
+    ]
+  },
+  "findings": [
+    {
+      "topic": "128内证",
+      "observation": "同书卷末128及112有导出式，7总数全合；128较129更具内部一致性，但无法判卷二原字或版本层。",
+      "evidence": [
+        "MH-S-0322",
+        "MH-S-0319",
+        "MH-S-0318"
+      ]
+    },
+    {
+      "topic": "合计疑差",
+      "observation": "先天两例及后天五爻例分项和与录文合计一致，后天二爻分项和16570与录文16270差300。去万得6570与原述6270不同，保留原述及复算，不推断错误发生层。",
+      "evidence": [
+        "MH-S-0322"
+      ]
+    },
+    {
+      "topic": "阶段收束",
+      "observation": "现代整理者校128是次级判断；原图入口受阻，不继续无效重试。其他异文与传承问题开放，转分类占主线。",
+      "evidence": [
+        "MH-S-0323",
+        "MH-S-0324",
+        "MH-S-0325",
+        "MH-S-0326"
+      ]
+    }
+  ],
+  "checks": {
+    "railsAll": true,
+    "deriveYang": true,
+    "deriveYin": true,
+    "ceBody": true,
+    "railBody": true,
+    "firstTwo": true,
+    "upperRail": true,
+    "lowerRail": true,
+    "alt129": true,
+    "tail": true,
+    "uniqueSources": true,
+    "sourceRefs": true
+  },
+  "failures": [
+    "turn289637view0/1 ctext原图及OCR入口直开失败",
+    "turn330368view0 CADAL第三分册原DJVU失败",
+    "turn330368view1 台版丛书PDF失败"
+  ],
+  "limits": [
+    "0目标原页，5来源为1同书录文、1现代整理、3馆目/影像目录；非5部新传本",
+    "未获取原文件，未校129、300差及其他异文；不声称预测有效、传承确定或已采纳新算法",
+    "自主阶段收束并恢复分类主线，未直接推进私人书稿，软件冻结"
+  ],
+  "execution": {
+    "firstToolUtc": "2026-12-13T11:07:58.872Z",
+    "restoreEnd": "2026-12-13T11:08:12.340Z",
+    "sealUtc": "2026-12-13T11:09:58.911Z"
+  },
+  "next": "继续：阶段收束《心易发微》支线，128内证增强但129原字、否二轨例合计、5/10、四值与行坐异文均保留。回梅花分类占主线，优先人事、求谋、交易等明确所问事项及主体、完成/迟速/利益，参照B161韩国第三实物、B137庆应、B187结果记录，寻找新独立证据及可区分候选；不重复已有数理枚举，不把皇极策轨混入梅花。私人研习独立，软件冻结。"
+}

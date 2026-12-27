@@ -1,0 +1,144 @@
+{
+  "schema": "meihua-derived-indicator-dependence-b240",
+  "date": "2026-12-14",
+  "base": "008eb06bc2f4a13f928f94b838d756a3a39c0365",
+  "priorCI": {
+    "run": 49210680916,
+    "conclusion": "success"
+  },
+  "priorWork": [
+    "docs/LOCATION-CANDIDATE-SPECIFICITY-B239.json",
+    "docs/PROSPECTIVE-EVALUATION-DESIGN-R1.json",
+    "docs/LOCATION-PAIRED-RANDOMIZATION-DESIGN-B153.json",
+    "docs/LOCATION-BLINDING-AND-FREEZE-AUDIT-B154.json"
+  ],
+  "scope": "六爻全部64种二值序列均匀计数；下1–3，上4–6，下互窗口2–4，上互窗口3–5。仅抽窗口，纯卦不裁传统取互特殊规则。不包含动爻、真实起卦分布或吉凶映射。多数阳与错变少数阳仅为人为定义的形式谓词，不是断法。",
+  "methods": [
+    "逐爻数组取窗口",
+    "整数掩码位计数独立复算"
+  ],
+  "compare": [
+    {
+      "id": "disjoint_main",
+      "a": "lower",
+      "b": "upper",
+      "A": 32,
+      "B": 32,
+      "both": 16,
+      "expectedIfIndependent": 16,
+      "conditionalB": 0.5,
+      "disagreement": 32
+    },
+    {
+      "id": "overlap_one",
+      "a": "lower",
+      "b": "mutualUpper",
+      "A": 32,
+      "B": 32,
+      "both": 20,
+      "expectedIfIndependent": 16,
+      "conditionalB": 0.625,
+      "disagreement": 24
+    },
+    {
+      "id": "overlap_two",
+      "a": "lower",
+      "b": "mutualLower",
+      "A": 32,
+      "B": 32,
+      "both": 24,
+      "expectedIfIndependent": 16,
+      "conditionalB": 0.75,
+      "disagreement": 16
+    },
+    {
+      "id": "overlap_mutual",
+      "a": "mutualLower",
+      "b": "mutualUpper",
+      "A": 32,
+      "B": 32,
+      "both": 24,
+      "expectedIfIndependent": 16,
+      "conditionalB": 0.75,
+      "disagreement": 16
+    },
+    {
+      "id": "derived_equivalent",
+      "a": "lower",
+      "b": "complementLowerMinority",
+      "A": 32,
+      "B": 32,
+      "both": 32,
+      "expectedIfIndependent": 16,
+      "conditionalB": 1,
+      "disagreement": 0
+    }
+  ],
+  "target": {
+    "construction": "每一种六位序列分别配独立合成目标0与1，共128条；明确人为独立，不对应现实",
+    "results": [
+      {
+        "signals": 1,
+        "selected": 64,
+        "target1": 32,
+        "conditionalTarget1": 0.5
+      },
+      {
+        "signals": 2,
+        "selected": 48,
+        "target1": 24,
+        "conditionalTarget1": 0.5
+      },
+      {
+        "signals": 3,
+        "selected": 48,
+        "target1": 24,
+        "conditionalTarget1": 0.5
+      }
+    ]
+  },
+  "findings": [
+    "同一数据衍生的谓词可能相关、等价，也可能在指定分布下独立；不能仅根据共同起源断定全部相关或独立。",
+    "5组联合频数与独立乘积对照显示部分重叠与等价；这是形式概率，不是预测准确率。",
+    "支持信号数量增加不能逻辑保证目标命中率提高；128条独立合成目标反例中条件比例恒为1/2。",
+    "增加外部观察也不自动构成独立信息，须记录时间、来源、相同生成机制、重叠与事后选择；对结果的真实增益需前瞻对照、校准和冻结规则。"
+  ],
+  "recordExtension": {
+    "status": "research_candidate",
+    "fields": [
+      "claim_id",
+      "input_observation_id",
+      "transform_path",
+      "line_or_feature_dependencies",
+      "support_or_contradiction",
+      "equivalent_predicate_group_if_known",
+      "frozen_before_outcome",
+      "alternative_explanations",
+      "independent_observation_status"
+    ],
+    "limit": "不按支持数量生成置信度；不把本表谓词纳入软件。"
+  },
+  "checks": {
+    "dualImplementation": true,
+    "unique64": true,
+    "allMarginals": true,
+    "jointCounts": true,
+    "disjointEqual": true,
+    "overlapOne": true,
+    "overlapTwo": true,
+    "equivalent": true,
+    "cross128": true,
+    "constantTarget": true,
+    "targetCounts": true,
+    "questionRefs": true,
+    "allQuestionsOpen": true,
+    "priorBatch": true
+  },
+  "limits": "本轮无新公开原典取数、来源、影像、真实占验或算法改动；此前B149–154已有方位/随机化设计，不重复计证，本轮仅实质推进形式依赖性；方位实证未推进。无用户私人原稿、观点、标识、页码或评语。首工具时钟与封存时钟不等同推理耗时。",
+  "timing": {
+    "firstToolUTC": "2026-12-14T04:14:54.494Z",
+    "recoveryUTC": "2026-12-14T04:14:58.307Z",
+    "sealingUTC": "2026-12-14T04:16:54.186Z"
+  },
+  "next": "B240形式谓词依赖性64×5及128合成目标三层演算，不能从重复或相关支持推断真实准确率。下一轮继续私人研习残余独立复审；公开线优先回查取象冲突时的候选停止条件、不同输入的独立性、明确否定证据及预先冻结的解释选择，沿B149–154与B239/B240避免重复枚举；必要时转回原典有新证的具体问题。方位参照继续待验证，季本仅新合法原页入口，皇极除一/256、六壬四课日干/1883、黄瑞节、六虚未决、韩国后册仅新入口，软件冻结。"
+}

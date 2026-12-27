@@ -1,0 +1,890 @@
+{
+  "schema": "meihua-conflict-rule-sensitivity-b133",
+  "date": "2026-12-11",
+  "base": "12268bbc2cfbb65d22be5b724316794aae1c6947",
+  "previousCI": {
+    "run": 48764086124,
+    "conclusion": "success",
+    "scope": "exact HEAD workflow"
+  },
+  "images": [
+    {
+      "source": "MH-S-0036",
+      "pageIndex": 14,
+      "physicalPage": 15,
+      "receipt": "turn406506view0",
+      "observation": "牛二十日内、后廿日；少年互坎震"
+    },
+    {
+      "source": "MH-S-0004",
+      "pageIndex": 28,
+      "physicalPage": 29,
+      "receipt": "turn406506view1",
+      "observation": "牛二十一日内，后至二十日；枯枝、鸡"
+    },
+    {
+      "source": "MH-S-0038",
+      "pageIndex": 48,
+      "physicalPage": 49,
+      "receipt": "turn406506view2",
+      "observation": "牛夹行小字二十一日内、后二十日，补B132未判字段；与文明一致"
+    },
+    {
+      "source": "MH-S-0004",
+      "pageIndex": 108,
+      "physicalPage": 109,
+      "receipt": "turn406506view3",
+      "observation": "体互最紧及内外生克"
+    },
+    {
+      "source": "MH-S-0004",
+      "pageIndex": 107,
+      "physicalPage": 108,
+      "receipt": "turn883719view0",
+      "observation": "占卦诀吉事生克并见、阻节；体用互变时间顺序"
+    },
+    {
+      "source": "MH-S-0036",
+      "pageIndex": 21,
+      "physicalPage": 22,
+      "receipt": "turn883719view1",
+      "observation": "卦断遗论理胜、西林寺和少年牛例"
+    }
+  ],
+  "additionalImage": {
+    "source": "MH-S-0004",
+    "pageIndex": 96,
+    "receipt": "turn883719view2",
+    "scope": "器物占非本次冲突主目标；不计六目标页"
+  },
+  "transcriptions": [
+    {
+      "volume": 2,
+      "receipt": "turn580202view0 L207–224",
+      "scope": "卦断遗论、体用总诀"
+    },
+    {
+      "volume": 2,
+      "receipt": "turn853248view3 L558–577",
+      "scope": "遗论、体用、体用论、衰旺论"
+    },
+    {
+      "volume": 3,
+      "receipt": "turn580202view2 L207–231",
+      "scope": "占卦诀、体用互变、体用生克及衰旺"
+    },
+    {
+      "volume": 1,
+      "receipt": "turn580202view3 L433–469",
+      "scope": "老人少年牛鸡枯枝"
+    }
+  ],
+  "formal": {
+    "scope": "62 ordinary original hexagrams x 6 single moving lines; exclude original pure Qian/Kun, include mechanically changed pure; fixed original body; no changed mutual, strength or external response",
+    "encoding": {
+      "positive": [
+        "生体",
+        "比和",
+        "体克"
+      ],
+      "negative": [
+        "体生",
+        "克体"
+      ],
+      "note": "general vol2 symbolism, not universal task-specific outcome; not numerical historical rule"
+    },
+    "models": {
+      "singleRole": "one role sign only",
+      "unanimity": "all four signs same or conflict",
+      "equalVote": "sum 1/-1",
+      "priorityVote": "weights 4,3,2,1 on use,bodyMutual,useMutual,changed; invented sensitivity weights",
+      "oneStepAttenuation": "all four roles simultaneous; halve sign if controlled by any other role, regardless of attacker status; no iteration; invented factor, not textual quantity"
+    },
+    "counts": {
+      "total": 372,
+      "strictBoth": 86,
+      "strictNeither": 30,
+      "mutualDisagreement": 108,
+      "weightedVsEqual": 52,
+      "attenuationVsEqual": 85,
+      "unanimityMixed": 265
+    },
+    "tally": {
+      "useOnly": {
+        "正": 222,
+        "负": 150
+      },
+      "bodyMutualOnly": {
+        "正": 228,
+        "负": 144
+      },
+      "useMutualOnly": {
+        "负": 144,
+        "正": 228
+      },
+      "changedOnly": {
+        "负": 146,
+        "正": 226
+      },
+      "unanimity": {
+        "冲突": 265,
+        "正": 78,
+        "负": 29
+      },
+      "equalVote": {
+        "平": 85,
+        "正": 199,
+        "负": 88
+      },
+      "priorityVote": {
+        "正": 225,
+        "平": 33,
+        "负": 114
+      },
+      "oneStepAttenuation": {
+        "负": 137,
+        "正": 235
+      }
+    },
+    "caseRows": [
+      {
+        "id": "MH-C-0001",
+        "title": "观梅占",
+        "upper": 2,
+        "lower": 3,
+        "moving": 1,
+        "b": "兑",
+        "roles": [
+          {
+            "role": "use",
+            "trigram": "离",
+            "rel": "克体",
+            "attacked": false
+          },
+          {
+            "role": "bodyMutual",
+            "trigram": "乾",
+            "rel": "比和",
+            "attacked": true
+          },
+          {
+            "role": "useMutual",
+            "trigram": "巽",
+            "rel": "体克",
+            "attacked": true
+          },
+          {
+            "role": "changed",
+            "trigram": "艮",
+            "rel": "生体",
+            "attacked": true
+          }
+        ],
+        "scores": {
+          "useOnly": "负",
+          "bodyMutualOnly": "正",
+          "useMutualOnly": "正",
+          "changedOnly": "正",
+          "unanimity": "冲突",
+          "equalVote": "正",
+          "priorityVote": "正",
+          "oneStepAttenuation": "正"
+        },
+        "strictSupport": true,
+        "strictController": true
+      },
+      {
+        "id": "MH-C-0002",
+        "title": "牡丹占",
+        "upper": 1,
+        "lower": 5,
+        "moving": 5,
+        "b": "巽",
+        "roles": [
+          {
+            "role": "use",
+            "trigram": "乾",
+            "rel": "克体",
+            "attacked": true
+          },
+          {
+            "role": "bodyMutual",
+            "trigram": "乾",
+            "rel": "克体",
+            "attacked": true
+          },
+          {
+            "role": "useMutual",
+            "trigram": "乾",
+            "rel": "克体",
+            "attacked": true
+          },
+          {
+            "role": "changed",
+            "trigram": "离",
+            "rel": "体生",
+            "attacked": false
+          }
+        ],
+        "scores": {
+          "useOnly": "负",
+          "bodyMutualOnly": "负",
+          "useMutualOnly": "负",
+          "changedOnly": "负",
+          "unanimity": "负",
+          "equalVote": "负",
+          "priorityVote": "负",
+          "oneStepAttenuation": "负"
+        },
+        "strictSupport": false,
+        "strictController": true
+      },
+      {
+        "id": "MH-C-0003",
+        "title": "邻夜叩门借物占",
+        "upper": 1,
+        "lower": 5,
+        "moving": 4,
+        "b": "巽",
+        "roles": [
+          {
+            "role": "use",
+            "trigram": "乾",
+            "rel": "克体",
+            "attacked": false
+          },
+          {
+            "role": "bodyMutual",
+            "trigram": "乾",
+            "rel": "克体",
+            "attacked": false
+          },
+          {
+            "role": "useMutual",
+            "trigram": "乾",
+            "rel": "克体",
+            "attacked": false
+          },
+          {
+            "role": "changed",
+            "trigram": "巽",
+            "rel": "比和",
+            "attacked": true
+          }
+        ],
+        "scores": {
+          "useOnly": "负",
+          "bodyMutualOnly": "负",
+          "useMutualOnly": "负",
+          "changedOnly": "正",
+          "unanimity": "冲突",
+          "equalVote": "负",
+          "priorityVote": "负",
+          "oneStepAttenuation": "负"
+        },
+        "strictSupport": false,
+        "strictController": true
+      },
+      {
+        "id": "MH-C-0004",
+        "title": "今日动静如何",
+        "upper": 8,
+        "lower": 5,
+        "moving": 1,
+        "b": "坤",
+        "roles": [
+          {
+            "role": "use",
+            "trigram": "巽",
+            "rel": "克体",
+            "attacked": true
+          },
+          {
+            "role": "bodyMutual",
+            "trigram": "震",
+            "rel": "克体",
+            "attacked": true
+          },
+          {
+            "role": "useMutual",
+            "trigram": "兑",
+            "rel": "体生",
+            "attacked": false
+          },
+          {
+            "role": "changed",
+            "trigram": "乾",
+            "rel": "体生",
+            "attacked": false
+          }
+        ],
+        "scores": {
+          "useOnly": "负",
+          "bodyMutualOnly": "负",
+          "useMutualOnly": "负",
+          "changedOnly": "负",
+          "unanimity": "负",
+          "equalVote": "负",
+          "priorityVote": "负",
+          "oneStepAttenuation": "负"
+        },
+        "strictSupport": false,
+        "strictController": true
+      },
+      {
+        "id": "MH-C-0005",
+        "title": "西林寺牌额占（原）",
+        "upper": 7,
+        "lower": 8,
+        "moving": 3,
+        "b": "艮",
+        "roles": [
+          {
+            "role": "use",
+            "trigram": "坤",
+            "rel": "比和",
+            "attacked": false
+          },
+          {
+            "role": "bodyMutual",
+            "trigram": "坤",
+            "rel": "比和",
+            "attacked": false
+          },
+          {
+            "role": "useMutual",
+            "trigram": "坤",
+            "rel": "比和",
+            "attacked": false
+          },
+          {
+            "role": "changed",
+            "trigram": "艮",
+            "rel": "比和",
+            "attacked": false
+          }
+        ],
+        "scores": {
+          "useOnly": "正",
+          "bodyMutualOnly": "正",
+          "useMutualOnly": "正",
+          "changedOnly": "正",
+          "unanimity": "正",
+          "equalVote": "正",
+          "priorityVote": "正",
+          "oneStepAttenuation": "正"
+        },
+        "strictSupport": false,
+        "strictController": false
+      },
+      {
+        "id": "MH-C-0006",
+        "title": "西林寺牌额占（改）",
+        "upper": 7,
+        "lower": 2,
+        "moving": 5,
+        "b": "兑",
+        "roles": [
+          {
+            "role": "use",
+            "trigram": "艮",
+            "rel": "生体",
+            "attacked": true
+          },
+          {
+            "role": "bodyMutual",
+            "trigram": "震",
+            "rel": "体克",
+            "attacked": false
+          },
+          {
+            "role": "useMutual",
+            "trigram": "坤",
+            "rel": "生体",
+            "attacked": true
+          },
+          {
+            "role": "changed",
+            "trigram": "巽",
+            "rel": "体克",
+            "attacked": false
+          }
+        ],
+        "scores": {
+          "useOnly": "正",
+          "bodyMutualOnly": "正",
+          "useMutualOnly": "正",
+          "changedOnly": "正",
+          "unanimity": "正",
+          "equalVote": "正",
+          "priorityVote": "正",
+          "oneStepAttenuation": "正"
+        },
+        "strictSupport": true,
+        "strictController": false
+      },
+      {
+        "id": "MH-C-0007",
+        "title": "老人有忧色占",
+        "upper": 1,
+        "lower": 5,
+        "moving": 4,
+        "b": "巽",
+        "roles": [
+          {
+            "role": "use",
+            "trigram": "乾",
+            "rel": "克体",
+            "attacked": false
+          },
+          {
+            "role": "bodyMutual",
+            "trigram": "乾",
+            "rel": "克体",
+            "attacked": false
+          },
+          {
+            "role": "useMutual",
+            "trigram": "乾",
+            "rel": "克体",
+            "attacked": false
+          },
+          {
+            "role": "changed",
+            "trigram": "巽",
+            "rel": "比和",
+            "attacked": true
+          }
+        ],
+        "scores": {
+          "useOnly": "负",
+          "bodyMutualOnly": "负",
+          "useMutualOnly": "负",
+          "changedOnly": "正",
+          "unanimity": "冲突",
+          "equalVote": "负",
+          "priorityVote": "负",
+          "oneStepAttenuation": "负"
+        },
+        "strictSupport": false,
+        "strictController": true
+      },
+      {
+        "id": "MH-C-0008",
+        "title": "少年有喜色占",
+        "upper": 7,
+        "lower": 3,
+        "moving": 5,
+        "b": "离",
+        "roles": [
+          {
+            "role": "use",
+            "trigram": "艮",
+            "rel": "体生",
+            "attacked": true
+          },
+          {
+            "role": "bodyMutual",
+            "trigram": "坎",
+            "rel": "克体",
+            "attacked": true
+          },
+          {
+            "role": "useMutual",
+            "trigram": "震",
+            "rel": "生体",
+            "attacked": false
+          },
+          {
+            "role": "changed",
+            "trigram": "巽",
+            "rel": "生体",
+            "attacked": false
+          }
+        ],
+        "scores": {
+          "useOnly": "负",
+          "bodyMutualOnly": "负",
+          "useMutualOnly": "正",
+          "changedOnly": "正",
+          "unanimity": "冲突",
+          "equalVote": "平",
+          "priorityVote": "负",
+          "oneStepAttenuation": "正"
+        },
+        "strictSupport": true,
+        "strictController": true
+      },
+      {
+        "id": "MH-C-0009",
+        "title": "牛哀鸣占",
+        "upper": 8,
+        "lower": 6,
+        "moving": 3,
+        "b": "坤",
+        "roles": [
+          {
+            "role": "use",
+            "trigram": "坎",
+            "rel": "体克",
+            "attacked": true
+          },
+          {
+            "role": "bodyMutual",
+            "trigram": "坤",
+            "rel": "比和",
+            "attacked": true
+          },
+          {
+            "role": "useMutual",
+            "trigram": "震",
+            "rel": "克体",
+            "attacked": false
+          },
+          {
+            "role": "changed",
+            "trigram": "巽",
+            "rel": "克体",
+            "attacked": false
+          }
+        ],
+        "scores": {
+          "useOnly": "正",
+          "bodyMutualOnly": "正",
+          "useMutualOnly": "负",
+          "changedOnly": "负",
+          "unanimity": "冲突",
+          "equalVote": "平",
+          "priorityVote": "正",
+          "oneStepAttenuation": "负"
+        },
+        "strictSupport": false,
+        "strictController": true
+      },
+      {
+        "id": "MH-C-0010",
+        "title": "鸡悲鸣占",
+        "upper": 5,
+        "lower": 1,
+        "moving": 4,
+        "b": "乾",
+        "roles": [
+          {
+            "role": "use",
+            "trigram": "巽",
+            "rel": "体克",
+            "attacked": true
+          },
+          {
+            "role": "bodyMutual",
+            "trigram": "兑",
+            "rel": "比和",
+            "attacked": true
+          },
+          {
+            "role": "useMutual",
+            "trigram": "离",
+            "rel": "克体",
+            "attacked": false
+          },
+          {
+            "role": "changed",
+            "trigram": "乾",
+            "rel": "比和",
+            "attacked": true
+          }
+        ],
+        "scores": {
+          "useOnly": "正",
+          "bodyMutualOnly": "正",
+          "useMutualOnly": "负",
+          "changedOnly": "正",
+          "unanimity": "冲突",
+          "equalVote": "正",
+          "priorityVote": "正",
+          "oneStepAttenuation": "正"
+        },
+        "strictSupport": false,
+        "strictController": true
+      },
+      {
+        "id": "MH-C-0011",
+        "title": "枯枝坠地占",
+        "upper": 3,
+        "lower": 2,
+        "moving": 4,
+        "b": "兑",
+        "roles": [
+          {
+            "role": "use",
+            "trigram": "离",
+            "rel": "克体",
+            "attacked": true
+          },
+          {
+            "role": "bodyMutual",
+            "trigram": "离",
+            "rel": "克体",
+            "attacked": true
+          },
+          {
+            "role": "useMutual",
+            "trigram": "坎",
+            "rel": "体生",
+            "attacked": true
+          },
+          {
+            "role": "changed",
+            "trigram": "艮",
+            "rel": "生体",
+            "attacked": false
+          }
+        ],
+        "scores": {
+          "useOnly": "负",
+          "bodyMutualOnly": "负",
+          "useMutualOnly": "负",
+          "changedOnly": "正",
+          "unanimity": "冲突",
+          "equalVote": "负",
+          "priorityVote": "负",
+          "oneStepAttenuation": "负"
+        },
+        "strictSupport": true,
+        "strictController": true
+      },
+      {
+        "id": "MH-C-0012",
+        "title": "起屋加姓（王）",
+        "upper": 4,
+        "lower": 3,
+        "moving": 3,
+        "b": "震",
+        "roles": [
+          {
+            "role": "use",
+            "trigram": "离",
+            "rel": "体生",
+            "attacked": false
+          },
+          {
+            "role": "bodyMutual",
+            "trigram": "兑",
+            "rel": "克体",
+            "attacked": true
+          },
+          {
+            "role": "useMutual",
+            "trigram": "巽",
+            "rel": "比和",
+            "attacked": true
+          },
+          {
+            "role": "changed",
+            "trigram": "震",
+            "rel": "比和",
+            "attacked": true
+          }
+        ],
+        "scores": {
+          "useOnly": "负",
+          "bodyMutualOnly": "负",
+          "useMutualOnly": "正",
+          "changedOnly": "正",
+          "unanimity": "冲突",
+          "equalVote": "平",
+          "priorityVote": "负",
+          "oneStepAttenuation": "负"
+        },
+        "strictSupport": false,
+        "strictController": true
+      },
+      {
+        "id": "MH-C-0013",
+        "title": "起屋加姓（田）",
+        "upper": 6,
+        "lower": 5,
+        "moving": 5,
+        "b": "巽",
+        "roles": [
+          {
+            "role": "use",
+            "trigram": "坎",
+            "rel": "生体",
+            "attacked": true
+          },
+          {
+            "role": "bodyMutual",
+            "trigram": "兑",
+            "rel": "克体",
+            "attacked": true
+          },
+          {
+            "role": "useMutual",
+            "trigram": "离",
+            "rel": "体生",
+            "attacked": true
+          },
+          {
+            "role": "changed",
+            "trigram": "坤",
+            "rel": "体克",
+            "attacked": false
+          }
+        ],
+        "scores": {
+          "useOnly": "正",
+          "bodyMutualOnly": "负",
+          "useMutualOnly": "负",
+          "changedOnly": "正",
+          "unanimity": "冲突",
+          "equalVote": "平",
+          "priorityVote": "平",
+          "oneStepAttenuation": "正"
+        },
+        "strictSupport": true,
+        "strictController": true
+      },
+      {
+        "id": "MH-C-0014",
+        "title": "起屋加姓（韩）",
+        "upper": 5,
+        "lower": 4,
+        "moving": 2,
+        "b": "巽",
+        "roles": [
+          {
+            "role": "use",
+            "trigram": "震",
+            "rel": "比和",
+            "attacked": true
+          },
+          {
+            "role": "bodyMutual",
+            "trigram": "艮",
+            "rel": "体克",
+            "attacked": true
+          },
+          {
+            "role": "useMutual",
+            "trigram": "坤",
+            "rel": "体克",
+            "attacked": true
+          },
+          {
+            "role": "changed",
+            "trigram": "兑",
+            "rel": "克体",
+            "attacked": false
+          }
+        ],
+        "scores": {
+          "useOnly": "正",
+          "bodyMutualOnly": "正",
+          "useMutualOnly": "正",
+          "changedOnly": "负",
+          "unanimity": "冲突",
+          "equalVote": "正",
+          "priorityVote": "正",
+          "oneStepAttenuation": "正"
+        },
+        "strictSupport": false,
+        "strictController": true
+      },
+      {
+        "id": "MH-C-0015",
+        "title": "买香占",
+        "upper": 3,
+        "lower": 2,
+        "moving": 2,
+        "b": "离",
+        "roles": [
+          {
+            "role": "use",
+            "trigram": "兑",
+            "rel": "体克",
+            "attacked": true
+          },
+          {
+            "role": "bodyMutual",
+            "trigram": "坎",
+            "rel": "克体",
+            "attacked": false
+          },
+          {
+            "role": "useMutual",
+            "trigram": "离",
+            "rel": "比和",
+            "attacked": true
+          },
+          {
+            "role": "changed",
+            "trigram": "震",
+            "rel": "生体",
+            "attacked": true
+          }
+        ],
+        "scores": {
+          "useOnly": "正",
+          "bodyMutualOnly": "负",
+          "useMutualOnly": "正",
+          "changedOnly": "正",
+          "unanimity": "冲突",
+          "equalVote": "正",
+          "priorityVote": "正",
+          "oneStepAttenuation": "正"
+        },
+        "strictSupport": true,
+        "strictController": true
+      }
+    ],
+    "checks": {
+      "independent372": true,
+      "uniqueGrid": true,
+      "allTallies": true,
+      "all15": true,
+      "strictMixed": true,
+      "mutualDisagreement": true,
+      "prioritySensitivity": true,
+      "attenuationSensitivity": true,
+      "majorityMixed": true,
+      "originalPlaqueAllPositive": true,
+      "youthAttenuation": true,
+      "cowAttenuation": true,
+      "chickenCounterexample": true,
+      "branchMixed": true
+    }
+  },
+  "findings": [
+    "卷三占卦诀明确吉事中生克并见为阻节；不能机械约成相抵；占不吉事有生体为救，任务和结果维度须先限定。",
+    "卷二体用间接克制明确：支持者受克减吉，克体者受克缓凶；没有定量系数、递归次序和循环处理条款。卷三内卦形式生克与外应轻重分开。",
+    "372普通结构双实现一致；严格生体与克体并见86，均未出现30；按一般五关系符号二分类体互/用互差108，等权与4/3/2/1加权差52，单步折半与等权差85；符号冲突265，不能视为真实频率。",
+    "一律等权、加权及单步衰减皆给西林寺原额正；原文判凶，说明仅该符号模型不足。单步衰减虽符合少年、牛方向，但鸡占仍给正，不能采用为通则。",
+    "韩国本牛例二十一日内，文明和电子录文同；庆应二十日内；均称后二十日，窗口覆盖不能裁定计数规则。"
+  ],
+  "prospectiveExtension": {
+    "status": "candidate not preregistered or validated",
+    "reference": "docs/PROSPECTIVE-EVALUATION-DESIGN-R1.json",
+    "beforeOutcome": [
+      "record target entity, question and success criterion, event direction and observation window",
+      "record actual cast and date/strength policy, available external observations and missing data; freeze input and role scope",
+      "keep strict support/controller flags separate from five-relation symbols",
+      "for good-event tasks output support, obstruction and earliest indicated stage separately; for adverse-event tasks separate rescue from adverse event; do not map both to same binary endpoint",
+      "if considering exceptional context, register independent prior justification, observable selection criteria and conflict before feedback",
+      "compare no-hexagram context-only baseline, direct-only, fixed multi-role, and predeclared indirect/exception candidates with abstention; retain disagreements, no selecting best rule after outcome"
+    ],
+    "limits": "Already-known cases are development illustrations, not holdout. Need independent prospective records, no predictive validation."
+  },
+  "limits": [
+    "6 target screenshots plus 1 adjacent off-target, no new physical witness",
+    "No new sources or cases; prior batches not independently verified beyond current returned images and transcription",
+    "No quantitative historical authority for scores, no prediction accuracy or fit-rate claim; mixed support does not imply obstruction in real outcomes",
+    "Software unchanged; earlier Japanese images, private residuals not advanced"
+  ],
+  "next": "继续研究：按任务限定的生克并见/阶段输出与事理例外规则，补不同案例中阻节及有救的明确叙述、对照上下文预注册验证；追早期日本大字本原页、单字零侧、中原音韻何条、韩后册、星表、授权私人余项；软件冻结。",
+  "execution": {
+    "t0": "2026-12-11T11:16:37.887Z",
+    "restored": "2026-12-11T11:16:39.841Z",
+    "sealUTC": "2026-12-11T11:19:05.574Z"
+  }
+}

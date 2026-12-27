@@ -1,0 +1,29 @@
+{
+  "schema": "meihua-time-basis-interval-reference-b070",
+  "date": "2026-12-11",
+  "prior": {
+    "head": "3b5ff2b6ee9579d6132d521bbf9ba92aa6dc6a47",
+    "run": 48703845563,
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "source": "MH-S-0073 USNO turn518137view0 L49–87",
+  "scope": "Modern independent interval arithmetic, 2025–26 civil date, explicit constant offset. Caller supplies longitude, DUT1 and E bounds; unknown yields unresolved; never default zero.",
+  "arithmetic": "UTC epoch interval from civil date/time/offset; mean = UTC relative clock + longitude*240 seconds/degree + DUT1; apparent = mean + E. Integer 1/15-second ticks represent integral arcseconds; split at midnight and branch boundaries. Clock day offsets do not adopt calendar policy. Term comparison only on common UTC intervals.",
+  "preflight": {
+    "minutes": 1440,
+    "phaseDifferences": 720,
+    "rangeSamples": 210,
+    "invalid": 13,
+    "fixtures": 15
+  },
+  "engine": "Actual V8 tool execution of source/test bodies; Node CI pending",
+  "failedPreflight": "First uncommitted draft had overescaped date regex, rejected valid date; replaced with explicit digit classes and reran complete test.",
+  "limits": [
+    "No historical timing convention adopted.",
+    "No astronomical validation of supplied ranges; fixtures synthetic.",
+    "No leap-second or DST transition processing; constant offset required. Date coverage is input date only, shifted output offsets are not calendar conversion.",
+    "No runtime/UI integration, no default change."
+  ],
+  "next": "Verify exact B069/B070 CI; independently validate E/DUT1 input sources and range; design calendar integration avoiding solar date conflation; continue ancient and transition-era evidence, B067 strength and expansion."
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "MH-B661-RECOVERY-CORRECTION-AND-BABA-CATALOG-B662",
+  "batch": "B662",
+  "summary": "B662基线7d9ae62f70b5b00b0d152401b7ee6f42a2a8bf84/tree 9efb52e78cde1f7a8212ce34a64f5d7062f6bacf，结构CI50522602075 success、恢复CI50522602049 failure；job155891074112实读missing active batch path，B661漏docs/batches记录。按权威全树及台账回退恢复，1394路径无缺失、PR0、1665来源、89开放及四P0，完整NEXT前缀/边界相合。补B661追记及B662批次路径，不改校验脚本。B661可见记录无实际web调用，不追认1663/1664扫描提取、页码及截图失败时点；追加勘误降为未核扫描线索，F03馆目、NAJDA分册目录仅定位。实读旧1661录文、1665冈山馆直目和NDL聚合，确认1668中野是誰、上下二册、两个册号及馆内利用，本轮才认证。新增1666唐六典四库卷27率更寺录文证制度，非历史实测；新增1667文化二年马场信武掌中指南日文研藏馆目5册164丁，旧0227国会1751五册及0229文化二年三册实读对照，册数不等卷数或版本独立。三处旧来源追加证据勘误、2新入口，7项结构/形式检查，原页0，无新规则/案例/效验；历史NEXT无损继承，未逐条语义重审，未改软件、私人及他仓。",
+  "next": "B663先验B662精确HEAD双CI及恢复回执；若失败查因修复，不反复无效重试。按B660广度队列转Q0077策轨源流独立新证，优先有原文术语、操作上下文或异文的新入口；Q0073/0074待马场/白蛾合法原页，不以馆目取代术法。Q0001/0064–0066四P0、Q0089前瞻样本及全部旧NEXT未决继续保留；1663/1664目标页未核，1665与京都藏本版别未裁，软件冻结。",
+  "baseline": {
+    "head": "7d9ae62f70b5b00b0d152401b7ee6f42a2a8bf84",
+    "tree": "9efb52e78cde1f7a8212ce34a64f5d7062f6bacf",
+    "ci": [
+      {
+        "id": 50522602075,
+        "conclusion": "success"
+      },
+      {
+        "id": 50522602049,
+        "conclusion": "failure"
+      }
+    ],
+    "recovery_job": 155891074112,
+    "paths": 1394,
+    "open": 89
+  },
+  "corrections": {
+    "MH-S-1663": "B662勘误：B661可见执行记录缺实际web取证，不追认印284/PDF77、OCR及截图失败时点；文件名F01不可靠，实见Commons文件页为F03（https://commons.wikimedia.org/wiki/File:NTUL-9900013344F03_唐會要一百卷_v.3.pdf，turn559253view0 L122–131），1935商务印书馆第三册；未取目标PDF正文/原页，降为扫描目录线索，不用于页码引证。旧1661实读录文turn881108view2 L402可定位事件，不替代扫描。",
+    "MH-S-1664": "B662勘误：B661可见执行记录缺实际web取证，不追认PDF49、OCR及截图失败时点。Commons类别turn881108view3 L167–187证NAJDA-293-0059有分册11，未验证原下载地址或目标页；降为扫描目录线索。率更寺制度本轮实读四库录文1666，非扫描核验。",
+    "MH-S-1665": "B662实取复验：NDL聚合turn254429view1 L52–64及155–205；循该馆链接取得冈山馆直目turn881108view0 L72–86、110–141，两个册号、馆内利用、1668、中野是誰、28cm及序/卷末/版心题确认。NDL聚合27.0×19.4cm及藏印不直接分配给冈山。先前B661取证时点无实际回执，不倒填；本轮才确认。"
+  },
+  "sources": [
+    "MH-S-1666",
+    "MH-S-1667"
+  ],
+  "rechecked": [
+    "MH-S-1661",
+    "MH-S-1665",
+    "MH-S-0227",
+    "MH-S-0229"
+  ],
+  "checks": [
+    {
+      "name": "prior R3 active batch missing reproduced",
+      "pass": true
+    },
+    {
+      "name": "full tree path membership",
+      "pass": true
+    },
+    {
+      "name": "unique prior work paths",
+      "pass": true
+    },
+    {
+      "name": "prior prefix and boundary",
+      "pass": true
+    },
+    {
+      "name": "164 leaf sum",
+      "pass": true
+    },
+    {
+      "name": "four P0",
+      "pass": true
+    },
+    {
+      "name": "new distinct source ids",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "没有古籍目标原页",
+    "不追认旧回执",
+    "仅补登记，不修改门禁",
+    "无预测效验"
+  ],
+  "rollback": "保留B661原审计和历史NEXT；若新批次有误追加勘误，禁止静默覆盖。"
+}

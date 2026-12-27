@@ -1,0 +1,470 @@
+{
+  "schema": "meihua-object-external-attribute-and-relation-routes-b338",
+  "date": "2026-12-14",
+  "prior": {
+    "head": "74b15626a44c8d94b5ffd90d5721794092a76c2b",
+    "tree": "03ed3d6f6692f21afd3dbf7f5558f546fc87ba31",
+    "ci": [
+      49322292690,
+      49322293140
+    ],
+    "recovery_job": 151768636961,
+    "bindings": 8,
+    "paths": 747,
+    "query": [
+      1071,
+      1284
+    ],
+    "next_digest_reported": "a6a30f72b33b8a7ecaf0e43a43ef0917b28360495f37649d47f2ad81b082b95e",
+    "next_digest_independently_recomputed": false
+  },
+  "priorDependencies": [
+    "B123",
+    "B163",
+    "B218",
+    "B259",
+    "B262",
+    "B268",
+    "B291",
+    "B292",
+    "B296",
+    "B299",
+    "B332"
+  ],
+  "reads": [
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+      "refs": [
+        "turn732385view0",
+        "turn388750view3",
+        "turn732385view1"
+      ],
+      "locator": "L411,422–424,438–480,272"
+    },
+    {
+      "source": "MH-S-0681",
+      "refs": [
+        "turn388750view0"
+      ],
+      "locator": "L851–859,865–885,918–934"
+    }
+  ],
+  "newSources": [
+    {
+      "id": "MH-S-0682",
+      "url": "https://mmkat.com/book/meihua-yishu/36.html",
+      "title": "易推智道《观物克应法》电子录文及译注",
+      "locator": "L22–37",
+      "assessment": "原文成卦未决、四类外物；现代译注解为成卦而未下判断，又在导读中称起卦那一刻，区分原文与译者时点解释。所称万历本未获馆藏原页。",
+      "receipts": [
+        "turn731478view0"
+      ],
+      "kind": "modern_transcription",
+      "date": "电子整理及底本年代未独立核定",
+      "access_checked": "2026-12-14",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-0683",
+      "url": "https://getziwei.com/library/meihua-yishu/75",
+      "title": "紫微斗数古籍库《占卜十应诀》",
+      "locator": "L14",
+      "assessment": "总列九应缺方应，保留二卦字样；下章另列正应等。未核独立底本。",
+      "receipts": [
+        "turn731478view1"
+      ],
+      "kind": "modern_transcription",
+      "date": "电子整理及底本年代未独立核定",
+      "access_checked": "2026-12-14",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-0684",
+      "url": "https://mmkat.com/book/meihua-yishu/40.html",
+      "title": "易推智道《占卜十应诀》电子录文及译注",
+      "locator": "L32",
+      "assessment": "现代译者明确指出总列缺方应、二卦及火见雷比和疑文，不能据译文改原字；直接吉凶之兆与外物归卦并列。疾病断语仅作历史文本，非医学判断。",
+      "receipts": [
+        "turn732385view2"
+      ],
+      "kind": "modern_transcription",
+      "date": "电子整理及底本年代未独立核定",
+      "access_checked": "2026-12-14",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    }
+  ],
+  "routes": [
+    {
+      "id": "R1",
+      "chapter": "观物克应法",
+      "source": "圆物",
+      "method": "直接属性类比",
+      "axis": "形状",
+      "endpoint": "圆形候选",
+      "mapping": "未明示归卦",
+      "timing": "成卦未决",
+      "limit": "不推出乾卦、金属、完整性或吉凶"
+    },
+    {
+      "id": "R2",
+      "chapter": "观物克应法",
+      "source": "负土者",
+      "method": "直接属性类比",
+      "axis": "环境/来源",
+      "endpoint": "土中之物候选",
+      "mapping": "未明示归卦",
+      "timing": "成卦未决",
+      "limit": "土中不等同土质、坤体或现代地理产地"
+    },
+    {
+      "id": "R3",
+      "chapter": "观物克应法",
+      "source": "刚健物",
+      "method": "直接属性类比",
+      "axis": "性质",
+      "endpoint": "刚健候选",
+      "mapping": "未明示归卦",
+      "timing": "成卦未决",
+      "limit": "不自动判价值、功能、坚硬的测量值"
+    },
+    {
+      "id": "R4",
+      "chapter": "观物克应法",
+      "source": "柔腐物",
+      "method": "直接属性类比",
+      "axis": "性质/状态",
+      "endpoint": "柔腐候选",
+      "mapping": "未明示归卦",
+      "timing": "成卦未决",
+      "limit": "柔软与腐朽可分；不能据此判真实物品安全"
+    },
+    {
+      "id": "R5",
+      "chapter": "占卜十应诀·正应",
+      "source": "本卦",
+      "method": "体用生克",
+      "axis": "事态吉凶",
+      "endpoint": "正应",
+      "mapping": "体用",
+      "timing": "占卜之际",
+      "limit": "不属于额外外部观察"
+    },
+    {
+      "id": "R6",
+      "chapter": "占卜十应诀·互应",
+      "source": "互卦",
+      "method": "互卦判断",
+      "axis": "事态吉凶",
+      "endpoint": "互应",
+      "mapping": "互",
+      "timing": "占卜之际",
+      "limit": "与本卦同源，不独立计样本"
+    },
+    {
+      "id": "R7",
+      "chapter": "占卜十应诀·变应",
+      "source": "变卦",
+      "method": "变卦判断",
+      "axis": "事态吉凶",
+      "endpoint": "变应",
+      "mapping": "变",
+      "timing": "占卜之际",
+      "limit": "与本卦同源，不独立计样本"
+    },
+    {
+      "id": "R8",
+      "chapter": "占卜十应诀·刻应",
+      "source": "闻见兆象",
+      "method": "兆象判断",
+      "axis": "事态吉凶",
+      "endpoint": "吉凶候选",
+      "mapping": "本句未指定必归卦",
+      "timing": "占卜之顷",
+      "limit": "不等于所有外应均经过五行"
+    },
+    {
+      "id": "R9",
+      "chapter": "占卜十应诀·外应",
+      "source": "火水、老人马、金玉圆物等",
+      "method": "归卦并比较生克",
+      "axis": "事态吉凶",
+      "endpoint": "生克比和候选",
+      "mapping": "归属经卦，再与体卦比较",
+      "timing": "占卜之际",
+      "limit": "金玉圆物句的类别范围保留；不将所有圆物必定为乾"
+    },
+    {
+      "id": "R10",
+      "chapter": "占卜十应诀·人事应",
+      "source": "笑语哭泣及人物",
+      "method": "兆象与人物归卦并列",
+      "axis": "事态吉凶",
+      "endpoint": "吉凶候选",
+      "mapping": "直接兆象及体卦比较",
+      "timing": "占卜之际",
+      "limit": "同一人物或事件多种编码不作独立应验"
+    },
+    {
+      "id": "R11",
+      "chapter": "万物赋",
+      "source": "成卦前后闻见",
+      "method": "按时点关联古文事件方向",
+      "axis": "已生/未来",
+      "endpoint": "不同时间指向",
+      "mapping": "需兼察卦象",
+      "timing": "成卦前/既定后",
+      "limit": "与观物目标已经存在、揭晓后来有别；不裁成卦未决句义"
+    },
+    {
+      "id": "R12",
+      "chapter": "万物赋·求财",
+      "source": "器物及原卦",
+      "method": "类象与原卦合参",
+      "axis": "财事",
+      "endpoint": "有财或无益等传统判断",
+      "mapping": "又看原卦，不可执一",
+      "timing": "未给冻结时点",
+      "limit": "只支持该段合参，不建立原卦或外应全局优先级"
+    }
+  ],
+  "probes": [
+    {
+      "body": "乾",
+      "observation": "金玉圆物（合成同一外物）",
+      "directAttribute": "圆形候选",
+      "externalCandidate": "乾",
+      "conditionalRelation": "比和",
+      "scope": "仅在归乾且固定该体的假设下成立；不输出实际吉凶"
+    },
+    {
+      "body": "兑",
+      "observation": "金玉圆物（合成同一外物）",
+      "directAttribute": "圆形候选",
+      "externalCandidate": "乾",
+      "conditionalRelation": "比和",
+      "scope": "仅在归乾且固定该体的假设下成立；不输出实际吉凶"
+    },
+    {
+      "body": "离",
+      "observation": "金玉圆物（合成同一外物）",
+      "directAttribute": "圆形候选",
+      "externalCandidate": "乾",
+      "conditionalRelation": "体克外",
+      "scope": "仅在归乾且固定该体的假设下成立；不输出实际吉凶"
+    },
+    {
+      "body": "震",
+      "observation": "金玉圆物（合成同一外物）",
+      "directAttribute": "圆形候选",
+      "externalCandidate": "乾",
+      "conditionalRelation": "外克体",
+      "scope": "仅在归乾且固定该体的假设下成立；不输出实际吉凶"
+    },
+    {
+      "body": "巽",
+      "observation": "金玉圆物（合成同一外物）",
+      "directAttribute": "圆形候选",
+      "externalCandidate": "乾",
+      "conditionalRelation": "外克体",
+      "scope": "仅在归乾且固定该体的假设下成立；不输出实际吉凶"
+    },
+    {
+      "body": "坎",
+      "observation": "金玉圆物（合成同一外物）",
+      "directAttribute": "圆形候选",
+      "externalCandidate": "乾",
+      "conditionalRelation": "外生体",
+      "scope": "仅在归乾且固定该体的假设下成立；不输出实际吉凶"
+    },
+    {
+      "body": "艮",
+      "observation": "金玉圆物（合成同一外物）",
+      "directAttribute": "圆形候选",
+      "externalCandidate": "乾",
+      "conditionalRelation": "体生外",
+      "scope": "仅在归乾且固定该体的假设下成立；不输出实际吉凶"
+    },
+    {
+      "body": "坤",
+      "observation": "金玉圆物（合成同一外物）",
+      "directAttribute": "圆形候选",
+      "externalCandidate": "乾",
+      "conditionalRelation": "体生外",
+      "scope": "仅在归乾且固定该体的假设下成立；不输出实际吉凶"
+    }
+  ],
+  "cases": [
+    {
+      "id": "B214-泰初之升",
+      "source": "MH-S-0006",
+      "locator": "卷三L422 turn732385view0",
+      "known": "笼盛物为题设",
+      "basis": [
+        "爻辞",
+        "互卦"
+      ],
+      "external": "not_reported",
+      "feedback": "文本揭晓草木连根；青黄未独立确认",
+      "limit": "不能补写负土外应，不能由土中取象逆推曾见负土"
+    },
+    {
+      "id": "B214-鼎之恒",
+      "source": "MH-S-0006",
+      "locator": "卷三L424 turn732385view0",
+      "known": "钟覆物为题设",
+      "basis": [
+        "爻辞",
+        "互卦"
+      ],
+      "external": "not_reported",
+      "feedback": "文本揭晓破损玉环；功能未独立确认",
+      "limit": "不能补写见圆物外应；原页火风升异文保留"
+    }
+  ],
+  "synthetic": [
+    {
+      "id": "S1",
+      "event": "E1",
+      "target": "shape",
+      "initial": "unknown",
+      "cue": "round",
+      "stage": "before_final",
+      "possibleUpdate": "fill_unknown",
+      "asserted": false
+    },
+    {
+      "id": "S2",
+      "event": "E2",
+      "target": "shape",
+      "initial": "round",
+      "cue": "round",
+      "stage": "before_final",
+      "possibleUpdate": "concordant",
+      "asserted": false
+    },
+    {
+      "id": "S3",
+      "event": "E3",
+      "target": "shape",
+      "initial": "square",
+      "cue": "round",
+      "stage": "before_final",
+      "possibleUpdate": "same_axis_conflict",
+      "asserted": false
+    },
+    {
+      "id": "S4",
+      "event": "E4",
+      "target": "material",
+      "initial": "wood",
+      "cue": "round",
+      "stage": "before_final",
+      "possibleUpdate": "distinct_axis",
+      "asserted": false
+    },
+    {
+      "id": "S5",
+      "event": "E5",
+      "target": "shape",
+      "initial": "square",
+      "cue": "round",
+      "stage": "after_final_before_reveal",
+      "possibleUpdate": "versioned_revision",
+      "asserted": false
+    },
+    {
+      "id": "S6",
+      "event": "E6",
+      "target": "shape",
+      "initial": "square",
+      "cue": "round",
+      "stage": "after_reveal",
+      "possibleUpdate": "retrospective_only",
+      "asserted": false
+    }
+  ],
+  "checks": [
+    {
+      "label": "12 route records",
+      "actual": 12,
+      "expected": 12
+    },
+    {
+      "label": "4 direct object routes",
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "label": "8 distinct fixed bodies",
+      "actual": 8,
+      "expected": 8
+    },
+    {
+      "label": "same direct attribute under all bodies",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "label": "all five relations possible",
+      "actual": 5,
+      "expected": 5
+    },
+    {
+      "label": "no relation missing",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "label": "2 reused case records",
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "label": "unknown external never rewritten as absent",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "label": "same axis conflict differs from distinct axis",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "label": "later cue is not first prediction",
+      "actual": "versioned_revision",
+      "expected": "versioned_revision"
+    },
+    {
+      "label": "post reveal cue not prospective",
+      "actual": "retrospective_only",
+      "expected": "retrospective_only"
+    },
+    {
+      "label": "no synthetic truth claim",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "label": "source ids unique",
+      "actual": 684,
+      "expected": 684
+    }
+  ],
+  "findings": [
+    "观物克应法四例直接转移形态、环境和性质，未明示每例外物须先归卦；开头仍称体卦克应，故不能排除体用参与。十应外应明示外物归卦与体比较；刻应和人事应亦见直接兆象。",
+    "若同一合成金玉圆物归乾，8种固定体下遍及5种关系，而直接圆形候选不变；这是端点分离的条件探针，非效验，不证明两套规则互斥。",
+    "万物赋求财段又看原卦不可执一，是原卦不可忽略的局部证据；不能据此确定任何普遍覆盖优先级。",
+    "泰升鼎恒两旧例文本明确引爻辞及互卦，题设容器不作偶见外应，未载外应不等于无外应。未有明确叙事显示以外应推翻初判。",
+    "成卦未决保留语法竞争解释；冻结时点及修订分层是现代研究设计，不称古法。形状同轴冲突与材质形状不同轴分别记录，实际揭晓后的解释不作首次预测。"
+  ],
+  "limits": [
+    "本轮仅现场电子录文，未取得原图或独立新古本；现代注释自称底本未核。",
+    "12路径、8条件探针、6合成情境与13检查不是真实占验；2覆物旧例不新增计数，不判断健康、食品安全或实际吉凶。",
+    "软件冻结、私人材料未重新读取。首工具UTC未采；同对话固定未变R1/R2、章程、路线图、案例台账依据精确绑定复用。"
+  ],
+  "next": "B338现场维基卷三、古籍典藏及3新现代录文入口，12处理路径、8固定体归乾条件探针、2旧覆物叙事与6合成更新情境13检查；直取物性/归卦生克/兆象分离，同一观察不重计，成卦未决不裁句读，求财又看原卦不可执一仅局部依据，未证外应全局覆盖或优先。下一轮转《万物赋》求财与婚姻克应，核同一箱柜、绳索、圆物、破损如何随任务改变语义，比较原卦无财无益与外应补救条件，定向核可读文本、既有B292/B296/B299及具体古例，不重计旧时点矩阵；若无增量转其他未决。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}

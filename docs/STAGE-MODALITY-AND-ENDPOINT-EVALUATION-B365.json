@@ -1,0 +1,576 @@
+{
+  "schema": "meihua-stage-modality-and-endpoint-evaluation-b365",
+  "date": "2026-12-15",
+  "base": "053a00e6e9054134c33bbd96d1cfc2c31c240261",
+  "previousCI": {
+    "structure": 49445471633,
+    "recovery": 49445471658,
+    "job": 152205377976,
+    "receipt": "8 bindings, 801 paths, 4 P0, 1122 values/1345 pages PASS"
+  },
+  "priorDependencies": [
+    "B134",
+    "B238",
+    "B277",
+    "B353",
+    "B364"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "pdf": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "pages": [
+        {
+          "zero": 58,
+          "receipt": "turn600865view0",
+          "scope": "体用总诀起，变卦为事之终应",
+          "kind": "target"
+        },
+        {
+          "zero": 59,
+          "receipt": "turn600865view1",
+          "scope": "用吉变凶、用凶变吉均无或字；变乃末来之期（末来字面）",
+          "kind": "target"
+        },
+        {
+          "zero": 67,
+          "receipt": "turn600865view2",
+          "scope": "求谋用为所谋之应，成亦有害",
+          "kind": "target"
+        },
+        {
+          "zero": 68,
+          "receipt": "turn600865view3",
+          "scope": "交易全部五关系，求财相邻",
+          "kind": "target"
+        },
+        {
+          "zero": 69,
+          "receipt": "turn600865view4",
+          "scope": "失物标题及相邻行人谒见，非失物正文",
+          "kind": "context"
+        },
+        {
+          "zero": 70,
+          "receipt": "turn600865view5",
+          "scope": "失物五关系与变卦所在",
+          "kind": "target"
+        }
+      ]
+    },
+    {
+      "source": "MH-S-0036",
+      "pdf": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "pages": [
+        {
+          "zero": 26,
+          "receipt": "turn449083view5",
+          "scope": "体用总诀，互为事中、变为事末、卦气",
+          "kind": "target"
+        },
+        {
+          "zero": 27,
+          "receipt": "turn449083view6",
+          "scope": "体用总诀用吉变凶或先吉而后凶、用凶变吉或先凶而后吉",
+          "kind": "target"
+        },
+        {
+          "zero": 31,
+          "receipt": "turn449083view7",
+          "scope": "求谋可成但迟、不成亦有害、不劳而成",
+          "kind": "target"
+        },
+        {
+          "zero": 32,
+          "receipt": "turn449083view8",
+          "scope": "交易五关系：迟成、难成、易成、即成、易成",
+          "kind": "target"
+        },
+        {
+          "zero": 33,
+          "receipt": "turn449083view9",
+          "scope": "失物五关系、物终不失、变卦所在",
+          "kind": "target"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn449083view0",
+      "locator": "L217–224"
+    },
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn449083view1",
+      "locator": "L323–327"
+    },
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn449083view2",
+      "locator": "L342–346"
+    },
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn449083view3",
+      "locator": "L368–374"
+    }
+  ],
+  "stageRows": [
+    {
+      "condition": "用吉变凶",
+      "civil": "先吉后凶",
+      "keio": "或先吉而后凶",
+      "wiki": "先吉後凶",
+      "modalDifference": "抄本显式或；文明及现录无或，不能以无或认定现实必然"
+    },
+    {
+      "condition": "用凶变吉",
+      "civil": "先凶后吉",
+      "keio": "或先凶而後吉",
+      "wiki": "先凶後吉",
+      "modalDifference": "同上；两本均未给出触发条件、阶段时长或吉凶权重"
+    }
+  ],
+  "relationRows": [
+    {
+      "task": "求谋",
+      "relation": "体克用",
+      "civil": {
+        "completion": "possible",
+        "speed": "late"
+      },
+      "keio": {
+        "completion": "possible",
+        "speed": "late"
+      },
+      "wiki": {
+        "completion": "possible",
+        "speed": "late"
+      }
+    },
+    {
+      "task": "求谋",
+      "relation": "用克体",
+      "civil": {
+        "completion": "negative",
+        "harm": "even_if_completed"
+      },
+      "keio": {
+        "completion": "negative",
+        "harm": "also_harm"
+      },
+      "wiki": {
+        "completion": "negative",
+        "harm": "also_harm"
+      }
+    },
+    {
+      "task": "求谋",
+      "relation": "用生体",
+      "civil": {
+        "completion": "positive",
+        "effort": "without_planning"
+      },
+      "keio": {
+        "completion": "positive",
+        "effort": "without_toil"
+      },
+      "wiki": {
+        "completion": "positive",
+        "effort": "without_planning"
+      }
+    },
+    {
+      "task": "交易",
+      "relation": "体克用",
+      "civil": {
+        "completion": "positive",
+        "speed": "late"
+      },
+      "keio": {
+        "difficulty": "hard",
+        "loss": "possible"
+      },
+      "wiki": {
+        "benefit": "positive"
+      }
+    },
+    {
+      "task": "交易",
+      "relation": "用克体",
+      "civil": {
+        "completion": "negative"
+      },
+      "keio": {
+        "completion": "positive",
+        "speed": "immediate",
+        "benefit": "positive"
+      },
+      "wiki": {
+        "completion": "negative"
+      }
+    },
+    {
+      "task": "交易",
+      "relation": "体生用",
+      "civil": {
+        "difficulty": "hard",
+        "loss": "possible"
+      },
+      "keio": {
+        "completion": "positive",
+        "speed": "late"
+      },
+      "wiki": {
+        "difficulty": "hard",
+        "loss": "possible"
+      }
+    },
+    {
+      "task": "交易",
+      "relation": "用生体",
+      "civil": {
+        "completion": "positive",
+        "speed": "immediate",
+        "benefit": "positive"
+      },
+      "keio": {
+        "difficulty": "easy"
+      },
+      "wiki": {
+        "completion": "positive",
+        "speed": "immediate",
+        "benefit": "positive"
+      }
+    },
+    {
+      "task": "交易",
+      "relation": "比和",
+      "civil": {
+        "difficulty": "easy"
+      },
+      "keio": {
+        "difficulty": "easy",
+        "process": "smooth"
+      },
+      "wiki": {
+        "difficulty": "easy"
+      }
+    },
+    {
+      "task": "失物",
+      "relation": "体克用",
+      "civil": {
+        "search": "possible",
+        "recovery": "positive",
+        "speed": "late"
+      },
+      "keio": {
+        "search": "possible",
+        "recovery": "positive",
+        "speed": "late"
+      },
+      "wiki": {
+        "search": "possible",
+        "recovery": "positive",
+        "speed": "late"
+      }
+    },
+    {
+      "task": "失物",
+      "relation": "用生体",
+      "civil": {
+        "search": "easy"
+      },
+      "keio": {
+        "search": "easy"
+      },
+      "wiki": {
+        "search": "easy"
+      }
+    },
+    {
+      "task": "失物",
+      "relation": "比和",
+      "civil": {
+        "loss": "not_lost"
+      },
+      "keio": {
+        "loss": "ultimately_not_lost"
+      },
+      "wiki": {
+        "loss": "not_lost"
+      }
+    }
+  ],
+  "findings": [
+    "庆应两个阶段条款均见或字；文明无或。此为模态差异，不由较早抄本直接认定原始规则；不把无或的书面断语视为已证必然。",
+    "求谋文明用克体求谋不成、成亦有害，庆应求谋不成之亦有害（之字及句读暂读），现录求谋不成、谋亦有害。文明明确容纳成事而有害的条件；庆应和现录不强读成事条件。庆应用生体不劳而成，文明不谋而成，努力与计划不可等同。",
+    "交易异文已见B353，本轮不算新发现；体克用三文本分别涉及迟成、难成或损失、财利；用克体成交判断相反，不能混合多数票或无证权重。",
+    "失物物终不失与物不失的时间范围不同；易寻不明确承诺回收，发现位置也不等于实际取回。变卦所在与末后应期是两个输出角色。",
+    "各层评价必须固定端点、阶段、观察期限与证据，不以签约算结算、不以寻得位置算取回、不以成功算有益。"
+  ],
+  "contract": {
+    "status": "research candidate only",
+    "fields": [
+      "task",
+      "witness",
+      "relation and applicable scope",
+      "prediction modality: categorical wording/possible/conditional",
+      "endpoint",
+      "stage marker",
+      "observation deadline",
+      "observed endpoint value or unknown",
+      "independent evidence",
+      "original prediction retained"
+    ],
+    "notes": [
+      "古籍的易、迟、不日等不直接换算天数，若作前瞻测试由研究设计事前定义截止和阈值，标为现代约定。",
+      "用、互、变仅抽象阶段候选，未明文等同签约、交付、结算，不固定各阶段时长。",
+      "多端点分别评分，事后不得替换终点；未反馈不是失败或成功；不计算本批准确率。"
+    ]
+  },
+  "synthetic": [
+    {
+      "id": "S1",
+      "task": "transaction",
+      "pred": {
+        "endpoint": "signed",
+        "stage": "initial",
+        "value": true
+      },
+      "obs": {
+        "signed": true,
+        "settled": false,
+        "netGain": false
+      },
+      "expected": "match"
+    },
+    {
+      "id": "S2",
+      "task": "transaction",
+      "pred": {
+        "endpoint": "settled",
+        "stage": "terminal",
+        "value": true
+      },
+      "obs": {
+        "signed": true,
+        "settled": false,
+        "netGain": false
+      },
+      "expected": "miss"
+    },
+    {
+      "id": "S3",
+      "task": "transaction",
+      "pred": {
+        "endpoint": "netGain",
+        "stage": "terminal",
+        "value": true
+      },
+      "obs": {
+        "signed": true,
+        "settled": true,
+        "netGain": false
+      },
+      "expected": "miss"
+    },
+    {
+      "id": "S4",
+      "task": "recovery",
+      "pred": {
+        "endpoint": "located",
+        "stage": "middle",
+        "value": true
+      },
+      "obs": {
+        "located": true,
+        "returned": false
+      },
+      "expected": "match"
+    },
+    {
+      "id": "S5",
+      "task": "recovery",
+      "pred": {
+        "endpoint": "returned",
+        "stage": "terminal",
+        "value": true
+      },
+      "obs": {
+        "located": true,
+        "returned": false
+      },
+      "expected": "miss"
+    },
+    {
+      "id": "S6",
+      "task": "planning",
+      "pred": {
+        "endpoint": "completed",
+        "stage": "terminal",
+        "value": true
+      },
+      "obs": {
+        "completed": null
+      },
+      "expected": "unknown"
+    },
+    {
+      "id": "S7",
+      "task": "planning",
+      "pred": {
+        "endpoint": "late",
+        "stage": "terminal",
+        "value": true
+      },
+      "obs": {
+        "completed": true,
+        "late": null
+      },
+      "expected": "unknown"
+    },
+    {
+      "id": "S8",
+      "task": "planning",
+      "pred": {
+        "endpoint": "late",
+        "stage": "terminal",
+        "value": true
+      },
+      "obs": {
+        "completed": true,
+        "late": false
+      },
+      "expected": "miss"
+    },
+    {
+      "id": "S9",
+      "task": "planning",
+      "pred": {
+        "endpoint": "harm",
+        "stage": "terminal",
+        "value": true
+      },
+      "obs": {
+        "completed": true,
+        "harm": true
+      },
+      "expected": "match"
+    },
+    {
+      "id": "S10",
+      "task": "transaction",
+      "pred": {
+        "endpoint": "settled",
+        "stage": "terminal",
+        "value": true
+      },
+      "obs": {
+        "signed": true,
+        "settled": null
+      },
+      "expected": "unknown"
+    }
+  ],
+  "checks": {
+    "actual_js_checks": 16,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "S1",
+        "actual": "match",
+        "expected": "match",
+        "pass": true
+      },
+      {
+        "id": "S2",
+        "actual": "miss",
+        "expected": "miss",
+        "pass": true
+      },
+      {
+        "id": "S3",
+        "actual": "miss",
+        "expected": "miss",
+        "pass": true
+      },
+      {
+        "id": "S4",
+        "actual": "match",
+        "expected": "match",
+        "pass": true
+      },
+      {
+        "id": "S5",
+        "actual": "miss",
+        "expected": "miss",
+        "pass": true
+      },
+      {
+        "id": "S6",
+        "actual": "unknown",
+        "expected": "unknown",
+        "pass": true
+      },
+      {
+        "id": "S7",
+        "actual": "unknown",
+        "expected": "unknown",
+        "pass": true
+      },
+      {
+        "id": "S8",
+        "actual": "miss",
+        "expected": "miss",
+        "pass": true
+      },
+      {
+        "id": "S9",
+        "actual": "match",
+        "expected": "match",
+        "pass": true
+      },
+      {
+        "id": "S10",
+        "actual": "unknown",
+        "expected": "unknown",
+        "pass": true
+      },
+      {
+        "id": "C11",
+        "pass": true
+      },
+      {
+        "id": "C12",
+        "pass": true
+      },
+      {
+        "id": "C13",
+        "pass": true
+      },
+      {
+        "id": "C14",
+        "pass": true
+      },
+      {
+        "id": "C15",
+        "pass": true
+      },
+      {
+        "id": "C16",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "旧两实物11幅为本轮实际重获，10目标1上下文；无新增独立古本。仅定向目验，未逐字全校。",
+    "B134/B238/B353阶段、端点及交易旧差异不重计；本轮仅增量模态对照、求谋成害与努力措辞、冻结端点评分。",
+    "所有情境为合成测试，不是古代或现代占验，无独立预测证据。不改软件、私人书稿或其他仓。",
+    "首工具采时未可靠获取；未核验B364历史网页回执，仅验证其远端CI和当前文件；不作CHAT稳定验收。"
+  ],
+  "next": "B365实际文明58/59/67/68/69/70、庆应26/27/31/32/33共11幅（10目标1上下文）、维基卷二；2阶段条款、11定向关系行、10合成记录与6检查共16通过。庆应先吉后凶/先凶后吉均有或字，文明无或；求谋成亦有害与庆应/现录不成亦有害、不劳与不谋区分，交易三版本差异为旧证重核，失物易寻不等于已取回。增量为模态及终点评分，不重复B134/B238/B353；不裁版本、不定权重。下一轮核《体用总诀》变卦终应与《失物占》《求名占》《求财占》的所在、方道、时间角色，重点区分终局评价、空间指涉与日期来源，核原页及角色并行/冲突条件；与B148/B155旧研究比较，不重复八方枚举、不作现实寻人定位。德聚堂/铸记目标页封存待新入口。未找到独立跨术数同段，日辰操作数、姿态主体未闭合，不建算法。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和的时间候选域与比和日具体取期未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}

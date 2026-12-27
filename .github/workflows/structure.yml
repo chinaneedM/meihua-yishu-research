@@ -1,0 +1,107 @@
+name: Structure reference checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  structure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Runtime and syntax
+        run: |
+          node --version
+          node --check src/structure.mjs
+          node --check scripts/structure-cli.mjs
+      - name: Structure regression with full repository ledger
+        run: node tests/structure.test.mjs
+      - name: CLI integration
+        run: node tests/structure-cli.test.mjs
+
+      - name: Hexagram identity coverage
+        run: node tests/hexagram-names.test.mjs
+
+      - name: Numeric plan regression
+        run: node tests/numeric-plan.test.mjs
+
+      - name: Research boundary audits (B128–B129)
+        run: |
+          node scripts/audit-zero-input-remainder-scope.mjs
+          node scripts/audit-single-character-input-gate.mjs
+
+      - name: Numeric casting end-to-end and CLI
+        run: node tests/numeric-casting.test.mjs
+
+      - name: Web profile contract and offline bundle
+        run: |
+          node tests/web-contract.test.mjs
+          node scripts/build-offline.mjs
+
+      - name: Date-level calendar reference regression
+        run: node tests/calendar-reference.test.mjs
+
+      - name: Published minute calendar reference regression
+        run: node tests/calendar-minute-reference.test.mjs
+
+      - name: Calendar casting adapter regression
+        run: node tests/calendar-casting.test.mjs
+
+      - name: Independent civil day ganzhi reference regression
+        run: node tests/day-ganzhi-reference.test.mjs
+
+      - name: Calendar day-label integration regression
+        run: node tests/calendar-day-label-integration.test.mjs
+
+      - name: Explicit branch strength candidate regression
+        run: node tests/branch-strength-reference.test.mjs
+
+      - name: Calendar strength reference column regression
+        run: node tests/calendar-strength-view.test.mjs
+
+      - name: Independent time basis interval candidate regression
+        run: node tests/time-basis-reference.test.mjs
+
+      - name: Time basis casting comparison candidate regression
+        run: node tests/time-basis-casting.test.mjs
+
+      - name: Explicit late zi date candidate regression
+        run: node tests/time-basis-late-zi.test.mjs
+
+      - name: Physical window segmentation regression
+        run: node tests/time-basis-window.test.mjs
+
+      - name: Joint clock envelope feasibility regression
+        run: node tests/time-basis-joint-window.test.mjs
+
+      - name: Bounded 2027 calendar integration regression
+        run: node tests/calendar-2027-expansion.test.mjs
+
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Install browser test dependencies
+        run: |
+          python3 -m venv .browser-venv
+          .browser-venv/bin/python -m pip install playwright==1.57.0
+          .browser-venv/bin/python -m playwright install --with-deps chromium
+      - name: Offline file navigation and browser regression
+        run: |
+          node scripts/build-offline.mjs
+          .browser-venv/bin/python tests/browser-smoke.py --file-navigation

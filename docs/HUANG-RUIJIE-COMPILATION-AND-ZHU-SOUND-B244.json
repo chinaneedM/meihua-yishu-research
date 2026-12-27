@@ -1,0 +1,126 @@
+{
+  "schema": "meihua-huang-ruijie-compilation-and-zhu-sound-b244",
+  "date": "2026-12-14",
+  "base": "9d957b802e2bed125ba8246f6b8ff169e19b0cda",
+  "priorCI": {
+    "run": 49213434456,
+    "conclusion": "success"
+  },
+  "priorWork": [
+    "docs/SHAO-ZHU-SOUND-METHOD-LAYERS-B230.json",
+    "docs/ZHU-QIAN-WITNESS-AND-SOUND-INPUT-B231.json",
+    "docs/ZHU-GUAYI-CROSS-TABLE-B235.json",
+    "docs/DONGLIN-WING-ORIGIN-TEST-B228.json"
+  ],
+  "newSources": [
+    "MH-S-0532",
+    "MH-S-0533",
+    "MH-S-0534",
+    "MH-S-0535",
+    "MH-S-0536",
+    "MH-S-0537",
+    "MH-S-0538",
+    "MH-S-0539"
+  ],
+  "updatedSources": [
+    "MH-S-0477",
+    "MH-S-0488"
+  ],
+  "findings": [
+    {
+      "id": "H1",
+      "claim": "首次定位黃氏編纂文本卷十六、目錄、凡目；篇內蔡氏序及祝氏聲音論有實讀，篇末附錄終標。凡目明分作者正文、解、引說和編者按；電子卷次不可直接對應原書。",
+      "refs": [
+        "MH-S-0532",
+        "MH-S-0533",
+        "MH-S-0534"
+      ]
+    },
+    {
+      "id": "H2",
+      "claim": "蔡氏九儒書卷二轉引黃氏及祝氏，以聲起數以數合卦的結句可見；王植重讀清楚，同文傳承候選，不作兩獨立同時代證據；黃氏編纂本錄文在此處有缺亂，尚未直接核完整原句。",
+      "refs": [
+        "MH-S-0538",
+        "MH-S-0477",
+        "MH-S-0532"
+      ]
+    },
+    {
+      "id": "H3",
+      "claim": "三處1341刊本著錄均存指要；同版不同藏本，不確定印次、全書傳承或卷內是否含同一附錄。國立故宮入口回到JS首頁，無目標原頁；揚州吉林來自名錄轉錄。",
+      "refs": [
+        "MH-S-0536",
+        "MH-S-0537"
+      ]
+    },
+    {
+      "id": "H4",
+      "claim": "安福縣誌履歷與韓國現代解題確認人物/作品線索；官職授予與赴任分開，1403入朝鮮是現代書目說法，不認定梅花術法經此入朝鮮。",
+      "refs": [
+        "MH-S-0535",
+        "MH-S-0539"
+      ]
+    },
+    {
+      "id": "H5",
+      "claim": "經義考蔡氏序與祝氏十二卷、端平乙未自序重讀；蔡氏九儒書112×152與16×1064同17024、兩類34048，形式相合，原字與推算層分開；聲音全數不等同聽聲次數或四聲加總起卦。",
+      "refs": [
+        "MH-S-0488",
+        "MH-S-0538",
+        "MH-S-0477",
+        "MH-S-0532"
+      ]
+    }
+  ],
+  "arithmetic": {
+    "scope": "既有引文中的明文數字算術互核，非新術法；不裁除一/256及34072異文。",
+    "rows": [
+      {
+        "expression": "16*1064",
+        "value": 17024
+      },
+      {
+        "expression": "112*152",
+        "value": 17024
+      },
+      {
+        "expression": "2*17024",
+        "value": 34048
+      },
+      {
+        "expression": "17024*17024",
+        "value": 289816576
+      }
+    ]
+  },
+  "checks": {
+    "sourceUnique": true,
+    "newIds": true,
+    "sourceUrlsUnique": true,
+    "findingsRefs": true,
+    "questionRefs": true,
+    "questionsOpen": true,
+    "arithmeticA": true,
+    "arithmeticB": true,
+    "total": true,
+    "square": true,
+    "priorBatch": true,
+    "noNewWitness": true
+  },
+  "access": {
+    "failed": [
+      "turn544737view2 CText宋元學案",
+      "turn544737view3 CText王植",
+      "turn530991view0 宋元學案PDF",
+      "turn603804view0 蔡氏九儒書書根"
+    ],
+    "success": "turn257073view0 王植識典；turn814890view0 蔡氏九儒書章；turn962320view0 黃氏卷十六；turn245403view0 故宮首頁非目標原頁"
+  },
+  "limits": "本輪目標古籍原圖0，未核元刊或黃氏原著完整引句、祝氏原鈐；名錄及匯編非獨立原本。8新增來源含同書章節3及書目等，不是8古本。未建立新術法、案例、效驗、跨術數傳承邊或軟件變更。私人資料獨立復審且不公開。",
+  "timing": {
+    "firstToolUTC": "2026-12-14T04:50:10.674Z",
+    "recoveryUTC": "2026-12-14T04:50:15.008Z",
+    "sealingUTC": "2026-12-14T04:53:33.377Z"
+  },
+  "next": "B244黃瑞節編纂本指要、凡目、目錄及蔡氏九儒書轉引實讀，1341三館藏均存指要；原著結句及元刊目標頁未核。下一輪優先從三館藏明確合法新入口取得原頁及蔡氏九儒書底本、校黃氏按語；若不能取得，停止重試並轉直接梅花史源及跨術數存量關聯。祝氏鈐完整流程/34072異文/除一256、六壬四課日干1883、季本及韓後冊、Q0037、六虛仍未決；私人殘餘獨立，軟件凍結。"
+}

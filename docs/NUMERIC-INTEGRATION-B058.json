@@ -1,0 +1,40 @@
+{
+  "schema": "meihua-numeric-integration-b058",
+  "baseline": {
+    "head": "f198f6734dee3a8435dfe6eea8d80bd16b6ca6a6",
+    "tree": "1c48885a2c0facebbdecc88ebf4c23d7b3d5c290",
+    "entries": 127,
+    "open_prs": 0
+  },
+  "priorNumericCI": {
+    "run": 48601456930,
+    "status": "queued",
+    "conclusion": null
+  },
+  "local": {
+    "runtime": "Node.js v22.16.0",
+    "verifiedExistingBlobs": {
+      "src/hexagram-names.mjs": "0189873bab81a561678687f867fabf0ad83f91b9",
+      "src/numeric-plan.mjs": "07dde074544c6196aa685fb5e9652c7403e31dba",
+      "src/structure.mjs": "6df74f19f5246ff5d549658e884c58fbb3731237"
+    },
+    "testedNewBlobs": {
+      "src/numeric-casting.mjs": "a30641c0f26057aaa391d65e8b16022bedf7874a",
+      "scripts/numeric-cli.mjs": "521ac09a0df2d83f4878b341d63ccbe395bbae8a",
+      "tests/numeric-casting.test.mjs": "1d25b180f9470b9923faba7732e786bcf760760f"
+    },
+    "checks": {
+      "ledgerRows": 15,
+      "fixtures": 11,
+      "comparisons": 5,
+      "unresolved": 1,
+      "pure": 1,
+      "soundNames": 1,
+      "cliValid": 2,
+      "cliInvalid": 3
+    },
+    "ledger": "Local reconstruction of fields used in tests from actual remote rows, not full ledger blob. GitHub DNS inaccessible in container. Initial syntax error in new test fixed before successful Node run."
+  },
+  "decision": "Integrate conditionally before queued CI completes; no production acceptance. Preserve numeric and structural version identifiers. Unresolved residue emits main identity only, structure null.",
+  "limits": "No new literature verification, historical default adoption, automatic calendar or classification, interpretation or release. Exact remote full ledger CI required."
+}

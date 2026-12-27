@@ -1,0 +1,690 @@
+{
+  "schema": "meihua-multi-observation-casting-and-role-scope-b222",
+  "date": "2026-12-13",
+  "base": "698d025dd1157ce367a2ed9380cad3816d0b320b",
+  "priorCI": {
+    "run": 49123012093,
+    "conclusion": "success"
+  },
+  "images": [
+    {
+      "source": "MH-S-0004",
+      "zero": 18,
+      "receipt": "turn960136view0",
+      "scope": "卷一印7为人占"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 19,
+      "receipt": "turn960136view1",
+      "scope": "印8自己占、动物、静物"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 20,
+      "receipt": "turn400471view3",
+      "scope": "印9静物末、端法"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 30,
+      "receipt": "turn960136view2",
+      "scope": "印19鸟占与听声音"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 31,
+      "receipt": "turn960136view3",
+      "scope": "印20听声音续、形物、验色"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 55,
+      "receipt": "turn400471view4",
+      "scope": "卷二印2总诀与论理"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 90,
+      "receipt": "turn400471view5",
+      "scope": "印37内外论、动静"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 91,
+      "receipt": "turn960136view4",
+      "scope": "印38群动选择与向背"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 92,
+      "receipt": "turn960136view5",
+      "scope": "印39静占"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 126,
+      "receipt": "turn960136view6",
+      "scope": "卷三印25观物克应"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 8,
+      "receipt": "turn960136view7",
+      "scope": "物理9为人占"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 9,
+      "receipt": "turn960136view8",
+      "scope": "物理10自己占、动物、静物、端法"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 16,
+      "receipt": "turn960136view9",
+      "scope": "物理17鸟占、听声音"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 17,
+      "receipt": "turn960136view10",
+      "scope": "物理18声音续、形占、色占"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 18,
+      "receipt": "turn400471view6",
+      "scope": "物理19统说与论理诀"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 19,
+      "receipt": "turn400471view7",
+      "scope": "物理20论理诀末、先后天论"
+    },
+    {
+      "source": "MH-S-0038",
+      "zero": 37,
+      "receipt": "turn578005view0",
+      "scope": "印37为人占"
+    },
+    {
+      "source": "MH-S-0038",
+      "zero": 38,
+      "receipt": "turn578005view1",
+      "scope": "印38自己占、动物、静物"
+    },
+    {
+      "source": "MH-S-0038",
+      "zero": 51,
+      "receipt": "turn578005view2",
+      "scope": "印51鸟占续、听声音"
+    },
+    {
+      "source": "MH-S-0038",
+      "zero": 52,
+      "receipt": "turn578005view3",
+      "scope": "印52声音续、形物占"
+    },
+    {
+      "source": "MH-S-0038",
+      "zero": 53,
+      "receipt": "turn578005view4",
+      "scope": "印53验色"
+    }
+  ],
+  "reads": [
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn265969view0 L321–368; turn265969view1 L485–491; turn265969view2 L496–502; turn400471view0 L583–599; turn265969view5 L405–411; turn400471view2 L272"
+    },
+    {
+      "source": "MH-S-0038",
+      "receipt": "turn749465view0 L107–137; turn415289view0",
+      "scope": "第一册78页，既有实物"
+    }
+  ],
+  "clauses": [
+    {
+      "id": "C1",
+      "section": "为人占",
+      "phase": "起卦",
+      "input": "语声、人品、身体动作、手持物、服色、触物、年月日时、来意文字",
+      "explicit": "八类或选；语多有局部句数限制",
+      "unknown": "各类之间优先级、如何闭合观察窗",
+      "sources": [
+        "turn960136view0",
+        "turn960136view1",
+        "turn960136view7",
+        "turn578005view0"
+      ]
+    },
+    {
+      "id": "C2",
+      "section": "自己占",
+      "phase": "起卦",
+      "input": "年月日时、声音、当时触外物",
+      "explicit": "三类皆可",
+      "unknown": "同时发生先用何者",
+      "sources": [
+        "turn960136view1",
+        "turn960136view8",
+        "turn578005view1"
+      ]
+    },
+    {
+      "id": "C3",
+      "section": "占动物",
+      "phase": "起卦资格及起卦",
+      "input": "群动或一物、来方、初生及初置买时",
+      "explicit": "群动不可；一物配来方、加时；另初生或购置时",
+      "unknown": "群鸟另条与此如何分域，不直接全局禁群",
+      "sources": [
+        "turn960136view1",
+        "turn960136view8",
+        "turn578005view1"
+      ]
+    },
+    {
+      "id": "C4",
+      "section": "占静物",
+      "phase": "起卦资格",
+      "input": "初创、初植、器物置成、事故或问事",
+      "explicit": "无故不占；特定初始或触发时",
+      "unknown": "与形物占凡见物形可起卦的关系；不认为任意可重复起",
+      "sources": [
+        "turn960136view1",
+        "turn400471view3",
+        "turn960136view8",
+        "turn578005view1"
+      ]
+    },
+    {
+      "id": "C5",
+      "section": "端法后天",
+      "phase": "成卦计算",
+      "input": "物卦、方位卦、时数",
+      "explicit": "物上方下、加时取动",
+      "unknown": "物有多属性时的上卦选择；不能将该算式自动移植到各音占分支",
+      "sources": [
+        "turn400471view3",
+        "turn960136view8"
+      ]
+    },
+    {
+      "id": "C6",
+      "section": "鸟占",
+      "phase": "起卦与辅助断占",
+      "input": "鸟群数量、方所、鸣声数、羽色；名称及鸣叫情态",
+      "explicit": "多类皆可起数；名称情态另作吉凶",
+      "unknown": "群数与占动物禁群的适用域；数量/声音/颜色冲突的次序",
+      "sources": [
+        "turn960136view2",
+        "turn960136view9",
+        "turn578005view2"
+      ]
+    },
+    {
+      "id": "C7",
+      "section": "听声音占",
+      "phase": "起卦与辅助断占",
+      "input": "声数、方所、声源类别；悲喜",
+      "explicit": "声数/方所/声种可起卦；悲喜助断",
+      "unknown": "敲击机制与发声材质重叠、方所作为上卦或下卦需看具体方法",
+      "sources": [
+        "turn960136view2",
+        "turn960136view3",
+        "turn960136view9",
+        "turn960136view10",
+        "turn578005view2",
+        "turn578005view3"
+      ]
+    },
+    {
+      "id": "C8",
+      "section": "形物占",
+      "phase": "起卦",
+      "input": "几何、刚柔、姿态、内外结构、枯燥、文彩、障碍、破损",
+      "explicit": "逐属性映射；障碍版本异文",
+      "unknown": "多特征优先级及何谓显著，不由现代观察事后选",
+      "sources": [
+        "turn960136view3",
+        "turn960136view10",
+        "turn578005view3"
+      ]
+    },
+    {
+      "id": "C9",
+      "section": "验色占",
+      "phase": "取象或起卦输入候选",
+      "input": "青红紫赤黄白黑",
+      "explicit": "五色映射；卷一为人占亦可由服色",
+      "unknown": "双色及多色优先级、光照条件、是否取面积最大，原文未明",
+      "sources": [
+        "turn960136view3",
+        "turn960136view10",
+        "turn578005view4"
+      ]
+    },
+    {
+      "id": "C10",
+      "section": "占卜总诀、论理诀",
+      "phase": "断占",
+      "input": "已成卦、体用、克应、动静及事理",
+      "explicit": "卦为主、克应次；具体情境修正类象",
+      "unknown": "不可倒推声音优于形色等起卦次序；不采用全局爻辞顺序",
+      "sources": [
+        "turn400471view4",
+        "turn400471view6",
+        "turn400471view7"
+      ]
+    },
+    {
+      "id": "C11",
+      "section": "动静、向背、静占",
+      "phase": "发占/外应与断占",
+      "input": "近耳目、先见、事绪分明、起念所在；来去、无闻见",
+      "explicit": "若干选择线索并列；无闻见无外卦",
+      "unknown": "先见和近、相关、起念冲突无固定排序；不将无记录当无外卦",
+      "sources": [
+        "turn400471view5",
+        "turn960136view4",
+        "turn960136view5"
+      ]
+    },
+    {
+      "id": "C12",
+      "section": "观物克应",
+      "phase": "成卦未决的物性解释",
+      "input": "遇圆物、负土、刚健、柔腐",
+      "explicit": "以现场外见助断对象性质",
+      "unknown": "未规定重起本卦；成卦未决是尚未判断还是未定卦，断句及阶段待证",
+      "sources": [
+        "turn960136view6"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "item": "障碍",
+      "civil": {
+        "receipt": "turn960136view3",
+        "text": "有障碍之势、物之破者属兑"
+      },
+      "keio": {
+        "receipt": "turn960136view10",
+        "text": "覆藏之物障礙之勢亦皆屬艮，物之缺者亦屬兌",
+        "qualification": "覆藏之物首字及训点暂读，障碍之势属艮、缺者兑清楚"
+      },
+      "korea": {
+        "receipt": "turn578005view3",
+        "text": "凡障礙之勢物之破者屬兌"
+      },
+      "status": "艮先天7、兑2；两实物归兑、一实物归艮，不按票数裁祖本。"
+    },
+    {
+      "item": "水声",
+      "civil": {
+        "receipt": "turn960136view3",
+        "text": "金火土声列；未见明列水声"
+      },
+      "keio": {
+        "receipt": "turn960136view10",
+        "text": "水聲屬坎，雨溜泉瀑溪流波濤之聲"
+      },
+      "korea": {
+        "receipt": "turn578005view3",
+        "text": "未见水声专条"
+      },
+      "status": "B119既有差异重获；缺明条不等于禁止"
+    },
+    {
+      "item": "敲击与木声",
+      "civil": {
+        "receipt": "turn960136view2",
+        "text": "靜物扣擊屬震"
+      },
+      "keio": {
+        "receipt": "turn960136view9",
+        "text": "物扣擊槌打之聲屬巽；金聲屬乾；木屬震",
+        "qualification": "图中槌打及词界暂读，巽/震分别可见"
+      },
+      "korea": {
+        "receipt": "turn578005view3",
+        "text": "靜物扣擊屬震"
+      },
+      "status": "声源机制与材质不同；庆应首个巽字按图暂读，待独立释读，不直接设默认"
+    },
+    {
+      "item": "多语取句",
+      "civil": {
+        "receipt": "turn960136view0",
+        "text": "初聽一句或末後所聞一句"
+      },
+      "keio": {
+        "receipt": "turn960136view7",
+        "text": "初一句為上卦後一句為下卦"
+      },
+      "korea": {
+        "receipt": "turn578005view0",
+        "text": "初聽一句合末後聞一語",
+        "qualification": "合字仍单人目验；余句不用为夹注"
+      },
+      "status": "B124既有异文重获，后一句第二或最后未裁，不重复计新发现"
+    },
+    {
+      "item": "北方鸟",
+      "civil": {
+        "receipt": "turn960136view2",
+        "text": "鳥占離南艮北，聽聲離南坎北"
+      },
+      "keio": {
+        "receipt": "turn960136view9",
+        "text": "鳥占離南坎北、聽聲同"
+      },
+      "korea": {
+        "receipt": "turn578005view2",
+        "text": "離南坎北"
+      },
+      "status": "B119既有北方字异文重获，不因同书矛盾擅改底本"
+    }
+  ],
+  "formal": {
+    "scenes": [
+      {
+        "id": "S1",
+        "description": "假设北方物件圆、刚、红，金属敲击两响",
+        "features": [
+          [
+            "圆",
+            "乾",
+            "形"
+          ],
+          [
+            "刚",
+            "兑",
+            "形"
+          ],
+          [
+            "红",
+            "离",
+            "色"
+          ],
+          [
+            "两声",
+            "兑",
+            "声数"
+          ],
+          [
+            "金声",
+            "乾",
+            "声种"
+          ],
+          [
+            "静物敲击",
+            "震",
+            "文明/韩国声种"
+          ]
+        ],
+        "conditionalLower": "坎",
+        "hour": 4,
+        "candidates": [
+          {
+            "upper": "乾",
+            "lower": "坎",
+            "hour": 4,
+            "moving": 5,
+            "changed": [
+              "离",
+              "坎"
+            ]
+          },
+          {
+            "upper": "兑",
+            "lower": "坎",
+            "hour": 4,
+            "moving": 6,
+            "changed": [
+              "乾",
+              "坎"
+            ]
+          },
+          {
+            "upper": "离",
+            "lower": "坎",
+            "hour": 4,
+            "moving": 1,
+            "changed": [
+              "离",
+              "兑"
+            ]
+          },
+          {
+            "upper": "震",
+            "lower": "坎",
+            "hour": 4,
+            "moving": 2,
+            "changed": [
+              "震",
+              "坤"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "S2",
+        "description": "假设北方一处障碍物，未见破损",
+        "features": [
+          [
+            "障碍",
+            "兑",
+            "文明/韩国形"
+          ],
+          [
+            "障碍",
+            "艮",
+            "庆应形"
+          ]
+        ],
+        "conditionalLower": "坎",
+        "hour": 4,
+        "candidates": [
+          {
+            "upper": "兑",
+            "lower": "坎",
+            "hour": 4,
+            "moving": 6,
+            "changed": [
+              "乾",
+              "坎"
+            ]
+          },
+          {
+            "upper": "艮",
+            "lower": "坎",
+            "hour": 4,
+            "moving": 5,
+            "changed": [
+              "巽",
+              "坎"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "S3",
+        "description": "假设三只鸟、两次鸣叫，羽白",
+        "features": [
+          [
+            "三只",
+            "离",
+            "鸟数"
+          ],
+          [
+            "两次",
+            "兑",
+            "声数"
+          ],
+          [
+            "羽白",
+            "兑",
+            "验色候选"
+          ]
+        ],
+        "conditionalLower": "坎",
+        "hour": 4,
+        "candidates": [
+          {
+            "upper": "离",
+            "lower": "坎",
+            "hour": 4,
+            "moving": 1,
+            "changed": [
+              "离",
+              "兑"
+            ]
+          },
+          {
+            "upper": "兑",
+            "lower": "坎",
+            "hour": 4,
+            "moving": 6,
+            "changed": [
+              "乾",
+              "坎"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "S4",
+        "description": "假设两色物品红白，圆而刚",
+        "features": [
+          [
+            "红",
+            "离",
+            "验色"
+          ],
+          [
+            "白",
+            "兑",
+            "验色"
+          ],
+          [
+            "圆",
+            "乾",
+            "形"
+          ],
+          [
+            "刚",
+            "兑",
+            "形"
+          ]
+        ],
+        "conditionalLower": "坎",
+        "hour": 4,
+        "candidates": [
+          {
+            "upper": "离",
+            "lower": "坎",
+            "hour": 4,
+            "moving": 1,
+            "changed": [
+              "离",
+              "兑"
+            ]
+          },
+          {
+            "upper": "兑",
+            "lower": "坎",
+            "hour": 4,
+            "moving": 6,
+            "changed": [
+              "乾",
+              "坎"
+            ]
+          },
+          {
+            "upper": "乾",
+            "lower": "坎",
+            "hour": 4,
+            "moving": 5,
+            "changed": [
+              "离",
+              "坎"
+            ]
+          }
+        ]
+      }
+    ],
+    "scope": "人为构造非实际占验；假定物象候选各作端法上卦，方位坎、时数4固定，按先天序数及六除余零取六计算；非称各分支原文都使用端法，未选默认，未赋予准确率"
+  },
+  "checks": [
+    {
+      "name": "21图唯一",
+      "pass": true
+    },
+    {
+      "name": "三实物10/6/5",
+      "pass": true
+    },
+    {
+      "name": "12篇条分层",
+      "pass": true
+    },
+    {
+      "name": "五异文逐本有证",
+      "pass": true
+    },
+    {
+      "name": "复核旧语句而非新发现",
+      "pass": true
+    },
+    {
+      "name": "旧群动选择记录保留",
+      "pass": true
+    },
+    {
+      "name": "旧水声记录保留",
+      "pass": true
+    },
+    {
+      "name": "固定端法候选4/2/2/3",
+      "pass": true
+    },
+    {
+      "name": "金声与圆同卦合并",
+      "pass": true
+    },
+    {
+      "name": "固定场景1四动爻",
+      "pass": true
+    },
+    {
+      "name": "障碍版本两卦两爻",
+      "pass": true
+    },
+    {
+      "name": "无新规则默认",
+      "pass": true
+    },
+    {
+      "name": "B221已有形状合成例不重复计",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "21幅既有三实物，韩国仅第一册；没有新独立卷三/谱系证据。",
+    "障碍艮兑确有文本差异，庆应扣击巽字及前置覆藏字形仍单人暂读；语多、水声、鸟北为既有问题的本轮复核。",
+    "局部资格条件与全局输入优先级不同；未将并列或先见定义为固定顺序；四场景非真实预测或效验。",
+    "私人研习、入学史、韩国后册未推进；无新增源、古例或运行软件规则。"
+  ],
+  "execution": {
+    "t0": "2026-12-13T14:45:38.112Z",
+    "recovery": "2026-12-13T14:45:41.473Z",
+    "sealed": "2026-12-13T14:48:14.938Z",
+    "scope": "工具UTC墙钟含检索等待，非纯思考"
+  },
+  "next": "B222三既有实物21图，十二篇条阶段及输入选择矩阵、五异文（障碍艮/兑与扣击巽/震待细校为重点；水声、多语、鸟北旧差复核）、四合成端法反事实。下一轮优先核形物障碍艮/兑、覆藏与破缺的其他见证及艮止兑毁折古注；定向复核庆应扣击巽字及木震、韩国相应页，区分真正异文、分类角色及断句。进一步审查占群物不可与鸟群可占、静物无故与形物凡见的任务资格，比较原例是否给明确先决条件，不复做B120群动枚举、不采用全局默认。韩国后册仅新入口、入学史及私人主线未推进，六虚未决、软件冻结。"
+}

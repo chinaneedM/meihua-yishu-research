@@ -1,0 +1,280 @@
+{
+  "schema": "meihua-research-audit-b543",
+  "batch": "B543",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "d198fe1ab5e8d73f5577b43064972cf2df76b079",
+    "tree": "ed6399e3c847b9109a96311aa407d3799a8c9026",
+    "ci": [
+      50100656767,
+      50100656832
+    ],
+    "recovery_job": 154471071162,
+    "tree_entries": 1176,
+    "work_paths": 1157,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "sources": [
+    "MH-S-1183",
+    "MH-S-1184",
+    "MH-S-1185",
+    "MH-S-1186",
+    "MH-S-1187",
+    "MH-S-1188"
+  ],
+  "variants": [
+    {
+      "source": "MH-S-1176",
+      "kui": "六二",
+      "bi": "六四",
+      "layer": "四部丛刊录文",
+      "current_recheck": "turn900854view1 L122–141"
+    },
+    {
+      "source": "MH-S-1183",
+      "kui": "六三",
+      "bi": "六五",
+      "layer": "叙录转引"
+    },
+    {
+      "source": "MH-S-1184",
+      "kui": "六二",
+      "bi": "六四",
+      "layer": "经义考转引"
+    },
+    {
+      "source": "MH-S-1185",
+      "kui": "六二",
+      "bi": "六四",
+      "layer": "扫描提取"
+    }
+  ],
+  "source_notes": [
+    {
+      "source": "MH-S-1183",
+      "analysis": "所引玉海郑氏周易序作睽六三、比六五，自初至五成困仍同；现代简繁页面同一底本，不作独立古本。另叙录分载玉海跋与艺文、文献通考等，原页及编校改字未核。"
+    },
+    {
+      "source": "MH-S-1184",
+      "analysis": "引应麟序睽六二、比六四，初至五成困；引文相同不能证明独立传本或王序亲笔。"
+    },
+    {
+      "source": "MH-S-1185",
+      "analysis": "提取层出版标签民国25年三月初版、上海涵芬楼景印元刊本，序作睽六二、比六四；提取层有其他明显识读差异，不计实际目验，原刊及出版标签未核。"
+    },
+    {
+      "source": "MH-S-1186",
+      "analysis": "2013年版（据2014.6第3刷著录），记上海涵芬楼影印元刊本9卷，目录王庆麟系误植；现代馆目九卷不得等同汉原书或当前辑本实际卷帙。"
+    },
+    {
+      "source": "MH-S-1187",
+      "analysis": "王应麟辑一卷附互体八条；惠栋新本三卷，逐条标引来源、补文并去附互卦八条；提要报告非惠栋正文实核。六类补条28/16/14/22/7/5合92，不能当作全书条数或独立原本。"
+    },
+    {
+      "source": "MH-S-1188",
+      "analysis": "比六四注外比于五、九五显比；六四和九五实际阴阳爻位不同。现注说明爻位与比应，不足据此断定所有历史传本或王弼实际是否借郑注。"
+    }
+  ],
+  "formal_analysis": {
+    "kui_bottom_first": "110101",
+    "bi_bottom_first": "000010",
+    "windows": [
+      {
+        "positions": [
+          1,
+          2,
+          3
+        ],
+        "trigram": "兑"
+      },
+      {
+        "positions": [
+          2,
+          3,
+          4
+        ],
+        "trigram": "离"
+      },
+      {
+        "positions": [
+          3,
+          4,
+          5
+        ],
+        "trigram": "坎"
+      }
+    ],
+    "pairings": [
+      {
+        "lower": [
+          1,
+          2,
+          3
+        ],
+        "upper": [
+          2,
+          3,
+          4
+        ],
+        "lower_trigram": "兑",
+        "upper_trigram": "离"
+      },
+      {
+        "lower": [
+          1,
+          2,
+          3
+        ],
+        "upper": [
+          3,
+          4,
+          5
+        ],
+        "lower_trigram": "兑",
+        "upper_trigram": "坎"
+      },
+      {
+        "lower": [
+          2,
+          3,
+          4
+        ],
+        "upper": [
+          1,
+          2,
+          3
+        ],
+        "lower_trigram": "离",
+        "upper_trigram": "兑"
+      },
+      {
+        "lower": [
+          2,
+          3,
+          4
+        ],
+        "upper": [
+          3,
+          4,
+          5
+        ],
+        "lower_trigram": "离",
+        "upper_trigram": "坎"
+      },
+      {
+        "lower": [
+          3,
+          4,
+          5
+        ],
+        "upper": [
+          1,
+          2,
+          3
+        ],
+        "lower_trigram": "坎",
+        "upper_trigram": "兑"
+      },
+      {
+        "lower": [
+          3,
+          4,
+          5
+        ],
+        "upper": [
+          2,
+          3,
+          4
+        ],
+        "lower_trigram": "坎",
+        "upper_trigram": "离"
+      }
+    ],
+    "kun_candidates": [
+      {
+        "lower": [
+          3,
+          4,
+          5
+        ],
+        "upper": [
+          1,
+          2,
+          3
+        ],
+        "lower_trigram": "坎",
+        "upper_trigram": "兑"
+      }
+    ],
+    "scope": "仅限睽初至五连续三爻窗口，不重复窗口有序配对；非历史方法认定",
+    "hui_supplement_counts": [
+      28,
+      16,
+      14,
+      22,
+      7,
+      5
+    ],
+    "hui_total": 92
+  },
+  "checks": [
+    {
+      "name": "baseline",
+      "pass": true
+    },
+    {
+      "name": "unique_source_ids",
+      "pass": true
+    },
+    {
+      "name": "new_urls",
+      "pass": true
+    },
+    {
+      "name": "kui_lines",
+      "pass": true
+    },
+    {
+      "name": "bi_lines",
+      "pass": true
+    },
+    {
+      "name": "variants_preserved",
+      "pass": true
+    },
+    {
+      "name": "window_count",
+      "pass": true
+    },
+    {
+      "name": "kun_candidate",
+      "pass": true
+    },
+    {
+      "name": "hui_count",
+      "pass": true
+    },
+    {
+      "name": "p0",
+      "pass": true
+    },
+    {
+      "name": "no_image_claim",
+      "pass": true
+    }
+  ],
+  "images": {
+    "ancient_pages": 0
+  },
+  "limitations": [
+    "扫描提取及馆目非原页目验，未定异文来源。",
+    "旧NEXT完整继承未人工逐项重审，未重获全部B542外证。",
+    "不据形式候选或清代辑佚结论裁梅花直接传承与效验。"
+  ],
+  "next": "B544转B508广度路线Q0026，先读B515/B530及来源索引，优先跨文化十二动物纪年可公开原始铭文释读、历法文书或新的可定位馆目；若无增量转其他低覆盖源流主题。Q0021保留王序睽六二/三与比六四/五原页、初至五成困操作、惠栋新本正文与原引书、郑注辑佚及钱澄之原页，仅新证重开。四P0及全部旧未决、软件冻结、私人边界不变。"
+}

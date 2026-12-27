@@ -1,0 +1,2360 @@
+{
+  "schema": "meihua-direction-input-sensitivity-b115",
+  "date": "2026-12-11",
+  "base": "10d963294d2a56148fc073c904f0c4e977a89c2e",
+  "previousCI": [
+    {
+      "id": 48746506749,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "evidence": {
+    "mei": {
+      "id": "MH-S-0179",
+      "receipt": "turn579461view0 L55–64",
+      "limit": "数字录文有噪声，非原刻原页；B114续通志引文关系核合，非独立论者"
+    },
+    "meihua": {
+      "id": "MH-S-0006",
+      "receipts": [
+        "turn264045view0 L437–450",
+        "turn264045view1 L453–491",
+        "turn884675view2 L452–475"
+      ],
+      "limit": "录文重获，不新增古籍实物；五例方位已为卦名标签，方向逆推，无实测值。"
+    }
+  },
+  "input": {
+    "cases": [
+      {
+        "id": "MH-C-0007",
+        "title": "老人有忧色占",
+        "upper": 1,
+        "fixedLower": 5,
+        "hour": 4,
+        "expected": {
+          "upper": 1,
+          "lower": 5,
+          "moving": 4,
+          "changed_upper": null,
+          "changed_lower": null,
+          "mutual_upper": 1,
+          "mutual_lower": 1
+        },
+        "computed": {
+          "upper": 1,
+          "lower": 5,
+          "moving": 4,
+          "changed_upper": 5,
+          "changed_lower": 5,
+          "mutual_upper": 1,
+          "mutual_lower": 1
+        },
+        "semantics": "destination_heading",
+        "locator": "turn264045view0 L437"
+      },
+      {
+        "id": "MH-C-0008",
+        "title": "少年有喜色占",
+        "upper": 7,
+        "fixedLower": 3,
+        "hour": 7,
+        "expected": {
+          "upper": 7,
+          "lower": 3,
+          "moving": 5,
+          "changed_upper": 5,
+          "changed_lower": 3,
+          "mutual_upper": 4,
+          "mutual_lower": 6
+        },
+        "computed": {
+          "upper": 7,
+          "lower": 3,
+          "moving": 5,
+          "changed_upper": 5,
+          "changed_lower": 3,
+          "mutual_upper": 4,
+          "mutual_lower": 6
+        },
+        "semantics": "source_origin",
+        "locator": "turn264045view0 L444"
+      },
+      {
+        "id": "MH-C-0009",
+        "title": "牛哀鸣占",
+        "upper": 8,
+        "fixedLower": 6,
+        "hour": 7,
+        "expected": {
+          "upper": 8,
+          "lower": 6,
+          "moving": 3,
+          "changed_upper": 8,
+          "changed_lower": 5,
+          "mutual_upper": 8,
+          "mutual_lower": 4
+        },
+        "computed": {
+          "upper": 8,
+          "lower": 6,
+          "moving": 3,
+          "changed_upper": 8,
+          "changed_lower": 5,
+          "mutual_upper": 8,
+          "mutual_lower": 4
+        },
+        "semantics": "sound_location",
+        "locator": "turn264045view0 L450"
+      },
+      {
+        "id": "MH-C-0010",
+        "title": "鸡悲鸣占",
+        "upper": 5,
+        "fixedLower": 1,
+        "hour": 4,
+        "expected": {
+          "upper": 5,
+          "lower": 1,
+          "moving": 4,
+          "changed_upper": 1,
+          "changed_lower": 1,
+          "mutual_upper": 3,
+          "mutual_lower": 2
+        },
+        "computed": {
+          "upper": 5,
+          "lower": 1,
+          "moving": 4,
+          "changed_upper": 1,
+          "changed_lower": 1,
+          "mutual_upper": 3,
+          "mutual_lower": 2
+        },
+        "semantics": "sound_location",
+        "locator": "turn264045view1 L457"
+      },
+      {
+        "id": "MH-C-0011",
+        "title": "枯枝坠地占",
+        "upper": 3,
+        "fixedLower": 2,
+        "hour": 5,
+        "expected": {
+          "upper": 3,
+          "lower": 2,
+          "moving": 4,
+          "changed_upper": 7,
+          "changed_lower": 2,
+          "mutual_upper": 6,
+          "mutual_lower": 3
+        },
+        "computed": {
+          "upper": 3,
+          "lower": 2,
+          "moving": 4,
+          "changed_upper": 7,
+          "changed_lower": 2,
+          "mutual_upper": 6,
+          "mutual_lower": 3
+        },
+        "semantics": "fall_location",
+        "locator": "turn264045view1 L465"
+      }
+    ],
+    "assumptions": "后天端法采用上卦对象固定、先天序数固定、12时支数1–12不变；仅替换下卦的方向映射；普通互固定并不裁纯卦互法。体用按既有条件结构标准；方应仅采用原文的五行关系，其中体克用未明，不合并为二元吉凶。"
+  },
+  "formal": {
+    "dirs": [
+      "北",
+      "东北",
+      "东",
+      "东南",
+      "南",
+      "西南",
+      "西",
+      "西北"
+    ],
+    "names": [
+      "乾",
+      "兑",
+      "离",
+      "震",
+      "巽",
+      "坎",
+      "艮",
+      "坤"
+    ],
+    "maps": {
+      "fixed": [
+        6,
+        7,
+        4,
+        5,
+        3,
+        8,
+        2,
+        1
+      ],
+      "mirror_ns": [
+        3,
+        5,
+        4,
+        7,
+        6,
+        1,
+        2,
+        8
+      ],
+      "rotate180": [
+        3,
+        8,
+        2,
+        1,
+        6,
+        7,
+        4,
+        5
+      ]
+    },
+    "comparisons": 2304,
+    "pairwise": {
+      "mirror_ns": {
+        "totals": {
+          "main": 576,
+          "moving": 576,
+          "changed": 576,
+          "mutual": 576,
+          "bodySide": 384,
+          "bodyTrigram": 432,
+          "relation": 496,
+          "total": 576
+        },
+        "byDirection": [
+          {
+            "direction": "北",
+            "n": 96,
+            "main": 96,
+            "moving": 96,
+            "changed": 96,
+            "mutual": 96,
+            "bodySide": 96,
+            "bodyTrigram": 84,
+            "relation": 72,
+            "total": 96
+          },
+          {
+            "direction": "东北",
+            "n": 96,
+            "main": 96,
+            "moving": 96,
+            "changed": 96,
+            "mutual": 96,
+            "bodySide": 64,
+            "bodyTrigram": 72,
+            "relation": 88,
+            "total": 96
+          },
+          {
+            "direction": "东",
+            "n": 96,
+            "main": 0,
+            "moving": 0,
+            "changed": 0,
+            "mutual": 0,
+            "bodySide": 0,
+            "bodyTrigram": 0,
+            "relation": 0,
+            "total": 0
+          },
+          {
+            "direction": "东南",
+            "n": 96,
+            "main": 96,
+            "moving": 96,
+            "changed": 96,
+            "mutual": 96,
+            "bodySide": 64,
+            "bodyTrigram": 72,
+            "relation": 88,
+            "total": 96
+          },
+          {
+            "direction": "南",
+            "n": 96,
+            "main": 96,
+            "moving": 96,
+            "changed": 96,
+            "mutual": 96,
+            "bodySide": 96,
+            "bodyTrigram": 84,
+            "relation": 72,
+            "total": 96
+          },
+          {
+            "direction": "西南",
+            "n": 96,
+            "main": 96,
+            "moving": 96,
+            "changed": 96,
+            "mutual": 96,
+            "bodySide": 32,
+            "bodyTrigram": 60,
+            "relation": 88,
+            "total": 96
+          },
+          {
+            "direction": "西",
+            "n": 96,
+            "main": 0,
+            "moving": 0,
+            "changed": 0,
+            "mutual": 0,
+            "bodySide": 0,
+            "bodyTrigram": 0,
+            "relation": 0,
+            "total": 0
+          },
+          {
+            "direction": "西北",
+            "n": 96,
+            "main": 96,
+            "moving": 96,
+            "changed": 96,
+            "mutual": 96,
+            "bodySide": 32,
+            "bodyTrigram": 60,
+            "relation": 88,
+            "total": 96
+          }
+        ]
+      },
+      "rotate180": {
+        "totals": {
+          "main": 768,
+          "moving": 768,
+          "changed": 768,
+          "mutual": 576,
+          "bodySide": 512,
+          "bodyTrigram": 576,
+          "relation": 544,
+          "total": 768
+        },
+        "byDirection": [
+          {
+            "direction": "北",
+            "n": 96,
+            "main": 96,
+            "moving": 96,
+            "changed": 96,
+            "mutual": 96,
+            "bodySide": 96,
+            "bodyTrigram": 84,
+            "relation": 72,
+            "total": 96
+          },
+          {
+            "direction": "东北",
+            "n": 96,
+            "main": 96,
+            "moving": 96,
+            "changed": 96,
+            "mutual": 96,
+            "bodySide": 32,
+            "bodyTrigram": 60,
+            "relation": 24,
+            "total": 96
+          },
+          {
+            "direction": "东",
+            "n": 96,
+            "main": 96,
+            "moving": 96,
+            "changed": 96,
+            "mutual": 96,
+            "bodySide": 64,
+            "bodyTrigram": 72,
+            "relation": 88,
+            "total": 96
+          },
+          {
+            "direction": "东南",
+            "n": 96,
+            "main": 96,
+            "moving": 96,
+            "changed": 96,
+            "mutual": 0,
+            "bodySide": 64,
+            "bodyTrigram": 72,
+            "relation": 88,
+            "total": 96
+          },
+          {
+            "direction": "南",
+            "n": 96,
+            "main": 96,
+            "moving": 96,
+            "changed": 96,
+            "mutual": 96,
+            "bodySide": 96,
+            "bodyTrigram": 84,
+            "relation": 72,
+            "total": 96
+          },
+          {
+            "direction": "西南",
+            "n": 96,
+            "main": 96,
+            "moving": 96,
+            "changed": 96,
+            "mutual": 96,
+            "bodySide": 32,
+            "bodyTrigram": 60,
+            "relation": 24,
+            "total": 96
+          },
+          {
+            "direction": "西",
+            "n": 96,
+            "main": 96,
+            "moving": 96,
+            "changed": 96,
+            "mutual": 96,
+            "bodySide": 64,
+            "bodyTrigram": 72,
+            "relation": 88,
+            "total": 96
+          },
+          {
+            "direction": "西北",
+            "n": 96,
+            "main": 96,
+            "moving": 96,
+            "changed": 96,
+            "mutual": 0,
+            "bodySide": 64,
+            "bodyTrigram": 72,
+            "relation": 88,
+            "total": 96
+          }
+        ]
+      }
+    },
+    "caseRows": [
+      {
+        "id": "MH-C-0007",
+        "title": "老人有忧色占",
+        "upper": 1,
+        "fixedLower": 5,
+        "hour": 4,
+        "expected": {
+          "upper": 1,
+          "lower": 5,
+          "moving": 4,
+          "changed_upper": null,
+          "changed_lower": null,
+          "mutual_upper": 1,
+          "mutual_lower": 1
+        },
+        "computed": {
+          "upper": 1,
+          "lower": 5,
+          "moving": 4,
+          "changed_upper": 5,
+          "changed_lower": 5,
+          "mutual_upper": 1,
+          "mutual_lower": 1
+        },
+        "semantics": "destination_heading",
+        "locator": "turn264045view0 L437",
+        "inferredDirection": "东南",
+        "note": "古例给卦方标签；真地理方向按传统映射逆推，不是独立实测；替换仅反事实。",
+        "variants": {
+          "fixed": {
+            "upper": 1,
+            "lower": 5,
+            "moving": 4,
+            "main": [
+              1,
+              5
+            ],
+            "changed": [
+              5,
+              5
+            ],
+            "mutual": [
+              1,
+              1
+            ],
+            "bodySide": "lower",
+            "body": 5,
+            "use": 1,
+            "relation": "用克体",
+            "total": 10,
+            "mainName": "天风姤",
+            "changedName": "巽为风",
+            "mutualName": "乾为天"
+          },
+          "mirror_ns": {
+            "upper": 1,
+            "lower": 7,
+            "moving": 6,
+            "main": [
+              1,
+              7
+            ],
+            "changed": [
+              2,
+              7
+            ],
+            "mutual": [
+              1,
+              5
+            ],
+            "bodySide": "lower",
+            "body": 7,
+            "use": 1,
+            "relation": "体生用",
+            "total": 12,
+            "mainName": "天山遁",
+            "changedName": "泽山咸",
+            "mutualName": "天风姤"
+          },
+          "rotate180": {
+            "upper": 1,
+            "lower": 1,
+            "moving": 6,
+            "main": [
+              1,
+              1
+            ],
+            "changed": [
+              2,
+              1
+            ],
+            "mutual": [
+              1,
+              1
+            ],
+            "bodySide": "lower",
+            "body": 1,
+            "use": 1,
+            "relation": "比和",
+            "total": 6,
+            "mainName": "乾为天",
+            "changedName": "泽天夬",
+            "mutualName": "乾为天"
+          }
+        }
+      },
+      {
+        "id": "MH-C-0008",
+        "title": "少年有喜色占",
+        "upper": 7,
+        "fixedLower": 3,
+        "hour": 7,
+        "expected": {
+          "upper": 7,
+          "lower": 3,
+          "moving": 5,
+          "changed_upper": 5,
+          "changed_lower": 3,
+          "mutual_upper": 4,
+          "mutual_lower": 6
+        },
+        "computed": {
+          "upper": 7,
+          "lower": 3,
+          "moving": 5,
+          "changed_upper": 5,
+          "changed_lower": 3,
+          "mutual_upper": 4,
+          "mutual_lower": 6
+        },
+        "semantics": "source_origin",
+        "locator": "turn264045view0 L444",
+        "inferredDirection": "南",
+        "note": "古例给卦方标签；真地理方向按传统映射逆推，不是独立实测；替换仅反事实。",
+        "variants": {
+          "fixed": {
+            "upper": 7,
+            "lower": 3,
+            "moving": 5,
+            "main": [
+              7,
+              3
+            ],
+            "changed": [
+              5,
+              3
+            ],
+            "mutual": [
+              4,
+              6
+            ],
+            "bodySide": "lower",
+            "body": 3,
+            "use": 7,
+            "relation": "体生用",
+            "total": 17,
+            "mainName": "山火贲",
+            "changedName": "风火家人",
+            "mutualName": "雷水解"
+          },
+          "mirror_ns": {
+            "upper": 7,
+            "lower": 6,
+            "moving": 2,
+            "main": [
+              7,
+              6
+            ],
+            "changed": [
+              7,
+              8
+            ],
+            "mutual": [
+              8,
+              4
+            ],
+            "bodySide": "upper",
+            "body": 7,
+            "use": 6,
+            "relation": "体克用",
+            "total": 20,
+            "mainName": "山水蒙",
+            "changedName": "山地剥",
+            "mutualName": "地雷复"
+          },
+          "rotate180": {
+            "upper": 7,
+            "lower": 6,
+            "moving": 2,
+            "main": [
+              7,
+              6
+            ],
+            "changed": [
+              7,
+              8
+            ],
+            "mutual": [
+              8,
+              4
+            ],
+            "bodySide": "upper",
+            "body": 7,
+            "use": 6,
+            "relation": "体克用",
+            "total": 20,
+            "mainName": "山水蒙",
+            "changedName": "山地剥",
+            "mutualName": "地雷复"
+          }
+        }
+      },
+      {
+        "id": "MH-C-0009",
+        "title": "牛哀鸣占",
+        "upper": 8,
+        "fixedLower": 6,
+        "hour": 7,
+        "expected": {
+          "upper": 8,
+          "lower": 6,
+          "moving": 3,
+          "changed_upper": 8,
+          "changed_lower": 5,
+          "mutual_upper": 8,
+          "mutual_lower": 4
+        },
+        "computed": {
+          "upper": 8,
+          "lower": 6,
+          "moving": 3,
+          "changed_upper": 8,
+          "changed_lower": 5,
+          "mutual_upper": 8,
+          "mutual_lower": 4
+        },
+        "semantics": "sound_location",
+        "locator": "turn264045view0 L450",
+        "inferredDirection": "北",
+        "note": "古例给卦方标签；真地理方向按传统映射逆推，不是独立实测；替换仅反事实。",
+        "variants": {
+          "fixed": {
+            "upper": 8,
+            "lower": 6,
+            "moving": 3,
+            "main": [
+              8,
+              6
+            ],
+            "changed": [
+              8,
+              5
+            ],
+            "mutual": [
+              8,
+              4
+            ],
+            "bodySide": "upper",
+            "body": 8,
+            "use": 6,
+            "relation": "体克用",
+            "total": 21,
+            "mainName": "地水师",
+            "changedName": "地风升",
+            "mutualName": "地雷复"
+          },
+          "mirror_ns": {
+            "upper": 8,
+            "lower": 3,
+            "moving": 6,
+            "main": [
+              8,
+              3
+            ],
+            "changed": [
+              7,
+              3
+            ],
+            "mutual": [
+              4,
+              6
+            ],
+            "bodySide": "lower",
+            "body": 3,
+            "use": 8,
+            "relation": "体生用",
+            "total": 18,
+            "mainName": "地火明夷",
+            "changedName": "山火贲",
+            "mutualName": "雷水解"
+          },
+          "rotate180": {
+            "upper": 8,
+            "lower": 3,
+            "moving": 6,
+            "main": [
+              8,
+              3
+            ],
+            "changed": [
+              7,
+              3
+            ],
+            "mutual": [
+              4,
+              6
+            ],
+            "bodySide": "lower",
+            "body": 3,
+            "use": 8,
+            "relation": "体生用",
+            "total": 18,
+            "mainName": "地火明夷",
+            "changedName": "山火贲",
+            "mutualName": "雷水解"
+          }
+        }
+      },
+      {
+        "id": "MH-C-0010",
+        "title": "鸡悲鸣占",
+        "upper": 5,
+        "fixedLower": 1,
+        "hour": 4,
+        "expected": {
+          "upper": 5,
+          "lower": 1,
+          "moving": 4,
+          "changed_upper": 1,
+          "changed_lower": 1,
+          "mutual_upper": 3,
+          "mutual_lower": 2
+        },
+        "computed": {
+          "upper": 5,
+          "lower": 1,
+          "moving": 4,
+          "changed_upper": 1,
+          "changed_lower": 1,
+          "mutual_upper": 3,
+          "mutual_lower": 2
+        },
+        "semantics": "sound_location",
+        "locator": "turn264045view1 L457",
+        "inferredDirection": "西北",
+        "note": "古例给卦方标签；真地理方向按传统映射逆推，不是独立实测；替换仅反事实。",
+        "variants": {
+          "fixed": {
+            "upper": 5,
+            "lower": 1,
+            "moving": 4,
+            "main": [
+              5,
+              1
+            ],
+            "changed": [
+              1,
+              1
+            ],
+            "mutual": [
+              3,
+              2
+            ],
+            "bodySide": "lower",
+            "body": 1,
+            "use": 5,
+            "relation": "体克用",
+            "total": 10,
+            "mainName": "风天小畜",
+            "changedName": "乾为天",
+            "mutualName": "火泽睽"
+          },
+          "mirror_ns": {
+            "upper": 5,
+            "lower": 8,
+            "moving": 5,
+            "main": [
+              5,
+              8
+            ],
+            "changed": [
+              7,
+              8
+            ],
+            "mutual": [
+              7,
+              8
+            ],
+            "bodySide": "lower",
+            "body": 8,
+            "use": 5,
+            "relation": "用克体",
+            "total": 17,
+            "mainName": "风地观",
+            "changedName": "山地剥",
+            "mutualName": "山地剥"
+          },
+          "rotate180": {
+            "upper": 5,
+            "lower": 5,
+            "moving": 2,
+            "main": [
+              5,
+              5
+            ],
+            "changed": [
+              5,
+              7
+            ],
+            "mutual": [
+              3,
+              2
+            ],
+            "bodySide": "upper",
+            "body": 5,
+            "use": 5,
+            "relation": "比和",
+            "total": 14,
+            "mainName": "巽为风",
+            "changedName": "风山渐",
+            "mutualName": "火泽睽"
+          }
+        }
+      },
+      {
+        "id": "MH-C-0011",
+        "title": "枯枝坠地占",
+        "upper": 3,
+        "fixedLower": 2,
+        "hour": 5,
+        "expected": {
+          "upper": 3,
+          "lower": 2,
+          "moving": 4,
+          "changed_upper": 7,
+          "changed_lower": 2,
+          "mutual_upper": 6,
+          "mutual_lower": 3
+        },
+        "computed": {
+          "upper": 3,
+          "lower": 2,
+          "moving": 4,
+          "changed_upper": 7,
+          "changed_lower": 2,
+          "mutual_upper": 6,
+          "mutual_lower": 3
+        },
+        "semantics": "fall_location",
+        "locator": "turn264045view1 L465",
+        "inferredDirection": "西",
+        "note": "古例给卦方标签；真地理方向按传统映射逆推，不是独立实测；替换仅反事实。",
+        "variants": {
+          "fixed": {
+            "upper": 3,
+            "lower": 2,
+            "moving": 4,
+            "main": [
+              3,
+              2
+            ],
+            "changed": [
+              7,
+              2
+            ],
+            "mutual": [
+              6,
+              3
+            ],
+            "bodySide": "lower",
+            "body": 2,
+            "use": 3,
+            "relation": "用克体",
+            "total": 10,
+            "mainName": "火泽睽",
+            "changedName": "山泽损",
+            "mutualName": "水火既济"
+          },
+          "mirror_ns": {
+            "upper": 3,
+            "lower": 2,
+            "moving": 4,
+            "main": [
+              3,
+              2
+            ],
+            "changed": [
+              7,
+              2
+            ],
+            "mutual": [
+              6,
+              3
+            ],
+            "bodySide": "lower",
+            "body": 2,
+            "use": 3,
+            "relation": "用克体",
+            "total": 10,
+            "mainName": "火泽睽",
+            "changedName": "山泽损",
+            "mutualName": "水火既济"
+          },
+          "rotate180": {
+            "upper": 3,
+            "lower": 4,
+            "moving": 6,
+            "main": [
+              3,
+              4
+            ],
+            "changed": [
+              4,
+              4
+            ],
+            "mutual": [
+              6,
+              7
+            ],
+            "bodySide": "lower",
+            "body": 4,
+            "use": 3,
+            "relation": "体生用",
+            "total": 12,
+            "mainName": "火雷噬嗑",
+            "changedName": "震为雷",
+            "mutualName": "水山蹇"
+          }
+        }
+      }
+    ],
+    "fa": [
+      {
+        "body": 1,
+        "direction": "北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 6,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 3,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "rotate180": {
+            "directionTrigram": 3,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          }
+        }
+      },
+      {
+        "body": 1,
+        "direction": "东北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 7,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 5,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "rotate180": {
+            "directionTrigram": 8,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 1,
+        "direction": "东",
+        "models": {
+          "fixed": {
+            "directionTrigram": 4,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "mirror_ns": {
+            "directionTrigram": 4,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "rotate180": {
+            "directionTrigram": 2,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 1,
+        "direction": "东南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 5,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "mirror_ns": {
+            "directionTrigram": 7,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 1,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 1,
+        "direction": "南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 3,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "mirror_ns": {
+            "directionTrigram": 6,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "rotate180": {
+            "directionTrigram": 6,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          }
+        }
+      },
+      {
+        "body": 1,
+        "direction": "西南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 8,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 1,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 7,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 1,
+        "direction": "西",
+        "models": {
+          "fixed": {
+            "directionTrigram": 2,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 2,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 4,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          }
+        }
+      },
+      {
+        "body": 1,
+        "direction": "西北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 1,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 8,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 5,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          }
+        }
+      },
+      {
+        "body": 2,
+        "direction": "北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 6,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 3,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "rotate180": {
+            "directionTrigram": 3,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          }
+        }
+      },
+      {
+        "body": 2,
+        "direction": "东北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 7,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 5,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "rotate180": {
+            "directionTrigram": 8,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 2,
+        "direction": "东",
+        "models": {
+          "fixed": {
+            "directionTrigram": 4,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "mirror_ns": {
+            "directionTrigram": 4,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "rotate180": {
+            "directionTrigram": 2,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 2,
+        "direction": "东南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 5,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "mirror_ns": {
+            "directionTrigram": 7,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 1,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 2,
+        "direction": "南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 3,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "mirror_ns": {
+            "directionTrigram": 6,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "rotate180": {
+            "directionTrigram": 6,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          }
+        }
+      },
+      {
+        "body": 2,
+        "direction": "西南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 8,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 1,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 7,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 2,
+        "direction": "西",
+        "models": {
+          "fixed": {
+            "directionTrigram": 2,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 2,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 4,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          }
+        }
+      },
+      {
+        "body": 2,
+        "direction": "西北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 1,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 8,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 5,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          }
+        }
+      },
+      {
+        "body": 3,
+        "direction": "北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 6,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "mirror_ns": {
+            "directionTrigram": 3,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 3,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 3,
+        "direction": "东北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 7,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 5,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 8,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          }
+        }
+      },
+      {
+        "body": 3,
+        "direction": "东",
+        "models": {
+          "fixed": {
+            "directionTrigram": 4,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 4,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 2,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          }
+        }
+      },
+      {
+        "body": 3,
+        "direction": "东南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 5,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 7,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "rotate180": {
+            "directionTrigram": 1,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          }
+        }
+      },
+      {
+        "body": 3,
+        "direction": "南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 3,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 6,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "rotate180": {
+            "directionTrigram": 6,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          }
+        }
+      },
+      {
+        "body": 3,
+        "direction": "西南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 8,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 1,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "rotate180": {
+            "directionTrigram": 7,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          }
+        }
+      },
+      {
+        "body": 3,
+        "direction": "西",
+        "models": {
+          "fixed": {
+            "directionTrigram": 2,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "mirror_ns": {
+            "directionTrigram": 2,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "rotate180": {
+            "directionTrigram": 4,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 3,
+        "direction": "西北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 1,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "mirror_ns": {
+            "directionTrigram": 8,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "rotate180": {
+            "directionTrigram": 5,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 4,
+        "direction": "北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 6,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 3,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "rotate180": {
+            "directionTrigram": 3,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          }
+        }
+      },
+      {
+        "body": 4,
+        "direction": "东北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 7,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "mirror_ns": {
+            "directionTrigram": 5,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 8,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          }
+        }
+      },
+      {
+        "body": 4,
+        "direction": "东",
+        "models": {
+          "fixed": {
+            "directionTrigram": 4,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 4,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 2,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          }
+        }
+      },
+      {
+        "body": 4,
+        "direction": "东南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 5,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 7,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "rotate180": {
+            "directionTrigram": 1,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          }
+        }
+      },
+      {
+        "body": 4,
+        "direction": "南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 3,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 6,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 6,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 4,
+        "direction": "西南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 8,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "mirror_ns": {
+            "directionTrigram": 1,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "rotate180": {
+            "directionTrigram": 7,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          }
+        }
+      },
+      {
+        "body": 4,
+        "direction": "西",
+        "models": {
+          "fixed": {
+            "directionTrigram": 2,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "mirror_ns": {
+            "directionTrigram": 2,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "rotate180": {
+            "directionTrigram": 4,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 4,
+        "direction": "西北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 1,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "mirror_ns": {
+            "directionTrigram": 8,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "rotate180": {
+            "directionTrigram": 5,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 5,
+        "direction": "北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 6,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 3,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "rotate180": {
+            "directionTrigram": 3,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          }
+        }
+      },
+      {
+        "body": 5,
+        "direction": "东北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 7,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "mirror_ns": {
+            "directionTrigram": 5,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 8,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          }
+        }
+      },
+      {
+        "body": 5,
+        "direction": "东",
+        "models": {
+          "fixed": {
+            "directionTrigram": 4,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 4,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 2,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          }
+        }
+      },
+      {
+        "body": 5,
+        "direction": "东南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 5,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 7,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "rotate180": {
+            "directionTrigram": 1,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          }
+        }
+      },
+      {
+        "body": 5,
+        "direction": "南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 3,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 6,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 6,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 5,
+        "direction": "西南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 8,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "mirror_ns": {
+            "directionTrigram": 1,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "rotate180": {
+            "directionTrigram": 7,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          }
+        }
+      },
+      {
+        "body": 5,
+        "direction": "西",
+        "models": {
+          "fixed": {
+            "directionTrigram": 2,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "mirror_ns": {
+            "directionTrigram": 2,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "rotate180": {
+            "directionTrigram": 4,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 5,
+        "direction": "西北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 1,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "mirror_ns": {
+            "directionTrigram": 8,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "rotate180": {
+            "directionTrigram": 5,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 6,
+        "direction": "北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 6,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 3,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "rotate180": {
+            "directionTrigram": 3,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          }
+        }
+      },
+      {
+        "body": 6,
+        "direction": "东北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 7,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "mirror_ns": {
+            "directionTrigram": 5,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "rotate180": {
+            "directionTrigram": 8,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          }
+        }
+      },
+      {
+        "body": 6,
+        "direction": "东",
+        "models": {
+          "fixed": {
+            "directionTrigram": 4,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 4,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "rotate180": {
+            "directionTrigram": 2,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 6,
+        "direction": "东南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 5,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 7,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "rotate180": {
+            "directionTrigram": 1,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 6,
+        "direction": "南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 3,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "mirror_ns": {
+            "directionTrigram": 6,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 6,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 6,
+        "direction": "西南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 8,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "mirror_ns": {
+            "directionTrigram": 1,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 7,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          }
+        }
+      },
+      {
+        "body": 6,
+        "direction": "西",
+        "models": {
+          "fixed": {
+            "directionTrigram": 2,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 2,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 4,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          }
+        }
+      },
+      {
+        "body": 6,
+        "direction": "西北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 1,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 8,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "rotate180": {
+            "directionTrigram": 5,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          }
+        }
+      },
+      {
+        "body": 7,
+        "direction": "北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 6,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "mirror_ns": {
+            "directionTrigram": 3,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 3,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 7,
+        "direction": "东北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 7,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 5,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "rotate180": {
+            "directionTrigram": 8,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 7,
+        "direction": "东",
+        "models": {
+          "fixed": {
+            "directionTrigram": 4,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "mirror_ns": {
+            "directionTrigram": 4,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "rotate180": {
+            "directionTrigram": 2,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          }
+        }
+      },
+      {
+        "body": 7,
+        "direction": "东南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 5,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "mirror_ns": {
+            "directionTrigram": 7,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 1,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          }
+        }
+      },
+      {
+        "body": 7,
+        "direction": "南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 3,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 6,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "rotate180": {
+            "directionTrigram": 6,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          }
+        }
+      },
+      {
+        "body": 7,
+        "direction": "西南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 8,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 1,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "rotate180": {
+            "directionTrigram": 7,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 7,
+        "direction": "西",
+        "models": {
+          "fixed": {
+            "directionTrigram": 2,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 2,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "rotate180": {
+            "directionTrigram": 4,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          }
+        }
+      },
+      {
+        "body": 7,
+        "direction": "西北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 1,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 8,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 5,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          }
+        }
+      },
+      {
+        "body": 8,
+        "direction": "北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 6,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "mirror_ns": {
+            "directionTrigram": 3,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 3,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 8,
+        "direction": "东北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 7,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 5,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "rotate180": {
+            "directionTrigram": 8,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 8,
+        "direction": "东",
+        "models": {
+          "fixed": {
+            "directionTrigram": 4,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "mirror_ns": {
+            "directionTrigram": 4,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "rotate180": {
+            "directionTrigram": 2,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          }
+        }
+      },
+      {
+        "body": 8,
+        "direction": "东南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 5,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          },
+          "mirror_ns": {
+            "directionTrigram": 7,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 1,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          }
+        }
+      },
+      {
+        "body": 8,
+        "direction": "南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 3,
+            "relation": "用生体",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 6,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          },
+          "rotate180": {
+            "directionTrigram": 6,
+            "relation": "体克用",
+            "textualJudgement": "原句未明"
+          }
+        }
+      },
+      {
+        "body": 8,
+        "direction": "西南",
+        "models": {
+          "fixed": {
+            "directionTrigram": 8,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 1,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "rotate180": {
+            "directionTrigram": 7,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          }
+        }
+      },
+      {
+        "body": 8,
+        "direction": "西",
+        "models": {
+          "fixed": {
+            "directionTrigram": 2,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 2,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "rotate180": {
+            "directionTrigram": 4,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          }
+        }
+      },
+      {
+        "body": 8,
+        "direction": "西北",
+        "models": {
+          "fixed": {
+            "directionTrigram": 1,
+            "relation": "体生用",
+            "textualJudgement": "亦不吉"
+          },
+          "mirror_ns": {
+            "directionTrigram": 8,
+            "relation": "比和",
+            "textualJudgement": "吉"
+          },
+          "rotate180": {
+            "directionTrigram": 5,
+            "relation": "用克体",
+            "textualJudgement": "凶"
+          }
+        }
+      }
+    ],
+    "faTotals": {
+      "mirror_ns": {
+        "relation": 48,
+        "textualCategory": 44,
+        "explicitJiToXiong": 4,
+        "explicitXiongToJi": 4
+      },
+      "rotate180": {
+        "relation": 48,
+        "textualCategory": 48,
+        "explicitJiToXiong": 5,
+        "explicitXiongToJi": 5
+      }
+    },
+    "checks": {
+      "mapsBijective": true,
+      "cartesian768": true,
+      "dualImplementation2304": true,
+      "mirrorMain576": true,
+      "rotationMain768": true,
+      "mirrorEWInvariant": true,
+      "baselineCaseFive": true,
+      "allMotionInRange": true,
+      "fa64": true,
+      "faNotBinary": true,
+      "directionRelationNotAlwaysChanged": true,
+      "sourceLinks": true,
+      "uniqueQuestions": true
+    }
+  },
+  "newQuestion": "MH-Q-0070",
+  "limits": [
+    "768等权形式输入不是实际占问分布，差异率不是准确率或错误率。",
+    "镜像与旋转都是反事实，既不判南北半球规则也不认古例占验。旋转等价于固定映射+输入方向加180°，仅为算术，不意味着两者语义相同。",
+    "沈括目标段未获取、韩国后册、借物异文及私人余项未推进；不改运行软件。"
+  ],
+  "next": "继续方位适用域：古籍具体物来、往向、声源、坐立、地理应的观测原点与方位分区证据；核真实方向、磁北、罗盘及古方位测量史，独立追查古代斗指坐标定义、沈括直接段落、九星和星表自行，保持固定/镜像/旋转为候选且不改排盘；续借物二三异文、韩国后册、授权私人余项。",
+  "seal": "2026-12-11T08:39:57.549Z"
+}

@@ -1,0 +1,154 @@
+{
+  "schema": "meihua-research-audit-b532",
+  "batch": "B532",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "c34f6c2e94113c0df7cdc4fc2854c9a969af3012",
+    "tree": "792c8e99faea0c57f15f0ac34025d55cb10462cb",
+    "ci": [
+      50084247874,
+      50084247834
+    ],
+    "recovery_job": 154412852724,
+    "tree_entries": 1154,
+    "work_paths": 1135,
+    "open_questions": 80,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "receipt_bindings_match": true
+  },
+  "scope": {
+    "questions": [
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "prior": [
+      "B485",
+      "B486",
+      "B510",
+      "B519",
+      "B527"
+    ],
+    "unchanged_entry_reuse": "同对话R1/R2、章程、治理文件blob一致，复用已核内容；完整NEXT读入并保留"
+  },
+  "sources": [
+    "MH-S-1116",
+    "MH-S-1117",
+    "MH-S-1118",
+    "MH-S-1119"
+  ],
+  "records": [
+    {
+      "source": "MH-S-1116",
+      "domain": "technical_calibration",
+      "distinction": [
+        "机械钟平行计时",
+        "日晷时",
+        "太阳均数",
+        "黄赤升度"
+      ],
+      "historical_limit": "时差至一刻为文中表述，不独立折算精确分钟；逐日表未读"
+    },
+    {
+      "source": "MH-S-1117",
+      "domain": "instrument_specification",
+      "devices": [
+        "圭表",
+        "壶漏",
+        "自鸣钟",
+        "时辰表"
+      ],
+      "limit": "并列不证明日常使用"
+    },
+    {
+      "source": "MH-S-1118",
+      "domain": "retrospective_court_memory",
+      "limit": "不能解释为古代中国首次有日晷"
+    },
+    {
+      "source": "MH-S-1119",
+      "domain": "reported_clock_use",
+      "limit": "叙述中的期会失误，无精确时刻或误差记录"
+    }
+  ],
+  "synthetic": {
+    "assumption": "仅用现代等长时支、子初23:00、真太阳时=地方平太阳时+假设时差，分钟从0起；不作历史日期复原、不给日柱或历日裁决",
+    "branch_labels": "子丑寅卯辰巳午未申酉戌亥",
+    "cases": [
+      {
+        "mean": 655,
+        "eq": 10,
+        "apparent": 665,
+        "expect": [
+          5,
+          6
+        ],
+        "actual": [
+          5,
+          6
+        ]
+      },
+      {
+        "mean": 665,
+        "eq": -10,
+        "apparent": 655,
+        "expect": [
+          6,
+          5
+        ],
+        "actual": [
+          6,
+          5
+        ]
+      },
+      {
+        "mean": 620,
+        "eq": 10,
+        "apparent": 630,
+        "expect": [
+          5,
+          5
+        ],
+        "actual": [
+          5,
+          5
+        ]
+      },
+      {
+        "mean": 1375,
+        "eq": 10,
+        "apparent": 1385,
+        "expect": [
+          11,
+          0
+        ],
+        "actual": [
+          11,
+          0
+        ]
+      }
+    ]
+  },
+  "checks": {
+    "bindings": true,
+    "workPaths": true,
+    "sourceIds": true,
+    "p0": true,
+    "clockCycle": true,
+    "pendulumRatio": true,
+    "conditionalCases": true,
+    "branchBoundary": true
+  },
+  "limitations": [
+    "无原页、逐日表、真实设备精度或术者直接取时证据",
+    "古籍录文疑字未以现代数学改写",
+    "合成例不证明预测效验",
+    "未取得B531旧外部回执，不追认"
+  ],
+  "next": "B533按B508广度路线转Q0021结构与实际用法的低覆盖证据，先查B511/B518及相关互体、错综旧台账，择新的可定位古籍原文，区分汉易互体、后世变换及梅花用法；无增量转其他低覆盖主题。时间P0 Q0064–0066保留邹氏逐日时差表原页、实际术者计时、地方历日与历法并存、旧时辰边界问题；Q0001/Q0002/Q0005、Q0037、Q0026、Q0077、Q0076、Q0020仍开放，完整旧NEXT、四P0、软件冻结和私人边界不变。"
+}

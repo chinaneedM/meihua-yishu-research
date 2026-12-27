@@ -1,0 +1,1996 @@
+{
+  "schema": "MH-LOST-OBJECT-THREE-WITNESS-COLLATION-B950-V1",
+  "batch": "B950",
+  "recorded_at_utc": "2026-12-26T04:43:52.775173+00:00",
+  "startup": {
+    "protocol": "PROJECT-CONTINUITY-PROTOCOL-R1.md已完整读；指定HEAD的context-startup-r5.py执行PASS",
+    "tree": "9e16ad05475eae455b1edfbe44cf1e8c56abe01d",
+    "p0_ids_kept_open": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "no_full_state_or_progress_dump": true,
+    "scope": "research_subtask; root output incidents recorded separately in governance log"
+  },
+  "scope": "三册失物原题、主文全范围逐列、五关系、八方向/处所、上下接缝；主字与旁记分层，不宣称所有字形和全部训点已解决。",
+  "summary": "B950实际新取NDL42–43、九州42–43四图，复用B949庆应PDF并新渲染物理34，完成三册失物题/主文全范围逐列对校及接缝。原题两刊本第十四、庆应第十五；五关系次序与八方映射可核。庆应少物、見乾、蔬果、溝后无瀆、文房、西方藏澤畔等保留；N01折损及K01–K03字形留槽。可尋与得不强配现代端点，變卦指称不解决上下经卦选择，不将处所类象当现实定位。无新来源/规则/案例或效验，旧计算不重计。",
+  "counts": {
+    "registered_witnesses": 3,
+    "current_unique_image_pages_read": 5,
+    "new_network_image_downloads": 4,
+    "same_session_pdf_reused": 1,
+    "pdf_pages_newly_rendered": 1,
+    "new_historical_page_coverage": 0,
+    "new_sources": 0,
+    "new_rules": 0,
+    "new_cases": 0,
+    "predictive_trials": 0,
+    "recomputed_372_or_23808": false,
+    "new_network_official_region_downloads": 2,
+    "network_image_files_total": 6,
+    "distinct_manuscript_and_print_pages_remain": 5
+  },
+  "transcription_policy": {
+    "layer": "主字释读，非逐笔摹写；字形显著且可辨者保留其编码，原圖始终为字形依据。",
+    "column_numbering": "每个半页从右至左数主要正文/标题列，R/L是图像右/左，不随行文改变。",
+    "graphic_encoding": "NDL/九州的尅、覔、兊、塩、窓等按可辨字族编码；庆应体字形用体，克与刊本尅分开。行草之、於、為、器、穴等按可读字编码，不声称Unicode印刷体与原笔形逐笔一致。",
+    "punctuation": "正文串不添加现代句读；〔编号〕为本次不定槽，绝非原文。",
+    "annotations": "黑色训读小字/返读符与朱点、朱字均单列为旁记层；本批没有全录所有小符及全部訓點。",
+    "independence": "三册均以本轮实读图像逐列核，不把旧录文或别本当缺字填补；NDL折损字保持自己的槽。"
+  },
+  "official_locators": {
+    "ndl_manifest": "https://dl.ndl.go.jp/api/iiif/14488297/manifest.json",
+    "ndl_canvas_ids": [
+      "https://dl.ndl.go.jp/api/iiif/14488297/canvas/42",
+      "https://dl.ndl.go.jp/api/iiif/14488297/canvas/43"
+    ],
+    "kyushu_manifest": "https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/7390498.json",
+    "kyushu_canvas_ids": [
+      "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p42",
+      "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p43"
+    ],
+    "keio_catalog": "https://dcollections.lib.keio.ac.jp/ja/kanseki/132x-32_4-1",
+    "manifest_web_open_limits": "search_service直开两manifest报不可访问；随后本地urllib实际取得并解析，内容分别为IIIF v2/v3。网络取图回执另列，不用网页错误回执冒充成功。"
+  },
+  "network_image_receipts": [
+    {
+      "file": "ndl-42.jpg",
+      "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000042/full/4000,/0/default.jpg",
+      "final_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000042/full/4000,/0/default.jpg",
+      "status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 2630330,
+      "sha256": "f048a8f1a2b576475c315cf14562fcf2f7a71eb4bc3bc99414c7628b89b8e6c3",
+      "retrieved_utc": "2026-12-26T04:34:18.301943+00:00",
+      "actually_viewed": false,
+      "receipt_stage": "下载阶段，实际阅读字段为当时初值；参见独立visual_read_records，原下载时间不改。"
+    },
+    {
+      "file": "ndl-43.jpg",
+      "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000043/full/4000,/0/default.jpg",
+      "final_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000043/full/4000,/0/default.jpg",
+      "status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 2680900,
+      "sha256": "134a3e31c0c6e81a2218f8f7725653b434b64171a2dfb751f85e7252f20b1921",
+      "retrieved_utc": "2026-12-26T04:34:19.038457+00:00",
+      "actually_viewed": false,
+      "receipt_stage": "下载阶段，实际阅读字段为当时初值；参见独立visual_read_records，原下载时间不改。"
+    },
+    {
+      "file": "kyushu-42.jpg",
+      "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330450.tiff/full/2800,/0/default.jpg",
+      "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330450.tiff/full/2800,/0/default.jpg",
+      "status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 1628759,
+      "sha256": "ace70dfe813f2822665d31b6cae59fc313f40674caab93079c946e22e91cc2f6",
+      "retrieved_utc": "2026-12-26T04:34:14.896041+00:00",
+      "actually_viewed": false,
+      "receipt_stage": "下载阶段，实际阅读字段为当时初值；参见独立visual_read_records，原下载时间不改。"
+    },
+    {
+      "file": "kyushu-43.jpg",
+      "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330451.tiff/full/2800,/0/default.jpg",
+      "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330451.tiff/full/2800,/0/default.jpg",
+      "status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 1629197,
+      "sha256": "2928dd86d4d7cd25ed79fa5d85839cb1b14a9b198150c0c591e3a4e9737591c3",
+      "retrieved_utc": "2026-12-26T04:34:14.951100+00:00",
+      "actually_viewed": false,
+      "receipt_stage": "下载阶段，实际阅读字段为当时初值；参见独立visual_read_records，原下载时间不改。"
+    }
+  ],
+  "reused_pdf_receipt": {
+    "file": "/workspace/scratch/50947910189f/research-b949/keio.pdf",
+    "official_url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+    "sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+    "bytes": 9785627,
+    "current_batch_network_request": false,
+    "access_kind": "同会话B949已下载PDF的本地复用；不是本批再次联网取得",
+    "prior_batch_receipt": "docs/HOUSEHOLD-MARRIAGE-THREE-WITNESS-COLLATION-B949.json：2026-12-26T04:04:24.439965+00:00请求，200，2026-12-26T04:04:32.352058+00:00完成",
+    "physical_page": 34,
+    "zero_based_page_index": 33,
+    "render_method": "pdftoppm -f 34 -l 34 -r 240 -png -singlefile",
+    "render_file": "keio-physical-34.png",
+    "render_dimensions": [
+      3601,
+      2602
+    ],
+    "first_full_png_view": "输出上限丢弃，未据该次调用计为已读",
+    "actual_visual_read": "2400px预览keio-physical-34-preview.jpg及右、左完整目标局部和七个细部，均实际返回图像并阅看",
+    "new_image_page_read": true
+  },
+  "witness_sections": [
+    {
+      "key": "ndl",
+      "source_id": "MH-S-2418",
+      "holder": "国立国会図書館",
+      "call_number": "特2-1429",
+      "current_image_read": true,
+      "full_principal_text_range_reviewed": true,
+      "unqualified_complete_diplomatic_edition": false,
+      "heading_reading": "失物占第十四",
+      "heading_locator": "42-L10",
+      "body_start": "42-L11 凡",
+      "body_end": "43-L04 際",
+      "following_heading": "疾病占第十五",
+      "following_heading_locator": "43-L05",
+      "upper_seam": {
+        "locator": "42-L09",
+        "main_reading": "見之且有得體用比和則歡然相見矣",
+        "relation": "謁見末列，之后为42-L10失物题；不将此得字纳入失物段词频。"
+      },
+      "columns": [
+        {
+          "locator": "42-L11",
+          "canvas_or_physical_pdf_page": 42,
+          "image_side": "L",
+          "main_column_from_right": 11,
+          "main_reading": "凡占失物以體為主用為所失之物體尅用可尋遲",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "42-L12",
+          "canvas_or_physical_pdf_page": 42,
+          "image_side": "L",
+          "main_column_from_right": 12,
+          "main_reading": "得用尅體必不可〔N01〕體生用物必難見用生體物必",
+          "notes": {
+            "principal_text": "不可之后一字跨折损区；保留N01，暂读尋但不以九州或庆应默补。",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R01",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 1,
+          "main_reading": "易尋體用比和物終不失又以變卦為物之所在如",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R02",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 2,
+          "main_reading": "變卦是乾則覔於西北方或公廨之所或樓閣之處",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R03",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 3,
+          "main_reading": "或金石之傍或圓器之間或高亢之地變卦是坤則",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R04",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 4,
+          "main_reading": "覔於西南方或田野之地或倉廩之際或稼穡之場",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R05",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 5,
+          "main_reading": "或土窖藏穴之中或瓦器方器之內震卦則覔於東",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R06",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 6,
+          "main_reading": "方或林木之所或叢棘之中或鐘鼓之傍或閙市之",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R07",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 7,
+          "main_reading": "內或大途之傍巽卦則覔於東南方或山林之所或",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R08",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 8,
+          "main_reading": "寺觀之地或蔬菜之園或舟車之間或木器之內坎",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R09",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 9,
+          "main_reading": "卦則覔於北方尋於水畔或溪澗溝瀆之所或井泉",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。",
+            "glyph_note": "官方原尺寸细部另外重取并实读：溝后瀆，井后泉；旁トク、セン形仅作局部辅助，不从另一册填补。"
+          }
+        },
+        {
+          "locator": "43-R10",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 10,
+          "main_reading": "池沼之傍或醋酒之間或魚塩之地離卦則覔於南",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R11",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 11,
+          "main_reading": "方或尋於乾燥之地或在庖厨之際或爐竈之傍或",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R12",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 12,
+          "main_reading": "文書之側或在於明窓之下或藏於孔穴之間或潛",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-L01",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "L",
+          "main_column_from_right": 1,
+          "main_reading": "於烟火之邊艮卦則覔於東北方或山林之內或近",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-L02",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "L",
+          "main_column_from_right": 2,
+          "main_reading": "門戶之內或近路途或近石傍或藏土穴兊卦則尋",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-L03",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "L",
+          "main_column_from_right": 3,
+          "main_reading": "於西方或居澤畔或敗垣破壁之所或廢池缺沼之",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-L04",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "L",
+          "main_column_from_right": 4,
+          "main_reading": "際",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        }
+      ],
+      "continuous_main_reading_with_slots": "凡占失物以體為主用為所失之物體尅用可尋遲得用尅體必不可〔N01〕體生用物必難見用生體物必易尋體用比和物終不失又以變卦為物之所在如變卦是乾則覔於西北方或公廨之所或樓閣之處或金石之傍或圓器之間或高亢之地變卦是坤則覔於西南方或田野之地或倉廩之際或稼穡之場或土窖藏穴之中或瓦器方器之內震卦則覔於東方或林木之所或叢棘之中或鐘鼓之傍或閙市之內或大途之傍巽卦則覔於東南方或山林之所或寺觀之地或蔬菜之園或舟車之間或木器之內坎卦則覔於北方尋於水畔或溪澗溝瀆之所或井泉池沼之傍或醋酒之間或魚塩之地離卦則覔於南方或尋於乾燥之地或在庖厨之際或爐竈之傍或文書之側或在於明窓之下或藏於孔穴之間或潛於烟火之邊艮卦則覔於東北方或山林之內或近門戶之內或近路途或近石傍或藏土穴兊卦則尋於西方或居澤畔或敗垣破壁之所或廢池缺沼之際",
+      "annotations_complete": false
+    },
+    {
+      "key": "kyushu",
+      "source_id": "MH-S-2416",
+      "holder": "九州大学",
+      "call_number": "148/シ-1/1",
+      "current_image_read": true,
+      "full_principal_text_range_reviewed": true,
+      "unqualified_complete_diplomatic_edition": false,
+      "heading_reading": "失物占第十四",
+      "heading_locator": "42-L10",
+      "body_start": "42-L11 凡",
+      "body_end": "43-L04 際",
+      "following_heading": "疾病占第十五",
+      "following_heading_locator": "43-L05",
+      "upper_seam": {
+        "locator": "42-L09",
+        "main_reading": "見之且有得體用比和則歡然相見矣",
+        "relation": "謁見末列，之后为42-L10失物题；纸面透字与主字分层。"
+      },
+      "columns": [
+        {
+          "locator": "42-L11",
+          "canvas_or_physical_pdf_page": 42,
+          "image_side": "L",
+          "main_column_from_right": 11,
+          "main_reading": "凡占失物以體為主用為所失之物體尅用可尋遲",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "42-L12",
+          "canvas_or_physical_pdf_page": 42,
+          "image_side": "L",
+          "main_column_from_right": 12,
+          "main_reading": "得用尅體必不可尋體生用物必難見用生體物必",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R01",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 1,
+          "main_reading": "易尋體用比和物終不失又以變卦為物之所在如",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R02",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 2,
+          "main_reading": "變卦是乾則覔於西北方或公廨之所或樓閣之處",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R03",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 3,
+          "main_reading": "或金石之傍或圓器之間或高亢之地變卦是坤則",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R04",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 4,
+          "main_reading": "覔於西南方或田野之地或倉廩之際或稼穡之場",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R05",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 5,
+          "main_reading": "或土窖藏穴之中或瓦器方器之內震卦則覔於東",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R06",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 6,
+          "main_reading": "方或林木之所或叢棘之中或鐘鼓之傍或閙市之",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R07",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 7,
+          "main_reading": "內或大途之傍巽卦則覔於東南方或山林之所或",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R08",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 8,
+          "main_reading": "寺觀之地或蔬菜之園或舟車之間或木器之內坎",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R09",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 9,
+          "main_reading": "卦則覔於北方尋於水畔或溪澗溝瀆之所或井泉",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。",
+            "glyph_note": "官方原尺寸细部另外重取并实读：溝后瀆，井后泉；旁トク、セン形仅作局部辅助，不从另一册填补。"
+          }
+        },
+        {
+          "locator": "43-R10",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 10,
+          "main_reading": "池沼之傍或醋酒之間或魚塩之地離卦則覔於南",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R11",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 11,
+          "main_reading": "方或尋於乾燥之地或在庖厨之際或爐竈之傍或",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-R12",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "R",
+          "main_column_from_right": 12,
+          "main_reading": "文書之側或在於明窓之下或藏於孔穴之間或潛",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-L01",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "L",
+          "main_column_from_right": 1,
+          "main_reading": "於烟火之邊艮卦則覔於東北方或山林之內或近",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-L02",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "L",
+          "main_column_from_right": 2,
+          "main_reading": "門戶之內或近路途或近石傍或藏土穴兊卦則尋",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-L03",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "L",
+          "main_column_from_right": 3,
+          "main_reading": "於西方或居澤畔或敗垣破壁之所或廢池缺沼之",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        },
+        {
+          "locator": "43-L04",
+          "canvas_or_physical_pdf_page": 43,
+          "image_side": "L",
+          "main_column_from_right": 4,
+          "main_reading": "際",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色片假名状小字、返读符和句读符可见；未逐一全录或计数。"
+          }
+        }
+      ],
+      "continuous_main_reading_with_slots": "凡占失物以體為主用為所失之物體尅用可尋遲得用尅體必不可尋體生用物必難見用生體物必易尋體用比和物終不失又以變卦為物之所在如變卦是乾則覔於西北方或公廨之所或樓閣之處或金石之傍或圓器之間或高亢之地變卦是坤則覔於西南方或田野之地或倉廩之際或稼穡之場或土窖藏穴之中或瓦器方器之內震卦則覔於東方或林木之所或叢棘之中或鐘鼓之傍或閙市之內或大途之傍巽卦則覔於東南方或山林之所或寺觀之地或蔬菜之園或舟車之間或木器之內坎卦則覔於北方尋於水畔或溪澗溝瀆之所或井泉池沼之傍或醋酒之間或魚塩之地離卦則覔於南方或尋於乾燥之地或在庖厨之際或爐竈之傍或文書之側或在於明窓之下或藏於孔穴之間或潛於烟火之邊艮卦則覔於東北方或山林之內或近門戶之內或近路途或近石傍或藏土穴兊卦則尋於西方或居澤畔或敗垣破壁之所或廢池缺沼之際",
+      "annotations_complete": false
+    },
+    {
+      "key": "keio",
+      "source_id": "MH-S-0036",
+      "holder": "慶應義塾図書館",
+      "call_number": "132X@32/4@1",
+      "current_image_read": true,
+      "full_principal_text_range_reviewed": true,
+      "unqualified_complete_diplomatic_edition": false,
+      "heading_reading": "失物占第十五",
+      "heading_locator": "34-R04",
+      "body_start": "34-R05 凡",
+      "body_end": "34-L08 際",
+      "following_heading": "疾病占第十六",
+      "following_heading_locator": "34-L09",
+      "upper_seam": {
+        "locator": "34-R03",
+        "main_reading": "和則歡然相見矣",
+        "relation": "謁見末列，之后为34-R04失物题；题中字第的草写按第编码。"
+      },
+      "columns": [
+        {
+          "locator": "34-R05",
+          "canvas_or_physical_pdf_page": 34,
+          "image_side": "R",
+          "main_column_from_right": 5,
+          "main_reading": "凡占失物以体為主用為所失之物体克用可尋遲得用克体",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色细小训读符及朱色点、短线、小字可见；不将旁记并入主字，未全录朱墨训点。"
+          }
+        },
+        {
+          "locator": "34-R06",
+          "canvas_or_physical_pdf_page": 34,
+          "image_side": "R",
+          "main_column_from_right": 6,
+          "main_reading": "必不可尋体生用物必難見用生体必易尋体用比和物終不",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色细小训读符及朱色点、短线、小字可见；不将旁记并入主字，未全录朱墨训点。"
+          }
+        },
+        {
+          "locator": "34-R07",
+          "canvas_or_physical_pdf_page": 34,
+          "image_side": "R",
+          "main_column_from_right": 7,
+          "main_reading": "失又以變卦為物之所在如變卦見乾則覔於西北方或公廨",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色细小训读符及朱色点、短线、小字可见；不将旁记并入主字，未全录朱墨训点。"
+          }
+        },
+        {
+          "locator": "34-R08",
+          "canvas_or_physical_pdf_page": 34,
+          "image_side": "R",
+          "main_column_from_right": 8,
+          "main_reading": "之所或樓閣之處或金石之傍或圓器之間或高〔K01〕之地變卦",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色细小训读符及朱色点、短线、小字可见；不将旁记并入主字，未全录朱墨训点。"
+          }
+        },
+        {
+          "locator": "34-R09",
+          "canvas_or_physical_pdf_page": 34,
+          "image_side": "R",
+          "main_column_from_right": 9,
+          "main_reading": "是坤則覔於西南方或田野之地或倉廩之際或稼穡之場或",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色细小训读符及朱色点、短线、小字可见；不将旁记并入主字，未全录朱墨训点。"
+          }
+        },
+        {
+          "locator": "34-R10",
+          "canvas_or_physical_pdf_page": 34,
+          "image_side": "R",
+          "main_column_from_right": 10,
+          "main_reading": "土窖藏穴之中或瓦器方器之內震卦則覔於東方或〔K02〕木之",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色细小训读符及朱色点、短线、小字可见；不将旁记并入主字，未全录朱墨训点。"
+          }
+        },
+        {
+          "locator": "34-L01",
+          "canvas_or_physical_pdf_page": 34,
+          "image_side": "L",
+          "main_column_from_right": 1,
+          "main_reading": "所〔K03〕林之中或鐘鼓之傍或閙市之內或大途之傍巽卦則覔",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色细小训读符及朱色点、短线、小字可见；不将旁记并入主字，未全录朱墨训点。"
+          }
+        },
+        {
+          "locator": "34-L02",
+          "canvas_or_physical_pdf_page": 34,
+          "image_side": "L",
+          "main_column_from_right": 2,
+          "main_reading": "於東南方或山林之所或寺觀之地蔬果之園或舟車之間或",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色细小训读符及朱色点、短线、小字可见；不将旁记并入主字，未全录朱墨训点。"
+          }
+        },
+        {
+          "locator": "34-L03",
+          "canvas_or_physical_pdf_page": 34,
+          "image_side": "L",
+          "main_column_from_right": 3,
+          "main_reading": "木器之內坎卦則覔於北方尋於水畔或溪澗溝之所或井泉",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色细小训读符及朱色点、短线、小字可见；不将旁记并入主字，未全录朱墨训点。",
+            "glyph_note": "细部图可辨溝后直接之、无另一个瀆主字；井泉二主字可辨。"
+          }
+        },
+        {
+          "locator": "34-L04",
+          "canvas_or_physical_pdf_page": 34,
+          "image_side": "L",
+          "main_column_from_right": 4,
+          "main_reading": "池沼之傍或醋酒之間或魚塩之地離卦則覔於南方或尋於",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色细小训读符及朱色点、短线、小字可见；不将旁记并入主字，未全录朱墨训点。"
+          }
+        },
+        {
+          "locator": "34-L05",
+          "canvas_or_physical_pdf_page": 34,
+          "image_side": "L",
+          "main_column_from_right": 5,
+          "main_reading": "乾燥之地或在庖厨之際或爐竈之傍或文房之側或在於明",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色细小训读符及朱色点、短线、小字可见；不将旁记并入主字，未全录朱墨训点。"
+          }
+        },
+        {
+          "locator": "34-L06",
+          "canvas_or_physical_pdf_page": 34,
+          "image_side": "L",
+          "main_column_from_right": 6,
+          "main_reading": "窓之下或藏於孔穴之間或潛於烟火之邊艮卦則覔於東北",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色细小训读符及朱色点、短线、小字可见；不将旁记并入主字，未全录朱墨训点。"
+          }
+        },
+        {
+          "locator": "34-L07",
+          "canvas_or_physical_pdf_page": 34,
+          "image_side": "L",
+          "main_column_from_right": 7,
+          "main_reading": "方或山林之內或近門戶之內或近路途或近石傍或藏土穴",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色细小训读符及朱色点、短线、小字可见；不将旁记并入主字，未全录朱墨训点。",
+            "glyph_note": "藏后土字可辨；穴为宂形草写编码，保留原图，不改作荒。"
+          }
+        },
+        {
+          "locator": "34-L08",
+          "canvas_or_physical_pdf_page": 34,
+          "image_side": "L",
+          "main_column_from_right": 8,
+          "main_reading": "兊卦則尋於西方藏澤畔或敗垣破壁之所或廢池缺沼之際",
+          "notes": {
+            "principal_text": "逐列释读，疑槽与字形编码说明另见对应字段",
+            "minor_marks": "黑色细小训读符及朱色点、短线、小字可见；不将旁记并入主字，未全录朱墨训点。",
+            "glyph_note": "方后直接藏，无另一个或主字；藏非居。"
+          }
+        }
+      ],
+      "continuous_main_reading_with_slots": "凡占失物以体為主用為所失之物体克用可尋遲得用克体必不可尋体生用物必難見用生体必易尋体用比和物終不失又以變卦為物之所在如變卦見乾則覔於西北方或公廨之所或樓閣之處或金石之傍或圓器之間或高〔K01〕之地變卦是坤則覔於西南方或田野之地或倉廩之際或稼穡之場或土窖藏穴之中或瓦器方器之內震卦則覔於東方或〔K02〕木之所〔K03〕林之中或鐘鼓之傍或閙市之內或大途之傍巽卦則覔於東南方或山林之所或寺觀之地蔬果之園或舟車之間或木器之內坎卦則覔於北方尋於水畔或溪澗溝之所或井泉池沼之傍或醋酒之間或魚塩之地離卦則覔於南方或尋於乾燥之地或在庖厨之際或爐竈之傍或文房之側或在於明窓之下或藏於孔穴之間或潛於烟火之邊艮卦則覔於東北方或山林之內或近門戶之內或近路途或近石傍或藏土穴兊卦則尋於西方藏澤畔或敗垣破壁之所或廢池缺沼之際",
+      "annotations_complete": false
+    }
+  ],
+  "five_relation_comparison": [
+    {
+      "code": "T_CONTROLS_U",
+      "code_status": "研究对照标签，不是原书字串",
+      "witness_term": {
+        "ndl": "體尅用",
+        "kyushu": "體尅用",
+        "keio": "体克用"
+      },
+      "reading": {
+        "ndl": "可尋遲得",
+        "kyushu": "可尋遲得",
+        "keio": "可尋遲得"
+      },
+      "locators": {
+        "ndl": [
+          "42-L11",
+          "42-L12"
+        ],
+        "kyushu": [
+          "42-L11",
+          "42-L12"
+        ],
+        "keio": [
+          "34-R05"
+        ]
+      },
+      "semantic_limit": "可尋可指可寻求或可寻获；遲得表示得的延后。原段未为寻找启动、找到、取得实物提供操作定义，不能把两词唯一映射到现代事件节点。"
+    },
+    {
+      "code": "U_CONTROLS_T",
+      "witness_term": {
+        "ndl": "用尅體",
+        "kyushu": "用尅體",
+        "keio": "用克体"
+      },
+      "reading": {
+        "ndl": "必不可〔N01〕",
+        "kyushu": "必不可尋",
+        "keio": "必不可尋"
+      },
+      "locators": {
+        "ndl": [
+          "42-L12"
+        ],
+        "kyushu": [
+          "42-L12"
+        ],
+        "keio": [
+          "34-R05",
+          "34-R06"
+        ]
+      },
+      "semantic_limit": "NDL不可后一字折损保留槽；其他两册本字可核。不得据这一句推成现代不许启动搜寻的行为规定。"
+    },
+    {
+      "code": "T_GENERATES_U",
+      "witness_term": {
+        "ndl": "體生用",
+        "kyushu": "體生用",
+        "keio": "体生用"
+      },
+      "reading": {
+        "ndl": "物必難見",
+        "kyushu": "物必難見",
+        "keio": "物必難見"
+      },
+      "locators": {
+        "ndl": [
+          "42-L12"
+        ],
+        "kyushu": [
+          "42-L12"
+        ],
+        "keio": [
+          "34-R06"
+        ]
+      },
+      "semantic_limit": "難見的见物/寻见含义保留；不是已量化的发现概率或取回失败率。"
+    },
+    {
+      "code": "U_GENERATES_T",
+      "witness_term": {
+        "ndl": "用生體",
+        "kyushu": "用生體",
+        "keio": "用生体"
+      },
+      "reading": {
+        "ndl": "物必易尋",
+        "kyushu": "物必易尋",
+        "keio": "必易尋"
+      },
+      "locators": {
+        "ndl": [
+          "42-L12",
+          "43-R01"
+        ],
+        "kyushu": [
+          "42-L12",
+          "43-R01"
+        ],
+        "keio": [
+          "34-R06"
+        ]
+      },
+      "semantic_limit": "庆应无刊本物字，主字较清楚；不得据省字认意义改变或直接传抄方向。"
+    },
+    {
+      "code": "T_U_BIHE",
+      "witness_term": {
+        "ndl": "體用比和",
+        "kyushu": "體用比和",
+        "keio": "体用比和"
+      },
+      "reading": {
+        "ndl": "物終不失",
+        "kyushu": "物終不失",
+        "keio": "物終不失"
+      },
+      "locators": {
+        "ndl": [
+          "43-R01"
+        ],
+        "kyushu": [
+          "43-R01"
+        ],
+        "keio": [
+          "34-R06",
+          "34-R07"
+        ]
+      },
+      "semantic_limit": "终不失是原文状态断语，不等于规定某时限内寻得或取回。"
+    }
+  ],
+  "eight_direction_place_comparison": [
+    {
+      "trigram_reading": "乾",
+      "direction_reading": "西北",
+      "ndl_locator": "43-R02–R03",
+      "kyushu_locator": "43-R02–R03",
+      "keio_locator": "34-R07–R08",
+      "ndl_place_readings": [
+        "公廨之所",
+        "樓閣之處",
+        "金石之傍",
+        "圓器之間",
+        "高亢之地"
+      ],
+      "kyushu_place_readings": [
+        "公廨之所",
+        "樓閣之處",
+        "金石之傍",
+        "圓器之間",
+        "高亢之地"
+      ],
+      "keio_place_readings": [
+        "公廨之所",
+        "樓閣之處",
+        "金石之傍",
+        "圓器之間",
+        "高〔K01〕之地"
+      ],
+      "note": "刊本變卦是乾，庆应變卦見乾；高后字保留疑槽。"
+    },
+    {
+      "trigram_reading": "坤",
+      "direction_reading": "西南",
+      "ndl_locator": "43-R03–R05",
+      "kyushu_locator": "43-R03–R05",
+      "keio_locator": "34-R08–R10",
+      "ndl_place_readings": [
+        "田野之地",
+        "倉廩之際",
+        "稼穡之場",
+        "土窖藏穴之中",
+        "瓦器方器之內"
+      ],
+      "kyushu_place_readings": [
+        "田野之地",
+        "倉廩之際",
+        "稼穡之場",
+        "土窖藏穴之中",
+        "瓦器方器之內"
+      ],
+      "keio_place_readings": [
+        "田野之地",
+        "倉廩之際",
+        "稼穡之場",
+        "土窖藏穴之中",
+        "瓦器方器之內"
+      ],
+      "note": "器、穴等行草按释读编码；不拆成现代独占空间标签。"
+    },
+    {
+      "trigram_reading": "震",
+      "direction_reading": "東",
+      "ndl_locator": "43-R05–R07",
+      "kyushu_locator": "43-R05–R07",
+      "keio_locator": "34-R10–34-L01",
+      "ndl_place_readings": [
+        "林木之所",
+        "叢棘之中",
+        "鐘鼓之傍",
+        "閙市之內",
+        "大途之傍"
+      ],
+      "kyushu_place_readings": [
+        "林木之所",
+        "叢棘之中",
+        "鐘鼓之傍",
+        "閙市之內",
+        "大途之傍"
+      ],
+      "keio_place_readings": [
+        "〔K02〕木之所",
+        "〔K03〕林之中",
+        "鐘鼓之傍",
+        "閙市之內",
+        "大途之傍"
+      ],
+      "note": "庆应之所后未见独立或字；两个植物词首字未定，不能定为树木/荒林或宣称与刊本同字。"
+    },
+    {
+      "trigram_reading": "巽",
+      "direction_reading": "東南",
+      "ndl_locator": "43-R07–R08",
+      "kyushu_locator": "43-R07–R08",
+      "keio_locator": "34-L01–L03",
+      "ndl_place_readings": [
+        "山林之所",
+        "寺觀之地",
+        "蔬菜之園",
+        "舟車之間",
+        "木器之內"
+      ],
+      "kyushu_place_readings": [
+        "山林之所",
+        "寺觀之地",
+        "蔬菜之園",
+        "舟車之間",
+        "木器之內"
+      ],
+      "keio_place_readings": [
+        "山林之所",
+        "寺觀之地",
+        "蔬果之園",
+        "舟車之間",
+        "木器之內"
+      ],
+      "note": "庆应地后直接蔬果，未见独立或字；蔬果/蔬菜为可辨异文。"
+    },
+    {
+      "trigram_reading": "坎",
+      "direction_reading": "北",
+      "ndl_locator": "43-R08–R10",
+      "kyushu_locator": "43-R08–R10",
+      "keio_locator": "34-L03–L04",
+      "ndl_place_readings": [
+        "水畔",
+        "溪澗溝瀆之所",
+        "井泉池沼之傍",
+        "醋酒之間",
+        "魚塩之地"
+      ],
+      "kyushu_place_readings": [
+        "水畔",
+        "溪澗溝瀆之所",
+        "井泉池沼之傍",
+        "醋酒之間",
+        "魚塩之地"
+      ],
+      "keio_place_readings": [
+        "水畔",
+        "溪澗溝之所",
+        "井泉池沼之傍",
+        "醋酒之間",
+        "魚塩之地"
+      ],
+      "note": "庆应溝后直接之，不补瀆；井泉二字经细部图实读。"
+    },
+    {
+      "trigram_reading": "離",
+      "direction_reading": "南",
+      "ndl_locator": "43-R10–43-L01",
+      "kyushu_locator": "43-R10–43-L01",
+      "keio_locator": "34-L04–L06",
+      "ndl_place_readings": [
+        "乾燥之地",
+        "庖厨之際",
+        "爐竈之傍",
+        "文書之側",
+        "明窓之下",
+        "孔穴之間",
+        "烟火之邊"
+      ],
+      "kyushu_place_readings": [
+        "乾燥之地",
+        "庖厨之際",
+        "爐竈之傍",
+        "文書之側",
+        "明窓之下",
+        "孔穴之間",
+        "烟火之邊"
+      ],
+      "keio_place_readings": [
+        "乾燥之地",
+        "庖厨之際",
+        "爐竈之傍",
+        "文房之側",
+        "明窓之下",
+        "孔穴之間",
+        "烟火之邊"
+      ],
+      "note": "文房/文書可辨；在、於、藏、潛等原串保存在逐列全文，列表不充当逐字代本。"
+    },
+    {
+      "trigram_reading": "艮",
+      "direction_reading": "東北",
+      "ndl_locator": "43-L01–L02",
+      "kyushu_locator": "43-L01–L02",
+      "keio_locator": "34-L06–L07",
+      "ndl_place_readings": [
+        "山林之內",
+        "近門戶之內",
+        "近路途",
+        "近石傍",
+        "藏土穴"
+      ],
+      "kyushu_place_readings": [
+        "山林之內",
+        "近門戶之內",
+        "近路途",
+        "近石傍",
+        "藏土穴"
+      ],
+      "keio_place_readings": [
+        "山林之內",
+        "近門戶之內",
+        "近路途",
+        "近石傍",
+        "藏土穴"
+      ],
+      "note": "庆应土字可核；穴为宂形草写的释读编码，保存图形限制，不改成荒。"
+    },
+    {
+      "trigram_reading": "兊",
+      "direction_reading": "西",
+      "ndl_locator": "43-L02–L04",
+      "kyushu_locator": "43-L02–L04",
+      "keio_locator": "34-L08",
+      "ndl_place_readings": [
+        "或居澤畔",
+        "或敗垣破壁之所",
+        "或廢池缺沼之際"
+      ],
+      "kyushu_place_readings": [
+        "或居澤畔",
+        "或敗垣破壁之所",
+        "或廢池缺沼之際"
+      ],
+      "keio_place_readings": [
+        "藏澤畔",
+        "或敗垣破壁之所",
+        "或廢池缺沼之際"
+      ],
+      "note": "庆应於西方后直接藏，刊本为或居；庆应池、缺、沼主字可辨，不按文明废井反填。"
+    }
+  ],
+  "confirmed_and_qualified_comparisons": [
+    {
+      "id": "V01",
+      "topic": "原题数码",
+      "ndl": "失物占第十四",
+      "kyushu": "失物占第十四",
+      "keio": "失物占第十五",
+      "status": "本轮原图可核；原题号不是本研究对齐序号"
+    },
+    {
+      "id": "V02",
+      "topic": "用生体条件",
+      "ndl": "用生體物必易尋",
+      "kyushu": "用生體物必易尋",
+      "keio": "用生体必易尋",
+      "status": "庆应少物，未加补字"
+    },
+    {
+      "id": "V03",
+      "topic": "乾条引导字",
+      "ndl": "如變卦是乾",
+      "kyushu": "如變卦是乾",
+      "keio": "如變卦見乾",
+      "status": "本轮细部可核；不是将見按刊本改是"
+    },
+    {
+      "id": "V04",
+      "topic": "巽蔬词",
+      "ndl": "或蔬菜之園",
+      "kyushu": "或蔬菜之園",
+      "keio": "蔬果之園",
+      "status": "菜/果及庆应无独立或字可见；不能由此单独决定异文方向"
+    },
+    {
+      "id": "V05",
+      "topic": "坎水道列举",
+      "ndl": "溪澗溝瀆之所",
+      "kyushu": "溪澗溝瀆之所",
+      "keio": "溪澗溝之所",
+      "status": "庆应无瀆，细部图确认溝后直接之"
+    },
+    {
+      "id": "V06",
+      "topic": "離文物场所",
+      "ndl": "文書之側",
+      "kyushu": "文書之側",
+      "keio": "文房之側",
+      "status": "本轮可辨，不作同义强合"
+    },
+    {
+      "id": "V07",
+      "topic": "兊澤畔前词",
+      "ndl": "於西方或居澤畔",
+      "kyushu": "於西方或居澤畔",
+      "keio": "於西方藏澤畔",
+      "status": "庆应藏可核，且无或；保留动词与连词区别"
+    },
+    {
+      "id": "V08",
+      "topic": "震第二处所前连词",
+      "ndl": "之所或叢棘之中",
+      "kyushu": "之所或叢棘之中",
+      "keio": "之所〔K03〕林之中",
+      "status": "庆应未见独立或主字，K03本字仍不定，不以删字理论解释"
+    },
+    {
+      "id": "V09",
+      "topic": "公廨/公榭",
+      "ndl": "公廨之所或樓閣之處",
+      "kyushu": "公廨之所或樓閣之處",
+      "keio": "公廨之所或樓閣之處",
+      "status": "三个既登记实物本段均可释读公廨；只加本段见证支持，不裁通行电子公榭由哪一层产生"
+    }
+  ],
+  "unresolved_character_slots": [
+    {
+      "id": "N01",
+      "witness": "ndl",
+      "locator": "42-L12，必不可之后",
+      "candidates": [
+        "尋"
+      ],
+      "status": "temporarily_read_from_incomplete_glyph",
+      "visible_fact": "字位跨纸面折损/磨损区，上下残笔可见；正文保留槽，不称完整字形。",
+      "evidence": [
+        "ndl-42-title-relations.jpg"
+      ],
+      "not_filled_from_other_witness": true
+    },
+    {
+      "id": "K01",
+      "witness": "keio",
+      "locator": "34-R08，高之后",
+      "candidates": [
+        "亢",
+        "元"
+      ],
+      "status": "unresolved_graphic_reading",
+      "visible_fact": "上部两短横/点横与下部儿形相近；本轮不由刊本高亢倒填。",
+      "evidence": [
+        "keio-detail-r8.png"
+      ],
+      "not_filled_from_other_witness": true
+    },
+    {
+      "id": "K02",
+      "witness": "keio",
+      "locator": "34-R10，東方或之后、木之前",
+      "candidates": [
+        "林",
+        "材",
+        "樹"
+      ],
+      "status": "unresolved_graphic_reading",
+      "visible_fact": "木旁可见；首字右半的草写未能无疑区分。既有树木暂读不作为本轮定字。",
+      "evidence": [
+        "keio-detail-r10.png"
+      ],
+      "not_filled_from_other_witness": true
+    },
+    {
+      "id": "K03",
+      "witness": "keio",
+      "locator": "34-L01，所之后、林之前",
+      "candidates": [
+        "叢",
+        "荒"
+      ],
+      "status": "unresolved_graphic_reading",
+      "visible_fact": "为一个复杂草写主字，后接林；不得据刊本叢棘默补叢或棘。",
+      "evidence": [
+        "keio-detail-l1.png"
+      ],
+      "not_filled_from_other_witness": true
+    }
+  ],
+  "additional_graphic_observations": [
+    {
+      "witness": "keio",
+      "locator": "34-L03",
+      "reading": "溪澗溝之所或井泉",
+      "status": "细部可辨，溝后没有瀆主字，井泉两主字可读",
+      "evidence": "keio-detail-l3.png"
+    },
+    {
+      "witness": "keio",
+      "locator": "34-L07",
+      "reading": "藏土穴",
+      "status": "土清楚；末字作穴的行草编码，其宂形写法保存，不称印刷体同形",
+      "evidence": "keio-detail-l7.png"
+    },
+    {
+      "witness": "keio",
+      "locator": "34-L08",
+      "reading": "藏澤畔／廢池缺沼",
+      "status": "主字可辨；所用藏字在本列可与34-L07藏字对看",
+      "evidence": "keio-detail-l8.png"
+    },
+    {
+      "witness": "ndl",
+      "locator": "43-R09，溝之后；井之后",
+      "reading": "瀆／泉",
+      "status": "本轮官方原尺寸区域图实读，溝后主字释读瀆，旁トク形训读辅助；井后泉可辨。不将这两个字改作濱或按其他册补。",
+      "evidence": "ndl-43-water-official.jpg"
+    },
+    {
+      "witness": "kyushu",
+      "locator": "43-R09，溝之后；井之后",
+      "reading": "瀆／泉",
+      "status": "本轮官方原尺寸区域图实读，溝后瀆及旁トク形可辨；井后泉有上白下水字形、旁セン形。原书印笔和旁记保留，不称其他小符全录。",
+      "evidence": "kyushu-43-water-official.jpg"
+    }
+  ],
+  "endpoint_and_reference_analysis": {
+    "body_role": "三册起句均以體/体為主，用為所失之物；此处用指失物角色。",
+    "literal_yonggua": "本段有用、體用等主字；不把释义中用卦一词冒充原段处处有用卦二字。",
+    "changed_hexagram_reference": "三册均有又以變卦為物之所在；变卦后续引入八经卦名和八方向。",
+    "scope_of_reference": "该指称不自行给出六爻变卦上/下经卦的选择法，也未列多个候选如何合并。B152侧选择及同侧/跨侧组合悬题不据此关闭。",
+    "endpoint_words": [
+      "可尋",
+      "遲得",
+      "必不可尋（NDL尋位折损）",
+      "難見",
+      "易尋",
+      "終不失",
+      "覔於",
+      "尋於"
+    ],
+    "qiu_word": "所界定失物主文未见求字；上缝謁見的得字不并入失物段。",
+    "return_endpoint": "未见另设找到后能否取回的条件条款；不得将得直接唯一归为现代找到或取回。",
+    "reading_not_prediction": "八方及处所为所见文本中的类象列举；未见观测原点、真北/磁北、搜索半径或实际失物反馈，不输出现实定位。",
+    "alternative_structure": "保留或与各处所的原串；研究列表不把所有谓词强改成互斥标签或共同必要条件。"
+  },
+  "inheritance": {
+    "B152": "已读环境候选与372/23808旧计算；本批不复算、不重计，不以新三册全文消除有限标签的选择性。",
+    "B497": "已读公廨/公榭历史语境及证据勘误；本批补三个既有实物的失物局部支持，不重计旧辞书或历史建筑背景。",
+    "MH-Q-0075": "寻找/找到/取回的分离为现代分析层；原文词义候选保留，不作唯一事件映射。",
+    "wenming": "无新可用原图或可证访问变化，本批不再循环失败入口；B944七标题与此前已核专题继续保留。"
+  },
+  "next_package_proposal": {
+    "batch": "B951",
+    "title": "三册疾病全文、药医与痊危期限措辞比较包",
+    "basis": "B944位置表疾病三册full_section_text_collated为false；B945–949实际新全文包为待人/行人、出行/謁見、求谋/求财/交易、入学/求名、家宅/婚姻，B950为失物，未以这些包冒充疾病全段对校。",
+    "minimum_old_pages": 6,
+    "targets": [
+      {
+        "source_id": "MH-S-2418",
+        "canvases": [
+          43,
+          44
+        ],
+        "heading": "43-L05 疾病占第十五",
+        "start": "43-L06 凡占疾病",
+        "stop_before": "44-L04 官訟占第十六",
+        "candidate_last_column": "44-L03，终字本批未核，须现场定",
+        "urls": [
+          "https://dl.ndl.go.jp/api/iiif/14488297/R0000043/full/4000,/0/default.jpg",
+          "https://dl.ndl.go.jp/api/iiif/14488297/R0000044/full/4000,/0/default.jpg"
+        ]
+      },
+      {
+        "source_id": "MH-S-2416",
+        "canvases": [
+          43,
+          44
+        ],
+        "heading": "43-L05 疾病占第十五",
+        "start": "43-L06 凡占疾病",
+        "stop_before": "44-L04 官訟占第十六",
+        "candidate_last_column": "44-L03，终字本批未核，须现场定",
+        "urls": [
+          "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330451.tiff/full/2800,/0/default.jpg",
+          "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330452.tiff/full/2800,/0/default.jpg"
+        ]
+      },
+      {
+        "source_id": "MH-S-0036",
+        "physical_pdf_pages": [
+          34,
+          35
+        ],
+        "zero_based_page_indices": [
+          33,
+          34
+        ],
+        "heading": "34-L09 疾病占第十六",
+        "start": "34-L10 凡占疾病",
+        "stop_before": "35-L08 官訟占第十七",
+        "candidate_last_column": "35-L07，终字本批未核，须现场定",
+        "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf"
+      }
+    ],
+    "work": [
+      "原题、正文起讫及主字/旁记分层，逐列全文与可辨异文。",
+      "依实际原文审计病人/病证/药医角色、服药有无效、痊危与期限等用语；不把古籍医卜断语当医学证据。",
+      "继承此前疾病与体用研究，先定向查重，旧形式运算和合成探针不重做、不重计。",
+      "文明仅在真实可用原图或可证访问条件变化时加入，不循环已失败入口。",
+      "完成独立审读、台账保全、提交及精确CI；本包未定字、训点及其他历史未决不自动关闭。"
+    ],
+    "not_claimed_read_in_B950": [
+      "NDL44",
+      "九州44",
+      "庆应35",
+      "疾病目标段完整全文"
+    ],
+    "carry_forward": [
+      "B950 N01及K01–K03、全训点",
+      "B949庆应成后小符",
+      "B948庆应17区及旧批疑字",
+      "B944文明七标题、目录/关西/1972影印/荊山序方向",
+      "《发微》、字声赋权、私人复读余项",
+      "四P0、软件冻结、人物B885与二三字B936条件门槛、完整历史NEXT"
+    ]
+  },
+  "critical_crops": [
+    {
+      "file": "ndl-42-title-relations.jpg",
+      "source": "ndl-42.jpg",
+      "crop_box": [
+        755,
+        780,
+        1260,
+        2420
+      ],
+      "size": [
+        505,
+        1640
+      ],
+      "sha256": "6ce9b4ed5c54405985dc115e1a7d1a290b76c32bd992e38af99bf9babe386979",
+      "path": "/workspace/scratch/50947910189f/research-b950/ndl-42-title-relations.jpg"
+    },
+    {
+      "file": "ndl-43-directions-seam.jpg",
+      "source": "ndl-43.jpg",
+      "crop_box": [
+        1440,
+        770,
+        3240,
+        2430
+      ],
+      "size": [
+        1800,
+        1660
+      ],
+      "sha256": "717a986d35189db95b9b015db4a274cb001d4cb52f58b8c7542d8ea652cc0382",
+      "path": "/workspace/scratch/50947910189f/research-b950/ndl-43-directions-seam.jpg"
+    },
+    {
+      "file": "kyushu-42-title-relations.jpg",
+      "source": "kyushu-42.jpg",
+      "crop_box": [
+        380,
+        340,
+        815,
+        1800
+      ],
+      "size": [
+        435,
+        1460
+      ],
+      "sha256": "b12d375f0771be878d7c478f6f9fed1f8f869479962db2379636b1ea23be67e2",
+      "path": "/workspace/scratch/50947910189f/research-b950/kyushu-42-title-relations.jpg"
+    },
+    {
+      "file": "kyushu-43-directions-seam.jpg",
+      "source": "kyushu-43.jpg",
+      "crop_box": [
+        970,
+        320,
+        2605,
+        1805
+      ],
+      "size": [
+        1635,
+        1485
+      ],
+      "sha256": "20b8229f93b62094fbeed7e68d9b8d039cde52b46f39e8f6ab5cbfb38ca52aff",
+      "path": "/workspace/scratch/50947910189f/research-b950/kyushu-43-directions-seam.jpg"
+    },
+    {
+      "file": "keio-34-right-title-relations.jpg",
+      "source": "keio-physical-34.png",
+      "crop_box": [
+        1930,
+        280,
+        3020,
+        2445
+      ],
+      "size": [
+        1090,
+        2165
+      ],
+      "sha256": "05fa033eb468a1d7fe31e6756894e4dc0263428baa4e3f8a5ba2ec534cdd4b8a",
+      "path": "/workspace/scratch/50947910189f/research-b950/keio-34-right-title-relations.jpg"
+    },
+    {
+      "file": "keio-34-left-directions-seam.jpg",
+      "source": "keio-physical-34.png",
+      "crop_box": [
+        280,
+        280,
+        1690,
+        2445
+      ],
+      "size": [
+        1410,
+        2165
+      ],
+      "sha256": "5d7fbb8236a396f3735cc9fcf83df47b7031ae7cdfb61b35171d5a9a4b493e4f",
+      "path": "/workspace/scratch/50947910189f/research-b950/keio-34-left-directions-seam.jpg"
+    }
+  ],
+  "boundaries": {
+    "checked": [
+      "本轮五图实际阅看",
+      "三册标题、主文起讫和上下接缝",
+      "全部五关系的主字范围",
+      "全部八方向及各处所范围",
+      "正文可辨异文与四个未定字槽",
+      "庆应見乾、文房、蔬果、溝后无瀆、方后直接藏等细部"
+    ],
+    "not_checked": [
+      "所有朱墨训点和细小旁记的逐一全录",
+      "古籍词义的独立训诂新研究",
+      "原始版本、同板或传承方向",
+      "对现实失物位置及预测效力的验证",
+      "B152侧选择及跨侧组合有效性",
+      "文明缺题新原图",
+      "下包疾病完整范围及终字"
+    ]
+  },
+  "verification": {
+    "json_and_column_joins": "本地JSON、逐列拼接与表项定位已核；精确提交检查待提交后执行。",
+    "targeted_ledger_preservation": {
+      "result": "PASS",
+      "checks": [
+        {
+          "file": "docs/SOURCE-REGISTRY-R1.json",
+          "rows": 2420,
+          "appended_fields": 3,
+          "all_previous_data_preserved": true
+        },
+        {
+          "file": "docs/OPEN-QUESTIONS-R1.json",
+          "rows": 89,
+          "appended_fields": 2,
+          "all_previous_data_preserved": true
+        }
+      ],
+      "source_count": 2420,
+      "open_question_count": 89,
+      "P0_unchanged": [
+        "MH-Q-0001",
+        "MH-Q-0064",
+        "MH-Q-0065",
+        "MH-Q-0066"
+      ]
+    },
+    "exact_commit_ci": "query_after_publication_no_embedded_future_pass_claim",
+    "software_changes": 0,
+    "predictive_validation": 0,
+    "asset_hashes": {
+      "result": "PASS",
+      "unique_assets": 24,
+      "network_images": 6,
+      "derived_images": 17,
+      "reused_pdf": 1,
+      "historical_pages": 5
+    }
+  },
+  "visual_read_records": [
+    {
+      "file": "ndl-42.jpg",
+      "sha256": "f048a8f1a2b576475c315cf14562fcf2f7a71eb4bc3bc99414c7628b89b8e6c3",
+      "actually_viewed": true,
+      "method": "tools.view_image整图和目标局部实际返回并阅看",
+      "read_scope": "本批失物目标及上下接缝；非全页其他专题全文审读"
+    },
+    {
+      "file": "ndl-43.jpg",
+      "sha256": "134a3e31c0c6e81a2218f8f7725653b434b64171a2dfb751f85e7252f20b1921",
+      "actually_viewed": true,
+      "method": "tools.view_image整图和目标局部实际返回并阅看",
+      "read_scope": "本批失物目标及上下接缝；非全页其他专题全文审读"
+    },
+    {
+      "file": "kyushu-42.jpg",
+      "sha256": "ace70dfe813f2822665d31b6cae59fc313f40674caab93079c946e22e91cc2f6",
+      "actually_viewed": true,
+      "method": "tools.view_image整图和目标局部实际返回并阅看",
+      "read_scope": "本批失物目标及上下接缝；非全页其他专题全文审读"
+    },
+    {
+      "file": "kyushu-43.jpg",
+      "sha256": "2928dd86d4d7cd25ed79fa5d85839cb1b14a9b198150c0c591e3a4e9737591c3",
+      "actually_viewed": true,
+      "method": "tools.view_image整图和目标局部实际返回并阅看",
+      "read_scope": "本批失物目标及上下接缝；非全页其他专题全文审读"
+    },
+    {
+      "file": "ndl-43-water-official.jpg",
+      "sha256": "e15ed9ed5aeab77c424bf1ce510dde839acfd7d2310d9259a22aec49192d0788",
+      "actually_viewed": true,
+      "method": "tools.view_image逐张成功返回并阅看",
+      "read_scope": "43-R09溪澗溝瀆、井泉的原尺寸细部；同页细部，不加新页计数"
+    },
+    {
+      "file": "kyushu-43-water-official.jpg",
+      "sha256": "1210fade20821243624144612799f2f60a31155518ff37a71ca48af25041140f",
+      "actually_viewed": true,
+      "method": "tools.view_image逐张成功返回并阅看",
+      "read_scope": "43-R09溪澗溝瀆、井泉的原尺寸细部；同页细部，不加新页计数"
+    },
+    {
+      "file": "keio-physical-34-preview.jpg",
+      "actually_viewed": true,
+      "method": "tools.view_image 2400px预览及两个完整目标局部、七细部成功显示",
+      "read_scope": "物理34失物主文全范围及接缝",
+      "source_render": "keio-physical-34.png",
+      "original_png_first_view_succeeded": false,
+      "pdf_current_network_retrieval": false
+    }
+  ],
+  "official_detail_retrieval_receipts": [
+    {
+      "file": "ndl-43-water-official.jpg",
+      "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000043/4200,3100,500,1300/full/0/default.jpg",
+      "status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 249128,
+      "sha256": "e15ed9ed5aeab77c424bf1ce510dde839acfd7d2310d9259a22aec49192d0788",
+      "retrieved_utc": "2026-12-26T04:42:27.743574+00:00",
+      "new_page": false
+    },
+    {
+      "file": "kyushu-43-water-official.jpg",
+      "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330451.tiff/4050,2450,500,1800/max/0/default.jpg",
+      "status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 284774,
+      "sha256": "1210fade20821243624144612799f2f60a31155518ff37a71ca48af25041140f",
+      "retrieved_utc": "2026-12-26T04:42:27.538087+00:00",
+      "new_page": false
+    }
+  ],
+  "next": "B951推进三册疾病全文、药医与痊危期限措辞比较包：实读NDL43–44、九州43–44、庆应物理34–35六幅旧图，核原题、主文逐列和旁记层、上下接缝。NDL/九州43左5题、左6起，至44左4官訟题前；庆应34左9题、左10起，至35左8官訟题前；预计终列分别44左3与35左7，终字须现场核定。依实际原文审计病人/病证/药医角色、服药有无效、痊危与期候等措辞，先定向继承旧专题及查重，不重做旧形式运算或合成探针，不把古籍医卜断语当医学证据。文明仅在真实可用原图或可证访问变化时加入，否则保留B944七标题及旧专题。完成独立审读、台账保全、提交及精确CI。B950 N01折损、K01–K03疑字与全训点、B949庆应成后小符、B948庆应17区及旧批疑字保持；目录/关西/1972影印/荊山序方向、《发微》、字声赋权、私人复读余项、四P0开放，人物依B885、二三字依B936条件重开，完整历史NEXT保留，软件不解冻。",
+  "append_proposal_file": "/workspace/scratch/50947910189f/research-b950/B950-UPDATES-PROPOSAL.json",
+  "derived_image_manifest": {
+    "path": "/workspace/scratch/50947910189f/research-b950/derived-image-manifest.json",
+    "sha256": "8b11326f9dae71bed9b74b24f6eb49f42b13115ebe4145519d66e93c9e4f0af8",
+    "entries": [
+      {
+        "file": "ndl-42-title-relations.jpg",
+        "source": "ndl-42.jpg",
+        "crop_box": [
+          755,
+          780,
+          1260,
+          2420
+        ],
+        "size": [
+          505,
+          1640
+        ],
+        "sha256": "6ce9b4ed5c54405985dc115e1a7d1a290b76c32bd992e38af99bf9babe386979",
+        "source_sha256": "f048a8f1a2b576475c315cf14562fcf2f7a71eb4bc3bc99414c7628b89b8e6c3",
+        "bytes": 312933,
+        "actually_viewed": true
+      },
+      {
+        "file": "ndl-43-directions-seam.jpg",
+        "source": "ndl-43.jpg",
+        "crop_box": [
+          1440,
+          770,
+          3240,
+          2430
+        ],
+        "size": [
+          1800,
+          1660
+        ],
+        "sha256": "717a986d35189db95b9b015db4a274cb001d4cb52f58b8c7542d8ea652cc0382",
+        "source_sha256": "134a3e31c0c6e81a2218f8f7725653b434b64171a2dfb751f85e7252f20b1921",
+        "bytes": 1146129,
+        "actually_viewed": true
+      },
+      {
+        "file": "kyushu-42-title-relations.jpg",
+        "source": "kyushu-42.jpg",
+        "crop_box": [
+          380,
+          340,
+          815,
+          1800
+        ],
+        "size": [
+          435,
+          1460
+        ],
+        "sha256": "b12d375f0771be878d7c478f6f9fed1f8f869479962db2379636b1ea23be67e2",
+        "source_sha256": "ace70dfe813f2822665d31b6cae59fc313f40674caab93079c946e22e91cc2f6",
+        "bytes": 210902,
+        "actually_viewed": true
+      },
+      {
+        "file": "kyushu-43-directions-seam.jpg",
+        "source": "kyushu-43.jpg",
+        "crop_box": [
+          970,
+          320,
+          2605,
+          1805
+        ],
+        "size": [
+          1635,
+          1485
+        ],
+        "sha256": "20b8229f93b62094fbeed7e68d9b8d039cde52b46f39e8f6ab5cbfb38ca52aff",
+        "source_sha256": "2928dd86d4d7cd25ed79fa5d85839cb1b14a9b198150c0c591e3a4e9737591c3",
+        "bytes": 798483,
+        "actually_viewed": true
+      },
+      {
+        "file": "keio-34-right-title-relations.jpg",
+        "source": "keio-physical-34.png",
+        "crop_box": [
+          1930,
+          280,
+          3020,
+          2445
+        ],
+        "size": [
+          1090,
+          2165
+        ],
+        "sha256": "05fa033eb468a1d7fe31e6756894e4dc0263428baa4e3f8a5ba2ec534cdd4b8a",
+        "source_sha256": "5bbed6c3e466422f217ad360d700ff23bc917ad1202c40bb532ece2f846a5ee4",
+        "bytes": 416202,
+        "actually_viewed": true
+      },
+      {
+        "file": "keio-34-left-directions-seam.jpg",
+        "source": "keio-physical-34.png",
+        "crop_box": [
+          280,
+          280,
+          1690,
+          2445
+        ],
+        "size": [
+          1410,
+          2165
+        ],
+        "sha256": "5d7fbb8236a396f3735cc9fcf83df47b7031ae7cdfb61b35171d5a9a4b493e4f",
+        "source_sha256": "5bbed6c3e466422f217ad360d700ff23bc917ad1202c40bb532ece2f846a5ee4",
+        "bytes": 561314,
+        "actually_viewed": true
+      },
+      {
+        "file": "keio-detail-r7.png",
+        "source": "keio-physical-34.png",
+        "crop_box": [
+          2360,
+          1020,
+          2520,
+          1900
+        ],
+        "sha256": "85a921cccf15e2dfa0b577081694090078add60849c358d6020a88ecdd46c34e",
+        "source_sha256": "5bbed6c3e466422f217ad360d700ff23bc917ad1202c40bb532ece2f846a5ee4",
+        "bytes": 127841,
+        "size": [
+          160,
+          880
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "keio-detail-r8.png",
+        "source": "keio-physical-34.png",
+        "crop_box": [
+          2200,
+          1720,
+          2370,
+          2450
+        ],
+        "sha256": "f68def5cb62fe145cd1813fa3a6588841862544de2696ec55e31c4e554fca8ed",
+        "source_sha256": "5bbed6c3e466422f217ad360d700ff23bc917ad1202c40bb532ece2f846a5ee4",
+        "bytes": 110568,
+        "size": [
+          170,
+          730
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "keio-detail-r10.png",
+        "source": "keio-physical-34.png",
+        "crop_box": [
+          1935,
+          1780,
+          2095,
+          2450
+        ],
+        "sha256": "27b5a830ba03a5655ab615b7af167843c2f4e85f93da7a403240b319370bbf4a",
+        "source_sha256": "5bbed6c3e466422f217ad360d700ff23bc917ad1202c40bb532ece2f846a5ee4",
+        "bytes": 86576,
+        "size": [
+          160,
+          670
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "keio-detail-l1.png",
+        "source": "keio-physical-34.png",
+        "crop_box": [
+          1480,
+          275,
+          1675,
+          850
+        ],
+        "sha256": "4e83d79913806d2805c5cf5f2f18ad911ef78259507e6306fc368caede8e218f",
+        "source_sha256": "5bbed6c3e466422f217ad360d700ff23bc917ad1202c40bb532ece2f846a5ee4",
+        "bytes": 86372,
+        "size": [
+          195,
+          575
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "keio-detail-l3.png",
+        "source": "keio-physical-34.png",
+        "crop_box": [
+          1180,
+          1250,
+          1375,
+          2450
+        ],
+        "sha256": "ac22ffbe406ce1cd19bc24d13e5a8c3f31e62d196a1c99b7f693a0b6e509c435",
+        "source_sha256": "5bbed6c3e466422f217ad360d700ff23bc917ad1202c40bb532ece2f846a5ee4",
+        "bytes": 203232,
+        "size": [
+          195,
+          1200
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "keio-detail-l7.png",
+        "source": "keio-physical-34.png",
+        "crop_box": [
+          575,
+          2020,
+          770,
+          2450
+        ],
+        "sha256": "0ff8000ab0fce3dc671b0b6a46a4a31ab8b97fb6a46518a8b1f7e7a183fd85f4",
+        "source_sha256": "5bbed6c3e466422f217ad360d700ff23bc917ad1202c40bb532ece2f846a5ee4",
+        "bytes": 82359,
+        "size": [
+          195,
+          430
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "keio-detail-l8.png",
+        "source": "keio-physical-34.png",
+        "crop_box": [
+          435,
+          285,
+          600,
+          2450
+        ],
+        "sha256": "1bf93fa26f69ebe94b1f7cc2ad1d4c6226035918e1ed7286e344f3b8d60b0170",
+        "source_sha256": "5bbed6c3e466422f217ad360d700ff23bc917ad1202c40bb532ece2f846a5ee4",
+        "bytes": 348209,
+        "size": [
+          165,
+          2165
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "ndl-detail-middle.jpg",
+        "source": "ndl-43.jpg",
+        "crop_box": [
+          2325,
+          780,
+          2600,
+          2400
+        ],
+        "sha256": "beea464729ad3ad1ee6228ba30cbe0eab7bc79561af11ecb1e3e607ff0a757bc",
+        "source_sha256": "134a3e31c0c6e81a2218f8f7725653b434b64171a2dfb751f85e7252f20b1921",
+        "bytes": 245332,
+        "size": [
+          275,
+          1620
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "kyushu-detail-middle.jpg",
+        "source": "kyushu-43.jpg",
+        "crop_box": [
+          1710,
+          345,
+          1915,
+          1800
+        ],
+        "sha256": "5298896f4db991cac3e2e21b99a69cf0d91b3b3b546078a3b1616aa1617de892",
+        "source_sha256": "2928dd86d4d7cd25ed79fa5d85839cb1b14a9b198150c0c591e3a4e9737591c3",
+        "bytes": 140424,
+        "size": [
+          205,
+          1455
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "keio-physical-34-preview.jpg",
+        "source": "keio-physical-34.png",
+        "operation": "PIL.thumbnail((2400,2400)), RGB JPEG quality=90",
+        "crop_box": null,
+        "sha256": "238396f19a6d70e51d23134e84f941993ae68742f060bcb28055e12f88c2a869",
+        "source_sha256": "5bbed6c3e466422f217ad360d700ff23bc917ad1202c40bb532ece2f846a5ee4",
+        "bytes": 773838,
+        "size": [
+          2400,
+          1734
+        ],
+        "actually_viewed": true
+      },
+      {
+        "file": "keio-physical-34.png",
+        "sha256": "5bbed6c3e466422f217ad360d700ff23bc917ad1202c40bb532ece2f846a5ee4",
+        "bytes": 6467487,
+        "size": [
+          3601,
+          2602
+        ],
+        "source": "/workspace/scratch/50947910189f/research-b949/keio.pdf",
+        "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+        "physical_pdf_page": 34,
+        "operation": "pdftoppm -f 34 -l 34 -r 240 -png -singlefile",
+        "direct_full_png_view_succeeded": false,
+        "page_visual_read_via_successful_preview_and_crops": true
+      }
+    ]
+  },
+  "stability": "研究子稿已最终稳定；此后不再写入，交root集成。",
+  "status": "full_principal_text_range_collated_with_declared_uncertainties",
+  "baseline": {
+    "head": "6ac160d59a97914a063c8c12c201ac8e2bc1f028",
+    "tree": "9e16ad05475eae455b1edfbe44cf1e8c56abe01d",
+    "state_blob": "ee2191474a1f336975fe1586699f40696d8a21b1",
+    "previous_audit": "docs/HOUSEHOLD-MARRIAGE-THREE-WITNESS-COLLATION-B949.json",
+    "main_PR3_merged_readback": true,
+    "exact_main_push_checks": [
+      {
+        "run_id": 51897280614,
+        "workflow": "Exact-head context recovery",
+        "conclusion": "success"
+      },
+      {
+        "run_id": 51897280641,
+        "workflow": "structure_and_browser",
+        "conclusion": "success"
+      }
+    ],
+    "checks_apply_to_baseline_not_B950": true
+  },
+  "root_independent_review": {
+    "actually_viewed": [
+      "keio-physical-34-preview.jpg",
+      "ndl-42-title-relations.jpg",
+      "ndl-43-directions-seam.jpg",
+      "kyushu-42-title-relations.jpg",
+      "kyushu-43-directions-seam.jpg",
+      "keio-34-right-title-relations.jpg",
+      "keio-34-left-directions-seam.jpg",
+      "keio-detail-r10.png",
+      "keio-detail-l1.png",
+      "keio-detail-l3.png",
+      "keio-detail-l7.png",
+      "keio-detail-l8.png",
+      "keio-detail-r8.png",
+      "ndl-43-water-official.jpg",
+      "kyushu-43-water-official.jpg"
+    ],
+    "same_assets_as_subtask": true,
+    "additional_historical_page_count": 0,
+    "new_independent_source_claim": false,
+    "verified": [
+      "三册标题、五关系断语、八方处所及接缝范围；可寻迟得不作唯一现代端点映射。",
+      "庆应少物、見乾、蔬果、文房、溝后直接之、方后直接藏；两刊本瀆及九州井泉经官方区域图复核。",
+      "N01折损及K01–K03不定槽保留；土穴末字按行草编码，不声称逐笔同形；全部旁记尚未全录。",
+      "變卦指称不裁上下经卦选择，B152与B497旧研究不重复计数。"
+    ],
+    "unsuccessful_display_attempts": [
+      "完整庆应PNG因显示输出限制被丢弃；成功预览及局部才记实读。",
+      "五张细部合并回传截断，不计整组已读；随后逐张重读成功。"
+    ]
+  },
+  "delivery_context": {
+    "authorization_date": "2026-12-26",
+    "authorized_target": "main",
+    "write_policy": "non_force_ref_update_with_expected_parent",
+    "prior_PR3_integrated_before_B950": true
+  }
+}

@@ -1,0 +1,611 @@
+{
+  "schema": "meihua-phonetic-channel-task-and-observation-identity-b344",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "cd869e2332e39f1078c783519552860ac1cbf3b1",
+    "tree": "534a86e92d368e2c32e69c5b0f8441b1bc3cf58c",
+    "ci": [
+      49330380590,
+      49330380470
+    ],
+    "recovery_job": 151797590731,
+    "bindings": 8,
+    "paths": 759,
+    "query": [
+      1094,
+      1309
+    ],
+    "next_digest_reported": "f533d36dc31698a8d238fa5fe635921322893d7da11522344b4714d8fe417c9c",
+    "next_digest_independently_recomputed": false
+  },
+  "priorDependencies": [
+    "B292",
+    "B293",
+    "B295",
+    "B296",
+    "B338",
+    "B339",
+    "B340",
+    "B341",
+    "B343"
+  ],
+  "images": [
+    {
+      "source": "MH-S-0004",
+      "index": 79,
+      "print": "卷二26",
+      "ref": "turn463785view4",
+      "scope": "叶音与拆字段相邻但分段",
+      "role": "target"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 81,
+      "print": "卷二28",
+      "ref": "turn489075view0",
+      "scope": "奥论前三反转及疾病句跨页",
+      "role": "prior_context_recheck"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 82,
+      "print": "卷二29",
+      "ref": "turn463785view1",
+      "scope": "棺例续、目论混合应详理",
+      "role": "prior_context_recheck"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 85,
+      "print": "卷二32",
+      "ref": "turn489075view3",
+      "scope": "静物归卦/不归卦、言语事绪",
+      "role": "target"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 86,
+      "print": "卷二33",
+      "ref": "turn489075view4",
+      "scope": "声源归卦、情感、五色不归卦而取五行",
+      "role": "target"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 87,
+      "print": "卷二34",
+      "ref": "turn463785view2",
+      "scope": "遗论反对机械重演古例，体用段开始",
+      "role": "prior_context_recheck"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 88,
+      "print": "卷二35",
+      "ref": "turn463785view3",
+      "scope": "用间制约及天气任务例",
+      "role": "prior_context_recheck"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 89,
+      "print": "卷二36",
+      "ref": "turn489075view1",
+      "scope": "旺衰及内外论跨页",
+      "role": "prior_context_recheck"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 90,
+      "print": "卷二37",
+      "ref": "turn489075view2",
+      "scope": "内外论具体四条件及动静",
+      "role": "prior_context_recheck"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 103,
+      "print": "卷三2",
+      "ref": "turn638196view1",
+      "scope": "序明叶音取音之辨",
+      "role": "target"
+    }
+  ],
+  "reads": [
+    {
+      "source": "MH-S-0006",
+      "loc": "卷一L176–190,273–277",
+      "ref": "turn638196view0"
+    },
+    {
+      "source": "MH-S-0006",
+      "loc": "卷二L190–196,489–495,512–599",
+      "refs": [
+        "turn907663view0",
+        "turn778265view2",
+        "turn463785view0"
+      ]
+    },
+    {
+      "source": "MH-S-0006",
+      "loc": "卷三L158–162",
+      "ref": "turn400303view0"
+    },
+    {
+      "source": "MH-S-0032",
+      "loc": "卷二L316–320",
+      "ref": "turn778265view0"
+    }
+  ],
+  "routes": [
+    {
+      "id": "R1",
+      "name": "物名叶音",
+      "required": [
+        "object_name",
+        "attested_sound_relation"
+      ],
+      "output": "semantic_candidate",
+      "source": "卷二26",
+      "scope": "实际观察的名物与历史音义配对；不输出卦数"
+    },
+    {
+      "id": "R2",
+      "name": "声音数起卦",
+      "required": [
+        "sound_count",
+        "casting_input_policy"
+      ],
+      "output": "casting_input",
+      "source": "卷一声音占例L273–277",
+      "scope": "计数用于起卦；时数及分段争议另见Q0009"
+    },
+    {
+      "id": "R3",
+      "name": "声音源归卦",
+      "required": [
+        "identified_source",
+        "source_trigram_mapping"
+      ],
+      "output": "trigram_candidate",
+      "source": "卷二33",
+      "scope": "金属钟声及木质敲击等，非仅凭拟声词归卦"
+    },
+    {
+      "id": "R4",
+      "name": "言语事绪",
+      "required": [
+        "intelligible_content"
+      ],
+      "output": "task_or_semantic_candidate",
+      "source": "卷二32–33",
+      "scope": "可辨事绪；喧集不清非无声音"
+    },
+    {
+      "id": "R5",
+      "name": "声情",
+      "required": [
+        "audible_affective_feature"
+      ],
+      "output": "semantic_candidate",
+      "source": "卷二33",
+      "scope": "欢笑悲愁等原文候选，不证真实情绪或预测"
+    },
+    {
+      "id": "R6",
+      "name": "器物材质/归卦",
+      "required": [
+        "identified_material",
+        "material_trigram_mapping"
+      ],
+      "output": "trigram_candidate",
+      "source": "卷二32",
+      "scope": "实际材质或已明传统类属，不从物名谐音反推"
+    },
+    {
+      "id": "R7",
+      "name": "器物状态",
+      "required": [
+        "observed_shape_or_condition"
+      ],
+      "output": "semantic_candidate",
+      "source": "卷二32",
+      "scope": "圆/缺等不等于五行关系；圆形不自动指完整"
+    },
+    {
+      "id": "R8",
+      "name": "器物用途",
+      "required": [
+        "identified_function"
+      ],
+      "output": "task_candidate",
+      "source": "卷二32",
+      "scope": "笔砚文书、袍笏官职、樽俎宴集等局部关联"
+    },
+    {
+      "id": "R9",
+      "name": "五色",
+      "required": [
+        "observed_color"
+      ],
+      "output": "element_candidate",
+      "source": "卷二33",
+      "scope": "不归卦但归五行，区别不论五行"
+    },
+    {
+      "id": "R10",
+      "name": "物形拆字",
+      "required": [
+        "observed_form",
+        "attested_glyph_mapping"
+      ],
+      "output": "semantic_candidate",
+      "source": "卷二26",
+      "scope": "不把字形转成声音数"
+    }
+  ],
+  "routeProbes": [
+    {
+      "id": "O1",
+      "label": "见一顶冠（古代语境）",
+      "task": "求名",
+      "features": [
+        "object_name",
+        "attested_sound_relation",
+        "identified_function"
+      ],
+      "candidates": [
+        "R1",
+        "R8"
+      ],
+      "expected": [
+        "R1",
+        "R8"
+      ],
+      "limit": "冠官与服饰功能两个解释候选，依附同一观察；R8冠的官服功能须独立确认，不能自动推广到所有帽子",
+      "actual": [
+        "R1",
+        "R8"
+      ]
+    },
+    {
+      "id": "O2",
+      "label": "只见普通梨",
+      "task": "约定会面",
+      "features": [
+        "object_name",
+        "attested_sound_relation"
+      ],
+      "candidates": [
+        "R1"
+      ],
+      "expected": [
+        "R1"
+      ],
+      "limit": "叶音分离候选，不提供五行/是否最终见面",
+      "actual": [
+        "R1"
+      ]
+    },
+    {
+      "id": "O3",
+      "label": "听见三下、声源未知（已指定计数口径）",
+      "task": "起卦",
+      "features": [
+        "sound_count",
+        "casting_input_policy"
+      ],
+      "candidates": [
+        "R2"
+      ],
+      "expected": [
+        "R2"
+      ],
+      "limit": "不得凭声音次数补出金木",
+      "actual": [
+        "R2"
+      ]
+    },
+    {
+      "id": "O4",
+      "label": "已知金属钟响三下（已指定计数口径）",
+      "task": "起卦并记录外应候选",
+      "features": [
+        "sound_count",
+        "casting_input_policy",
+        "identified_source",
+        "source_trigram_mapping"
+      ],
+      "candidates": [
+        "R2",
+        "R3"
+      ],
+      "expected": [
+        "R2",
+        "R3"
+      ],
+      "limit": "起卦输入和外应候选分角色；共同事件依赖，不视为两独立样本",
+      "actual": [
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "O5",
+      "label": "听清他人谈官职",
+      "task": "求名",
+      "features": [
+        "intelligible_content"
+      ],
+      "candidates": [
+        "R4"
+      ],
+      "expected": [
+        "R4"
+      ],
+      "limit": "言语语义可用但未计数/归卦",
+      "actual": [
+        "R4"
+      ]
+    },
+    {
+      "id": "O6",
+      "label": "听到喧集声、不能辨认内容",
+      "task": "求名",
+      "features": [],
+      "candidates": [],
+      "expected": [],
+      "limit": "观察存在但事绪不可用；非静占无闻见，不能补造话语",
+      "actual": []
+    },
+    {
+      "id": "O7",
+      "label": "看见破损金属器物",
+      "task": "求物完整程度",
+      "features": [
+        "identified_material",
+        "material_trigram_mapping",
+        "observed_shape_or_condition"
+      ],
+      "candidates": [
+        "R6",
+        "R7"
+      ],
+      "expected": [
+        "R6",
+        "R7"
+      ],
+      "limit": "材料与缺损是两个属性，不能把金生体当物完好",
+      "actual": [
+        "R6",
+        "R7"
+      ]
+    },
+    {
+      "id": "O8",
+      "label": "只看到白色不明物",
+      "task": "外应参照",
+      "features": [
+        "observed_color"
+      ],
+      "candidates": [
+        "R9"
+      ],
+      "expected": [
+        "R9"
+      ],
+      "limit": "白属金是原文色应路径，不能据此认定物体为金属",
+      "actual": [
+        "R9"
+      ]
+    },
+    {
+      "id": "O9",
+      "label": "同时看到人靠树的形象",
+      "task": "语义外应",
+      "features": [
+        "observed_form",
+        "attested_glyph_mapping"
+      ],
+      "candidates": [
+        "R10"
+      ],
+      "expected": [
+        "R10"
+      ],
+      "limit": "取休字候选，不是两种声音或笔画起卦",
+      "actual": [
+        "R10"
+      ]
+    },
+    {
+      "id": "O10",
+      "label": "看见梨并听到另一个人说会面",
+      "task": "会面",
+      "features": [
+        "object_name",
+        "attested_sound_relation",
+        "intelligible_content"
+      ],
+      "candidates": [
+        "R1",
+        "R4"
+      ],
+      "expected": [
+        "R1",
+        "R4"
+      ],
+      "limit": "合成两观察对照，用于说明即使来源不同也不能无条件判统计独立",
+      "observationIds": [
+        "O10-pear",
+        "O10-word"
+      ],
+      "actual": [
+        "R1",
+        "R4"
+      ]
+    }
+  ],
+  "paired": [
+    {
+      "id": "P1",
+      "observation": "O4",
+      "body": "震",
+      "use": "金",
+      "endpoint": "体用形式",
+      "expected": "克体",
+      "actual": "克体"
+    },
+    {
+      "id": "P2",
+      "observation": "O4",
+      "body": "坎",
+      "use": "金",
+      "endpoint": "体用形式",
+      "expected": "生体",
+      "actual": "生体"
+    },
+    {
+      "id": "P3",
+      "observation": "O7",
+      "body": "坎",
+      "use": "金",
+      "endpoint": "体用形式",
+      "expected": "生体",
+      "actual": "生体"
+    },
+    {
+      "id": "P4",
+      "observation": "O8",
+      "body": "震",
+      "use": "金",
+      "endpoint": "色应五行形式",
+      "expected": "克体",
+      "actual": "克体"
+    },
+    {
+      "id": "P5",
+      "observation": "O8",
+      "body": "乾",
+      "use": "金",
+      "endpoint": "色应五行形式",
+      "expected": "比和",
+      "actual": "比和"
+    }
+  ],
+  "variants": [
+    {
+      "scope": "卷二静物应",
+      "civil": "木之氣",
+      "wiki": "水之氣",
+      "loc": "印32；wiki L534",
+      "status": "与震巽属木相容，但原字不以理论强改其它见证；B293旧异文仅重核"
+    },
+    {
+      "scope": "卷二十应目论",
+      "civil": "反被其吉",
+      "wiki": "反破其吉",
+      "loc": "印29；wiki L495",
+      "status": "文明被字与电子破字并列；上下文有冲突须详理，不裁绝对覆盖；不重计B292旧结论"
+    },
+    {
+      "scope": "卷三观梅数诀序",
+      "civil": "叶音取音之辨",
+      "wiki": "葉音取音之辨",
+      "loc": "印2；wiki L162",
+      "status": "古文明确区分，未在序中定义取音完整算法"
+    }
+  ],
+  "checks": {
+    "actual_js_checks": 19,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "O1",
+        "pass": true
+      },
+      {
+        "id": "O2",
+        "pass": true
+      },
+      {
+        "id": "O3",
+        "pass": true
+      },
+      {
+        "id": "O4",
+        "pass": true
+      },
+      {
+        "id": "O5",
+        "pass": true
+      },
+      {
+        "id": "O6",
+        "pass": true
+      },
+      {
+        "id": "O7",
+        "pass": true
+      },
+      {
+        "id": "O8",
+        "pass": true
+      },
+      {
+        "id": "O9",
+        "pass": true
+      },
+      {
+        "id": "O10",
+        "pass": true
+      },
+      {
+        "id": "P1",
+        "pass": true
+      },
+      {
+        "id": "P2",
+        "pass": true
+      },
+      {
+        "id": "P3",
+        "pass": true
+      },
+      {
+        "id": "P4",
+        "pass": true
+      },
+      {
+        "id": "P5",
+        "pass": true
+      },
+      {
+        "id": "D1",
+        "pass": true
+      },
+      {
+        "id": "D2",
+        "pass": true
+      },
+      {
+        "id": "D3",
+        "pass": true
+      },
+      {
+        "id": "D4",
+        "pass": true
+      }
+    ],
+    "scope": "人工定义输入门槛及五行查表的一致性；非古籍通用分类器、独立效验或统计独立性证明"
+  },
+  "limits": [
+    "十幅同一既有文明本影像，六幅只作旧结论参照；不新增古本或来源ID",
+    "叶音与取音有原文区分，取音的全称定义未闭合；现代分类只作研究接口",
+    "四反转只复核，不重新统计；医学、胎产类条款仅历史文本，不用于现实健康判断",
+    "O10两观察身份不证明统计独立；冠的用途须先确认，普通现代帽子不得自动纳入",
+    "没有真实样本、预测、效验、软件或私人进度；旧B340–343其他证据未重新取得不追认",
+    "本轮未独立重算NEXT摘要，首工具UTC未采"
+  ],
+  "next": "B344实际文明10既有原图（4目标6旧义参照）、维基三卷及舒淡卷二；复核B292四反转、B293分类、B338/B339物性任务分层而不重计旧发现；新增叶音/声数/声源/言语/声情等10操作路径与10合成观察记录、5五行探针及4观察身份检查共19形式检查，候选路径不是独立样本，白色取金不等金属。下一轮优先同一名物多语义的任务约束：卷一听声音占、字占与卷二动静/向背/遗论，分辨起卦选材、断卦外应、同一观察双角色及取象冻结时点；核原文实际例与候选预先登记，若无增量转其他未决。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "meihua-calendar-expansion-gate-b084",
+  "prior": {
+    "head": "1d28d30d9b32d16051fff22487d7cac349dfbc7d",
+    "run": 48710277675,
+    "conclusion": "success"
+  },
+  "fixture": "docs/CALENDAR-2027-OFFICIAL-FIXTURES-B084.json",
+  "checks": {
+    "monthIntervals": 13,
+    "termMatches": 24,
+    "moonMatches": 13,
+    "dayGanzhiAnchors": 24,
+    "yearDays": 365,
+    "fullDailyOfficialComparison": false
+  },
+  "crossDateExamples": [
+    {
+      "event": "2027正月朔",
+      "jst": "2027-02-07 00:56",
+      "utc8": "2027-02-06 23:56",
+      "meaning": "Same event, different civil date; not proof of local solar-time calendar."
+    },
+    {
+      "event": "立冬",
+      "jst": "2027-11-08 00:39",
+      "utc8": "2027-11-07 23:39"
+    }
+  ],
+  "gate": [
+    "Before extending runtime, validate all 365 official daily labels and 2026/2027 boundaries, confirm final lunar month length or clearly leave unknown.",
+    "Extend all calendar/time-basis dependent range guards together; test 2027 to 2028 rejection and late-zi cross-year.",
+    "Preserve existing transition uncertainty and year/day/leap policies; no extrapolation outside validated range."
+  ],
+  "limitations": [
+    "No seconds supplied; minute-level publication; no exact instant assumption.",
+    "365 CSV rows available, month starts and boundaries reviewed; not a machine comparison of each daily row.",
+    "Day labels checked only at 24 month-end/start anchors using Gregorian JDN modulo60, not all 365.",
+    "2027 final lunar month length unknown from this year's month starts alone; require 2028 first new moon before marking full length.",
+    "No runtime changes, no historical month-boundary verdict."
+  ]
+}

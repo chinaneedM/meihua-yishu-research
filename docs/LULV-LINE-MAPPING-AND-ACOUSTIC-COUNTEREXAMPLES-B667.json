@@ -1,0 +1,156 @@
+{
+  "schema": "MH-LULV-LINE-MAPPING-AND-ACOUSTIC-COUNTEREXAMPLES-B667",
+  "batch": "B667",
+  "summary": "B667基线94d3232dcfea1d6a90adb6ea524108804e8c94f9/tree 04aaa540a1e0bcd94a608963835aa3eb7bbdd6be，双CI50525420358/50525420452 success、job155899872153实读R3/R4及分页回执；PR0、1405路径无缺、1683来源、89开放、四P0、NEXT前缀边界匹配。定向核B626及Q0084（此前来源0），新增6实际web来源：1684周礼正义卷45经、郑注、孙疏分层，1685太平御览转引近同非独立起源；明有十二律吕配阴阳六爻位，但非六十四卦任意生成规则或梅花传承。孙疏十二宫/五调比卦与重卦仅类比；蕤宾大吕相生方向措辞异待原页。1686沈小喜2014摘要提出117音素理想系统及梵语线索，不等112/152用数；1687 Bae 2021摘要比较崔锡鼎与邵氏图声母韵部古俗音，不全一致，全文未得；1688 UNSW频谱谐波说明、1689 OpenStax声学与听觉说明，区分物理、感知、编码。明确合成模型4级幅度×6维4096向量、阈值0.5得64码且每码64向量；绝对阈值受增益影响，相对阈值仅在正比例缩放条件下不变；同幅度不同相位波形反例。9项JS检查PASS，非真实声音实验或预测效验。Q0084/0009增来源不关闭，Q0073未因崔氏韵图认定占法传承。B666外部来源未重获不追认时点；无古籍原页、无录音、无新术法规则，软件案例私人及他仓不改。完整历史NEXT继承未逐项语义重审。",
+  "next": "B668按B660广度路线优先转字形拆字或低覆盖断法，先查既有Q真实题名及证据；Q0084保留历史十二律六爻对应与现代频谱编码两轴，待原页、两论文全文及独立声学实测，预先固定特征、阈值、频带、相位/噪声/增益条件与基线，不因64码拟合裁自然机制。Q0009声音占方法分支未裁；Q0002/0088、Q0005、Q0073、Q0037、Q0020/Q0077、四P0、Q0089伦理前瞻、全部历史NEXT及软件冻结保留。",
+  "baseline": {
+    "head": "94d3232dcfea1d6a90adb6ea524108804e8c94f9",
+    "tree": "04aaa540a1e0bcd94a608963835aa3eb7bbdd6be",
+    "ci": [
+      50525420358,
+      50525420452
+    ],
+    "recovery_job": 155899872153,
+    "paths": 1405,
+    "source_count": 1683,
+    "open": 89
+  },
+  "sources": [
+    "MH-S-1684",
+    "MH-S-1685",
+    "MH-S-1686",
+    "MH-S-1687",
+    "MH-S-1688",
+    "MH-S-1689"
+  ],
+  "historical_line_slots": [
+    {
+      "line": 1,
+      "yang": "黄钟",
+      "yin": "林钟"
+    },
+    {
+      "line": 2,
+      "yang": "太簇",
+      "yin": "南吕"
+    },
+    {
+      "line": 3,
+      "yang": "姑洗",
+      "yin": "应钟"
+    },
+    {
+      "line": 4,
+      "yang": "蕤宾",
+      "yin": "大吕"
+    },
+    {
+      "line": 5,
+      "yang": "夷则",
+      "yin": "夹钟"
+    },
+    {
+      "line": 6,
+      "yang": "无射",
+      "yin": "仲吕"
+    }
+  ],
+  "synthetic": {
+    "levels": [
+      0.25,
+      0.45,
+      0.55,
+      0.75
+    ],
+    "threshold": 0.5,
+    "vectors": 4096,
+    "distinct_codes": 64,
+    "vectors_per_code": 64,
+    "gain_probe": {
+      "signal": [
+        0.75,
+        0.25,
+        0.55,
+        0.45,
+        0.75,
+        0.25
+      ],
+      "gain": [
+        0.375,
+        0.125,
+        0.275,
+        0.225,
+        0.375,
+        0.125
+      ],
+      "absolute": [
+        "101010",
+        "000000"
+      ],
+      "relative": [
+        "101010",
+        "101010"
+      ]
+    },
+    "phase_probe": {
+      "magnitudes": [
+        1,
+        0.5
+      ],
+      "phase": [
+        0,
+        3.141592653589793
+      ],
+      "waveform_at_zero": [
+        1.5,
+        0.5
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "12 historical named slots distinct",
+      "pass": true
+    },
+    {
+      "name": "six positions",
+      "pass": true
+    },
+    {
+      "name": "4096 synthetic amplitude vectors",
+      "pass": true
+    },
+    {
+      "name": "64 arbitrary binary codes",
+      "pass": true
+    },
+    {
+      "name": "64 distinct vectors per code",
+      "pass": true
+    },
+    {
+      "name": "absolute threshold gain sensitivity",
+      "pass": true
+    },
+    {
+      "name": "relative threshold positive scaling control",
+      "pass": true
+    },
+    {
+      "name": "same magnitudes differing phase and waveform at zero",
+      "pass": true
+    },
+    {
+      "name": "four P0 retained",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "古籍原页未取得",
+    "现代论文仅摘要",
+    "合成反例并非实测",
+    "不裁古代作者或梅花术法",
+    "无预测效验"
+  ],
+  "rollback": "只回退B667增量，保留完整历史及勘误。"
+}

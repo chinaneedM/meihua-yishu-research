@@ -1,0 +1,145 @@
+{
+  "schema": "MH-Q0064-PRC-DST-1986-1991-V1",
+  "date": "2026-12-26",
+  "base": "52878744d34a461fe9d114e37e0e157b90dc34c7",
+  "tree": "13e53898305601aa7da72f9fd6588202ddb6b8af",
+  "last_completed_batch": "B951",
+  "pending": "B952",
+  "sources": [
+    "MH-S-2421",
+    "MH-S-2422",
+    "MH-S-2423",
+    "MH-S-2424",
+    "MH-S-2425",
+    "MH-S-2426",
+    "MH-S-2427",
+    "MH-S-2428",
+    "MH-S-2429",
+    "MH-S-2430",
+    "MH-S-2431",
+    "MH-S-2432",
+    "MH-S-2433"
+  ],
+  "source_count_before": 2420,
+  "source_count_after": 2433,
+  "evidence": {
+    "modern_gazette_pages_actual": [
+      {
+        "id": "MH-S-2421",
+        "pages": [
+          18,
+          19
+        ],
+        "printed": [
+          21,
+          22
+        ],
+        "refs": [
+          "turn148132view1",
+          "turn148132view2"
+        ]
+      },
+      {
+        "id": "MH-S-2431",
+        "pages": [
+          26
+        ],
+        "printed": [
+          27
+        ],
+        "ref": "turn999150view7",
+        "scope": "summary_only"
+      }
+    ],
+    "search_text_only": [
+      "MH-S-2427"
+    ],
+    "unobtained": [
+      "1987 central gazette original",
+      "1992 central gazette full original",
+      "1990 newspaper facsimile/direct page"
+    ],
+    "new_ancient_witnesses": 0
+  },
+  "dates": [
+    {
+      "year": 1986,
+      "start_wall": "1986-05-04 02:00 +08→03:00 +09",
+      "end_wall": "1986-09-14 02:00 +09→01:00 +08",
+      "start_utc": "1986-05-03T18:00:00+00:00",
+      "end_utc": "1986-09-13T17:00:00+00:00",
+      "actual_hours": 3191
+    },
+    {
+      "year": 1987,
+      "start_wall": "1987-04-12 02:00 +08→03:00 +09",
+      "end_wall": "1987-09-13 02:00 +09→01:00 +08",
+      "start_utc": "1987-04-11T18:00:00+00:00",
+      "end_utc": "1987-09-12T17:00:00+00:00",
+      "actual_hours": 3695
+    },
+    {
+      "year": 1988,
+      "start_wall": "1988-04-17 02:00 +08→03:00 +09",
+      "end_wall": "1988-09-11 02:00 +09→01:00 +08",
+      "start_utc": "1988-04-16T18:00:00+00:00",
+      "end_utc": "1988-09-10T17:00:00+00:00",
+      "actual_hours": 3527
+    },
+    {
+      "year": 1989,
+      "start_wall": "1989-04-16 02:00 +08→03:00 +09",
+      "end_wall": "1989-09-17 02:00 +09→01:00 +08",
+      "start_utc": "1989-04-15T18:00:00+00:00",
+      "end_utc": "1989-09-16T17:00:00+00:00",
+      "actual_hours": 3695
+    },
+    {
+      "year": 1990,
+      "start_wall": "1990-04-15 02:00 +08→03:00 +09",
+      "end_wall": "1990-09-16 02:00 +09→01:00 +08",
+      "start_utc": "1990-04-14T18:00:00+00:00",
+      "end_utc": "1990-09-15T17:00:00+00:00",
+      "actual_hours": 3695
+    },
+    {
+      "year": 1991,
+      "start_wall": "1991-04-14 02:00 +08→03:00 +09",
+      "end_wall": "1991-09-15 02:00 +09→01:00 +08",
+      "start_utc": "1991-04-13T18:00:00+00:00",
+      "end_utc": "1991-09-14T17:00:00+00:00",
+      "actual_hours": 3695
+    }
+  ],
+  "python": {
+    "tzdata_version": "2025b",
+    "zone": "Asia/Shanghai",
+    "script": "scripts/audit-prc-dst-1986-1991.py",
+    "git_blob": "dbf72a9de1f8bd2dfa8afe00727788a0a830543e",
+    "sha256": "223a8775a34a4177d036f18ff1b586bb0528ab0eb23a7744f03cb86920536ab6",
+    "checks": {
+      "start_labels_checked": 1080,
+      "end_labels_checked": 1080,
+      "ambiguous_minute_labels": 360,
+      "daily_labels_checked": 1440,
+      "branch_changed": 720,
+      "civil_date_changed": 60,
+      "late_zi_date_changed": 60
+    },
+    "transition_offset_points": 24,
+    "result": "PASS"
+  },
+  "independent_js": {
+    "rules": "start 1986 special; other starts first Sunday on or after April 11; ends first Sunday on or after September 11; UTC start subtract 8 h; end subtract 9 h",
+    "date_rows_and_durations_checked": 6,
+    "result": "PASS"
+  },
+  "limits": [
+    "national official time conditional, not individual clocks",
+    "clock conversion not casting convention",
+    "minute-grid counts not empirical probabilities",
+    "no rule or software changes",
+    "Q0064 and all four P0 stay open"
+  ],
+  "report": "docs/research/Q0064-PRC-DST-1986-1991-20261226.md"
+}

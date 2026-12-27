@@ -1,0 +1,104 @@
+{
+  "schema": "meihua-japanese-danyi-preface-and-1903-witness-b177",
+  "date": "2026-12-13",
+  "base": "2fa303994d5360e8f8e3ed1ff913b4f9b01b469c",
+  "priorCI": {
+    "run": 49028166636,
+    "conclusion": "success"
+  },
+  "newSources": [
+    "MH-S-0298"
+  ],
+  "updatedSources": [
+    "MH-S-0297"
+  ],
+  "images": [
+    {
+      "source": "MH-S-0297",
+      "page": 1,
+      "receipt": "turn333655view0",
+      "scope": "封面、馆藏标签",
+      "status": "context"
+    },
+    {
+      "source": "MH-S-0297",
+      "page": 2,
+      "receipt": "turn333655view1",
+      "scope": "内题、序首（八宫、世应、飞伏等）",
+      "status": "target"
+    },
+    {
+      "source": "MH-S-0298",
+      "page": 2,
+      "receipt": "turn881475view4",
+      "scope": "下册封面",
+      "status": "context"
+    },
+    {
+      "source": "MH-S-0298",
+      "page": 3,
+      "receipt": "turn147646view3",
+      "scope": "低清正文，不能可靠读字",
+      "status": "low_resolution"
+    }
+  ],
+  "findings": [
+    {
+      "topic": "1903校正本",
+      "evidence": [
+        "MH-S-0292",
+        "MH-S-0293",
+        "MH-S-0294",
+        "MH-S-0298"
+      ],
+      "observation": "首次获得NDL1903下册的封面影像和低清正文，镜像馆目1903明36.7与B176所核1917目录明36初版陈述相容，不能替代刊记或证明传本同版。封面右页35.5.11不是已证刊年。"
+    },
+    {
+      "topic": "断易对照",
+      "evidence": [
+        "MH-S-0296",
+        "MH-S-0297",
+        "MH-S-0288"
+      ],
+      "observation": "1895断易序首实际出现八宫、世应、飞伏、五行六亲等技术术语；结合1697梅花卷五的纳甲表及B175凡例分层，可设同一术语不同使用功能的比较：作为断易判据、附收查表、同占参与三者必须区分。仅序首无法验证实际取用程序。"
+    },
+    {
+      "topic": "版本责任与术法隔离",
+      "evidence": [
+        "MH-S-0297",
+        "MH-S-0298",
+        "MH-S-0246"
+      ],
+      "observation": "1895著录马场信武，1903中根松伯，1926馆目中根松柏字形及增补改订另保留；不由相近字形、后出年代或共同术语推断作者身份、传承链或规则移植。"
+    }
+  ],
+  "checks": {
+    "sourceIdUnique": true,
+    "newUrlUnique": true,
+    "allFindingRefs": true,
+    "allQuestionRefs": true,
+    "uniqueImageKeys": true,
+    "year1903": true,
+    "contextNotTarget": true,
+    "distinctWorkIds": true
+  },
+  "failures": [
+    "turn524694view2、turn333655view3 整PDF失败（未取得可截图PDF，后改逐页图）",
+    "turn881475view0/1、turn337563view0 1903末页与入口失败",
+    "turn881475view2、turn337563view1/2、turn925464view1/2、turn147646view2 断易3/4幅多分辨率失败",
+    "turn925464view0、turn622891view1 1903第3幅高清失败；330px实际返回",
+    "turn147646view0 NDL760715直开失败"
+  ],
+  "limits": [
+    "4幅实际图：1目标序首、2封面、1低清正文；不计低清为已读正文",
+    "1903刊记未读；1703原序、纳甲技术与应用过程未获新页，1917、1855及1697末页未核；无新占验",
+    "不作新规则，不修改软件或私人稿件",
+    "首工具及恢复结束未独立采时；仅记录实际封存时钟，非纯推理时长"
+  ],
+  "execution": {
+    "firstToolUtc": "未单独采时",
+    "restoreEnd": "未单独采时",
+    "sealUtc": "2026-12-12T21:28:54.779Z"
+  },
+  "next": "继续：1903下册NDL760715已得封面、低清正文，另寻可访问刊记与可读正文；1895断易上册PID760571已见序首，优先新IIIF/国书等入口对照1703原序、目录及实际纳甲规则；1855序刊、1917三版、1751责任者异常、1697末刊记与13以后仍未决。若无新可读图，不再反复取同页，转可访问汉文与日文原页、一代本卦历元及26差分独立古例核证。软件冻结。"
+}

@@ -1,0 +1,1603 @@
+{
+  "schema": "MH-KYUSHU-EIGHTEEN-TOPIC-BODY-COLLATION-R1",
+  "batch": "B938",
+  "date": "2026-12-25",
+  "summary": "B938完成九州7390498末段18类目录—正文定位：18类均有标题与正文起点，实际19次题名，生產两次题第五、入學亦题第五；飲食第六至墳墓第十七连续。正文待人第十二无占字。结语十七章/十八占同段并存但未明示换算，原因和谱系待证。新增11画布、复核4旧图，不计新古本/规则/占验；四P0和软件冻结保持。",
+  "next": "B939以本轮入學/生產同号、生产题名重出及结语17/18为版本辨识点，从既有台账选择可直接取得原页的一至两件独立见证，做入學前后、正文编号、目录顺序和结语的定点比较；分别登记目录/题名出现/正文段落/结语，不由同文直接定祖本，不以现代整理本或未得图页填缺。若候选入口受阻，先完成可读对象与差异表，列明缺口，不循环旧失败入口或扩为全书校勘。九州本18类标题及起点已定位，但全文无缺、重号/重题成因、纪年墨记事件、署名人物及文本谱系仍未解决。二三字默认赋值只依B936新独立证据条件重开；《发微》录文差异与字声赋权保留。B934/B935仍为局部可修订稿，私人书稿旧复读和残余复核状态保持，本轮未专题对读；四P0、完整旧NEXT及软件扩展冻结保留。",
+  "work_package": {
+    "objective": "完成18类目录—正文标题与编号定位，界定本册17/18差异可支持和不能支持的解释。",
+    "deliverables": [
+      "docs/KYUSHU-EIGHTEEN-TOPIC-BODY-COLLATION-B938.json",
+      "docs/batches/B938-KYUSHU-EIGHTEEN-TOPICS-AND-NUMBERING.md"
+    ],
+    "acceptance": [
+      "实际取得并逐图目验必要连续页",
+      "18类各有原题/原编号/图位/正文起点",
+      "重复标题与类别分计",
+      "独立原页复核和疑读保留",
+      "竞争解释有支持及限制",
+      "旧NEXT和台账历史无损",
+      "远端保存读回及适用CI"
+    ],
+    "stop_condition": "上述本册定位工作包达到验收；跨实物对校是已明确后续包，不把本册成因强行判定。",
+    "software_changed": false,
+    "predictive_validation": false,
+    "private_manuscript_read_this_batch": false,
+    "old_private_reading_status_preserved": true,
+    "whole_project_completed": false
+  },
+  "baseline": {
+    "head": "fdbaf5e688005452b4e5b613d55e358bcadd9980",
+    "tree": "d51feec09fe7d6c6e4451447a7970263c12b72d9",
+    "local_checkout_matches_remote": true,
+    "open_prs": 0,
+    "recent_commits_checked": [
+      "fdbaf5e688005452b4e5b613d55e358bcadd9980",
+      "83a2c97df092cfa2b311bf6b7e80f67826901649",
+      "e43775b58bf0047d6857419c098f36b2cafab387"
+    ],
+    "recursive_tree_entries": 1976,
+    "tree_truncated": false,
+    "exact_head_ci": [
+      {
+        "id": 51793576600,
+        "name": "Structure reference checks",
+        "conclusion": "success"
+      },
+      {
+        "id": 51793576604,
+        "name": "Exact-head context recovery",
+        "conclusion": "success"
+      }
+    ],
+    "recovery_and_active_projection": "在真实本地fdbaf5e6提交上实际运行R3及R4，均PASS；完整NEXT摘要与历史边界核验，当前任务原文已读。",
+    "old_next_sha256": "5deb04a1d6544dffeb47d031ee88157e49fd952af1f8faaac6a20f2d7b58708d",
+    "old_next_utf8_bytes": 2281902,
+    "sources": 2416,
+    "questions": 89,
+    "current_work_paths": 1953,
+    "p0_open": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "all_historical_obligations_semantically_reread": false,
+    "startup_output_incident": "首次工具目录与GitHub分支/Actions原始结果回显过宽并被截断；随后停止宽输出，改白名单、保留对象解析及本地R3/R4。必要规范、当前任务和相关台账另定向实读，不把截断视为完整。"
+  },
+  "witness_identity": {
+    "source_id": "MH-S-2416",
+    "related_ids": [
+      "MH-S-0003",
+      "MH-S-1160",
+      "MH-S-1715",
+      "MH-S-2178"
+    ],
+    "ncid": "BA80804385",
+    "library": "九州大学中央图书馆",
+    "call_number": "148/シ-1/1",
+    "holding_number": "068031480578678",
+    "catalogue_relation": "https://hdl.handle.net/2324/1001308269",
+    "digital_object": "7390498",
+    "relation_status": "B936已据官方清单Relation及封面藏号桥接；本包复用，不计新实物或新数字载体记录。",
+    "title_levels": {
+      "catalogue": "邵康節先生心易梅花数",
+      "catalogue_title_basis": "序首",
+      "preface_heading": "邵康節先生心易梅花數序",
+      "running_title": "梅花",
+      "tail_title_with_end_marker": "邵康節先生心易卦數終"
+    },
+    "title_limit": "同册内部题名有别；不因梅花數/卦數拆作两部独立作品，不由题名邵康節裁作者。"
+  },
+  "access_and_coverage": {
+    "manifest_url": "https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/7390498.json",
+    "manifest_retrieved_this_batch": true,
+    "manifest_bytes": 46694,
+    "manifest_sha256": "b8e6f30eb8d5cd84dc8bf5a1bd7b66cb31a777b25aa6868373dd69beea998627",
+    "matches_B936_manifest": true,
+    "manifest_canvas_count": 46,
+    "method": "标准urllib HTTPS取得官方Presentation 3清单及图像；逐图view_image；区域由官方IIIF服务直接提供，未本地改图或用OCR代替目验。",
+    "access_notes": [
+      "Web工具打开九州record页失败；同轮官方HTTPS清单和指定图像实际取得成功。",
+      "首次解析误按Presentation 2的sequences字段读取，返回KeyError；读取清单结构后改用已存在的items层，文件摘要未变。"
+    ],
+    "catalogue_checked": {
+      "url": "https://ci.nii.ac.jp/ncid/BA80804385?l=ja",
+      "result": "当前馆目可读，沿用既有同物身份；无新增年代结论。"
+    },
+    "full_image_receipts": [
+      {
+        "canvas": 6,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p6",
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330411.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "bytes": 1489033,
+        "sha256": "c02771ab644e5262c62f95098ebe91d24f06f1702839475da7ec1df1bda299a4",
+        "retrieved_utc": "2026-12-25T13:48:33.365466+00:00",
+        "actually_viewed_by_root": true,
+        "new_canvas_coverage": false,
+        "role": "directory_recheck"
+      },
+      {
+        "canvas": 7,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p7",
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330412.tiff/full/2000,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "bytes": 888858,
+        "sha256": "61dac84ecd3501a5076b505b5c632a9b53a3638bcc7e4e6b7d2a91c6fb8d33ac",
+        "retrieved_utc": "2026-12-25T13:48:33.353504+00:00",
+        "actually_viewed_by_root": true,
+        "new_canvas_coverage": false,
+        "role": "directory_recheck"
+      },
+      {
+        "canvas": 30,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p30",
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330437.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "bytes": 1455391,
+        "sha256": "e5b50ee22b7bc29ce80febfe62f367a47520945642d7e523cfad99d778e09712",
+        "retrieved_utc": "2026-12-25T13:45:54.296290+00:00",
+        "actually_viewed_by_root": true,
+        "new_canvas_coverage": true,
+        "role": "boundary_search_before_numbered_topics"
+      },
+      {
+        "canvas": 34,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p34",
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330442.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "bytes": 1509157,
+        "sha256": "38bc0c71603fc20e84a3505a3c1e66b07dc9a07c7cf54737af4905ee70f9e7c9",
+        "retrieved_utc": "2026-12-25T13:45:56.336095+00:00",
+        "actually_viewed_by_root": true,
+        "new_canvas_coverage": true,
+        "role": "boundary_search_before_numbered_topics"
+      },
+      {
+        "canvas": 35,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p35",
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330443.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "bytes": 1547528,
+        "sha256": "99a7a34235bac7da2744af724429da6a954c2f50911dea1ec602dd2a1967fc34",
+        "retrieved_utc": "2026-12-25T13:46:25.783550+00:00",
+        "actually_viewed_by_root": true,
+        "new_canvas_coverage": true,
+        "role": "preceding_section_boundary"
+      },
+      {
+        "canvas": 36,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p36",
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330444.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "bytes": 1646281,
+        "sha256": "0317a0c540cb34ae32e5803df9d31a2404ee40352ce762f07c2de5f0cef73d55",
+        "retrieved_utc": "2026-12-25T13:46:26.797824+00:00",
+        "actually_viewed_by_root": true,
+        "new_canvas_coverage": true,
+        "role": "numbered_topics_and_closing"
+      },
+      {
+        "canvas": 37,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p37",
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330445.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "bytes": 1634458,
+        "sha256": "58ef86f68ab81eaeaf771732f0d80e7ba48cd880420f6974571c04362ae5ae5c",
+        "retrieved_utc": "2026-12-25T13:46:24.830758+00:00",
+        "actually_viewed_by_root": true,
+        "new_canvas_coverage": true,
+        "role": "numbered_topics_and_closing"
+      },
+      {
+        "canvas": 38,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p38",
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330446.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "bytes": 1610644,
+        "sha256": "e30776d157524f2c7d799dee63459251ac88c61d2070aae83e67a518ad12f02d",
+        "retrieved_utc": "2026-12-25T13:45:55.243995+00:00",
+        "actually_viewed_by_root": true,
+        "new_canvas_coverage": true,
+        "role": "numbered_topics_and_closing"
+      },
+      {
+        "canvas": 39,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p39",
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330447.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "bytes": 1622023,
+        "sha256": "91d36377ee5f5bc63829ee446120ff1d06ddb46bf7a0a0b6af1147024a4d7b2e",
+        "retrieved_utc": "2026-12-25T13:46:23.954323+00:00",
+        "actually_viewed_by_root": true,
+        "new_canvas_coverage": true,
+        "role": "numbered_topics_and_closing"
+      },
+      {
+        "canvas": 40,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p40",
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330448.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "bytes": 1597225,
+        "sha256": "d2eaf596ccaeb3a1e00af13eb525a8480272bec44f38692cdf7cc069f2e1214d",
+        "retrieved_utc": "2026-12-25T13:46:30.047219+00:00",
+        "actually_viewed_by_root": true,
+        "new_canvas_coverage": true,
+        "role": "numbered_topics_and_closing"
+      },
+      {
+        "canvas": 41,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p41",
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330449.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "bytes": 1644042,
+        "sha256": "f806977aead99e54ce51aefe1bd0cd200c8232e4f10dc1a5e65ae22e692afc33",
+        "retrieved_utc": "2026-12-25T13:46:28.609127+00:00",
+        "actually_viewed_by_root": true,
+        "new_canvas_coverage": true,
+        "role": "numbered_topics_and_closing"
+      },
+      {
+        "canvas": 42,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p42",
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330450.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "bytes": 1628759,
+        "sha256": "ace70dfe813f2822665d31b6cae59fc313f40674caab93079c946e22e91cc2f6",
+        "retrieved_utc": "2026-12-25T13:45:57.505048+00:00",
+        "actually_viewed_by_root": true,
+        "new_canvas_coverage": true,
+        "role": "numbered_topics_and_closing"
+      },
+      {
+        "canvas": 43,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p43",
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330451.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "bytes": 1629197,
+        "sha256": "2928dd86d4d7cd25ed79fa5d85839cb1b14a9b198150c0c591e3a4e9737591c3",
+        "retrieved_utc": "2026-12-25T13:46:29.520258+00:00",
+        "actually_viewed_by_root": true,
+        "new_canvas_coverage": true,
+        "role": "numbered_topics_and_closing"
+      },
+      {
+        "canvas": 44,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p44",
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330452.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "bytes": 1618443,
+        "sha256": "6aa967498103ec5f244096433f90ec348838543aa3aa8a6d4b1ed5b024b1a57e",
+        "retrieved_utc": "2026-12-25T13:46:30.247229+00:00",
+        "actually_viewed_by_root": true,
+        "new_canvas_coverage": false,
+        "role": "numbered_topics_and_closing"
+      },
+      {
+        "canvas": 45,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p45",
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330453.tiff/full/2800,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "bytes": 1511711,
+        "sha256": "7b410e1781d0be9f6e9a3251f1d23ea22f5a96afbaf606ab31249008792418c0",
+        "retrieved_utc": "2026-12-25T13:46:30.306348+00:00",
+        "actually_viewed_by_root": true,
+        "new_canvas_coverage": false,
+        "role": "numbered_topics_and_closing"
+      }
+    ],
+    "official_region_receipts": [
+      {
+        "canvas": 39,
+        "name": "left-folio",
+        "region": [
+          700,
+          1150,
+          250,
+          2700
+        ],
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330447.tiff/700,1150,250,2700/max/0/default.jpg",
+        "bytes": 240520,
+        "sha256": "f95fee7f9c8a9f127d48e3c93dfdeea0641826683631e9c0779941aefe6f1009",
+        "retrieved_utc": "2026-12-25T13:47:28.860489+00:00",
+        "actually_viewed": true,
+        "reviewer": "independent_early_heading_review",
+        "actually_viewed_by_root": false,
+        "new_canvas_coverage": false
+      },
+      {
+        "canvas": 39,
+        "name": "right-folio",
+        "region": [
+          6000,
+          1120,
+          300,
+          2800
+        ],
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330447.tiff/6000,1120,300,2800/max/0/default.jpg",
+        "bytes": 241444,
+        "sha256": "1689be79a773c66e181a4ba8f4120cf32fcc9f5fc1a319e899280a4b67f53146",
+        "retrieved_utc": "2026-12-25T13:47:27.835072+00:00",
+        "actually_viewed": false,
+        "reviewer": "independent_early_heading_review",
+        "actually_viewed_by_root": false,
+        "new_canvas_coverage": false
+      },
+      {
+        "canvas": 40,
+        "name": "right-folio",
+        "region": [
+          6020,
+          1120,
+          300,
+          2800
+        ],
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330448.tiff/6020,1120,300,2800/max/0/default.jpg",
+        "bytes": 293958,
+        "sha256": "991f29f334db62a478a6e1aa5e17ee3c6e70a466748bd34d13a746b3b6cde661",
+        "retrieved_utc": "2026-12-25T13:47:27.154355+00:00",
+        "actually_viewed": true,
+        "reviewer": "independent_early_heading_review",
+        "actually_viewed_by_root": false,
+        "new_canvas_coverage": false
+      },
+      {
+        "canvas": 40,
+        "name": "left-folio",
+        "region": [
+          700,
+          1120,
+          260,
+          2800
+        ],
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330448.tiff/700,1120,260,2800/max/0/default.jpg",
+        "bytes": 239574,
+        "sha256": "bafd4daf56c210697d99bc8afc0935a588aa33bff564459d4bd21a1f09c75372",
+        "retrieved_utc": "2026-12-25T13:47:26.855098+00:00",
+        "actually_viewed": false,
+        "reviewer": "independent_early_heading_review",
+        "actually_viewed_by_root": false,
+        "new_canvas_coverage": false
+      },
+      {
+        "canvas": 39,
+        "name": "early-titles",
+        "region": [
+          3500,
+          700,
+          2600,
+          2200
+        ],
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330447.tiff/3500,700,2600,2200/max/0/default.jpg",
+        "bytes": 1420470,
+        "sha256": "0b5a4a94f021df42dcee099e13c5d4ba86f0c3a9766c0cab034cf9a703f7b382",
+        "retrieved_utc": "2026-12-25T13:47:35.372713+00:00",
+        "actually_viewed": true,
+        "reviewer": "independent_early_heading_review",
+        "actually_viewed_by_root": true,
+        "new_canvas_coverage": false
+      },
+      {
+        "canvas": 39,
+        "name": "study-heading",
+        "region": [
+          2870,
+          1000,
+          520,
+          1300
+        ],
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330447.tiff/2870,1000,520,1300/max/0/default.jpg",
+        "bytes": 204685,
+        "sha256": "a003833d438f0f65ef189475f023bc6792e19bd8af65951260117465e2a7c019",
+        "retrieved_utc": "2026-12-25T13:47:33.614473+00:00",
+        "actually_viewed": true,
+        "reviewer": "independent_early_heading_review",
+        "actually_viewed_by_root": true,
+        "new_canvas_coverage": false
+      },
+      {
+        "canvas": 40,
+        "name": "production-heading",
+        "region": [
+          3480,
+          1150,
+          400,
+          1350
+        ],
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330448.tiff/3480,1150,400,1350/max/0/default.jpg",
+        "bytes": 165941,
+        "sha256": "c81d756d9d4ee9f8587a99713324957e2570b9c301f7e2314b806b6d527eda38",
+        "retrieved_utc": "2026-12-25T13:47:33.194260+00:00",
+        "actually_viewed": true,
+        "reviewer": "independent_early_heading_review",
+        "actually_viewed_by_root": true,
+        "new_canvas_coverage": false
+      },
+      {
+        "canvas": 39,
+        "name": "left-number",
+        "region": [
+          700,
+          2750,
+          400,
+          950
+        ],
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330447.tiff/700,2750,400,950/max/0/default.jpg",
+        "bytes": 161598,
+        "sha256": "269f803f7f8ba674b5f81e0252467b5611d64a6c40c24d5fe8feb565f4fb86fd",
+        "retrieved_utc": "2026-12-25T13:48:30.066603+00:00",
+        "actually_viewed": true,
+        "reviewer": "independent_early_heading_review",
+        "actually_viewed_by_root": false,
+        "new_canvas_coverage": false
+      },
+      {
+        "canvas": 39,
+        "name": "right-number",
+        "region": [
+          6000,
+          2750,
+          400,
+          950
+        ],
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330447.tiff/6000,2750,400,950/max/0/default.jpg",
+        "bytes": 171044,
+        "sha256": "674520765c999d62715bd424ccc6895e2d18210dc5979a40e0a1c45b2b7c0ef9",
+        "retrieved_utc": "2026-12-25T13:48:30.885059+00:00",
+        "actually_viewed": true,
+        "reviewer": "independent_early_heading_review",
+        "actually_viewed_by_root": false,
+        "new_canvas_coverage": false
+      },
+      {
+        "canvas": 40,
+        "name": "left-number",
+        "region": [
+          700,
+          2750,
+          400,
+          950
+        ],
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330448.tiff/700,2750,400,950/max/0/default.jpg",
+        "bytes": 162841,
+        "sha256": "58ddd06d453c40d8cd5ce3f42c5b35fe4b7529149c62b327994d4a98c9500a12",
+        "retrieved_utc": "2026-12-25T13:48:29.855350+00:00",
+        "actually_viewed": true,
+        "reviewer": "independent_early_heading_review",
+        "actually_viewed_by_root": false,
+        "new_canvas_coverage": false
+      },
+      {
+        "canvas": 40,
+        "name": "right-number",
+        "region": [
+          6000,
+          2750,
+          400,
+          950
+        ],
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330448.tiff/6000,2750,400,950/max/0/default.jpg",
+        "bytes": 170462,
+        "sha256": "3a9efdf2bb0fc0ee16701317ff1c302b70c36e3ec1aa37a835ab4dc7db371efc",
+        "retrieved_utc": "2026-12-25T13:48:30.048026+00:00",
+        "actually_viewed": true,
+        "reviewer": "independent_early_heading_review",
+        "actually_viewed_by_root": false,
+        "new_canvas_coverage": false
+      },
+      {
+        "canvas": 39,
+        "name": "left-number-wide",
+        "region": [
+          500,
+          2700,
+          600,
+          1000
+        ],
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330447.tiff/500,2700,600,1000/max/0/default.jpg",
+        "bytes": 237863,
+        "sha256": "b8bc9e522c97a6c82f823c7d64abf2f1ea97c77444c603bbdb99fcdd8f19df47",
+        "retrieved_utc": "2026-12-25T13:49:05.948755+00:00",
+        "actually_viewed": true,
+        "reviewer": "independent_early_heading_review",
+        "actually_viewed_by_root": false,
+        "new_canvas_coverage": false
+      },
+      {
+        "canvas": 40,
+        "name": "left-number-wide",
+        "region": [
+          500,
+          2700,
+          600,
+          1000
+        ],
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330448.tiff/500,2700,600,1000/max/0/default.jpg",
+        "bytes": 237975,
+        "sha256": "70ee0a8296d8107d7e0dc2413c667e6b9f4ea77c3b80ca5181c5b8fbe9998399",
+        "retrieved_utc": "2026-12-25T13:49:04.916276+00:00",
+        "actually_viewed": true,
+        "reviewer": "independent_early_heading_review",
+        "actually_viewed_by_root": false,
+        "new_canvas_coverage": false
+      },
+      {
+        "canvas": 42,
+        "purpose": "待人标题是否有占字",
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330450.tiff/3480,1000,500,1800/max/0/default.jpg",
+        "bytes": 231533,
+        "sha256": "cb74823c79b59bafce304bae29639af3fabcbd9869623e4c3002ebee32c9033f",
+        "actually_viewed": true,
+        "new_canvas_coverage": false,
+        "reviewer": "independent_late_heading_review",
+        "actually_viewed_by_root": true
+      },
+      {
+        "canvas": 45,
+        "purpose": "结语十七章与十八占上下文",
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330453.tiff/4700,650,900,3700/max/0/default.jpg",
+        "bytes": 784771,
+        "sha256": "8833581929a519281a041db196b7993745f4d3da8eac5da127f60a2cb9b1ec48",
+        "actually_viewed": true,
+        "new_canvas_coverage": false,
+        "reviewer": "independent_late_heading_review",
+        "actually_viewed_by_root": true
+      }
+    ],
+    "new_canvas_numbers": [
+      30,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "new_canvas_coverage": 11,
+    "old_canvases_rechecked": [
+      6,
+      7,
+      44,
+      45
+    ],
+    "old_canvas_recheck_count": 4,
+    "this_batch_unique_canvases_viewed": 15,
+    "continuous_topic_scope": "canvas35左前置总诀至45右结语；编号事占从36左开始。",
+    "search_only_canvases": [
+      30,
+      34
+    ],
+    "cumulative_canvas_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      30,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "cumulative_unique_canvases": 23,
+    "region_files_retrieved": 15,
+    "region_files_actually_viewed_by_any_reviewer": 13,
+    "region_files_actually_viewed_by_root": 5,
+    "all_46_canvases_read": false,
+    "all_body_text_collated": false,
+    "rights_and_storage": "沿官方Public Domain标识；公开仓库只存引用、必要录字、对应表和摘要值，不存原图。"
+  },
+  "reading_convention": {
+    "column": "各半页主汉文列由右向左计；不把假名、训点、版心或透背字当正文列。",
+    "canvas_vs_folio": "画布号、左右面、版心叶号分别保存；未据序列补字。39左/40右三十七为疑读，40左三十八附页缘磨损说明。",
+    "body_type_count": "以目录的18个事占类别为比对单元；生產重复题名计两次出现、一个类别；待人原题不补占字。"
+  },
+  "preceding_boundary": [
+    {
+      "heading": "心易八卦體用訣",
+      "number": null,
+      "canvas": 35,
+      "side": "left",
+      "folio": "三十三",
+      "column_from_right": 1,
+      "role": "preceding_section"
+    },
+    {
+      "heading": "體用總訣",
+      "number": null,
+      "canvas": 35,
+      "side": "left",
+      "folio": "三十三",
+      "column_from_right": 10,
+      "role": "preceding_section",
+      "ends_at": {
+        "canvas": 36,
+        "side": "left",
+        "folio": "三十四",
+        "column_from_right": 7,
+        "fragment": "之期"
+      }
+    }
+  ],
+  "heading_occurrences": [
+    {
+      "heading_raw": "天時占第一",
+      "title_raw": "天時占",
+      "number": 1,
+      "canvas": 36,
+      "side": "left",
+      "column_from_right": 8,
+      "folio_reading": "三十四",
+      "folio_certainty": "read",
+      "occurrence_id": "H01",
+      "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330444.tiff/full/2800,/0/default.jpg",
+      "heading_present": true,
+      "number_present": true,
+      "actually_viewed_by_root_and_independent_reviewer": true
+    },
+    {
+      "heading_raw": "人事占第二",
+      "title_raw": "人事占",
+      "number": 2,
+      "canvas": 37,
+      "side": "right",
+      "column_from_right": 3,
+      "folio_reading": "三十四",
+      "folio_certainty": "read",
+      "occurrence_id": "H02",
+      "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330445.tiff/full/2800,/0/default.jpg",
+      "heading_present": true,
+      "number_present": true,
+      "actually_viewed_by_root_and_independent_reviewer": true
+    },
+    {
+      "heading_raw": "家宅占第三",
+      "title_raw": "家宅占",
+      "number": 3,
+      "canvas": 39,
+      "side": "right",
+      "column_from_right": 2,
+      "folio_reading": "三十六",
+      "folio_certainty": "read",
+      "occurrence_id": "H03",
+      "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330447.tiff/full/2800,/0/default.jpg",
+      "heading_present": true,
+      "number_present": true,
+      "actually_viewed_by_root_and_independent_reviewer": true
+    },
+    {
+      "heading_raw": "婚姻占第四",
+      "title_raw": "婚姻占",
+      "number": 4,
+      "canvas": 39,
+      "side": "right",
+      "column_from_right": 7,
+      "folio_reading": "三十六",
+      "folio_certainty": "read",
+      "occurrence_id": "H04",
+      "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330447.tiff/full/2800,/0/default.jpg",
+      "heading_present": true,
+      "number_present": true,
+      "actually_viewed_by_root_and_independent_reviewer": true
+    },
+    {
+      "heading_raw": "生產占第五",
+      "title_raw": "生產占",
+      "number": 5,
+      "canvas": 39,
+      "side": "right",
+      "column_from_right": 12,
+      "folio_reading": "三十六",
+      "folio_certainty": "read",
+      "occurrence_id": "H05",
+      "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330447.tiff/full/2800,/0/default.jpg",
+      "heading_present": true,
+      "number_present": true,
+      "actually_viewed_by_root_and_independent_reviewer": true
+    },
+    {
+      "heading_raw": "入學占第五",
+      "title_raw": "入學占",
+      "number": 5,
+      "canvas": 39,
+      "side": "left",
+      "column_from_right": 1,
+      "folio_reading": "三十七〔末字局部磨损，保留疑读〕",
+      "folio_certainty": "tentative",
+      "occurrence_id": "H06",
+      "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330447.tiff/full/2800,/0/default.jpg",
+      "heading_present": true,
+      "number_present": true,
+      "actually_viewed_by_root_and_independent_reviewer": true
+    },
+    {
+      "heading_raw": "生產占第五",
+      "title_raw": "生產占",
+      "number": 5,
+      "canvas": 40,
+      "side": "right",
+      "column_from_right": 12,
+      "folio_reading": "三十七〔版心磨损，读字保留疑读〕",
+      "folio_certainty": "tentative",
+      "occurrence_id": "H07",
+      "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330448.tiff/full/2800,/0/default.jpg",
+      "heading_present": true,
+      "number_present": true,
+      "actually_viewed_by_root_and_independent_reviewer": true
+    },
+    {
+      "heading_raw": "飲食占第六",
+      "title_raw": "飲食占",
+      "number": 6,
+      "canvas": 40,
+      "side": "left",
+      "column_from_right": 10,
+      "folio_reading": "三十八〔页缘有磨损〕",
+      "folio_certainty": "tentative",
+      "occurrence_id": "H08",
+      "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330448.tiff/full/2800,/0/default.jpg",
+      "heading_present": true,
+      "number_present": true,
+      "actually_viewed_by_root_and_independent_reviewer": true
+    },
+    {
+      "heading_raw": "求謀占第七",
+      "title_raw": "求謀占",
+      "number": 7,
+      "canvas": 41,
+      "side": "right",
+      "column_from_right": 5,
+      "folio_reading": "三十八",
+      "folio_certainty": "read",
+      "occurrence_id": "H09",
+      "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330449.tiff/full/2800,/0/default.jpg",
+      "heading_present": true,
+      "number_present": true,
+      "actually_viewed_by_root_and_independent_reviewer": true
+    },
+    {
+      "heading_raw": "求名占第八",
+      "title_raw": "求名占",
+      "number": 8,
+      "canvas": 41,
+      "side": "right",
+      "column_from_right": 9,
+      "folio_reading": "三十八",
+      "folio_certainty": "read",
+      "occurrence_id": "H10",
+      "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330449.tiff/full/2800,/0/default.jpg",
+      "heading_present": true,
+      "number_present": true,
+      "actually_viewed_by_root_and_independent_reviewer": true
+    },
+    {
+      "heading_raw": "求財占第九",
+      "title_raw": "求財占",
+      "number": 9,
+      "canvas": 41,
+      "side": "left",
+      "column_from_right": 7,
+      "folio_reading": "三十九",
+      "folio_certainty": "read",
+      "occurrence_id": "H11",
+      "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330449.tiff/full/2800,/0/default.jpg",
+      "heading_present": true,
+      "number_present": true,
+      "actually_viewed_by_root_and_independent_reviewer": true
+    },
+    {
+      "heading_raw": "交易占第十",
+      "title_raw": "交易占",
+      "number": 10,
+      "canvas": 41,
+      "side": "left",
+      "column_from_right": 12,
+      "folio_reading": "三十九",
+      "folio_certainty": "read",
+      "occurrence_id": "H12",
+      "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330449.tiff/full/2800,/0/default.jpg",
+      "heading_present": true,
+      "number_present": true,
+      "actually_viewed_by_root_and_independent_reviewer": true
+    },
+    {
+      "heading_raw": "出行占第十一",
+      "title_raw": "出行占",
+      "number": 11,
+      "canvas": 42,
+      "side": "right",
+      "column_from_right": 5,
+      "folio_reading": "三十九",
+      "folio_certainty": "read",
+      "occurrence_id": "H13",
+      "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330450.tiff/full/2800,/0/default.jpg",
+      "heading_present": true,
+      "number_present": true,
+      "actually_viewed_by_root_and_independent_reviewer": true
+    },
+    {
+      "heading_raw": "待人第十二",
+      "title_raw": "待人",
+      "number": 12,
+      "canvas": 42,
+      "side": "right",
+      "column_from_right": 12,
+      "folio_reading": "三十九",
+      "folio_certainty": "read",
+      "occurrence_id": "H14",
+      "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330450.tiff/full/2800,/0/default.jpg",
+      "heading_present": true,
+      "number_present": true,
+      "actually_viewed_by_root_and_independent_reviewer": true
+    },
+    {
+      "heading_raw": "謁見占第十三",
+      "title_raw": "謁見占",
+      "number": 13,
+      "canvas": 42,
+      "side": "left",
+      "column_from_right": 6,
+      "folio_reading": "四十",
+      "folio_certainty": "read",
+      "occurrence_id": "H15",
+      "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330450.tiff/full/2800,/0/default.jpg",
+      "heading_present": true,
+      "number_present": true,
+      "actually_viewed_by_root_and_independent_reviewer": true
+    },
+    {
+      "heading_raw": "失物占第十四",
+      "title_raw": "失物占",
+      "number": 14,
+      "canvas": 42,
+      "side": "left",
+      "column_from_right": 10,
+      "folio_reading": "四十",
+      "folio_certainty": "read",
+      "occurrence_id": "H16",
+      "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330450.tiff/full/2800,/0/default.jpg",
+      "heading_present": true,
+      "number_present": true,
+      "actually_viewed_by_root_and_independent_reviewer": true
+    },
+    {
+      "heading_raw": "疾病占第十五",
+      "title_raw": "疾病占",
+      "number": 15,
+      "canvas": 43,
+      "side": "left",
+      "column_from_right": 5,
+      "folio_reading": "四十一",
+      "folio_certainty": "read",
+      "occurrence_id": "H17",
+      "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330451.tiff/full/2800,/0/default.jpg",
+      "heading_present": true,
+      "number_present": true,
+      "actually_viewed_by_root_and_independent_reviewer": true
+    },
+    {
+      "heading_raw": "官訟占第十六",
+      "title_raw": "官訟占",
+      "number": 16,
+      "canvas": 44,
+      "side": "left",
+      "column_from_right": 4,
+      "folio_reading": "四十二",
+      "folio_certainty": "read",
+      "occurrence_id": "H18",
+      "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330452.tiff/full/2800,/0/default.jpg",
+      "heading_present": true,
+      "number_present": true,
+      "actually_viewed_by_root_and_independent_reviewer": true
+    },
+    {
+      "heading_raw": "墳墓占第十七",
+      "title_raw": "墳墓占",
+      "number": 17,
+      "canvas": 44,
+      "side": "left",
+      "column_from_right": 11,
+      "folio_reading": "四十二",
+      "folio_certainty": "read",
+      "occurrence_id": "H19",
+      "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330452.tiff/full/2800,/0/default.jpg",
+      "heading_present": true,
+      "number_present": true,
+      "actually_viewed_by_root_and_independent_reviewer": true
+    }
+  ],
+  "directory_body_mapping": [
+    {
+      "directory_order": 40,
+      "directory_internal_order": 1,
+      "directory_title_raw": "天時占",
+      "directory_canvas": 6,
+      "directory_side": "left",
+      "directory_image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330411.tiff/full/2800,/0/default.jpg",
+      "directory_rechecked_this_batch": true,
+      "body_title_raw": "天時占",
+      "body_number": 1,
+      "body_heading_occurrence_ids": [
+        "H01"
+      ],
+      "primary_body_heading_id": "H01",
+      "body_opening": {
+        "canvas": 36,
+        "side": "left",
+        "column_from_right": 9,
+        "fragment": "凡占天時"
+      },
+      "corresponding_title_and_body_opening_found": true,
+      "complete_section_text_collated": false
+    },
+    {
+      "directory_order": 41,
+      "directory_internal_order": 2,
+      "directory_title_raw": "人事占",
+      "directory_canvas": 6,
+      "directory_side": "left",
+      "directory_image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330411.tiff/full/2800,/0/default.jpg",
+      "directory_rechecked_this_batch": true,
+      "body_title_raw": "人事占",
+      "body_number": 2,
+      "body_heading_occurrence_ids": [
+        "H02"
+      ],
+      "primary_body_heading_id": "H02",
+      "body_opening": {
+        "canvas": 37,
+        "side": "right",
+        "column_from_right": 4,
+        "fragment": "凡占人事"
+      },
+      "corresponding_title_and_body_opening_found": true,
+      "complete_section_text_collated": false
+    },
+    {
+      "directory_order": 42,
+      "directory_internal_order": 3,
+      "directory_title_raw": "家宅占",
+      "directory_canvas": 6,
+      "directory_side": "left",
+      "directory_image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330411.tiff/full/2800,/0/default.jpg",
+      "directory_rechecked_this_batch": true,
+      "body_title_raw": "家宅占",
+      "body_number": 3,
+      "body_heading_occurrence_ids": [
+        "H03"
+      ],
+      "primary_body_heading_id": "H03",
+      "body_opening": {
+        "canvas": 39,
+        "side": "right",
+        "column_from_right": 3,
+        "fragment": "凡占家宅"
+      },
+      "corresponding_title_and_body_opening_found": true,
+      "complete_section_text_collated": false
+    },
+    {
+      "directory_order": 43,
+      "directory_internal_order": 4,
+      "directory_title_raw": "婚姻占",
+      "directory_canvas": 6,
+      "directory_side": "left",
+      "directory_image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330411.tiff/full/2800,/0/default.jpg",
+      "directory_rechecked_this_batch": true,
+      "body_title_raw": "婚姻占",
+      "body_number": 4,
+      "body_heading_occurrence_ids": [
+        "H04"
+      ],
+      "primary_body_heading_id": "H04",
+      "body_opening": {
+        "canvas": 39,
+        "side": "right",
+        "column_from_right": 8,
+        "fragment": "凡占婚姻"
+      },
+      "corresponding_title_and_body_opening_found": true,
+      "complete_section_text_collated": false
+    },
+    {
+      "directory_order": 44,
+      "directory_internal_order": 5,
+      "directory_title_raw": "入學占",
+      "directory_canvas": 6,
+      "directory_side": "left",
+      "directory_image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330411.tiff/full/2800,/0/default.jpg",
+      "directory_rechecked_this_batch": true,
+      "body_title_raw": "入學占",
+      "body_number": 5,
+      "body_heading_occurrence_ids": [
+        "H06"
+      ],
+      "primary_body_heading_id": "H06",
+      "body_opening": {
+        "canvas": 39,
+        "side": "left",
+        "column_from_right": 2,
+        "fragment": "凡占入學"
+      },
+      "corresponding_title_and_body_opening_found": true,
+      "complete_section_text_collated": false,
+      "note": "与生產同标第五；正文39左至40右，不能判此题缺失。"
+    },
+    {
+      "directory_order": 45,
+      "directory_internal_order": 6,
+      "directory_title_raw": "生產占",
+      "directory_canvas": 6,
+      "directory_side": "left",
+      "directory_image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330411.tiff/full/2800,/0/default.jpg",
+      "directory_rechecked_this_batch": true,
+      "body_title_raw": "生產占",
+      "body_number": 5,
+      "body_heading_occurrence_ids": [
+        "H05",
+        "H07"
+      ],
+      "primary_body_heading_id": "H07",
+      "body_opening": {
+        "canvas": 40,
+        "side": "left",
+        "column_from_right": 1,
+        "fragment": "凡占生產"
+      },
+      "corresponding_title_and_body_opening_found": true,
+      "complete_section_text_collated": false,
+      "note": "39右和40右两次题第五；实际生產正文在40左起。第一次题后先进入入學，两个题名位置不计为两种事占。"
+    },
+    {
+      "directory_order": 46,
+      "directory_internal_order": 7,
+      "directory_title_raw": "飲食占",
+      "directory_canvas": 6,
+      "directory_side": "left",
+      "directory_image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330411.tiff/full/2800,/0/default.jpg",
+      "directory_rechecked_this_batch": true,
+      "body_title_raw": "飲食占",
+      "body_number": 6,
+      "body_heading_occurrence_ids": [
+        "H08"
+      ],
+      "primary_body_heading_id": "H08",
+      "body_opening": {
+        "canvas": 40,
+        "side": "left",
+        "column_from_right": 11,
+        "fragment": "凡占飲食"
+      },
+      "corresponding_title_and_body_opening_found": true,
+      "complete_section_text_collated": false
+    },
+    {
+      "directory_order": 47,
+      "directory_internal_order": 8,
+      "directory_title_raw": "求謀占",
+      "directory_canvas": 6,
+      "directory_side": "left",
+      "directory_image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330411.tiff/full/2800,/0/default.jpg",
+      "directory_rechecked_this_batch": true,
+      "body_title_raw": "求謀占",
+      "body_number": 7,
+      "body_heading_occurrence_ids": [
+        "H09"
+      ],
+      "primary_body_heading_id": "H09",
+      "body_opening": {
+        "canvas": 41,
+        "side": "right",
+        "column_from_right": 6,
+        "fragment": "凡占求謀"
+      },
+      "corresponding_title_and_body_opening_found": true,
+      "complete_section_text_collated": false
+    },
+    {
+      "directory_order": 48,
+      "directory_internal_order": 9,
+      "directory_title_raw": "求名占",
+      "directory_canvas": 7,
+      "directory_side": "right",
+      "directory_image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330412.tiff/full/2000,/0/default.jpg",
+      "directory_rechecked_this_batch": true,
+      "body_title_raw": "求名占",
+      "body_number": 8,
+      "body_heading_occurrence_ids": [
+        "H10"
+      ],
+      "primary_body_heading_id": "H10",
+      "body_opening": {
+        "canvas": 41,
+        "side": "right",
+        "column_from_right": 10,
+        "fragment": "凡占求名"
+      },
+      "corresponding_title_and_body_opening_found": true,
+      "complete_section_text_collated": false
+    },
+    {
+      "directory_order": 49,
+      "directory_internal_order": 10,
+      "directory_title_raw": "求財占",
+      "directory_canvas": 7,
+      "directory_side": "right",
+      "directory_image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330412.tiff/full/2000,/0/default.jpg",
+      "directory_rechecked_this_batch": true,
+      "body_title_raw": "求財占",
+      "body_number": 9,
+      "body_heading_occurrence_ids": [
+        "H11"
+      ],
+      "primary_body_heading_id": "H11",
+      "body_opening": {
+        "canvas": 41,
+        "side": "left",
+        "column_from_right": 8,
+        "fragment": "凡占求財"
+      },
+      "corresponding_title_and_body_opening_found": true,
+      "complete_section_text_collated": false
+    },
+    {
+      "directory_order": 50,
+      "directory_internal_order": 11,
+      "directory_title_raw": "交易占",
+      "directory_canvas": 7,
+      "directory_side": "right",
+      "directory_image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330412.tiff/full/2000,/0/default.jpg",
+      "directory_rechecked_this_batch": true,
+      "body_title_raw": "交易占",
+      "body_number": 10,
+      "body_heading_occurrence_ids": [
+        "H12"
+      ],
+      "primary_body_heading_id": "H12",
+      "body_opening": {
+        "canvas": 42,
+        "side": "right",
+        "column_from_right": 1,
+        "fragment": "凡占交易"
+      },
+      "corresponding_title_and_body_opening_found": true,
+      "complete_section_text_collated": false
+    },
+    {
+      "directory_order": 51,
+      "directory_internal_order": 12,
+      "directory_title_raw": "出行占",
+      "directory_canvas": 7,
+      "directory_side": "right",
+      "directory_image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330412.tiff/full/2000,/0/default.jpg",
+      "directory_rechecked_this_batch": true,
+      "body_title_raw": "出行占",
+      "body_number": 11,
+      "body_heading_occurrence_ids": [
+        "H13"
+      ],
+      "primary_body_heading_id": "H13",
+      "body_opening": {
+        "canvas": 42,
+        "side": "right",
+        "column_from_right": 6,
+        "fragment": "凡占出行"
+      },
+      "corresponding_title_and_body_opening_found": true,
+      "complete_section_text_collated": false
+    },
+    {
+      "directory_order": 52,
+      "directory_internal_order": 13,
+      "directory_title_raw": "待人占",
+      "directory_canvas": 7,
+      "directory_side": "right",
+      "directory_image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330412.tiff/full/2000,/0/default.jpg",
+      "directory_rechecked_this_batch": true,
+      "body_title_raw": "待人",
+      "body_number": 12,
+      "body_heading_occurrence_ids": [
+        "H14"
+      ],
+      "primary_body_heading_id": "H14",
+      "body_opening": {
+        "canvas": 42,
+        "side": "left",
+        "column_from_right": 1,
+        "fragment": "凡占待人"
+      },
+      "corresponding_title_and_body_opening_found": true,
+      "complete_section_text_collated": false,
+      "note": "正文原题待人第十二，无占字；依据随后凡占待人一段与目录待人占对应，保留题名差异。"
+    },
+    {
+      "directory_order": 53,
+      "directory_internal_order": 14,
+      "directory_title_raw": "謁見占",
+      "directory_canvas": 7,
+      "directory_side": "right",
+      "directory_image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330412.tiff/full/2000,/0/default.jpg",
+      "directory_rechecked_this_batch": true,
+      "body_title_raw": "謁見占",
+      "body_number": 13,
+      "body_heading_occurrence_ids": [
+        "H15"
+      ],
+      "primary_body_heading_id": "H15",
+      "body_opening": {
+        "canvas": 42,
+        "side": "left",
+        "column_from_right": 7,
+        "fragment": "凡占謁見"
+      },
+      "corresponding_title_and_body_opening_found": true,
+      "complete_section_text_collated": false
+    },
+    {
+      "directory_order": 54,
+      "directory_internal_order": 15,
+      "directory_title_raw": "失物占",
+      "directory_canvas": 7,
+      "directory_side": "right",
+      "directory_image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330412.tiff/full/2000,/0/default.jpg",
+      "directory_rechecked_this_batch": true,
+      "body_title_raw": "失物占",
+      "body_number": 14,
+      "body_heading_occurrence_ids": [
+        "H16"
+      ],
+      "primary_body_heading_id": "H16",
+      "body_opening": {
+        "canvas": 42,
+        "side": "left",
+        "column_from_right": 11,
+        "fragment": "凡占失物"
+      },
+      "corresponding_title_and_body_opening_found": true,
+      "complete_section_text_collated": false
+    },
+    {
+      "directory_order": 55,
+      "directory_internal_order": 16,
+      "directory_title_raw": "疾病占",
+      "directory_canvas": 7,
+      "directory_side": "right",
+      "directory_image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330412.tiff/full/2000,/0/default.jpg",
+      "directory_rechecked_this_batch": true,
+      "body_title_raw": "疾病占",
+      "body_number": 15,
+      "body_heading_occurrence_ids": [
+        "H17"
+      ],
+      "primary_body_heading_id": "H17",
+      "body_opening": {
+        "canvas": 43,
+        "side": "left",
+        "column_from_right": 6,
+        "fragment": "凡占疾病"
+      },
+      "corresponding_title_and_body_opening_found": true,
+      "complete_section_text_collated": false
+    },
+    {
+      "directory_order": 56,
+      "directory_internal_order": 17,
+      "directory_title_raw": "官訟占",
+      "directory_canvas": 7,
+      "directory_side": "right",
+      "directory_image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330412.tiff/full/2000,/0/default.jpg",
+      "directory_rechecked_this_batch": true,
+      "body_title_raw": "官訟占",
+      "body_number": 16,
+      "body_heading_occurrence_ids": [
+        "H18"
+      ],
+      "primary_body_heading_id": "H18",
+      "body_opening": {
+        "canvas": 44,
+        "side": "left",
+        "column_from_right": 5,
+        "fragment": "凡占官訟"
+      },
+      "corresponding_title_and_body_opening_found": true,
+      "complete_section_text_collated": false
+    },
+    {
+      "directory_order": 57,
+      "directory_internal_order": 18,
+      "directory_title_raw": "墳墓占",
+      "directory_canvas": 7,
+      "directory_side": "right",
+      "directory_image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330412.tiff/full/2000,/0/default.jpg",
+      "directory_rechecked_this_batch": true,
+      "body_title_raw": "墳墓占",
+      "body_number": 17,
+      "body_heading_occurrence_ids": [
+        "H19"
+      ],
+      "primary_body_heading_id": "H19",
+      "body_opening": {
+        "canvas": 44,
+        "side": "left",
+        "column_from_right": 12,
+        "fragment": "凡占墳墓"
+      },
+      "corresponding_title_and_body_opening_found": true,
+      "complete_section_text_collated": false
+    }
+  ],
+  "counts": {
+    "directory_topics": 18,
+    "corresponding_body_topic_types_found": 18,
+    "body_heading_occurrences": 19,
+    "distinct_body_number_values": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "body_topic_number_sequence_in_directory_order": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "literal_heading_number_sequence": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      5,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "production_heading_occurrences": 2,
+    "fifth_heading_occurrences": 3,
+    "unnumbered_mapped_topics": 0,
+    "counts_are_not_complete_text_integrity_proof": true
+  },
+  "key_findings": [
+    {
+      "id": "F1",
+      "claim": "目录18类均能定位正文标题及起点；无一类仅因末号17而可判整题缺失。",
+      "evidence": "directory_body_mapping 18行；heading_occurrences H01–H19",
+      "limit": "不证明各段全文无脱文，不证明全册57目录篇俱全。"
+    },
+    {
+      "id": "F2",
+      "claim": "入學与生產同题第五，生產又在39右、40右重出题名；入學正文在其间，生產正文40左起。",
+      "evidence": "H05/H06/H07及官方39/40区域",
+      "limit": "原题保留，不改成第六；未裁定插入、补刻、装订或整理先后。"
+    },
+    {
+      "id": "F3",
+      "claim": "饮食第六至坟墓第十七连续，比目录相应类别均少一；这是编号与类别个数分离的现象。",
+      "evidence": "H08–H19及目录46–57",
+      "limit": "这项对应解释末号不足18的表象，不自动解释历史成因。"
+    },
+    {
+      "id": "F4",
+      "claim": "正文待人第十二无占字，目录待人占第十三有占字。",
+      "evidence": "H14；42右第12列官方区域及07右目录52条",
+      "limit": "按原字保留，不能把轻微题名差异拆作另一类别。"
+    },
+    {
+      "id": "F5",
+      "claim": "末段结语同段并存十七章与十八占，未明示两数之间的换算。",
+      "evidence": "45右第4–6主文列及官方原尺寸区域",
+      "limit": "不能自动拿天时例外、合并两类或刻误作为已证解释。"
+    }
+  ],
+  "closing": {
+    "canvas": 45,
+    "side": "right",
+    "folio": "四十二",
+    "short_transcriptions": [
+      {
+        "column": 4,
+        "text": "右體用之訣結以十七章",
+        "note": "短录止于章字，后接占則；结字经原尺寸区域核看。"
+      },
+      {
+        "column": 5,
+        "text": "然庶務之多豈止於此而已特此十八占乃人事切"
+      },
+      {
+        "column": 6,
+        "text": "要者占者以類推之可也"
+      }
+    ],
+    "tail_title": "邵康節先生心易卦數終",
+    "observation": "十七章与十八占同在末段相邻列中，字面计数不同；此处没有明说用哪一篇作额外一占，也没有解释十七章和十八占之间的换算口径。",
+    "limits": "不能仅据这个结语断言本册缺一篇、是刊工误字、十八占专指另一个版本、或确定增删方向。需要结合全段实际标题链与其他版本。"
+  },
+  "competing_explanations": [
+    {
+      "hypothesis": "正文整类缺了一题，所以止于17",
+      "status": "不符合本轮18类题名及起点均见的证据",
+      "discriminator": "18行逐项对应，而非只数末号；仍不评价段内脱文。"
+    },
+    {
+      "hypothesis": "有一个未编号标题补成18类",
+      "status": "不符合本范围所见",
+      "discriminator": "18类均有编号，入學与生產重用第五。"
+    },
+    {
+      "hypothesis": "只在末段孤立跳号或误题",
+      "status": "不能解释全链",
+      "discriminator": "从生產第五起与目录相差一，饮食六至坟墓十七连续；另有重题。"
+    },
+    {
+      "hypothesis": "入學段插置或不同编排层合并后保留旧号/旧题",
+      "status": "可研究候选，未证实历史事件",
+      "support": "入學有连续正文，夹在两次生產第五题名之间，后续编号未按目录加一。",
+      "missing": "需要独立见证的相同段落、版面与编号差异；本册现状不能独自确定何者先后。"
+    },
+    {
+      "hypothesis": "传写或刊刻时重复题名/重号，目录另行调整",
+      "status": "竞争候选，未定具体机制",
+      "support": "可以容纳重号与重题现象。",
+      "missing": "无法仅据本册分辨发生于传抄、付刻、编辑还是既承祖本；须实物及他本比较。"
+    },
+    {
+      "hypothesis": "十七章和十八占本来采用不同计数口径",
+      "status": "逻辑上可留，但当前结语未明说",
+      "missing": "需找明确章/占分组或对应原文，不能为消除矛盾而自行指定天时等一项。"
+    }
+  ],
+  "review": {
+    "early_independent": "独立代理先按35–40原图记录标题、正文衔接及疑读；未看根代理B938新稿。",
+    "late_independent": "另一独立代理按41–45原图记录连续编号、待人原题及结语；未看根代理B938新稿。",
+    "root": "根代理实际逐图看全部15画布，并复核三处第五、待人原题和末段结语共5个官方区域；与两项独立判读一致。",
+    "uncertainty_retained": "关键三处第五明确；39左/40右版心三十七保留疑读；已取得但未看的2个区域不算目验。",
+    "ledger_boundary_precheck": "独立审查确认五源同物、四P0保持开放；只向直接相关的MH-S-2416和MH-Q-0001追加本包进展。",
+    "artifact_review": {
+      "result": "PASS",
+      "early": "H01–H08与前7项正文起点逐项匹配独立原图记录；三十七疑读保留。",
+      "late": "后11项原题、编号、图位、正文起点、待人无占字及结语限度逐项匹配。",
+      "ledger": "旧NEXT完整后缀、旧state除四指定字段不变；源仅2416/问仅0001追加，四P0及案例保全；18/19/17及11新4旧23累计口径一致。",
+      "correction": "终审指出F4待人引用误写H13，已改H14并定向读回确认；无实质判读变化。"
+    }
+  },
+  "increment": {
+    "new_source_records": 0,
+    "updated_source_records": 1,
+    "new_questions": 0,
+    "updated_questions": 1,
+    "new_physical_witnesses": 0,
+    "new_independent_lineages": 0,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_canvas_coverage": 11,
+    "old_canvases_rechecked": 4,
+    "new_directory_body_mappings": 18,
+    "new_teaching_drafts": 0,
+    "new_numerical_research_probes": 0,
+    "predictive_validation": false
+  },
+  "validation": {
+    "local_integrity": {
+      "result": "PASS",
+      "assertion_groups": 30,
+      "checks": [
+        "old_NEXT_exact_suffix_and_new_active_prefix",
+        "all_other_old_state_fields_preserved",
+        "work_paths_old_order_preserved",
+        "work_paths_unique_and_exist",
+        "execution_policy_only_anchor_changed",
+        "last_batch_bound_to_audit",
+        "sources_container_metadata_unchanged",
+        "sources_same_order_and_ids",
+        "sources_only_target_progress_append",
+        "questions_container_metadata_unchanged",
+        "questions_same_order_and_ids",
+        "questions_only_target_progress_append",
+        "89_open_and_four_P0_unchanged",
+        "case_registry_byte_identical",
+        "only_five_authorized_document_files",
+        "no_software_changed",
+        "all_15_image_receipts_match_actual_bytes_and_official_manifest",
+        "11_new_4_old_23_cumulative_exact",
+        "15_regions_13_viewed_5_root_and_no_new_canvas",
+        "no_claim_full_book_or_full_text",
+        "18_directory_topics_19_heading_occurrences",
+        "directory_number_sequences_40_57_and_1_18",
+        "body_numbers_double_five_with_1_17_values",
+        "production_two_headings_and_fifth_three_occurrences",
+        "all_mapping_references_correct_title_number_and_body_start",
+        "waiting_title_and_finding_reference",
+        "folio_uncertainty_retained",
+        "relative_report_links_resolve",
+        "public_artifacts_no_scratch_paths",
+        "git_diff_check"
+      ],
+      "base_head": "fdbaf5e688005452b4e5b613d55e358bcadd9980",
+      "old_next_sha256": "5deb04a1d6544dffeb47d031ee88157e49fd952af1f8faaac6a20f2d7b58708d",
+      "new_next_sha256": "91118ee82e79bb01daf98b0bb19a066eda991451368a638d29237513a61182cb",
+      "new_next_utf8_bytes": 2283242,
+      "source_count": 2416,
+      "question_count": 89,
+      "work_paths": 1955,
+      "scope": "Structural preservation and evidence-record consistency; not independent proof of historical interpretation."
+    },
+    "local_structure_test": {
+      "command": "node tests/structure.test.mjs",
+      "exit_code": 0,
+      "result": "PASS",
+      "scope": "既有结构与参考实现回归，不替代原图释读或预测效验。"
+    },
+    "remote_exact_head_ci": "query after commit; no embedded future success claim"
+  }
+}

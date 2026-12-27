@@ -1,0 +1,213 @@
+{
+  "schema": "meihua-zhu-liuren-day-boundary-b233",
+  "date": "2026-12-14",
+  "base": "2bab70e0ad8fce501bf0f3d271b1d4357006e2f9",
+  "priorCI": {
+    "run": 49206683947,
+    "conclusion": "success"
+  },
+  "sources": [
+    "MH-S-0503",
+    "MH-S-0504",
+    "MH-S-0505",
+    "MH-S-0506"
+  ],
+  "images": [
+    {
+      "zero": 0,
+      "receipt": "turn217667view0",
+      "scope": "封面三书合刊",
+      "role": "context"
+    },
+    {
+      "zero": 1,
+      "receipt": "turn217667view1",
+      "scope": "分册题名",
+      "role": "context"
+    },
+    {
+      "zero": 2,
+      "receipt": "turn217667view2",
+      "scope": "1988版权页",
+      "role": "context"
+    },
+    {
+      "zero": 3,
+      "receipt": "turn217667view3",
+      "scope": "阮元提要首",
+      "role": "target"
+    },
+    {
+      "zero": 4,
+      "receipt": "turn217667view4",
+      "scope": "阮元提要尾",
+      "role": "target"
+    },
+    {
+      "zero": 5,
+      "receipt": "turn217667view5",
+      "scope": "进书序首 八命",
+      "role": "target"
+    },
+    {
+      "zero": 6,
+      "receipt": "turn828128view0",
+      "scope": "进书序续 九筮",
+      "role": "target"
+    },
+    {
+      "zero": 7,
+      "receipt": "turn828128view1",
+      "scope": "进书序末1239署名",
+      "role": "target"
+    },
+    {
+      "zero": 8,
+      "receipt": "turn828128view2",
+      "scope": "正文起例 署名、体用、四课取克",
+      "role": "target"
+    },
+    {
+      "zero": 9,
+      "receipt": "turn828128view3",
+      "scope": "正时课时、发念及拈时",
+      "role": "target"
+    },
+    {
+      "zero": 10,
+      "receipt": "turn828128view4",
+      "scope": "月将加正时、四课三传",
+      "role": "target"
+    },
+    {
+      "zero": 11,
+      "receipt": "turn840064view1",
+      "scope": "昼夜贵人例，历家与壬课日出归属",
+      "role": "target"
+    },
+    {
+      "zero": 12,
+      "receipt": "turn840064view2",
+      "scope": "昼夜贵人续、寅申分昼夜、九宗门首",
+      "role": "target"
+    }
+  ],
+  "claims": [
+    {
+      "topic": "署名与日期",
+      "refs": [
+        "MH-S-0503",
+        "MH-S-0488",
+        "MH-S-0490"
+      ],
+      "finding": "进书序嘉熙三年己亥1239，正文宋祝泌子泾甫著；1235钤序、1241声音韵谱序为传本纪年而非原稿实物。",
+      "status": "facsimile_text"
+    },
+    {
+      "topic": "体用",
+      "refs": [
+        "MH-S-0503"
+      ],
+      "finding": "零基8 日之干支为体，式之有克为用；岁月年命为经，刑冲合害为纬；明定四课及发用。不可与梅花动静卦体用同义化。",
+      "status": "facsimile_text"
+    },
+    {
+      "topic": "正时课时",
+      "refs": [
+        "MH-S-0503"
+      ],
+      "finding": "零基9–10 发念即以其时占称正时，数人同一正时另述拈时和次客；强调月将加正时。不能概括为彻底禁止活时，亦不可自动改软件。",
+      "status": "facsimile_text"
+    },
+    {
+      "topic": "时间边界",
+      "refs": [
+        "MH-S-0503"
+      ],
+      "finding": "零基11 历家半夜子初四刻以前与子正一刻以后分今日来日；壬课以日出后今日、未出昨夜。此处章节为昼夜贵人例，是否全部日干支换日同步待核，不能推广全部术数。",
+      "status": "facsimile_text_scope_open"
+    },
+    {
+      "topic": "昼夜贵人",
+      "refs": [
+        "MH-S-0503"
+      ],
+      "finding": "零基11–12 甲戊庚日、子丑寅夜贵等局部原文（有缺字）；对寅申分昼夜、贵人宫次连续有论证。区分实际日出、固定支界与日干切换三个问题。",
+      "status": "facsimile_text_scope_open"
+    },
+    {
+      "topic": "九宗门",
+      "refs": [
+        "MH-S-0503"
+      ],
+      "finding": "零基8列克贼、比、涉害、遥克、昴星、反吟、伏吟、别责、八专；零基12有课体九宗门标题，正文未全读，不宣布算法一致。",
+      "status": "facsimile_text"
+    },
+    {
+      "topic": "皇极声音",
+      "refs": [
+        "MH-S-0495"
+      ],
+      "finding": "L939–968击物声律音吕、动植左右、挂一图取卦；L970–999作者明述川蜀与东南声音不同，并自留未稳处。不同于计敲声。",
+      "status": "transcription"
+    },
+    {
+      "topic": "元之元泰",
+      "refs": [
+        "MH-S-0495"
+      ],
+      "finding": "L1021–1033文字明确左八坤、右一乾、外坤内乾即泰；中间OCR缺数。L1068另有立成表泰数，尚未证两数转换，不进行完整复算。",
+      "status": "bounded_replay"
+    },
+    {
+      "topic": "版本",
+      "refs": [
+        "MH-S-0503",
+        "MH-S-0504",
+        "MH-S-0505",
+        "MH-S-0506",
+        "MH-S-0500",
+        "MH-S-0502"
+      ],
+      "finding": "阮元提要的宋刻影钞说与1988影印实际文字分离；1883本仅检索，未完成传本谱系。",
+      "status": "bibliographical_open"
+    }
+  ],
+  "replay": {
+    "outer": "坤",
+    "inner": "乾",
+    "bottomToTop": "111000",
+    "hexagram": "泰",
+    "scope": "按录文两端八坤一乾核卦形；非完整起例"
+  },
+  "crossTradition": {
+    "repo": "chinaneedM/daliuren-research",
+    "commit": "b08f524b2055dc0507aaf2fb90cf54b855d0a768",
+    "references": [
+      {
+        "path": "study/SESSION-1293-SHISI-TRUE-CLOCK-NOBLE-BOUNDARY-R1.md",
+        "sourceIds": [
+          "WIT2811",
+          "WIT2813"
+        ],
+        "scope": "六壬视斯实际昼夜/活时贵人分轨；对照本次日出归属及寅申贵人论，非相同规则"
+      },
+      {
+        "path": "study/SESSION-0022-JINZHEN-P17-DAYNIGHT-NOBLEMAN-TERMS-AND-TIME-BOUNDARIES-R1.md",
+        "scope": "金针按所用占时定昼夜的资料范围；与祝氏分开"
+      }
+    ],
+    "registrySearch": "来源台账指定祝泌/祝祕/祝秘/六壬大占/大佔字符串未命中，仅该台账",
+    "mutation": "none"
+  },
+  "checks": {
+    "unique": true,
+    "refs": true,
+    "questions": true,
+    "images": true,
+    "era": true,
+    "hexagram": true
+  },
+  "limits": "实际影印十三页非全本、宋刻未得；1883与CTEXT直开失败；皇极泰例原图未得。历法、贵人归属及实际日出不同，未改规则或验证预测。未完整采时。",
+  "next": "B233宛委别藏六壬大占1988影印零基0–12（10目标3上下文），1239进书序、署名、体用、正时/课时、日出归属与寅申贵人，已绑定六壬既有视斯/金针记录。下一轮定向续核六壬大占昼夜贵人/九宗门及尾跋和1883清隐山房本，厘清日出换日是否限贵人与具体课日；不将六壬法迁入梅花。皇极起例L939–1068声律与泰端点已核，仍优先找该附录原页及1592钤八卷可取正文，缺数不补；保留黄瑞节、季本原页、B226异文未决。软件冻结、六虚未决、韩国后册仅新入口、私人研习独立。"
+}

@@ -1,0 +1,206 @@
+{
+  "schema": "meihua-time-anchor-record-semantics-tests-b1041",
+  "batch": "B1041",
+  "status": "ready_for_exact_head_ci",
+  "script": "scripts/audit-time-anchor-record-semantics-b1041.py",
+  "expected_total": 40,
+  "planned_checks": [
+    "schema_version_unchanged",
+    "schema_has_no_new_proposal_fields",
+    "legacy_template_unchanged",
+    "legacy_record_no_migration",
+    "selected_time_anchor_ids_numeric_only",
+    "time_use_roles_excludes_numeric_casting",
+    "last_observed_is_distinct_from_last_heard",
+    "last_observed_means_actual_observation_endpoint",
+    "first_heard_selection_supported",
+    "last_heard_selection_supported",
+    "selection_requires_selected_item_reference",
+    "same_timestamp_sequence_order_counterexample",
+    "interpretive_calendar_context_role_supported",
+    "one_anchor_may_have_multiple_nonexclusive_roles",
+    "time_use_roles_uses_object_shape",
+    "response_horizon_basis_requires_endpoint_id",
+    "multiple_endpoints_are_disambiguated",
+    "observation_selection_is_not_time_use_role",
+    "chronological_stage_boundary_uses_existing_fields",
+    "house_established_or_created_rejected",
+    "house_origin_neutral_candidate",
+    "legacy_house_construction_start_preserved",
+    "house_origin_subtype_not_inferred",
+    "relative_horizon_is_legacy_only",
+    "time_expression_form_separates_expression_type",
+    "relative_day_part_supported",
+    "relative_duration_supported",
+    "compound_season_hour_preserves_raw",
+    "relative_expression_not_normalized_without_anchor",
+    "forecast_window_uses_endpoint_observation_window",
+    "actual_occurrence_uses_event_occurrence_target",
+    "outcome_observed_at_is_observation_time",
+    "followup_cutoff_separate",
+    "chart_frozen_at_vs_record_freeze_separate",
+    "no_default_clock_source",
+    "sources_are_transcriptions_not_new_original_pages",
+    "synthetic_only_no_predictive_validation",
+    "no_production_schema_or_software_change",
+    "planned_check_manifest_matches_script",
+    "audit_next_is_bounded"
+  ],
+  "fixtures": [
+    {
+      "id": "legacy_record",
+      "record": "B1034 template with no B1041 fields",
+      "expected": "accepted without migration"
+    },
+    {
+      "id": "speech_sequence",
+      "sequence": [
+        {
+          "item_ref": "u1",
+          "order": 1,
+          "observed_at": "same-recording-time"
+        },
+        {
+          "item_ref": "u2",
+          "order": 2,
+          "observed_at": "same-recording-time"
+        }
+      ],
+      "selection_rules": [
+        "first_heard",
+        "last_heard"
+      ],
+      "expected": "selected item is determined by sequence order, not timestamp"
+    },
+    {
+      "id": "last_observation",
+      "anchors": [
+        {
+          "anchor_type": "first_observed",
+          "raw_time_text": "2024-03-01"
+        },
+        {
+          "anchor_type": "last_observed",
+          "raw_time_text": "2026-03-01"
+        }
+      ],
+      "expected": "last_observed is an actual observation endpoint for the same named object/event"
+    },
+    {
+      "id": "calendar_context_only",
+      "anchor": {
+        "anchor_id": "day1",
+        "anchor_type": "casting_started",
+        "time_use_roles": [
+          {
+            "role": "interpretive_calendar_context"
+          }
+        ]
+      },
+      "selected_time_anchor_ids": [],
+      "expected": "calendar interpretation only; not numeric input"
+    },
+    {
+      "id": "dual_use_anchor",
+      "anchor": {
+        "anchor_id": "day1",
+        "anchor_type": "casting_started",
+        "time_use_roles": [
+          {
+            "role": "interpretive_calendar_context"
+          }
+        ]
+      },
+      "selected_time_anchor_ids": [
+        "day1"
+      ],
+      "expected": "same anchor may be numeric input and interpretive context"
+    },
+    {
+      "id": "two_endpoint_horizons",
+      "anchors": [
+        {
+          "anchor_id": "a1",
+          "time_use_roles": [
+            {
+              "role": "response_horizon_basis",
+              "endpoint_id": "P1"
+            }
+          ]
+        },
+        {
+          "anchor_id": "a2",
+          "time_use_roles": [
+            {
+              "role": "response_horizon_basis",
+              "endpoint_id": "P2"
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        "P1",
+        "P2"
+      ],
+      "expected": "each horizon basis links to one explicit endpoint"
+    },
+    {
+      "id": "house_origin_unknown",
+      "raw_time_text": "屋宅初创之时",
+      "anchor_type": "house_origin",
+      "house_origin_event_kind": "unspecified_by_source",
+      "expected": "no inferred construction/occupancy subtype"
+    },
+    {
+      "id": "relative_time_forms",
+      "examples": [
+        {
+          "raw_time_text": "明日午时",
+          "time_expression_form": "relative_day_part",
+          "precision": "unknown"
+        },
+        {
+          "raw_time_text": "十日内",
+          "time_expression_form": "relative_duration",
+          "precision": "day"
+        },
+        {
+          "raw_time_text": "冬夕酉时",
+          "time_expression_form": "compound",
+          "precision": "unknown"
+        }
+      ],
+      "expected": "raw text preserved; no fabricated local timestamp"
+    },
+    {
+      "id": "forecast_vs_actual",
+      "forecast_path": "prediction.endpoints[].observation_window",
+      "actual_path": "observation.event_observed_at",
+      "verification_path": "outcome.observed_at",
+      "followup_path": "outcome.followup_cutoff",
+      "expected": "four different temporal functions"
+    },
+    {
+      "id": "chart_vs_record_freeze",
+      "chart_path": "chart.chart_frozen_at",
+      "registration_path": "freeze.registered_at",
+      "record_freeze_path": "freeze.frozen_at",
+      "expected": "distinct stage timestamps"
+    }
+  ],
+  "compatibility": {
+    "legacy_records_without_new_fields": "PASS",
+    "legacy_template_unchanged": true,
+    "migrations": 0,
+    "schema_version_bumped": false,
+    "production_schema_changed": false
+  },
+  "data_boundary": {
+    "synthetic_only": true,
+    "real_case_data_collected": false,
+    "personal_data_collected": false,
+    "new_original_pages": 0,
+    "new_predictive_validation": 0,
+    "production_software_changed": false
+  }
+}

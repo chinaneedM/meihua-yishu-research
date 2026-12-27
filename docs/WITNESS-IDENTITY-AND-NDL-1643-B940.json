@@ -1,0 +1,1486 @@
+{
+  "schema": "meihua-witness-identity-and-ndl-1643-b940",
+  "date": "2026-12-25",
+  "timezone": "Asia/Shanghai",
+  "batch": "B940",
+  "status": "bounded_research_package_complete; remote_exact_commit_CI_to_be_observed_after_publication",
+  "baseline": {
+    "branch": "main",
+    "head": "5c1bbc06489f9a1f416e8f562b9dcd300602cdce",
+    "tree": "cbd6b5dc849e2fc8abc2981ee03d4b6789d30c67",
+    "open_pr_count": 0,
+    "prior_exact_head_actions": [
+      {
+        "id": 51797997600,
+        "name": "Exact-head context recovery",
+        "conclusion": "success"
+      },
+      {
+        "id": 51797997594,
+        "name": "Structure reference checks",
+        "conclusion": "success"
+      }
+    ],
+    "startup_R3_R4": "PASS after supplying exact full commit SHA; initial literal HEAD invocation refused by existing full-SHA guard and was not counted as a pass",
+    "old_next_sha256": "5336dc3f56ca15178fa1b6394355772add0f154266e313713b80681f4b59b5ae",
+    "old_next_utf8_bytes": 2284553,
+    "sources": 2416,
+    "questions": 89,
+    "work_paths": 1957,
+    "p0_open": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "protocol_R1_blob": "6ae2bf52eff4e3f1e2fe015e8f6a9354f61b7de2",
+    "protocol_R2_blob": "88c84342ddfec9fb689368efc8846e8282f3ecef",
+    "work_package_policy_blob": "eba6c2a3d69c76d991c364e492689733bd0b649f"
+  },
+  "work_package": {
+    "goal": "三件明确关西馆号与作者C/D见证身份核对，沿新合法公开入口取得可得原页，登记刊记/目录/入學生產/结语差异、缺口及竞争解释。",
+    "deliverables": [
+      "docs/WITNESS-IDENTITY-AND-NDL-1643-B940.json",
+      "docs/batches/B940-WITNESS-IDENTITY-AND-NDL-1643.md",
+      "指定来源/问题进展追加及完整状态NEXT"
+    ],
+    "stop_reason": "限定身份表、可得NDL目标图、差异/访问表、独立审读与文档验收完成；关西古书及1972影印缺口有具体可重开条件。",
+    "software_changed": false,
+    "predictive_validation": false,
+    "private_manuscript_read_this_batch": false,
+    "whole_project_completed": false,
+    "new_access_controls_bypassed": false,
+    "external_messages_sent": false,
+    "work_package_completion_includes_remote_save_and_exact_commit_ci": true
+  },
+  "summary": "B940完成关西1643/1670/1709馆号与作者C/D对象核对，新增官方2013文库清单及NDL特2-1429独立原图见证。NDL11图实见入學第五/生產第五、四空栏、饮食六、官讼十六/坟墓十七与结语17/18，刊记寛永廿癸未年/二条仁左衛門；连续39–40生产标题一次，异于九州两次。前置1–5未见目录不作整书缺目录断言，完整题序未核。关西原页仍未得，现代译注馆藏追加1716不重复建源。新增2源、1历史实物，0独立谱系/规则/占验；四P0和软件冻结保持。",
+  "next": "B941利用已取得的NDL14488297官方manifest，补末段18类题序尚未核读的必要画布，完成标题、原号、正文起点与结语定位表；与B938九州已核链逐项比较，分开共享重号、局部重题和目录层差异。只取必要新图，不扩为整书逐字校勘；未得目录保留缺口，不由正文反造57条目录，不以刊记定祖本或传承方向。完成差异表、竞争解释、审读、台账与远端验收后收尾。关西原页及1972译注影印线索只遇新入口重开，B939庆应目录/文明7题未核保持；二三字赋值按B936条件重开，《发微》、字声赋权、私人复读余项、四P0和完整历史NEXT保留，软件不解冻。",
+  "identity_matrix": [
+    {
+      "source_id": "MH-S-0220",
+      "institution": "Kansai",
+      "ncid": "BA74417817",
+      "call_number": "L23 C938",
+      "item_id": "206581866",
+      "catalogue_year": 1643,
+      "catalogue_title": "邵康節先生心易梅花数",
+      "publisher_catalogue": "[田原]仁左衛門",
+      "author_example": "NDL特2-1429",
+      "same_physical_item_as_author_example": false,
+      "same_edition_as_author_example": null,
+      "current_ancient_image_pages": 0,
+      "original_features": {
+        "original_colophon": null,
+        "original_directory_57": null,
+        "original_school_title_number": null,
+        "original_production_title_number": null,
+        "original_production_heading_occurrences": null,
+        "original_closing_17_18": null,
+        "reason": "目标实物古书原页未取得；不得由同年他本或作者二手转述代填。"
+      }
+    },
+    {
+      "source_id": "MH-S-0222",
+      "institution": "Kansai",
+      "ncid": "BA74416858",
+      "call_number": "L23 C937",
+      "item_id": "206581858",
+      "catalogue_year": 1670,
+      "publisher_catalogue": "前川茂右衛門尉",
+      "catalogue_edition_annotation": "[印]",
+      "author_example": "藪田1972译注影印之1670原件，来源馆号未明",
+      "same_physical_item_as_author_example": null,
+      "same_edition_as_author_example": null,
+      "current_ancient_image_pages": 0,
+      "original_features": {
+        "original_colophon": null,
+        "original_directory_57": null,
+        "original_school_title_number": null,
+        "original_production_title_number": null,
+        "original_production_heading_occurrences": null,
+        "original_closing_17_18": null,
+        "reason": "目标实物古书原页未取得；不得由同年他本或作者二手转述代填。"
+      }
+    },
+    {
+      "source_id": "MH-S-0982",
+      "institution": "Kansai",
+      "ncid": "BA72801596",
+      "call_number": "L23 C6710",
+      "item_id": "210010568",
+      "catalogue_year": 1670,
+      "publisher_catalogue": "前川茂右衞門尉",
+      "catalogue_edition_annotation": "[刊]",
+      "author_example": "藪田1972译注影印之1670原件，来源馆号未明",
+      "same_physical_item_as_author_example": null,
+      "same_edition_as_author_example": null,
+      "current_ancient_image_pages": 0,
+      "original_features": {
+        "original_colophon": null,
+        "original_directory_57": null,
+        "original_school_title_number": null,
+        "original_production_title_number": null,
+        "original_production_heading_occurrences": null,
+        "original_closing_17_18": null,
+        "reason": "目标实物古书原页未取得；不得由同年他本或作者二手转述代填。"
+      }
+    },
+    {
+      "source_id": "MH-S-1700",
+      "institution": "Kansai",
+      "ncid": "BA74416031",
+      "call_number": "L23 C936",
+      "item_id": "206581840",
+      "catalogue_year": 1709,
+      "publisher_catalogue": "出雲寺和泉掾",
+      "author_example": "奈良場架藏1709本",
+      "same_physical_item_as_author_example": null,
+      "same_edition_as_author_example": null,
+      "current_ancient_image_pages": 0,
+      "original_features": {
+        "original_colophon": null,
+        "original_directory_57": null,
+        "original_school_title_number": null,
+        "original_production_title_number": null,
+        "original_production_heading_occurrences": null,
+        "original_closing_17_18": null,
+        "reason": "目标实物古书原页未取得；不得由同年他本或作者二手转述代填。"
+      }
+    },
+    {
+      "source_id": "MH-S-2418",
+      "institution": "NDL",
+      "call_number": "特2-1429",
+      "bibliographic_id": "000007566482",
+      "pid": "14488297",
+      "catalogue_year": 1643,
+      "same_physical_item_as_author_example": true,
+      "identity_basis": "作者注29明确馆号、官方书目及manifest、原图藏票同号",
+      "current_ancient_image_pages": 11,
+      "raw_colophon_publisher": "二条／仁左衛門",
+      "directory_57_verified": false,
+      "full_body_heading_chain_verified": false
+    }
+  ],
+  "kansai_1643_catalogue": {
+    "evidence": "R01",
+    "ncid": "BA74417817",
+    "holding_library": "関西大学 図書館",
+    "call_number_raw": "L23||||C||938",
+    "call_number_normalized": "L23 C 938",
+    "item_id": "206581866",
+    "main_title": "邵康節先生心易梅花数",
+    "main_title_basis": "書名は序題による",
+    "label_title": "梅花心易",
+    "label_title_basis": "題簽の書名",
+    "author_statement": "(宋)邵雍撰",
+    "publisher_statement": "[田原]仁左衛門",
+    "date_statement": "寛永20.8[1643]",
+    "place_statement": "[京都]",
+    "extent_statement": "1冊",
+    "height_statement": "28.5cm",
+    "seal_statement": "要斎珍蔵",
+    "record_warning": "遡及データをもとにした流用入力；和漢古書につき記述対象資料毎に書誌レコード作成。",
+    "evidence_level": "catalogue only; publisher/place brackets retained; stamp, date and title not claimed as visually read from physical-item images",
+    "same_physical_item_as_other_1643_holding": null,
+    "same_physical_item_as_author_ndl_C_example": false,
+    "same_edition_as_author_ndl_C_example": null
+  },
+  "kansai_1670_holdings": [
+    {
+      "source_id": "MH-S-0222",
+      "ncid": "BA74416858",
+      "url": "https://ci.nii.ac.jp/ncid/BA74416858",
+      "current_ref": "turn939477021view0",
+      "relevant_lines": "108–172",
+      "catalogue_title": "邵康節先生心易梅花数",
+      "catalogue_alternative_title": "新板校正大字梅花心易",
+      "holding": "L23||||C||937",
+      "registration": "206581858",
+      "catalogue_author_statement": "(宋)邵雍撰",
+      "catalogue_publisher": "前川茂右衛門尉",
+      "catalogue_date_raw": "寛文10.4[1670][印]",
+      "catalogue_publication_place": "[京都]",
+      "catalogue_extent": "1冊",
+      "catalogue_size": "27cm",
+      "catalogue_title_basis": "序題",
+      "catalogue_label_title": "新板校正大字梅花心易",
+      "catalogue_seal": "濃州石津郡市之瀬村瑞岩山天喜禅寺什物",
+      "catalogue_notes": [
+        "遡及データをもとにした流用入力",
+        "和漢古書につき記述対象資料毎に書誌レコード作成"
+      ],
+      "original_colophon_verified": false,
+      "original_page_count_this_review": 0,
+      "original_page_asset": null,
+      "iiif_manifest": null,
+      "target_fields": {
+        "colophon_date": null,
+        "colophon_publisher": null,
+        "catalogue_entries_57": null,
+        "entry_for_ruxue": null,
+        "entry_for_shengchan": null,
+        "body_ruxue_heading": null,
+        "body_ruxue_original_number": null,
+        "body_shengchan_heading": null,
+        "body_shengchan_original_number": null,
+        "production_repeat": null,
+        "closing_17_or_18": null
+      },
+      "gap_reason": "本轮 CiNii 与定向检索仅获馆目；未取得可对应该馆号的原页。"
+    },
+    {
+      "source_id": "MH-S-0982",
+      "ncid": "BA72801596",
+      "url": "https://ci.nii.ac.jp/ncid/BA72801596",
+      "current_ref": "turn246469367view0",
+      "relevant_lines": "108–166",
+      "catalogue_title": "邵康節先生心易卦數",
+      "catalogue_alternative_titles": [
+        "邵康節先生心易梅花數",
+        "邵康節先生心易卦数"
+      ],
+      "holding": "L23||||C||6710",
+      "registration": "210010568",
+      "catalogue_author_statement": null,
+      "catalogue_publisher": "前川茂右衞門尉",
+      "catalogue_date_raw": "寛文10.4[1670][刊]",
+      "catalogue_publication_place": "[京]",
+      "catalogue_extent": "1冊",
+      "catalogue_size": "27cm",
+      "catalogue_title_basis": "巻末",
+      "catalogue_preface_and_label_title": "邵康節先生心易梅花數",
+      "catalogue_seal": null,
+      "catalogue_notes": [
+        "和漢古書につき述対象資料毎に書誌レコード作成"
+      ],
+      "original_colophon_verified": false,
+      "original_page_count_this_review": 0,
+      "original_page_asset": null,
+      "iiif_manifest": null,
+      "target_fields": {
+        "colophon_date": null,
+        "colophon_publisher": null,
+        "catalogue_entries_57": null,
+        "entry_for_ruxue": null,
+        "entry_for_shengchan": null,
+        "body_ruxue_heading": null,
+        "body_ruxue_original_number": null,
+        "body_shengchan_heading": null,
+        "body_shengchan_original_number": null,
+        "production_repeat": null,
+        "closing_17_or_18": null
+      },
+      "gap_reason": "本轮只核第二件馆目身份；未将其题签、书名依据或原页字段移填到 C937。"
+    }
+  ],
+  "kansai_1709_catalogue": {
+    "source_id": "MH-S-1700",
+    "institution": "関西大学図書館",
+    "collection": "長澤文庫（本輪2013年本館リストで確認）",
+    "call_number": "L23||||C||936",
+    "holding_id": "206581840",
+    "ncid": "BA74416031",
+    "title_catalogue": "邵康節先生心易卦数",
+    "other_title_catalogue": "邵康節先生心易梅花数",
+    "publisher_catalogue": "出雲寺和泉掾",
+    "year_catalogue": "宝永6[1709]",
+    "extent_catalogue": "1冊",
+    "size_catalogue": "26cm",
+    "item_note_catalogue": "福地書店販売箋",
+    "catalogue_source_warning": "CiNii明記遡及データをもとにした流用入力",
+    "current_cinii_url": "https://ci.nii.ac.jp/ncid/BA74416031",
+    "current_cinii_ref": "turn993199821view0",
+    "current_cinii_lines": "L108–172",
+    "original_colophon_read": false,
+    "new_original_pages_obtained": 0
+  },
+  "modern_official_inventory": {
+    "url": "https://opac.lib.kansai-u.ac.jp/wysiwyg/file/download/1/640",
+    "title_as_seen_on_first_page": "関西大学図書館 長澤文庫リスト 目次",
+    "document_title_normalized": "関西大学図書館 長澤文庫リスト",
+    "date_as_seen": "平成25年12月",
+    "date_normalized": "2013-12",
+    "institution_named_in_heading": "関西大学図書館",
+    "personal_editor_named_on_viewed_front_page": null,
+    "editorial_attribution_limit": "只记录机构题署，未见个人编者或显式編字，不据域名造作者。",
+    "pdf_page_count": 314,
+    "front_page_zero_index": 0,
+    "front_page_screenshot_ref": "turn226842051view1",
+    "front_page_actually_viewed": true,
+    "target_page_zero_index": 183,
+    "target_physical_pdf_page": 184,
+    "target_printed_page": "183",
+    "target_page_screenshot_ref": "turn652596744view1",
+    "target_page_actually_viewed": true,
+    "text_extraction_ref": "turn947790674view0",
+    "target_text_find_ref": "turn428777844view3",
+    "target_text_lines": "L19990–19996",
+    "rows": [
+      {
+        "serial": 7847,
+        "source_id": "MH-S-1700",
+        "holding_id": "206581840",
+        "call_number_as_printed": "L23**C*936",
+        "volumes": 1,
+        "title_as_printed": "邵康節先生心易卦数",
+        "publisher_visible_prefix": "出雲寺和泉",
+        "publisher_text_truncated_in_row": null,
+        "year_visible_in_row": null,
+        "publisher_absence_note": "Visible text is 出雲寺和泉; 掾 is absent. Abbreviation versus truncation is undetermined from the observed table.",
+        "publisher_absence_explanation": "本行只见出雲寺和泉；掾字未印，是否简略或截断未知。"
+      },
+      {
+        "serial": 7848,
+        "source_id": "MH-S-0222",
+        "holding_id": "206581858",
+        "call_number_as_printed": "L23**C*937",
+        "volumes": 1,
+        "title_as_printed": "邵康節先生心易梅花数",
+        "publisher_as_printed": "前川茂右衛門尉",
+        "year_visible_in_row": null
+      },
+      {
+        "serial": 7849,
+        "source_id": "MH-S-0220",
+        "holding_id": "206581866",
+        "call_number_as_printed": "L23**C*938",
+        "volumes": 1,
+        "title_as_printed": "邵康節先生心易梅花数",
+        "publisher_as_printed": "[田原]仁左衛門",
+        "year_visible_in_row": null
+      }
+    ],
+    "scope": "现代馆藏简目原PDF两页目验，桥接三项资料ID与索书号；不是三册古书的原页，不以目录编制年证明古书刊年。7847原表中出版者只见前缀，未补写掾字。",
+    "source_registry_dedup": {
+      "exact_url_or_title_terms": [
+        "wysiwyg/file/download/1/640",
+        "長澤",
+        "长泽"
+      ],
+      "matching_records": 0,
+      "source_count_scanned": 2416
+    },
+    "download_receipt": {
+      "filename": "nagasawa-list-201312.pdf",
+      "url": "https://opac.lib.kansai-u.ac.jp/wysiwyg/file/download/1/640",
+      "resolved_url": "https://opac.lib.kansai-u.ac.jp/wysiwyg/file/download/1/640",
+      "content_type": "application/pdf",
+      "bytes": 3786286,
+      "sha256": "a0c00c8d7e8079c7874d7b7c7a19944cf56a5b80121344c75349f317d870e004",
+      "retrieved_utc": "2026-12-25T14:27:53.388379+00:00",
+      "status": "success"
+    },
+    "source_id": "MH-S-2417"
+  },
+  "ndl_1643": {
+    "batch": "B940",
+    "baseline_main": "5c1bbc06489f9a1f416e8f562b9dcd300602cdce",
+    "reviewer": "early_heading_review",
+    "checked_date_asia_shanghai": "2026-12-25",
+    "completed_utc": "2026-12-25T14:37:52.479025+00:00",
+    "source_id": "MH-S-2418",
+    "source_id_assignment": "根代理本輪指定；本代理不改倉庫來源台帳。",
+    "status": "官方書目至公開原圖完成新身份橋接；少量定點原頁核驗完成，未作整書對校。",
+    "identity": {
+      "holder": "国立国会図書館",
+      "call_number": "特2-1429",
+      "bibliographic_id": "000007566482",
+      "pid": "14488297",
+      "doi": "10.11501/14488297",
+      "catalogue_title": "家傳邵康節先生心易梅花數1卷",
+      "catalogue_creator": "宋邵雍撰",
+      "catalogue_publisher": "仁左衞門刊",
+      "catalogue_place": "京都",
+      "catalogue_date": "寛永20／1643",
+      "catalogue_extent": "1册；28cm",
+      "catalogue_note": "綫装；『國立國會圖書館漢籍目録』380頁右",
+      "separate_from": "MH-S-0220 關西大学 L23 C938／206581866，NCID BA74417817；不同持有者及實物標識，不合併。"
+    },
+    "official_links": {
+      "catalogue": "https://ndlsearch.ndl.go.jp/books/R100000002-I000007566482",
+      "digital_catalogue": "https://ndlsearch.ndl.go.jp/books/R100000039-I14488297",
+      "viewer": "https://dl.ndl.go.jp/pid/14488297",
+      "doi": "https://doi.org/10.11501/14488297",
+      "manifest": "https://dl.ndl.go.jp/api/iiif/14488297/manifest.json"
+    },
+    "identity_chain": [
+      {
+        "step": 1,
+        "level": "作者二手轉述／新導航",
+        "source_id": "MH-S-0286",
+        "url": "https://narabamasaru-ekigaku.doorblog.jp/archives/1007680517.html",
+        "tool_refs": [
+          "turn941346001view0",
+          "turn434278200view3"
+        ],
+        "location": "第5節及注29；注29工具行317",
+        "fact": "作者C組1643例明指國立國會圖書館「特二・一四二九」；不是關西C938。"
+      },
+      {
+        "step": 2,
+        "level": "既有來源去重",
+        "fact": "ledger_review 對2416條來源以特2-1429及異體格式查無獨立條目；本代理再以PID14488297及書目ID000007566482有界查既有docs，未命中。根代理因而指定新增MH-S-2418。"
+      },
+      {
+        "step": 3,
+        "level": "官方SRU元資料",
+        "successful_query": "title=\"心易\" AND from=\"1643\" AND until=\"1643\"",
+        "success_status": 200,
+        "record_count": 2,
+        "sha256": "91a4fcfe57878ea2eaa8624b923de2415d7424f5102b67e6fff436395d8f5f40",
+        "fact": "同回應分列NDL000007566482／特2-1429及CiNii BA74417817，沒有把兩實物合為一條。"
+      },
+      {
+        "step": 4,
+        "level": "官方館目普通GET",
+        "status": 200,
+        "sha256": "de8fbcb7d0872a99de5842aa133830925752ac861ad2d9061e380da424b36314",
+        "fact": "官方HTML明示インターネット公開並提供manifest連結；web open工具失敗不冒稱已讀。"
+      },
+      {
+        "step": 5,
+        "level": "官方IIIF manifest",
+        "status": 200,
+        "sha256": "a8aab226a46257d90d99fdfebde4e4e2ecde98ed75f2324af8ed58a54d207952",
+        "canvas_count": 47,
+        "access_restrictions": "PDM",
+        "fact": "manifest明列特2-1429、000007566482、14488297及每畫布官方image service。"
+      },
+      {
+        "step": 6,
+        "level": "原圖實見物理標識",
+        "canvas_position": 45,
+        "side": "left",
+        "fact": "藏票明見特2／1429，和官方書目、manifest對得上；另有canvas1、2上的2/1429標識。"
+      }
+    ],
+    "access_receipt_limits": {
+      "call_number_sru": "第一條anywhere=\"特2-1429\"返回429，未重試；另一條已排程的題名＋年代查詢成功。",
+      "web_open_failures": [
+        "turn979023047view0",
+        "turn979023047view1",
+        "turn979023047view2"
+      ],
+      "successful_method": "公開官方GET及manifest公開IIIF image service；無登入、無受限頁繞行。",
+      "image_delivery": "全部為官方服務返回full/2400,/0/default.jpg；無本地裁切、改圖或OCR代目驗。"
+    },
+    "view_scope": {
+      "manifest_canvas_count": 47,
+      "downloaded_canvas_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        38,
+        39,
+        40,
+        44,
+        45,
+        46
+      ],
+      "actually_viewed_canvas_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        38,
+        39,
+        40,
+        44,
+        45,
+        46
+      ],
+      "unique_original_canvases_viewed": 11,
+      "root_recheck_reported_positions": [
+        4,
+        5,
+        39,
+        40,
+        44,
+        45
+      ],
+      "counting_rule": "同一畫布重開、根代理重核及不同尺寸不增加獨立頁數。canvas5前次工具輸出未完整呈現不先計已看，成功重開後才記true。",
+      "continuous_windows": [
+        [
+          1,
+          5
+        ],
+        [
+          38,
+          40
+        ],
+        [
+          44,
+          46
+        ]
+      ],
+      "not_downloaded_or_viewed": "6–37、41–43、47；不得由其manifest存在補作目驗。"
+    },
+    "location_convention": {
+      "canvas": "官方manifest的1起算canvas position，非書葉。",
+      "side": "以掃描圖左右為left/right；書葉表裏另記導航欄。",
+      "column": "每半葉12個主字列，自右向左數；訓點及假名小字不另計列。",
+      "folio": "清楚辨得的版心原字另填printed_folio；相對面／續頁定位填navigational_folio，未清處不硬補。",
+      "microfilm_frame_numbers": "圖下0175／0213／0219等是攝影幀標，不當canvas或原葉碼。"
+    },
+    "images": [
+      {
+        "canvas_position": 1,
+        "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/1",
+        "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000001/full/2400,/0/default.jpg",
+        "retrieved_utc": "2026-12-25T14:32:46.734910+00:00",
+        "actually_viewed": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 409162,
+        "sha256": "9f5dd74dae0b55c7352d798821f7b4fa14486f3e95abc0c307b2e10f267da936",
+        "view_method": "functions tools.view_image，逐張目驗；非OCR替代",
+        "viewer": "early_heading_review",
+        "view_confirmed_utc": "2026-12-25T14:37:52.479025+00:00",
+        "observation": {
+          "scope": "外表紙",
+          "printed_folio": null,
+          "observation": "題簽可見「家傳邵康節先生心易卦數」；上方小票可見2/1429。未據裝潢推年代。"
+        },
+        "new_unique_canvas_count": 1
+      },
+      {
+        "canvas_position": 2,
+        "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/2",
+        "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000002/full/2400,/0/default.jpg",
+        "retrieved_utc": "2026-12-25T14:34:06.068942+00:00",
+        "actually_viewed": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 787879,
+        "sha256": "c3376efe3c2ab8f2c0e865637bda0ae8db468e91db8eed8301ad12a2ebb496a8",
+        "view_method": "functions tools.view_image，逐張目驗；非OCR替代",
+        "viewer": "early_heading_review",
+        "view_confirmed_utc": "2026-12-25T14:37:52.479025+00:00",
+        "observation": {
+          "scope": "見返し／內封",
+          "printed_folio": null,
+          "observation": "左面手書「梅花心易 全」，右面空白；附2/1429票。其餘手書不作釋讀。"
+        },
+        "new_unique_canvas_count": 1
+      },
+      {
+        "canvas_position": 3,
+        "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/3",
+        "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000003/full/2400,/0/default.jpg",
+        "retrieved_utc": "2026-12-25T14:32:52.931223+00:00",
+        "actually_viewed": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 810683,
+        "sha256": "b5e460ce852dffeef3ae3c18bef2c9febf4b43234910ea9afc9d2ebb3ac62282",
+        "view_method": "functions tools.view_image，逐張目驗；非OCR替代",
+        "viewer": "early_heading_review",
+        "view_confirmed_utc": "2026-12-25T14:37:52.479025+00:00",
+        "observation": {
+          "scope": "序起首",
+          "printed_folio": {
+            "left": "一",
+            "right": null
+          },
+          "observation": "左面「邵康節先生心易梅花數序」，左版心一可辨；右面空白。"
+        },
+        "new_unique_canvas_count": 1
+      },
+      {
+        "canvas_position": 4,
+        "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/4",
+        "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000004/full/2400,/0/default.jpg",
+        "retrieved_utc": "2026-12-25T14:34:12.034798+00:00",
+        "actually_viewed": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 1178228,
+        "sha256": "b943ba27645ba31f8bcea9785035de5073a8b838dedbe9686852d8ee2b26a28f",
+        "view_method": "functions tools.view_image，逐張目驗；非OCR替代",
+        "viewer": "early_heading_review",
+        "view_confirmed_utc": "2026-12-25T14:37:52.479025+00:00",
+        "observation": {
+          "scope": "前序末與後序起首",
+          "printed_folio": {
+            "left": "二",
+            "right": "一"
+          },
+          "observation": "右面序末可見景泰甲戌及京北；左面「家傳邵康節先生心易卦數序」。未將序年當刊刻年。"
+        },
+        "new_unique_canvas_count": 1
+      },
+      {
+        "canvas_position": 5,
+        "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/5",
+        "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000005/full/2400,/0/default.jpg",
+        "retrieved_utc": "2026-12-25T14:34:17.465344+00:00",
+        "actually_viewed": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 1231763,
+        "sha256": "d7778c316ee1d2a7482e1a73835b9f33ac41bac9ef7048622f3f930c448608c9",
+        "view_method": "functions tools.view_image，逐張目驗；非OCR替代",
+        "viewer": "early_heading_review",
+        "view_confirmed_utc": "2026-12-25T14:37:52.479025+00:00",
+        "observation": {
+          "scope": "序續接正文",
+          "printed_folio": {
+            "left": "三",
+            "right": "二"
+          },
+          "observation": "右面及左前部為前文續文；左第10主列見「周易卦數乾一兌二…」，第11主列「起卦以八除之…」。1–5連續前置窗口未見目錄。"
+        },
+        "new_unique_canvas_count": 1
+      },
+      {
+        "canvas_position": 38,
+        "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/38",
+        "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000038/full/2400,/0/default.jpg",
+        "retrieved_utc": "2026-12-25T14:34:22.524962+00:00",
+        "actually_viewed": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 1113474,
+        "sha256": "5fc9a4943c87bfe9cc1d36d6e637b93e0e3a19cde89e6c0f3e290bf5e059d4f1",
+        "view_method": "functions tools.view_image，逐張目驗；非OCR替代",
+        "viewer": "early_heading_review",
+        "view_confirmed_utc": "2026-12-25T14:37:52.479025+00:00",
+        "observation": {
+          "scope": "人事占續文",
+          "printed_folio": null,
+          "navigational_folio": {
+            "right": "35v",
+            "left": "36r"
+          },
+          "folio_evidence": "此處外邊版心不逐字強定；35v/36r為與39左三十七銜接的導航定位。",
+          "observation": "兩面為生體／尅體各卦之人事占續文；本畫布無新增事占標題。"
+        },
+        "new_unique_canvas_count": 1
+      },
+      {
+        "canvas_position": 39,
+        "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/39",
+        "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000039/full/2400,/0/default.jpg",
+        "retrieved_utc": "2026-12-25T14:34:27.949041+00:00",
+        "actually_viewed": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 1121300,
+        "sha256": "d947434578ccb6ea6806d1f37aa729c5232349a32a41cb75681c772dd95c5198",
+        "view_method": "functions tools.view_image，逐張目驗；非OCR替代",
+        "viewer": "early_heading_review",
+        "view_confirmed_utc": "2026-12-25T14:37:52.479025+00:00",
+        "observation": {
+          "scope": "家宅、婚姻、入學交界",
+          "printed_folio": {
+            "left": "三十七",
+            "right": null
+          },
+          "navigational_folio": {
+            "right": "36v",
+            "left": "37r"
+          },
+          "folio_evidence": "左版心三十七清晰；右36v依連續翻頁定位，不以受遮的右版心作完全獨立釋字。",
+          "observation": "右2家宅占第三、右3正文；右7婚姻占第四、右8正文；右12空白。左1入學占第五、左2正文。未見九州7390498同段所見的預置生產第五。"
+        },
+        "new_unique_canvas_count": 1
+      },
+      {
+        "canvas_position": 40,
+        "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/40",
+        "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000040/full/2400,/0/default.jpg",
+        "retrieved_utc": "2026-12-25T14:32:58.226454+00:00",
+        "actually_viewed": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 1105581,
+        "sha256": "f77c4621ceffd65bf7d9deba035fb4a06f192dca9ff98b90ef0bc919382bded3",
+        "view_method": "functions tools.view_image，逐張目驗；非OCR替代",
+        "viewer": "early_heading_review",
+        "view_confirmed_utc": "2026-12-25T14:37:52.479025+00:00",
+        "observation": {
+          "scope": "入學末、生產題與正文、飲食題",
+          "printed_folio": null,
+          "navigational_folio": {
+            "right": "37v",
+            "left": "38r"
+          },
+          "folio_evidence": "右37v接39左印三十七；左38r為連續翻頁定位。此處不將右邊受遮／左邊小字視為重新獨立核清全部葉碼。",
+          "observation": "右1–7續入學正文，右8–11共4空主列，右12生產占第五。左1生產正文起首；左10飲食占第六，左11飲食正文起首。"
+        },
+        "new_unique_canvas_count": 1
+      },
+      {
+        "canvas_position": 44,
+        "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/44",
+        "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000044/full/2400,/0/default.jpg",
+        "retrieved_utc": "2026-12-25T14:34:33.174345+00:00",
+        "actually_viewed": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 1221987,
+        "sha256": "ae17ada2192fcf447bacb7ae28529fea7933ef46e6d60d1d00cd29929fa5ea21",
+        "view_method": "functions tools.view_image，逐張目驗；非OCR替代",
+        "viewer": "early_heading_review",
+        "view_confirmed_utc": "2026-12-25T14:37:52.479025+00:00",
+        "observation": {
+          "scope": "官訟與墳墓交界",
+          "printed_folio": {
+            "left": "四十二",
+            "right": null
+          },
+          "navigational_folio": {
+            "right": "41v",
+            "left": "42r"
+          },
+          "folio_evidence": "左側窄版心本代理讀四十二；未由canvas數換算。根代理已核此畫布題名，但未獨立核清該葉碼。右41v為相對面導航，不另強定受遮右版心字形。",
+          "observation": "左4官訟占第十六、左5正文；左11墳墓占第十七、左12正文。右面及左1–3為疾／鬼神相關續文，不增錄未在本畫布起首的題名。",
+          "root_independent_folio_confirmation": false
+        },
+        "new_unique_canvas_count": 1
+      },
+      {
+        "canvas_position": 45,
+        "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/45",
+        "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000045/full/2400,/0/default.jpg",
+        "retrieved_utc": "2026-12-25T14:33:03.437717+00:00",
+        "actually_viewed": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 972557,
+        "sha256": "b17b5abe4bd85c6dd54a1d35ba0232847dfda0917dc7513a0f44f1b0078fb009",
+        "view_method": "functions tools.view_image，逐張目驗；非OCR替代",
+        "viewer": "early_heading_review",
+        "view_confirmed_utc": "2026-12-25T14:37:52.479025+00:00",
+        "observation": {
+          "scope": "墳墓末、結語、尾題、刊記及藏號",
+          "printed_folio": null,
+          "navigational_folio": {
+            "right": "42v",
+            "left": "末後手書面"
+          },
+          "folio_evidence": "右42v接44左印四十二；右外側版心不另作完整獨立釋讀。",
+          "observation": "右4結語明作「十七章」，右5明作「此十八占」；尾題「邵康節先生心易卦數終」；下左刊記寛永廿〔癸未，小字雙行〕年八月吉祥日／二条／仁左衛門。左面藏票「特2／1429」清晰，另有手書不作全文釋讀。",
+          "non_core_uncertainty": "結語訣與以之間一字本代理暫讀姑，根未核清，最終按字未定保留；兩處十七／十八清晰。"
+        },
+        "new_unique_canvas_count": 1
+      },
+      {
+        "canvas_position": 46,
+        "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/46",
+        "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000046/full/2400,/0/default.jpg",
+        "retrieved_utc": "2026-12-25T14:33:08.996411+00:00",
+        "actually_viewed": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 793242,
+        "sha256": "192fd2803316528670ad9083116215c3e8ebb05255d344d94b8c4327351155d3",
+        "view_method": "functions tools.view_image，逐張目驗；非OCR替代",
+        "viewer": "early_heading_review",
+        "view_confirmed_utc": "2026-12-25T14:37:52.479025+00:00",
+        "observation": {
+          "scope": "末後空白／封底",
+          "printed_folio": null,
+          "observation": "封底及末後空面，可見2/1429鉛筆式標識；本面未見後續正文。僅此面，不推整書缺葉或完整性。"
+        },
+        "new_unique_canvas_count": 1
+      }
+    ],
+    "heading_occurrences_in_target_windows": [
+      {
+        "heading_original": "家宅占第三",
+        "original_number": 3,
+        "canvas_position": 39,
+        "side": "right",
+        "main_column_from_right": 2,
+        "navigational_folio": "36v",
+        "body_opening": {
+          "canvas_position": 39,
+          "side": "right",
+          "main_column_from_right": 3
+        },
+        "evidence_level": "本輪原圖實見"
+      },
+      {
+        "heading_original": "婚姻占第四",
+        "original_number": 4,
+        "canvas_position": 39,
+        "side": "right",
+        "main_column_from_right": 7,
+        "navigational_folio": "36v",
+        "body_opening": {
+          "canvas_position": 39,
+          "side": "right",
+          "main_column_from_right": 8
+        },
+        "evidence_level": "本輪原圖實見"
+      },
+      {
+        "heading_original": "入學占第五",
+        "original_number": 5,
+        "canvas_position": 39,
+        "side": "left",
+        "main_column_from_right": 1,
+        "navigational_folio": "37r",
+        "body_opening": {
+          "canvas_position": 39,
+          "side": "left",
+          "main_column_from_right": 2
+        },
+        "evidence_level": "本輪原圖實見"
+      },
+      {
+        "heading_original": "生產占第五",
+        "original_number": 5,
+        "canvas_position": 40,
+        "side": "right",
+        "main_column_from_right": 12,
+        "navigational_folio": "37v題／38r正文",
+        "body_opening": {
+          "canvas_position": 40,
+          "side": "left",
+          "main_column_from_right": 1
+        },
+        "evidence_level": "本輪原圖實見"
+      },
+      {
+        "heading_original": "飲食占第六",
+        "original_number": 6,
+        "canvas_position": 40,
+        "side": "left",
+        "main_column_from_right": 10,
+        "navigational_folio": "38r",
+        "body_opening": {
+          "canvas_position": 40,
+          "side": "left",
+          "main_column_from_right": 11
+        },
+        "evidence_level": "本輪原圖實見"
+      },
+      {
+        "heading_original": "官訟占第十六",
+        "original_number": 16,
+        "canvas_position": 44,
+        "side": "left",
+        "main_column_from_right": 4,
+        "navigational_folio": "42r",
+        "body_opening": {
+          "canvas_position": 44,
+          "side": "left",
+          "main_column_from_right": 5
+        },
+        "evidence_level": "本輪原圖實見"
+      },
+      {
+        "heading_original": "墳墓占第十七",
+        "original_number": 17,
+        "canvas_position": 44,
+        "side": "left",
+        "main_column_from_right": 11,
+        "navigational_folio": "42r",
+        "body_opening": {
+          "canvas_position": 44,
+          "side": "left",
+          "main_column_from_right": 12
+        },
+        "evidence_level": "本輪原圖實見"
+      }
+    ],
+    "school_production_details": {
+      "school_heading": "入學占第五",
+      "school_body_opening": "凡占入學以體爲主用爲所學之業",
+      "school_continuity": "39左起，40右1–7接續；未作全部正文逐字校勘。",
+      "school_end_gap": {
+        "canvas_position": 40,
+        "side": "right",
+        "blank_main_columns_from_right": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "blank_main_column_count": 4
+      },
+      "production_heading": "生產占第五",
+      "production_body_opening": "凡占生產",
+      "shared_original_number": 5,
+      "duplicate_title_in_continuous_window": false,
+      "duplicate_title_scope": "38–40；39右12為空，不見九州7390498該位置多出的一條生產第五。僅此窗口，不宣稱整書不存在任何重題。",
+      "global_heading_occurrence_count": null,
+      "global_category_count": null,
+      "global_original_number_set": null
+    },
+    "ending": {
+      "canvas_position": 45,
+      "side": "right",
+      "navigational_folio": "42v",
+      "first_number": {
+        "main_column_from_right": 4,
+        "exact_number_phrase": "十七章",
+        "value": 17
+      },
+      "second_number": {
+        "main_column_from_right": 5,
+        "exact_number_phrase": "此十八占",
+        "value": 18
+      },
+      "first_character": "右",
+      "gua_rule_title": "邵康節先生心易卦數終",
+      "conclusion": "17／18差異原頁明存；本輪沒有發現原書明示將二者相換算，不能用末題十七或正文類別數消平。",
+      "non_core_character_uncertainty": {
+        "position": "訣與以之間一字",
+        "tentative_reading_by_early_heading_review": "姑",
+        "asserted_as_certain": false,
+        "root_independent_confirmation": false,
+        "treatment": "保留疑讀，不影響兩處核心數字十七／十八；不以非必要摘句建立結論。"
+      },
+      "nonessential_character_after_訣": {
+        "publication_reading": null,
+        "reason": "总稿仅确认十七章/此十八占；訣后非必要字未获根独立确认，不在本包固定释字。"
+      }
+    },
+    "colophon": {
+      "canvas_position": 45,
+      "side": "right",
+      "position": "末葉右面下半部偏左，與結語及尾題同面",
+      "navigational_folio": "42v",
+      "date_transcription": "寛永廿〔癸未〕年八月吉祥日",
+      "small_character_layout": "癸、未為小字雙行；方括號是本次表示版式，不是原刻括號。",
+      "publisher_transcription": "二条／仁左衛門",
+      "printed_tahara": false,
+      "year_normalization": "1643，並與官方館目寛永20一致。",
+      "evidence_level": "本輪原刊記目驗，不以館目年替代。",
+      "date_scope": "原刻所载纪年与具体纸本的实际刷印时间、文本初撰时间分开，未作纸张/装订/后印鉴定。"
+    },
+    "directory_status": {
+      "front_window": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "observed_result": "前置1–5涵蓋封面、內封、兩序及起卦內容起首；此窗口未見目錄。",
+      "body_entry": {
+        "canvas_position": 5,
+        "side": "left",
+        "main_column_from_right": 10,
+        "text": "周易卦數"
+      },
+      "fifty_seven_entry_directory_verified": false,
+      "whole_book_directory_absence_claimed": false,
+      "full_directory_list": null,
+      "reason": "未下載／目驗中間畫布，不作整書目錄有無或57項配對結論。"
+    },
+    "comparison_limits": {
+      "author_C_features_now_independently_confirmed": [
+        "國會圖書館特2-1429實物身份",
+        "入學占第五在37r開始並續37v",
+        "入學後四空主列",
+        "生產占第五及接頁正文",
+        "末葉刊記寛永廿癸未年八月吉祥日／二条仁左衛門"
+      ],
+      "author_report_not_rechecked": [
+        "全書序一丁在內共42丁的逐葉完整性",
+        "全書章節重新編排",
+        "靜嘉堂藏本同版判斷",
+        "全書分類的完整總數"
+      ],
+      "kansai_identity": "不得將本NDL目驗結果填入MH-S-0220關西原頁欄；同年同刊者不足判同冊或確認同版。",
+      "genealogy": "與九州及慶應的異同比較限所核特徵，無祖本／傳承方向結論。"
+    },
+    "conclusions": [
+      "新增一條由作者注29具體藏號至官方公開原圖的可重放證據鏈，原圖提供可獨立驗證的1643刊記。",
+      "本實物入學和生產兩個不同題名同用第五；連續38–40窗口只各出現一次題名，不能沿用九州同段三個第五的外觀。",
+      "末題墳墓占第十七，篇末又分別言十七章、此十八占；保持三層原始讀數，不自造換算。",
+      "57項目錄及全書18／19題次本輪未核；前置1–5未見目錄的結論嚴格限定該窗口。"
+    ]
+  },
+  "author_identity_notes": {
+    "source_id": "MH-S-0286",
+    "url": "https://narabamasaru-ekigaku.doorblog.jp/archives/1007680517.html",
+    "note29": "C1643例明列NDL特2-1429；现目标原页桥接完成。静嘉堂同版仍仅作者报告。",
+    "note30": "D1709例为架藏；没有证明其与关西C936同册或同版。",
+    "note31": "1670例由藪田曜山1972译注本155–177页指向；未读指定影印页，原件馆号未明。",
+    "article_body_image_audit": {
+      "checked_body_classes": [
+        "article-body",
+        "article-body-inner"
+      ],
+      "article_body_contains_note30": true,
+      "article_body_img_count": 0,
+      "article_body_anchor_count": 0,
+      "method": "本轮普通HTTPS下载文章HTML后用标准HTMLParser核正文容器；范围只限该页，不推作者其他页面无图。"
+    },
+    "no_sitewide_absence_inference": true,
+    "article_receipt": {
+      "filename": "naraba-1007680517.html",
+      "url": "https://narabamasaru-ekigaku.doorblog.jp/archives/1007680517.html",
+      "resolved_url": "https://narabamasaru-ekigaku.doorblog.jp/archives/1007680517.html",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 124018,
+      "sha256": "db2e0ae256c691701491019695c66aba2995f68cdfae50ca95b78d9a512e919c",
+      "retrieved_utc": "2026-12-25T14:27:52.215944+00:00",
+      "status": "success"
+    }
+  },
+  "modern_1972_translation": {
+    "existing_source_id": "MH-S-1716",
+    "source_registry_new_work_count": 0,
+    "current_cinii": {
+      "url": "https://ci.nii.ac.jp/ncid/BA82757355",
+      "institution": "兵库县立大学",
+      "item_id": "410291478",
+      "call_number": "148||8",
+      "description_based_on": "1983年1月第2版",
+      "publication_statement": "1972.7",
+      "extent": "2,8,178p；22cm"
+    },
+    "kansai_local_record": {
+      "date": "2026-12-25",
+      "scope": "仅本地读取根代理已取得的公开KOALA记录；未重新请求，未取图。",
+      "retrieval_http_status_from_root_receipt": 200,
+      "html_bytes": 274856,
+      "html_sha256_independently_recomputed": "39cb8b0ae37aafa6861c58c8008b3714242db0a010af09ee1d72090e87796459",
+      "local_bibliography_id": "BB38391326",
+      "public_record_url_without_temporary_parameters": "https://www.lib.kansai-u.ac.jp/webopac/catdbl.do?pkey=BB38391326",
+      "holding": {
+        "institution": "関西大学 図書館",
+        "location": "総合図 Ｂ１書庫",
+        "call_number": "*148.6*S4Y*1",
+        "registration": "301091030"
+      },
+      "complete_visible_bibliographical_fields": {
+        "title_and_responsibility": "譯注梅花心易 : 家傳邵康節先生心易卦數 / 藪田曜山[著]",
+        "title_reading": "ヤクチュウ バイカ シンエキ",
+        "publication": "京都 : 三密堂書店 , 昭和47",
+        "extent": "178p ; 22cm",
+        "text_language": "日本語",
+        "author_link_label": "藪田, 曜山 ヤブタ, ヨウザン"
+      },
+      "not_displayed_in_complete_description": [
+        "1983年或昭和58年",
+        "第2版或其他版次说明",
+        "NCID或BA82757355",
+        "影印、附録或付録说明",
+        "155–177页的内容或页码范围",
+        "1670原书的索书号、来源馆或前川本实物对应"
+      ],
+      "absence_check_scope": "阅读全部可见描述并核HTML相关字段；未显示不等于书内没有该内容。BB38391326按此页本地书目ID记录，不据号码形式当作已验证NCID。",
+      "bridge_assessment": {
+        "to_naraba_1972_reference": {
+          "bibliographical_work_candidate_match": true,
+          "matching_fields": [
+            "作者",
+            "书名",
+            "出版社",
+            "1972年对应昭和47年"
+          ],
+          "first_edition_proved": false,
+          "facsimile_pages_155_to_177_verified": false,
+          "source_copy_of_1670_facsimile_identified": false,
+          "conclusion": "比1983第2版描述多了一条著录为1972年的具体馆藏线索，可定位关西301091030；仍须书内版次、155–177页及图版来源说明才能完成原页桥接。"
+        },
+        "to_BA82757355": {
+          "same_physical_copy": false,
+          "reason_for_distinct_copies": "BA82757355所列兵库县立大学410291478与关西301091030是不同馆藏登记。",
+          "same_edition_or_printing": null,
+          "same_NCID_mapping_verified": false,
+          "conclusion": "两条记录题名、作者、出版社和主文总页数相合，但关西仅记178p，BA82757355记2,8,178p并明确描述依据1983第2版。现不能判断是不同版本还是同一版本的详略著录，不能合并记录或把关西记录当成对1983注记的否定。"
+        },
+        "to_C937_or_C6710": {
+          "bridge_verified": false,
+          "conclusion": "现代书1972年馆目不能证明其中影印1670本就是C937或C6710。"
+        }
+      },
+      "temporary_form_key_copied_to_this_report": false,
+      "new_original_pages_in_this_addendum": 0
+    },
+    "target_facsimile_pages_read": 0,
+    "first_edition_verified": false,
+    "same_edition_between_two_modern_holdings": null,
+    "same_1670_original_as_C937_or_C6710": null
+  },
+  "access_audit": {
+    "new_koala_public_entry": "https://www.lib.kansai-u.ac.jp/webopac/cattab.do",
+    "public_form_action_observed": "https://www.lib.kansai-u.ac.jp/webopac/ctlsrh.do",
+    "method": "主页公开表单和其公开JavaScript所显示的普通匿名GET/POST；无账号，无认证数据。",
+    "current_query_receipts": [
+      {
+        "http_status": 200,
+        "bytes": 1038950,
+        "sha256": "29a8a772626025fc06956182cf56288d2a1e13c947fff93c3e7e59ebac733c7d",
+        "query": "梅花",
+        "observed_result": "贵重书图像过滤：梅花；HTTP200且页面明示本条件无匹配",
+        "result_count_for_this_query": 0,
+        "stable_bibliography_id": null
+      },
+      {
+        "http_status": 200,
+        "bytes": 1107569,
+        "sha256": "8b96326effb68ff83c07789416cbc4e801a1652cd4e88320b5791dc57ead6f59",
+        "query": "梅花",
+        "observed_result": "普通目录对照：梅花；1–10／166件",
+        "result_count_for_this_query": 166,
+        "stable_bibliography_id": null
+      },
+      {
+        "http_status": 200,
+        "bytes": 1098097,
+        "sha256": "0ea1dabb00f615b0890d7509eded0f2af78d9a3322cfce088c8ae77db7c3842d",
+        "query": "心易",
+        "observed_result": "普通目录：心易；9件；仅搜索结果，未取目标古书原页",
+        "result_count_for_this_query": 9,
+        "stable_bibliography_id": null
+      },
+      {
+        "http_status": 200,
+        "bytes": 274856,
+        "sha256": "39cb8b0ae37aafa6861c58c8008b3714242db0a010af09ee1d72090e87796459",
+        "query": null,
+        "observed_result": "新观察的现代书BB38391326详情成功；不是旧失败古书详情重试",
+        "result_count_for_this_query": null,
+        "stable_bibliography_id": "BB38391326"
+      }
+    ],
+    "rare_query_zero_scope": "仅本次梅花＋贵重书图像过滤的匹配结果为0；不能外推目标无影像。普通目录对照显示166件说明查询确曾执行。",
+    "public_search_target_record_ids": {
+      "1643_C938_candidate": "BB47200637",
+      "1670_C937_candidate": "BB47200614",
+      "1670_C6710_candidate": "BB47201214",
+      "1709_C936_candidate": "BB47200593",
+      "modern_translation": "BB38391326"
+    },
+    "search_result_id_limit": "古书bib ID为当前搜索结果题名/年次导航候选；未逐一重开旧失败详情，不据结果题名补馆号或原页。",
+    "temporary_search_parameters_published": false,
+    "koala_notice": {
+      "url": "https://opac.lib.kansai-u.ac.jp/blogs/blog_entries/view/748/86396e5d8feb52da43cbbed96366f38f?frame_id=912",
+      "observed": "标题标恢复，正文仍描述书目URL故障及主页检索替代。按实际查询结果判断本轮可用性，不泛化为全站恢复或全站故障；展示12/07不补年份。"
+    },
+    "ku_orcas": {
+      "home_url": "https://www.iiif.ku-orcas.kansai-u.ac.jp/",
+      "about_url": "https://www.iiif.ku-orcas.kansai-u.ac.jp/books/about",
+      "institution_level_pages_read": true,
+      "target_item_record_found": false,
+      "target_manifest_found": false,
+      "target_original_page_obtained": false,
+      "target_digitization_existence": "not established; failure to retrieve is not proof of absence",
+      "legacy_announced_platform": {
+        "url": "https://www.iiif.ku-orcas.kansai-u.ac.jp/open_platform",
+        "web_tool_ref": "turn245175146view3",
+        "ordinary_http_status": 404
+      },
+      "official_about_page_search_link": {
+        "url": "https://www.iiif.ku-orcas.kansai-u.ac.jp/books?author=&fulltext=&place=&publisher=",
+        "web_tool_ref": "turn786120034view0",
+        "ordinary_http_status": 403,
+        "not_retried_after_403": true
+      },
+      "current_homepage_form": {
+        "observed_action": "/open_platform/search",
+        "observed_method": "get",
+        "observed_key_fields": [
+          "kywd",
+          "title",
+          "creator",
+          "spatial",
+          "temporal",
+          "language"
+        ],
+        "item_id_query": "206581866",
+        "query_web_ref": "turn444971992view0",
+        "ordinary_http_status": 403,
+        "title_query_web_ref": "turn444971992view1",
+        "title_query_not_retried_after_item_query_403": true,
+        "zero_result_claim_licensed": false
+      },
+      "stop_condition": "已核公开主页、说明与公开链接；新官方检索路由403，未继续探测、未改凭证、未绕过访问控制。"
+    },
+    "ku_orcas_notice": {
+      "evidence": "R04",
+      "notice_date": "2026-12-07",
+      "url": "https://www.iiif.ku-orcas.kansai-u.ac.jp/news/20261207",
+      "announced_public_closure": "2027年3月末",
+      "notice_scope": "KU-ORCAS网站与其中数字档案；公告并说明关闭后不能再访问、再取图或引用个别URL。",
+      "not_inferred": [
+        "不把计划闭站写成2026-12-25已关闭",
+        "不据机构公告证明C938已经数字化",
+        "不由公告补造迁移服务或新manifest"
+      ]
+    },
+    "old_failed_ancient_opac_detail_requests_repeated": 0,
+    "B939_failed_wenming_pages_retried": 0,
+    "runtime_parser_fallback": "KOALA首页HTTP成功后bs4未安装；使用同一已存HTML经标准HTMLParser读取，不重复网络请求。"
+  },
+  "comparison_with_prior_evidence": {
+    "prior_audits": [
+      "docs/KYUSHU-EIGHTEEN-TOPIC-BODY-COLLATION-B938.json",
+      "docs/INDEPENDENT-WITNESS-TOPIC-COMPARISON-B939.json"
+    ],
+    "prior_witness_images_retrieved_or_rechecked_this_batch": 0,
+    "rows": [
+      {
+        "feature": "入學/生產题号",
+        "NDL_current": [
+          5,
+          5
+        ],
+        "Kyushu_B938": [
+          5,
+          5
+        ],
+        "Keio_B939": [
+          5,
+          6
+        ],
+        "Wenming_B939": "入學不在该18类目录；生產6；不能按语义硬配"
+      },
+      {
+        "feature": "对应连续窗口的生产题名次数",
+        "NDL_current": 1,
+        "NDL_scope": "39–40",
+        "Kyushu_B938": 2,
+        "Keio_B939": 1,
+        "Wenming_B939": 1,
+        "global_count_inferred": false
+      },
+      {
+        "feature": "结语数字",
+        "NDL_current": [
+          17,
+          18
+        ],
+        "Kyushu_B938": [
+          17,
+          18
+        ],
+        "Keio_B939": [
+          18,
+          18
+        ],
+        "Wenming_B939": [
+          18,
+          18,
+          18
+        ]
+      },
+      {
+        "feature": "全18题链",
+        "NDL_current": false,
+        "Kyushu_B938": true,
+        "Keio_B939": true,
+        "Wenming_B939": false,
+        "Wenming_unread_titles_retained": 7
+      },
+      {
+        "feature": "独立目录原页",
+        "NDL_current": "前置1–5未见，整书有无/57条未核",
+        "Kyushu_B938": "57及末18已核",
+        "Keio_B939": "未取得",
+        "Wenming_B939": "18类目录已核"
+      }
+    ]
+  },
+  "competing_explanations": [
+    {
+      "hypothesis": "入學生產同号与结语17/18只发生在九州这件实物",
+      "status": "不符合新增NDL原页",
+      "basis": "另一明确馆号实物39/40/45同见；只证跨实物出现，未证谱系独立。"
+    },
+    {
+      "hypothesis": "生产重题与第五重号必为一个不可分的事件",
+      "status": "不能作为必然解释",
+      "basis": "NDL对应39–40只见一次生产题，但与入学同第五。"
+    },
+    {
+      "hypothesis": "入学段加入已有编号体系，后续保留旧号",
+      "status": "可研究候选，未证发生事件及方向",
+      "missing": "需补完整题序、其他独立见证及编辑层证据，四空列不是单独的插入证明。"
+    },
+    {
+      "hypothesis": "传抄/刊刻重题或各本后续整理形成差别",
+      "status": "竞争候选",
+      "missing": "相同与不同局部未确定是新增、删除、移位或共同祖本。"
+    },
+    {
+      "hypothesis": "十七章与十八占用不同统计口径",
+      "status": "逻辑候选但未获明确原文换算",
+      "not_permitted": "不得自行指定天时等某类不算章以消平差异。"
+    },
+    {
+      "hypothesis": "NDL1643就是九州的祖本或直接底本",
+      "status": "未证",
+      "missing": "刊记载年不等于具体刷印年/文本形成期；未建完整共同异文或物理传承链。"
+    }
+  ],
+  "root_independent_review": {
+    "historical_ndl_canvas_positions": [
+      4,
+      5,
+      39,
+      40,
+      44,
+      45
+    ],
+    "modern_inventory_zero_indices": [
+      0,
+      183
+    ],
+    "ledger_reviewer_ndl_canvas_positions": [
+      39,
+      40,
+      44,
+      45
+    ],
+    "counting": "均为11古书图与2现代目录页的子集，不加覆盖。",
+    "original_folio_directly_confirmed_by_root": {
+      "canvas39_left": "三十七"
+    },
+    "canvas44_left_folio": "具体四十二读字由early报告；根未独立确认该窄边叶码，不宣称三人一致。",
+    "nonessential_after_訣": "本次不固定释字，数字判断不受影响。",
+    "ledger_and_images_review": {
+      "batch": "B940",
+      "reviewer": "ledger_review",
+      "scope": "Read-only repository deduplication plus independent visual recheck of a subset of the 11 NDL canvases already obtained and seen by another agent; no additional original-page coverage.",
+      "modern_book_deduplication": {
+        "existing_source_id": "MH-S-1716",
+        "existing_title": "藪田曜山《訳注梅花心易》1972年刊、1983年第2版馆目",
+        "existing_url": "https://ci.nii.ac.jp/ncid/BA82757355",
+        "new_identifiers_without_source_record_matches": [
+          "BB38391326",
+          "301091030"
+        ],
+        "recommendation": "Append to MH-S-1716 and explicitly separate editions and holdings; do not create MH-S-2419 solely for a new catalogue URL.",
+        "edition_boundary": "The existing record is described from the 1983 second edition; this does not establish actual first-edition observation."
+      },
+      "images": [
+        {
+          "canvas_number": 39,
+          "path": "ndl-canvas-39.jpg",
+          "actually_viewed": true,
+          "sha256": "d947434578ccb6ea6806d1f37aa729c5232349a32a41cb75681c772dd95c5198",
+          "new_coverage_count": 0
+        },
+        {
+          "canvas_number": 40,
+          "path": "ndl-canvas-40.jpg",
+          "actually_viewed": true,
+          "sha256": "f77c4621ceffd65bf7d9deba035fb4a06f192dca9ff98b90ef0bc919382bded3",
+          "new_coverage_count": 0
+        },
+        {
+          "canvas_number": 44,
+          "path": "ndl-canvas-44.jpg",
+          "actually_viewed": true,
+          "sha256": "ae17ada2192fcf447bacb7ae28529fea7933ef46e6d60d1d00cd29929fa5ea21",
+          "new_coverage_count": 0
+        },
+        {
+          "canvas_number": 45,
+          "path": "ndl-canvas-45.jpg",
+          "actually_viewed": true,
+          "sha256": "b17b5abe4bd85c6dd54a1d35ba0232847dfda0917dc7513a0f44f1b0078fb009",
+          "new_coverage_count": 0
+        }
+      ],
+      "observations": {
+        "canvas_39": {
+          "right_headings": [
+            "家宅占第三",
+            "婚姻占第四"
+          ],
+          "left_heading": "入學占第五",
+          "left_printed_folio_observed": "三十七",
+          "right_printed_folio": null
+        },
+        "canvas_40": {
+          "right_heading": "生產占第五",
+          "left_body": "production body followed by food topic",
+          "left_heading": "飲食占第六",
+          "printed_folio": null
+        },
+        "production_heading_window": {
+          "canvas_numbers": [
+            39,
+            40
+          ],
+          "observed_occurrences": 1,
+          "boundary": "Only this continuous window; no claim of a whole-book total or absence elsewhere."
+        },
+        "canvas_44": {
+          "left_headings": [
+            "官訟占第十六",
+            "墳墓占第十七"
+          ],
+          "printed_folio": null
+        },
+        "canvas_45": {
+          "closing_counts": [
+            "十七章",
+            "此十八占"
+          ],
+          "colophon_date_normalized": "寛永廿癸未年八月吉祥日",
+          "date_layout_note": "癸未 are small adjacent characters; normalized transcription linearizes their original arrangement.",
+          "colophon_name_visible": "二条 仁左衛門",
+          "unobserved_surname": "田原",
+          "printed_folio": null,
+          "holding_label_visible": "特2 1429"
+        },
+        "numbering_boundary": "Canvas identifiers, printed folio numbers, and photographic counters 0213/0214/0218/0219 are distinct and are not substituted for each other.",
+        "other_character_uncertainty": "The character after 右體用之訣 is not certified here; the numeric phrases are legible. No full passage transcription is supplied.",
+        "coverage_boundary": "No full heading enumeration or full contents reading by this reviewer."
+      },
+      "modern_list_correction": "The prior scratch flag asserting truncation of 出雲寺和泉 was reset to null. Visible text is preserved; the reason for missing 掾 is unknown."
+    }
+  },
+  "coverage_accounting": {
+    "new_historical_page_coverage": 11,
+    "current_historical_unique_canvases": 11,
+    "modern_inventory_pages_viewed": 2,
+    "combined_unique_images_of_different_evidence_levels": 13,
+    "historical_witnesses_with_current_image_reading": 1,
+    "existing_kansai_ancient_original_pages_obtained": 0,
+    "modern_translation_body_or_facsimile_pages_obtained": 0,
+    "old_witness_pages_rechecked": 0,
+    "new_ancient_physical_items_registered": 1,
+    "new_independent_textual_lineages": 0,
+    "modern_inventory_counted_as_ancient_images": false,
+    "target_headings_verified": 7,
+    "full_NDL_eighteen_heading_chain_verified": false,
+    "full_NDL_directory_57_verified": false
+  },
+  "ledger_increment": {
+    "sources_added": [
+      "MH-S-2417",
+      "MH-S-2418"
+    ],
+    "sources_updated": [
+      "MH-S-0220",
+      "MH-S-0222",
+      "MH-S-0982",
+      "MH-S-1700",
+      "MH-S-0286",
+      "MH-S-1716",
+      "MH-S-2416"
+    ],
+    "source_total": 2418,
+    "questions_added": 0,
+    "questions_updated": [
+      "MH-Q-0001"
+    ],
+    "question_total": 89,
+    "rules_added": 0,
+    "cases_added": 0,
+    "cases_updated": 0,
+    "p0_closed": 0
+  },
+  "review_and_validation": {
+    "byte_and_history_validation": "run local validator before publication",
+    "remote_CI": "query exact resulting commit after atomic save; no pre-embedded pass claim",
+    "scope": "结构一致与历史保全不代替学术判断、原图阅读或谱系证明。"
+  }
+}

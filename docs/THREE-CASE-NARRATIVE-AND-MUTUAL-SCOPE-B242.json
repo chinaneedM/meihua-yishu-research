@@ -1,0 +1,243 @@
+{
+  "schema": "meihua-three-case-narrative-and-mutual-scope-b242",
+  "date": "2026-12-14",
+  "base": "79de62004ce2b71c0b95b438a44222fd4a56b1d0",
+  "priorCI": {
+    "run": 49211510949,
+    "conclusion": "success"
+  },
+  "priorWork": [
+    "docs/JIBEN-CASE-COLLATION-B226.json",
+    "docs/BODY-MUTUAL-AUDIT-R1.json",
+    "docs/AUTHORSHIP-NARRATIVE-LAYER-B229.json",
+    "docs/PLAQUE-LINE-AND-HEXAGRAM-SCOPE-STAGE-REVIEW-B186.json"
+  ],
+  "images": [
+    {
+      "source": "MH-S-0004",
+      "zero": 22,
+      "receipt": "turn641525view0",
+      "repeat": true
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 23,
+      "receipt": "turn641525view1",
+      "repeat": true
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 25,
+      "receipt": "turn641525view2",
+      "repeat": true
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 26,
+      "receipt": "turn641525view3",
+      "repeat": true
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 107,
+      "receipt": "turn904522view1",
+      "repeat": true
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 108,
+      "receipt": "turn904522view0",
+      "repeat": true
+    }
+  ],
+  "findings": [
+    {
+      "id": "N1",
+      "claim": "文明卷一观梅在断之曰之后连写次晚折花、园丁追逐、伤股，未单列果然反馈；季本电子录文明分预断、预警、追逐、果应及解释。文明叙述不等于独立事件回执，B226混合摘要需按见证分栏。",
+      "refs": [
+        "MH-S-0004",
+        "MH-S-0006",
+        "MH-S-0308"
+      ],
+      "locators": [
+        "turn641525view0",
+        "turn650331view0 L490–492"
+      ]
+    },
+    {
+      "id": "N2",
+      "claim": "文明卷一牡丹预断次日午马践毁，贵官、二马相啮为后述；解释乾马、离午、金克木未说明唯一候选及次日全部推导。",
+      "refs": [
+        "MH-S-0004",
+        "MH-S-0006",
+        "MH-S-0308"
+      ],
+      "locators": [
+        "turn641525view1",
+        "turn650331view0 L497–499"
+      ]
+    },
+    {
+      "id": "N3",
+      "claim": "文明西林原额询之果然在改额建议之前；季本录文不见该独立询证语，直接叙建议与改后无事；原有事件时间及改后观察窗均未给，不等于前瞻或干预对照。",
+      "refs": [
+        "MH-S-0004",
+        "MH-S-0006",
+        "MH-S-0308"
+      ],
+      "locators": [
+        "turn641525view2",
+        "turn641525view3",
+        "turn650331view1 L516"
+      ]
+    },
+    {
+      "id": "N4",
+      "claim": "文明卷三印7清晰为恒卦互兑乾并称兑乾皆克体；卷一革初爻、兑体、上互乾下互巽。按普通互法，恒上互兑下互乾，故仅替换恒为革仍不相容；即使恒的互卦一致，主卦震巽也不能直接作为兑乾之体。保留不同示例、文本讹变或其他取体层等候选，不择一。",
+      "refs": [
+        "MH-S-0004",
+        "MH-S-0006"
+      ],
+      "locators": [
+        "turn904522view0",
+        "turn904522view1",
+        "turn131293view1 L218–222",
+        "turn641525view0"
+      ]
+    },
+    {
+      "id": "N5",
+      "claim": "卷二卦断遗论明确原额俱比和而不吉；历史社会性别类象非客观因果。原改两式均可形式复算，但不可证明改字效力。",
+      "refs": [
+        "MH-S-0004",
+        "MH-S-0006"
+      ],
+      "locators": [
+        "turn641525view2",
+        "turn641525view3",
+        "turn131293view2 L211"
+      ]
+    }
+  ],
+  "formal": {
+    "scope": "五个指定结构，普通互卦与单动候选，不裁纯卦取互特例；恒无指定动爻，不给体或动爻结论。",
+    "records": [
+      {
+        "id": "MH-C-0001",
+        "upper": "兑",
+        "lower": "离",
+        "moving": 1,
+        "bits": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "mutualUpper": "乾",
+        "mutualLower": "巽",
+        "body": "兑",
+        "changedUpper": "兑",
+        "changedLower": "艮"
+      },
+      {
+        "id": "MH-C-0002",
+        "upper": "乾",
+        "lower": "巽",
+        "moving": 5,
+        "bits": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "mutualUpper": "乾",
+        "mutualLower": "乾",
+        "body": "巽",
+        "changedUpper": "离",
+        "changedLower": "巽"
+      },
+      {
+        "id": "MH-C-0005",
+        "upper": "艮",
+        "lower": "坤",
+        "moving": 3,
+        "bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "mutualUpper": "坤",
+        "mutualLower": "坤",
+        "body": "艮",
+        "changedUpper": "艮",
+        "changedLower": "艮"
+      },
+      {
+        "id": "MH-C-0006",
+        "upper": "艮",
+        "lower": "兑",
+        "moving": 5,
+        "bits": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "mutualUpper": "坤",
+        "mutualLower": "震",
+        "body": "兑",
+        "changedUpper": "巽",
+        "changedLower": "兑"
+      },
+      {
+        "id": "volume3-Heng",
+        "upper": "震",
+        "lower": "巽",
+        "moving": null,
+        "bits": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "mutualUpper": "兑",
+        "mutualLower": "乾",
+        "body": null,
+        "changedUpper": "震",
+        "changedLower": "巽"
+      }
+    ]
+  },
+  "checks": {
+    "sourceUnique": true,
+    "claimRefs": true,
+    "questionRefs": true,
+    "plum": true,
+    "peony": true,
+    "plaqueOriginal": true,
+    "plaqueChanged": true,
+    "hengMutual": true,
+    "hengMainNotMetal": true,
+    "noSingleCorrection": true,
+    "allQuestionsOpen": true,
+    "priorBatch": true
+  },
+  "limits": "6幅皆已有覆盖重获，新增原页及独立实物0，季本仍仅电子录文；三故事、四结构及恒示例不是新占例。古籍叙述非独立前瞻效验，未改历史记录、算法、私人原稿；公开不含私人内容。",
+  "timing": {
+    "firstToolUTC": "2026-12-14T04:23:55.148Z",
+    "recoveryUTC": "2026-12-14T04:23:59.717Z",
+    "sealingUTC": "2026-12-14T04:26:10.812Z"
+  },
+  "next": "B242文明六幅旧覆盖重获，观梅/牡丹/西林三故事按见证分断语、叙述及干预；Q0037恒互兑乾形式相合但与革及一般取体不相容。下一轮定向核庆应及韩国卷三同条已知可用页、其他有明确底本的卷三见证，比较恒/革及兑乾克体是否异文；无新合法入口则停止盲试，转未解决的具体原典问题（黄瑞节、六虚或史源）。私人研习残余独立复审。季本原页仅新入口，皇极除一/256、六壬四课日干/1883保留未决，软件冻结。"
+}

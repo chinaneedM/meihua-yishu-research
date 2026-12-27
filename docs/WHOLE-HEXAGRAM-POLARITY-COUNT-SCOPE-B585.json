@@ -1,0 +1,302 @@
+{
+  "schema": "meihua-research-audit-b585",
+  "date": "2026-12-18",
+  "base_head": "161d18069426a3403ed3415996109e6e4a93eb86",
+  "question": "MH-Q-0079",
+  "new_sources": [
+    "MH-S-1414",
+    "MH-S-1415",
+    "MH-S-1416"
+  ],
+  "linked_sources": [
+    "MH-S-1414",
+    "MH-S-1415",
+    "MH-S-1416"
+  ],
+  "witnesses": [
+    {
+      "ref": "turn500165view0",
+      "locator": "L18–37"
+    },
+    {
+      "ref": "turn759242view1",
+      "page_zero": 29
+    },
+    {
+      "ref": "turn759242view2",
+      "page_zero": 30
+    },
+    {
+      "ref": "turn923695view4",
+      "locator": "L238–262"
+    },
+    {
+      "ref": "turn249210view0",
+      "locator": "L438–454"
+    },
+    {
+      "ref": "turn504231view1",
+      "locator": "L151–157"
+    }
+  ],
+  "conditional_model": {
+    "encoding": "3-bit trigram, bottom line least significant, yang=1; trigram yang iff popcount odd",
+    "assumptions": [
+      "count lower/upper slots, including repetitions; five slots omit unchanged trigram in changed hexagram; six include it",
+      "line count counts each slot's three lines, not separate ink strokes",
+      "strict majority sign, ties retained; no divination interpretation"
+    ],
+    "n": 384,
+    "results": {
+      "base": {
+        "both_yin": 7,
+        "tie_or_partial": 32,
+        "opposed": 18,
+        "both_yang": 7
+      },
+      "five": {
+        "both_yin": 70,
+        "opposed": 244,
+        "both_yang": 70
+      },
+      "six": {
+        "both_yin": 60,
+        "tie_or_partial": 104,
+        "opposed": 160,
+        "both_yang": 60
+      }
+    },
+    "cross": {
+      "both_yin→both_yin": 52,
+      "both_yin→tie_or_partial": 18,
+      "opposed→opposed": 160,
+      "opposed→tie_or_partial": 68,
+      "opposed→both_yin": 8,
+      "opposed→both_yang": 8,
+      "both_yang→both_yang": 52,
+      "both_yang→tie_or_partial": 18
+    },
+    "disagree": 120,
+    "changing": 32,
+    "cases": [
+      {
+        "x": 1,
+        "i": 4,
+        "base": [
+          1,
+          0
+        ],
+        "mut": [
+          0,
+          0
+        ],
+        "ch": [
+          1,
+          1
+        ],
+        "five": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "f": [
+          -1,
+          -1
+        ],
+        "six": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "s": [
+          0,
+          -1
+        ]
+      },
+      {
+        "x": 1,
+        "i": 5,
+        "base": [
+          1,
+          0
+        ],
+        "mut": [
+          0,
+          0
+        ],
+        "ch": [
+          1,
+          2
+        ],
+        "five": [
+          1,
+          0,
+          0,
+          0,
+          2
+        ],
+        "f": [
+          -1,
+          -1
+        ],
+        "six": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        "s": [
+          0,
+          -1
+        ]
+      },
+      {
+        "x": 1,
+        "i": 6,
+        "base": [
+          1,
+          0
+        ],
+        "mut": [
+          0,
+          0
+        ],
+        "ch": [
+          1,
+          4
+        ],
+        "five": [
+          1,
+          0,
+          0,
+          0,
+          4
+        ],
+        "f": [
+          -1,
+          -1
+        ],
+        "six": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          4
+        ],
+        "s": [
+          0,
+          -1
+        ]
+      },
+      {
+        "x": 4,
+        "i": 1,
+        "base": [
+          4,
+          0
+        ],
+        "mut": [
+          2,
+          1
+        ],
+        "ch": [
+          5,
+          0
+        ],
+        "five": [
+          4,
+          0,
+          2,
+          1,
+          5
+        ],
+        "f": [
+          1,
+          -1
+        ],
+        "six": [
+          4,
+          0,
+          2,
+          1,
+          5,
+          0
+        ],
+        "s": [
+          0,
+          -1
+        ]
+      },
+      {
+        "x": 4,
+        "i": 2,
+        "base": [
+          4,
+          0
+        ],
+        "mut": [
+          2,
+          1
+        ],
+        "ch": [
+          6,
+          0
+        ],
+        "five": [
+          4,
+          0,
+          2,
+          1,
+          6
+        ],
+        "f": [
+          1,
+          -1
+        ],
+        "six": [
+          4,
+          0,
+          2,
+          1,
+          6,
+          0
+        ],
+        "s": [
+          0,
+          -1
+        ]
+      }
+    ],
+    "checks": 13
+  },
+  "evidence_correction_B584": "B584外证勘误：可见上一轮未实际调用web，撤回该轮7张原页、2新录文及旧外证实取计数和旧ref；本轮真正重获文明卷四印39/42/43（turn168627view1–3，零基182/185/186），《集成》维基卷748 turn168627view0 L556、603、609，同见四点不连化火、牵连属水及相连化火与相连属水的内部矛盾。印41、三张加时原页、MH-S-1412/1413及B584所称其他外证本轮未重取，不倒填旧轮取证时间；27状态形式模型独立保留，待核部分继续开放。",
+  "repair_images": [
+    {
+      "ref": "turn168627view1",
+      "page_zero": 182
+    },
+    {
+      "ref": "turn168627view2",
+      "page_zero": 185
+    },
+    {
+      "ref": "turn168627view3",
+      "page_zero": 186
+    }
+  ],
+  "limits": [
+    "古籍新增原页0",
+    "不证明实际预测或能力",
+    "不能裁全卦范围或少数服从多数",
+    "既有B495/B508批次定向取回，历史外证未全面重核"
+  ],
+  "next": "B586沿B508广度路线优先Q0031制器尚象或其他低覆盖开放问题，寻找独立材料；Q0079保留全卦槽范围、爻/画区别、相反多数、古今职业类象及手写疑字；Q0052保留B585证据勘误和原叶疑点，四P0、G-R1、完整历史NEXT、软件冻结与私人边界不变。"
+}

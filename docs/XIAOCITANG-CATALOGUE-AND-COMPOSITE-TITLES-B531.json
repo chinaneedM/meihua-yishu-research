@@ -1,0 +1,132 @@
+{
+  "schema": "meihua-research-audit-b531",
+  "batch": "B531",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "bc8858f64bf48b8123cd09912860b621793c72e8",
+    "tree": "f045728a0a996c2439538c731aaa08cafe835958",
+    "ci": [
+      50082806309,
+      50082806312
+    ],
+    "recovery_job": 154407828697,
+    "tree_entries": 1152,
+    "work_paths": 1133,
+    "open_questions": 80,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "receipt_bindings_match": true
+  },
+  "scope": {
+    "questions": [
+      "MH-Q-0002",
+      "MH-Q-0005"
+    ],
+    "prior": [
+      "B508",
+      "B509",
+      "B513",
+      "B514",
+      "B520"
+    ],
+    "unchanged_entry_reuse": "同对话R1/R2、章程和治理记录blob不变，复用已核内容；完整旧NEXT读取后保留，不全量回显"
+  },
+  "sources": [
+    "MH-S-1112",
+    "MH-S-1113",
+    "MH-S-1114",
+    "MH-S-1115"
+  ],
+  "rechecked": [
+    "MH-S-1007"
+  ],
+  "records": [
+    {
+      "source": "MH-S-1112",
+      "literal_entries": [
+        {
+          "title": "二六壬大占",
+          "juan": 3
+        },
+        {
+          "title": "觀梅數兆訣引",
+          "juan": 1
+        },
+        {
+          "title": "相字心訣",
+          "juan": 1
+        }
+      ],
+      "binding_note": "合上一册",
+      "scope_candidates": [
+        "最近两题",
+        "相邻三题",
+        "其他上文范围"
+      ],
+      "scope_status": "unresolved_pending_page",
+      "title_uncertain": [
+        "二",
+        "引"
+      ],
+      "nominal_juan_sum": 5,
+      "sum_limit": "只对三条录文卷数作条件合计，非一册确定总卷数"
+    },
+    {
+      "source": "MH-S-1007",
+      "title": "觀梅相字易數兆訣",
+      "juan": 1,
+      "relation": "题名相近候选，正文未见，不判同书"
+    },
+    {
+      "source": "MH-S-1112",
+      "layer": "editorial_postscript",
+      "signed": "己未伏末，叶启崟",
+      "method": "旧钞与他家目录互校，疑者仍旧",
+      "limit": "不知目标条有无补改"
+    },
+    {
+      "source": "MH-S-1114",
+      "catalog_year": 1921,
+      "cover_year": 1921,
+      "juan_label": "一卷",
+      "physical": "2册"
+    },
+    {
+      "source": "MH-S-1115",
+      "parent_catalog_year": 1919,
+      "cover_year": 1921,
+      "juan_label": "不分卷",
+      "physical": "[1]，131，2丁",
+      "duplicate_leaf": 83
+    },
+    {
+      "source": "MH-S-1113",
+      "kind": "modern_reference",
+      "birth_year": 1663,
+      "classes": 86,
+      "edition_year": 1921
+    }
+  ],
+  "checks": {
+    "bindings": true,
+    "workPaths": true,
+    "sourceIds": true,
+    "questionIds": true,
+    "p0": true,
+    "nominalVolumes": true,
+    "calendarYearDifference": true,
+    "titleDifference": true
+  },
+  "limitations": [
+    "无目标原页或目标书正文；三题合册范围未定",
+    "两馆目不是两部独立文本版本；辞书转引非独立早期实物",
+    "不证邵雍作者归属、术法同源、直接传承或占验",
+    "ctext千顷堂入口及ge.nii两直开失败，后者另以ci.nii成功，未计失败入口",
+    "B530历史外部引证未重新取得"
+  ],
+  "next": "B532按B508广度路线回四P0中的Q0064–0066具体时间制度缺口，先定向查B485/B486/B510/B519/B527旧证据与台账，择尚未覆盖的合法原文（可优先古代钟表与地方时标的实际对照记录），分制度、测量、传播、个体采用；无新证转其他低覆盖域。Q0005孝慈堂目标原页及合册、千顷堂兆诀独立正文、Q0002作者与编纂层、Q0037恒革、Q0026支禽、Q0077策轨、Q0076六虚、Q0020仍开放，完整旧NEXT、四P0、软件冻结和私人边界保留。"
+}

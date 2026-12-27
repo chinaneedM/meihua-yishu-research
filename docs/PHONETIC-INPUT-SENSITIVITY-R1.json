@@ -1,0 +1,72 @@
+{
+  "schema": "meihua-phonetic-input-sensitivity-r1",
+  "sources": [
+    "MH-S-0006",
+    "MH-S-0046"
+  ],
+  "scope": "公开六字古例；不含私人材料",
+  "weight": {
+    "平": 1,
+    "上": 2,
+    "去": 3,
+    "入": 4
+  },
+  "cases": [
+    {
+      "id": "recorded",
+      "weights": [
+        1,
+        4,
+        3,
+        3,
+        1,
+        1
+      ],
+      "upper_sum": 8,
+      "lower_sum": 5,
+      "total": 13,
+      "moving": 1,
+      "main": [
+        "坤",
+        "巽"
+      ],
+      "mutual": [
+        "震",
+        "兑"
+      ],
+      "changed": [
+        "坤",
+        "乾"
+      ]
+    },
+    {
+      "id": "guangyun_sensitive_candidate",
+      "weights": [
+        1,
+        4,
+        2,
+        2,
+        1,
+        1
+      ],
+      "upper_sum": 7,
+      "lower_sum": 4,
+      "total": 11,
+      "moving": 5,
+      "main": [
+        "艮",
+        "震"
+      ],
+      "mutual": [
+        "坤",
+        "坤"
+      ],
+      "changed": [
+        "巽",
+        "震"
+      ]
+    }
+  ],
+  "method": "按上下两组三字各求和，以8、6正整数归约，六爻自下而上；仅替换動靜为上声，其余保留例中读法。",
+  "limits": "漢典音韵资料仅检索摘要，不是广韵实物或历史河南音系；不可据此改古例，不是预测验证。"
+}

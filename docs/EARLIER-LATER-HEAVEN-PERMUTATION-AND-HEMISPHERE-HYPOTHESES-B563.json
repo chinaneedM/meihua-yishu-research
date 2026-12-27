@@ -1,0 +1,427 @@
+{
+  "schema": "meihua-research-audit-b563",
+  "batch": "B563",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "56d547938e7fe8d3868229647c6d3e1ea9f9a533",
+    "tree": "b3907bcc284f7d984dd77fe150f7195e1ee5c682",
+    "ci": [
+      50249384075,
+      50249384156
+    ],
+    "recovery_job": 154980763642,
+    "tree_entries": 1216,
+    "work_paths": 1197,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "receipt": "PASS"
+  },
+  "sources": [
+    "MH-S-1319",
+    "MH-S-1320",
+    "MH-S-1321"
+  ],
+  "source_notes": [
+    {
+      "id": "MH-S-1319",
+      "title": "朱熹《周易本义》卷四说卦传识典录文",
+      "url": "https://www.shidianguji.com/book/HY3168/chapter/1kumpgqiayhpl",
+      "locator": "turn204989view0 L31–62",
+      "kind": "historical_transcription",
+      "assessment": "引邵氏先天八方、后天归属及第五章多未详；录文有讹字，不作原页校勘。",
+      "date": "南宋",
+      "access_checked": "2026-12-18",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-1320",
+      "title": "由美子《气学视野下黄宗羲对朱子先天学的批判》",
+      "url": "https://zhouyi.sdu.edu.cn/info/1034/1691.htm",
+      "locator": "turn204989view1 L138–139; turn240555view1 L70–94,150–153",
+      "kind": "modern_research",
+      "assessment": "《周易研究》2025年第2期，2025-04-12网页。两组传统方位明确；先天本、后天用及先天圆图卦气、顺逆解释与黄氏气学批判。非历史实物及自然规律验证。",
+      "date": "2025",
+      "access_checked": "2026-12-18",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    },
+    {
+      "id": "MH-S-1321",
+      "title": "查慎行《周易玩辞集解》四库本卷十",
+      "url": "https://zh.wikisource.org/zh-hans/周易玩辞集解_(四庫全書本)/卷10",
+      "locator": "turn971567view0 L274–289",
+      "kind": "historical_transcription",
+      "assessment": "引黄震质疑由后天位置移作先天之依据；查氏另作对待及四时流行解释，引朱熹未得安排之意。古人已讨论移位，非本研究首创转换问题。电子录文不证原页。",
+      "date": "清代",
+      "access_checked": "2026-12-18",
+      "image_verified": false,
+      "redistribution": "link_only_pending_rights_review"
+    }
+  ],
+  "rechecks": [
+    {
+      "id": "MH-S-1317",
+      "locator": "turn204989view3 L129–156"
+    }
+  ],
+  "observations": [
+    {
+      "topic": "传统文献与数学输入",
+      "finding": "本义录文明载先天八方、后天章六方及兑秋坤养；由美子论文明确两组完整方位。查慎行引黄震移卦质疑；山东大学旧源MH-S-1317实际重读，区分形式自洽和史料成立。",
+      "sources": [
+        "MH-S-1319",
+        "MH-S-1320",
+        "MH-S-1321",
+        "MH-S-1317"
+      ]
+    },
+    {
+      "topic": "置换及四阶",
+      "finding": "以真北起顺时针0–7、保持同名经卦身份，从先天位置到后天位置定义F。F=(0 5 3 6)(1 2 4 7)，F四次复合为恒等且更小正阶无恒等。反复施加同一位置映射是现代形式运算，不是古代四阶段或物理周期。",
+      "sources": [
+        "MH-S-1319",
+        "MH-S-1320"
+      ]
+    },
+    {
+      "topic": "几何反证",
+      "finding": "全部16种圆环刚性置换（8旋转8反射）无一等于F。先天四组相对错卦中仅坎离在后天仍正相对；几何性质可描述，不说明哪图更真实。",
+      "sources": [
+        "MH-S-1320"
+      ]
+    },
+    {
+      "topic": "镜像与转换次序",
+      "finding": "M(i)=4−i mod8。MF与FM在4/8位置不同，非交换。例东北经F到东再M仍东；先M到东南再F到西。双方坐标都镜像的变换应MFM，而非沿用F。地理适配是否需要镜像另待证。",
+      "sources": [
+        "MH-S-1320"
+      ]
+    },
+    {
+      "topic": "先天南半球竞争假设",
+      "finding": "H0两图固定、H1仅后天镜像、H2两图镜像、H3仅先天镜像、H4两图旋转180°；H0等不预判。先天乾坤等四错对在任何圆环刚性映射下保持，相对性质本身不足以选择真实南北绝对方位。",
+      "sources": [
+        "MH-S-1320",
+        "MH-S-1321"
+      ]
+    },
+    {
+      "topic": "天文/气候解释区分",
+      "finding": "先天若仅抽象阴阳结构无必须镜像的推论；若特定解释把乾坤位置系于冬夏至、阴阳消长或太阳观测，则需另定义观测地、时令及热带极区边界。传统文献有卦气联系，不能因此直接认定南半球改图。",
+      "sources": [
+        "MH-S-1320",
+        "MH-S-1317"
+      ]
+    },
+    {
+      "topic": "检验路线",
+      "finding": "先穷举形式反例，再核历史文本、图版及地域解释，最后仅在可预注册、低风险实验中比较占测候选。可用八方均衡随机隐藏物实验；提前固定起卦、方位映射、唯一预测、目标、盲法、拒答及缺失处理；同样本配对，独立留出，多重比较校正，报告不支持及不确定结果。此为方案非已做实验，不自动用于现实失物。",
+      "sources": []
+    }
+  ],
+  "formal": {
+    "scope": "北起顺时针8个离散位置，保持卦身份，F不是物理动力学",
+    "dirs": [
+      "北",
+      "东北",
+      "东",
+      "东南",
+      "南",
+      "西南",
+      "西",
+      "西北"
+    ],
+    "earlier": [
+      "坤",
+      "震",
+      "离",
+      "兑",
+      "乾",
+      "巽",
+      "坎",
+      "艮"
+    ],
+    "later": [
+      "坎",
+      "艮",
+      "震",
+      "巽",
+      "离",
+      "坤",
+      "兑",
+      "乾"
+    ],
+    "F": [
+      5,
+      2,
+      4,
+      6,
+      7,
+      3,
+      0,
+      1
+    ],
+    "F2": [
+      3,
+      4,
+      7,
+      0,
+      1,
+      6,
+      5,
+      2
+    ],
+    "F4": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "cycles": [
+      [
+        0,
+        5,
+        3,
+        6
+      ],
+      [
+        1,
+        2,
+        4,
+        7
+      ]
+    ],
+    "opposite_pairs": [
+      {
+        "source": [
+          "北",
+          "南"
+        ],
+        "trigrams": [
+          "坤",
+          "乾"
+        ],
+        "target": [
+          "西南",
+          "西北"
+        ],
+        "opposite": false
+      },
+      {
+        "source": [
+          "东北",
+          "西南"
+        ],
+        "trigrams": [
+          "震",
+          "巽"
+        ],
+        "target": [
+          "东",
+          "东南"
+        ],
+        "opposite": false
+      },
+      {
+        "source": [
+          "东",
+          "西"
+        ],
+        "trigrams": [
+          "离",
+          "坎"
+        ],
+        "target": [
+          "南",
+          "北"
+        ],
+        "opposite": true
+      },
+      {
+        "source": [
+          "东南",
+          "西北"
+        ],
+        "trigrams": [
+          "兑",
+          "艮"
+        ],
+        "target": [
+          "西",
+          "东北"
+        ],
+        "opposite": false
+      }
+    ],
+    "M": [
+      4,
+      3,
+      2,
+      1,
+      0,
+      7,
+      6,
+      5
+    ],
+    "R": [
+      4,
+      5,
+      6,
+      7,
+      0,
+      1,
+      2,
+      3
+    ],
+    "MF": [
+      7,
+      2,
+      0,
+      6,
+      5,
+      1,
+      4,
+      3
+    ],
+    "FM": [
+      7,
+      6,
+      4,
+      2,
+      5,
+      1,
+      0,
+      3
+    ],
+    "MFM": [
+      5,
+      6,
+      0,
+      2,
+      7,
+      3,
+      4,
+      1
+    ],
+    "RFR": [
+      3,
+      7,
+      4,
+      5,
+      1,
+      6,
+      0,
+      2
+    ],
+    "models": [
+      {
+        "id": "H0",
+        "earlier": "fixed",
+        "later": "fixed",
+        "F": [
+          5,
+          2,
+          4,
+          6,
+          7,
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "H1",
+        "earlier": "fixed",
+        "later": "mirror",
+        "F": [
+          7,
+          2,
+          0,
+          6,
+          5,
+          1,
+          4,
+          3
+        ]
+      },
+      {
+        "id": "H2",
+        "earlier": "mirror",
+        "later": "mirror",
+        "F": [
+          5,
+          6,
+          0,
+          2,
+          7,
+          3,
+          4,
+          1
+        ]
+      },
+      {
+        "id": "H3",
+        "earlier": "mirror",
+        "later": "fixed",
+        "F": [
+          7,
+          6,
+          4,
+          2,
+          5,
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "H4",
+        "earlier": "rotate180",
+        "later": "rotate180",
+        "F": [
+          3,
+          7,
+          4,
+          5,
+          1,
+          6,
+          0,
+          2
+        ]
+      }
+    ],
+    "dihedral_test_count": 16
+  },
+  "checks": {
+    "next_preserved": true,
+    "paths_preserved": true,
+    "paths_unique": true,
+    "source_count": true,
+    "source_ids_unique": true,
+    "question_count": true,
+    "question_ids_unique": true,
+    "p0_preserved": true,
+    "source_links": true,
+    "permutation": true,
+    "F_matches_layout": true,
+    "two_four_cycles": true,
+    "order_four": true,
+    "no_dihedral": true,
+    "opposite_count": true,
+    "mirror_involutive": true,
+    "noncommute": true,
+    "conjugate_consistent": true,
+    "model_bijections": true
+  },
+  "limitations": "仅古籍电子录文与现代研究；古籍目标原页0，未做实际效验；不宣称数学现象原创性、作者设计意图或南半球规则成立。旧外证未全面复验，旧NEXT机器继承未逐历史项人工复核。",
+  "next": "B564恢复B562既定广度任务Q0076六虚冲破等操作与文本范围；优先新合法原页或有界反证，无增量转其他低覆盖问题。新设Q0081先后天转换及半球猜想列独立研究支线，后续按新证推进：查先后天方位历史生成说、河洛和卦气独立约束，验证而非事后拟合，比较地域参考与前瞻方案；所有竞争假设保持开放，不改古法。保留Q0019/Q0069/Q0037及全部历史未决、四P0、软件冻结和私人边界。B553–B562外证待定向复核。"
+}

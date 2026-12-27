@@ -1,0 +1,340 @@
+{
+  "schema": "meihua-stroke-element-textual-contradictions-b449",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "34c8cd28a6587cd6ef62ab582196d5aed28f8ad5",
+    "tree": "6a59563592e1956482436649b7648c0425fdc247",
+    "ci": [
+      49520283239,
+      49520283320
+    ],
+    "recoveryJob": 152457661795,
+    "paths": 969,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextCodepoints": 28746,
+    "receiptScope": "path_identity_ledger_counts_next_digest_only"
+  },
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "kind": "existing_witness_images",
+      "pages": [
+        160,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186
+      ],
+      "refs": [
+        "turn412440view2",
+        "turn412440view3",
+        "turn412440view4",
+        "turn369272view3",
+        "turn369272view4",
+        "turn308494view1",
+        "turn308494view2",
+        "turn308494view3",
+        "turn308494view4"
+      ],
+      "printed": "17,36–43"
+    },
+    {
+      "source": "MH-S-0869",
+      "ref": "turn412440view1 L321–325"
+    },
+    {
+      "source": "MH-S-0633",
+      "ref": "turn369272view0 L506–548; turn308494view0 L550–620"
+    },
+    {
+      "source": "MH-S-0870",
+      "ref": "turn710857view2 L224–240"
+    },
+    {
+      "source": "MH-S-0871",
+      "ref": "turn710857view0 L316–356"
+    },
+    {
+      "source": "MH-S-0872",
+      "ref": "turn748390view3 L327–335; turn173373view1 L624–731"
+    }
+  ],
+  "excluded": [
+    "国图集成第748册 turn710857search0 实为方舆汇编职方典683卷，册序不等于艺术典卷号；未得目标原页。",
+    "211cn与易学网检索有录文但正文直开失败，turn748390view4/5、turn173373view0，不计新来源或独立传本。",
+    "集成1934册138目录线索turn710857search2，浙江大学目录线索turn710857search3；仅检索命中，未核馆藏原页，不计正文。"
+  ],
+  "witnesses": [
+    {
+      "id": "V1",
+      "topic": "头画",
+      "printed": "王",
+      "printedLocator": "文明四17 PDF160",
+      "wikisource": "壬",
+      "shidian": "壬",
+      "shudan": "壬",
+      "status": "confirmed_print_vs_transcription",
+      "limit": "王壬原刊源流未定，不依现代字形裁古义"
+    },
+    {
+      "id": "V2",
+      "topic": "孤直",
+      "printed": "冷木",
+      "printedLocator": "文明四36 PDF179",
+      "wikisource": "冷水",
+      "shidian": "冷水",
+      "shudan": "冷木",
+      "status": "confirmed_print_vs_transcription",
+      "limit": "集成木式复见冷木，歌/例同域冲突；集成原刊待核"
+    },
+    {
+      "id": "V3",
+      "topic": "湿木解释",
+      "printed": "此土化水也",
+      "printedLocator": "文明四38 PDF181",
+      "wikisource": "此土化水也",
+      "shidian": "此土化水也",
+      "shudan": "此土化木也",
+      "status": "confirmed_print_vs_transcription",
+      "limit": "湿木名称不自动证明土化木；保留原句"
+    },
+    {
+      "id": "V4",
+      "topic": "四点连断",
+      "printed": "四点不断水；四点相连火；四点不断水",
+      "printedLocator": "文明四39/42/43 PDF182/185/186",
+      "wikisource": "同样存在火/水冲突",
+      "shidian": "火式连水 L356；水式未核",
+      "shudan": "L682/L719/L723连水/连火/连水",
+      "status": "internal_print_conflict",
+      "limit": "不是单纯OCR或现代简繁问题，不强裁优先级"
+    },
+    {
+      "id": "V5",
+      "topic": "细弱直画",
+      "printed": "細弱木健（暂读）",
+      "printedLocator": "文明四38 PDF181",
+      "wikisource": "细弱不健",
+      "shidian": "细弱，不健",
+      "shudan": "细弱不健",
+      "status": "uncertain_glyph",
+      "limit": "字形疑点，不升格为定案"
+    },
+    {
+      "id": "V6",
+      "topic": "末点",
+      "printed": "土式求戈末点为沙尘土；水式末后一点化水",
+      "printedLocator": "文明四40/42 PDF183/185",
+      "wikisource": "L571/L603同类差",
+      "shidian": "土式 L368；水式未核",
+      "shudan": "L693/L719同类差",
+      "status": "scope_or_conflict_unresolved",
+      "limit": "需核位置、附着、词语及句读，留B450"
+    }
+  ],
+  "observations": [
+    {
+      "id": "C01",
+      "feature": "孤直无依",
+      "scope": "歌/木式",
+      "candidate": [
+        "木",
+        "水"
+      ],
+      "status": "text_conflict",
+      "adoptedRule": null,
+      "divination": null,
+      "feedback": null
+    },
+    {
+      "id": "C02",
+      "feature": "四点相连不断",
+      "scope": "火式/水式",
+      "candidate": [
+        "水",
+        "火"
+      ],
+      "status": "text_conflict",
+      "adoptedRule": null,
+      "divination": null,
+      "feedback": null
+    },
+    {
+      "id": "C03",
+      "feature": "四点不连",
+      "scope": "火式",
+      "candidate": [
+        "火"
+      ],
+      "status": "local_text_only",
+      "adoptedRule": null,
+      "divination": null,
+      "feedback": null
+    },
+    {
+      "id": "C04",
+      "feature": "四点连断未知",
+      "scope": "火式",
+      "candidate": [],
+      "status": "missing_input",
+      "adoptedRule": null,
+      "divination": null,
+      "feedback": null
+    },
+    {
+      "id": "C05",
+      "feature": "乙形，问水面上行",
+      "scope": "木式",
+      "candidate": [
+        "借木"
+      ],
+      "status": "local_text_only",
+      "adoptedRule": null,
+      "divination": null,
+      "feedback": null
+    },
+    {
+      "id": "C06",
+      "feature": "乙形，别用论勾陈",
+      "scope": "木式",
+      "candidate": [
+        "土"
+      ],
+      "status": "local_text_only",
+      "adoptedRule": null,
+      "divination": null,
+      "feedback": null
+    },
+    {
+      "id": "C07",
+      "feature": "乙形，所问未知",
+      "scope": "木式",
+      "candidate": [],
+      "status": "missing_input",
+      "adoptedRule": null,
+      "divination": null,
+      "feedback": null
+    },
+    {
+      "id": "C08",
+      "feature": "湿木三横，土化说明",
+      "scope": "木式",
+      "candidate": [
+        "土化水",
+        "土化木"
+      ],
+      "status": "text_conflict",
+      "adoptedRule": null,
+      "divination": null,
+      "feedback": null
+    },
+    {
+      "id": "C09",
+      "feature": "求戈末点",
+      "scope": "土式/水式",
+      "candidate": [
+        "土",
+        "水"
+      ],
+      "status": "scope_unresolved",
+      "adoptedRule": null,
+      "divination": null,
+      "feedback": null
+    },
+    {
+      "id": "C10",
+      "feature": "目中短横/满横",
+      "scope": "金式",
+      "candidate": [
+        "短横金",
+        "满横水"
+      ],
+      "status": "different_conditions",
+      "adoptedRule": null,
+      "divination": null,
+      "feedback": null
+    }
+  ],
+  "checks": [
+    {
+      "id": "base",
+      "pass": true
+    },
+    {
+      "id": "completeTree",
+      "pass": true
+    },
+    {
+      "id": "paths",
+      "pass": true
+    },
+    {
+      "id": "uniquePaths",
+      "pass": true
+    },
+    {
+      "id": "newPaths",
+      "pass": true
+    },
+    {
+      "id": "p0",
+      "pass": true
+    },
+    {
+      "id": "ledgerCount",
+      "pass": true
+    },
+    {
+      "id": "sourceIds",
+      "pass": true
+    },
+    {
+      "id": "variants",
+      "pass": true
+    },
+    {
+      "id": "probes",
+      "pass": true
+    },
+    {
+      "id": "confirmedInternal",
+      "pass": true
+    },
+    {
+      "id": "unconfirmedGlyph",
+      "pass": true
+    },
+    {
+      "id": "unknownNotAssigned",
+      "pass": true
+    },
+    {
+      "id": "conflictRetained",
+      "pass": true
+    },
+    {
+      "id": "contextChanges",
+      "pass": true
+    },
+    {
+      "id": "noAdoption",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "全部9影像属同一已知文明本；旧B448的11页历史回执未全部独立复验，本轮只确认实际取得的9张。",
+    "集成两录文可能依同底本，不以录文票数决定古文。",
+    "全文NEXT程序读取并原样保留，定向核读当前任务，未逐句复读全部历史分段；同对话按未变blob复用已读章程与R1/R2。",
+    "JS是记录一致性，不是算法验证、术理裁决、真实占验或准确率。"
+  ],
+  "next": "B450优先定位《土式》《金式》《水式》一点位置、依附、围中短满横、捺尖及下垂、局部复合五行与干支对应资格的原文条件；先查既有B449/B448/B129/B431及卷四五已核成果，仅新增语义边界计数，尤其末点土/水矛盾不得强作单一表；四点连断冲突、冷木冷水、王壬、土化水木、细弱木/不健封存待集成原刊或独立古本，零侧、古四声、十一字/百餘上界、双钩、B446改额因果、B445重占、B444媒介、B442取期、B441回退、B440术语、B438试点、4 P0、时间月界、唐六典封存及全部旧未决保留；软件冻结，不作现实身份、疾病、犯罪、命运判断。"
+}

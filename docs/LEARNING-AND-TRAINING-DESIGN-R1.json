@@ -1,0 +1,266 @@
+{
+  "schema": "meihua-learning-and-training-design-r1",
+  "date": "2026-12-11",
+  "status": "proposal_not_validated",
+  "source_ids": [
+    "MH-S-0006",
+    "MH-S-0051",
+    "MH-S-0052"
+  ],
+  "levels": [
+    {
+      "id": "L1",
+      "label": "foundations",
+      "topics": [
+        "MH-T-001",
+        "MH-T-002",
+        "MH-T-003",
+        "MH-T-009"
+      ],
+      "prerequisites": [],
+      "assessment": "recall, explain relations, classify examples; introductory core imagery only"
+    },
+    {
+      "id": "L2",
+      "label": "casting and structure",
+      "topics": [
+        "MH-T-005",
+        "MH-T-006",
+        "MH-T-008"
+      ],
+      "prerequisites": [
+        "L1"
+      ],
+      "assessment": "independent computation under explicitly declared method and conventions; flag alternative witness rules"
+    },
+    {
+      "id": "L3",
+      "label": "body-use and strength",
+      "topics": [
+        "MH-T-004",
+        "MH-T-007"
+      ],
+      "prerequisites": [
+        "L2"
+      ],
+      "assessment": "identify roles and relations, distinguish arithmetic and interpretation; state unresolved strength/calendar choices"
+    },
+    {
+      "id": "L4",
+      "label": "context and classification",
+      "topics": [
+        "MH-T-010",
+        "MH-T-011"
+      ],
+      "prerequisites": [
+        "L3"
+      ],
+      "assessment": "separate task targets, show competing readings and exceptions; compare source claims"
+    },
+    {
+      "id": "L5",
+      "label": "imagery and external observation",
+      "topics": [
+        "MH-T-009",
+        "MH-T-013",
+        "MH-T-014"
+      ],
+      "prerequisites": [
+        "L4"
+      ],
+      "assessment": "generate constrained candidates, identify overlapping evidence, reject irrelevant cues, distinguish recorded vs hypothetical external response; practice on known outcomes is retrospective only"
+    },
+    {
+      "id": "L6",
+      "label": "integration and evaluation",
+      "topics": [
+        "MH-T-012",
+        "MH-T-018"
+      ],
+      "prerequisites": [
+        "L5"
+      ],
+      "assessment": "record pre-outcome primary/secondary claims and timing, compare with independent feedback and baselines; not a certified predictive skill"
+    }
+  ],
+  "parallel_topics": [
+    "MH-T-015",
+    "MH-T-016",
+    "MH-T-017"
+  ],
+  "design_note": "Course-level sequence is a proposed teaching scaffold, not replacement for topic dependency graph. L1 teaches introductory imagery; L5 develops selection. Timing and observation can be introduced early but assessed separately later. Specialized character divination and history can be studied in parallel, not all prerequisites to basic casting.",
+  "exercise_types": [
+    {
+      "type": "retrieval",
+      "target": "recall number/trigram, five-phase direction, role definition",
+      "feedback": "known answer or specified convention"
+    },
+    {
+      "type": "independent_computation",
+      "target": "casting and hexagram transformation",
+      "feedback": "recompute; isolate method branch, arithmetic, line indexing, mutual and role errors"
+    },
+    {
+      "type": "source_interpretation",
+      "target": "explain historical text and alternative readings",
+      "feedback": "cite passage; distinguish interpretation from literal statement"
+    },
+    {
+      "type": "retrospective_case",
+      "target": "generate, compare and exclude candidate interpretations",
+      "feedback": "separate recorded facts, reconstruction, speculation; not predictive evidence"
+    },
+    {
+      "type": "novel_blind_task",
+      "target": "prediction accuracy if studied",
+      "feedback": "separate prospective protocol, baseline, consent, frozen judgment, independent scoring"
+    }
+  ],
+  "learning_schedule": "recall without notes; feedback; later varied problems and spaced review; no fixed interval or mastery pass threshold adopted",
+  "diagnostic_categories": [
+    "input_and_method",
+    "arithmetic_or_index",
+    "structure",
+    "role_reference",
+    "strength_or_calendar",
+    "source_scope",
+    "candidate_selection",
+    "timing",
+    "outcome_scoring",
+    "unresolved_or_missing_information"
+  ],
+  "formal_fixture_scope": "four synthetic input tuples under explicit positive-integer residue 1..8/1..6, ordinary mutual, single moving line and unmoved body conventions; F1 includes contested boundary choices; not canonical ruling, cases not actual divinations",
+  "fixture_results": [
+    {
+      "id": "F1",
+      "input": [
+        8,
+        8,
+        6
+      ],
+      "expected": {
+        "upper": "坤",
+        "lower": "坤",
+        "moving": 6,
+        "mutualUpper": "坤",
+        "mutualLower": "坤",
+        "changedUpper": "艮",
+        "changedLower": "坤",
+        "body": "坤",
+        "use": "坤"
+      },
+      "computed": {
+        "upper": "坤",
+        "lower": "坤",
+        "moving": 6,
+        "mutualUpper": "坤",
+        "mutualLower": "坤",
+        "changedUpper": "艮",
+        "changedLower": "坤",
+        "body": "坤",
+        "use": "坤"
+      }
+    },
+    {
+      "id": "F2",
+      "input": [
+        10,
+        3,
+        13
+      ],
+      "expected": {
+        "upper": "兑",
+        "lower": "离",
+        "moving": 1,
+        "mutualUpper": "乾",
+        "mutualLower": "巽",
+        "changedUpper": "兑",
+        "changedLower": "艮",
+        "body": "兑",
+        "use": "离"
+      },
+      "computed": {
+        "upper": "兑",
+        "lower": "离",
+        "moving": 1,
+        "mutualUpper": "乾",
+        "mutualLower": "巽",
+        "changedUpper": "兑",
+        "changedLower": "艮",
+        "body": "兑",
+        "use": "离"
+      }
+    },
+    {
+      "id": "F3",
+      "input": [
+        3,
+        2,
+        4
+      ],
+      "expected": {
+        "upper": "离",
+        "lower": "兑",
+        "moving": 4,
+        "mutualUpper": "坎",
+        "mutualLower": "离",
+        "changedUpper": "艮",
+        "changedLower": "兑",
+        "body": "兑",
+        "use": "离"
+      },
+      "computed": {
+        "upper": "离",
+        "lower": "兑",
+        "moving": 4,
+        "mutualUpper": "坎",
+        "mutualLower": "离",
+        "changedUpper": "艮",
+        "changedLower": "兑",
+        "body": "兑",
+        "use": "离"
+      }
+    },
+    {
+      "id": "F4",
+      "input": [
+        7,
+        2,
+        5
+      ],
+      "expected": {
+        "upper": "艮",
+        "lower": "兑",
+        "moving": 5,
+        "mutualUpper": "坤",
+        "mutualLower": "震",
+        "changedUpper": "巽",
+        "changedLower": "兑",
+        "body": "兑",
+        "use": "艮"
+      },
+      "computed": {
+        "upper": "艮",
+        "lower": "兑",
+        "moving": 5,
+        "mutualUpper": "坤",
+        "mutualLower": "震",
+        "changedUpper": "巽",
+        "changedLower": "兑",
+        "body": "兑",
+        "use": "艮"
+      }
+    }
+  ],
+  "checks": {
+    "fixture_count": 4,
+    "all_expected_match": true,
+    "valid_topic_refs": true,
+    "stage_prerequisites_acyclic": true
+  },
+  "limitations": [
+    "General education sources concern learning and retention; transfer to complex interpretation and divination has not been established.",
+    "No learners, pre/post tests, prediction trials or measured mastery; no universal pass score.",
+    "Not a full curriculum accreditation, textbook revision, software release or CI test."
+  ]
+}

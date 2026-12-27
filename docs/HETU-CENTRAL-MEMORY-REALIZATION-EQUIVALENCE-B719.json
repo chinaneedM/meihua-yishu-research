@@ -1,0 +1,162 @@
+{
+  "schema": "meihua-research-audit-b719",
+  "batch": "B719",
+  "date": "2026-12-20",
+  "prior": {
+    "head": "051e1dbd25b6e430750cf3141b24c2dec81fb669",
+    "tree": "ff9427762459a28df3be39cd52d3671c678a5456",
+    "ci": [
+      50642519678,
+      50642519641
+    ],
+    "recovery_job": 156265680599
+  },
+  "evidence": [
+    {
+      "source": "MH-S-1823",
+      "locator": "turn707713view1 L13,30–37",
+      "assessment": "实际核读方圆九十无定论、积数与实数区别、蔡季通与朱子图书解释争议。与既有四库录文1367同作品，不作独立古代思想证据；胡渭历史判断仍待独立考证，原页未核。"
+    },
+    {
+      "source": "MH-S-1824",
+      "locator": "turn707713view2 L127；turn107238search3 检索段",
+      "assessment": "实际定位五居中十寄位及中虚五十九位等表述，与1820核心语义相符；同作品异录文非独立思想见证，未核原页。"
+    },
+    {
+      "source": "MH-S-1825",
+      "locator": "turn707713view0 L537–565,631–646",
+      "assessment": "实际核读实现理论与相似变换的连续时模型说明；本批离散时公式独立推导及程序验证，不声称古代术数采用现代控制理论。"
+    }
+  ],
+  "model": {
+    "status": "modern_formal_construct_not_historical_reconstruction",
+    "initial_condition": "x0=z0=0; y0=0,y1=2u0",
+    "original": {
+      "A": [
+        [
+          0.5,
+          0
+        ],
+        [
+          0,
+          0.25
+        ]
+      ],
+      "B": [
+        1,
+        1
+      ],
+      "C": [
+        1,
+        1
+      ]
+    },
+    "transform": {
+      "T": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "A": [
+        [
+          0.375,
+          0.125
+        ],
+        [
+          0.125,
+          0.375
+        ]
+      ],
+      "B": [
+        2,
+        0
+      ],
+      "C": [
+        1,
+        0
+      ]
+    },
+    "memory": "y(t+2)=3/4 y(t+1)-1/8 y(t)+2u(t+1)-3/4 u(t)",
+    "checks": {
+      "input_values": [
+        -1,
+        0,
+        1
+      ],
+      "horizon": 8,
+      "seq": 6561,
+      "checks": 52488,
+      "fail": 0,
+      "method": "integer scaled states and output 4^t; independently evaluated state and scalar recurrences"
+    },
+    "intervention": {
+      "original_x1_delta": [
+        1,
+        0
+      ],
+      "transformed_same_delta": [
+        1,
+        1
+      ],
+      "alternative_z1_delta": [
+        1,
+        0
+      ],
+      "immediate": [
+        1,
+        1
+      ],
+      "next": [
+        0.5,
+        0.375
+      ],
+      "scope": "different interventions; equivalence preserved when intervention transformed consistently"
+    },
+    "near_degenerate": {
+      "formula": "h(k)=(0.5+epsilon)^k+(0.5-epsilon)^k vs 2*(0.5)^k",
+      "samples": [
+        {
+          "epsilon": 0.1,
+          "h0": 2,
+          "h1": 1,
+          "h2diff": 0.020000000000000004,
+          "maxDiff0to12": 0.030200000000000005
+        },
+        {
+          "epsilon": 0.01,
+          "h0": 2,
+          "h1": 1,
+          "h2diff": 0.0002,
+          "maxDiff0to12": 0.0003000199999999842
+        },
+        {
+          "epsilon": 0.001,
+          "h0": 2,
+          "h1": 1,
+          "h2diff": 0.000002,
+          "maxDiff0to12": 0.000003000002000014268
+        }
+      ],
+      "scope": "deterministic finite horizon differences, no measured noise or statistical test"
+    },
+    "limits": [
+      "coordinate equivalence is not evidence of physical ontology",
+      "memory representation retains dynamic order",
+      "inverse exists but not physical reversibility"
+    ]
+  },
+  "limits": {
+    "ancient_images": 0,
+    "physical_tests": 0,
+    "predictions": 0,
+    "prior_image_targets_unresolved": true,
+    "historical_next_semantic_review": false
+  },
+  "summary": "B719基线051e1dbd25b6e430750cf3141b24c2dec81fb669/tree ff9427762459a28df3be39cd52d3671c678a5456，双CI50642519678/50642519641 success、job156265680599实读R3/R4/3178页PASS；1509路径、1822来源、89开放、四P0，NEXT活跃段匹配。Q0085/Q0086新增3来源：胡渭易图明辨卷五明确九十方圆无必然及积数实数之辨，属清代批评不直接裁定古史；税与权小传四库录文与1820核心义相符，非独立思想见证；UW实现理论相似变换资料。以B718示例离散A=diag(1/2,1/4), B=(1,1), C=(1,1)，令z=(x1+x2,x1-x2)，得A'=[[3/8,1/8],[1/8,3/8]],B'=(2,0),C'=(1,0)；再消去内部坐标得y(t+2)=3/4*y(t+1)-1/8*y(t)+2*u(t+1)-3/4*u(t)，零初始且y(1)=2u(0)。精确整数尺度4^t穷举3^8=6561条三值输入、52488输出点，三表示及坐标关系零失败。代数等价适用于任意输入及匹配初值；内部无显式节点的递推仍有二阶记忆，不等无状态。逆矩阵存在不等物理时间可逆，逆向误差可放大。额外干预若固定原坐标x1加1与新坐标z1加1，立即输出皆1而下一步1/2对3/8；两者不是同一物理干预（同一干预应同时变换），需独立规定干预对象才可能区分结构。近重合两模式率1/2±epsilon与单模式权2、率1/2，前两冲激系数相同，第三差2epsilon^2，epsilon=0.1/0.01/0.001在0..12时滞最大差约0.0302/0.00030002/0.000003000002；若误差区间覆盖差异则存在共同观测，非统计效力或现实噪声试验。保留非空间记忆候选与无统一结构零假设；原页0、自行物理实测0、预测0，历史NEXT未逐项语义重审。",
+  "next": "B720继续Q0085/Q0086：比较非线性或时变关系与二阶记忆、动态因果网络及独立干预约束；区分相似变换的数学坐标自由、可检验的真实结构、古籍传统解释；检验有限观测下非唯一性及前瞻反例，必要时转回具体河洛数对、方位与变换约束，不预设统一机制。继续补目标古籍原页，访问受限保留未决。四P0、完整历史NEXT、私人主线、软件冻结保持。"
+}

@@ -1,0 +1,231 @@
+{
+  "schema": "meihua-active-context-discovery-and-travel-provisions-b395",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "329edc81118e148f827feff9b2bc6036d40c7099",
+    "tree": "619604810de25ce501c66729625d9174b34cafb5",
+    "tree_entries": 880,
+    "open_pr": 0,
+    "ci": [
+      49465640129,
+      49465640134
+    ],
+    "conclusion": "success",
+    "recovery_job": 152273262426,
+    "bindingsMatched": 8,
+    "paths": 861,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "d1a78b085ec8321f4204f3b8c7e4aee84f78d0533b044af39825b058789e3399",
+    "scope": "精确HEAD日志及树绑定实核，完整NEXT/P0核读，摘要未独立重算；本轮重新核R1，R2/章程内容依同对话历史，未独立再次核正文。"
+  },
+  "prior_dependencies": [
+    "B009",
+    "B110",
+    "B167",
+    "B324",
+    "B355",
+    "B356",
+    "B357",
+    "B378",
+    "B392",
+    "B393",
+    "B394"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0006",
+      "refs": [
+        "turn267234view0 L541–572",
+        "turn267234view1 L680–682",
+        "turn267234view2 L743–759",
+        "turn267234view3 L802–806",
+        "turn267234view4 L862–870",
+        "turn267234view5 L961–982",
+        "turn267234view6 L272",
+        "turn556402view0 L348–354"
+      ],
+      "scope": "现场电子录文，非独立传本或新增原页；原典线索与解释分层。"
+    },
+    {
+      "id": "MH-S-0728",
+      "locator": "turn385518view0 L120,123–124",
+      "scope": "以近远行程与备粮为比喻，另举宋冠入越、同药异用；可作文化地域与功能差异的思想旁证，不作古代全体行旅统计或梅花传承证据。"
+    },
+    {
+      "id": "MH-S-0729",
+      "locator": "turn385518view1 L118–119,130–131",
+      "scope": "积仓、裹粮、启行及定居耕作分述；诗歌叙事，非所有储粮必远行或可预测未来的证据。"
+    },
+    {
+      "id": "MH-S-0730",
+      "locator": "turn556402view1 L579–618",
+      "scope": "驿丞邮传迎送及按使客品秩供应、税课司、河泊所收鱼税、批验所茶盐引、递运所运粮；清修史所述明制，不能倒推梅花成书年代或官职起源。"
+    }
+  ],
+  "rows": [
+    {
+      "id": "CTX-01",
+      "locator": "卷一 乾 L541–565",
+      "term": "京师、驿官",
+      "domain": "行政/通信",
+      "evidence": "明史驿丞供给随品秩差异",
+      "counterexample": "现代物流及行政不能简单等同",
+      "status": "context_supported",
+      "source": "MH-S-0006",
+      "modernApplicability": "尚未确定",
+      "predictiveValidation": "none"
+    },
+    {
+      "id": "CTX-02",
+      "locator": "卷一 震 L680–682",
+      "term": "竹茶木税课",
+      "domain": "商品/财政",
+      "evidence": "明史有税课司及批验所；未证同一专职",
+      "counterexample": "税种/行业/材质分离",
+      "status": "partial_context",
+      "source": "MH-S-0006",
+      "modernApplicability": "尚未确定",
+      "predictiveValidation": "none"
+    },
+    {
+      "id": "CTX-03",
+      "locator": "卷一 巽 L743,759",
+      "term": "风宪",
+      "domain": "监察/司法",
+      "evidence": "尚需专门官制史核验",
+      "counterexample": "不直接等同纪检或法官",
+      "status": "queued",
+      "source": "MH-S-0006",
+      "modernApplicability": "尚未确定",
+      "predictiveValidation": "none"
+    },
+    {
+      "id": "CTX-04",
+      "locator": "卷一 坎 L802–806",
+      "term": "鱼盐河泊",
+      "domain": "水域/财政",
+      "evidence": "明史河泊所收鱼税；鱼税与盐务分开",
+      "counterexample": "现代渔业、税务、航运不自动同卦",
+      "status": "context_supported",
+      "source": "MH-S-0006",
+      "modernApplicability": "尚未确定",
+      "predictiveValidation": "none"
+    },
+    {
+      "id": "CTX-05",
+      "locator": "卷一 兑 L961,982",
+      "term": "译官、伶官",
+      "domain": "职业/语言",
+      "evidence": "需考官署与职业地位",
+      "counterexample": "翻译与演艺功能不同，不能只凭口归兑",
+      "status": "queued",
+      "source": "MH-S-0006",
+      "modernApplicability": "尚未确定",
+      "predictiveValidation": "none"
+    },
+    {
+      "id": "CTX-06",
+      "locator": "卷三 L272",
+      "term": "粮储与远行",
+      "domain": "交通/食物供给",
+      "evidence": "庄子远近备粮、公刘积仓裹粮启行",
+      "counterexample": "家用囤粮、灾备、商储与旅行备粮分开",
+      "status": "context_supported",
+      "source": "MH-S-0006",
+      "modernApplicability": "尚未确定",
+      "predictiveValidation": "none"
+    },
+    {
+      "id": "CTX-07",
+      "locator": "卷三 L272",
+      "term": "绳索穿钱",
+      "domain": "货币/技术",
+      "evidence": "需钱币实物、制度及用例",
+      "counterexample": "绳索用途多、现代支付方式改变",
+      "status": "queued",
+      "source": "MH-S-0006",
+      "modernApplicability": "尚未确定",
+      "predictiveValidation": "none"
+    },
+    {
+      "id": "CTX-08",
+      "locator": "卷三 L272",
+      "term": "枷锁鞭杖",
+      "domain": "司法/物质文化",
+      "evidence": "需历代刑制及器物用法",
+      "counterexample": "表演道具与实际司法使用分开",
+      "status": "queued",
+      "source": "MH-S-0006",
+      "modernApplicability": "尚未确定",
+      "predictiveValidation": "none"
+    }
+  ],
+  "scenarios": [
+    {
+      "observation": "家庭米粮储存",
+      "travelPlan": "unknown",
+      "travelOutcome": "unknown",
+      "qualifiesAsTravelProvision": false
+    },
+    {
+      "observation": "粮商仓储",
+      "travelPlan": "unknown",
+      "travelOutcome": "unknown",
+      "qualifiesAsTravelProvision": false
+    },
+    {
+      "observation": "明确为已计划远行准备干粮",
+      "travelPlan": "known",
+      "travelOutcome": "unknown",
+      "qualifiesAsTravelProvision": true
+    },
+    {
+      "observation": "远行者途中购食，出发前未储粮",
+      "travelPlan": "known",
+      "travelOutcome": "known",
+      "qualifiesAsTravelProvision": false
+    },
+    {
+      "observation": "准备旅行粮食后取消行程",
+      "travelPlan": "known",
+      "travelOutcome": "cancelled",
+      "qualifiesAsTravelProvision": true
+    },
+    {
+      "observation": "应急储粮，是否旅行未知",
+      "travelPlan": "unknown",
+      "travelOutcome": "unknown",
+      "qualifiesAsTravelProvision": false
+    }
+  ],
+  "checks": {
+    "results": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "pass": 8,
+    "scope": "合成逻辑反例及记录一致性，不是实际效验"
+  },
+  "findings": [
+    "古代官职应按历史职责、行政制度、行业和物性分别查证，不按现代岗位名称机械替换；明史驿传及鱼税材料为实际语境旁证，非归卦因果证据。",
+    "庄子以行程远近说明备粮差异，诗经分别叙积仓、裹粮与启行；粮储不是旅粮的充分条件，备旅粮不是未来出行的充分条件。卷二出行体用及交通方式未规定储粮为必要条件。",
+    "主动扫描对象包括类象表、分类占、外应、案例断语及特定单位；旧议题去重，逐项原文/语境/变化/反例/候选/效验标注，缺证不得替作者作解释。"
+  ],
+  "limits": [
+    "卷一只核六卦指定段落，不宣称八卦全部类象扫描完成；8条是线索记录，不是8项已完成历史考据。",
+    "没有历史实践频率、古今预测效果或直接承袭证据；明史是清修明代史，不能据一词反推文本年代。",
+    "现代适用性仍为候选；未改程序、未访问或公开私人材料。"
+  ],
+  "software": "unchanged_frozen"
+}

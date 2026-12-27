@@ -1,0 +1,222 @@
+{
+  "schema": "meihua-prospective-time-anchor-compatibility-audit-r1",
+  "batch": "B1038",
+  "date": "2026-12-27",
+  "title": "梅花易数多时间锚点记录原型与向后兼容审计",
+  "summary": "B1038完成梅花易数多时间锚点的向后兼容记录原型：B1034新增可选time_anchors与selected_time_anchor_ids，保留旧模板和旧记录零迁移；46项合成断言覆盖对象起源、声音、远程消息、观梅/牡丹时间角色、精度、时区/DST、输入选择与冻结哈希。未指定唯一时基、未采真实个案、未做预测效验或修改排盘软件。",
+  "next": "B1039将B1038原型逐项回接B1036/B1037的原典方法与占例，做方法级锚点映射审计：哪些时间只作叙事/观察/对象起源/应期，哪些在特定方法下真正进入取数；检查anchor_type是否有遗漏并保留不确定项。不裁定民用标准时/地方平太阳时/地方真太阳时，不新增预测规则，不做前瞻效验。",
+  "supersedes_unaccepted_draft": {
+    "commit": "9adcb5299cc60a00018aa7a2c6ceb447c370b2ad",
+    "reason": "首个B1038草稿将字段规范文件误作R5审计文件，导致审计链引用与实际文件字节不一致；本修订在B1038验收前替换该未验收草稿，保持B1037为父提交，并将字段规范、测试清单和审计记录分文件保存。"
+  },
+  "baseline": {
+    "head": "cada52389559b9be52d5f8f92974ae7fab0690c7",
+    "tree": "48feecd1243f5b1b9defbfdda0720cce899b9e49",
+    "batch": "B1037",
+    "source_count": 2656,
+    "question_count": 89,
+    "open_questions": 89,
+    "work_paths": 2379,
+    "history_chain": 89,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "exact_head_ci": {
+      "recovery": "FAIL",
+      "structure": "PASS",
+      "browser": "PASS",
+      "temporal_reference": "PASS",
+      "prospective_record": "PASS",
+      "prospective_record_boundaries": "PASS",
+      "time_anchor_case_collation": "PASS"
+    },
+    "recovery_failure": "B1037既有K18图像校验字段在批次入链后被直接修订，R5 check_transition拒绝历史审计链被改写；不是研究内容或排盘算法测试失败。"
+  },
+  "scope": {
+    "goal": "把B1037提出的time_anchors与selected_time_anchor_ids从字段建议落实为B1034向后兼容原型，并验证多锚点语义、精度、时区/DST和冻结边界。",
+    "dependencies": [
+      "B1034",
+      "B1035",
+      "B1036",
+      "B1037",
+      "JSON Schema 2020-12 Validation §7.3.1",
+      "RFC 3339"
+    ],
+    "stop_condition": "B1034原有测试、B1035边界测试及B1038全部46项合成断言通过；R5 NEXT历史链只追加B1038一项；精确HEAD适用CI完成核查。",
+    "excluded": [
+      "不增加真实案例",
+      "不复核新古籍原页",
+      "不选择唯一钟源或换日法",
+      "不改预测规则/效验设计",
+      "不改生产排盘软件",
+      "不迁移旧B1034记录"
+    ]
+  },
+  "implementation": {
+    "modified_files": [
+      "docs/PROSPECTIVE-CASE-RECORD-SCHEMA-B1034.json",
+      "scripts/audit-learning-name-endpoints-b1034.py"
+    ],
+    "new_files": [
+      "docs/PROSPECTIVE-TIME-ANCHOR-EXTENSION-B1038.json",
+      "docs/PROSPECTIVE-TIME-ANCHOR-COMPATIBILITY-AUDIT-B1038.json",
+      "docs/PROSPECTIVE-TIME-ANCHOR-TESTS-B1038.json",
+      "docs/batches/B1038-PROSPECTIVE-TIME-ANCHOR-COMPATIBILITY-PROTOTYPE.md",
+      "scripts/audit-prospective-time-anchors-b1038.py",
+      ".github/workflows/prospective-time-anchors-b1038.yml"
+    ],
+    "schema_version_unchanged": "meihua-prospective-case-record-b1034",
+    "optional_fields": [
+      "time_anchors",
+      "casting_input.selected_time_anchor_ids"
+    ],
+    "template_modified": false,
+    "validator_extended": true,
+    "freeze_payload_includes_both_fields": true
+  },
+  "semantics": {
+    "anchor_types": [
+      "event_occurrence",
+      "first_observed",
+      "question_formed",
+      "casting_started",
+      "object_birth",
+      "object_purchase",
+      "house_construction_start",
+      "tree_planting",
+      "object_completed_or_placed",
+      "message_sent",
+      "message_received",
+      "target_event",
+      "result_first_known",
+      "recorded",
+      "other",
+      "unknown"
+    ],
+    "precision_values": [
+      "year",
+      "month",
+      "day",
+      "hour",
+      "minute",
+      "second",
+      "season_and_hour",
+      "relative_horizon",
+      "interval",
+      "approximate",
+      "unknown"
+    ],
+    "calendar_basis_values": [
+      "traditional_lunisolar",
+      "sexagenary_label",
+      "seasonal_phrase",
+      "gregorian_civil",
+      "other",
+      "unknown"
+    ],
+    "reference_roles": [
+      "querent",
+      "observer",
+      "target",
+      "object",
+      "event_location",
+      "sender",
+      "receiver",
+      "record_keeper",
+      "unknown"
+    ],
+    "evidence_status_values": [
+      "original_page_explicit",
+      "inherited_original_page",
+      "modern_transcription",
+      "documented",
+      "reported",
+      "inferred",
+      "unknown"
+    ],
+    "normalized_local_datetime": "项目自定义的部分公历本地墙上时刻表示；仅在可可靠标准化时填写；不带时区偏移，不是UTC瞬间；不可靠时为null。",
+    "calendar_basis": "记录原始时间文字的历法/表达类别；不因标准化而覆盖原始类别。",
+    "selected_time_anchor_ids": "只标识真正进入起卦数值映射的锚点；记录锚点本身不表示它参与起卦。",
+    "no_default_clock_source": true
+  },
+  "fixture_summary": [
+    {
+      "id": "animal_lifecycle",
+      "finding": "动物初生与初次置买是不同对象生命周期锚点；原典规则中的时精度不同，不能补齐。"
+    },
+    {
+      "id": "static_object_origins",
+      "finding": "屋宅初创、树木初植、器物置成分别记录；“置成”具体语义仍未裁定。"
+    },
+    {
+      "id": "sound",
+      "finding": "声音发生与首次听见分开；是否使用时数由具体方法决定。"
+    },
+    {
+      "id": "remote_message",
+      "finding": "发送与接收分开；古典文本未给出统一的异步消息时间选择规则。"
+    },
+    {
+      "id": "plum_observation",
+      "finding": "观梅触发事件、正式取数时标、目标应期分开；selected只指向取数锚点。"
+    },
+    {
+      "id": "peony",
+      "finding": "牡丹占提问、卯时输入、明日午时目标/应期分开。"
+    },
+    {
+      "id": "incomplete_time",
+      "finding": "“冬夕酉时”“明日午时”等保留原文与粗粒度，不填造完整时间戳。"
+    }
+  ],
+  "correction_note": {
+    "prior_batch": "B1037",
+    "field": "evidence.keio.inherited_image_checksums.K18",
+    "prior_value": "2cafdd684948f5654d592697c365540057b5756a449331a473c5f76ab20e436",
+    "corrected_value": "2cafdd684948f5654d592697c365540057b5756a449331a4730c5f76ab20e436",
+    "reason": "既有SHA-256字段漏一位字符；更正值为64位。底层PDF图像文件未改变。",
+    "audit_handling": "B1038不再改写B1037审计文件；保留其当前字节版本，并只追加B1038自己的审计链引用。"
+  },
+  "compatibility": {
+    "old_records_missing_both_fields": "accepted_without_migration",
+    "old_template_unchanged": true,
+    "fields_optional": true,
+    "fields_must_be_paired_if_present": true,
+    "legacy_records_migrated": 0,
+    "schema_version_bumped": false
+  },
+  "ledger": {
+    "new_sources": 0,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 0,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "synthetic_tests": 46,
+    "real_case_data_collected": false,
+    "private_manuscript_read": false,
+    "personal_data_collected": false,
+    "production_software_changed": false
+  },
+  "limits": [
+    "全部新增夹具为合成数据，不是梅花真实案例或前瞻样本。",
+    "字段原型不证明任何时间锚点具有预测效力，也不证明某一锚点是古法统一输入。",
+    "没有裁定民用标准时、地方平太阳时、地方真太阳时、官颁历日或地方历日的优先关系。",
+    "normalized_local_datetime是项目局部编码约定；传统历法无法可靠转换时必须保留raw_time_text并将标准化值置null。",
+    "时区/DST验证只覆盖有IANA时区和具体本地钟面时间的情形；历史年代的时区数据库不足不能靠现代数据库补写。",
+    "没有新增来源、原页、案例、断法规则、预测效验或软件功能。"
+  ],
+  "validation": {
+    "script": "scripts/audit-prospective-time-anchors-b1038.py",
+    "workflow": ".github/workflows/prospective-time-anchors-b1038.yml",
+    "planned_assertions": 46,
+    "remote_exact_head_ci": "query after corrected commit; no future pass claim"
+  }
+}

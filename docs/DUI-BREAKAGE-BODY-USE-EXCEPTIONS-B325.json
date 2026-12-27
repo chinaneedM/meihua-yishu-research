@@ -1,0 +1,311 @@
+{
+  "schema": "meihua-dui-breakage-body-use-exceptions-b325",
+  "date": "2026-12-14",
+  "prior": {
+    "head": "d669e852e59035cc0ef6a981d1bdc6701a46f4fe",
+    "tree": "6c609130700e049ac841c29961660cfb242050fd",
+    "ci": [
+      49309287543,
+      49309287537
+    ],
+    "job": 151722156583,
+    "bindings": 8,
+    "paths": 721,
+    "query": [
+      1029,
+      1235
+    ],
+    "nextDigestIndependentlyRecomputed": false
+  },
+  "images": [
+    {
+      "index": 96,
+      "print": "卷二43",
+      "ref": "turn880221view3",
+      "scope": "器物占正文，坎乾体例外，余体、木器、畜养、种植，申酉及占年月日"
+    },
+    {
+      "index": 97,
+      "print": "卷二44",
+      "ref": "turn714039view2",
+      "scope": "成毁、无克久长及年月日尺度，卷二终"
+    },
+    {
+      "index": 125,
+      "print": "卷三24",
+      "ref": "turn751551view2",
+      "scope": "乾三爻变兑，观物毁折五金器"
+    },
+    {
+      "index": 126,
+      "print": "卷三25",
+      "ref": "turn751551view3",
+      "scope": "秋兑毁折成器、覆物可用而毁缺，火風升原字保留"
+    },
+    {
+      "index": 127,
+      "print": "卷三26",
+      "ref": "turn751551view4",
+      "scope": "玉环果破、万物戏念、秋乾兑可用成器、艮逢兑克柔疑句"
+    }
+  ],
+  "context": [
+    {
+      "index": 93,
+      "ref": "turn880221view0",
+      "scope": "洞玄歌"
+    },
+    {
+      "index": 94,
+      "ref": "turn880221view1",
+      "scope": "起卦加数"
+    },
+    {
+      "index": 95,
+      "ref": "turn880221view2",
+      "scope": "屋宅占，兑克木及离制兑"
+    },
+    {
+      "index": 99,
+      "ref": "turn751551view0",
+      "scope": "书局广告，非目标"
+    },
+    {
+      "index": 100,
+      "ref": "turn751551view1",
+      "scope": "书局标识，非目标"
+    }
+  ],
+  "texts": [
+    {
+      "source": "MH-S-0006",
+      "ref": "turn990710view1",
+      "loc": "卷二 L661–667",
+      "scope": "器物占"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn714039view1",
+      "loc": "卷二 L217–257",
+      "scope": "体用总诀"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn990710view2",
+      "loc": "卷三 L401–417",
+      "scope": "变爻、克应、趣时"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn990710view3",
+      "loc": "卷三 L418–429",
+      "scope": "观物例、万物戏验"
+    },
+    {
+      "source": "MH-S-0014",
+      "ref": "turn714039view0",
+      "loc": "说卦 L207–245",
+      "scope": "兑毁折类象"
+    }
+  ],
+  "priorDependencies": [
+    "B195",
+    "B196",
+    "B264",
+    "B281",
+    "B324"
+  ],
+  "rows": [
+    {
+      "body": "乾",
+      "use": "兑",
+      "relation": "比和",
+      "general": "吉向",
+      "local": "explicit_exception",
+      "limit": "仅局部器物断语，非独立预测"
+    },
+    {
+      "body": "兑",
+      "use": "兑",
+      "relation": "比和",
+      "general": "吉向",
+      "local": "self_scope_uncertain",
+      "limit": "是否含体兑/同卦另见兑未明"
+    },
+    {
+      "body": "离",
+      "use": "兑",
+      "relation": "体克用",
+      "general": "吉向",
+      "local": "remainder_under_literal_read",
+      "limit": "体克用仍未明列例外，宽读余体有冲突"
+    },
+    {
+      "body": "震",
+      "use": "兑",
+      "relation": "用克体",
+      "general": "不利向",
+      "local": "remainder_under_literal_read",
+      "limit": "木器条明列，不将物质木与体木视作逻辑同义"
+    },
+    {
+      "body": "巽",
+      "use": "兑",
+      "relation": "用克体",
+      "general": "不利向",
+      "local": "remainder_under_literal_read",
+      "limit": "木器条明列，不将物质木与体木视作逻辑同义"
+    },
+    {
+      "body": "坎",
+      "use": "兑",
+      "relation": "用生体",
+      "general": "吉向",
+      "local": "explicit_exception",
+      "limit": "仅局部器物断语，非独立预测"
+    },
+    {
+      "body": "艮",
+      "use": "兑",
+      "relation": "体生用",
+      "general": "不利向",
+      "local": "remainder_under_literal_read",
+      "limit": "仅局部器物断语，非独立预测"
+    },
+    {
+      "body": "坤",
+      "use": "兑",
+      "relation": "体生用",
+      "general": "不利向",
+      "local": "remainder_under_literal_read",
+      "limit": "仅局部器物断语，非独立预测"
+    }
+  ],
+  "findings": [
+    {
+      "topic": "局部断语与总诀",
+      "evidence": "印43及总诀录文",
+      "claim": "乾坎明示例外；离体克用却未列例外，余体字面与一般吉向存在张力；兑同金但自身是否为另见兑所指未明。",
+      "limit": "不建立新优先级，分别保留特例覆盖、任务语义差别和传文缺略候选。"
+    },
+    {
+      "topic": "见兑的范围",
+      "evidence": "印43",
+      "claim": "一般说见兑；木器条明确兑为用。用、互、变及体本身是否都适用不能从该段自动推定。",
+      "limit": "八行只固定兑为用，非全图枚举。"
+    },
+    {
+      "topic": "现状与未来成毁",
+      "evidence": "印24–26",
+      "claim": "乾变兑断物形已破，秋兑可为成器，玉环叙事明示毁缺并可用，揭晓只确认破，不证功能测试。",
+      "limit": "不同任务端点不必矛盾；不能据此裁器物占未来毁折的时间含义，B195/B264/B281旧证不重计。"
+    },
+    {
+      "topic": "艮兑克疑句",
+      "evidence": "印26",
+      "claim": "艮段确见逢兑克柔无气折伤字样，艮土生兑金非受兑克。",
+      "limit": "柔及断句待校；B196旧疑重获，不裁五行例外。"
+    },
+    {
+      "topic": "屋宅与器物不同",
+      "evidence": "印42–43",
+      "claim": "井升例离制兑但仍载损失；韩居得兑克木并有坎替代长久条件；屋宅章不能替代器物条的明确范围。",
+      "limit": "旧例不作新占验。"
+    },
+    {
+      "topic": "类象层",
+      "evidence": "说卦第十一章",
+      "claim": "兑毁折为古典类象之一，并列其他类象；不能单由类象推出必然凶断。",
+      "limit": "不裁直接历史传承。"
+    }
+  ],
+  "checks": [
+    {
+      "label": "relation 乾",
+      "actual": "比和",
+      "expected": "比和"
+    },
+    {
+      "label": "relation 兑",
+      "actual": "比和",
+      "expected": "比和"
+    },
+    {
+      "label": "relation 离",
+      "actual": "体克用",
+      "expected": "体克用"
+    },
+    {
+      "label": "relation 震",
+      "actual": "用克体",
+      "expected": "用克体"
+    },
+    {
+      "label": "relation 巽",
+      "actual": "用克体",
+      "expected": "用克体"
+    },
+    {
+      "label": "relation 坎",
+      "actual": "用生体",
+      "expected": "用生体"
+    },
+    {
+      "label": "relation 艮",
+      "actual": "体生用",
+      "expected": "体生用"
+    },
+    {
+      "label": "relation 坤",
+      "actual": "体生用",
+      "expected": "体生用"
+    },
+    {
+      "label": "exception names",
+      "actual": [
+        "乾",
+        "坎"
+      ],
+      "expected": [
+        "乾",
+        "坎"
+      ]
+    },
+    {
+      "label": "same element distinct textual status",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "label": "body controls use but not explicit exception",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "label": "earth drains not controlled",
+      "actual": "体生用",
+      "expected": "体生用"
+    },
+    {
+      "label": "5 target pages",
+      "actual": 5,
+      "expected": 5
+    },
+    {
+      "label": "5 context pages",
+      "actual": 5,
+      "expected": 5
+    },
+    {
+      "label": "no page overlap",
+      "actual": 0,
+      "expected": 0
+    }
+  ],
+  "limits": [
+    "原图来自同一既有文明本，非新独立版本；未获独立卷二器物占见证。",
+    "八体矩阵是形式比较，非八次真实占验；余体和见兑范围待核。",
+    "未定义全局例外优先级、功能失效、申酉与占年月日逻辑，不改软件或私人材料。"
+  ],
+  "next": "B325文明5目标5上下文图实取、梅花卷二三及说卦5目标录文、兑为用八体关系矩阵15检查；乾坎明确例外、离体克用未列、兑体及见兑用互变范围未明，现状破损与未来毁失/功能分开。B195/B196/B264/B281旧异文和物性不重计。下一轮转器物规则的应期具体语义：重点核申酉与占年月日的并列/交集候选，比较屋宅井升、丰震、益中孚三例的生克条件与重复时间标签；定向核不同见证、优先新原页或具体端点增量，不重复B159/B278/B297/B298的旧数期枚举。无增量则转其他未决。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}

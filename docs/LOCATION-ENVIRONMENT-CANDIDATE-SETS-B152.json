@@ -1,0 +1,407 @@
+{
+  "schema": "meihua-location-environment-candidate-sets-b152",
+  "date": "2026-12-11",
+  "base": "f0add4bf2e20bed88e5dbd75bf9af9c968f3cfc7",
+  "priorCI": {
+    "run": 48804758227,
+    "conclusion": "success"
+  },
+  "images": [
+    {
+      "source": "MH-S-0004",
+      "pageIndex": 70,
+      "physicalPage": 71,
+      "receipt": "turn936356view0",
+      "scope": "卷二印17失物"
+    },
+    {
+      "source": "MH-S-0036",
+      "pageIndex": 33,
+      "physicalPage": 34,
+      "receipt": "turn936356view1",
+      "scope": "失物"
+    },
+    {
+      "source": "MH-S-0004",
+      "pageIndex": 125,
+      "physicalPage": 126,
+      "receipt": "turn936356view2",
+      "scope": "卷三印24观物变爻"
+    },
+    {
+      "source": "MH-S-0004",
+      "pageIndex": 126,
+      "physicalPage": 127,
+      "receipt": "turn936356view3",
+      "scope": "卷三印25观物用易例"
+    },
+    {
+      "source": "MH-S-0004",
+      "pageIndex": 22,
+      "physicalPage": 23,
+      "receipt": "turn936356view4",
+      "scope": "卷一印11观梅"
+    },
+    {
+      "source": "MH-S-0004",
+      "pageIndex": 23,
+      "physicalPage": 24,
+      "receipt": "turn936356view5",
+      "scope": "卷一印12牡丹"
+    }
+  ],
+  "textRefs": [
+    {
+      "receipt": "turn322301view0 L368–374",
+      "scope": "失物正文"
+    },
+    {
+      "receipt": "turn322301view1 L384–424",
+      "scope": "观物类例及变爻词义"
+    },
+    {
+      "receipt": "turn322301view2 L502–523",
+      "scope": "地理外应/方卦外应"
+    }
+  ],
+  "variants": [
+    {
+      "trigram": "乾",
+      "civ": "公廨楼阁合列",
+      "keio": "公廨与楼阁分列",
+      "status": "场所列举差异，不影响所选E1/E7"
+    },
+    {
+      "trigram": "震",
+      "civ": "山林、丛棘",
+      "keio": "树木、荒林（字形暂读）",
+      "status": "E3为研究归并，非逐字同义"
+    },
+    {
+      "trigram": "离",
+      "civ": "明窗、虚室",
+      "keio": "干燥地、明窗下、孔穴等",
+      "status": "扩充场所与含义不一致，不并入有限词表"
+    },
+    {
+      "trigram": "艮",
+      "civ": "近路、岩石及土穴",
+      "keio": "另近门户内，近路、石旁、藏穴",
+      "status": "门户不作为共同规则"
+    },
+    {
+      "trigram": "兑",
+      "civ": "废井缺沼",
+      "keio": "废池缺沼（暂读）",
+      "status": "保留井/池异文，不统一器物"
+    }
+  ],
+  "env": [
+    {
+      "id": "E1",
+      "definition": "物在预先指定圆形容器内部",
+      "trigrams": [
+        "乾"
+      ],
+      "scope": "圆器；不把一切圆物算入"
+    },
+    {
+      "id": "E2",
+      "definition": "物在预先指定方形容器内部",
+      "trigrams": [
+        "坤"
+      ],
+      "scope": "方器；不把所有方形物算入"
+    },
+    {
+      "id": "E3",
+      "definition": "物在预先划定的树木区域",
+      "trigrams": [
+        "震",
+        "巽",
+        "艮"
+      ],
+      "scope": "文明山林与庆应树木/荒林等归并为研究标签；不等同所有木材"
+    },
+    {
+      "id": "E4",
+      "definition": "物在预先指定木制容器内部",
+      "trigrams": [
+        "巽"
+      ],
+      "scope": "木器内；不包含靠近木家具"
+    },
+    {
+      "id": "E5",
+      "definition": "物在预先指定水边区域",
+      "trigrams": [
+        "坎",
+        "兑"
+      ],
+      "scope": "坎水边、兑泽畔归并为广义水边研究标签；不是原文等义断定"
+    },
+    {
+      "id": "E6",
+      "definition": "物在预先指定文书旁",
+      "trigrams": [
+        "离"
+      ],
+      "scope": "文书之侧；不扩展到一切电子设备"
+    },
+    {
+      "id": "E7",
+      "definition": "物在预先指定石物旁",
+      "trigrams": [
+        "乾",
+        "艮"
+      ],
+      "scope": "乾金石旁、艮石旁；不包含全部土属性"
+    },
+    {
+      "id": "E8",
+      "definition": "物在预先指定破损墙壁模型内侧",
+      "trigrams": [
+        "兑"
+      ],
+      "scope": "败垣破壁；使用安全模型，不搜寻危墙"
+    }
+  ],
+  "pairs": [
+    {
+      "a": "坤",
+      "b": "震",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "坤",
+      "b": "坎",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "坤",
+      "b": "兑",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "坤",
+      "b": "艮",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "坤",
+      "b": "离",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "坤",
+      "b": "巽",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "坤",
+      "b": "乾",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "震",
+      "b": "坎",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "震",
+      "b": "兑",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "震",
+      "b": "艮",
+      "intersection": [
+        "E3"
+      ],
+      "identical": false
+    },
+    {
+      "a": "震",
+      "b": "离",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "震",
+      "b": "巽",
+      "intersection": [
+        "E3"
+      ],
+      "identical": false
+    },
+    {
+      "a": "震",
+      "b": "乾",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "坎",
+      "b": "兑",
+      "intersection": [
+        "E5"
+      ],
+      "identical": false
+    },
+    {
+      "a": "坎",
+      "b": "艮",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "坎",
+      "b": "离",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "坎",
+      "b": "巽",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "坎",
+      "b": "乾",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "兑",
+      "b": "艮",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "兑",
+      "b": "离",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "兑",
+      "b": "巽",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "兑",
+      "b": "乾",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "艮",
+      "b": "离",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "艮",
+      "b": "巽",
+      "intersection": [
+        "E3"
+      ],
+      "identical": false
+    },
+    {
+      "a": "艮",
+      "b": "乾",
+      "intersection": [
+        "E7"
+      ],
+      "identical": false
+    },
+    {
+      "a": "离",
+      "b": "巽",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "离",
+      "b": "乾",
+      "intersection": [],
+      "identical": false
+    },
+    {
+      "a": "巽",
+      "b": "乾",
+      "intersection": [],
+      "identical": false
+    }
+  ],
+  "metrics": {
+    "totalStructures": 372,
+    "targetCells": 23808,
+    "singleDirection": 2976,
+    "singleEnvironment": 4464,
+    "dualEnvironment": 7872,
+    "singlePairedJoint": 558,
+    "dualPairedJoint": 1044,
+    "dualCrossProductJoint": 1896,
+    "singleDirectionOrEnvironment": 6882,
+    "normalOppJointOverlap": 0,
+    "crossProductExtraByStructure": {
+      "0": 48,
+      "1": 36,
+      "2": 92,
+      "3": 152,
+      "4": 44
+    }
+  },
+  "checks": [
+    "标签全部有匹配卦",
+    "8卦均有候选",
+    "三个重叠标签",
+    "关系边共12",
+    "震与艮不等同、无完全相同的两卦词表",
+    "重叠经卦对5",
+    "372双实现",
+    "完整64目标格",
+    "方向单选1/8",
+    "正常反向同侧联合预测不相交",
+    "交叉组合范围严格扩大",
+    "差异频数归总"
+  ],
+  "trialDraft": {
+    "status": "not_registered_not_executed",
+    "layout": "8 direction sectors x 8 designated mutually exclusive fixture labels, 64 hypothetical sites; physical feasibility and co-occurring attributes to be piloted; label mapping fixed before trial",
+    "constraints": [
+      "safe dummy object and inert miniature fixtures, no actual missing persons, valuables or hazardous site",
+      "labels on target slots defined independently; natural environmental predicates overlap, experimental exclusive design is deliberate",
+      "fixed origin and direction coordinate and nonboundary sites",
+      "target chosen independently by concealed randomization before casting; no hider contact or feedback before freeze; same information in control",
+      "record raw inputs, full predictions, model and allowed set, context, time, abstention, truth and deviation; reveal only after freeze",
+      "predefine primary paired location set and candidate budget; other endpoints secondary, matched null probabilities per actual candidate set; 64 uniform assumption only if design implemented",
+      "conditional claims about ordinary single-moving structures are design averages not frequency estimates"
+    ]
+  },
+  "limitations": [
+    "6 actual images including four previously studied observation passages, no new witness",
+    "no independent historical lost-item example specifying side; terms with uncertain character readings marked tentative",
+    "finite experimental labels are deliberate modern selection, not full ancient ontology or validated mappings",
+    "no physical trials, outcomes or sample size estimate",
+    "first tool clock only; no separate recovery end timestamp"
+  ],
+  "timing": {
+    "firstToolUtc": "2026-12-11T14:48:38.101Z",
+    "sealUtc": "2026-12-11T14:50:54.743Z"
+  },
+  "next": "继续：在B152有限词表之上定义真实试验最小记录、封存及随机化检验，比较动侧/静侧、固定上/下及反向的可区分样本与弃权；避免方向和环境跨侧混搭。继续寻找非疾病明确变侧独立古例；求财及字、第三汉文正文、26争议古例、零侧、中原音韻何、星表、日本注释待查；软件冻结。"
+}

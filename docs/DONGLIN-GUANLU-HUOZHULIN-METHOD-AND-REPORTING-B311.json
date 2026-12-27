@@ -1,0 +1,191 @@
+{
+  "schema": "meihua-donglin-guanlu-huozhulin-method-and-reporting-b311",
+  "date": "2026-12-14",
+  "status": "historical_text_comparison_not_transmission_or_efficacy",
+  "prior": {
+    "head": "f57766e104e53c6534f92ab7aeac3e82fc12dae7",
+    "tree": "6a69e34af2bc1609f1286c36a6cd8189d16145bc",
+    "ci": [
+      49292684347,
+      49292684573
+    ],
+    "conclusion": "success"
+  },
+  "recovery": {
+    "job": 151663925552,
+    "bindingsMatched": 8,
+    "workPaths": 693,
+    "missing": 0,
+    "sourceCount": 631,
+    "openQuestions": 79,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "query": [
+      994,
+      1189
+    ],
+    "fullNextRead": true,
+    "digestIndependentlyRecomputed": false,
+    "scope": "同对话核未变协议章程路线案例blob；实取状态来源问题、B227/B228/B257/B258，精确HEAD双CI与恢复日志"
+  },
+  "evidence": [
+    {
+      "source": "MH-S-0452",
+      "url": "https://www.shidianguji.com/zh/book/CADAL02091673/chapter/1lfu75iafeg4p",
+      "receipt": "turn144700view0 L111–112, L135–140, L157–159",
+      "scope": "季本明言洞林关系及梅花从上起、据数轮动、体用、互变；另述蓍策及钱代蓍、纳甲。均属明人历史论述，录文有OCR误字。"
+    },
+    {
+      "source": "MH-S-0464",
+      "url": "https://zh.wikisource.org/wiki/周易洞林",
+      "receipt": "turn338111view0 L116–130, L137–152; turn384140view1 L168–191",
+      "scope": "汉魏遗书钞辑本序录明言多书辑佚；支神、六神、林辞、射覆与卦名；下列三组端点，其中赵朔非郭璞。"
+    },
+    {
+      "source": "MH-S-0465",
+      "url": "https://zh.wikisource.org/zh-hant/直齋書錄解題/卷十二",
+      "receipt": "turn384140view3 L1296–1325",
+      "scope": "易林4096变、京氏条另记世应飞伏纳甲；火珠林一卷匿名钱占。书目不重构火珠林正文。"
+    },
+    {
+      "source": "MH-S-0632",
+      "url": "https://zh.wikisource.org/wiki/三國志/卷29",
+      "receipt": "turn270948view0 L207; turn270948view1 L217, L222",
+      "scope": "本传射覆三物而未列卦名；裴注引弟辰自述不识本卦、仅收残余十得二，另引华长骏说并非皆中、十得七八；两数字不同对象，均非统计样本。"
+    }
+  ],
+  "claims": [
+    {
+      "id": "A",
+      "basis": "MH-S-0452",
+      "finding": "季本提出源自洞林、小变及火珠林遗法，同时列举梅花特有的取数定爻、体用及互变",
+      "limit": "明代作者意见，不是授受谱或郭璞原著"
+    },
+    {
+      "id": "B",
+      "basis": "MH-S-0464",
+      "finding": "辑本序录列史志、翼传、经义考和多种类书残文，故来源层异质",
+      "limit": "不能把各引文一律视为东晋原稿或独立证人"
+    },
+    {
+      "id": "C",
+      "basis": "MH-S-0464",
+      "finding": "郭氏相关案例有一爻及多爻端点差、支神等；赵朔另列",
+      "limit": "只算卦形，起卦操作未知，非重建历史算法"
+    },
+    {
+      "id": "D",
+      "basis": "MH-S-0465",
+      "finding": "南宋书目另列易林、京氏及匿名钱占火珠林",
+      "limit": "书名、术法和现代通行本版本史不同；无直接东晋授受证据"
+    },
+    {
+      "id": "E",
+      "basis": "MH-S-0632",
+      "finding": "本传三件射覆记物象与成卦，不载可复算的卦名及原始输入",
+      "limit": "不能套用梅花反推唯一卦或计为验证"
+    },
+    {
+      "id": "F",
+      "basis": "MH-S-0632",
+      "finding": "裴注所引弟辰称不识本卦，残余十得二；又引华长骏称管辂并非悉中",
+      "limit": "前者是保存比例的概略自述，后者是传闻命中比例，均无完整分母及抽样过程，不可当效验统计"
+    }
+  ],
+  "rows": [
+    {
+      "from": "大壮",
+      "to": "夬",
+      "fromPair": [
+        "震",
+        "乾"
+      ],
+      "toPair": [
+        "兑",
+        "乾"
+      ],
+      "expected": [
+        5
+      ],
+      "attribution": "郭璞条（第一人称）",
+      "ref": "turn384140view1 L170",
+      "scope": "与单爻端点相容，不证明梅花起卦法",
+      "actual": [
+        5
+      ],
+      "singleLineCompatible": true
+    },
+    {
+      "from": "明夷",
+      "to": "小过",
+      "fromPair": [
+        "坤",
+        "离"
+      ],
+      "toPair": [
+        "震",
+        "艮"
+      ],
+      "expected": [
+        1,
+        4
+      ],
+      "attribution": "郭璞条（第一人称）",
+      "ref": "turn384140view1 L176",
+      "scope": "两个差位，与常规单爻端点不相容；医学叙事非现实医疗证据",
+      "actual": [
+        1,
+        4
+      ],
+      "singleLineCompatible": false
+    },
+    {
+      "from": "履",
+      "to": "巽",
+      "fromPair": [
+        "乾",
+        "兑"
+      ],
+      "toPair": [
+        "巽",
+        "巽"
+      ],
+      "expected": [
+        1,
+        3,
+        4
+      ],
+      "attribution": "赵朔条（辑本附录所引说郛）",
+      "ref": "turn384140view1 L191",
+      "scope": "不是郭璞占例，不并入郭氏样本",
+      "actual": [
+        1,
+        3,
+        4
+      ],
+      "singleLineCompatible": false
+    }
+  ],
+  "checks": {
+    "endpointAndSymmetry": 6,
+    "attributionAndEvidence": 6,
+    "total": 12
+  },
+  "priorWork": [
+    "docs/JIBEN-ORIGIN-ARGUMENT-B227.json",
+    "docs/DONGLIN-WING-ORIGIN-TEST-B228.json",
+    "docs/YIZHUAN-YUAN-DONGLIN-B257.json",
+    "docs/YIZHUAN-PREFACE-AND-HUOZHULIN-B258.json"
+  ],
+  "limits": [
+    "本轮仅实际取得网页电子录文，古籍原图0；未重开封存的翼传下册、TK322及季本影像失败入口。",
+    "辑本并非郭璞原稿；三组仅端点差，赵朔不归郭氏；对照既有B228八组，不扩大为全书计数。",
+    "管辂传正传与裴注须分层，古籍叙事与后人转述非独立同期反馈；没有原始样本或效验。",
+    "仅实际JS检查，无独立Python复算；未采规则、软件冻结、未取私人余项。"
+  ],
+  "next": "B311实核4录文源（新1旧3）6命题3端点及12检查；洞林多爻及辑佚层、直斋匿名钱占、管辂别传缺本卦及失验转述分开，不定授受和效验。下一轮优先从古籍占验的选择性保存问题出发，核季本杂集诸家占验的选录说明、胡一桂翼传择重大事及管辂传注的分母/缺卦；与B303/B304的现代反馈设计对照，区分叙述完整度、历史可核与预测效验，不把古人粗略命中数转为统计准确率。早本歌诀及韩国正文仅新合法入口再开，不复跑枚举。失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}

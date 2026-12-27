@@ -1,0 +1,455 @@
+{
+  "schema": "meihua-text-casting-teaching-witness-boundaries-r1",
+  "batch": "B935",
+  "date": "2026-12-25",
+  "summary": "B935完成字占教学稿及按见证分列的条件表，针对细文缺口复核8张旧覆盖页；二三字分组与赋值、四字段与长文范围、奇数局部明示/承接分层，并登记庆应全數及首处十一字上等局部读形。新来源、原页覆盖、规则与占验均0；两项编辑复审已完成。",
+  "next": "B936针对二、三字专条未重述数值来源开展有界独立文献查证：先定向核Q0014及B127/B433/B877已有证据和失败入口，再从已登记而尚未完成对应原页核读的早期见证、通则或独立古例查找明确赋值文字，交付出处、载体关系、竞争解释及未得材料清单；无新证则保存限定检索结果并封存该点，不重复三载体旧页或旧西林演算，不挪用一字全画、长文字数或现代软件合同补法。B934/B935已成稿，不再以相同教学包装充增量；实际私人书稿专题对读仍依可读授权材料进行，不虚填定位。原始零/完整归侧、韩藏卷二与B932人物支线保持各自新证重开条件；完整历史、四P0和软件冻结保留。",
+  "baseline": {
+    "head": "a8767e0dcbddf66832c243c5450014a8cc6cc7d9",
+    "tree": "13631b6526ee1217a8dc0be573c2ce33052eff60",
+    "open_prs": 0,
+    "exact_head_ci": [
+      {
+        "id": 51785144834,
+        "name": "Exact-head context recovery",
+        "result": "success"
+      },
+      {
+        "id": 51785144850,
+        "name": "Structure reference checks",
+        "result": "success"
+      }
+    ],
+    "ci_scope": "本轮重核上述精确HEAD两项完成成功；同会话B934已核structure/browser job成功；不作为B935新提交验收。",
+    "local_candidate_base": "ec87429fe9d4921df7acf8d0f470eae04b9c5b92",
+    "local_tree_matches_remote": true,
+    "local_commit_is_not_remote_commit": true,
+    "startup": "同对话复用仍可见且blob未变的R1/R2/工作包/R4/章程；读取远端完整state数据与B934审计，核当前前段/历史边界；仅当前任务展开。",
+    "historical_next_retrieved_as_data": true,
+    "historical_next_content_printed": false,
+    "all_historical_obligations_semantically_reread": false,
+    "current_work_paths": 1945,
+    "source_count": 2415,
+    "open_question_count": 89,
+    "p0_open": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "work_package": {
+    "start_utc": "2026-12-25T12:38:58Z",
+    "objective": "完成字占教学衔接稿和按见证的条件对照；解决旧摘要不能替代局部细文的问题，保留已明示/承接解释/待裁操作，完成审读与远端验收。",
+    "deliverables": [
+      "docs/TEXT-CASTING-TEACHING-AND-WITNESS-BOUNDARIES-B935.json",
+      "docs/batches/B935-TEXT-CASTING-TEACHING-AND-WITNESS-BOUNDARIES.md",
+      "docs/teaching/TEXT-CASTING-TEACHING-DRAFT-B935.md",
+      "docs/teaching/TEXT-CASTING-WITNESS-CONDITION-MATRIX-B935.md"
+    ],
+    "dependencies": [
+      "B934",
+      "B877",
+      "B878",
+      "B879",
+      "B433",
+      "B434",
+      "B125",
+      "B128",
+      "B129",
+      "B447"
+    ],
+    "scope_limits": [
+      "不完整转写全部篇章或页末笔形",
+      "不以重复书影计新覆盖",
+      "不复算古例或旧形式模型",
+      "不访问私人书稿、虚填页码或声称已对读",
+      "不新增确定算法、软件或占验"
+    ],
+    "acceptance": [
+      "三类信息与不同字数段解释可追索",
+      "逐见证区分局部明示与前文承接",
+      "恰十一有支持与仍保留候选的层级清楚",
+      "三书影百餘与电子百字分列，未设硬100或无限范围",
+      "原数/余数、加时、零侧与字形音系问题不擅裁",
+      "旧NEXT和台账逐项无损，适用新HEAD CI完成"
+    ],
+    "stop_condition": "两份成稿、审读修改、完整性核对、远端保存和精确提交CI全部完成；不以计时或单次提交提前结束。",
+    "private_manuscript_read": false,
+    "private_manuscript_anchor": null,
+    "reader_trial_performed": false
+  },
+  "evidence": [
+    {
+      "id": "B935-E01",
+      "kind": "targeted_reverification_of_previously_covered_pages",
+      "source_ids": [
+        "MH-S-0004",
+        "MH-S-0036",
+        "MH-S-0038"
+      ],
+      "images": 8,
+      "reason": "B877及相关旧记录对一至三字/部分长文只有语义摘要，需直接定位细文，不能把旧覆盖当逐字记录。",
+      "count_policy": "根8页；代理重复核庆应2页，去重仍8；新覆盖0。"
+    },
+    {
+      "id": "B935-E02",
+      "kind": "existing_digital_transcription",
+      "source_id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+      "ref": "turn495237657view0",
+      "scope": "本轮L279—308字占至长文字段及L321—341为人占入口对照；行号属本轮响应，不作为永久书页。",
+      "independent_print_or_manuscript": false
+    },
+    {
+      "id": "B935-E03",
+      "kind": "institutional_catalogue",
+      "source_id": "MH-S-0036",
+      "url": "https://dcollections.lib.keio.ac.jp/ja/kanseki/132x-32_4-1",
+      "ref": "turn479127604view2",
+      "scope": "馆目题名、抄本年代说明及PDF入口取得；馆目著编者题署不当成已解决的作者归属。"
+    },
+    {
+      "id": "B935-E04",
+      "kind": "repository_dependencies",
+      "scope": "定向复读B053/B125/B128/B129/B433/B434/B447/B877及既有B878—879；代理另查B124/B127/B435/B783。机器/形式合同不回填古法。",
+      "old_external_receipts_reverified": false
+    }
+  ],
+  "image_receipts": [
+    {
+      "source_id": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=16",
+      "zero_based_page": 15,
+      "pdf_page": 16,
+      "visible_label": "卷一四",
+      "label_kind": "printed_page",
+      "root_ref": "turn535537624view0",
+      "scope": "字占通则、一字材料与左右分属；页末笔形不作完整转写",
+      "image_inspected_this_batch": true,
+      "new_page_coverage": false,
+      "prior_coverage": [
+        "B125",
+        "B433",
+        "B877"
+      ]
+    },
+    {
+      "source_id": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=17",
+      "zero_based_page": 16,
+      "pdf_page": 17,
+      "visible_label": "卷一五",
+      "label_kind": "printed_page",
+      "root_ref": "turn489723444view0",
+      "scope": "二三字分组、四字不再数画与四声、五六字分组",
+      "image_inspected_this_batch": true,
+      "new_page_coverage": false,
+      "prior_coverage": [
+        "B125",
+        "B433",
+        "B877"
+      ]
+    },
+    {
+      "source_id": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf#page=18",
+      "zero_based_page": 17,
+      "pdf_page": 18,
+      "visible_label": "卷一六",
+      "label_kind": "printed_page",
+      "root_ref": "turn188081367view0",
+      "scope": "七至十字分组、长文范围/百餘/均分/取爻",
+      "image_inspected_this_batch": true,
+      "new_page_coverage": false,
+      "prior_coverage": [
+        "B125",
+        "B433",
+        "B877"
+      ]
+    },
+    {
+      "source_id": "MH-S-0036",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf#page=8",
+      "zero_based_page": 7,
+      "pdf_page": 8,
+      "visible_label": null,
+      "label_kind": "leaf_number_not_established_this_batch",
+      "root_ref": "turn107080989view0",
+      "scope": "一字全數、二三字分组、四声、五至八字",
+      "image_inspected_this_batch": true,
+      "new_page_coverage": false,
+      "prior_coverage": [
+        "B125",
+        "B877"
+      ],
+      "independent_review_ref": "turn856194267view0"
+    },
+    {
+      "source_id": "MH-S-0036",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf#page=9",
+      "zero_based_page": 8,
+      "pdf_page": 9,
+      "visible_label": null,
+      "label_kind": "leaf_number_not_established_this_batch",
+      "root_ref": "turn407371727view0",
+      "scope": "九十字、长文首后范围字样、均分与奇数、合卦总数",
+      "image_inspected_this_batch": true,
+      "new_page_coverage": false,
+      "prior_coverage": [
+        "B125",
+        "B877"
+      ],
+      "independent_review_ref": "turn856194267view1"
+    },
+    {
+      "source_id": "MH-S-0038",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CNTS-00047981941_1_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D%28%E5%AE%8B%29_%E8%91%97.pdf#page=35",
+      "zero_based_page": 34,
+      "pdf_page": 35,
+      "visible_label": "图下34",
+      "label_kind": "arabic_below_image_not_traditional_leaf",
+      "root_ref": "turn476179636view0",
+      "scope": "前通则续、一字、二三字、四字段起首",
+      "image_inspected_this_batch": true,
+      "new_page_coverage": false,
+      "prior_coverage": [
+        "B125"
+      ]
+    },
+    {
+      "source_id": "MH-S-0038",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CNTS-00047981941_1_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D%28%E5%AE%8B%29_%E8%91%97.pdf#page=36",
+      "zero_based_page": 35,
+      "pdf_page": 36,
+      "visible_label": "图下35",
+      "label_kind": "arabic_below_image_not_traditional_leaf",
+      "root_ref": "turn907344962view0",
+      "scope": "四字段续末与四声、五至九字、十字题",
+      "image_inspected_this_batch": true,
+      "new_page_coverage": false,
+      "prior_coverage": [
+        "B125"
+      ]
+    },
+    {
+      "source_id": "MH-S-0038",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CNTS-00047981941_1_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D%28%E5%AE%8B%29_%E8%91%97.pdf#page=37",
+      "zero_based_page": 36,
+      "pdf_page": 37,
+      "visible_label": "图下36",
+      "label_kind": "arabic_below_image_not_traditional_leaf",
+      "root_ref": "turn732414642view0",
+      "scope": "十字续、长文范围/百餘/均分/取爻；为人占只作邻接定位",
+      "image_inspected_this_batch": true,
+      "new_page_coverage": false,
+      "prior_coverage": [
+        "B125"
+      ]
+    }
+  ],
+  "local_comparisons": [
+    {
+      "id": "B935-C01",
+      "topic": "一字材料与末语",
+      "location": [
+        "W16",
+        "K8",
+        "H35"
+      ],
+      "observation": "三见证有字画及分侧；庆应全数措辞与文明/韩藏全画措辞分别登记。",
+      "limit": "不据一词裁定原数/余数或完整分侧"
+    },
+    {
+      "id": "B935-C02",
+      "topic": "二三字分组与赋值",
+      "location": [
+        "W17",
+        "K8",
+        "H35"
+      ],
+      "observation": "二字1+1、三字1+2分组本轮可核，这两段各组的数值来源未重述。",
+      "limit": "未重述不等于禁止笔画，也不等于普遍明定笔画"
+    },
+    {
+      "id": "B935-C03",
+      "topic": "四字段及中段分组",
+      "location": [
+        "W17—18",
+        "K8—9",
+        "H35—37"
+      ],
+      "observation": "有不再数画而转声类的限语及四声赋值；各字数条分组另列。",
+      "limit": "四至十只是教学分段；组内字数不当卦数"
+    },
+    {
+      "id": "B935-C04",
+      "topic": "长文奇数层级",
+      "location": [
+        "W18",
+        "K9",
+        "H37"
+      ],
+      "observation": "庆应局部明确不均时少上多下；文明/韩藏该局部主要列均分，奇数需联系前通则解释。",
+      "limit": "不是断言文明/韩藏全书没有奇数规则"
+    },
+    {
+      "id": "B935-C05",
+      "topic": "庆应范围首后读形",
+      "location": [
+        "K9"
+      ],
+      "observation": "首处本轮读十一字上，未清见以；同段后处以字清楚。",
+      "limit": "不补字，不断抄脱/原文/年代习惯；B877旧概述不能作首处逐字录文；保留恰11既有支持与候选"
+    },
+    {
+      "id": "B935-C06",
+      "topic": "长文总数措辞",
+      "location": [
+        "W18",
+        "K9",
+        "H37"
+      ],
+      "observation": "文明/韩藏局部合二卦总取爻，庆应合卦之总数取爻；字面有无和次序并列。",
+      "limit": "不据个别字样补定操作数"
+    },
+    {
+      "id": "B935-C07",
+      "topic": "百餘与百字",
+      "location": [
+        "W18",
+        "K9",
+        "H37",
+        "D卷一长文段"
+      ],
+      "observation": "三书影含餘字，维基录文不含；沿旧发现复核。",
+      "limit": "不设100硬上限，不推出199/200或任意长度许可"
+    }
+  ],
+  "teaching_design": {
+    "inputs": [
+      "字画",
+      "字音",
+      "字数"
+    ],
+    "comparison_rows": 12,
+    "grouping_rows": 9,
+    "grouping_rows_are": "条文分组语义和均分释义；不是新增占例或取数运算",
+    "candidate_boundaries": [
+      "恰十一字",
+      "四字段与长文的范围衔接",
+      "百/百餘",
+      "原数/归约后数",
+      "加时",
+      "一字零侧与完整归属",
+      "字形变换/音系/转写/选段"
+    ],
+    "distinctions": [
+      "所见材料与后加转写",
+      "分组与数值来源",
+      "原文明示与上下文承接",
+      "原始零/整除余零/未辨明/未记录"
+    ]
+  },
+  "editorial_reviews": [
+    {
+      "role": "independent_witness_and_text_review",
+      "performed": [
+        "依赖档案定向读取",
+        "庆应两页独立目验",
+        "两成稿文献边界审读"
+      ],
+      "result": "通过；建议分清字面數与数值、明确餘字、补四字段不再数画限语",
+      "changes_applied": true
+    },
+    {
+      "role": "independent_teaching_boundary_review",
+      "performed": [
+        "单字/零输入/音韵旧证定向读取",
+        "两成稿教学可理解性及过度保留检查"
+      ],
+      "result": "通过；建议将整除余零明确为正数除法后的余数零",
+      "changes_applied": true
+    }
+  ],
+  "increments": {
+    "new_sources": 0,
+    "updated_sources": 4,
+    "new_versions": 0,
+    "new_page_coverage": 0,
+    "reverified_distinct_target_images": 8,
+    "new_teaching_artifacts": 2,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_software": 0,
+    "new_independent_predictive_validation": 0,
+    "new_js_research_probes": 0,
+    "first_discovery_claim": false
+  },
+  "ledger_updates": {
+    "sources": [
+      "MH-S-0004",
+      "MH-S-0006",
+      "MH-S-0036",
+      "MH-S-0038"
+    ],
+    "questions": [
+      "MH-Q-0001",
+      "MH-Q-0013",
+      "MH-Q-0014"
+    ],
+    "new_question_records": []
+  },
+  "preserved_boundaries": {
+    "p0": "0001、0064、0065、0066均保持开放",
+    "private_work": "公共教学稿不代替私人原稿研习和点评",
+    "software": "冻结；无实现改动",
+    "sealed_branches": "原始零/完整归侧依B447新独立古例条件；韩藏卷二目标正文与B932人物支线保持原门禁",
+    "old_next": "完整原值续存，非全部历史语义复读"
+  },
+  "validation": {
+    "local_integrity": {
+      "result": "PASS",
+      "assertion_groups": 10,
+      "checks": [
+        "complete_old_NEXT_exact_suffix",
+        "all_other_old_state_fields_unchanged",
+        "execution_permissions_unchanged",
+        "old_work_paths_preserved_and_new_files_exist",
+        "sources_count_order_and_history_preserved",
+        "questions_count_order_and_history_preserved",
+        "all_statuses_and_four_P0_preserved",
+        "all_new_relative_links_resolve",
+        "only_seven_authorized_document_files_changed",
+        "case_registry_byte_identical"
+      ],
+      "relative_links_checked": 25,
+      "old_next_sha256": "32ed387abcb24ec01932663cbcc25793141c9d5a9b82af6e377304d971b468c9",
+      "new_next_sha256": "3e39fc9e99e3f18b471c958d5c3c685ce6e4cd5d9f1ddd872c2563874a0ac707",
+      "sources": 2415,
+      "open_questions": 89,
+      "software_changed": false,
+      "git_diff_check": "PASS",
+      "base_local_commit": "ec87429fe9d4921df7acf8d0f470eae04b9c5b92",
+      "base_remote_head": "a8767e0dcbddf66832c243c5450014a8cc6cc7d9",
+      "base_tree_match": true
+    },
+    "existing_structure_reference": {
+      "command": "node tests/structure.test.mjs",
+      "exit_code": 0,
+      "result": {
+        "structureInputs": 384,
+        "policyRequests": 2304,
+        "pureInputs": 12,
+        "pureDifferent": 8,
+        "ledgerRows": 15,
+        "ledgerExpectedFull": 10,
+        "ledgerExpectedPartial": 4,
+        "ledgerExpectedConflict": 1,
+        "invalidRequests": 16,
+        "anchors": 4
+      }
+    },
+    "remote_exact_head_ci": "query after commit; no embedded future success claim"
+  }
+}

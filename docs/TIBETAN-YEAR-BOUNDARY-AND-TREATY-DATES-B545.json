@@ -1,0 +1,184 @@
+{
+  "schema": "meihua-research-audit-b545",
+  "batch": "B545",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "a855c5b93ade7be1ef8413868e789a357c2b2434",
+    "tree": "2c99d9a921dc0556dc7b22eba05fcfe9d01dfdb6",
+    "ci": [
+      50102447485,
+      50102447276
+    ],
+    "recovery_job": 154477354115,
+    "tree_entries": 1180,
+    "work_paths": 1161,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "sources": [
+    "MH-S-1197",
+    "MH-S-1198",
+    "MH-S-1199",
+    "MH-S-1200",
+    "MH-S-1201",
+    "MH-S-1202",
+    "MH-S-1203",
+    "MH-S-1204",
+    "MH-S-1205",
+    "MH-S-1206",
+    "MH-S-1207"
+  ],
+  "source_notes": [
+    {
+      "source": "MH-S-1197",
+      "analysis": "实际目验印12、13；据Yamaguchi等提出春三月岁首，粗略对应四月；引PT1089狗年春末初四，与本轮OTDO读日/动物有差异；唐历三月/四月的不同对应保留，跨年标签非精确公历转换。"
+    },
+    {
+      "source": "MH-S-1198",
+      "analysis": "东面藏文依次阴铁牛冬初月十日、阳水虎夏中月六日、阴水兔春中月十四日；与长庆1/2/3及彝泰7/8/9对应。非拓片目验。"
+    },
+    {
+      "source": "MH-S-1199",
+      "analysis": "提取层英译与OTDO三组日期一致，现代译文非独立碑。"
+    },
+    {
+      "source": "MH-S-1200",
+      "analysis": "西面汉文录文与东面藏文现代汉译明确分层；辛丑壬寅癸卯及十月、五月、二月为译文对应，非东面汉字原铭。"
+    },
+    {
+      "source": "MH-S-1201",
+      "analysis": "馆目标823立碑及汉藏文；未取得目标拓片细读。"
+    },
+    {
+      "source": "MH-S-1202",
+      "analysis": "麦熟为岁首是外部史家记述，不能证明统一精确换年日期或无历法。"
+    },
+    {
+      "source": "MH-S-1203",
+      "analysis": "长庆元年十月十日与次年五月六日，与碑文对应；所引誓文岁在癸丑与现代辛丑年标冲突，保留待核原页。"
+    },
+    {
+      "source": "MH-S-1204",
+      "analysis": "敦煌官员争议公文，狗年春末月七日与鼠年春末月四日分别见r43–44及r51–52，后一鼠年还见夏。与Dotson引狗年四日不符，须核版本/引用，不能据此认定狗年同夏或原文误。"
+    },
+    {
+      "source": "MH-S-1205",
+      "analysis": "实际目验三页，Pt1263即P.ch.2762背面词汇，Ch.73.viii frag.3十二支对照藏文转写及汉语音写，图版II首幅原件照片可见但不能独立逐字释读；khri la等疑词不擅改。两写卷不同，非同一实体。"
+    },
+    {
+      "source": "MH-S-1206",
+      "analysis": "目验印86，春末岁首及大麦成熟的农业解释；依Yamaguchi/Pelliot，非独立原始证据，不裁整个高原一致。"
+    },
+    {
+      "source": "MH-S-1207",
+      "analysis": "第二传本索引明确纸卷，单项馆目访问失败，未获实物信息。"
+    }
+  ],
+  "records": [
+    {
+      "year": 821,
+      "tang": 1,
+      "tibet": 7,
+      "season": "冬初",
+      "day": 10,
+      "expected": "辛丑",
+      "animal": "牛",
+      "element": "金",
+      "polarity": "阴",
+      "calculated": "辛丑",
+      "computed_element": "金",
+      "computed_animal": "牛",
+      "computed_polarity": "阴"
+    },
+    {
+      "year": 822,
+      "tang": 2,
+      "tibet": 8,
+      "season": "夏中",
+      "day": 6,
+      "expected": "壬寅",
+      "animal": "虎",
+      "element": "水",
+      "polarity": "阳",
+      "calculated": "壬寅",
+      "computed_element": "水",
+      "computed_animal": "虎",
+      "computed_polarity": "阳"
+    },
+    {
+      "year": 823,
+      "tang": 3,
+      "tibet": 9,
+      "season": "春中",
+      "day": 14,
+      "expected": "癸卯",
+      "animal": "兔",
+      "element": "水",
+      "polarity": "阴",
+      "calculated": "癸卯",
+      "computed_element": "水",
+      "computed_animal": "兔",
+      "computed_polarity": "阴"
+    }
+  ],
+  "calculation_scope": "以现代公元年份标签的60年序校验，不是历史岁首、实际日期或梅花取数判定",
+  "checks": [
+    {
+      "name": "baseline",
+      "pass": true
+    },
+    {
+      "name": "unique_source_ids",
+      "pass": true
+    },
+    {
+      "name": "new_urls",
+      "pass": true
+    },
+    {
+      "name": "ganzhi",
+      "pass": true
+    },
+    {
+      "name": "animals",
+      "pass": true
+    },
+    {
+      "name": "elements",
+      "pass": true
+    },
+    {
+      "name": "polarity",
+      "pass": true
+    },
+    {
+      "name": "reign_offsets",
+      "pass": true
+    },
+    {
+      "name": "p0",
+      "pass": true
+    },
+    {
+      "name": "source_count",
+      "pass": true
+    }
+  ],
+  "images": {
+    "modern_pages": 6,
+    "reproduced_manuscript_photo_within_modern_pages": 1,
+    "independent_palaeographic_readings": 0,
+    "target_original_pages": 0
+  },
+  "limitations": [
+    "春末岁首为研究重构，823碑文不宜直接套用。",
+    "PT1089及旧唐书异读未定案。",
+    "旧NEXT完整继承未逐项人工审读；未全面重验B544外证。",
+    "未获目标原碑拓片或逐字原文校勘，不裁术法源流与效验。"
+  ],
+  "next": "B546按B508广度路线转其他低覆盖源流主题，优先查Q0026以外的既有任务及可取新原典，避免十二动物局部无限延伸。Q0026保留PT1089狗七/鼠四与Dotson引狗四、P.ch.2762原页、唐蕃会盟碑823春中兔年与早期春末岁首适用期、旧唐书癸丑异文、Ch.73.viii frag.3逐字释读、Or8212/187及Bugut原件，仅新证重开。四P0及全部旧未决、软件冻结、私人边界不变。"
+}

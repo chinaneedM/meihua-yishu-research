@@ -1,0 +1,305 @@
+{
+  "schema": "meihua-name-seeking-gate-scope-and-task-boundary-b191",
+  "date": "2026-12-13",
+  "base": "31e21097a6743384026f3c47d13158f939326bf9",
+  "priorCI": {
+    "run": 49102651606,
+    "conclusion": "success"
+  },
+  "images": [
+    {
+      "source": "MH-S-0036",
+      "zero": 31,
+      "receipt": "turn955107view2",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "scope": "左页求名：无生体、名无成就、用卦中时序；在任克体。右页求谋。"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 32,
+      "receipt": "turn955107view3",
+      "scope": "求财交易等上下文，不计新增版本"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 67,
+      "receipt": "turn543442view0",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_梅花易數.pdf",
+      "scope": "卷二印14求名：无克体、名易就、卦体时序；在任克体"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 68,
+      "receipt": "turn543442view2",
+      "scope": "卷二印15在任后半及求财交易"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 122,
+      "receipt": "turn543442view1",
+      "scope": "卷三印21求名、求谋、交易歌诀；另见谒见/失物两句，现录脱接线索保留"
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "receipt": "turn553633view1 L323–346",
+      "scope": "求名成败、职任方道、日期及已在任；求谋求财交易"
+    },
+    {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+      "receipt": "turn955107view0 L211–222; turn546637view1 L265; turn546637view0 L335–338",
+      "scope": "吉事无克通则、互变阶段、乾体求名坤艮土月日及歌诀；非独立见证"
+    }
+  ],
+  "oldWitness": {
+    "source": "MH-S-0127",
+    "path": "docs/KOREAN-VOLUME-TWO-CLASSIFICATION-COLLATION-B161.json",
+    "variant": "V3",
+    "status": "historical record only, current target inaccessible"
+  },
+  "findings": [
+    {
+      "topic": "异文原页确证与旧成果回接",
+      "observation": "B161 V3已记录两处差异，本轮复现而非首次发现。庆应原页明见无生体则名无成就及用卦中时序；文明无克体则名易就、卦体时序。两本在任条均忌克体。韩国B161旧证与文明相近，当前18/19未重获，不投票、不裁祖本。易学网大字录文仅检索提取相符，直开失败且可能同实物。",
+      "evidence": [
+        "MH-S-0036",
+        "MH-S-0004",
+        "MH-S-0127"
+      ]
+    },
+    {
+      "topic": "实际结构可达及同文冲突",
+      "observation": "三定向单动合成例由数组及位掩码独立提取，剥二、比四在用及两互与动侧变均无生体亦无克体，使异文不同输出在同一有限范围下确实可达。庆应比和称意/体克用可求迟成与无生体名无成就并见；不能自行指定优先级。文明卷三吉事无克通则与文明卷二相近，歌诀三有利关系不解决优先级。",
+      "evidence": [
+        "MH-S-0036",
+        "MH-S-0004",
+        "MH-S-0006"
+      ]
+    },
+    {
+      "topic": "应期及范围",
+      "observation": "比四体土用水，两候选时序参照不同；庆应句在不成后仍定日期，其日期究竟指何事件未明，不据此实际预测成名日。蒙二仅互见震木克体，原用坎不克体；只用与用互变范围会改变触发。原典全卦及外应是否一律适用仍未知。卷三另有乾体坤艮生体取土月日例，不能替两本消除异文。",
+      "evidence": [
+        "MH-S-0004",
+        "MH-S-0036",
+        "MH-S-0006"
+      ]
+    },
+    {
+      "topic": "现代任务边界",
+      "observation": "原文分别初求与已在任，现代求职、考试、晋升、换岗、保任及声誉不能无条件归为同一端点。四任务候选预先冻结目标、主体、起始状态、窗口、独立结果，不当作术数有效性或职业建议。",
+      "evidence": [
+        "MH-S-0004",
+        "MH-S-0036"
+      ]
+    }
+  ],
+  "formal": {
+    "scope": "三定向普通单动合成结构，固定动静体用；只比较原用及原用+两原互+动侧变，不计外应、旺衰、变互及重复体。没有声称原文只取该范围。非全372枚举、非占验。先数组后位掩码独立重核。",
+    "rows": [
+      {
+        "name": "山地剥",
+        "upper": "艮",
+        "lower": "坤",
+        "moving": 2,
+        "expected": {
+          "body": "艮",
+          "use": "坤",
+          "mutual": [
+            "坤",
+            "坤"
+          ],
+          "changed": "坎",
+          "changedHex": [
+            "艮",
+            "坎"
+          ],
+          "support": false,
+          "control": false,
+          "useControl": false
+        },
+        "actual": {
+          "body": "艮",
+          "use": "坤",
+          "mutual": [
+            "坤",
+            "坤"
+          ],
+          "changed": "坎",
+          "changedHex": [
+            "艮",
+            "坎"
+          ],
+          "support": false,
+          "control": false,
+          "useControl": false
+        },
+        "bodyElement": "土",
+        "useElement": "土",
+        "match": true
+      },
+      {
+        "name": "水地比",
+        "upper": "坎",
+        "lower": "坤",
+        "moving": 4,
+        "expected": {
+          "body": "坤",
+          "use": "坎",
+          "mutual": [
+            "坤",
+            "艮"
+          ],
+          "changed": "兑",
+          "changedHex": [
+            "兑",
+            "坤"
+          ],
+          "support": false,
+          "control": false,
+          "useControl": false
+        },
+        "actual": {
+          "body": "坤",
+          "use": "坎",
+          "mutual": [
+            "坤",
+            "艮"
+          ],
+          "changed": "兑",
+          "changedHex": [
+            "兑",
+            "坤"
+          ],
+          "support": false,
+          "control": false,
+          "useControl": false
+        },
+        "bodyElement": "土",
+        "useElement": "水",
+        "match": true
+      },
+      {
+        "name": "山水蒙",
+        "upper": "艮",
+        "lower": "坎",
+        "moving": 2,
+        "expected": {
+          "body": "艮",
+          "use": "坎",
+          "mutual": [
+            "震",
+            "坤"
+          ],
+          "changed": "坤",
+          "changedHex": [
+            "艮",
+            "坤"
+          ],
+          "support": false,
+          "control": true,
+          "useControl": false
+        },
+        "actual": {
+          "body": "艮",
+          "use": "坎",
+          "mutual": [
+            "震",
+            "坤"
+          ],
+          "changed": "坤",
+          "changedHex": [
+            "艮",
+            "坤"
+          ],
+          "support": false,
+          "control": true,
+          "useControl": false
+        },
+        "bodyElement": "土",
+        "useElement": "水",
+        "match": true
+      }
+    ]
+  },
+  "modernTasks": [
+    {
+      "task": "初次获得目标资格或职位",
+      "initial": "未获得该目标",
+      "endpoint": "窗口内是否正式取得该目标",
+      "separate": [
+        "申请",
+        "入围",
+        "批准/录用",
+        "实际就任"
+      ],
+      "status": "modern research candidate only"
+    },
+    {
+      "task": "已在任而求保任",
+      "initial": "已在目标职位",
+      "endpoint": "窗口内是否仍保任",
+      "separate": [
+        "一般困难",
+        "正式处分",
+        "离任及原因"
+      ],
+      "status": "modern research candidate only"
+    },
+    {
+      "task": "在任求晋升或换岗",
+      "initial": "有现职但未取得新目标",
+      "endpoint": "窗口内是否取得新目标",
+      "separate": [
+        "旧职状态",
+        "新职状态",
+        "是否自愿变动"
+      ],
+      "status": "scope undecided; no automatic rule transfer"
+    },
+    {
+      "task": "问名声、荣誉、资格或考试",
+      "initial": "明定所问目标",
+      "endpoint": "独立可核的具体结果",
+      "separate": [
+        "成绩",
+        "获证",
+        "实际职位",
+        "名誉变化"
+      ],
+      "status": "modern research candidate only; no equivalence assumed"
+    }
+  ],
+  "checks": {
+    "threeTargeted": true,
+    "independentExtraction": true,
+    "boBothAbsent": true,
+    "biBothAbsent": true,
+    "biTimingDifferent": true,
+    "mengControlOnlyMutual": true,
+    "boChangedMeng": true,
+    "biChangedCui": true,
+    "mengChangedBo": true,
+    "sourceRefs": true,
+    "taskUnique": true,
+    "questionPresent": true
+  },
+  "failures": [
+    "turn553633view3 韩国二册整PDF失败；turn763827view0/1 物理19/18直接入口失败；turn678167view0/turn955107view1馆目及2页入口实得，不计目标影像",
+    "turn553633view0 大字梅花心易录文直开失败；turn678167search14仅检索提取，不能作独立实物",
+    "未新增独立实物"
+  ],
+  "limits": [
+    "五幅为两既有实物当前目验；B161已记异文，非首次发现；未核韩国旧原页",
+    "无真实占验，无职业决策建议，未改软件/私人书稿",
+    "只取得首工具与封存UTC；恢复结束具体UTC缺测，非纯思考时长"
+  ],
+  "execution": {
+    "firstToolUtc": "2026-12-13T11:19:57.762Z",
+    "sealUtc": "2026-12-13T11:22:36.304Z"
+  },
+  "next": "继续分类占：求名两条件与应期异文已原页复现，三定向合成结构证明可达，暂不重复原页/全量枚举；以新独立实物为优先继续源流，另核求谋不劳/不谋、成亦/谋亦有害及分类主体、饮食歌诀克用必无与散文有阻、谒见/失物脱接的已有审计，择未覆盖的实际问题；不设自动优先级，不采新规则，软件冻结、私人研习独立。"
+}

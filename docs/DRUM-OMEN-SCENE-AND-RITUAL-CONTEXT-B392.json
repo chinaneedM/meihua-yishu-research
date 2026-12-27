@@ -1,0 +1,284 @@
+{
+  "schema": "meihua-drum-omen-scene-ritual-context-b392",
+  "date": "2026-12-15",
+  "base": "910ec590491c0ff73626e812eee8cfd7278f2d21",
+  "priorCI": {
+    "structure": 49463487351,
+    "recovery": 49463487350,
+    "job": 152266119989,
+    "receipt": "8 bindings,855 paths,714 sources,79 open,4 P0,1158 values/1386 pages PASS"
+  },
+  "priorDependencies": [
+    "B339",
+    "B340",
+    "B344",
+    "B346",
+    "B391"
+  ],
+  "images": [
+    {
+      "source": "MH-S-0004",
+      "zero": 115,
+      "ref": "turn877286view2",
+      "role": "target",
+      "scope": "卷三14鼓乐声喧又见酒杯器皿、婚嫁宴酣"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 116,
+      "ref": "turn877286view3",
+      "role": "target",
+      "scope": "卷三15听鼓声交易空虚"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 86,
+      "ref": "turn877286view4",
+      "role": "context",
+      "scope": "卷二33声音木质归震巽、声情另论"
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "ref": "turn877286view0",
+      "loc": "卷三L272"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn877286view1",
+      "loc": "卷二L545"
+    },
+    {
+      "source": "MH-S-0715",
+      "url": "https://zh.wikisource.org/zh-hant/東京夢華錄/卷五",
+      "loc": "L134; turn689267view0",
+      "scope": "北宋汴京婚俗追记，作乐催妆、交杯酒、筵饮和鼓吹迎婿见于同一婚俗流程，不证明同一瞬间或术数来源。"
+    },
+    {
+      "source": "MH-S-0716",
+      "url": "https://www.shidianguji.com/book/SK1081/chapter/1m1ebbm0waja2",
+      "loc": "L6; turn689267view1",
+      "scope": "乐官鼓吹、酒礼、交卺及宴筵；篇末明言贫富不同随家丰俭，不泛化宋代所有家庭。录文非独立梅花见证。"
+    },
+    {
+      "source": "MH-S-0717",
+      "url": "https://zh.wikisource.org/wiki/禮記/郊特牲",
+      "loc": "L119; turn146763view0",
+      "scope": "昏礼不用乐为礼制规范，非所有时代地区婚俗实录，与宋代婚俗记载对照。"
+    },
+    {
+      "source": "MH-S-0718",
+      "url": "https://zh.wikisource.org/wiki/禮記/曾子問",
+      "loc": "L117; turn371540view0",
+      "scope": "取妇之家三日不举乐为礼制语境，非梅花三天之克应或统一应期的证据。"
+    }
+  ],
+  "findings": [
+    "两目标原页文字复核，与录文相符；B339/B340已有区别，不重计。木质鼓拍等声音归震巽是另条条件，不从鼓声唯一确定经卦或吉凶。",
+    "宋代婚俗记载作乐、迎亲、酒礼与宴饮，礼记另有不用乐规范；不同文类及仪节与地域贫富不能混作同一历史实践，二者为文化语境对照。梦粱录明确随家丰俭，不能普遍化。既无同句直接引文亦无版本证据证明作者或年代。",
+    "场景资格可分别保留原文两现象出现及现代研究的同一场景关联条件；又见未必同一瞬间或固定时间窗。若来自不相干事件，则组合解释待证；未知酒杯不等无酒杯。单鼓和组合场景同一事件时不计两独立观测；婚嫁和宴客亦可能重叠。",
+    "若婚礼或宴席已知，识别当前社会场景不等于预见另一未来事件；现代反馈记录须另定对象、时窗、已知状态与结果。合成标签仅条件匹配，未裁混合时哪条优先。"
+  ],
+  "rows": [
+    {
+      "x": {
+        "id": "S1",
+        "task": "交易",
+        "drum": true,
+        "music": null,
+        "cups": null,
+        "linked": null,
+        "known": false,
+        "source": "wood",
+        "event": "a"
+      },
+      "transactionClause": true,
+      "sceneLiteral": false,
+      "sceneLinked": false,
+      "sceneCandidates": [],
+      "trigramCandidates": [
+        "震",
+        "巽"
+      ],
+      "alreadyKnown": false,
+      "eligibleAsFutureFeedback": true,
+      "event": "a"
+    },
+    {
+      "x": {
+        "id": "S2",
+        "task": "交易",
+        "drum": true,
+        "music": true,
+        "cups": true,
+        "linked": true,
+        "known": false,
+        "source": "wood",
+        "event": "a"
+      },
+      "transactionClause": true,
+      "sceneLiteral": true,
+      "sceneLinked": true,
+      "sceneCandidates": [
+        "婚嫁",
+        "宴客"
+      ],
+      "trigramCandidates": [
+        "震",
+        "巽"
+      ],
+      "alreadyKnown": false,
+      "eligibleAsFutureFeedback": true,
+      "event": "a"
+    },
+    {
+      "x": {
+        "id": "S3",
+        "task": "家事",
+        "drum": true,
+        "music": true,
+        "cups": true,
+        "linked": true,
+        "known": false,
+        "source": "wood",
+        "event": "b"
+      },
+      "transactionClause": false,
+      "sceneLiteral": true,
+      "sceneLinked": true,
+      "sceneCandidates": [
+        "婚嫁",
+        "宴客"
+      ],
+      "trigramCandidates": [
+        "震",
+        "巽"
+      ],
+      "alreadyKnown": false,
+      "eligibleAsFutureFeedback": true,
+      "event": "b"
+    },
+    {
+      "x": {
+        "id": "S4",
+        "task": "家事",
+        "drum": true,
+        "music": true,
+        "cups": true,
+        "linked": false,
+        "known": false,
+        "source": "wood",
+        "event": "c"
+      },
+      "transactionClause": false,
+      "sceneLiteral": true,
+      "sceneLinked": false,
+      "sceneCandidates": [],
+      "trigramCandidates": [
+        "震",
+        "巽"
+      ],
+      "alreadyKnown": false,
+      "eligibleAsFutureFeedback": true,
+      "event": "c"
+    },
+    {
+      "x": {
+        "id": "S5",
+        "task": "家事",
+        "drum": true,
+        "music": true,
+        "cups": null,
+        "linked": null,
+        "known": false,
+        "source": null,
+        "event": "d"
+      },
+      "transactionClause": false,
+      "sceneLiteral": false,
+      "sceneLinked": false,
+      "sceneCandidates": [],
+      "trigramCandidates": [],
+      "alreadyKnown": false,
+      "eligibleAsFutureFeedback": true,
+      "event": "d"
+    },
+    {
+      "x": {
+        "id": "S6",
+        "task": "家事",
+        "drum": null,
+        "music": true,
+        "cups": true,
+        "linked": true,
+        "known": true,
+        "source": null,
+        "event": "e"
+      },
+      "transactionClause": false,
+      "sceneLiteral": true,
+      "sceneLinked": true,
+      "sceneCandidates": [
+        "婚嫁",
+        "宴客"
+      ],
+      "trigramCandidates": [],
+      "alreadyKnown": true,
+      "eligibleAsFutureFeedback": false,
+      "event": "e"
+    },
+    {
+      "x": {
+        "id": "S7",
+        "task": "交易",
+        "drum": true,
+        "music": false,
+        "cups": false,
+        "linked": null,
+        "known": false,
+        "source": null,
+        "event": "f"
+      },
+      "transactionClause": true,
+      "sceneLiteral": false,
+      "sceneLinked": false,
+      "sceneCandidates": [],
+      "trigramCandidates": [],
+      "alreadyKnown": false,
+      "eligibleAsFutureFeedback": true,
+      "event": "f"
+    },
+    {
+      "x": {
+        "id": "S8",
+        "task": "家事",
+        "drum": false,
+        "music": false,
+        "cups": true,
+        "linked": null,
+        "known": false,
+        "source": null,
+        "event": "g"
+      },
+      "transactionClause": false,
+      "sceneLiteral": false,
+      "sceneLinked": false,
+      "sceneCandidates": [],
+      "trigramCandidates": [],
+      "alreadyKnown": false,
+      "eligibleAsFutureFeedback": true,
+      "event": "g"
+    }
+  ],
+  "checks": {
+    "actual_js_checks": 12,
+    "all_pass": true
+  },
+  "limits": [
+    "3幅实际截图均同一已登记文明本；新来源为古籍电子录文及历史语境，非独立梅花版本，无原页谱系校勘。",
+    "8合成记录含同事件对照，非8独立占验；同源约束是现代候选设计，非原典明确门禁。eligibleAsFutureFeedback仅已知状态预筛，不意味着未知必然可计为预测，另需事前冻结及真实结果。",
+    "未裁鼓声空虚的因果或古法来源、期限、场景优先级；未修改软件、私人材料或其他仓。首工具UTC未采，CHAT稳定未验。"
+  ],
+  "next": "B392实际web文明115/116两目标及86比较三幅，维基三L272、二L545；新历史语境东京梦华录卷五L134、梦粱录嫁娶L6、礼记郊特牲L119曾子问L117。宋婚俗作乐酒礼/交杯与古礼不用乐属规范/习俗、阶段及贫富差异，不据此断成书年代或传承。鼓声交易空虚与鼓乐又见酒杯婚嫁/宴客条件不同，木声归震巽又一通道；联合场景同源为现代资格候选非古文明确同瞬间，已知婚宴不能当未来命中，8合成记录12检查PASS，B339/B340/B344/B346旧成果不重计。下一轮优先同篇‘糧儲必有遠行’与卷二出行占及古代行旅粮食语境，核粮储是否必指旅粮、已知计划与未来出行、备粮与普通储粮的区分；先查既有取象/出行工作，不重复矩阵，若无新证转其他原典。保留B390三天原字及三才/局部三日候选、B377日卦文明暂读之可也维基有數及勘误；日辰操作数、姿态主体、比和日具体取期、行人候选日域、时序数字词义、姓名声音加数、兑材质优先、爻象識兆未决；德聚堂/铸记、早本翼传天一阁TK322、三要灵经牛氏洞玄相宅及早本歌诀韩国正文、武侯书线、改闰历本仅新合法入口重开；月将仅跨术数文献关联不裁六壬换将；失物反馈设计未实施，现实寻人依真实调查及应急不作占卜定位；数量数系、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，私人余项仅实际可读才计，软件冻结。"
+}

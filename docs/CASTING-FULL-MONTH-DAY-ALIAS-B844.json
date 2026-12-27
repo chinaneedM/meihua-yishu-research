@@ -1,0 +1,391 @@
+{
+  "batch": "B844",
+  "summary": "B844基线e8c70e04fb56ced110e306875d9d7e3c049a211b/tree dc379df9c1c37c89225bc5f0775412580fb9cb47，双CI51278816903/51278816908 success，实读恢复job158401159135，精确HEAD R3/R4 PASS，NEXT2037396字节，活跃前缀、历史边界、四P0核读。未变协议章程同对话复用。定向核B206/B207/B253/B670及B048/B050；B253仅换月数固定农历日数，B050只试普通日+1，避免重复。本轮复核梅花卷一、季本及易学网案例电子录文，重获HKO2025单页PDF原图。新增条件比较：固定农历年数6及同一时支，把节月序号和从交节所在民用日期起算的月内日序同时代换；此为假设，不认定古法。固定年时下本卦及动爻完全相同充要条件为两种月日和差为24倍数（8与6最小公倍数）。2025-01-29至12-31共337日，排除11个交节日后326，另7日节月日序31/32超原起例1..30域，不默默回绕；319可比日×12时支=3828组，判据与逐盘比较全合。5日(2月28至3月4)月数差−1、日数差25、总差24，完整卦盘合流；214日月数相同但完整盘全不同。例2月28午时农历6+2+1+7=16，节月假设6+1+26+7=40，均乾上坤下否四爻动。结果不能以同卦反推历法，不能将合流比例当真实占验；本轮不改月令旺衰参照，不裁节月取数、年界、闰月或日界。复核4旧来源、更新2问题、16项检查通过，1幅现代旧历表实读，零新增古籍原页、规则、案例或软件变更。",
+  "next": "B845继续MH-Q-0027/0064/0066/0067：查古代月建与朔月的真实计日表达，重点是否存在按节起算月内日序、月长31/32及其处理的可定位文献；比较整日节界、精确节时及不同日界，区分月数替代、完整日期标签替代和独立旺衰月令。先核既有B048/B050/B206/B207/B253等，不重复全年固定农历日的比较；保留24同余辨识限制及原文30日输入域，寻找能区分竞争解释的独立古例。四P0、全部历史未决、私人主线及软件冻结保留。",
+  "baseline": {
+    "head": "e8c70e04fb56ced110e306875d9d7e3c049a211b",
+    "tree": "dc379df9c1c37c89225bc5f0775412580fb9cb47",
+    "ci": [
+      51278816903,
+      51278816908
+    ],
+    "recovery_job": 158401159135
+  },
+  "evidence": [
+    {
+      "id": "MH-S-0006",
+      "locator": "turn812630search0",
+      "scope": "卷一年月日时起例正月1、初一1至30、上卦年月日、下卦及动爻加时；电子录文无直接节月内日序规则。",
+      "url": "https://zh.wikisource.org/wiki/梅花易數"
+    },
+    {
+      "id": "MH-S-0007",
+      "locator": "turn812630search2",
+      "scope": "季本梅花数正月、初一与三十日取数；不把概述当作实际每月恒30或明确历法边界。",
+      "url": "https://www.shidianguji.com/zh/book/7398438943139561524/chapter/1kbmc0gwj26fv"
+    },
+    {
+      "id": "MH-S-0031",
+      "locator": "turn812630search5",
+      "scope": "观梅43余3下离、动一；牡丹29余5下巽、动五，既有案例不重计。",
+      "url": "https://www.eee-learning.com/book/4080"
+    },
+    {
+      "id": "MH-S-0023",
+      "locator": "turn751288view0；turn842349view0 零基0实际目验",
+      "scope": "HKO2025日期对照表，12个月初及闰六月、12个节日核对；本轮1幅现代历表旧来源复核，无古籍原页新增。",
+      "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/2025.pdf"
+    }
+  ],
+  "prior_scope": [
+    "B048",
+    "B050",
+    "B206",
+    "B207",
+    "B253",
+    "B670"
+  ],
+  "model": {
+    "assumptions": [
+      "HKO UTC+8 dates; Gregorian dates only, not exact term instants",
+      "fixed lunar year index 6 and same hour index",
+      "lunar named leap month repeats 6",
+      "solar month day=1 on jie civil date, excluded jie dates",
+      "no wrap on day 31/32",
+      "not a historical adopted rule",
+      "month strength untouched"
+    ],
+    "lunar": [
+      [
+        "2025-01-29",
+        1
+      ],
+      [
+        "2025-02-28",
+        2
+      ],
+      [
+        "2025-03-29",
+        3
+      ],
+      [
+        "2025-04-28",
+        4
+      ],
+      [
+        "2025-05-27",
+        5
+      ],
+      [
+        "2025-06-25",
+        6
+      ],
+      [
+        "2025-07-25",
+        6
+      ],
+      [
+        "2025-08-23",
+        7
+      ],
+      [
+        "2025-09-22",
+        8
+      ],
+      [
+        "2025-10-21",
+        9
+      ],
+      [
+        "2025-11-20",
+        10
+      ],
+      [
+        "2025-12-20",
+        11
+      ]
+    ],
+    "solar": [
+      [
+        "2025-01-05",
+        12
+      ],
+      [
+        "2025-02-03",
+        1
+      ],
+      [
+        "2025-03-05",
+        2
+      ],
+      [
+        "2025-04-04",
+        3
+      ],
+      [
+        "2025-05-05",
+        4
+      ],
+      [
+        "2025-06-05",
+        5
+      ],
+      [
+        "2025-07-07",
+        6
+      ],
+      [
+        "2025-08-07",
+        7
+      ],
+      [
+        "2025-09-07",
+        8
+      ],
+      [
+        "2025-10-08",
+        9
+      ],
+      [
+        "2025-11-07",
+        10
+      ],
+      [
+        "2025-12-07",
+        11
+      ]
+    ],
+    "scope": {
+      "total": 337,
+      "excludedJie": 11,
+      "eligible": 326,
+      "outOfDomain": 7,
+      "valid": 319,
+      "hourComparisons": 3828
+    },
+    "invalid": [
+      {
+        "date": "2025-05-04",
+        "lm": 4,
+        "ld": 7,
+        "sm": 3,
+        "sd": 31,
+        "dm": -1,
+        "dd": 24,
+        "delta": 23,
+        "excluded": false,
+        "valid": false
+      },
+      {
+        "date": "2025-06-04",
+        "lm": 5,
+        "ld": 9,
+        "sm": 4,
+        "sd": 31,
+        "dm": -1,
+        "dd": 22,
+        "delta": 21,
+        "excluded": false,
+        "valid": false
+      },
+      {
+        "date": "2025-07-05",
+        "lm": 6,
+        "ld": 11,
+        "sm": 5,
+        "sd": 31,
+        "dm": -1,
+        "dd": 20,
+        "delta": 19,
+        "excluded": false,
+        "valid": false
+      },
+      {
+        "date": "2025-07-06",
+        "lm": 6,
+        "ld": 12,
+        "sm": 5,
+        "sd": 32,
+        "dm": -1,
+        "dd": 20,
+        "delta": 19,
+        "excluded": false,
+        "valid": false
+      },
+      {
+        "date": "2025-08-06",
+        "lm": 6,
+        "ld": 13,
+        "sm": 6,
+        "sd": 31,
+        "dm": 0,
+        "dd": 18,
+        "delta": 18,
+        "excluded": false,
+        "valid": false
+      },
+      {
+        "date": "2025-09-06",
+        "lm": 7,
+        "ld": 15,
+        "sm": 7,
+        "sd": 31,
+        "dm": 0,
+        "dd": 16,
+        "delta": 16,
+        "excluded": false,
+        "valid": false
+      },
+      {
+        "date": "2025-10-07",
+        "lm": 8,
+        "ld": 16,
+        "sm": 8,
+        "sd": 31,
+        "dm": 0,
+        "dd": 15,
+        "delta": 15,
+        "excluded": false,
+        "valid": false
+      }
+    ],
+    "aliases": [
+      {
+        "date": "2025-02-28",
+        "lm": 2,
+        "ld": 1,
+        "sm": 1,
+        "sd": 26,
+        "dm": -1,
+        "dd": 25,
+        "delta": 24,
+        "excluded": false,
+        "valid": true
+      },
+      {
+        "date": "2025-03-01",
+        "lm": 2,
+        "ld": 2,
+        "sm": 1,
+        "sd": 27,
+        "dm": -1,
+        "dd": 25,
+        "delta": 24,
+        "excluded": false,
+        "valid": true
+      },
+      {
+        "date": "2025-03-02",
+        "lm": 2,
+        "ld": 3,
+        "sm": 1,
+        "sd": 28,
+        "dm": -1,
+        "dd": 25,
+        "delta": 24,
+        "excluded": false,
+        "valid": true
+      },
+      {
+        "date": "2025-03-03",
+        "lm": 2,
+        "ld": 4,
+        "sm": 1,
+        "sd": 29,
+        "dm": -1,
+        "dd": 25,
+        "delta": 24,
+        "excluded": false,
+        "valid": true
+      },
+      {
+        "date": "2025-03-04",
+        "lm": 2,
+        "ld": 5,
+        "sm": 1,
+        "sd": 30,
+        "dm": -1,
+        "dd": 25,
+        "delta": 24,
+        "excluded": false,
+        "valid": true
+      }
+    ],
+    "distribution": {
+      "13": 46,
+      "15": 15,
+      "16": 14,
+      "18": 12,
+      "19": 10,
+      "21": 8,
+      "23": 12,
+      "24": 5,
+      "35": 5,
+      "-16": 24,
+      "-15": 12,
+      "-14": 14,
+      "-12": 32,
+      "-9": 19,
+      "-7": 21,
+      "-6": 23,
+      "-5": 47
+    },
+    "example": {
+      "date": "2025-02-28",
+      "year": 6,
+      "hour": 7,
+      "lunar": [
+        6,
+        2,
+        1,
+        7
+      ],
+      "solar": [
+        6,
+        1,
+        26,
+        7
+      ],
+      "lunarTotal": 16,
+      "solarTotal": 40,
+      "chart": [
+        1,
+        8,
+        4
+      ]
+    },
+    "counts": {
+      "monthOnlyEqual": 214,
+      "fullEqual": 5,
+      "monthEqualFullDiff": 214,
+      "monthDiffFullEqual": 5,
+      "exactNonzeroCancellation": 0
+    }
+  },
+  "checks": {
+    "p0": true,
+    "prefix": true,
+    "historyBoundary": true,
+    "priorBoundaries": true,
+    "priorFactorScope": true,
+    "priorDayScope": true,
+    "calendarPartition": true,
+    "domainPartition": true,
+    "lunarDayValid": true,
+    "solarDayValid": true,
+    "compare3828": true,
+    "congruence": true,
+    "aliasesFive": true,
+    "monthOnlyEqual214": true,
+    "distribution": true,
+    "example": true
+  },
+  "limits": [
+    "无独立古籍影像",
+    "仅一现代年度日期样本",
+    "节月日序是假设",
+    "不裁日界时区年界闰月或旺衰规则",
+    "不证明预测效验",
+    "历史NEXT保留不宣称全量语义复审"
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "schema": "meihua-b004-method-matrix-r1",
+  "witness": "MH-S-0006",
+  "method_comparison": [
+    {
+      "method": "物数",
+      "upper": "物数",
+      "lower": "时数配",
+      "moving": "卦数并时数",
+      "hour": "yes",
+      "ambiguity": "卦数指原数还是归约数"
+    },
+    {
+      "method": "单段声音",
+      "upper": "声音数",
+      "lower": "加时配",
+      "moving": "通则待细化",
+      "hour": "yes",
+      "ambiguity": "加时含义"
+    },
+    {
+      "method": "两段声音",
+      "upper": "先声数",
+      "lower": "后声数",
+      "moving": "两声数加时",
+      "hour": "yes",
+      "ambiguity": "大于8的组未有判别例"
+    },
+    {
+      "method": "历史四声字占",
+      "upper": "上组声调权重和",
+      "lower": "下组声调权重和",
+      "moving": "例中两组原始和",
+      "hour": "not_in_case",
+      "ambiguity": "十一字边界、历史音系"
+    },
+    {
+      "method": "字画牌额",
+      "upper": "先组笔画",
+      "lower": "后组笔画",
+      "moving": "原始笔画之和",
+      "hour": "not_in_case",
+      "ambiguity": "计画标准"
+    },
+    {
+      "method": "丈尺",
+      "upper": "丈",
+      "lower": "尺",
+      "moving": "丈尺合数",
+      "hour": "not_stated",
+      "ambiguity": "零位及归约"
+    },
+    {
+      "method": "尺寸",
+      "upper": "尺",
+      "lower": "寸",
+      "moving": "尺寸合数加时",
+      "hour": "yes",
+      "ambiguity": "零位及归约"
+    },
+    {
+      "method": "端法",
+      "upper": "物象",
+      "lower": "来方或所见方位",
+      "moving": "先天卦序和加时",
+      "hour": "yes",
+      "ambiguity": "类别选择"
+    },
+    {
+      "method": "年月日时加数",
+      "upper": "年月日加特征数",
+      "lower": "上卦原始总数加时",
+      "moving": "下卦原始总数",
+      "hour": "yes",
+      "ambiguity": "王例矛盾"
+    }
+  ],
+  "synthetic_checks": [
+    {
+      "case": "西林改字",
+      "raw": 5,
+      "reduced": 3,
+      "observed": 5
+    },
+    {
+      "case": "乾上乾下初爻",
+      "ordinary": {
+        "upper": 1,
+        "lower": 1,
+        "moving": 1,
+        "changed_upper": 1,
+        "changed_lower": 5,
+        "mutual_upper": 1,
+        "mutual_lower": 1
+      },
+      "changed_mutual": {
+        "upper": 1,
+        "lower": 5,
+        "moving": 1,
+        "changed_upper": 1,
+        "changed_lower": 1,
+        "mutual_upper": 1,
+        "mutual_lower": 1
+      },
+      "note": "ordinary vs alternative mutual of changed hexagram; only compare mutual fields; not evidence for selection"
+    },
+    {
+      "case": "坤上坤下三爻",
+      "ordinary": {
+        "upper": 8,
+        "lower": 8,
+        "moving": 3,
+        "changed_upper": 8,
+        "changed_lower": 7,
+        "mutual_upper": 8,
+        "mutual_lower": 8
+      },
+      "changed_mutual": {
+        "upper": 8,
+        "lower": 7,
+        "moving": 3,
+        "changed_upper": 8,
+        "changed_lower": 8,
+        "mutual_upper": 4,
+        "mutual_lower": 6
+      },
+      "note": "same caveat"
+    }
+  ]
+}

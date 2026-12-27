@@ -1,0 +1,19 @@
+name: Prospective record schema checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  prospective-record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate B1034 schema, blank template and edge-case fixtures
+        run: python3 scripts/audit-learning-name-endpoints-b1034.py

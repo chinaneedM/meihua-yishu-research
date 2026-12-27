@@ -1,0 +1,3261 @@
+{
+  "schema": "meihua-strength-model-discrimination-b098",
+  "date": "2026-12-11",
+  "base": "f6b86811ca6762a7f89fbb6494b51ea757363671",
+  "previousCI": {
+    "run": 48727250499,
+    "conclusion": "success",
+    "jobs": [
+      149787657728,
+      149787658278
+    ]
+  },
+  "sourceIds": [
+    "MH-S-0004",
+    "MH-S-0006",
+    "MH-S-0053"
+  ],
+  "evidence": {
+    "images": [
+      {
+        "page": 90,
+        "receipt": "turn642463view0",
+        "finding": "衰旺论确见旺、衰及本体、生体均宜旺，克体宜衰。宜为偏好/规范，不等于同时成立的必要条件。"
+      },
+      {
+        "page": 111,
+        "receipt": "turn642463view1",
+        "finding": "卷三并无生体；其前可读若内卦外卦有生体者众体卦虽衰，亦无大害；众的句读保留，未裁定为者众。"
+      },
+      {
+        "page": 122,
+        "receipt": "turn910021view0",
+        "finding": "诸事响應歌总诀与家宅两处旺相，并见两宜生旺不宜衰。"
+      },
+      {
+        "page": 123,
+        "receipt": "turn910021view1",
+        "finding": "诸事响應歌疾病与公讼两处旺相；疾病文字为最喜，维基为最宜。另图见谒人/失物错简线索但未逐句校。"
+      },
+      {
+        "page": 85,
+        "receipt": "turn910021view2",
+        "finding": "方卦之应明确本卦之方及生为旺、受克为衰；坎自坎来旺、自坤艮来衰，勿混同月日。"
+      },
+      {
+        "page": 110,
+        "receipt": "turn910021view3",
+        "finding": "体用衰旺之诀确见得令、乘旺、用互变乘旺及克体旺与体衰条件；相邻体用生克以外应轻重区分。"
+      }
+    ],
+    "transcription": [
+      "turn259512view3 L193–203",
+      "turn893887view2 L221–224",
+      "turn259512view1 L517–523",
+      "turn656293view3 L577",
+      "turn259512view0 L231",
+      "turn902223view2 L306–357",
+      "turn893887view0 L437–465",
+      "turn893887view1 L457–467"
+    ],
+    "fivePhase": "turn656293view0 L13–17",
+    "failedOpen": [
+      "turn902223view0"
+    ],
+    "searchOnly": [
+      "turn271361search1",
+      "turn621778search10"
+    ],
+    "retrievalLimit": "六张原书影像为既登记版本重核，不新增独立古本。find旺相误无匹配，正文展开发现4处，记录检索限制。"
+  },
+  "terminology": [
+    {
+      "term": "旺",
+      "scope": "时令得令为旺；方位篇也用同类/生及受克定义旺衰，需保持各自参照"
+    },
+    {
+      "term": "相",
+      "scope": "文明本响应歌有旺相术语，未明确定义；五行大义相是当王者所生，不等于生当旺者"
+    },
+    {
+      "term": "体势盛衰",
+      "scope": "体用总诀有体党/用党影响体势，不能把关系数目直接当令气标签"
+    },
+    {
+      "term": "宜",
+      "scope": "倾向性条文；三个宜旺宜衰并非文本明列的同时必要且充分条件"
+    }
+  ],
+  "models": {
+    "explicitNarrow": "仅当令旺、其所克衰、其余未明列",
+    "fiveLevelComparison": "按五行大义王相休囚死对照；不采为梅花默认",
+    "broad": "额外假设旺相为强且休囚死为弱，分别检验仅扩大强/同时扩大弱",
+    "multipleAxes": "以5个独立五行参照作形式全积；无采纳轴选择机制，第三轴无历史事实含义",
+    "stateOrder": [
+      "body",
+      "supporting element",
+      "controlling element"
+    ]
+  },
+  "result": {
+    "counts": {
+      "single": 25,
+      "strictBoth": 0,
+      "broadBoth": 5,
+      "broadBothExplicitWeak": 0,
+      "broadBothBroadWeak": 5,
+      "dual": 125,
+      "bodyMonthSupportDay": 5,
+      "bodySupportAny": 10,
+      "tripleAny": 0,
+      "triple": 625,
+      "threeAxesAll": 5
+    },
+    "checks": {
+      "single25": true,
+      "strictBothZero": true,
+      "broadBoth5": true,
+      "broadBothControllerRest": true,
+      "broadWithLiteralWeakZero": true,
+      "broadWithBroadWeak5": true,
+      "dual125": true,
+      "orderedAxes5": true,
+      "unorderedAxes10": true,
+      "dualAllZero": true,
+      "threeAxes625": true,
+      "threeAxesAll5": true,
+      "threeAxesForcedDistinct": true
+    },
+    "examples": {
+      "broad": {
+        "body": "木",
+        "support": "水",
+        "controller": "金",
+        "reference": "水",
+        "states": [
+          "相",
+          "旺",
+          "休"
+        ],
+        "strictBoth": false,
+        "broadBoth": true,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": true
+      },
+      "two": {
+        "body": "木",
+        "month": "木",
+        "day": "水",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": true,
+        "bodySupportAny": true,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      "three": {
+        "body": "木",
+        "bodyAxis": "木",
+        "supportAxis": "水",
+        "controllerAxis": "火",
+        "all": true
+      }
+    },
+    "single": [
+      {
+        "body": "木",
+        "support": "水",
+        "controller": "金",
+        "reference": "木",
+        "states": [
+          "旺",
+          "休",
+          "囚"
+        ],
+        "strictBoth": false,
+        "broadBoth": false,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": false
+      },
+      {
+        "body": "木",
+        "support": "水",
+        "controller": "金",
+        "reference": "火",
+        "states": [
+          "休",
+          "囚",
+          "死"
+        ],
+        "strictBoth": false,
+        "broadBoth": false,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": false
+      },
+      {
+        "body": "木",
+        "support": "水",
+        "controller": "金",
+        "reference": "土",
+        "states": [
+          "囚",
+          "死",
+          "相"
+        ],
+        "strictBoth": false,
+        "broadBoth": false,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": false
+      },
+      {
+        "body": "木",
+        "support": "水",
+        "controller": "金",
+        "reference": "金",
+        "states": [
+          "死",
+          "相",
+          "旺"
+        ],
+        "strictBoth": false,
+        "broadBoth": false,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": false
+      },
+      {
+        "body": "木",
+        "support": "水",
+        "controller": "金",
+        "reference": "水",
+        "states": [
+          "相",
+          "旺",
+          "休"
+        ],
+        "strictBoth": false,
+        "broadBoth": true,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": true
+      },
+      {
+        "body": "火",
+        "support": "木",
+        "controller": "水",
+        "reference": "木",
+        "states": [
+          "相",
+          "旺",
+          "休"
+        ],
+        "strictBoth": false,
+        "broadBoth": true,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": true
+      },
+      {
+        "body": "火",
+        "support": "木",
+        "controller": "水",
+        "reference": "火",
+        "states": [
+          "旺",
+          "休",
+          "囚"
+        ],
+        "strictBoth": false,
+        "broadBoth": false,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": false
+      },
+      {
+        "body": "火",
+        "support": "木",
+        "controller": "水",
+        "reference": "土",
+        "states": [
+          "休",
+          "囚",
+          "死"
+        ],
+        "strictBoth": false,
+        "broadBoth": false,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": false
+      },
+      {
+        "body": "火",
+        "support": "木",
+        "controller": "水",
+        "reference": "金",
+        "states": [
+          "囚",
+          "死",
+          "相"
+        ],
+        "strictBoth": false,
+        "broadBoth": false,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": false
+      },
+      {
+        "body": "火",
+        "support": "木",
+        "controller": "水",
+        "reference": "水",
+        "states": [
+          "死",
+          "相",
+          "旺"
+        ],
+        "strictBoth": false,
+        "broadBoth": false,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": false
+      },
+      {
+        "body": "土",
+        "support": "火",
+        "controller": "木",
+        "reference": "木",
+        "states": [
+          "死",
+          "相",
+          "旺"
+        ],
+        "strictBoth": false,
+        "broadBoth": false,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": false
+      },
+      {
+        "body": "土",
+        "support": "火",
+        "controller": "木",
+        "reference": "火",
+        "states": [
+          "相",
+          "旺",
+          "休"
+        ],
+        "strictBoth": false,
+        "broadBoth": true,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": true
+      },
+      {
+        "body": "土",
+        "support": "火",
+        "controller": "木",
+        "reference": "土",
+        "states": [
+          "旺",
+          "休",
+          "囚"
+        ],
+        "strictBoth": false,
+        "broadBoth": false,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": false
+      },
+      {
+        "body": "土",
+        "support": "火",
+        "controller": "木",
+        "reference": "金",
+        "states": [
+          "休",
+          "囚",
+          "死"
+        ],
+        "strictBoth": false,
+        "broadBoth": false,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": false
+      },
+      {
+        "body": "土",
+        "support": "火",
+        "controller": "木",
+        "reference": "水",
+        "states": [
+          "囚",
+          "死",
+          "相"
+        ],
+        "strictBoth": false,
+        "broadBoth": false,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": false
+      },
+      {
+        "body": "金",
+        "support": "土",
+        "controller": "火",
+        "reference": "木",
+        "states": [
+          "囚",
+          "死",
+          "相"
+        ],
+        "strictBoth": false,
+        "broadBoth": false,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": false
+      },
+      {
+        "body": "金",
+        "support": "土",
+        "controller": "火",
+        "reference": "火",
+        "states": [
+          "死",
+          "相",
+          "旺"
+        ],
+        "strictBoth": false,
+        "broadBoth": false,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": false
+      },
+      {
+        "body": "金",
+        "support": "土",
+        "controller": "火",
+        "reference": "土",
+        "states": [
+          "相",
+          "旺",
+          "休"
+        ],
+        "strictBoth": false,
+        "broadBoth": true,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": true
+      },
+      {
+        "body": "金",
+        "support": "土",
+        "controller": "火",
+        "reference": "金",
+        "states": [
+          "旺",
+          "休",
+          "囚"
+        ],
+        "strictBoth": false,
+        "broadBoth": false,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": false
+      },
+      {
+        "body": "金",
+        "support": "土",
+        "controller": "火",
+        "reference": "水",
+        "states": [
+          "休",
+          "囚",
+          "死"
+        ],
+        "strictBoth": false,
+        "broadBoth": false,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": false
+      },
+      {
+        "body": "水",
+        "support": "金",
+        "controller": "土",
+        "reference": "木",
+        "states": [
+          "休",
+          "囚",
+          "死"
+        ],
+        "strictBoth": false,
+        "broadBoth": false,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": false
+      },
+      {
+        "body": "水",
+        "support": "金",
+        "controller": "土",
+        "reference": "火",
+        "states": [
+          "囚",
+          "死",
+          "相"
+        ],
+        "strictBoth": false,
+        "broadBoth": false,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": false
+      },
+      {
+        "body": "水",
+        "support": "金",
+        "controller": "土",
+        "reference": "土",
+        "states": [
+          "死",
+          "相",
+          "旺"
+        ],
+        "strictBoth": false,
+        "broadBoth": false,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": false
+      },
+      {
+        "body": "水",
+        "support": "金",
+        "controller": "土",
+        "reference": "金",
+        "states": [
+          "相",
+          "旺",
+          "休"
+        ],
+        "strictBoth": false,
+        "broadBoth": true,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": true
+      },
+      {
+        "body": "水",
+        "support": "金",
+        "controller": "土",
+        "reference": "水",
+        "states": [
+          "旺",
+          "休",
+          "囚"
+        ],
+        "strictBoth": false,
+        "broadBoth": false,
+        "broadBothExplicitWeak": false,
+        "broadBothBroadWeak": false
+      }
+    ],
+    "dual": [
+      {
+        "body": "木",
+        "month": "木",
+        "day": "木",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "木",
+        "day": "火",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "木",
+        "day": "土",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "木",
+        "day": "金",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "木",
+        "day": "水",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": true,
+        "bodySupportAny": true,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "火",
+        "day": "木",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "火",
+        "day": "火",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "火",
+        "day": "土",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "火",
+        "day": "金",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "火",
+        "day": "水",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "土",
+        "day": "木",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "土",
+        "day": "火",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "土",
+        "day": "土",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "土",
+        "day": "金",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "土",
+        "day": "水",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "金",
+        "day": "木",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "金",
+        "day": "火",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "金",
+        "day": "土",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "金",
+        "day": "金",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "金",
+        "day": "水",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "水",
+        "day": "木",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": true,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "水",
+        "day": "火",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "水",
+        "day": "土",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "水",
+        "day": "金",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "木",
+        "month": "水",
+        "day": "水",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "木",
+        "day": "木",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "木",
+        "day": "火",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": true,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "木",
+        "day": "土",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "木",
+        "day": "金",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "木",
+        "day": "水",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "火",
+        "day": "木",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": true,
+        "bodySupportAny": true,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "火",
+        "day": "火",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "火",
+        "day": "土",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "火",
+        "day": "金",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "火",
+        "day": "水",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "土",
+        "day": "木",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "土",
+        "day": "火",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "土",
+        "day": "土",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "土",
+        "day": "金",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "土",
+        "day": "水",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "金",
+        "day": "木",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "金",
+        "day": "火",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "金",
+        "day": "土",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "金",
+        "day": "金",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "金",
+        "day": "水",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "水",
+        "day": "木",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "水",
+        "day": "火",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "水",
+        "day": "土",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "水",
+        "day": "金",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "火",
+        "month": "水",
+        "day": "水",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "木",
+        "day": "木",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "木",
+        "day": "火",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "木",
+        "day": "土",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "木",
+        "day": "金",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "木",
+        "day": "水",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "火",
+        "day": "木",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "火",
+        "day": "火",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "火",
+        "day": "土",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": true,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "火",
+        "day": "金",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "火",
+        "day": "水",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "土",
+        "day": "木",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "土",
+        "day": "火",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": true,
+        "bodySupportAny": true,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "土",
+        "day": "土",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "土",
+        "day": "金",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "土",
+        "day": "水",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "金",
+        "day": "木",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "金",
+        "day": "火",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "金",
+        "day": "土",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "金",
+        "day": "金",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "金",
+        "day": "水",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "水",
+        "day": "木",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "水",
+        "day": "火",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "水",
+        "day": "土",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "水",
+        "day": "金",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "土",
+        "month": "水",
+        "day": "水",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "木",
+        "day": "木",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "木",
+        "day": "火",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "木",
+        "day": "土",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "木",
+        "day": "金",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "木",
+        "day": "水",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "火",
+        "day": "木",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "火",
+        "day": "火",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "火",
+        "day": "土",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "火",
+        "day": "金",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "火",
+        "day": "水",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "土",
+        "day": "木",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "土",
+        "day": "火",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "土",
+        "day": "土",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "土",
+        "day": "金",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": true,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "土",
+        "day": "水",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "金",
+        "day": "木",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "金",
+        "day": "火",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "金",
+        "day": "土",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": true,
+        "bodySupportAny": true,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "金",
+        "day": "金",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "金",
+        "day": "水",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "水",
+        "day": "木",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "水",
+        "day": "火",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "水",
+        "day": "土",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "水",
+        "day": "金",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "金",
+        "month": "水",
+        "day": "水",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "木",
+        "day": "木",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "木",
+        "day": "火",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "木",
+        "day": "土",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "木",
+        "day": "金",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "木",
+        "day": "水",
+        "states": [
+          [
+            "休",
+            "囚",
+            "死"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "火",
+        "day": "木",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "火",
+        "day": "火",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "火",
+        "day": "土",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "火",
+        "day": "金",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "火",
+        "day": "水",
+        "states": [
+          [
+            "囚",
+            "死",
+            "相"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "土",
+        "day": "木",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "土",
+        "day": "火",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "土",
+        "day": "土",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "土",
+        "day": "金",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "土",
+        "day": "水",
+        "states": [
+          [
+            "死",
+            "相",
+            "旺"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "金",
+        "day": "木",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "金",
+        "day": "火",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "金",
+        "day": "土",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "金",
+        "day": "金",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "金",
+        "day": "水",
+        "states": [
+          [
+            "相",
+            "旺",
+            "休"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": true,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "水",
+        "day": "木",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "休",
+            "囚",
+            "死"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": true,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "水",
+        "day": "火",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "囚",
+            "死",
+            "相"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "水",
+        "day": "土",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "死",
+            "相",
+            "旺"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "水",
+        "day": "金",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "相",
+            "旺",
+            "休"
+          ]
+        ],
+        "bodyMonthSupportDay": true,
+        "bodySupportAny": true,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      },
+      {
+        "body": "水",
+        "month": "水",
+        "day": "水",
+        "states": [
+          [
+            "旺",
+            "休",
+            "囚"
+          ],
+          [
+            "旺",
+            "休",
+            "囚"
+          ]
+        ],
+        "bodyMonthSupportDay": false,
+        "bodySupportAny": false,
+        "controllerAnyExplicitWeak": false,
+        "tripleAny": false
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": "MH-C-0007",
+      "title": "老人有忧色占",
+      "dayGanzhi": "己丑",
+      "body": "巽",
+      "dayElement": "土",
+      "explicitState": "未明列",
+      "expandedState": "囚",
+      "collapsedStrongWeak": "弱候选",
+      "monthKnown": false,
+      "source": "卷一 L437–465；B090 dayOnly；turn893887view0/1",
+      "limits": "仅日轴形式比较；不裁断吉凶，不视古例为独立已验预测"
+    },
+    {
+      "id": "MH-C-0008",
+      "title": "少年有喜色占",
+      "dayGanzhi": "壬申",
+      "body": "离",
+      "dayElement": "金",
+      "explicitState": "未明列",
+      "expandedState": "囚",
+      "collapsedStrongWeak": "弱候选",
+      "monthKnown": false,
+      "source": "卷一 L437–465；B090 dayOnly；turn893887view0/1",
+      "limits": "仅日轴形式比较；不裁断吉凶，不视古例为独立已验预测"
+    },
+    {
+      "id": "MH-C-0009",
+      "title": "牛哀鸣占",
+      "dayGanzhi": "癸卯",
+      "body": "坤",
+      "dayElement": "木",
+      "explicitState": "衰",
+      "expandedState": "死",
+      "collapsedStrongWeak": "弱候选",
+      "monthKnown": false,
+      "source": "卷一 L437–465；B090 dayOnly；turn893887view0/1",
+      "limits": "仅日轴形式比较；不裁断吉凶，不视古例为独立已验预测"
+    },
+    {
+      "id": "MH-C-0010",
+      "title": "鸡悲鸣占",
+      "dayGanzhi": "甲申",
+      "body": "乾",
+      "dayElement": "金",
+      "explicitState": "旺",
+      "expandedState": "旺",
+      "collapsedStrongWeak": "强候选",
+      "monthKnown": false,
+      "source": "卷一 L437–465；B090 dayOnly；turn893887view0/1",
+      "limits": "仅日轴形式比较；不裁断吉凶，不视古例为独立已验预测"
+    },
+    {
+      "id": "MH-C-0011",
+      "title": "枯枝坠地占",
+      "dayGanzhi": "戊子",
+      "body": "兑",
+      "dayElement": "水",
+      "explicitState": "未明列",
+      "expandedState": "休",
+      "collapsedStrongWeak": "弱候选",
+      "monthKnown": false,
+      "source": "卷一 L437–465；B090 dayOnly；turn893887view0/1",
+      "limits": "仅日轴形式比较；不裁断吉凶，不视古例为独立已验预测"
+    }
+  ],
+  "script": "scripts/audit-strength-model-discrimination.mjs",
+  "limits": [
+    "比较模型的全积不是独立事件频率、历史采用或效验。",
+    "广义强/弱、任选轴和三轴均是人为比较假设；不可因满足偏好条文便采纳。",
+    "狭义同轴双旺不可达不等于古籍自相矛盾。",
+    "书中疾病等断语只作历史文字研究，非医学事实。",
+    "不更动软件、未推进私人余项；早期歌诀谱系及第三古本仍未得。"
+  ],
+  "next": "以已见旺相证据追溯早期传本及诸事响应歌编纂层次；分层研究旺相/得令/得生、时令与方位，继续比较实际古例角色顺序和独立验证方案。原刻宋历与第三梅花古本并行未决；不采用完整五级或合成权重。",
+  "timing": {
+    "t0": "2026-12-11T06:19:34.394Z",
+    "recovered": "2026-12-11T06:19:37.831Z",
+    "seal": "2026-12-11T06:23:58.540Z",
+    "scope": "tool wall clock, includes retrieval/waiting, not pure reasoning"
+  }
+}

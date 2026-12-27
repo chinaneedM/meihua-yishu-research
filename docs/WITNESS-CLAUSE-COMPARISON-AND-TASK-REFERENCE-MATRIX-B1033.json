@@ -1,0 +1,504 @@
+{
+  "schema": "meihua-witness-clause-comparison-and-task-reference-matrix-r1",
+  "batch": "B1033",
+  "date": "2026-12-27",
+  "summary": "B1033完成卷三四组规则的有界版本审查并按门禁转入分类占任务参照矩阵。文明书局本卷三印6–9的四组条文有既有原页证据（B359/B360/B655），本轮目标页截图部分失败，未新增覆盖；庆应抄本本轮重看PDF物理19/20/21/27/28/29/30七张旧页，确认相关论理、体用总诀、生克/衰旺/动静材料分布于不同段落，但不把未逐字校读的句子强判同文或缺载。韩藏K3-430的11–20页在B876已受阻，韩国第一册仅目录、1686谚解页132–139是牡丹案例而非四条总诀；均不据访问失败推断原本缺文。版本差异封存待证；完成求财、行人、失物的任务主体、参照和结果端点矩阵。无新增原页、来源、案例、规则或预测效验，软件冻结。",
+  "work_package": {
+    "objective": "对读文明、庆应及已登记韩藏见证中与“卦用最紧/体互最紧/阻节/真生克”相关的卷三原页；若韩藏或目标页无新合法入口，封存版本层差异，不作缺文推断，转入求财、行人、失物的任务参照矩阵。",
+    "deliverables": [
+      "docs/WITNESS-CLAUSE-COMPARISON-AND-TASK-REFERENCE-MATRIX-B1033.json",
+      "docs/batches/B1033-WITNESS-CLAUSE-COMPARISON-AND-TASK-REFERENCE-MATRIX.md",
+      "scripts/audit-witness-clause-and-task-reference-b1033.py"
+    ],
+    "dependencies": [
+      "B359",
+      "B360",
+      "B655",
+      "B875",
+      "B876",
+      "B945",
+      "B947",
+      "B950",
+      "B146",
+      "B147",
+      "B1032"
+    ],
+    "scope_limits": [
+      "复用NLC文明本印6–9既有实际原页回执时明确标为继承证据，不计新页。",
+      "庆应PDF本轮截图页为旧页复核，不计新实物或新独立文本谱系。",
+      "K3-430的11–20页不得重复调用B876已失败的入口；除非出现新的合法可达路径，否则保留缺口。",
+      "韩国第一册目录、1686谚解页132–139牡丹例及其他不同篇章不得替代卷三总诀原页。",
+      "不将未在有限页段发现某句写成全本缺载，不据相似文字判断祖本方向。",
+      "求财、行人、失物分别建立任务主体/参照/端点字段，不将其规则推广到其他占类。",
+      "不把失物占用于现实寻人、位置定位或安全决策；不把求财条文用于现实投资/财务决策。"
+    ],
+    "acceptance": [
+      "四组规则各有见证、卷/篇位置、原页或转录层级、匹配状态及缺口说明。",
+      "明确区分NLC继承原页、庆应旧页复核、韩藏访问受阻与目录级证据。",
+      "无证据时保留“未核/未定位”，不标记“原本缺载”。",
+      "求财、行人、失物的主体、参照、关系、结果端点与未决条件分开。",
+      "Q0001、Q0024、Q0036及四项P0状态保留，历史NEXT只追加。",
+      "来源台账、工作文件清单、案例注册表和软件冻结状态无损；提交后精确HEAD CI及远端回读通过。"
+    ],
+    "stop_condition": "完成四条规则的证据分层表、三个分类占的任务参照矩阵、独立审读、台账更新、NEXT追加、单一远端提交及精确HEAD CI；韩藏与NLC目标页如无新路径不再重试。",
+    "private_manuscript_read": false,
+    "reader_trial_performed": false
+  },
+  "baseline": {
+    "head": "dcbecb393ce04ac8f843ee2460284fa6e1262383",
+    "tree": "bb0b0bc990a46ae68809a46f8ccdd68c68f55458",
+    "parent": "4520e1c3871e139a313383fd05db84b7800e3094",
+    "open_prs": 0,
+    "exact_head_ci": [
+      {
+        "id": 52102076544,
+        "name": "Exact-head context recovery",
+        "result": "success"
+      },
+      {
+        "id": 52102076579,
+        "name": "Structure reference checks",
+        "result": "success"
+      }
+    ],
+    "exact_head_check_runs": [
+      {
+        "name": "recovery",
+        "result": "success"
+      },
+      {
+        "name": "browser",
+        "result": "success"
+      },
+      {
+        "name": "structure",
+        "result": "success"
+      }
+    ],
+    "recursive_tree_entries": 2388,
+    "tree_truncated": false,
+    "source_count": 2656,
+    "question_count": 89,
+    "open_question_count": 89,
+    "current_work_paths": 2357,
+    "p0_open": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "B1033-E01",
+      "source_id": "MH-S-0004",
+      "level": "identified NLC printed witness; original pages inherited from prior verified batches",
+      "locator": "《梅花易數》卷三印6–9；B359零基107/108、B360零基107、B655零基107–110",
+      "prior_receipts": [
+        "turn665448view5",
+        "turn665448view6",
+        "turn380240view1",
+        "turn491051view0",
+        "turn969503view1",
+        "turn431014view5",
+        "turn431014view6"
+      ],
+      "finding": "既有原页审计分别记录：印6“占卦诀”中生体/克体并见为阻节；印7体互/用互选择与用、互、变应期次序；印8–9接续外应真生克、体用生克、旺衰及动静条文。上述为已登记旧页证据，不作为B1033新页。",
+      "current_turn_access": {
+        "pdf": "turn126301view0",
+        "adjacent_page107": "turn966186view0",
+        "target_page108": "turn976812view0",
+        "target_page109": "turn976812view1",
+        "result": "本轮仅邻接印5页可显示；印6/7目标页截图失败。"
+      },
+      "limit": "本轮未能重新目验目标页，故沿用B359/B360/B655的历史原页回执；不把本轮失败写成正文缺载。"
+    },
+    {
+      "id": "B1033-E02",
+      "source_id": "MH-S-0036",
+      "level": "Keio late-Muromachi manuscript; old pages visually rechecked this turn",
+      "locator": "PDF物理19、20、21、27、28、29、30；其中物理19–21为论理/先后天邻段，27–28为体用总诀、生克、衰旺/动静段",
+      "current_turn_receipts": [
+        {
+          "page": 19,
+          "ref": "turn966186view3",
+          "scope": "占卜论理诀及前后相邻论理文字"
+        },
+        {
+          "page": 20,
+          "ref": "turn966186view4",
+          "scope": "先后天论与相邻解释"
+        },
+        {
+          "page": 21,
+          "ref": "turn966186view5",
+          "scope": "先后天论续页"
+        },
+        {
+          "page": 27,
+          "ref": "turn966186view6",
+          "scope": "心易八卦体用诀、体用总诀及体用生克/衰旺相关段"
+        },
+        {
+          "page": 28,
+          "ref": "turn966186view7",
+          "scope": "体用总诀续、应期/后续条文及体用衰旺/动静相邻段"
+        },
+        {
+          "page": 29,
+          "ref": "turn547951view0",
+          "scope": "人事分类占相邻页"
+        },
+        {
+          "page": 30,
+          "ref": "turn547951view1",
+          "scope": "人事/婚姻/入学分类占相邻页"
+        }
+      ],
+      "finding": "该写本将论理、体用总诀、体用生克、衰旺、动静及分类占分布于不同页段；能确认相邻文本结构和规则模块，但本轮未完成四条的逐字外交式转录，不能将页面邻接等同逐句同文。",
+      "limit": "这些均是既有41页写本的旧页复核，不是新增原页或新实物；1454为序纪年，不等于现存抄本抄写年。"
+    },
+    {
+      "id": "B1033-E03",
+      "source_id": "MH-S-0984",
+      "level": "catalogue plus earlier limited image access",
+      "locator": "韩国学中央研究院藏书阁K3-430 / MF35-157；官方104页PDF",
+      "prior_batches": [
+        "B875",
+        "B876"
+      ],
+      "finding": "B875曾实际取得前置与起例页0、2–4、6–10；B876依原门禁尝试11–20但PDF直链及馆内MF入口均不可访问，目标卷三相关页未获。",
+      "limit": "本轮不重复B876失败入口；未取得相关原页不等于原本无此规则。"
+    },
+    {
+      "id": "B1033-E04",
+      "source_id": "MH-S-2177",
+      "level": "digital access entry for the same K3-430 item",
+      "locator": "https://jsg.aks.ac.kr/data/serviceFiles/pdf/K3-430_001.pdf",
+      "finding": "与MH-S-0984为同一馆藏的PDF入口升级，不是独立新实物；B876访问受阻，本轮不重试。",
+      "limit": "不得把同一馆藏的不同入口计为多个版本或独立谱系。"
+    },
+    {
+      "id": "B1033-E05",
+      "source_id": "MH-S-0038",
+      "level": "Korean National Library first-volume facsimile",
+      "locator": "CNTS-00047981941_1，78页；B101/B102已核封面、序、卷一及卷二目录片段",
+      "finding": "目录中可见卷三“诸事响应歌”等条目，但本件为第一册/第一卷范围；没有卷三正文页。",
+      "limit": "目录存在不是正文存在，亦不能由第一册影像断言卷三缺载。"
+    },
+    {
+      "id": "B1033-E06",
+      "source_id": "MH-S-2638",
+      "level": "Korean annotated edition digital witness; earlier pages only",
+      "locator": "CNTS-00047693312，B1000物理132–139",
+      "finding": "既有页132–139所读内容为牡丹占及其图解/取象，非本批四组总诀的对应原文；本轮直接PDF访问不可用。",
+      "limit": "不以不同篇章或同一书名替代目标段；不作缺载判断。"
+    },
+    {
+      "id": "B1033-E07",
+      "source_id": "MH-S-0280",
+      "level": "Tohoku 1686 catalogue/IIIF witness",
+      "locator": "狩野文库10010000005175，218画布",
+      "finding": "馆目与manifest入口本轮被Anubis访问保护；既有已核图像属于鸟占等其他段落，不是四组总诀目标页。",
+      "limit": "不重复失败入口，不把受限访问写成原本缺文。"
+    },
+    {
+      "id": "B1033-E08",
+      "source_id": "MH-S-0006",
+      "level": "modern Wikisource transcription",
+      "locator": "卷三L211–240（继承B1032）",
+      "finding": "为四组规则提供可检索的行号与术语线索，但属于现代录文层；本轮不将其提升为原页证据。",
+      "limit": "底本版本、分段和标点仍须与具体实物逐页绑定。"
+    }
+  ],
+  "clause_matrix": [
+    {
+      "id": "temporal_order",
+      "clause": "卦用最紧、互次、变卦又次",
+      "wenming": {
+        "status": "verified_in_prior_original_page_review",
+        "locator": "卷三印6–7",
+        "evidence": [
+          "B359",
+          "B360",
+          "B655"
+        ],
+        "reading": "用/互/变按即时、中间、终应解释。"
+      },
+      "keio": {
+        "status": "parallel_section_seen_exact_wording_pending",
+        "locator": "PDF物理27–28",
+        "evidence": [
+          "turn966186view6",
+          "turn966186view7"
+        ],
+        "reading": "可见体用总诀及应期/后续条文段落；本轮未完成逐字对校。"
+      },
+      "korean": {
+        "status": "not_accessible_not_absent",
+        "locator": "K3-430目标11–20未得；第一册卷三仅目录；1686谚解目标页不对应",
+        "evidence": [
+          "B876",
+          "B102",
+          "B1000"
+        ]
+      },
+      "conclusion": "只把它登记为文本所述的应期层级，不升级为吉凶权重。"
+    },
+    {
+      "id": "mutual_body_priority",
+      "clause": "体互最紧、用互次之",
+      "wenming": {
+        "status": "verified_in_prior_original_page_review",
+        "locator": "卷三印7",
+        "evidence": [
+          "B359"
+        ],
+        "reading": "恒卦人物取象例中，体互兑与用互乾皆克体，正文取体互辨女子与老人。"
+      },
+      "keio": {
+        "status": "related_body_use_material_seen_exact_clause_pending",
+        "locator": "PDF物理27–28",
+        "evidence": [
+          "turn966186view6",
+          "turn966186view7"
+        ],
+        "reading": "体用总诀及相关规则模块可见；本轮不据局部截图宣布四句同文或缺文。"
+      },
+      "korean": {
+        "status": "not_accessible_not_absent",
+        "locator": "K3-430 11–20不可访问；其他韩藏入口未取得目标卷三正文",
+        "evidence": [
+          "B875",
+          "B876",
+          "B102"
+        ]
+      },
+      "conclusion": "NLC旧页直接支持该例的局部取象选择；不推成所有吉凶冲突的全局优先级。"
+    },
+    {
+      "id": "mixed_signals_obstruction",
+      "clause": "有生体又有克体，则事有阻节/好中不足",
+      "wenming": {
+        "status": "verified_in_prior_original_page_review",
+        "locator": "卷三印6",
+        "evidence": [
+          "B359",
+          "B360",
+          "B655"
+        ],
+        "reading": "占卦诀中明确记录吉事的生克并见及阻节。"
+      },
+      "keio": {
+        "status": "nearby_logic_text_seen_exact_clause_not_confirmed",
+        "locator": "PDF物理19–21（占卜论理诀/先后天论）",
+        "evidence": [
+          "turn966186view3",
+          "turn966186view4",
+          "turn966186view5"
+        ],
+        "reading": "见论理类文字，但未核出与NLC句逐字对应的“阻节”表述。"
+      },
+      "korean": {
+        "status": "not_accessible_not_absent",
+        "locator": "K3-430 11–20不可访问；韩国第一册卷三正文未得",
+        "evidence": [
+          "B876",
+          "B102"
+        ]
+      },
+      "conclusion": "吉事与不吉事须分开处理；不能把一条混合信号规则推广到所有占类。"
+    },
+    {
+      "id": "true_generation_control",
+      "clause": "真生克与形色/外应的区别",
+      "wenming": {
+        "status": "verified_in_prior_original_page_review",
+        "locator": "卷三印8–9",
+        "evidence": [
+          "B655"
+        ],
+        "reading": "外应真生克、形色类象、体用生克及强弱条文分层。"
+      },
+      "keio": {
+        "status": "related_section_seen_exact_wording_pending",
+        "locator": "PDF物理27–28",
+        "evidence": [
+          "turn966186view6",
+          "turn966186view7"
+        ],
+        "reading": "可见体用生克、衰旺、动静等相邻规则模块；本轮未逐字转录全部条文。"
+      },
+      "korean": {
+        "status": "not_accessible_not_absent",
+        "locator": "K3-430目标页不可访问；1686谚解既有页非对应总诀",
+        "evidence": [
+          "B876",
+          "B1000"
+        ]
+      },
+      "conclusion": "关系真实性、形色取象和旺衰强弱是不同层次，不等于卦层优先顺序。"
+    }
+  ],
+  "task_reference_matrix": [
+    {
+      "task": "求财",
+      "subject": "所问之财利/财务结果",
+      "reference": "以该占类原典所设体、用及其生克关系为判断参照；不自动把用卦改成财物或把互/变关系叠加为统一权重。",
+      "evidence": [
+        "B146",
+        "B947"
+      ],
+      "endpoints": [
+        "得财/不得财",
+        "损财/破财",
+        "成迟/即成等过程或时间表述"
+      ],
+      "unresolved": [
+        "文明本两处“及”字是并列条件还是共同条件",
+        "各条具体作用于原用还是其他卦层，需逐条按版本和上下文限定"
+      ],
+      "boundary": "历史文献研究，不用于现实投资、借贷或个人财务决策。"
+    },
+    {
+      "task": "行人",
+      "subject": "出行/远行之人",
+      "reference": "庆应等见证明确以用卦为行人之体；这是行人占的任务性参照，不是所有占类的体用反转。",
+      "evidence": [
+        "B945",
+        "B146",
+        "B147"
+      ],
+      "endpoints": [
+        "在外状态",
+        "归返/未归",
+        "到达与否",
+        "归期/迟速"
+      ],
+      "unresolved": [
+        "“在外”与“归返”是否共用同一参照",
+        "少数字形与旁注未定；各见证条目位置/篇次不同"
+      ],
+      "boundary": "不用于现实寻人、失联人员定位或安全处置；实际情况依现实调查与应急渠道。"
+    },
+    {
+      "task": "失物",
+      "subject": "遗失的物件",
+      "reference": "原文将变卦用于物之所在/方所取象；具体取变卦上经卦、下经卦或动侧的规则未明，观察原点也未统一。",
+      "evidence": [
+        "B950",
+        "B147",
+        "B146"
+      ],
+      "endpoints": [
+        "物是否仍存",
+        "可寻/难寻",
+        "方所或藏处类象",
+        "寻得/交还与迟速"
+      ],
+      "unresolved": [
+        "变卦上下经卦选择",
+        "方向原点与观察者位置",
+        "方向类象与实际距离的关系",
+        "“可寻”与“已寻得/已交还”不能混为一项"
+      ],
+      "boundary": "不作为现实失物定位、失踪人口搜索或安全决策工具。"
+    }
+  ],
+  "findings": [
+    "NLC文明本印6–9的四组规则已有B359/B360/B655原页回执；本轮没有新增可核目标原页。",
+    "庆应写本本轮重看PDF物理19/20/21/27/28/29/30七张旧页；论理、体用总诀、生克、衰旺、动静与分类占分布在不同页段，不能只按现代卷次名称做机械逐页对应。",
+    "韩藏K3-430目标11–20页此前B876已失败；韩国第一册只提供目录和卷一/卷二部分，1686谚解本已核132–139为牡丹例，不是四组总诀；所有缺口保持未核，不称原本缺载。",
+    "四组条文的版本位置、标点、断句及是否同文仍需完整外交式转录和新可达韩藏原页；没有证据确定祖本方向或独立谱系。",
+    "求财、行人、失物具有不同主体、参照与结果端点；行人用卦为体、失物变卦为所在均属任务性参照，不可推广为全局角色反转。",
+    "不将任何历史案例或形式结构统计记为新预测效验，不建立数值权重或软件默认规则。"
+  ],
+  "limits": [
+    "本批没有新增原页覆盖、新来源、独立版本、历史案例或前瞻效验。",
+    "Keio页为旧页复核；NLC印6–9只继承旧批实际页验回执。",
+    "韩藏相关原页访问受限；不据此推断缺文或版本先后。",
+    "任务矩阵是文献参照和结果字段整理，不是可运行的预测算法。"
+  ],
+  "next": "B1034以低风险分类占为入口，细化“求名/入学/求谋”的任务参照与结果端点：区分求名结果、在任状态、职位/方向、入学资格、学业成就、求谋过程及成迟；核三册已有原页和异文，继承B948、B947及旧分类审计，不重做372/384结构枚举，不把历史叙事当预测效验。建立事前可填写、可弃权的观察字段与前瞻记录方案；不涉及医疗、现实寻人或个人财务决策。若原页访问受阻，完成已有证据的任务分层，不重复失败入口；软件继续冻结。",
+  "ledger": {
+    "sources": [
+      "MH-S-0004",
+      "MH-S-0036",
+      "MH-S-0038",
+      "MH-S-0280",
+      "MH-S-0984",
+      "MH-S-2177",
+      "MH-S-2638",
+      "MH-S-0006",
+      "MH-S-0037"
+    ],
+    "new_source_ids": [],
+    "questions": [
+      "MH-Q-0001",
+      "MH-Q-0024",
+      "MH-Q-0036"
+    ],
+    "mode": "append progress_B1033 only",
+    "new_sources": 0,
+    "updated_sources": 9,
+    "new_questions": 0,
+    "updated_questions": 3,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_historical_pages": 0,
+    "rechecked_existing_keio_pages": [
+      19,
+      20,
+      21,
+      27,
+      28,
+      29,
+      30
+    ],
+    "rechecked_existing_nlc_context_pages": [
+      107
+    ],
+    "target_nlc_pages_failed": [
+      108,
+      109
+    ],
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "new_teaching_artifacts": 0,
+    "software_changed": false
+  },
+  "validation": {
+    "local_integrity": {
+      "result": "PASS",
+      "assertion_groups": 13,
+      "checks": [
+        "B1032 active NEXT matches its audit summary plus next",
+        "B1033 next equals B1033 summary plus B1034 task",
+        "old NEXT history chain preserved and one B1033 entry appended",
+        "all old current_work_files preserved as exact prefix",
+        "three new deliverable paths unique",
+        "source registry prior order preserved; nine existing sources updated and no new source added",
+        "question registry prior order and statuses preserved",
+        "Q0001/Q0024/Q0036 remain open",
+        "four P0 questions remain open",
+        "case registry byte-identical",
+        "Korean access failure is not coded as original-text absence",
+        "task reference matrix keeps wealth/traveller/lost-object subjects and endpoints separate",
+        "no software, ruleset or private manuscript changed"
+      ],
+      "sources": 2656,
+      "open_questions": 89,
+      "current_work_paths": 2360,
+      "p0_open": [
+        "MH-Q-0001",
+        "MH-Q-0064",
+        "MH-Q-0065",
+        "MH-Q-0066"
+      ],
+      "next_history_audits": 85,
+      "software_changed": false
+    },
+    "remote_exact_head_ci": "query after commit; no future pass claim"
+  }
+}

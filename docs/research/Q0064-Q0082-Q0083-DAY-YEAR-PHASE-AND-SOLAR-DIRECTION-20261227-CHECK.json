@@ -1,0 +1,130 @@
+{
+  "schema": "MH-RESEARCH-DAY-YEAR-PHASE-SOLAR-DIRECTION-V1",
+  "date": "2026-12-27",
+  "baseline": {
+    "head": "cc339f6541a75e101840d072f39447ae8db27409",
+    "tree": "6c63556ac3023fff222cf9ee3120b8fa4df53927",
+    "recovery_ci": 51977603547,
+    "structure_ci": 51977603531,
+    "recovery_job": 160706447053,
+    "local_startup": false
+  },
+  "prior": {
+    "last_completed_batch": "B951",
+    "current_package": "B952",
+    "status": "PARTIAL",
+    "source_count": 2603,
+    "open_questions": 89,
+    "p0": 4
+  },
+  "sources": {
+    "new": [],
+    "rechecks": [
+      {
+        "id": "MH-S-0083",
+        "url": "https://aa.usno.navy.mil/faq/sun_approx",
+        "receipt": "turn267917search2",
+        "scope": "approximation b=0 and equatorial transformation"
+      },
+      {
+        "id": "MH-S-0022",
+        "url": "https://www.hko.gov.hk/tc/gts/time/24solarterms.htm",
+        "receipts": [
+          "turn267917search1",
+          "turn267917search0"
+        ],
+        "scope": "modern solar term longitude spacing; same page language variants"
+      }
+    ]
+  },
+  "model": {
+    "H": "local apparent solar hour angle",
+    "lambda": "annual geocentric ecliptic longitude",
+    "eps_deg": 23.44,
+    "phase_space": "synthetic product circle x circle, not actual calendar-year trajectory",
+    "direction": "unit ENU vector at known latitude",
+    "reflection": "lambda -> pi-lambda",
+    "excluded": [
+      "ecliptic latitude",
+      "distance",
+      "refraction",
+      "parallax",
+      "obliquity changes",
+      "horizon visibility",
+      "calendar and efficacy"
+    ]
+  },
+  "theorems": {
+    "direction_fibers": "same H and same sin(lambda); generically two, fixed at solstices",
+    "translation_descends_iff": "annual offset is 0 or pi mod 2pi; any daily offset",
+    "annual_branch": "sign(cos(lambda))",
+    "second_observation": "invert sin(lambda+b) iff sin(b) != 0",
+    "condition_number": "sqrt((1+abs(cos b))/(1-abs(cos b)))",
+    "grid": "for N divisible by 4 and M daily points: M*(N/2+1) direction classes",
+    "four_season_anchors": "N divisible by 4 with chosen origin; not unique",
+    "synchronized_increment": "Z12 x Z24 orbit length 24, 12 disjoint orbits"
+  },
+  "results": {
+    "joint_states": 288,
+    "direction_classes": 156,
+    "singletons": 24,
+    "doubletons": 132,
+    "factorable_shifts": 24,
+    "nonfactorable_shifts": 264,
+    "python_latitudes": 9,
+    "python_shift_checks": 2592,
+    "python_two_view_offset_checks": 216,
+    "js_shift_checks": 288,
+    "js_two_view_offset_checks": 24,
+    "inverse_checks_per_implementation": 42960,
+    "python_max_residual": 5.10702591327572e-14,
+    "js_max_residual": 5.162537064506978e-14,
+    "annual_grids_checked": 24,
+    "synchronized_orbit_size": 24,
+    "condition_numbers": [
+      {
+        "angle_deg": 15,
+        "kappa": 7.595754112725153
+      },
+      {
+        "angle_deg": 30,
+        "kappa": 3.7320508075688785
+      },
+      {
+        "angle_deg": 90,
+        "kappa": 1
+      }
+    ]
+  },
+  "validation": {
+    "python": {
+      "status": "PASS",
+      "method": "independent 3D rotation + rounded numerical grouping + linear solve",
+      "script": "scripts/audit-day-year-solar-direction-20261227.py",
+      "executed_blob": "a336571c9d78353a41811b45cfa3ef89f1aed4c9"
+    },
+    "js": {
+      "status": "PASS",
+      "method": "integer reflection grouping + explicit inverse",
+      "script": "scripts/audit-day-year-solar-direction-20261227.js",
+      "executed_blob": "8ee0de58370ae4fce1c37e7ff2b0b9e6ccd16cae"
+    }
+  },
+  "limits": [
+    "No new historical source or original page",
+    "No physical higher-dimensional claim",
+    "No real ephemeris or prediction dataset",
+    "No claim of optimal 12 or 24 division",
+    "B952 PARTIAL",
+    "No software changes"
+  ],
+  "counts": {
+    "new_sources": 0,
+    "source_count": 2603,
+    "new_images": 0,
+    "new_cases": 0,
+    "new_rules": 0,
+    "open_questions": 89,
+    "p0": 4
+  }
+}

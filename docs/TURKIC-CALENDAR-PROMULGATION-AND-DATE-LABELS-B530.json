@@ -1,0 +1,118 @@
+{
+  "schema": "meihua-research-audit-b530",
+  "batch": "B530",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "4647357363f1e396546b7caecab3a2216027d3de",
+    "tree": "49b1a2823fdb34ab21ba0b4bd304c178c52c2372",
+    "ci": [
+      50081704018,
+      50081704027
+    ],
+    "recovery_job": 154403928974,
+    "tree_entries": 1150,
+    "work_paths": 1131,
+    "open_questions": 80,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "receipt_bindings_match": true
+  },
+  "scope": {
+    "initial": "MH-Q-0037",
+    "fallback": "MH-Q-0026",
+    "reason": "新检索没有独立早本目标页；按B529预定后备路径",
+    "old_review": [
+      "B242",
+      "B243",
+      "B359",
+      "B518",
+      "B508",
+      "Q0037",
+      "Q0026"
+    ],
+    "search_limits": "维基、识典与现代页面检索结果不计新独立早本，未重复访问既有失败韩国入口；北史卷99直开失败，检索摘要不计来源。"
+  },
+  "sources": [
+    "MH-S-1108",
+    "MH-S-1109",
+    "MH-S-1110",
+    "MH-S-1111"
+  ],
+  "records": [
+    {
+      "source": "MH-S-1108",
+      "domain": "state_promulgation",
+      "literal": "開皇六年正月庚午，班曆於突厥",
+      "supports": "中央颁历行为",
+      "not_supports": "当地实际采用、生肖起源、地方岁首"
+    },
+    {
+      "source": "MH-S-1109",
+      "domain": "diplomatic_document_transcription",
+      "literal": "辰年九月十日",
+      "supports": "传世汉文所载地支年标及月日",
+      "not_supports": "原语是否动物年、使用何历、当地民间统一"
+    },
+    {
+      "source": "MH-S-1110",
+      "domain": "outsider_ethnography",
+      "literal": "唯以草青為記",
+      "supports": "史家记载季节标志；同段另见五月中旬",
+      "not_supports": "无任何历法或精确日期"
+    },
+    {
+      "source": "MH-S-1111",
+      "domain": "later_historiographical_reuse",
+      "literal": "以十二物紀年",
+      "supports": "后代书目文本保存纪年叙述",
+      "not_supports": "独立唐代证据、传播方向"
+    }
+  ],
+  "comparative_boundary": [
+    "十二支单独纪年≠动物名直接纪年",
+    "官颁≠当地采用",
+    "草青季候≠已证明准确岁首",
+    "年标一致≠月日历法一致",
+    "个人出生属相≠事件纪年",
+    "梅花年时序数≠动物类象"
+  ],
+  "conditional_calculation": {
+    "assumption": "公元年以现行年支关系仅作年标对照；不换算古历月日",
+    "kaihuang_1": 581,
+    "kaihuang_4": 584,
+    "kaihuang_6": 586,
+    "year_labels": [
+      {
+        "year": 584,
+        "branch": "辰"
+      },
+      {
+        "year": 586,
+        "branch": "午"
+      }
+    ],
+    "difference": 2
+  },
+  "checks": {
+    "binding": true,
+    "workPaths": true,
+    "sourceIds": true,
+    "year584Branch": true,
+    "year586Branch": true,
+    "reignYears": true,
+    "chronology": true,
+    "p0": true
+  },
+  "limitations": [
+    "古籍原页0；无原信、碑拓或实测地方岁首",
+    "文献通考与新唐书高度近似，非独立见证",
+    "隋书本纪校记19历日差一日仅现代校记，需核原史及历表",
+    "未定梅花直接承传、规则或效验",
+    "完整旧NEXT保留，未独立复证历史条目"
+  ],
+  "next": "B531按B508广度路线转Q0002/Q0005作者及早期书目，先核相关既有台账及B508、B509、B513等已取证记录，择未覆盖合法原文或可定位馆目；无新增证据转四P0时间制度具体缺口，不重复失败入口。Q0037仅新独立目标早本触发，Q0026原碑/原书/实际岁首、Q0077策轨、Q0076六虚及Q0020仍开放；完整旧NEXT、软件冻结和私人边界保留。"
+}

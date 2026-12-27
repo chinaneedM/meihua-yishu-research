@@ -1,0 +1,279 @@
+{
+  "schema": "meihua-case-predicate-feedback-state-b313",
+  "date": "2026-12-14",
+  "status": "documentary_criticism_not_predictive_validation",
+  "prior": {
+    "head": "e4921cd7f2ce6477f98ddef0376c6da2ce525e7b",
+    "tree": "668b3848fc1bf6d118555c06c88cd646a2b3f85c",
+    "ci": [
+      49294133463,
+      49294133270
+    ],
+    "conclusion": "success"
+  },
+  "recovery": {
+    "job": 151668922359,
+    "bindingsMatched": 8,
+    "workPaths": 697,
+    "missing": 0,
+    "sourceCount": 632,
+    "openQuestions": 79,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "query": [
+      997,
+      1193
+    ],
+    "fullNextRead": true,
+    "digestIndependentlyRecomputed": false,
+    "limits": "新对话完整读取；首轮回显发生截断，已定向重读完整NEXT和P0；不记稳定样本。"
+  },
+  "sources": [
+    {
+      "id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+      "loc": "394–421,446–467",
+      "receipt": [
+        "turn187285view0",
+        "turn187285view1"
+      ],
+      "type": "现行电子录文"
+    },
+    {
+      "id": "MH-S-0308",
+      "url": "https://www.shidianguji.com/zh/book/7398438943139561524/chapter/1kcwz9a73rea2",
+      "loc": "486–511,533–554",
+      "receipt": [
+        "turn689802view0",
+        "turn689802view1",
+        "turn689802view2"
+      ],
+      "type": "季本电子录文"
+    },
+    {
+      "id": "MH-S-0348",
+      "url": "https://www.diancangwang.cn/xuanxuewushu/8d9cde0f755a/1bc4bd477d7d.html",
+      "loc": "246–269,291–306",
+      "receipt": [
+        "turn987122view0"
+      ],
+      "type": "现行电子录文"
+    }
+  ],
+  "failed": [
+    {
+      "url": "https://www.eee-learning.com/book/4080",
+      "receipt": "turn191918view1",
+      "status": "open_failed"
+    }
+  ],
+  "cases": [
+    {
+      "id": "MH-C-0001",
+      "target": "次晚女子折花、追逐惊跌、伤股、不至危重；各谓词分别记",
+      "note": "预警不等于成功阻止；园童不知。无伤势长期结局；不能把断语复述转成实证。"
+    },
+    {
+      "id": "MH-C-0002",
+      "target": "次日午时、牡丹为马践毁",
+      "note": "贵官及两马相斗是反馈附加细节，不是原先明确断语。"
+    },
+    {
+      "id": "MH-C-0003",
+      "target": "借物请求对象；子断锄、先生断斧",
+      "note": "请求种类与物品实际借出分开；后者无记录。首断终断分记，非新增B308/B309版本或计数。"
+    },
+    {
+      "id": "MH-C-0004",
+      "target": "当日被请、客少、酒不醉、鸡黍四项",
+      "note": "不拆总括为四次独立命中；客少阈值不明，酒不醉主体需预先规定。"
+    },
+    {
+      "id": "MH-C-0009",
+      "target": "二十一日内该牛遭屠杀",
+      "note": "季本目的可暗示屠宰但不作明确完成记录；三人非原断。"
+    },
+    {
+      "id": "MH-C-0011",
+      "target": "该树十日当伐",
+      "note": "意向不是执行；未记录执行不等于明确没有伐。匠名/字是反馈附加，所引爻辞不等于事前明确姓名断语。"
+    }
+  ],
+  "rows": [
+    {
+      "event": "MH-C-0001",
+      "source": "MH-S-0006",
+      "status": "absent",
+      "detail": "断语及解释；无独立事后句"
+    },
+    {
+      "event": "MH-C-0001",
+      "source": "MH-S-0308",
+      "status": "partial_explicit",
+      "detail": "记次晚邻女折花、追逐、伤股；告诫先于叙事，生死在解释中而非独立随访"
+    },
+    {
+      "event": "MH-C-0001",
+      "source": "MH-S-0348",
+      "status": "absent",
+      "detail": "断语及解释；无独立事后句"
+    },
+    {
+      "event": "MH-C-0002",
+      "source": "MH-S-0006",
+      "status": "explicit",
+      "detail": "记次日午、马践毁"
+    },
+    {
+      "event": "MH-C-0002",
+      "source": "MH-S-0308",
+      "status": "explicit",
+      "detail": "记次日午、马践毁"
+    },
+    {
+      "event": "MH-C-0002",
+      "source": "MH-S-0348",
+      "status": "explicit",
+      "detail": "记次日午、马践毁"
+    },
+    {
+      "event": "MH-C-0003",
+      "source": "MH-S-0006",
+      "status": "explicit_request",
+      "detail": "听知借斧"
+    },
+    {
+      "event": "MH-C-0003",
+      "source": "MH-S-0308",
+      "status": "explicit_request",
+      "detail": "询知借斧"
+    },
+    {
+      "event": "MH-C-0003",
+      "source": "MH-S-0348",
+      "status": "explicit_request",
+      "detail": "询知借斧"
+    },
+    {
+      "event": "MH-C-0004",
+      "source": "MH-S-0006",
+      "status": "aggregate",
+      "detail": "晚间总括应验，四项无各自记录"
+    },
+    {
+      "event": "MH-C-0004",
+      "source": "MH-S-0308",
+      "status": "aggregate",
+      "detail": "晚间总括应验，四项无各自记录"
+    },
+    {
+      "event": "MH-C-0004",
+      "source": "MH-S-0348",
+      "status": "aggregate",
+      "detail": "晚间总括应验，四项无各自记录"
+    },
+    {
+      "event": "MH-C-0009",
+      "source": "MH-S-0006",
+      "status": "explicit",
+      "detail": "二十日买并杀以犒众"
+    },
+    {
+      "event": "MH-C-0009",
+      "source": "MH-S-0308",
+      "status": "precursor",
+      "detail": "二十日买牛牵以犒匠众，屠杀未明说"
+    },
+    {
+      "event": "MH-C-0009",
+      "source": "MH-S-0348",
+      "status": "explicit",
+      "detail": "二十日买并杀以犒众"
+    },
+    {
+      "event": "MH-C-0011",
+      "source": "MH-S-0006",
+      "status": "explicit",
+      "detail": "十日伐树"
+    },
+    {
+      "event": "MH-C-0011",
+      "source": "MH-S-0308",
+      "status": "intention",
+      "detail": "十日有人欲伐"
+    },
+    {
+      "event": "MH-C-0011",
+      "source": "MH-S-0348",
+      "status": "explicit",
+      "detail": "十日伐树"
+    }
+  ],
+  "fixtures": [
+    {
+      "target": "completion",
+      "observation": "intention",
+      "expected": "not_item_verified"
+    },
+    {
+      "target": "completion",
+      "observation": "precursor",
+      "expected": "not_item_verified"
+    },
+    {
+      "target": "completion",
+      "observation": "completion",
+      "expected": "narrative_match"
+    },
+    {
+      "target": "completion",
+      "observation": "absent",
+      "expected": "not_item_verified"
+    },
+    {
+      "target": "completion",
+      "observation": "aggregate",
+      "expected": "not_item_verified"
+    },
+    {
+      "target": "completion",
+      "observation": "opposite_explicit",
+      "expected": "narrative_conflict"
+    },
+    {
+      "target": "request",
+      "observation": "request",
+      "expected": "narrative_match"
+    },
+    {
+      "target": "completion",
+      "observation": "request",
+      "expected": "not_item_verified"
+    },
+    {
+      "target": "completion",
+      "observation": "partial",
+      "expected": "partial_narrative"
+    }
+  ],
+  "checks": {
+    "actualJS": 23,
+    "synthetic": 9
+  },
+  "contract": [
+    "在同一事件内分别冻结目标谓词及模态：请求、意向、前驱、执行、结果及附带信息；反馈逐项匹配，不跨模态升级。",
+    "无事后独立句、概括应验及不明确的前驱均不等于逐项确认，也不等于明确错误。明确反面事实才可登记叙事冲突。",
+    "不将引爻辞及解释或反馈追加细节自动提升为事前具体预测；条件警告和实际行动独立记录。",
+    "不同录文同一事件仅一事件组；现行两站来源关系不明。任何叙事匹配仍非独立前瞻验证。"
+  ],
+  "limits": [
+    "B226已记录主要异文，本轮只新增谓词与反馈状态结构、逐行适用和合成边界检查，不重复计古例或新异文；B271/B308/B309旧结果不重计。",
+    "3源皆电子录文，原页0，无新增独立实物；现行观梅段落未见反馈只限目标录文，不能证明历史未发生。季本牛反馈语义可能暗含屠杀，保留候选，不裁定未杀。",
+    "合成测试为工具层JS检查，非软件测试或历史准确率，未独立Python复核。"
+  ],
+  "next": "B313实读3既有录文、6事件18事件-录文对照行、9合成端点情境及23实际JS检查；观梅缺事后句/季本有事后叙述、枯枝欲伐/实伐、牛买牵目的/杀、邻夜请求/交付、今日总括/逐项分离。B226/B271/B308既有异文不重计。下一轮优先核西林寺、老人、少年、鸡的目标谓词、条件警告、事后反馈与行动干预，比较季本及当轮可读通行录文；核定婚/聘币、烹鸡/同一鸡的层级，禁止以省略为确证反例；不重复既有校勘。早本歌诀及韩国正文仅新合法入口再开，不复跑枚举。失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}

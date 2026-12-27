@@ -1,0 +1,238 @@
+{
+  "schema": "meihua-modern-standard-time-and-daylight-saving-b483",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "28e76657708253f0db8ae84b84273d3eb6735728",
+    "tree": "9cf36f25b12322e0e407aa744356409bc57374ce",
+    "ci": [
+      49552105768,
+      49552105811
+    ]
+  },
+  "basis": [
+    "meihua-time-calendar-evidence-map-b467",
+    "meihua-historical-time-signal-and-receipt-correction-b481",
+    "meihua-primary-page-closed-set-reverification-b482"
+  ],
+  "sources": [
+    "MH-S-0920",
+    "MH-S-0921",
+    "MH-S-0922",
+    "MH-S-0923",
+    "MH-S-0924",
+    "MH-S-0925",
+    "MH-S-0926",
+    "MH-S-0927"
+  ],
+  "questions": [
+    "MH-Q-0064",
+    "MH-Q-0065",
+    "MH-Q-0066"
+  ],
+  "zones": [
+    {
+      "name": "长白",
+      "longitude": 127.5,
+      "expected": 510,
+      "minutes": 510
+    },
+    {
+      "name": "中原",
+      "longitude": 120,
+      "expected": 480,
+      "minutes": 480
+    },
+    {
+      "name": "陇蜀",
+      "longitude": 105,
+      "expected": 420,
+      "minutes": 420
+    },
+    {
+      "name": "回藏",
+      "longitude": 90,
+      "expected": 360,
+      "minutes": 360
+    },
+    {
+      "name": "喀什",
+      "longitude": 82.5,
+      "expected": 330,
+      "minutes": 330
+    }
+  ],
+  "fixtures": [
+    {
+      "clock": 690,
+      "zone": 420,
+      "dst": 60,
+      "longitude": 105,
+      "e": 0,
+      "standard": 630,
+      "mean": 630,
+      "apparent": 630,
+      "branches": [
+        "午",
+        "巳",
+        "巳",
+        "巳"
+      ],
+      "dayOffsets": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "clock": 30,
+      "zone": 480,
+      "dst": 60,
+      "longitude": 120,
+      "e": 0,
+      "standard": -30,
+      "mean": -30,
+      "apparent": -30,
+      "branches": [
+        "子",
+        "子",
+        "子",
+        "子"
+      ],
+      "dayOffsets": [
+        0,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "clock": 785,
+      "zone": 480,
+      "dst": 0,
+      "longitude": 105,
+      "e": -10,
+      "standard": 785,
+      "mean": 725,
+      "apparent": 715,
+      "branches": [
+        "未",
+        "未",
+        "午",
+        "午"
+      ],
+      "dayOffsets": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "clock": 665,
+      "zone": 480,
+      "dst": 0,
+      "longitude": 120,
+      "e": -10,
+      "standard": 665,
+      "mean": 665,
+      "apparent": 655,
+      "branches": [
+        "午",
+        "午",
+        "午",
+        "巳"
+      ],
+      "dayOffsets": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "fixtureScope": "合成钟面分钟，假设近代标准偏移及夏时提前量已知，E人为给定，忽略UT1差；不复原历史日期或实占。",
+  "findings": [
+    {
+      "sources": [
+        "MH-S-0920",
+        "MH-S-0921"
+      ],
+      "note": "1939同卷件，目录日期非施行日期。"
+    },
+    {
+      "sources": [
+        "MH-S-0922"
+      ],
+      "note": "夏时制是制度性钟面提前，不等均时差；未核地方执行。"
+    },
+    {
+      "sources": [
+        "MH-S-0923",
+        "MH-S-0925"
+      ],
+      "note": "1945法规文本经线算术与1946报纸简述有差，不强裁为同一规则。"
+    },
+    {
+      "sources": [
+        "MH-S-0924",
+        "MH-S-0926",
+        "MH-S-0927"
+      ],
+      "note": "公共报时工具及历史研究显示时间源多元；转引未当原报证据。"
+    }
+  ],
+  "limits": [
+    "本轮原图0：公报截图28/29均失败，保留文本层及页眉/跨页疑点",
+    "B482称36幅原页，当前可见前轮工具记录没有对应web原始返回，不能独立确认该计数；作为历史登记而非已核证事实，不撤销原文件或无条件重跑；以前B479/B481同样不在本轮独立重验范围",
+    "没有实际地方实施原件、历史分钟精度、梅花效验或规则裁决",
+    "完整旧NEXT工具层保存，历史任务未逐项人工复读；无本地脚本测试"
+  ],
+  "next": "B484优先继续民国时制的原始法规影像和地方实施证据：国史馆1939卷件原件、1945修订办法独立原页、1936西京日报实际报时文字及1946申报夏时制原报；仅新合法可用入口重开，无法取图则保留文本证据。再按C域三P0查明清地方时刻、官历日期及实际使用；研究地点/年代/人群、标准区与夏时制分离，不据近代制度推裁宋代梅花。B482历史36页计数不作为本轮可核影像证据；当前可见实际原始web回执缺失，既有记录保留待证、不宣称独立验证；只在具体异文、新版本或证据需求触发时定向补取，不重跑全部固定集合。全部旧NEXT、80开放、四P0及软件冻结保留。",
+  "checks": [
+    {
+      "name": "8新增来源唯一",
+      "result": "PASS"
+    },
+    {
+      "name": "5经线换算",
+      "result": "PASS"
+    },
+    {
+      "name": "夏时还原跨支",
+      "result": "PASS"
+    },
+    {
+      "name": "夏时还原跨日",
+      "result": "PASS"
+    },
+    {
+      "name": "地方时与均时差独立",
+      "result": "PASS"
+    },
+    {
+      "name": "均时差跨支",
+      "result": "PASS"
+    },
+    {
+      "name": "四P0开放80问题",
+      "result": "PASS"
+    },
+    {
+      "name": "新增来源引用存在",
+      "result": "PASS"
+    },
+    {
+      "name": "旧NEXT保留",
+      "result": "PASS"
+    },
+    {
+      "name": "旧工作路径保留且无重复",
+      "result": "PASS"
+    },
+    {
+      "name": "活跃批次路径",
+      "result": "PASS"
+    }
+  ]
+}

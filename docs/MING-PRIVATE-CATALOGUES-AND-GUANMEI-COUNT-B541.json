@@ -1,0 +1,152 @@
+{
+  "schema": "meihua-research-audit-b541",
+  "batch": "B541",
+  "date": "2026-12-18",
+  "baseline": {
+    "head": "e5d32e6f36602d8826dc94c41b0d1a911bbbe80c",
+    "tree": "1a8cfb8d9f69d9a315357a996902cfc06b83e472",
+    "ci": [
+      50099024410,
+      50099024383
+    ],
+    "recovery_job": 154465362166,
+    "tree_entries": 1172,
+    "work_paths": 1153,
+    "independent_full_tree": true,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "sources": [
+    "MH-S-1170",
+    "MH-S-1171",
+    "MH-S-1172",
+    "MH-S-1173",
+    "MH-S-1174",
+    "MH-S-1175"
+  ],
+  "records": [
+    {
+      "catalogue": "脉望馆",
+      "title": "觀梅數",
+      "reading": "一本",
+      "layer": "识典录文",
+      "source": "MH-S-0988"
+    },
+    {
+      "catalogue": "脉望馆",
+      "title": "觀梅數",
+      "reading": "十本",
+      "layer": "现代论坛",
+      "source": "MH-S-0009"
+    },
+    {
+      "catalogue": "脉望馆",
+      "title": "觀梅數",
+      "reading": "斗本",
+      "layer": "CTP OCR",
+      "source": "MH-S-1175"
+    },
+    {
+      "catalogue": "脉望馆",
+      "title": "問卜易覽",
+      "reading": "二本",
+      "layer": "识典录文",
+      "source": "MH-S-0988"
+    },
+    {
+      "catalogue": "脉望馆",
+      "title": "問卜易覽",
+      "reading": "一本",
+      "layer": "现代论坛",
+      "source": "MH-S-0009"
+    }
+  ],
+  "rechecks": [
+    {
+      "id": "MH-S-0988",
+      "locator": "turn873086view0 L1340–1390,1437"
+    },
+    {
+      "id": "MH-S-0009",
+      "locator": "turn860442search2"
+    }
+  ],
+  "source_notes": [
+    {
+      "source": "MH-S-1170",
+      "analysis": "搜索索引标明明、不著撰人、上下二卷及卷上经总/易/小学，OCR警告明确。直接打开失败，非正文全读。"
+    },
+    {
+      "source": "MH-S-1171",
+      "analysis": "检索返回卷下道藏类、神仙家类、杂道家类，连缀且明显OCR错误；未读完整卷上/下，不作目标书缺载断言。"
+    },
+    {
+      "source": "MH-S-1172",
+      "analysis": "李廷相家藏目录一卷，清宋犖漫堂钞本，条码176247，已数字化；另述古堂书目钞本182730。不同目录实物，不是术数正文或目标书原页。"
+    },
+    {
+      "source": "MH-S-1173",
+      "analysis": "提取层见按柜层及套、本著录，未标套按一套；梅花、易数、观梅检索未命中，OCR范围与误字不明。截图失败；非目验，不裁缺载。"
+    },
+    {
+      "source": "MH-S-1174",
+      "analysis": "封面提取第三册、目录第二册列近古堂二卷玉简斋来源及341页；目录指向非实际卷页，卷下检索未中，截图失败。"
+    },
+    {
+      "source": "MH-S-1175",
+      "analysis": "OCR作觀梅數斗本，附近亦多乱码；与识典一本及论坛十本并置，斗字不能直接定十或一，未核原叶。非独立明代实物。"
+    }
+  ],
+  "images": {
+    "catalogue_scan_pages": 0,
+    "target_technical_text_pages": 0
+  },
+  "checks": [
+    {
+      "name": "baseline",
+      "pass": true
+    },
+    {
+      "name": "source_ids",
+      "pass": true
+    },
+    {
+      "name": "source_urls",
+      "pass": true
+    },
+    {
+      "name": "question_count",
+      "pass": true
+    },
+    {
+      "name": "p0",
+      "pass": true
+    },
+    {
+      "name": "paths",
+      "pass": true
+    },
+    {
+      "name": "next_preserved",
+      "pass": true
+    },
+    {
+      "name": "readings_preserved",
+      "pass": true
+    },
+    {
+      "name": "no_image_claim",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "完整NEXT机器继承，未逐历史项人工审读；B540旧外证未全面复验。",
+    "检索索引及OCR不是原页；未取得实体流转或目标正文。",
+    "未定作者、成书、同一版本、直接传承或效验。"
+  ],
+  "next": "B542按B508广度框架转Q0026或Q0021低覆盖历史源流主题，先核B515及B533–535和现有来源，选择有新公开原典的具体线索；书目仅在近古堂卷上、李氏目原页、脉望馆一/十/斗及问卜一/二原页、钱氏目标实体流转或独立观梅复合题正文取得时重开。保留也是园卷次、与/引、范围数六八异文、述古堂原页、四P0及全部旧未决；软件冻结及私人边界不变。"
+}

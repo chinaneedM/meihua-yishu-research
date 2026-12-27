@@ -1,0 +1,138 @@
+{
+  "schema": "meihua-prospective-time-anchor-tests-r1",
+  "batch": "B1038",
+  "status": "defined_for_exact_head_ci",
+  "script": "scripts/audit-prospective-time-anchors-b1038.py",
+  "expected_total": 46,
+  "planned_checks": [
+    "schema_optional_time_anchors",
+    "schema_optional_selected_ids",
+    "schema_anchor_required_fields",
+    "schema_cross_field_pairing",
+    "schema_partial_local_not_rfc3339",
+    "legacy_template_no_migration",
+    "template_valid_without_extension",
+    "empty_extension_arrays_pass",
+    "selected_anchor_record_pass",
+    "animal_birth_purchase_separate",
+    "object_origins_separate",
+    "sound_event_observation_separate",
+    "remote_send_receive_separate",
+    "plum_trigger_cast_target_separate",
+    "peony_question_cast_response_separate",
+    "season_hour_raw_preserved",
+    "relative_horizon_raw_preserved",
+    "missing_selection_rejected",
+    "missing_anchors_rejected",
+    "unknown_selected_id_rejected",
+    "duplicate_anchor_id_rejected",
+    "duplicate_selected_id_rejected",
+    "target_event_not_selectable",
+    "result_first_known_not_selectable",
+    "recorded_not_selectable",
+    "date_time_method_requires_selection",
+    "selected_requires_mapping_policy",
+    "invalid_precision_rejected",
+    "normalized_precision_mismatch_rejected",
+    "invalid_gregorian_date_rejected",
+    "normalized_requires_calendar_basis",
+    "raw_basis_with_gregorian_normalization_passes",
+    "local_wall_time_has_no_offset_suffix",
+    "invalid_utc_offset_rejected",
+    "offset_requires_time_precision",
+    "dst_fold_requires_zone_and_time",
+    "unknown_iana_zone_rejected",
+    "dst_gap_rejected",
+    "dst_fold_choice_required",
+    "dst_fold0_passes",
+    "dst_fold1_passes",
+    "zone_offset_mismatch_rejected",
+    "frozen_anchor_mutation_detected",
+    "no_default_clock_source",
+    "synthetic_only_no_predictive_validation",
+    "planned_check_manifest_matches_script"
+  ],
+  "fixture_matrix": [
+    {
+      "id": "animal_lifecycle",
+      "anchors": [
+        "object_birth",
+        "object_purchase"
+      ],
+      "selected": [
+        "object_birth"
+      ],
+      "assertion": "出生与初次置买分开；出生可为年月日时，置买不补时。"
+    },
+    {
+      "id": "static_object_origins",
+      "anchors": [
+        "house_construction_start",
+        "tree_planting",
+        "object_completed_or_placed"
+      ],
+      "selected": [
+        "house_construction_start"
+      ],
+      "assertion": "屋宅初创、树木初植、器物置成分别记录。"
+    },
+    {
+      "id": "sound",
+      "anchors": [
+        "event_occurrence",
+        "first_observed"
+      ],
+      "selected": [],
+      "assertion": "声音发生与占者首次听见分开；是否入数由方法决定。"
+    },
+    {
+      "id": "remote_message",
+      "anchors": [
+        "message_sent",
+        "message_received"
+      ],
+      "selected": [],
+      "assertion": "发送者与接收者时间分开；不默认选择其中之一。"
+    },
+    {
+      "id": "plum_observation",
+      "anchors": [
+        "event_occurrence",
+        "casting_started",
+        "target_event"
+      ],
+      "selected": [
+        "casting_started"
+      ],
+      "assertion": "雀坠枝触发、年月日时输入、明日晚目标事件不互换。"
+    },
+    {
+      "id": "peony",
+      "anchors": [
+        "question_formed",
+        "casting_started",
+        "target_event"
+      ],
+      "selected": [
+        "casting_started"
+      ],
+      "assertion": "客问、卯时输入、明日午时响应期限分开。"
+    },
+    {
+      "id": "incomplete_time",
+      "anchors": [
+        "event_occurrence",
+        "target_event"
+      ],
+      "selected": [],
+      "assertion": "冬夕酉时、明日午时保留原文，不制造完整时间戳。"
+    }
+  ],
+  "data_boundary": {
+    "synthetic_only": true,
+    "real_case_data_collected": false,
+    "new_predictive_validation": 0,
+    "new_historical_sources": 0,
+    "production_software_changed": false
+  }
+}

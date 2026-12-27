@@ -1,0 +1,4929 @@
+{
+  "schema": "MH-DISEASE-THREE-WITNESS-COLLATION-B951-V1",
+  "batch": "B951",
+  "recorded_on": "2026-12-26",
+  "timezone": "Asia/Shanghai",
+  "status": "full_principal_text_range_collated_with_declared_uncertainties",
+  "baseline": {
+    "head": "8ce1a108758e014e03a55f402daae7b5fa776a4d",
+    "tree": "88d6253dd328bce8cc51a3aea83d17fd6b6627d7",
+    "state_blob": "f1847c8da11e201a871d52712fe1ba6d7f84f143",
+    "previous_audit": "docs/LOST-OBJECT-THREE-WITNESS-COLLATION-B950.json",
+    "open_PRs": 0,
+    "exact_main_push_checks": [
+      {
+        "run_id": 51901001734,
+        "workflow": "Exact-head context recovery",
+        "conclusion": "success"
+      },
+      {
+        "run_id": 51901001042,
+        "workflow": "structure_and_browser",
+        "conclusion": "success"
+      }
+    ],
+    "checks_apply_to_baseline_only": true
+  },
+  "startup": {
+    "protocol_complete_read_bytes": 4025,
+    "r5_packet_bytes": 2827,
+    "r5_result": "PASS",
+    "no_full_state_or_progress_dump": true,
+    "p0_ids_kept_open": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "scope": "三册疾病原题、全文主字范围、药医及服药语句、转归与期候、鬼神段及上下接缝；不是所有疑字和训点的终校。",
+  "summary": "B951完成NDL43–44、九州43–44、庆应34–35疾病主文全范围对校（22/22/18列）；药医、服药与痊危期候分层，18疑槽和全训点未决保留。6幅旧图、3旧来源，无新增来源/案例/规则/页覆盖；4 P0与软件冻结保持。",
+  "counts": {
+    "registered_witnesses": 3,
+    "current_unique_image_pages_read": 6,
+    "principal_columns_by_witness": {
+      "ndl": 22,
+      "kyushu": 22,
+      "keio": 18
+    },
+    "principal_columns_total": 62,
+    "new_network_image_downloads": 2,
+    "cached_previous_batch_images_reused": 2,
+    "same_session_pdf_reused": 1,
+    "pdf_physical_pages_newly_rendered": 2,
+    "new_network_metadata_downloads": 1,
+    "derived_images": 48,
+    "unresolved_slots_by_witness": {
+      "ndl": 3,
+      "kyushu": 3,
+      "keio": 12
+    },
+    "unresolved_working_slots_total": 18,
+    "keio_main_annotation_layer_issues_included_in_slots": 2,
+    "new_historical_page_coverage": 0,
+    "new_sources": 0,
+    "updated_sources": 3,
+    "new_questions": 0,
+    "updated_questions": 2,
+    "new_rules": 0,
+    "new_cases": 0,
+    "predictive_trials": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "old_formal_or_synthetic_calculations_rerun": false
+  },
+  "transcription_policy": {
+    "prints": [
+      "直接按可見主要字列錄；不補通行本、異本或語義預期的字。",
+      "□是單一主字疑槽；每一□與本冊uncertain_slots一一對應，accepted_reading一律null。",
+      "列串不另加現代標點。｜只標圖面列界，不是原書正文。",
+      "傳統用字／可辨字形如証、尅、㐫、离、温、炁、恠、没保留；有索引說明但不默改。",
+      "本輪是古籍文本研究，不作醫療建議、驗效或生死應期結論。"
+    ],
+    "keio": [
+      "Read only the displayed facsimile derived from the verified local PDF. No outside transcription was used to fill words.",
+      "Columns proceed right-to-left within each half; 34 left 10 continues to 35 right 1; 35 right 10 continues to 35 left 1.",
+      "Main text is recorded without supplied punctuation. Visible 体 and 克 are not normalized to 體 and 剋. Some graph variants are represented by their nearest readable Unicode forms; this is not a paleographic facsimile of strokes.",
+      "A square marks one unresolved glyph-sized position. All such positions have candidates and accepted_reading:null. Some compressed central ink still has unresolved main/annotation layering.",
+      "Red marks, small black kunten and a readable black margin note are kept in separate layers. All kunten have NOT been individually fully transcribed.",
+      "Medical, prognostic and spirit terminology is treated only as historical text, never as diagnosis, treatment or an effectiveness claim."
+    ],
+    "working_count_warning": "□是未定工作槽；庆应两处缩写主/旁层级未定，工作字位数不是已确定原字总数。异体、温/溫、离/離、証/證、体/體按本次图读编码，不作笔画级同一声明。"
+  },
+  "witness_sections": [
+    {
+      "key": "ndl",
+      "source_id": "MH-S-2418",
+      "witness_name": "NDL pid14488297",
+      "physical_pages": [
+        43,
+        44
+      ],
+      "heading": {
+        "locus": "43L5",
+        "main_text": "疾病占第十五",
+        "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-43-left.jpg",
+        "side_layer": {
+          "visible": true,
+          "complete_transcription": false,
+          "status": "題旁小假名與細點未全錄，未混入題名。"
+        }
+      },
+      "columns": [
+        {
+          "locator": "43L6",
+          "main_reading": "凡占疾病以體爲病人用爲病証體卦宜旺不宜衰",
+          "main_reading_with_slot_ids": "凡占疾病以體爲病人用爲病証體卦宜旺不宜衰",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-43-left.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "43L7",
+          "main_reading": "體宜逢生不宜逢尅用宜生體不宜尅體是故體尅",
+          "main_reading_with_slot_ids": "體宜逢生不宜逢尅用宜生體不宜尅體是故體尅",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-43-left.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "43L8",
+          "main_reading": "用則病易安體生用則病難愈體尅用者服藥有效",
+          "main_reading_with_slot_ids": "用則病易安體生用則病難愈體尅用者服藥有效",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-43-left.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "43L9",
+          "main_reading": "用尅體者服藥罔功體逢尅而乘旺猶或庶幾體遇",
+          "main_reading_with_slot_ids": "用尅體者服藥罔功體逢尅而乘旺猶或庶幾體遇",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-43-left.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "43L10",
+          "main_reading": "尅而更衰斷無存日體用比和疾病安妥欲識㐫中",
+          "main_reading_with_slot_ids": "尅而更衰斷無存日體用比和疾病安妥欲識㐫中",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-43-left.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "43L11",
+          "main_reading": "有救生體之卦存焉欲究和平之候生體之卦決之",
+          "main_reading_with_slot_ids": "有救生體之卦存焉欲究和平之候生體之卦決之",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-43-left.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "43L12",
+          "main_reading": "欲詳危厄之期尅體之卦定之欲論藥醫之屬當審",
+          "main_reading_with_slot_ids": "欲詳危厄之期尅體之卦定之欲論藥醫之屬當審",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-43-left.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R1",
+          "main_reading": "生體之卦如离卦生體宜服熱藥坎卦生體宜服冷",
+          "main_reading_with_slot_ids": "生體之卦如离卦生體宜服熱藥坎卦生體宜服冷",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r1-r6.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R2",
+          "main_reading": "劑坤艮用温補乾兌用涼藥又有信鬼神之說雖非",
+          "main_reading_with_slot_ids": "劑坤艮用温補乾兌用涼藥又有信鬼神之說雖非",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r1-r6.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R3",
+          "main_reading": "易理然不可謂易道不該惟以理推之如卦有尅體",
+          "main_reading_with_slot_ids": "易理然不可謂易道不該惟以理推之如卦有尅體",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r1-r6.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R4",
+          "main_reading": "者即可測其鬼神矣故乾卦尅體主西北之神或刀",
+          "main_reading_with_slot_ids": "者即可測其鬼神矣故乾卦尅體主西北之神或刀",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r1-r6.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R5",
+          "main_reading": "□之鬼或是天行時炁或稱王□邪神坤卦則是西",
+          "main_reading_with_slot_ids": "〔MH-S-2418-44R5-1〕之鬼或是天行時炁或稱王〔MH-S-2418-44R5-13〕邪神坤卦則是西",
+          "slot_ids_in_order": [
+            "MH-S-2418-44R5-1",
+            "MH-S-2418-44R5-13"
+          ],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r1-r6.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R6",
+          "main_reading": "南方之神或曠野之鬼或連親之陰鬼或本社之土",
+          "main_reading_with_slot_ids": "南方之神或曠野之鬼或連親之陰鬼或本社之土",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r1-r6.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R7",
+          "main_reading": "神或有犯於方隅或無主之□祟震卦則是東方之",
+          "main_reading_with_slot_ids": "神或有犯於方隅或無主之〔MH-S-2418-44R7-12〕祟震卦則是東方之",
+          "slot_ids_in_order": [
+            "MH-S-2418-44R7-12"
+          ],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r7-r12.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R8",
+          "main_reading": "鬼或木下之神或妖恠百端或影響時現巽卦則是",
+          "main_reading_with_slot_ids": "鬼或木下之神或妖恠百端或影響時現巽卦則是",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r7-r12.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R9",
+          "main_reading": "東南之鬼或於山林之神或自縊殘生或枷鎖致命",
+          "main_reading_with_slot_ids": "東南之鬼或於山林之神或自縊殘生或枷鎖致命",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r7-r12.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R10",
+          "main_reading": "坎卦則是北方之鬼或爲水畔之神或没溺而亡或",
+          "main_reading_with_slot_ids": "坎卦則是北方之鬼或爲水畔之神或没溺而亡或",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r7-r12.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R11",
+          "main_reading": "血病而没离卦則是南方之鬼或勇猛之神或有犯",
+          "main_reading_with_slot_ids": "血病而没离卦則是南方之鬼或勇猛之神或有犯",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r7-r12.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R12",
+          "main_reading": "於竈司或得愆於香火或經焚燒之鬼或因熱病而",
+          "main_reading_with_slot_ids": "於竈司或得愆於香火或經焚燒之鬼或因熱病而",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r7-r12.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44L1",
+          "main_reading": "艮卦則東北方之神或山林之祟或山魈木魅或土",
+          "main_reading_with_slot_ids": "艮卦則東北方之神或山林之祟或山魈木魅或土",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-left-end.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44L2",
+          "main_reading": "怪石精兌卦則西方之神或陣亡之鬼或疾病而終",
+          "main_reading_with_slot_ids": "怪石精兌卦則西方之神或陣亡之鬼或疾病而終",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-left-end.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44L3",
+          "main_reading": "命或刎頸而殘生如無尅體之卦不必論也",
+          "main_reading_with_slot_ids": "命或刎頸而殘生如無尅體之卦不必論也",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-left-end.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        }
+      ],
+      "principal_column_count": 22,
+      "working_glyph_positions_including_slots": 437,
+      "continuous_main_reading_with_slots": "凡占疾病以體爲病人用爲病証體卦宜旺不宜衰體宜逢生不宜逢尅用宜生體不宜尅體是故體尅用則病易安體生用則病難愈體尅用者服藥有效用尅體者服藥罔功體逢尅而乘旺猶或庶幾體遇尅而更衰斷無存日體用比和疾病安妥欲識㐫中有救生體之卦存焉欲究和平之候生體之卦決之欲詳危厄之期尅體之卦定之欲論藥醫之屬當審生體之卦如离卦生體宜服熱藥坎卦生體宜服冷劑坤艮用温補乾兌用涼藥又有信鬼神之說雖非易理然不可謂易道不該惟以理推之如卦有尅體者即可測其鬼神矣故乾卦尅體主西北之神或刀□之鬼或是天行時炁或稱王□邪神坤卦則是西南方之神或曠野之鬼或連親之陰鬼或本社之土神或有犯於方隅或無主之□祟震卦則是東方之鬼或木下之神或妖恠百端或影響時現巽卦則是東南之鬼或於山林之神或自縊殘生或枷鎖致命坎卦則是北方之鬼或爲水畔之神或没溺而亡或血病而没离卦則是南方之鬼或勇猛之神或有犯於竈司或得愆於香火或經焚燒之鬼或因熱病而艮卦則東北方之神或山林之祟或山魈木魅或土怪石精兌卦則西方之神或陣亡之鬼或疾病而終命或刎頸而殘生如無尅體之卦不必論也",
+      "seams": [
+        {
+          "kind": "upper_topic_boundary",
+          "prior_locus": "43L3–L4",
+          "prior_visible_end": "或廢池缺沼之｜際",
+          "heading_locus": "43L5",
+          "heading": "疾病占第十五",
+          "body_begins_locus": "43L6",
+          "body_begins": "凡占疾病以體爲病人",
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-43-left.jpg"
+        },
+        {
+          "kind": "page_transition",
+          "from_locus": "43L12",
+          "from_end": "欲論藥醫之屬當審",
+          "to_locus": "44R1",
+          "to_start": "生體之卦如离卦生體",
+          "joined_boundary": "當審｜生體之卦",
+          "evidence_images": [
+            "/workspace/scratch/50947910189f/research-b951/prints/ndl-43-left.jpg",
+            "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r1-r6.jpg"
+          ]
+        },
+        {
+          "kind": "half_page_transition",
+          "from_locus": "44R12",
+          "from_end": "或因熱病而",
+          "to_locus": "44L1",
+          "to_start": "艮卦則東北方之神",
+          "joined_boundary": "或因熱病而｜艮卦則東北方之神",
+          "editorial_rule": "照版保留；而後不補亡／終，則後不補是。",
+          "evidence_images": [
+            "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r7-r12.jpg",
+            "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-left-end.jpg"
+          ]
+        },
+        {
+          "kind": "lower_topic_boundary",
+          "from_locus": "44L3",
+          "from_end": "如無尅體之卦不必論也",
+          "last_main_character": "也",
+          "next_heading_locus": "44L4",
+          "next_heading": "官訟占第十六",
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-left-end.jpg"
+        }
+      ],
+      "graph_and_lexical_notes": [
+        {
+          "locus": "43L6",
+          "reading": "証",
+          "context": "用爲病証",
+          "note": "保留言旁証，不改寫症。"
+        },
+        {
+          "locus": "43L10",
+          "reading": "㐫",
+          "context": "欲識㐫中｜有救",
+          "note": "用㐫標記此處頂亠、下凶的可見舊字形；通常索引可對應凶。本輪不讀危。",
+          "detail_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-43-l10-bottom-detail.jpg"
+        },
+        {
+          "locus": "43L11",
+          "reading": "欲究和平之候",
+          "note": "究字及和平之候按本冊讀；不借別傳本替換曉、痊等詞。"
+        },
+        {
+          "locus": "43L12",
+          "reading": "藥醫",
+          "context": "欲論藥醫之屬",
+          "note": "保留原字序，不倒為醫藥。"
+        },
+        {
+          "locus": "44R1/44R11",
+          "reading": "离",
+          "note": "保留离字形，不一律改作離。"
+        },
+        {
+          "locus": "44R2",
+          "reading": "温補",
+          "note": "温字按圖列錄；不為現代正字表統一。"
+        },
+        {
+          "locus": "44R5",
+          "reading": "炁、王",
+          "context": "時炁或稱王□邪神",
+          "note": "兩字由局部圖核見；不改氣／正。",
+          "detail_image": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r5-middle-detail.jpg"
+        },
+        {
+          "locus": "44R6",
+          "reading": "連親之陰鬼",
+          "note": "陰鬼二字可辨，未改為眷屬。"
+        },
+        {
+          "locus": "44R8/44L2",
+          "reading": "妖恠／怪石精",
+          "note": "恠與怪分別保留：前者右部在，後者右部圣，不統一。"
+        },
+        {
+          "locus": "44R7/44L1",
+          "reading": "祟",
+          "note": "兩處末字按出、示構形辨為祟；44R7前一字另留疑槽。"
+        },
+        {
+          "locus": "44R10/44R11",
+          "reading": "没",
+          "context": "没溺而亡／血病而没",
+          "note": "右部近殳的没形按版錄，未規整作沒。"
+        },
+        {
+          "locus": "all body",
+          "reading": "尅",
+          "note": "尅字族保留，不統一為克或剋。"
+        }
+      ],
+      "legibility_limitations": [
+        "NDL黑白圖主字多可辨，仍有刻字與印痕造成的疑槽。",
+        "44R1离卦／生體附近有環狀淡痕，成因未定，未當作主字或校改字。",
+        "全部細小訓點、送假名及返讀標記未全錄；main_text只含主要漢字列與顯式疑槽。"
+      ],
+      "unresolved_slot_count": 3
+    },
+    {
+      "key": "kyushu",
+      "source_id": "MH-S-2416",
+      "witness_name": "九州 item7390498",
+      "physical_pages": [
+        43,
+        44
+      ],
+      "heading": {
+        "locus": "43L5",
+        "main_text": "疾病占第十五",
+        "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-43-left.jpg",
+        "side_layer": {
+          "visible": true,
+          "complete_transcription": false,
+          "status": "題旁小假名與細點未全錄，未混入題名。"
+        }
+      },
+      "columns": [
+        {
+          "locator": "43L6",
+          "main_reading": "凡占疾病以體爲病人用爲病証體卦宜旺不宜衰",
+          "main_reading_with_slot_ids": "凡占疾病以體爲病人用爲病証體卦宜旺不宜衰",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-43-left.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "43L7",
+          "main_reading": "體宜逢生不宜逢尅用宜生體不宜尅體是故體尅",
+          "main_reading_with_slot_ids": "體宜逢生不宜逢尅用宜生體不宜尅體是故體尅",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-43-left.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "43L8",
+          "main_reading": "用則病易安體生用則病難愈體尅用者服藥有效",
+          "main_reading_with_slot_ids": "用則病易安體生用則病難愈體尅用者服藥有效",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-43-left.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "43L9",
+          "main_reading": "用尅體者服藥罔功體逢尅而乘旺猶或庶幾體遇",
+          "main_reading_with_slot_ids": "用尅體者服藥罔功體逢尅而乘旺猶或庶幾體遇",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-43-left.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "43L10",
+          "main_reading": "尅而更衰斷無存日體用比和疾病安妥欲識㐫中",
+          "main_reading_with_slot_ids": "尅而更衰斷無存日體用比和疾病安妥欲識㐫中",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-43-left.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "43L11",
+          "main_reading": "有救生體之卦存焉欲究和平之候生體之卦決之",
+          "main_reading_with_slot_ids": "有救生體之卦存焉欲究和平之候生體之卦決之",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-43-left.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "43L12",
+          "main_reading": "欲詳危厄之期尅體之卦定之欲論藥醫之屬當審",
+          "main_reading_with_slot_ids": "欲詳危厄之期尅體之卦定之欲論藥醫之屬當審",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-43-left.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R1",
+          "main_reading": "生體之卦如离卦生體宜服熱藥坎卦生體宜服冷",
+          "main_reading_with_slot_ids": "生體之卦如离卦生體宜服熱藥坎卦生體宜服冷",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r1-r6.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R2",
+          "main_reading": "劑坤艮用温補乾兌用涼藥又有信鬼神之說雖非",
+          "main_reading_with_slot_ids": "劑坤艮用温補乾兌用涼藥又有信鬼神之說雖非",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r1-r6.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R3",
+          "main_reading": "易理然不可謂易道不該惟以理推之如卦有尅體",
+          "main_reading_with_slot_ids": "易理然不可謂易道不該惟以理推之如卦有尅體",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r1-r6.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R4",
+          "main_reading": "者即可測其鬼神矣故乾卦尅體主西北之神或刀",
+          "main_reading_with_slot_ids": "者即可測其鬼神矣故乾卦尅體主西北之神或刀",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r1-r6.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R5",
+          "main_reading": "□之鬼或是天行時炁或稱王□邪神坤卦則是西",
+          "main_reading_with_slot_ids": "〔MH-S-2416-44R5-1〕之鬼或是天行時炁或稱王〔MH-S-2416-44R5-13〕邪神坤卦則是西",
+          "slot_ids_in_order": [
+            "MH-S-2416-44R5-1",
+            "MH-S-2416-44R5-13"
+          ],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r1-r6.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R6",
+          "main_reading": "南方之神或曠野之鬼或連親之陰鬼或本社之土",
+          "main_reading_with_slot_ids": "南方之神或曠野之鬼或連親之陰鬼或本社之土",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r1-r6.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R7",
+          "main_reading": "神或有犯於方隅或無主之□祟震卦則是東方之",
+          "main_reading_with_slot_ids": "神或有犯於方隅或無主之〔MH-S-2416-44R7-12〕祟震卦則是東方之",
+          "slot_ids_in_order": [
+            "MH-S-2416-44R7-12"
+          ],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r7-r12.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R8",
+          "main_reading": "鬼或木下之神或妖恠百端或影響時現巽卦則是",
+          "main_reading_with_slot_ids": "鬼或木下之神或妖恠百端或影響時現巽卦則是",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r7-r12.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R9",
+          "main_reading": "東南之鬼或於山林之神或自縊殘生或枷鎖致命",
+          "main_reading_with_slot_ids": "東南之鬼或於山林之神或自縊殘生或枷鎖致命",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r7-r12.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R10",
+          "main_reading": "坎卦則是北方之鬼或爲水畔之神或没溺而亡或",
+          "main_reading_with_slot_ids": "坎卦則是北方之鬼或爲水畔之神或没溺而亡或",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r7-r12.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R11",
+          "main_reading": "血病而没离卦則是南方之鬼或勇猛之神或有犯",
+          "main_reading_with_slot_ids": "血病而没离卦則是南方之鬼或勇猛之神或有犯",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r7-r12.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44R12",
+          "main_reading": "於竈司或得愆於香火或經焚燒之鬼或因熱病而",
+          "main_reading_with_slot_ids": "於竈司或得愆於香火或經焚燒之鬼或因熱病而",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r7-r12.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44L1",
+          "main_reading": "艮卦則東北方之神或山林之祟或山魈木魅或土",
+          "main_reading_with_slot_ids": "艮卦則東北方之神或山林之祟或山魈木魅或土",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-left-end.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44L2",
+          "main_reading": "怪石精兌卦則西方之神或陣亡之鬼或疾病而終",
+          "main_reading_with_slot_ids": "怪石精兌卦則西方之神或陣亡之鬼或疾病而終",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-left-end.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        },
+        {
+          "locator": "44L3",
+          "main_reading": "命或刎頸而殘生如無尅體之卦不必論也",
+          "main_reading_with_slot_ids": "命或刎頸而殘生如無尅體之卦不必論也",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-left-end.jpg",
+          "side_layer": {
+            "visible": true,
+            "classification": [
+              "small kana / reading or inflection annotations beside main characters",
+              "return-reading marks and small punctuation-like signs"
+            ],
+            "complete_transcription": false,
+            "transcription": null,
+            "status": "本列附隨小字、レ形／一二形等訓點可見；未逐點逐字錄全，全部排除於主文串及主字計數。"
+          }
+        }
+      ],
+      "principal_column_count": 22,
+      "working_glyph_positions_including_slots": 437,
+      "continuous_main_reading_with_slots": "凡占疾病以體爲病人用爲病証體卦宜旺不宜衰體宜逢生不宜逢尅用宜生體不宜尅體是故體尅用則病易安體生用則病難愈體尅用者服藥有效用尅體者服藥罔功體逢尅而乘旺猶或庶幾體遇尅而更衰斷無存日體用比和疾病安妥欲識㐫中有救生體之卦存焉欲究和平之候生體之卦決之欲詳危厄之期尅體之卦定之欲論藥醫之屬當審生體之卦如离卦生體宜服熱藥坎卦生體宜服冷劑坤艮用温補乾兌用涼藥又有信鬼神之說雖非易理然不可謂易道不該惟以理推之如卦有尅體者即可測其鬼神矣故乾卦尅體主西北之神或刀□之鬼或是天行時炁或稱王□邪神坤卦則是西南方之神或曠野之鬼或連親之陰鬼或本社之土神或有犯於方隅或無主之□祟震卦則是東方之鬼或木下之神或妖恠百端或影響時現巽卦則是東南之鬼或於山林之神或自縊殘生或枷鎖致命坎卦則是北方之鬼或爲水畔之神或没溺而亡或血病而没离卦則是南方之鬼或勇猛之神或有犯於竈司或得愆於香火或經焚燒之鬼或因熱病而艮卦則東北方之神或山林之祟或山魈木魅或土怪石精兌卦則西方之神或陣亡之鬼或疾病而終命或刎頸而殘生如無尅體之卦不必論也",
+      "seams": [
+        {
+          "kind": "upper_topic_boundary",
+          "prior_locus": "43L3–L4",
+          "prior_visible_end": "或廢池缺沼之｜際",
+          "heading_locus": "43L5",
+          "heading": "疾病占第十五",
+          "body_begins_locus": "43L6",
+          "body_begins": "凡占疾病以體爲病人",
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-43-left.jpg"
+        },
+        {
+          "kind": "page_transition",
+          "from_locus": "43L12",
+          "from_end": "欲論藥醫之屬當審",
+          "to_locus": "44R1",
+          "to_start": "生體之卦如离卦生體",
+          "joined_boundary": "當審｜生體之卦",
+          "evidence_images": [
+            "/workspace/scratch/50947910189f/research-b951/prints/kyushu-43-left.jpg",
+            "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r1-r6.jpg"
+          ]
+        },
+        {
+          "kind": "half_page_transition",
+          "from_locus": "44R12",
+          "from_end": "或因熱病而",
+          "to_locus": "44L1",
+          "to_start": "艮卦則東北方之神",
+          "joined_boundary": "或因熱病而｜艮卦則東北方之神",
+          "editorial_rule": "照版保留；而後不補亡／終，則後不補是。",
+          "evidence_images": [
+            "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r7-r12.jpg",
+            "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-left-end.jpg"
+          ]
+        },
+        {
+          "kind": "lower_topic_boundary",
+          "from_locus": "44L3",
+          "from_end": "如無尅體之卦不必論也",
+          "last_main_character": "也",
+          "next_heading_locus": "44L4",
+          "next_heading": "官訟占第十六",
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-left-end.jpg"
+        }
+      ],
+      "graph_and_lexical_notes": [
+        {
+          "locus": "43L6",
+          "reading": "証",
+          "context": "用爲病証",
+          "note": "保留言旁証，不改寫症。"
+        },
+        {
+          "locus": "43L10",
+          "reading": "㐫",
+          "context": "欲識㐫中｜有救",
+          "note": "用㐫標記此處頂亠、下凶的可見舊字形；通常索引可對應凶。本輪不讀危。",
+          "detail_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-43-l10-bottom-detail.jpg"
+        },
+        {
+          "locus": "43L11",
+          "reading": "欲究和平之候",
+          "note": "究字及和平之候按本冊讀；不借別傳本替換曉、痊等詞。"
+        },
+        {
+          "locus": "43L12",
+          "reading": "藥醫",
+          "context": "欲論藥醫之屬",
+          "note": "保留原字序，不倒為醫藥。"
+        },
+        {
+          "locus": "44R1/44R11",
+          "reading": "离",
+          "note": "保留离字形，不一律改作離。"
+        },
+        {
+          "locus": "44R2",
+          "reading": "温補",
+          "note": "温字按圖列錄；不為現代正字表統一。"
+        },
+        {
+          "locus": "44R5",
+          "reading": "炁、王",
+          "context": "時炁或稱王□邪神",
+          "note": "兩字由局部圖核見；不改氣／正。",
+          "detail_image": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r5-middle-detail.jpg"
+        },
+        {
+          "locus": "44R6",
+          "reading": "連親之陰鬼",
+          "note": "陰鬼二字可辨，未改為眷屬。"
+        },
+        {
+          "locus": "44R8/44L2",
+          "reading": "妖恠／怪石精",
+          "note": "恠與怪分別保留：前者右部在，後者右部圣，不統一。"
+        },
+        {
+          "locus": "44R7/44L1",
+          "reading": "祟",
+          "note": "兩處末字按出、示構形辨為祟；44R7前一字另留疑槽。"
+        },
+        {
+          "locus": "44R10/44R11",
+          "reading": "没",
+          "context": "没溺而亡／血病而没",
+          "note": "右部近殳的没形按版錄，未規整作沒。"
+        },
+        {
+          "locus": "all body",
+          "reading": "尅",
+          "note": "尅字族保留，不統一為克或剋。"
+        }
+      ],
+      "legibility_limitations": [
+        "九州色圖部分墨淡、透印、摺痕與局部污色影響字形；未以NDL直接填其疑字。",
+        "43L5題旁可見離開主字的勾形／弧形痕，44R5稱附近有色點；未判作者、年代或印寫層，亦未充正文。",
+        "全部細小訓點、送假名及返讀標記未全錄；main_text只含主要漢字列與顯式疑槽。"
+      ],
+      "unresolved_slot_count": 3
+    },
+    {
+      "key": "keio",
+      "source_id": "MH-S-0036",
+      "alias_not_additional_witness": "1290",
+      "witness_name": "慶應義塾図書館 132X@32/4@1",
+      "physical_pages": [
+        34,
+        35
+      ],
+      "heading": {
+        "physical_page": 34,
+        "side": "left",
+        "column_from_right": 9,
+        "main_text": "疾病占第十六",
+        "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-34-left09-10.png",
+        "red_open_circle_before_title": true,
+        "locator": "34L9"
+      },
+      "columns": [
+        {
+          "locator": "34L10",
+          "original_locator": "34-L10",
+          "main_reading": "凡占疾病以体爲病人用病證体卦宜旺不宜衰体宜逢生不",
+          "main_reading_with_slot_ids": "凡占疾病以体爲病人用病證体卦宜旺不宜衰体宜逢生不",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-34-left09-10.png",
+          "pdf_bbox_approx": [
+            35,
+            80,
+            105,
+            730
+          ],
+          "side_layer": {
+            "complete_transcription": false,
+            "note": "red marks and small black kunten are not silently merged; see annotations"
+          }
+        },
+        {
+          "locator": "35R1",
+          "original_locator": "35-R01",
+          "main_reading": "宜逢克用宜生体不宜克体□故体克用則□易安体□用則",
+          "main_reading_with_slot_ids": "宜逢克用宜生体不宜克体〔K35-R01-a〕故体克用則〔K35-R01-b〕易安体〔K35-R01-c〕用則",
+          "slot_ids_in_order": [
+            "K35-R01-a",
+            "K35-R01-b",
+            "K35-R01-c"
+          ],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right01-05.png",
+          "pdf_bbox_approx": [
+            975,
+            80,
+            1040,
+            730
+          ],
+          "side_layer": {
+            "complete_transcription": false,
+            "note": "red marks and small black kunten are not silently merged; see annotations"
+          }
+        },
+        {
+          "locator": "35R2",
+          "original_locator": "35-R02",
+          "main_reading": "病難愈用生体者服藥有功用克体者服藥□功体逢克而逢",
+          "main_reading_with_slot_ids": "病難愈用生体者服藥有功用克体者服藥〔K35-R02-a〕功体逢克而逢",
+          "slot_ids_in_order": [
+            "K35-R02-a"
+          ],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right01-05.png",
+          "pdf_bbox_approx": [
+            930,
+            80,
+            978,
+            730
+          ],
+          "side_layer": {
+            "complete_transcription": false,
+            "note": "red marks and small black kunten are not silently merged; see annotations"
+          }
+        },
+        {
+          "locator": "35R3",
+          "original_locator": "35-R03",
+          "main_reading": "旺猶或庶□体遇克而更衰斷无存日体用比和疾病安欲",
+          "main_reading_with_slot_ids": "旺猶或庶〔K35-R03-a〕体遇克而更衰斷无存日体用比和疾病安欲",
+          "slot_ids_in_order": [
+            "K35-R03-a"
+          ],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right01-05.png",
+          "pdf_bbox_approx": [
+            885,
+            80,
+            935,
+            730
+          ],
+          "side_layer": {
+            "complete_transcription": false,
+            "note": "red marks and small black kunten are not silently merged; see annotations"
+          }
+        },
+        {
+          "locator": "35R4",
+          "original_locator": "35-R04",
+          "main_reading": "識凶中有救生体之卦存乎欲曉和平之性生体之卦決之欲",
+          "main_reading_with_slot_ids": "識凶中有救生体之卦存乎欲曉和平之性生体之卦決之欲",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right01-05.png",
+          "pdf_bbox_approx": [
+            840,
+            80,
+            890,
+            730
+          ],
+          "side_layer": {
+            "complete_transcription": false,
+            "note": "red marks and small black kunten are not silently merged; see annotations"
+          }
+        },
+        {
+          "locator": "35R5",
+          "original_locator": "35-R05",
+          "main_reading": "詳危厄之期克体之卦定之欲論醫之屬當生体之卦",
+          "main_reading_with_slot_ids": "詳危厄之期克体之卦定之欲論醫之屬當生体之卦",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right01-05.png",
+          "pdf_bbox_approx": [
+            797,
+            80,
+            846,
+            730
+          ],
+          "side_layer": {
+            "complete_transcription": false,
+            "note": "red marks and small black kunten are not silently merged; see annotations"
+          }
+        },
+        {
+          "locator": "35R6",
+          "original_locator": "35-R06",
+          "main_reading": "如離卦生体宜服熱藥坎卦生体宜服冷劑坤艮用溫補乾兌",
+          "main_reading_with_slot_ids": "如離卦生体宜服熱藥坎卦生体宜服冷劑坤艮用溫補乾兌",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right06-10.png",
+          "pdf_bbox_approx": [
+            750,
+            80,
+            800,
+            730
+          ],
+          "side_layer": {
+            "complete_transcription": false,
+            "note": "red marks and small black kunten are not silently merged; see annotations"
+          }
+        },
+        {
+          "locator": "35R7",
+          "original_locator": "35-R07",
+          "main_reading": "用涼藥又有信鬼神之說雖非易理然不可謂易道不該惟以",
+          "main_reading_with_slot_ids": "用涼藥又有信鬼神之說雖非易理然不可謂易道不該惟以",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right06-10.png",
+          "pdf_bbox_approx": [
+            707,
+            80,
+            755,
+            730
+          ],
+          "side_layer": {
+            "complete_transcription": false,
+            "note": "red marks and small black kunten are not silently merged; see annotations"
+          }
+        },
+        {
+          "locator": "35R8",
+          "original_locator": "35-R08",
+          "main_reading": "理推之如卦有克体者卽可□測其鬼神矣故乾卦克体主西",
+          "main_reading_with_slot_ids": "理推之如卦有克体者卽可〔K35-R08-a〕測其鬼神矣故乾卦克体主西",
+          "slot_ids_in_order": [
+            "K35-R08-a"
+          ],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right06-10.png",
+          "pdf_bbox_approx": [
+            665,
+            80,
+            715,
+            730
+          ],
+          "side_layer": {
+            "complete_transcription": false,
+            "note": "red marks and small black kunten are not silently merged; see annotations"
+          }
+        },
+        {
+          "locator": "35R9",
+          "original_locator": "35-R09",
+          "main_reading": "方之神或□亡之鬼或是天行時氣或称王號邪神卦坤則是",
+          "main_reading_with_slot_ids": "方之神或〔K35-R09-a〕亡之鬼或是天行時氣或称王號邪神卦坤則是",
+          "slot_ids_in_order": [
+            "K35-R09-a"
+          ],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right06-10.png",
+          "pdf_bbox_approx": [
+            620,
+            80,
+            670,
+            730
+          ],
+          "side_layer": {
+            "complete_transcription": false,
+            "note": "red marks and small black kunten are not silently merged; see annotations"
+          }
+        },
+        {
+          "locator": "35R10",
+          "original_locator": "35-R10",
+          "main_reading": "西南方之神或廣野鬼或連親之陰鬼或本社之土神或有犯",
+          "main_reading_with_slot_ids": "西南方之神或廣野鬼或連親之陰鬼或本社之土神或有犯",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right06-10.png",
+          "pdf_bbox_approx": [
+            575,
+            80,
+            625,
+            730
+          ],
+          "side_layer": {
+            "complete_transcription": false,
+            "note": "red marks and small black kunten are not silently merged; see annotations"
+          }
+        },
+        {
+          "locator": "35L1",
+          "original_locator": "35-L01",
+          "main_reading": "於方隅或□□之所□震卦則是東南之鬼或是山林之神或",
+          "main_reading_with_slot_ids": "於方隅或〔K35-L01-a〕〔K35-L01-b〕之所〔K35-L01-c〕震卦則是東南之鬼或是山林之神或",
+          "slot_ids_in_order": [
+            "K35-L01-a",
+            "K35-L01-b",
+            "K35-L01-c"
+          ],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left01-04.png",
+          "pdf_bbox_approx": [
+            450,
+            80,
+            500,
+            730
+          ],
+          "side_layer": {
+            "complete_transcription": false,
+            "note": "red marks and small black kunten are not silently merged; see annotations"
+          }
+        },
+        {
+          "locator": "35L2",
+          "original_locator": "35-L02",
+          "main_reading": "自縊殘生或□鎖致命坎卦則是北方之鬼或居水之神或波",
+          "main_reading_with_slot_ids": "自縊殘生或〔K35-L02-a〕鎖致命坎卦則是北方之鬼或居水之神或波",
+          "slot_ids_in_order": [
+            "K35-L02-a"
+          ],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left01-04.png",
+          "pdf_bbox_approx": [
+            405,
+            80,
+            455,
+            730
+          ],
+          "side_layer": {
+            "complete_transcription": false,
+            "note": "red marks and small black kunten are not silently merged; see annotations"
+          }
+        },
+        {
+          "locator": "35L3",
+          "original_locator": "35-L03",
+          "main_reading": "溺而亡或血病而沒離卦則是南方之鬼或勇猛之神或有犯",
+          "main_reading_with_slot_ids": "溺而亡或血病而沒離卦則是南方之鬼或勇猛之神或有犯",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left01-04.png",
+          "pdf_bbox_approx": [
+            360,
+            80,
+            410,
+            730
+          ],
+          "side_layer": {
+            "complete_transcription": false,
+            "note": "red marks and small black kunten are not silently merged; see annotations"
+          }
+        },
+        {
+          "locator": "35L4",
+          "original_locator": "35-L04",
+          "main_reading": "於竈司或得愆於香火或經焚燒神或因熱病而亡艮卦則東",
+          "main_reading_with_slot_ids": "於竈司或得愆於香火或經焚燒神或因熱病而亡艮卦則東",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left01-04.png",
+          "pdf_bbox_approx": [
+            310,
+            80,
+            365,
+            730
+          ],
+          "side_layer": {
+            "complete_transcription": false,
+            "note": "red marks and small black kunten are not silently merged; see annotations"
+          }
+        },
+        {
+          "locator": "35L5",
+          "original_locator": "35-L05",
+          "main_reading": "北方之神或山林之□或山魈木魅或土怪石精兌卦則西方",
+          "main_reading_with_slot_ids": "北方之神或山林之〔K35-L05-a〕或山魈木魅或土怪石精兌卦則西方",
+          "slot_ids_in_order": [
+            "K35-L05-a"
+          ],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left05-07.png",
+          "pdf_bbox_approx": [
+            270,
+            80,
+            320,
+            730
+          ],
+          "side_layer": {
+            "complete_transcription": false,
+            "note": "red marks and small black kunten are not silently merged; see annotations"
+          }
+        },
+        {
+          "locator": "35L6",
+          "original_locator": "35-L06",
+          "main_reading": "之神或陣亡之鬼或疾病而終命刎頸而殘生如无克体之卦",
+          "main_reading_with_slot_ids": "之神或陣亡之鬼或疾病而終命刎頸而殘生如无克体之卦",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left05-07.png",
+          "pdf_bbox_approx": [
+            225,
+            80,
+            275,
+            730
+          ],
+          "side_layer": {
+            "complete_transcription": false,
+            "note": "red marks and small black kunten are not silently merged; see annotations"
+          }
+        },
+        {
+          "locator": "35L7",
+          "original_locator": "35-L07",
+          "main_reading": "不必論也",
+          "main_reading_with_slot_ids": "不必論也",
+          "slot_ids_in_order": [],
+          "evidence_image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left05-07.png",
+          "pdf_bbox_approx": [
+            185,
+            80,
+            230,
+            270
+          ],
+          "side_layer": {
+            "complete_transcription": false,
+            "note": "red marks and small black kunten are not silently merged; see annotations"
+          }
+        }
+      ],
+      "principal_column_count": 18,
+      "working_glyph_positions_including_slots": 408,
+      "continuous_main_reading_with_slots": "凡占疾病以体爲病人用病證体卦宜旺不宜衰体宜逢生不宜逢克用宜生体不宜克体□故体克用則□易安体□用則病難愈用生体者服藥有功用克体者服藥□功体逢克而逢旺猶或庶□体遇克而更衰斷无存日体用比和疾病安欲識凶中有救生体之卦存乎欲曉和平之性生体之卦決之欲詳危厄之期克体之卦定之欲論醫之屬當生体之卦如離卦生体宜服熱藥坎卦生体宜服冷劑坤艮用溫補乾兌用涼藥又有信鬼神之說雖非易理然不可謂易道不該惟以理推之如卦有克体者卽可□測其鬼神矣故乾卦克体主西方之神或□亡之鬼或是天行時氣或称王號邪神卦坤則是西南方之神或廣野鬼或連親之陰鬼或本社之土神或有犯於方隅或□□之所□震卦則是東南之鬼或是山林之神或自縊殘生或□鎖致命坎卦則是北方之鬼或居水之神或波溺而亡或血病而沒離卦則是南方之鬼或勇猛之神或有犯於竈司或得愆於香火或經焚燒神或因熱病而亡艮卦則東北方之神或山林之□或山魈木魅或土怪石精兌卦則西方之神或陣亡之鬼或疾病而終命刎頸而殘生如无克体之卦不必論也",
+      "boundaries": {
+        "first_body_column": "34-L10",
+        "first_body_text": "凡占疾病以体爲病人用病證",
+        "last_body_column": "35-L07",
+        "last_body_text": "不必論也",
+        "last_character": "也",
+        "next_title": {
+          "physical_page": 35,
+          "side": "left",
+          "column_from_right": 8,
+          "main_text": "官訟占第十七",
+          "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-preview.png"
+        },
+        "boundary_is_visually_confirmed": true
+      },
+      "seams": [
+        {
+          "from_column": "34-L10",
+          "to_column": "35-R01",
+          "from_tail": "不宜衰体宜逢生不",
+          "to_head": "宜逢克用宜生体不",
+          "joined_excerpt": "不宜衰体宜逢生不｜宜逢克用宜生体不",
+          "status": "visible_column_boundary; punctuation not supplied"
+        },
+        {
+          "from_column": "35-R01",
+          "to_column": "35-R02",
+          "from_tail": "則□易安体□用則",
+          "to_head": "病難愈用生体者服",
+          "joined_excerpt": "則□易安体□用則｜病難愈用生体者服",
+          "status": "visible_column_boundary; punctuation not supplied"
+        },
+        {
+          "from_column": "35-R02",
+          "to_column": "35-R03",
+          "from_tail": "藥□功体逢克而逢",
+          "to_head": "旺猶或庶□体遇克",
+          "joined_excerpt": "藥□功体逢克而逢｜旺猶或庶□体遇克",
+          "status": "visible_column_boundary; punctuation not supplied"
+        },
+        {
+          "from_column": "35-R03",
+          "to_column": "35-R04",
+          "from_tail": "体用比和疾病安欲",
+          "to_head": "識凶中有救生体之",
+          "joined_excerpt": "体用比和疾病安欲｜識凶中有救生体之",
+          "status": "visible_column_boundary; punctuation not supplied"
+        },
+        {
+          "from_column": "35-R04",
+          "to_column": "35-R05",
+          "from_tail": "性生体之卦決之欲",
+          "to_head": "詳危厄之期克体之",
+          "joined_excerpt": "性生体之卦決之欲｜詳危厄之期克体之",
+          "status": "visible_column_boundary; punctuation not supplied"
+        },
+        {
+          "from_column": "35-R05",
+          "to_column": "35-R06",
+          "from_tail": "醫之屬當生体之卦",
+          "to_head": "如離卦生体宜服熱",
+          "joined_excerpt": "醫之屬當生体之卦｜如離卦生体宜服熱",
+          "status": "visible_column_boundary; punctuation not supplied"
+        },
+        {
+          "from_column": "35-R06",
+          "to_column": "35-R07",
+          "from_tail": "劑坤艮用溫補乾兌",
+          "to_head": "用涼藥又有信鬼神",
+          "joined_excerpt": "劑坤艮用溫補乾兌｜用涼藥又有信鬼神",
+          "status": "visible_column_boundary; punctuation not supplied"
+        },
+        {
+          "from_column": "35-R07",
+          "to_column": "35-R08",
+          "from_tail": "可謂易道不該惟以",
+          "to_head": "理推之如卦有克体",
+          "joined_excerpt": "可謂易道不該惟以｜理推之如卦有克体",
+          "status": "visible_column_boundary; punctuation not supplied"
+        },
+        {
+          "from_column": "35-R08",
+          "to_column": "35-R09",
+          "from_tail": "矣故乾卦克体主西",
+          "to_head": "方之神或□亡之鬼",
+          "joined_excerpt": "矣故乾卦克体主西｜方之神或□亡之鬼",
+          "status": "visible_column_boundary; punctuation not supplied"
+        },
+        {
+          "from_column": "35-R09",
+          "to_column": "35-R10",
+          "from_tail": "王號邪神卦坤則是",
+          "to_head": "西南方之神或廣野",
+          "joined_excerpt": "王號邪神卦坤則是｜西南方之神或廣野",
+          "status": "visible_column_boundary; punctuation not supplied"
+        },
+        {
+          "from_column": "35-R10",
+          "to_column": "35-L01",
+          "from_tail": "本社之土神或有犯",
+          "to_head": "於方隅或□□之所",
+          "joined_excerpt": "本社之土神或有犯｜於方隅或□□之所",
+          "status": "visible_column_boundary; punctuation not supplied"
+        },
+        {
+          "from_column": "35-L01",
+          "to_column": "35-L02",
+          "from_tail": "鬼或是山林之神或",
+          "to_head": "自縊殘生或□鎖致",
+          "joined_excerpt": "鬼或是山林之神或｜自縊殘生或□鎖致",
+          "status": "visible_column_boundary; punctuation not supplied"
+        },
+        {
+          "from_column": "35-L02",
+          "to_column": "35-L03",
+          "from_tail": "鬼或居水之神或波",
+          "to_head": "溺而亡或血病而沒",
+          "joined_excerpt": "鬼或居水之神或波｜溺而亡或血病而沒",
+          "status": "visible_column_boundary; punctuation not supplied"
+        },
+        {
+          "from_column": "35-L03",
+          "to_column": "35-L04",
+          "from_tail": "或勇猛之神或有犯",
+          "to_head": "於竈司或得愆於香",
+          "joined_excerpt": "或勇猛之神或有犯｜於竈司或得愆於香",
+          "status": "visible_column_boundary; punctuation not supplied"
+        },
+        {
+          "from_column": "35-L04",
+          "to_column": "35-L05",
+          "from_tail": "熱病而亡艮卦則東",
+          "to_head": "北方之神或山林之",
+          "joined_excerpt": "熱病而亡艮卦則東｜北方之神或山林之",
+          "status": "visible_column_boundary; punctuation not supplied"
+        },
+        {
+          "from_column": "35-L05",
+          "to_column": "35-L06",
+          "from_tail": "怪石精兌卦則西方",
+          "to_head": "之神或陣亡之鬼或",
+          "joined_excerpt": "怪石精兌卦則西方｜之神或陣亡之鬼或",
+          "status": "visible_column_boundary; punctuation not supplied"
+        },
+        {
+          "from_column": "35-L06",
+          "to_column": "35-L07",
+          "from_tail": "殘生如无克体之卦",
+          "to_head": "不必論也",
+          "joined_excerpt": "殘生如无克体之卦｜不必論也",
+          "status": "visible_column_boundary; punctuation not supplied"
+        }
+      ],
+      "vertical_crop_seams": [
+        {
+          "columns": [
+            "34-L10"
+          ],
+          "upper": "keio-physical-34-left10-upper.png",
+          "lower": "keio-physical-34-left10-lower.png",
+          "overlap_pdf_y": [
+            385,
+            390
+          ],
+          "full_range_reference": "keio-physical-34-left09-10.png",
+          "status": "upper/lower details both displayed; full-range image covers all body glyphs"
+        },
+        {
+          "columns": [
+            "35-R01"
+          ],
+          "upper": "keio-physical-35-right01-upper.png",
+          "lower": "keio-physical-35-right01-lower.png",
+          "overlap_pdf_y": [
+            390,
+            395
+          ],
+          "additional_overlap": "keio-physical-35-right01-middle.png",
+          "full_range_reference": "keio-physical-35-right01-05.png",
+          "status": "both detail images and middle bridge displayed; uncertain glyph remains a slot"
+        },
+        {
+          "columns": [
+            "35-R02",
+            "35-R03",
+            "35-R04",
+            "35-R05"
+          ],
+          "upper": "keio-physical-35-right02-05-upper.png",
+          "lower": "keio-physical-35-right02-05-lower.png",
+          "overlap_pdf_y": [
+            415,
+            420
+          ],
+          "full_range_reference": "keio-physical-35-right01-05.png",
+          "status": "upper/lower details and full-range image displayed; no line lost at crop seam"
+        }
+      ],
+      "annotations": [
+        {
+          "annotation_id": "A34-title-red-circle",
+          "layer": "red_ink",
+          "physical_page": 34,
+          "location": "left 9, before 疾病占第十六",
+          "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-34-left09-10.png",
+          "content": "red open circle",
+          "transcription_status": "nonverbal mark; not part of title main text"
+        },
+        {
+          "annotation_id": "A34-L10-small-ink",
+          "layer": "small_black_ink",
+          "physical_page": 34,
+          "location": "left 10, beside several main glyphs, notably 宜旺 and 宜逢",
+          "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-34-left10-lower.png",
+          "content": null,
+          "transcription_status": "small kunten / reading marks visible; not transcribed glyph by glyph"
+        },
+        {
+          "annotation_id": "A35-right-red-and-black",
+          "layer": "red_ink_and_small_black_ink_separate_from_main",
+          "physical_page": 35,
+          "location": "right 1–10, beside main characters and lower intercolumn spaces",
+          "images": [
+            "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right01-05.png",
+            "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right06-10.png"
+          ],
+          "content": null,
+          "transcription_status": "red dots, short strokes, small kana/kunten visible; full set not individually transcribed"
+        },
+        {
+          "annotation_id": "A35-L01-outer-black",
+          "layer": "small_black_ink_margin_note",
+          "physical_page": 35,
+          "location": "right outer side of left 1, beside 震卦則是東南… segment",
+          "pdf_bbox_approx": [
+            485,
+            430,
+            525,
+            580
+          ],
+          "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left01-outer-annotation.png",
+          "content": "東方鬼巽卦則",
+          "transcription_status": "six small black characters legible; relationship to main sequence not resolved or merged",
+          "caution": "Main line remains 震卦則是東南…; this note is not used to silently insert a missing clause."
+        },
+        {
+          "annotation_id": "A35-L02-small-black",
+          "layer": "small_black_ink",
+          "physical_page": 35,
+          "location": "left 2, beside uncertain wood-radical character and 鎖",
+          "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left02-middle.png",
+          "content": null,
+          "transcription_status": "small reading marks visible but not individually transcribed"
+        },
+        {
+          "annotation_id": "A35-L04-small-black",
+          "layer": "small_black_ink",
+          "physical_page": 35,
+          "location": "left 4, beside 得愆",
+          "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left04-middle.png",
+          "content": null,
+          "transcription_status": "small reading marks visible but not individually transcribed"
+        },
+        {
+          "annotation_id": "A35-left-red-and-black",
+          "layer": "red_ink_and_small_black_ink_separate_from_main",
+          "physical_page": 35,
+          "location": "left 1–7",
+          "images": [
+            "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left01-04.png",
+            "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left05-07.png"
+          ],
+          "content": null,
+          "transcription_status": "red dots, short strokes and small black marks visible; full set not individually transcribed"
+        },
+        {
+          "annotation_id": "A35-next-title-red-circle",
+          "layer": "red_ink",
+          "physical_page": 35,
+          "location": "left 8, before 官訟占第十七",
+          "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-preview.png",
+          "content": "red open circle",
+          "transcription_status": "boundary mark outside disease main text"
+        },
+        {
+          "annotation_id": "A35-R01-compressed-layer",
+          "layer": "unresolved_main_axis_compressed_ink_vs_interlinear_ink",
+          "physical_page": 35,
+          "location": "right 1, 則…易安体…用則",
+          "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right01-compressed.png",
+          "content": "□易安体□用則",
+          "linked_slots": [
+            "K35-R01-b",
+            "K35-R01-c"
+          ],
+          "transcription_status": "安 is smaller but readable on main axis; two other compressed positions remain slots; no automatic exclusion as side notes"
+        }
+      ],
+      "important_non_supplementation_notes": [
+        "34-L10 has 用病證; no main 爲 was inserted after 用.",
+        "35-R01 begins 宜逢克; it is not normalized to 宜見克.",
+        "35-R02 visible relation is 用生体者服藥有功.",
+        "35-R02 column end is 体逢克而逢; the last 逢 is not silently changed to 乘.",
+        "35-R03 ends 疾病安欲; no clear 妥 main glyph is inserted.",
+        "35-R04 has 欲曉和平之性.",
+        "35-R05 has 欲論醫之屬當生体之卦; no 藥 or 審 is supplied.",
+        "35-L01 margin 東方鬼巽卦則 remains separate from main 震卦則是東南…; no reconstruction of a harmonized passage."
+      ],
+      "legibility_limitations": [
+        "The PDF pages contain relatively low resolution JPEG images. Enlarging cannot restore absent stroke detail.",
+        "No claim is made that every kana, return mark, red dot or tiny annotation has been transcribed.",
+        "Unresolved glyphs and two local layer ambiguities remain open for targeted reinspection."
+      ],
+      "unresolved_slot_count": 12
+    }
+  ],
+  "clause_comparison": [
+    {
+      "id": "C01",
+      "topic": "体用角色",
+      "stage_or_endpoint": "本段对象指派",
+      "printed_witnesses": [
+        {
+          "witness": "ndl",
+          "locators": [
+            "43L6"
+          ],
+          "verbatim_main_reading": "以體爲病人用爲病証",
+          "slot_bearing": false
+        },
+        {
+          "witness": "kyushu",
+          "locators": [
+            "43L6"
+          ],
+          "verbatim_main_reading": "以體爲病人用爲病証",
+          "slot_bearing": false
+        }
+      ],
+      "keio": {
+        "witness": "keio",
+        "locators": [
+          "34L10"
+        ],
+        "verbatim_main_reading": "以体爲病人用病證",
+        "slot_bearing": false
+      },
+      "assessment": "两刊本証、庆应證分别记录；不改作症。庆应用后未见独立爲，不补。这里不能推出一切代占时体都等于求占者。"
+    },
+    {
+      "id": "C02",
+      "topic": "旺衰与生克前置条件",
+      "stage_or_endpoint": "条件",
+      "printed_witnesses": [
+        {
+          "witness": "ndl",
+          "locators": [
+            "43L6",
+            "43L7"
+          ],
+          "verbatim_main_reading": "體卦宜旺不宜衰體宜逢生不宜逢尅用宜生體不宜尅體",
+          "slot_bearing": false
+        },
+        {
+          "witness": "kyushu",
+          "locators": [
+            "43L6",
+            "43L7"
+          ],
+          "verbatim_main_reading": "體卦宜旺不宜衰體宜逢生不宜逢尅用宜生體不宜尅體",
+          "slot_bearing": false
+        }
+      ],
+      "keio": {
+        "witness": "keio",
+        "locators": [
+          "34L10",
+          "35R1"
+        ],
+        "verbatim_main_reading": "体卦宜旺不宜衰体宜逢生不宜逢克用宜生体不宜克体",
+        "slot_bearing": false
+      },
+      "assessment": "正文先列旺衰与所逢生克，不能只取五关系的孤立谓词。"
+    },
+    {
+      "id": "C03",
+      "topic": "体克用与体生用",
+      "stage_or_endpoint": "易安／难愈",
+      "printed_witnesses": [
+        {
+          "witness": "ndl",
+          "locators": [
+            "43L7",
+            "43L8"
+          ],
+          "verbatim_main_reading": "體尅用則病易安體生用則病難愈",
+          "slot_bearing": false
+        },
+        {
+          "witness": "kyushu",
+          "locators": [
+            "43L7",
+            "43L8"
+          ],
+          "verbatim_main_reading": "體尅用則病易安體生用則病難愈",
+          "slot_bearing": false
+        }
+      ],
+      "keio": {
+        "witness": "keio",
+        "locators": [
+          "35R1",
+          "35R2"
+        ],
+        "verbatim_main_reading": "体克用則□易安体□用則病難愈",
+        "slot_bearing": true
+      },
+      "assessment": "庆应病、生候选处涉及缩写主／旁层级，均保持未定；不把候选填入主文。易安与难愈未给数值概率或统一时长。"
+    },
+    {
+      "id": "C04",
+      "topic": "服药积极谓词的关系归属",
+      "stage_or_endpoint": "服药后功效断语",
+      "printed_witnesses": [
+        {
+          "witness": "ndl",
+          "locators": [
+            "43L8"
+          ],
+          "verbatim_main_reading": "體尅用者服藥有效",
+          "slot_bearing": false
+        },
+        {
+          "witness": "kyushu",
+          "locators": [
+            "43L8"
+          ],
+          "verbatim_main_reading": "體尅用者服藥有效",
+          "slot_bearing": false
+        }
+      ],
+      "keio": {
+        "witness": "keio",
+        "locators": [
+          "35R2"
+        ],
+        "verbatim_main_reading": "用生体者服藥有功",
+        "slot_bearing": false
+      },
+      "assessment": "关系主语及有效／有功均有可见差异。两句不在逻辑上自动互斥，不能据此选定优劣、疗效或作者原意；作为版本候选分别保留。"
+    },
+    {
+      "id": "C05",
+      "topic": "用克体的服药句",
+      "stage_or_endpoint": "服药后功效断语",
+      "printed_witnesses": [
+        {
+          "witness": "ndl",
+          "locators": [
+            "43L9"
+          ],
+          "verbatim_main_reading": "用尅體者服藥罔功",
+          "slot_bearing": false
+        },
+        {
+          "witness": "kyushu",
+          "locators": [
+            "43L9"
+          ],
+          "verbatim_main_reading": "用尅體者服藥罔功",
+          "slot_bearing": false
+        }
+      ],
+      "keio": {
+        "witness": "keio",
+        "locators": [
+          "35R2"
+        ],
+        "verbatim_main_reading": "用克体者服藥□功",
+        "slot_bearing": true
+      },
+      "assessment": "庆应罔／困候选未定，不能把两册刊本字形移入；本句不等同于是否能获得医生或药物。"
+    },
+    {
+      "id": "C06",
+      "topic": "受克并逢旺",
+      "stage_or_endpoint": "条件化转归",
+      "printed_witnesses": [
+        {
+          "witness": "ndl",
+          "locators": [
+            "43L9"
+          ],
+          "verbatim_main_reading": "體逢尅而乘旺猶或庶幾",
+          "slot_bearing": false
+        },
+        {
+          "witness": "kyushu",
+          "locators": [
+            "43L9"
+          ],
+          "verbatim_main_reading": "體逢尅而乘旺猶或庶幾",
+          "slot_bearing": false
+        }
+      ],
+      "keio": {
+        "witness": "keio",
+        "locators": [
+          "35R2",
+          "35R3"
+        ],
+        "verbatim_main_reading": "体逢克而逢旺猶或庶□",
+        "slot_bearing": true
+      },
+      "assessment": "乘旺／逢旺分别录，庆应末字未定。猶或不是必然应验量词，不提炼为现代疗效保证。"
+    },
+    {
+      "id": "C07",
+      "topic": "受克又衰",
+      "stage_or_endpoint": "极端转归断语",
+      "printed_witnesses": [
+        {
+          "witness": "ndl",
+          "locators": [
+            "43L9",
+            "43L10"
+          ],
+          "verbatim_main_reading": "體遇尅而更衰斷無存日",
+          "slot_bearing": false
+        },
+        {
+          "witness": "kyushu",
+          "locators": [
+            "43L9",
+            "43L10"
+          ],
+          "verbatim_main_reading": "體遇尅而更衰斷無存日",
+          "slot_bearing": false
+        }
+      ],
+      "keio": {
+        "witness": "keio",
+        "locators": [
+          "35R3"
+        ],
+        "verbatim_main_reading": "体遇克而更衰斷无存日",
+        "slot_bearing": false
+      },
+      "assessment": "保留古籍断语和附加条件；没有临床随访或验证，不能转为现实生死判断。"
+    },
+    {
+      "id": "C08",
+      "topic": "体用比和",
+      "stage_or_endpoint": "疾病安／安妥",
+      "printed_witnesses": [
+        {
+          "witness": "ndl",
+          "locators": [
+            "43L10"
+          ],
+          "verbatim_main_reading": "體用比和疾病安妥",
+          "slot_bearing": false
+        },
+        {
+          "witness": "kyushu",
+          "locators": [
+            "43L10"
+          ],
+          "verbatim_main_reading": "體用比和疾病安妥",
+          "slot_bearing": false
+        }
+      ],
+      "keio": {
+        "witness": "keio",
+        "locators": [
+          "35R3"
+        ],
+        "verbatim_main_reading": "体用比和疾病安欲",
+        "slot_bearing": false
+      },
+      "assessment": "庆应安后即欲，未见独立妥；欲下接下一列識。不补妥，不把安直接等同于痊愈、无风险或具体天数。"
+    },
+    {
+      "id": "C09",
+      "topic": "凶中有救",
+      "stage_or_endpoint": "转归中的救助条件",
+      "printed_witnesses": [
+        {
+          "witness": "ndl",
+          "locators": [
+            "43L10",
+            "43L11"
+          ],
+          "verbatim_main_reading": "欲識㐫中有救生體之卦存焉",
+          "slot_bearing": false
+        },
+        {
+          "witness": "kyushu",
+          "locators": [
+            "43L10",
+            "43L11"
+          ],
+          "verbatim_main_reading": "欲識㐫中有救生體之卦存焉",
+          "slot_bearing": false
+        }
+      ],
+      "keio": {
+        "witness": "keio",
+        "locators": [
+          "35R3",
+          "35R4"
+        ],
+        "verbatim_main_reading": "欲識凶中有救生体之卦存乎",
+        "slot_bearing": false
+      },
+      "assessment": "㐫按图面字形保留，索引可对照凶；存焉／存乎分别录，不裁生体之卦应取哪一卦层。"
+    },
+    {
+      "id": "C10",
+      "topic": "和平措辞",
+      "stage_or_endpoint": "候／性与参照卦",
+      "printed_witnesses": [
+        {
+          "witness": "ndl",
+          "locators": [
+            "43L11"
+          ],
+          "verbatim_main_reading": "欲究和平之候生體之卦決之",
+          "slot_bearing": false
+        },
+        {
+          "witness": "kyushu",
+          "locators": [
+            "43L11"
+          ],
+          "verbatim_main_reading": "欲究和平之候生體之卦決之",
+          "slot_bearing": false
+        }
+      ],
+      "keio": {
+        "witness": "keio",
+        "locators": [
+          "35R4"
+        ],
+        "verbatim_main_reading": "欲曉和平之性生体之卦決之",
+        "slot_bearing": false
+      },
+      "assessment": "究／曉、候／性均分开记录。庆应性不能静默改成候；不能用刊本文义替它完成一个确定应期算法。"
+    },
+    {
+      "id": "C11",
+      "topic": "危厄期限",
+      "stage_or_endpoint": "期与参照卦",
+      "printed_witnesses": [
+        {
+          "witness": "ndl",
+          "locators": [
+            "43L12"
+          ],
+          "verbatim_main_reading": "欲詳危厄之期尅體之卦定之",
+          "slot_bearing": false
+        },
+        {
+          "witness": "kyushu",
+          "locators": [
+            "43L12"
+          ],
+          "verbatim_main_reading": "欲詳危厄之期尅體之卦定之",
+          "slot_bearing": false
+        }
+      ],
+      "keio": {
+        "witness": "keio",
+        "locators": [
+          "35R4",
+          "35R5"
+        ],
+        "verbatim_main_reading": "欲詳危厄之期克体之卦定之",
+        "slot_bearing": false
+      },
+      "assessment": "这句给出参照卦关系，没有在本句给出日期、日月单位、起算点或哪一卦层；本次不补造这些参数。"
+    },
+    {
+      "id": "C12",
+      "topic": "药医／医之属",
+      "stage_or_endpoint": "药医类别参照",
+      "printed_witnesses": [
+        {
+          "witness": "ndl",
+          "locators": [
+            "43L12",
+            "44R1"
+          ],
+          "verbatim_main_reading": "欲論藥醫之屬當審生體之卦",
+          "slot_bearing": false
+        },
+        {
+          "witness": "kyushu",
+          "locators": [
+            "43L12",
+            "44R1"
+          ],
+          "verbatim_main_reading": "欲論藥醫之屬當審生體之卦",
+          "slot_bearing": false
+        }
+      ],
+      "keio": {
+        "witness": "keio",
+        "locators": [
+          "35R5"
+        ],
+        "verbatim_main_reading": "欲論醫之屬當生体之卦",
+        "slot_bearing": false
+      },
+      "assessment": "保留藥醫字序；庆应未见藥、審，不补。不可据类别参照自动断定医生身份、是否能获得治疗或实际疗效。"
+    },
+    {
+      "id": "C13",
+      "topic": "药性列举",
+      "stage_or_endpoint": "六经卦的文内药性列表",
+      "printed_witnesses": [
+        {
+          "witness": "ndl",
+          "locators": [
+            "44R1",
+            "44R2"
+          ],
+          "verbatim_main_reading": "离卦生體宜服熱藥坎卦生體宜服冷劑坤艮用温補乾兌用涼藥",
+          "slot_bearing": false
+        },
+        {
+          "witness": "kyushu",
+          "locators": [
+            "44R1",
+            "44R2"
+          ],
+          "verbatim_main_reading": "离卦生體宜服熱藥坎卦生體宜服冷劑坤艮用温補乾兌用涼藥",
+          "slot_bearing": false
+        }
+      ],
+      "keio": {
+        "witness": "keio",
+        "locators": [
+          "35R6",
+          "35R7"
+        ],
+        "verbatim_main_reading": "離卦生体宜服熱藥坎卦生体宜服冷劑坤艮用溫補乾兌用涼藥",
+        "slot_bearing": false
+      },
+      "assessment": "这一连续药性段只列离、坎、坤、艮、乾、兑六经卦；不补震巽条。属于古籍分类语，不作现实用药依据。"
+    },
+    {
+      "id": "C14",
+      "topic": "鬼神说的文内限定",
+      "stage_or_endpoint": "另起解释层",
+      "printed_witnesses": [
+        {
+          "witness": "ndl",
+          "locators": [
+            "44R2",
+            "44R3"
+          ],
+          "verbatim_main_reading": "又有信鬼神之說雖非易理然不可謂易道不該惟以理推之",
+          "slot_bearing": false
+        },
+        {
+          "witness": "kyushu",
+          "locators": [
+            "44R2",
+            "44R3"
+          ],
+          "verbatim_main_reading": "又有信鬼神之說雖非易理然不可謂易道不該惟以理推之",
+          "slot_bearing": false
+        }
+      ],
+      "keio": {
+        "witness": "keio",
+        "locators": [
+          "35R7",
+          "35R8"
+        ],
+        "verbatim_main_reading": "又有信鬼神之說雖非易理然不可謂易道不該惟以理推之",
+        "slot_bearing": false
+      },
+      "assessment": "保存文本自身的转折和限定，不将鬼神类别当现实病因；它也不等同于疾病转归与服药句的证据类型。"
+    },
+    {
+      "id": "C15",
+      "topic": "震巽主文与旁记",
+      "stage_or_endpoint": "文本层级",
+      "printed_witnesses": [
+        {
+          "witness": "ndl",
+          "locators": [
+            "44R7",
+            "44R8",
+            "44R9"
+          ],
+          "verbatim_main_reading": "震卦則是東方之鬼或木下之神或妖恠百端或影響時現巽卦則是東南之鬼",
+          "slot_bearing": false
+        },
+        {
+          "witness": "kyushu",
+          "locators": [
+            "44R7",
+            "44R8",
+            "44R9"
+          ],
+          "verbatim_main_reading": "震卦則是東方之鬼或木下之神或妖恠百端或影響時現巽卦則是東南之鬼",
+          "slot_bearing": false
+        }
+      ],
+      "keio": {
+        "witness": "keio",
+        "locators": [
+          "35L1"
+        ],
+        "verbatim_main_reading": "震卦則是東南之鬼或是山林之神或",
+        "slot_bearing": false
+      },
+      "assessment": "庆应大字主行如此；旁侧六小字東方鬼巽卦則另层存，关系未裁，不拼成校正文，也不称庆应完全没有巽字。"
+    },
+    {
+      "id": "C16",
+      "topic": "热病句下接艮卦",
+      "stage_or_endpoint": "跨半叶接缝",
+      "printed_witnesses": [
+        {
+          "witness": "ndl",
+          "locators": [
+            "44R12",
+            "44L1"
+          ],
+          "verbatim_main_reading": "或因熱病而艮卦則東北方之神",
+          "slot_bearing": false
+        },
+        {
+          "witness": "kyushu",
+          "locators": [
+            "44R12",
+            "44L1"
+          ],
+          "verbatim_main_reading": "或因熱病而艮卦則東北方之神",
+          "slot_bearing": false
+        }
+      ],
+      "keio": {
+        "witness": "keio",
+        "locators": [
+          "35L4",
+          "35L5"
+        ],
+        "verbatim_main_reading": "或因熱病而亡艮卦則東北方之神",
+        "slot_bearing": false
+      },
+      "assessment": "两刊本而后直接艮；不据庆应或通行文补亡、終，也不在則后补是。是否脱文、何时发生尚未裁定。"
+    }
+  ],
+  "unresolved_character_slots": [
+    {
+      "slot_id": "MH-S-2418-44R5-1",
+      "locus": "44R5",
+      "character_index_1_based": 1,
+      "placeholder": "□",
+      "accepted_reading": null,
+      "candidates": [
+        "士",
+        "土",
+        "亡"
+      ],
+      "preferred_candidate": null,
+      "context": "44R4末「或刀」接本列首□之鬼",
+      "note": "原字頂短豎／點、兩橫與下折位置不夠確定。不能據通行文補作兵。",
+      "detail_images": [
+        "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r5-top-detail.jpg"
+      ],
+      "id": "MH-S-2418-44R5-1",
+      "key": "ndl",
+      "locator": "44R5",
+      "character_index_1based": 1
+    },
+    {
+      "slot_id": "MH-S-2418-44R5-13",
+      "locus": "44R5",
+      "character_index_1_based": 13,
+      "placeholder": "□",
+      "accepted_reading": null,
+      "candidates": [
+        "鬼",
+        "號"
+      ],
+      "preferred_candidate": "鬼",
+      "context": "或稱王□邪神",
+      "note": "王字清楚；後字較近鬼，與同列前一鬼形有差。依根復核意見保留槽，不以語義定字。",
+      "detail_images": [
+        "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r5-middle-detail.jpg"
+      ],
+      "id": "MH-S-2418-44R5-13",
+      "key": "ndl",
+      "locator": "44R5",
+      "character_index_1based": 13
+    },
+    {
+      "slot_id": "MH-S-2418-44R7-12",
+      "locus": "44R7",
+      "character_index_1_based": 12,
+      "placeholder": "□",
+      "accepted_reading": null,
+      "candidates": [
+        "滯",
+        "帶"
+      ],
+      "preferred_candidate": "滯",
+      "context": "或無主之□祟震卦",
+      "note": "複雜字右部近帶，左部是否氵未確定；下一字祟另經局部核其出、示構形，不與本槽合併。",
+      "detail_images": [
+        "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r7-middle-detail.jpg"
+      ],
+      "id": "MH-S-2418-44R7-12",
+      "key": "ndl",
+      "locator": "44R7",
+      "character_index_1based": 12
+    },
+    {
+      "slot_id": "MH-S-2416-44R5-1",
+      "locus": "44R5",
+      "character_index_1_based": 1,
+      "placeholder": "□",
+      "accepted_reading": null,
+      "candidates": [
+        "士",
+        "土",
+        "亡"
+      ],
+      "preferred_candidate": null,
+      "context": "44R4末「或刀」接本列首□之鬼",
+      "note": "原字頂短豎／點、兩橫與下折位置不夠確定。不能據通行文補作兵。",
+      "detail_images": [
+        "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r5-top-detail.jpg"
+      ],
+      "id": "MH-S-2416-44R5-1",
+      "key": "kyushu",
+      "locator": "44R5",
+      "character_index_1based": 1
+    },
+    {
+      "slot_id": "MH-S-2416-44R5-13",
+      "locus": "44R5",
+      "character_index_1_based": 13,
+      "placeholder": "□",
+      "accepted_reading": null,
+      "candidates": [
+        "鬼",
+        "號"
+      ],
+      "preferred_candidate": "鬼",
+      "context": "或稱王□邪神",
+      "note": "王字清楚；後字較近鬼，與同列前一鬼形有差。依根復核意見保留槽，不以語義定字。",
+      "detail_images": [
+        "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r5-middle-detail.jpg"
+      ],
+      "id": "MH-S-2416-44R5-13",
+      "key": "kyushu",
+      "locator": "44R5",
+      "character_index_1based": 13
+    },
+    {
+      "slot_id": "MH-S-2416-44R7-12",
+      "locus": "44R7",
+      "character_index_1_based": 12,
+      "placeholder": "□",
+      "accepted_reading": null,
+      "candidates": [
+        "滯",
+        "帶"
+      ],
+      "preferred_candidate": "滯",
+      "context": "或無主之□祟震卦",
+      "note": "複雜字右部近帶，左部是否氵未確定；下一字祟另經局部核其出、示構形，不與本槽合併。",
+      "detail_images": [
+        "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r7-middle-detail.jpg"
+      ],
+      "id": "MH-S-2416-44R7-12",
+      "key": "kyushu",
+      "locator": "44R7",
+      "character_index_1based": 12
+    },
+    {
+      "slot_id": "K35-R01-a",
+      "marker": "□",
+      "assumed_glyph_span": 1,
+      "accepted_reading": null,
+      "candidates": [
+        "是",
+        "與",
+        "無"
+      ],
+      "layer": "main_ink",
+      "physical_page": 35,
+      "pdf_bbox_approx": [
+        980,
+        375,
+        1035,
+        430
+      ],
+      "bbox_is_approximate_locator": true,
+      "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right01-middle.png",
+      "note": "不宜克体后、故前的一大字。字形较近是，但未独定，不据句意补。",
+      "column_id": "35-R01",
+      "column_char_index_1based": 12,
+      "id": "K35-R01-a",
+      "key": "keio",
+      "locator": "35R1",
+      "character_index_1based": 12
+    },
+    {
+      "slot_id": "K35-R01-b",
+      "marker": "□",
+      "assumed_glyph_span": 1,
+      "accepted_reading": null,
+      "candidates": [
+        "病"
+      ],
+      "layer": "main_axis_compressed_ink_or_interlinear_unresolved",
+      "physical_page": 35,
+      "pdf_bbox_approx": [
+        985,
+        540,
+        1030,
+        580
+      ],
+      "bbox_is_approximate_locator": true,
+      "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right01-compressed.png",
+      "note": "則后、易前压缩细墨；病为候选。位置近主轴，但与旁点边界未完全判清。",
+      "column_id": "35-R01",
+      "column_char_index_1based": 18,
+      "id": "K35-R01-b",
+      "key": "keio",
+      "locator": "35R1",
+      "character_index_1based": 18
+    },
+    {
+      "slot_id": "K35-R01-c",
+      "marker": "□",
+      "assumed_glyph_span": 1,
+      "accepted_reading": null,
+      "candidates": [
+        "生"
+      ],
+      "layer": "main_axis_compressed_ink_or_interlinear_unresolved",
+      "physical_page": 35,
+      "pdf_bbox_approx": [
+        985,
+        640,
+        1030,
+        680
+      ],
+      "bbox_is_approximate_locator": true,
+      "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right01-compressed.png",
+      "note": "体后、用前压缩细墨；生为候选。不得只因字小就归为旁记。",
+      "column_id": "35-R01",
+      "column_char_index_1based": 22,
+      "id": "K35-R01-c",
+      "key": "keio",
+      "locator": "35R1",
+      "character_index_1based": 22
+    },
+    {
+      "slot_id": "K35-R02-a",
+      "marker": "□",
+      "assumed_glyph_span": 1,
+      "accepted_reading": null,
+      "candidates": [
+        "罔",
+        "困"
+      ],
+      "layer": "main_ink",
+      "physical_page": 35,
+      "pdf_bbox_approx": [
+        935,
+        530,
+        978,
+        575
+      ],
+      "bbox_is_approximate_locator": true,
+      "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right02-middle.png",
+      "note": "第二处服藥后、功前一字。外框与内部草形尚不能独定。",
+      "column_id": "35-R02",
+      "column_char_index_1based": 18,
+      "id": "K35-R02-a",
+      "key": "keio",
+      "locator": "35R2",
+      "character_index_1based": 18
+    },
+    {
+      "slot_id": "K35-R03-a",
+      "marker": "□",
+      "assumed_glyph_span": 1,
+      "accepted_reading": null,
+      "candidates": [
+        "元",
+        "无"
+      ],
+      "layer": "main_ink",
+      "physical_page": 35,
+      "pdf_bbox_approx": [
+        888,
+        190,
+        934,
+        235
+      ],
+      "bbox_is_approximate_locator": true,
+      "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right03-upper.png",
+      "note": "庶后、体前字形近元或无，未按熟悉的文句改字。",
+      "column_id": "35-R03",
+      "column_char_index_1based": 5,
+      "id": "K35-R03-a",
+      "key": "keio",
+      "locator": "35R3",
+      "character_index_1based": 5
+    },
+    {
+      "slot_id": "K35-R08-a",
+      "marker": "□",
+      "assumed_glyph_span": 1,
+      "accepted_reading": null,
+      "candidates": [
+        "閒",
+        "閑",
+        "間",
+        "推"
+      ],
+      "layer": "main_ink",
+      "physical_page": 35,
+      "pdf_bbox_approx": [
+        667,
+        380,
+        713,
+        425
+      ],
+      "bbox_is_approximate_locator": true,
+      "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right08-09-middle.png",
+      "note": "可后、測前确有一主字；上部与外框可见，内部草形难定。",
+      "column_id": "35-R08",
+      "column_char_index_1based": 12,
+      "id": "K35-R08-a",
+      "key": "keio",
+      "locator": "35R8",
+      "character_index_1based": 12
+    },
+    {
+      "slot_id": "K35-R09-a",
+      "marker": "□",
+      "assumed_glyph_span": 1,
+      "accepted_reading": null,
+      "candidates": [
+        "刃",
+        "刀"
+      ],
+      "layer": "main_ink",
+      "physical_page": 35,
+      "pdf_bbox_approx": [
+        625,
+        185,
+        668,
+        225
+      ],
+      "bbox_is_approximate_locator": true,
+      "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right08-09-upper.png",
+      "note": "神或后、亡前字近刃；内点与附着笔画未完全判清。后字亡与本幅溺而亡等形近。",
+      "column_id": "35-R09",
+      "column_char_index_1based": 5,
+      "id": "K35-R09-a",
+      "key": "keio",
+      "locator": "35R9",
+      "character_index_1based": 5
+    },
+    {
+      "slot_id": "K35-L01-a",
+      "marker": "□",
+      "assumed_glyph_span": 1,
+      "accepted_reading": null,
+      "candidates": [
+        "犯",
+        "死"
+      ],
+      "layer": "main_ink",
+      "physical_page": 35,
+      "pdf_bbox_approx": [
+        450,
+        175,
+        498,
+        220
+      ],
+      "bbox_is_approximate_locator": true,
+      "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left01-04.png",
+      "note": "方隅或后第一字草形，候选犯／死，不以通行语补。",
+      "column_id": "35-L01",
+      "column_char_index_1based": 5,
+      "id": "K35-L01-a",
+      "key": "keio",
+      "locator": "35L1",
+      "character_index_1based": 5
+    },
+    {
+      "slot_id": "K35-L01-b",
+      "marker": "□",
+      "assumed_glyph_span": 1,
+      "accepted_reading": null,
+      "candidates": [
+        "土",
+        "生"
+      ],
+      "layer": "main_ink",
+      "physical_page": 35,
+      "pdf_bbox_approx": [
+        450,
+        215,
+        498,
+        255
+      ],
+      "bbox_is_approximate_locator": true,
+      "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left01-middle.png",
+      "note": "前槽后、之前字；上部带出笔使土／生未独定。",
+      "column_id": "35-L01",
+      "column_char_index_1based": 6,
+      "id": "K35-L01-b",
+      "key": "keio",
+      "locator": "35L1",
+      "character_index_1based": 6
+    },
+    {
+      "slot_id": "K35-L01-c",
+      "marker": "□",
+      "assumed_glyph_span": 1,
+      "accepted_reading": null,
+      "candidates": [
+        "崇",
+        "祟"
+      ],
+      "layer": "main_ink",
+      "physical_page": 35,
+      "pdf_bbox_approx": [
+        450,
+        295,
+        498,
+        345
+      ],
+      "bbox_is_approximate_locator": true,
+      "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left01-middle.png",
+      "note": "所后、震前字；上山及下部结构近崇／祟。所字本身可辨，不删。",
+      "column_id": "35-L01",
+      "column_char_index_1based": 9,
+      "id": "K35-L01-c",
+      "key": "keio",
+      "locator": "35L1",
+      "character_index_1based": 9
+    },
+    {
+      "slot_id": "K35-L02-a",
+      "marker": "□",
+      "assumed_glyph_span": 1,
+      "accepted_reading": null,
+      "candidates": [
+        "枷",
+        "柳"
+      ],
+      "layer": "main_ink",
+      "physical_page": 35,
+      "pdf_bbox_approx": [
+        405,
+        225,
+        455,
+        275
+      ],
+      "bbox_is_approximate_locator": true,
+      "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left02-middle.png",
+      "note": "或后、鎖前木旁字，右部草形近柳／枷，未定。",
+      "column_id": "35-L02",
+      "column_char_index_1based": 6,
+      "id": "K35-L02-a",
+      "key": "keio",
+      "locator": "35L2",
+      "character_index_1based": 6
+    },
+    {
+      "slot_id": "K35-L05-a",
+      "marker": "□",
+      "assumed_glyph_span": 1,
+      "accepted_reading": null,
+      "candidates": [
+        "崇",
+        "祟"
+      ],
+      "layer": "main_ink",
+      "physical_page": 35,
+      "pdf_bbox_approx": [
+        270,
+        300,
+        320,
+        345
+      ],
+      "bbox_is_approximate_locator": true,
+      "image": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left05-07.png",
+      "note": "山林之后一字，形近崇／祟，不用语义替换。",
+      "column_id": "35-L05",
+      "column_char_index_1based": 9,
+      "id": "K35-L05-a",
+      "key": "keio",
+      "locator": "35L5",
+      "character_index_1based": 9
+    }
+  ],
+  "medical_recovery_period_term_indices": {
+    "prints": {
+      "historical_scope": "以下只是古籍用語索引；不表示診斷、療效、存亡或應期可供現代醫療判斷。",
+      "disease_and_medicine": [
+        {
+          "term": "病人／病証",
+          "locus": "43L6"
+        },
+        {
+          "term": "服藥有效／服藥罔功",
+          "locus": "43L8–43L9"
+        },
+        {
+          "term": "藥醫之屬",
+          "locus": "43L12"
+        },
+        {
+          "term": "熱藥／冷劑",
+          "locus": "44R1–44R2"
+        },
+        {
+          "term": "温補／涼藥",
+          "locus": "44R2"
+        },
+        {
+          "term": "没溺／血病／熱病／疾病",
+          "locus": "44R10–44L2"
+        }
+      ],
+      "recovery_danger_and_death": [
+        {
+          "term": "病易安／病難愈",
+          "locus": "43L8"
+        },
+        {
+          "term": "猶或庶幾／斷無存日",
+          "locus": "43L9–43L10"
+        },
+        {
+          "term": "疾病安妥／㐫中有救",
+          "locus": "43L10–43L11"
+        },
+        {
+          "term": "和平之候／危厄之期",
+          "locus": "43L11–43L12"
+        },
+        {
+          "term": "殘生／致命／而亡／而没／終命",
+          "locus": "44R9–44L3"
+        }
+      ],
+      "period_and_timing": [
+        {
+          "term": "宜旺不宜衰／乘旺／更衰",
+          "locus": "43L6、43L9–43L10"
+        },
+        {
+          "term": "和平之候／危厄之期",
+          "locus": "43L11–43L12"
+        },
+        {
+          "term": "生體之卦決之／尅體之卦定之",
+          "locus": "43L11–43L12"
+        },
+        {
+          "term": "天行時炁／影響時現",
+          "locus": "44R5、44R8",
+          "note": "詞面含時，不轉化為可計算醫療應期。"
+        }
+      ],
+      "not_observed_as_explicit_main_word": [
+        "痊"
+      ],
+      "note": "本段可見安、愈等字，但本兩冊此次讀文未見主字痊；不把根據別本的痊危說法填入。"
+    },
+    "keio": [
+      {
+        "category": "disease_identity",
+        "column": "34-L10",
+        "visible_terms": [
+          "疾病",
+          "病人",
+          "病證"
+        ],
+        "context": "以体爲病人用病證",
+        "note": "No main 爲 is visible between 用 and 病證."
+      },
+      {
+        "category": "status_and_outcome",
+        "column": "34-L10",
+        "visible_terms": [
+          "宜旺",
+          "不宜衰",
+          "逢生"
+        ]
+      },
+      {
+        "category": "outcome_uncertain",
+        "column": "35-R01",
+        "visible_terms": [
+          "易安"
+        ],
+        "context": "則□易安体□用則",
+        "note": "The compressed illness label and 生 candidate remain slots."
+      },
+      {
+        "category": "medicine_and_outcome",
+        "column": "35-R02",
+        "visible_terms": [
+          "病難愈",
+          "服藥",
+          "有功"
+        ],
+        "context": "用生体者服藥有功用克体者服藥□功",
+        "note": "The character before the second 功 remains unresolved."
+      },
+      {
+        "category": "outcome",
+        "column": "35-R03",
+        "visible_terms": [
+          "旺",
+          "更衰",
+          "斷无存日",
+          "体用比和",
+          "疾病安"
+        ],
+        "note": "No clear 妥 main glyph between 安 and 欲."
+      },
+      {
+        "category": "outcome",
+        "column": "35-R04",
+        "visible_terms": [
+          "凶中有救",
+          "和平之性",
+          "決之"
+        ]
+      },
+      {
+        "category": "period_and_medicine",
+        "column": "35-R05",
+        "visible_terms": [
+          "危厄之期",
+          "定之",
+          "醫之屬"
+        ],
+        "context": "欲論醫之屬當生体之卦",
+        "note": "No 藥 after 醫 and no 審 after 當 are supplied."
+      },
+      {
+        "category": "medicine",
+        "column": "35-R06",
+        "visible_terms": [
+          "服熱藥",
+          "服冷劑",
+          "溫補"
+        ],
+        "context": "離卦生体宜服熱藥坎卦生体宜服冷劑坤艮用溫補"
+      },
+      {
+        "category": "medicine",
+        "column": "35-R07",
+        "visible_terms": [
+          "涼藥"
+        ]
+      },
+      {
+        "category": "period_or_atmospheric_phrase",
+        "column": "35-R09",
+        "visible_terms": [
+          "天行時氣"
+        ]
+      },
+      {
+        "category": "death_or_disease_lexeme",
+        "column": "35-L02",
+        "visible_terms": [
+          "自縊",
+          "殘生",
+          "致命"
+        ],
+        "note": "Historical text transcription only; not medical guidance."
+      },
+      {
+        "category": "disease_lexeme",
+        "column": "35-L03",
+        "visible_terms": [
+          "溺",
+          "亡",
+          "血病",
+          "沒"
+        ]
+      },
+      {
+        "category": "disease_lexeme",
+        "column": "35-L04",
+        "visible_terms": [
+          "熱病",
+          "亡"
+        ]
+      },
+      {
+        "category": "disease_or_death_lexeme",
+        "column": "35-L06",
+        "visible_terms": [
+          "疾病",
+          "終命",
+          "刎頸",
+          "殘生"
+        ]
+      }
+    ]
+  },
+  "example_layer_check": {
+    "current_three_witness_range": "三个已读疾病范围均由本文及鬼神段接官讼；本次未见否卦六动爻问答插入。",
+    "inherited_wenming": "B136曾记文明疾病有否卦六动爻问答；本轮未取得新可读文明图，不改变旧记录或冒称此次已重读。",
+    "changed_mutual_limit": "B137仅否二爻局部支持变互，初/上不具辨别力、五爻仍不合；不扩为全篇统一算法，不重算旧数据。"
+  },
+  "endpoint_and_reference_analysis": [
+    "病人、病证、药医类别、服药行为、服药后的文本谓词、转归、期限是不同记录字段。",
+    "易安、难愈、安、安妥、有功、有效、罔功等为原文措辞；本次无现代结局编码、样本、医疗验证或统一概率解释。",
+    "候/性与危厄之期分别保留；本句未给完整的应期数值转换参数，不将卦关系自行转换为日/月/时。",
+    "药性列举仅六经卦；缺席的震巽条不由五行常识补入。",
+    "鬼神说本身另有文内限定；文字存在不等于现实病因成立。",
+    "三册文字差异只能先构成版本候选，尚不能确定作者原文、抄手责任、优劣与传承路线。"
+  ],
+  "inheritance": {
+    "targeted_review": "research-b951/inheritance/inheritance.md；定向读取B135/136/137/162/211/306/469及B944等必要字段，不加载全部progress。",
+    "related_open_questions": [
+      "MH-Q-0017",
+      "MH-Q-0039"
+    ],
+    "old_pending_retained": [
+      "B950 N01、K01、K02、K03四槽",
+      "B949庆应成后两短横及モ形小符",
+      "B948庆应17区accepted_reading仍null",
+      "所有未全录训点",
+      "文明七标题与旧专题",
+      "四P0、私人复读余项及所有历史NEXT义务"
+    ],
+    "broader_completion_not_claimed": "已到疾病不等于十八篇全文、历史考据、预测模型、论文或软件全部完成。"
+  },
+  "next_package_proposal": {
+    "id": "B952",
+    "scope": "官讼与坟墓六段全文及下接结语接缝",
+    "old_pages": {
+      "ndl": [
+        44,
+        45
+      ],
+      "kyushu": [
+        44,
+        45
+      ],
+      "keio": [
+        35,
+        36
+      ]
+    },
+    "locator_status": "继承B944、B938/939/941导航；下轮必须实际核末字与接缝，庆应结语全文末界不预定。",
+    "work_package_terminal": "原图核读→全文对校→独立复核→台账保全→提交→精确HEAD恢复/结构/浏览器CI"
+  },
+  "asset_provenance": {
+    "prints": {
+      "packet": "B951",
+      "created_utc": "2026-12-26T05:44:59.919742+00:00",
+      "source_assets": [
+        {
+          "file": "/workspace/scratch/50947910189f/research-b950/ndl-43.jpg",
+          "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000043/full/4000,/0/default.jpg",
+          "final_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000043/full/4000,/0/default.jpg",
+          "status": 200,
+          "content_type": "image/jpeg",
+          "bytes": 2680900,
+          "sha256": "134a3e31c0c6e81a2218f8f7725653b434b64171a2dfb751f85e7252f20b1921",
+          "retrieved_utc": "2026-12-26T04:34:19.038457+00:00",
+          "actually_viewed": true,
+          "access_mode": "B950_cache_reused_and_directly_displayed_in_B951",
+          "network_receipt_scope": "URL/status/content_type/retrieved_utc inherited from B950; no B951 re-download claimed",
+          "prior_receipt_file": "/workspace/scratch/50947910189f/research-b950/retrieval-receipts.json",
+          "reuse_recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+          "source_id": "MH-S-2418",
+          "page": 43,
+          "view_mode": "original full image displayed separately by tools.view_image in this child task",
+          "visual_record_id": "VIS-ndl-43-full",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44.jpg",
+          "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000044/full/4000,/0/default.jpg",
+          "final_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000044/full/4000,/0/default.jpg",
+          "status": 200,
+          "content_type": "image/jpeg",
+          "bytes": 2582009,
+          "sha256": "e29aa289c251786c161c9166e14b70362ce5198976878414597de237262b7b2d",
+          "retrieved_utc": "2026-12-26T05:35:56.313406+00:00",
+          "access_mode": "network_download_B951",
+          "actually_viewed": true,
+          "source_id": "MH-S-2418",
+          "page": 44,
+          "view_mode": "original full image displayed separately by tools.view_image in this child task",
+          "visual_record_id": "VIS-ndl-44-full",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b950/kyushu-43.jpg",
+          "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330451.tiff/full/2800,/0/default.jpg",
+          "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330451.tiff/full/2800,/0/default.jpg",
+          "status": 200,
+          "content_type": "image/jpeg",
+          "bytes": 1629197,
+          "sha256": "2928dd86d4d7cd25ed79fa5d85839cb1b14a9b198150c0c591e3a4e9737591c3",
+          "retrieved_utc": "2026-12-26T04:34:14.951100+00:00",
+          "actually_viewed": true,
+          "access_mode": "B950_cache_reused_and_directly_displayed_in_B951",
+          "network_receipt_scope": "URL/status/content_type/retrieved_utc inherited from B950; no B951 re-download claimed",
+          "prior_receipt_file": "/workspace/scratch/50947910189f/research-b950/retrieval-receipts.json",
+          "reuse_recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+          "source_id": "MH-S-2416",
+          "page": 43,
+          "view_mode": "original full image displayed separately by tools.view_image in this child task",
+          "visual_record_id": "VIS-kyushu-43-full",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44.jpg",
+          "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330452.tiff/full/2800,/0/default.jpg",
+          "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330452.tiff/full/2800,/0/default.jpg",
+          "status": 200,
+          "content_type": "image/jpeg",
+          "bytes": 1618443,
+          "sha256": "6aa967498103ec5f244096433f90ec348838543aa3aa8a6d4b1ed5b024b1a57e",
+          "retrieved_utc": "2026-12-26T05:35:52.249038+00:00",
+          "access_mode": "network_download_B951",
+          "actually_viewed": true,
+          "source_id": "MH-S-2416",
+          "page": 44,
+          "view_mode": "original full image displayed separately by tools.view_image in this child task",
+          "visual_record_id": "VIS-kyushu-44-full",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        }
+      ],
+      "derived_images": [
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/ndl-43-left.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b950/ndl-43.jpg",
+          "crop_box": [
+            750,
+            770,
+            1945,
+            2420
+          ],
+          "size": [
+            1195,
+            1650
+          ],
+          "operation": "Pillow.crop only; JPEG quality 98; no enhancement",
+          "source_sha256": "134a3e31c0c6e81a2218f8f7725653b434b64171a2dfb751f85e7252f20b1921",
+          "sha256": "75dd419ad49cbeaed5127ea06605e13adbcae476395a616875a338c88566a604",
+          "bytes": 1258913,
+          "created_utc": "2026-12-26T05:36:57.143312+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-ndl-43-left",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r1-r6.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44.jpg",
+          "crop_box": [
+            2585,
+            775,
+            3190,
+            2420
+          ],
+          "size": [
+            605,
+            1645
+          ],
+          "operation": "Pillow.crop only; JPEG quality 98; no enhancement",
+          "source_sha256": "e29aa289c251786c161c9166e14b70362ce5198976878414597de237262b7b2d",
+          "sha256": "fe48d4a27c137acbae8e68c73d8e2d01f0d8434db1bc4527ca7b2299bd9bfc49",
+          "bytes": 692707,
+          "created_utc": "2026-12-26T05:36:57.232222+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-ndl-44-r1-r6",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r7-r12.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44.jpg",
+          "crop_box": [
+            2015,
+            775,
+            2605,
+            2420
+          ],
+          "size": [
+            590,
+            1645
+          ],
+          "operation": "Pillow.crop only; JPEG quality 98; no enhancement",
+          "source_sha256": "e29aa289c251786c161c9166e14b70362ce5198976878414597de237262b7b2d",
+          "sha256": "e3d5804a8a89ea2b8d82e33c033b1074aab7ad08959a014830e62f07f0ac08e8",
+          "bytes": 655920,
+          "created_utc": "2026-12-26T05:36:57.299422+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-ndl-44-r7-r12",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-left-end.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44.jpg",
+          "crop_box": [
+            1530,
+            755,
+            1945,
+            2420
+          ],
+          "size": [
+            415,
+            1665
+          ],
+          "operation": "Pillow.crop only; JPEG quality 98; no enhancement",
+          "source_sha256": "e29aa289c251786c161c9166e14b70362ce5198976878414597de237262b7b2d",
+          "sha256": "b0fb670562e95d20795f9c59d239a1c79a648f5814b58cbc7dfbd0560e9367c0",
+          "bytes": 408799,
+          "created_utc": "2026-12-26T05:36:57.358731+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-ndl-44-left-end",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-43-left.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b950/kyushu-43.jpg",
+          "crop_box": [
+            380,
+            335,
+            1435,
+            1800
+          ],
+          "size": [
+            1055,
+            1465
+          ],
+          "operation": "Pillow.crop only; JPEG quality 98; no enhancement",
+          "source_sha256": "2928dd86d4d7cd25ed79fa5d85839cb1b14a9b198150c0c591e3a4e9737591c3",
+          "sha256": "f0d1b4a4f3c1012370261c353f7ae1d2c245b7af3006ce8f47094feedf121806",
+          "bytes": 921939,
+          "created_utc": "2026-12-26T05:36:57.403203+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-kyushu-43-left",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r1-r6.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44.jpg",
+          "crop_box": [
+            2020,
+            330,
+            2580,
+            1810
+          ],
+          "size": [
+            560,
+            1480
+          ],
+          "operation": "Pillow.crop only; JPEG quality 98; no enhancement",
+          "source_sha256": "6aa967498103ec5f244096433f90ec348838543aa3aa8a6d4b1ed5b024b1a57e",
+          "sha256": "f9c766967b35ea6aaf6baf54144a7e1c1081c1f80d2b5a740f3b0dd3b7d134af",
+          "bytes": 509842,
+          "created_utc": "2026-12-26T05:36:57.442023+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-kyushu-44-r1-r6",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r7-r12.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44.jpg",
+          "crop_box": [
+            1480,
+            330,
+            2040,
+            1810
+          ],
+          "size": [
+            560,
+            1480
+          ],
+          "operation": "Pillow.crop only; JPEG quality 98; no enhancement",
+          "source_sha256": "6aa967498103ec5f244096433f90ec348838543aa3aa8a6d4b1ed5b024b1a57e",
+          "sha256": "475219b15935e1b6cdf0498867003e38f40c1c119beb5d9b3c88eb43200f3e6e",
+          "bytes": 492474,
+          "created_utc": "2026-12-26T05:36:57.482730+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-kyushu-44-r7-r12",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-left-end.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44.jpg",
+          "crop_box": [
+            1090,
+            300,
+            1435,
+            1795
+          ],
+          "size": [
+            345,
+            1495
+          ],
+          "operation": "Pillow.crop only; JPEG quality 98; no enhancement",
+          "source_sha256": "6aa967498103ec5f244096433f90ec348838543aa3aa8a6d4b1ed5b024b1a57e",
+          "sha256": "a4e41e17e40fd2f1690d3cdf9a32b395247089555508e2cc544d89e0d0a991e3",
+          "bytes": 308426,
+          "created_utc": "2026-12-26T05:36:57.520574+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-kyushu-44-left-end",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r5-top-detail.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44.jpg",
+          "crop_box": [
+            2700,
+            790,
+            2805,
+            1190
+          ],
+          "size": [
+            210,
+            800
+          ],
+          "operation": "Pillow.crop then 2x LANCZOS resize for display; no added detail or contrast change",
+          "source_sha256": "e29aa289c251786c161c9166e14b70362ce5198976878414597de237262b7b2d",
+          "sha256": "4328316588adee3bacef1cf310d7a3390aeb89c73decf420067106d3c9991f0c",
+          "bytes": 63065,
+          "created_utc": "2026-12-26T05:38:50.854079+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-ndl-44-r5-top-detail",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r5-middle-detail.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44.jpg",
+          "crop_box": [
+            2700,
+            1330,
+            2805,
+            1880
+          ],
+          "size": [
+            210,
+            1100
+          ],
+          "operation": "Pillow.crop then 2x LANCZOS resize for display; no added detail or contrast change",
+          "source_sha256": "e29aa289c251786c161c9166e14b70362ce5198976878414597de237262b7b2d",
+          "sha256": "e0d9e86470fc192432c4f51b8abf8c39885691a86323843fd48dd1fe9efb011b",
+          "bytes": 95706,
+          "created_utc": "2026-12-26T05:38:50.927517+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-ndl-44-r5-middle-detail",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r7-middle-detail.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44.jpg",
+          "crop_box": [
+            2500,
+            1460,
+            2610,
+            1940
+          ],
+          "size": [
+            220,
+            960
+          ],
+          "operation": "Pillow.crop then 2x LANCZOS resize for display; no added detail or contrast change",
+          "source_sha256": "e29aa289c251786c161c9166e14b70362ce5198976878414597de237262b7b2d",
+          "sha256": "31015c561d081df27ffa92e4d3a549064ad46c9d6ad431ca6276650226134f88",
+          "bytes": 76629,
+          "created_utc": "2026-12-26T05:38:51.002827+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-ndl-44-r7-middle-detail",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r6-middle-detail.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44.jpg",
+          "crop_box": [
+            2590,
+            1590,
+            2710,
+            2050
+          ],
+          "size": [
+            240,
+            920
+          ],
+          "operation": "Pillow.crop then 2x LANCZOS resize for display; no added detail or contrast change",
+          "source_sha256": "e29aa289c251786c161c9166e14b70362ce5198976878414597de237262b7b2d",
+          "sha256": "3510c6aabd48ada29a74b9d640df703761308f4cdd72e3d9163379a50634c28c",
+          "bytes": 85058,
+          "created_utc": "2026-12-26T05:38:51.104060+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-ndl-44-r6-middle-detail",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r1-detail.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44.jpg",
+          "crop_box": [
+            3060,
+            1090,
+            3175,
+            1500
+          ],
+          "size": [
+            230,
+            820
+          ],
+          "operation": "Pillow.crop then 2x LANCZOS resize for display; no added detail or contrast change",
+          "source_sha256": "e29aa289c251786c161c9166e14b70362ce5198976878414597de237262b7b2d",
+          "sha256": "91248e559b5fed11b72f13d4a94408d1b6dfa93a47e09cef7b591d8f25566774",
+          "bytes": 81446,
+          "created_utc": "2026-12-26T05:38:51.189083+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-ndl-44-r1-detail",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/ndl-43-l10-bottom-detail.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b950/ndl-43.jpg",
+          "crop_box": [
+            1000,
+            2030,
+            1110,
+            2400
+          ],
+          "size": [
+            220,
+            740
+          ],
+          "operation": "Pillow.crop then 2x LANCZOS resize for display; no added detail or contrast change",
+          "source_sha256": "134a3e31c0c6e81a2218f8f7725653b434b64171a2dfb751f85e7252f20b1921",
+          "sha256": "1fc16ccbb9b123da2bdcb49b339231ee34df7129049deba708d47f764b16c1d9",
+          "bytes": 69965,
+          "created_utc": "2026-12-26T05:38:51.281645+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-ndl-43-l10-bottom-detail",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r5-top-detail.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44.jpg",
+          "crop_box": [
+            2095,
+            340,
+            2200,
+            700
+          ],
+          "size": [
+            210,
+            720
+          ],
+          "operation": "Pillow.crop then 2x LANCZOS resize for display; no added detail or contrast change",
+          "source_sha256": "6aa967498103ec5f244096433f90ec348838543aa3aa8a6d4b1ed5b024b1a57e",
+          "sha256": "89096276754a2a4d6e298742a63c43fe6a5c21c30a1246725189a125e1976da5",
+          "bytes": 53785,
+          "created_utc": "2026-12-26T05:38:51.323634+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-kyushu-44-r5-top-detail",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r7-middle-detail.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44.jpg",
+          "crop_box": [
+            1935,
+            960,
+            2030,
+            1390
+          ],
+          "size": [
+            190,
+            860
+          ],
+          "operation": "Pillow.crop then 2x LANCZOS resize for display; no added detail or contrast change",
+          "source_sha256": "6aa967498103ec5f244096433f90ec348838543aa3aa8a6d4b1ed5b024b1a57e",
+          "sha256": "72515357b7eb1466fe5803430b406c78c64e01c91b5570ec929cc7193d4807ce",
+          "bytes": 60111,
+          "created_utc": "2026-12-26T05:38:51.363025+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-kyushu-44-r7-middle-detail",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-43-l10-bottom-detail.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b950/kyushu-43.jpg",
+          "crop_box": [
+            575,
+            1450,
+            670,
+            1780
+          ],
+          "size": [
+            190,
+            660
+          ],
+          "operation": "Pillow.crop then 2x LANCZOS resize for display; no added detail or contrast change",
+          "source_sha256": "2928dd86d4d7cd25ed79fa5d85839cb1b14a9b198150c0c591e3a4e9737591c3",
+          "sha256": "12c2aa190862bc500f9efce69c9b6552392116d6c53080ab068805f547bedc50",
+          "bytes": 47536,
+          "created_utc": "2026-12-26T05:38:51.400806+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-kyushu-43-l10-bottom-detail",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r8-yaoguai-detail.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44.jpg",
+          "crop_box": [
+            2400,
+            1280,
+            2520,
+            1570
+          ],
+          "size": [
+            240,
+            580
+          ],
+          "operation": "Pillow.crop then 2x LANCZOS resize for display; no added detail or contrast change",
+          "source_sha256": "e29aa289c251786c161c9166e14b70362ce5198976878414597de237262b7b2d",
+          "sha256": "b838e8483fa762f642aa55ec29e3fa80bc3a2aeeea4ca1d49d692d2931a411cd",
+          "bytes": 54334,
+          "created_utc": "2026-12-26T05:40:51.851101+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-ndl-44-r8-yaoguai-detail",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-l1-sui-detail.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44.jpg",
+          "crop_box": [
+            1810,
+            1670,
+            1935,
+            2020
+          ],
+          "size": [
+            250,
+            700
+          ],
+          "operation": "Pillow.crop then 2x LANCZOS resize for display; no added detail or contrast change",
+          "source_sha256": "e29aa289c251786c161c9166e14b70362ce5198976878414597de237262b7b2d",
+          "sha256": "64413111b2689fde0c9184bd64e41eb82bc474cadf392626e58c8d55fb8630cb",
+          "bytes": 67780,
+          "created_utc": "2026-12-26T05:40:51.929724+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-ndl-44-l1-sui-detail",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-l2-guai-detail.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44.jpg",
+          "crop_box": [
+            1710,
+            780,
+            1840,
+            1100
+          ],
+          "size": [
+            260,
+            640
+          ],
+          "operation": "Pillow.crop then 2x LANCZOS resize for display; no added detail or contrast change",
+          "source_sha256": "e29aa289c251786c161c9166e14b70362ce5198976878414597de237262b7b2d",
+          "sha256": "01ecf3e123e7632830b94bfcc364caeef535b9d775f3859a8b2ea3be1ff27abc",
+          "bytes": 72180,
+          "created_utc": "2026-12-26T05:40:51.997438+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-ndl-44-l2-guai-detail",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r5-middle-detail.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44.jpg",
+          "crop_box": [
+            2090,
+            820,
+            2205,
+            1350
+          ],
+          "size": [
+            230,
+            1060
+          ],
+          "operation": "Pillow.crop then 2x LANCZOS resize for display; no added detail or contrast change",
+          "source_sha256": "6aa967498103ec5f244096433f90ec348838543aa3aa8a6d4b1ed5b024b1a57e",
+          "sha256": "52dc6c755f953de8ee101ca0ee921230a770a345c4f3399c6b116d57b99021e9",
+          "bytes": 89475,
+          "created_utc": "2026-12-26T05:40:52.042534+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-kyushu-44-r5-middle-detail",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-l1-sui-detail.jpg",
+          "source": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44.jpg",
+          "crop_box": [
+            1320,
+            1120,
+            1420,
+            1400
+          ],
+          "size": [
+            200,
+            560
+          ],
+          "operation": "Pillow.crop then 2x LANCZOS resize for display; no added detail or contrast change",
+          "source_sha256": "6aa967498103ec5f244096433f90ec348838543aa3aa8a6d4b1ed5b024b1a57e",
+          "sha256": "b198fd4c819bae685d4de82882f99d9485d7fc09abdcfaa424351eb7805cbfe9",
+          "bytes": 40085,
+          "created_utc": "2026-12-26T05:40:52.080502+00:00",
+          "actually_viewed": true,
+          "view_mode": "single crop successfully displayed by tools.view_image; no concatenated image display",
+          "visual_record_id": "VIS-kyushu-44-l1-sui-detail",
+          "visual_recorded_utc": "2026-12-26T05:44:59.919742+00:00"
+        }
+      ],
+      "metadata_assets": [
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-info.json",
+          "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000044/info.json",
+          "final_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000044/info.json",
+          "status": 200,
+          "content_type": "application/json; charset=utf-8",
+          "bytes": 610,
+          "sha256": "9c5876ea42c8dbcf2441868dbd30278ed1fdf541561c489ebbc1ee30f8d8723f",
+          "retrieved_utc": "2026-12-26T05:41:49.193647+00:00",
+          "access_mode": "network_metadata_B951"
+        }
+      ],
+      "visual_read_records_file": "/workspace/scratch/50947910189f/research-b951/prints/visual-read-records.json",
+      "count_summary": {
+        "original_page_images": 4,
+        "original_images_reused_from_B950": 2,
+        "original_images_downloaded_B951": 2,
+        "separate_derived_images_displayed": 22,
+        "new_historical_page_count": 0,
+        "new_physical_witness_count": 0,
+        "new_transmission_count": 0
+      },
+      "notes": [
+        "43 images are explicit cache reuse with inherited B950 network receipts; all four originals were actually shown separately in this B951 child task.",
+        "Each crop records its source, source hash, pixel crop box, dimensions, transformation, final bytes and SHA-256.",
+        "Native NDL44 info.json was fetched as metadata only (7321×5381); no larger original image was downloaded.",
+        "Success of image display is distinct from full legibility or complete transcription of tiny annotations."
+      ]
+    },
+    "keio": {
+      "source_path": "/workspace/scratch/50947910189f/research-b949/keio.pdf",
+      "source_url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "source_id": "MH-S-0036",
+      "source_alias": "1290",
+      "source_bytes": 9785627,
+      "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+      "pdf_page_count": 41,
+      "source_acquisition": "reused_local_B949_pdf_no_new_network_fetch",
+      "derivatives": [
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-34-preview.png",
+          "physical_page": 34,
+          "zero_index": 33,
+          "pdf_crop_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            1400,
+            1012
+          ],
+          "bytes": 2581800,
+          "sha256": "c0f0d76aaec8ded91e464e27bf0c05311ec8e95f66355706d04f7fb4af26d11f",
+          "successfully_displayed": true,
+          "display_role": "range_and_boundary_overview",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-preview.png",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            1400,
+            1012
+          ],
+          "bytes": 2583000,
+          "sha256": "d03cd53fef9ea3ee5829de1e712f2a1e488df576c0683a40be35c5a9d7f9a78a",
+          "successfully_displayed": true,
+          "display_role": "range_and_boundary_overview",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-34-left09-10.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 34,
+          "zero_index": 33,
+          "pdf_crop_rect": [
+            25,
+            80,
+            155,
+            730
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            260,
+            1300
+          ],
+          "bytes": 553097,
+          "sha256": "76f38c3c4ceb44b5ef54462c9b71c629dae9e086186996c4e574442d3cca3bb8",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right01-05.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            797,
+            80,
+            1040,
+            730
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            486,
+            1300
+          ],
+          "bytes": 1148413,
+          "sha256": "f5dadee40180251e14628da157423ea5c5fc984e03eed5b27eec4052cfab6409",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right06-10.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            575,
+            80,
+            802,
+            730
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            454,
+            1300
+          ],
+          "bytes": 1066111,
+          "sha256": "66c6ef0dbf827928045fe675f7d6ef151eef4e47ad146c3eea2986b24c4fd950",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left01-04.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            300,
+            80,
+            500,
+            730
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            400,
+            1300
+          ],
+          "bytes": 897501,
+          "sha256": "24c43b74a16a7a70d97aca2ef0be92a1db20fac510e1015839d0dc946dbee60d",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left05-08.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            155,
+            80,
+            305,
+            730
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            300,
+            1300
+          ],
+          "bytes": 565912,
+          "sha256": "cd9bc53108fc03ebf339386ecb263659adb84f17cd39f5e7a397d262530d8736",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-34-left10-upper.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 34,
+          "zero_index": 33,
+          "pdf_crop_rect": [
+            35,
+            80,
+            115,
+            390
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            320,
+            1240
+          ],
+          "bytes": 107370,
+          "sha256": "6ec9788db4b47515b05d58e2f9da255103662789e22f84f39deda1e85af65267",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-34-left10-lower.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 34,
+          "zero_index": 33,
+          "pdf_crop_rect": [
+            35,
+            385,
+            115,
+            730
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            320,
+            1380
+          ],
+          "bytes": 119652,
+          "sha256": "8c216f6b79a8125bd603b339ee91d2caa81dc60f8425852f497f1975f3e9bd67",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right01-upper.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            975,
+            80,
+            1040,
+            395
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            260,
+            1260
+          ],
+          "bytes": 89020,
+          "sha256": "9816876b238757fdbf949dae71bd1171a42f8d7e51418b8386b3f8c51d10a986",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right01-lower.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            975,
+            390,
+            1040,
+            730
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            260,
+            1360
+          ],
+          "bytes": 100095,
+          "sha256": "29c3b4b46b1d7ed83796ca5286e3e9f5f0c324aa9a69602416f99e00fb51d290",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right02-05-upper.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            790,
+            80,
+            975,
+            420
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            555,
+            1020
+          ],
+          "bytes": 277208,
+          "sha256": "f57d72419a9a7e8780ffd01c349d95e492133a1aa99fd540045b71f7559bf693",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right02-05-lower.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            790,
+            415,
+            975,
+            730
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            555,
+            945
+          ],
+          "bytes": 262179,
+          "sha256": "2180e7f6e967c3217bdce05396ee45c14d4ef448f0be57556b51c88d446c7752",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right08-09-middle.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            625,
+            250,
+            715,
+            650
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            270,
+            1200
+          ],
+          "bytes": 159617,
+          "sha256": "43a123d516ddd5b9b4b8b8fced6234925ab8aba0d874607ea288a185ecb040c7",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right01-middle.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            975,
+            335,
+            1040,
+            520
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            195,
+            555
+          ],
+          "bytes": 52687,
+          "sha256": "dcd1b394aff20bebf3fb90759851ba58e57864fa2afe63f528d55dee10aff605",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right08-09-upper.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            625,
+            80,
+            720,
+            320
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            285,
+            720
+          ],
+          "bytes": 95800,
+          "sha256": "464287e8d1cff304a4911daf56696b514e1e677637bf73e97483d7f9f1e902d8",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left01-middle.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            450,
+            220,
+            510,
+            440
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            180,
+            660
+          ],
+          "bytes": 50593,
+          "sha256": "dc1d660faf0aa65e86b6d9e181a43b931f465286effeef2a6d6aa78a44c5c228",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left02-middle.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            400,
+            210,
+            455,
+            655
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            165,
+            1335
+          ],
+          "bytes": 97120,
+          "sha256": "bfa62e2334d19fb66efe2922c1c212301dd24637daf2456699dff75d15f145cc",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left04-middle.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            310,
+            100,
+            365,
+            540
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            165,
+            1320
+          ],
+          "bytes": 100718,
+          "sha256": "8cd6f2631a2b325fc9efd7f6e708493d2aedfe28e3018e11bf56da9256e7ec10",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left05-07.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            185,
+            80,
+            320,
+            730
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            405,
+            1950
+          ],
+          "bytes": 336839,
+          "sha256": "73ab020e932606b35b7021fce132457e04ab7a4092a6c02375f112bd0798b22a",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right02-middle.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            930,
+            230,
+            980,
+            595
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            150,
+            1095
+          ],
+          "bytes": 79513,
+          "sha256": "8ad5257fe9ef43f6aa9297d9edf91ecaecd61bd752914945b96ebc3783759cd8",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right04-middle.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            840,
+            330,
+            890,
+            550
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            150,
+            660
+          ],
+          "bytes": 47174,
+          "sha256": "5b90bfa527e63c73a0a479f0fb9e4f67fb0543c937c11e0aff5c0c105f8fdb31",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right05-lower.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            797,
+            400,
+            846,
+            730
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            147,
+            990
+          ],
+          "bytes": 67886,
+          "sha256": "49b3a65f65b6a62964fc0d99131f636619c94dc6b037f648ddbb4e219b8126bb",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-left01-outer-annotation.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            485,
+            390,
+            535,
+            730
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            200,
+            1360
+          ],
+          "bytes": 46129,
+          "sha256": "7b8151edffdde0308cdc253f2b29c56a21c9595b65893db90a63bbb23b45ece5",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right01-compressed.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            975,
+            505,
+            1040,
+            730
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            260,
+            900
+          ],
+          "bytes": 65812,
+          "sha256": "eeb4a84c1180c04f2010552dce8c9bc05134a931b8736714030261631ab252fc",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        },
+        {
+          "file": "/workspace/scratch/50947910189f/research-b951/keio/keio-physical-35-right03-upper.png",
+          "source_sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+          "physical_page": 35,
+          "zero_index": 34,
+          "pdf_crop_rect": [
+            885,
+            80,
+            935,
+            320
+          ],
+          "pdf_page_rect": [
+            0.0,
+            0.0,
+            1080.239990234375,
+            780.47998046875
+          ],
+          "pixels": [
+            200,
+            960
+          ],
+          "bytes": 51549,
+          "sha256": "877c7c7556eb0b0c601066554a5461e764821c6b720881126b40e60d8463f089",
+          "successfully_displayed": true,
+          "source_bytes": 9785627,
+          "display_method": "tools.view_image returned image and functions image() displayed this file individually during B951",
+          "pixel_dimensions_are_render_output": true,
+          "crop_coordinate_system": "PDF points, origin top-left; exact fitz clip rectangle",
+          "source_reuse": "Existing B949 local PDF; no B951 network fetch",
+          "display_role": "main_text_or_annotation_local_read"
+        }
+      ],
+      "reading_limit": "Embedded source images are 1441 x 1041 pixels each. Enlarged renders increase display size, not source detail.",
+      "displayed_derivative_count": 26
+    },
+    "input_transcription_sha256": {
+      "prints": "6dea9563083bfbd247a34669a6e06f2596f6e21d64649491f09f2d5e133e4ea8",
+      "keio": "4e3fcb6a19352b65cc47493622447f0666730fd2f631c460c78fd5ef0fa08c2b"
+    },
+    "raw_source_images_committed": false,
+    "source_url_and_crop_recipes_preserved": true
+  },
+  "visual_read_records": {
+    "prints": [
+      {
+        "record_id": "VIS-ndl-43-full",
+        "asset": "/workspace/scratch/50947910189f/research-b950/ndl-43.jpg",
+        "asset_sha256": "134a3e31c0c6e81a2218f8f7725653b434b64171a2dfb751f85e7252f20b1921",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "original full image displayed separately by tools.view_image in this child task",
+        "reading_scope": "whole image for layout, disease text plus focused crops for character checks",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-ndl-44-full",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44.jpg",
+        "asset_sha256": "e29aa289c251786c161c9166e14b70362ce5198976878414597de237262b7b2d",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "original full image displayed separately by tools.view_image in this child task",
+        "reading_scope": "whole image for layout, disease text plus focused crops for character checks",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-kyushu-43-full",
+        "asset": "/workspace/scratch/50947910189f/research-b950/kyushu-43.jpg",
+        "asset_sha256": "2928dd86d4d7cd25ed79fa5d85839cb1b14a9b198150c0c591e3a4e9737591c3",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "original full image displayed separately by tools.view_image in this child task",
+        "reading_scope": "whole image for layout, disease text plus focused crops for character checks",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-kyushu-44-full",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44.jpg",
+        "asset_sha256": "6aa967498103ec5f244096433f90ec348838543aa3aa8a6d4b1ed5b024b1a57e",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "original full image displayed separately by tools.view_image in this child task",
+        "reading_scope": "whole image for layout, disease text plus focused crops for character checks",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-ndl-43-left",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/ndl-43-left.jpg",
+        "asset_sha256": "75dd419ad49cbeaed5127ea06605e13adbcae476395a616875a338c88566a604",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-ndl-44-r1-r6",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r1-r6.jpg",
+        "asset_sha256": "fe48d4a27c137acbae8e68c73d8e2d01f0d8434db1bc4527ca7b2299bd9bfc49",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-ndl-44-r7-r12",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r7-r12.jpg",
+        "asset_sha256": "e3d5804a8a89ea2b8d82e33c033b1074aab7ad08959a014830e62f07f0ac08e8",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-ndl-44-left-end",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-left-end.jpg",
+        "asset_sha256": "b0fb670562e95d20795f9c59d239a1c79a648f5814b58cbc7dfbd0560e9367c0",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-kyushu-43-left",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-43-left.jpg",
+        "asset_sha256": "f0d1b4a4f3c1012370261c353f7ae1d2c245b7af3006ce8f47094feedf121806",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-kyushu-44-r1-r6",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r1-r6.jpg",
+        "asset_sha256": "f9c766967b35ea6aaf6baf54144a7e1c1081c1f80d2b5a740f3b0dd3b7d134af",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-kyushu-44-r7-r12",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r7-r12.jpg",
+        "asset_sha256": "475219b15935e1b6cdf0498867003e38f40c1c119beb5d9b3c88eb43200f3e6e",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-kyushu-44-left-end",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-left-end.jpg",
+        "asset_sha256": "a4e41e17e40fd2f1690d3cdf9a32b395247089555508e2cc544d89e0d0a991e3",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-ndl-44-r5-top-detail",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r5-top-detail.jpg",
+        "asset_sha256": "4328316588adee3bacef1cf310d7a3390aeb89c73decf420067106d3c9991f0c",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-ndl-44-r5-middle-detail",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r5-middle-detail.jpg",
+        "asset_sha256": "e0d9e86470fc192432c4f51b8abf8c39885691a86323843fd48dd1fe9efb011b",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-ndl-44-r7-middle-detail",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r7-middle-detail.jpg",
+        "asset_sha256": "31015c561d081df27ffa92e4d3a549064ad46c9d6ad431ca6276650226134f88",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-ndl-44-r6-middle-detail",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r6-middle-detail.jpg",
+        "asset_sha256": "3510c6aabd48ada29a74b9d640df703761308f4cdd72e3d9163379a50634c28c",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-ndl-44-r1-detail",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r1-detail.jpg",
+        "asset_sha256": "91248e559b5fed11b72f13d4a94408d1b6dfa93a47e09cef7b591d8f25566774",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-ndl-43-l10-bottom-detail",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/ndl-43-l10-bottom-detail.jpg",
+        "asset_sha256": "1fc16ccbb9b123da2bdcb49b339231ee34df7129049deba708d47f764b16c1d9",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-kyushu-44-r5-top-detail",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r5-top-detail.jpg",
+        "asset_sha256": "89096276754a2a4d6e298742a63c43fe6a5c21c30a1246725189a125e1976da5",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-kyushu-44-r7-middle-detail",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r7-middle-detail.jpg",
+        "asset_sha256": "72515357b7eb1466fe5803430b406c78c64e01c91b5570ec929cc7193d4807ce",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-kyushu-43-l10-bottom-detail",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-43-l10-bottom-detail.jpg",
+        "asset_sha256": "12c2aa190862bc500f9efce69c9b6552392116d6c53080ab068805f547bedc50",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-ndl-44-r8-yaoguai-detail",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-r8-yaoguai-detail.jpg",
+        "asset_sha256": "b838e8483fa762f642aa55ec29e3fa80bc3a2aeeea4ca1d49d692d2931a411cd",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-ndl-44-l1-sui-detail",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-l1-sui-detail.jpg",
+        "asset_sha256": "64413111b2689fde0c9184bd64e41eb82bc474cadf392626e58c8d55fb8630cb",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-ndl-44-l2-guai-detail",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/ndl-44-l2-guai-detail.jpg",
+        "asset_sha256": "01ecf3e123e7632830b94bfcc364caeef535b9d775f3859a8b2ea3be1ff27abc",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-kyushu-44-r5-middle-detail",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-r5-middle-detail.jpg",
+        "asset_sha256": "52dc6c755f953de8ee101ca0ee921230a770a345c4f3399c6b116d57b99021e9",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      },
+      {
+        "record_id": "VIS-kyushu-44-l1-sui-detail",
+        "asset": "/workspace/scratch/50947910189f/research-b951/prints/kyushu-44-l1-sui-detail.jpg",
+        "asset_sha256": "b198fd4c819bae685d4de82882f99d9485d7fc09abdcfaa424351eb7805cbfe9",
+        "successful_display": true,
+        "display_mechanism": "tools.view_image forwarded as one image per call",
+        "display_scope": "single crop successfully displayed by tools.view_image; no concatenated image display",
+        "reading_scope": "only the visible crop; cropped-off material not claimed read from this crop",
+        "recorded_utc": "2026-12-26T05:44:59.919742+00:00",
+        "timestamp_note": "Time of the written record, not a fabricated exact time of the earlier display."
+      }
+    ],
+    "keio": "image-manifest derivatives各successfully_displayed:true，共26份，包含两个物理页总览和范围/细节图。"
+  },
+  "root_independent_review": {
+    "successfully_displayed_scope_and_detail_assets": [
+      "keio/keio-physical-34-left09-10.png",
+      "keio/keio-physical-35-right01-05.png",
+      "keio/keio-physical-35-right06-10.png",
+      "keio/keio-physical-35-left01-04.png",
+      "keio/keio-physical-35-left05-08.png",
+      "prints/ndl-43-left.jpg",
+      "prints/ndl-44-r1-r6.jpg",
+      "prints/ndl-44-r7-r12.jpg",
+      "prints/ndl-44-left-end.jpg",
+      "prints/kyushu-43-left.jpg",
+      "prints/kyushu-44-r1-r6.jpg",
+      "prints/kyushu-44-r7-r12.jpg",
+      "prints/kyushu-44-left-end.jpg",
+      "prints/ndl-44-r5-middle-detail.jpg",
+      "keio/keio-physical-35-right01-middle.png",
+      "keio/keio-physical-35-right01-lower.png",
+      "keio/keio-physical-35-right02-05-upper.png",
+      "keio/keio-physical-35-right02-05-lower.png",
+      "keio/keio-physical-35-right08-09-middle.png",
+      "prints/ndl-44-r7-middle-detail.jpg",
+      "keio/keio-physical-35-left01-outer-annotation.png"
+    ],
+    "successful_unique_assets": 21,
+    "historical_pages_rechecked": 6,
+    "same_source_assets_as_delegated_readers": true,
+    "new_independent_physical_witnesses": 0,
+    "failed_display_attempts": [
+      {
+        "path": "keio/keio-physical-35-left01-04.png",
+        "result": "output exceeded available model context; initial attempt not counted",
+        "later_individual_retry": "success"
+      }
+    ],
+    "limitations": [
+      "独立审读核范围、主文、关键差异和疑槽；不是第二来源或新文本谱系。",
+      "主字与旁记难分处保留疑槽；未全录训点。"
+    ],
+    "verified": [
+      "三册题名、主文范围、接缝及18工作槽保留。",
+      "服药句的关系主语、有功/有效、和平性/候、藥醫/醫及主旁层级差异。",
+      "庆应六小字東方鬼巽卦則另层；两刊本热病而接艮卦不补字。"
+    ]
+  },
+  "boundaries": {
+    "software_remains_frozen": true,
+    "private_manuscript_material_published": false,
+    "new_clinical_or_predictive_validation": false,
+    "new_rules_promoted": false,
+    "all_p0_kept_open": true,
+    "full_annotation_transcription_completed": false
+  },
+  "verification": {
+    "asset_hashes": {
+      "result": "PASS",
+      "unique_assets_including_metadata_and_pdf": 54,
+      "all_bytes_and_sha256_recomputed": true
+    },
+    "column_joins_and_slot_locations": "PASS",
+    "all_clause_quotes_within_declared_contiguous_columns": "PASS",
+    "targeted_ledger_preservation": {
+      "result": "PASS",
+      "checks": [
+        {
+          "path": "docs/SOURCE-REGISTRY-R1.json",
+          "rows": 2420,
+          "appended_progress_rows": [
+            "MH-S-0036",
+            "MH-S-2416",
+            "MH-S-2418"
+          ],
+          "all_previous_data_preserved": true
+        },
+        {
+          "path": "docs/OPEN-QUESTIONS-R1.json",
+          "rows": 89,
+          "appended_progress_rows": [
+            "MH-Q-0017",
+            "MH-Q-0039"
+          ],
+          "all_previous_data_preserved": true
+        }
+      ]
+    },
+    "exact_commit_ci": "query_after_publication_no_future_pass_claim",
+    "independent_semantic_review": {
+      "result": "PASS_no_required_corrections",
+      "checked_clause_ids": [
+        "C04",
+        "C08",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C15",
+        "C16"
+      ],
+      "witness_quotes_checked": 24,
+      "scope": "稿件与分工逐列稿、连续定位和语义边界；不是新增原图识读、来源或效验",
+      "report_sha256": "2a15d9d26ba504278476c68058f1b3eac2b71535ae939fba90922e5c5951ab1e",
+      "report_text": "# B951 独立语义终审\n\n**结论：未发现必须修正项，可继续后续保全验证与提交。** 本结论限于根稿与分工录文的一致性、语义边界及指定字段；本审读者没有重新核原图，不把文字一致性检查当成新一次独立图像识读。\n\n## 审读输入与范围\n\n仓库根：`/workspace/scratch/50947910189f/meihua-yishu-research`。\n\n- `docs/batches/B951-DISEASE-THREE-WITNESS-COLLATION.md`：全文。\n- `docs/DISEASE-THREE-WITNESS-COLLATION-B951.json`：C04、C08、C10–13、C15–16，以及counts、next、inheritance、boundaries；定点检查18个accepted_reading值。\n- `/workspace/scratch/50947910189f/research-b951/prints/prints-transcription.json`：上述引句所涉逐列主文。\n- `/workspace/scratch/50947910189f/research-b951/keio/keio-transcription.json`：上述引句所涉逐列主文及annotations[3]旁记记录。\n- B950审计只读summary与next；沿用本任务已有inheritance.md，不重读全台账或progress历史。\n\n## 指定引句与语义检查\n\n8个对照项共24组见证引句，均可在分工逐列稿的指定locators中找到连续原串；涉及多列者列序连续，未漏列或以不相邻文字拼接。这个检查只验证引句与录文及定位的一致性，不独立证明录字无误。\n\n|审计项|检查结果|\n|---|---|\n|C04|刊本“體尅用者服藥有效”与庆应“用生体者服藥有功”分别保留关系条件与结果谓词。根稿没有把两句判为互斥，也未由“有效／有功”判哪册优胜、实际疗效或作者原意。通过。|\n|C08|庆应“安欲”的欲确为本列末字，下列以識起；报告已交代句间接续。安／安妥未被解释为痊愈、无风险或固定天数，也未补妥。通过。|\n|C10|究／曉、候／性分列；没有按刊本把庆应性校成候，也未借此补应期公式。通过。|\n|C11|庆应“欲”在35R4末，“詳危厄…”续35R5；两个locator齐全。只说明参照关系，不增加日期、单位、起算点或卦层。通过。|\n|C12|刊本43L12的“當審”接44R1“生體之卦”，跨页定位齐全；庆应35R5未被补藥、審。药医类别没有被并成医生身份、治疗可及性或服药结果。通过。|\n|C13|刊本44R1–2、庆应35R6–7均完整容纳所引药性串。六经卦范围与录文一致，未自动补震巽，性质限于古籍分类语。通过。|\n|C15|刊本引句连续覆盖44R7–9。庆应大字串与annotations[3]所录六小字“東方鬼巽卦則”分层；旁记的关系未定，没有拼入主行，也没有宣称全册无巽字。通过。|\n|C16|刊本44R12“而”直接接44L1“艮”；庆应有亡且跨35L4–5。引句与locators完整，未补亡／終或則后之是，未确定脱文发生方向。通过。|\n\n主报告还明确“痊危”为工作包主题标签，不声称三册逐字都有痊字；病人／病証／病證、服药、药医类别、状态与期限没有误合为单一医学或吉凶结果。\n\n## 计数、继承与后继包\n\n- counts中的三册主文22／22／18列合计62，旧图6幅；当前重新取图／渲染没有写成新增历史页覆盖。new_sources、new_historical_page_coverage、new_rules、new_cases、new_independent_physical_items及new_independent_textual_lineages均为0，符合主报告边界。\n- 18个accepted_reading字段全部为null；18工作槽没有写成18个已经确定的独立异文。庆应两处层级问题含在12槽之内，未另增槽数；未宣称所有训点已全录。\n- inheritance与主报告保留B950四槽、B949成后小符、B948的17区、文明七标题、私人复读余项及四P0；boundaries维持软件冻结、不公开私人稿、无新临床或预测验证、不推广新规则。\n- 仅拟向来源2418／2416／0036和问题0017／0039追加progress_B951。旧台账字段与行序是否逐字保全，应以根代理的独立保全脚本为准，本审读没有代作全账本比对。\n- B952范围正确承接既有标题导航：NDL44–45、九州44–45、庆应35–36，共六旧图，官讼／坟墓六目标段及结语接缝。终字留待现场，不猜庆应结语全文终点，不宣称十八篇全文或全部研究已经完成。\n- 博主线索、可检验逻辑、条件性深查图示及“玄学的欧拉公式”愿景／机制之分均与最新方法论要求相容。\n\n## 验证限度\n\n未重跑旧卦例计算、合成探针或预测试验；未读完整状态、NEXT历史或全部progress。未独立重复资产SHA校验、原图识读及提交后CI。主报告对这些步骤的叙述没有提前写未来success；实际完成与否仍由对应回执及精确提交的CI记录负责。未改仓库或远端。\n"
+    }
+  },
+  "delivery_context": {
+    "authorization": "2026-12-26 standing project authorization recorded in R1 and governance log",
+    "authorized_target": "main",
+    "write_policy": "immutable_local_commit_blobs_and_tree_then_nonforce_expected_parent_update"
+  },
+  "next": "B952推进三册官讼、坟墓六段全文及结语接缝包：实读NDL44–45、九州44–45、庆应35–36六幅旧图。两刊本官讼44左4题、左5正文至左11题前，坟墓44左11题、左12正文续45右1–3、右4起结语；庆应官讼35左8题、左9正文至36右3题前，坟墓36右3题、右4正文至右6结语前。终字与接缝现场核定，不猜庆应结语终点，本包不默认扩为结语全文。定向继承B135–137非惟/非為及坟墓关系旧疑，完成逐列审读、独立复核、台账保全、提交与精确CI。文明仅真实可用原图或可证访问变化时加入，否则保留B944七标题；B951疑字及层级、B950四槽、B949小符、B94817区与全训点未决保持。目录/关西/1972影印/荊山序方向、《发微》、字声赋权、私人复读余项、四P0开放；人物依B885、二三字依B936条件重开。全历史NEXT保留，不宣称十八篇全文齐备，软件不解冻。"
+}

@@ -1,0 +1,717 @@
+{
+  "schema": "meihua-indirect-control-role-and-order-b360",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "45373bc78c3428a63763c68684ee7b77ece92a7b",
+    "tree": "c02a8e9388360e29adb7a05440491084b3fd8ad0",
+    "ci": [
+      49343158563,
+      49343158650
+    ],
+    "recovery_job": 151843712895,
+    "bindings": 8,
+    "paths": 791,
+    "query": [
+      1117,
+      1339
+    ],
+    "open_prs": 0,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "priorDependencies": [
+    "B105",
+    "B132",
+    "B133",
+    "B173",
+    "B359"
+  ],
+  "images": [
+    {
+      "source": "MH-S-0004",
+      "zero": 88,
+      "print": "卷二35",
+      "ref": "turn837484view0",
+      "scope": "体用段頗減其吉、稍解其凶；下题体用類"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 89,
+      "print": "卷二36",
+      "ref": "turn837484view1",
+      "scope": "体用類续、衰旺论"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 95,
+      "print": "卷二42",
+      "ref": "turn837484view2",
+      "scope": "屋宅田王二例；火虽无气终是制金、火泄体"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 96,
+      "print": "卷二43",
+      "ref": "turn837484view3",
+      "scope": "王例续及韩例；寅卯木气、有兑克体"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 107,
+      "print": "卷三6",
+      "ref": "turn380240view1",
+      "scope": "占卦诀生克并见阻节、用互变阶段"
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "ref": "turn348456view1",
+      "loc": "L567–577"
+    },
+    {
+      "source": "MH-S-0032",
+      "ref": "turn380240view0",
+      "loc": "L368–374"
+    }
+  ],
+  "rows": [
+    {
+      "id": "R1",
+      "scope": "体用",
+      "civil": "體一用百",
+      "meaning": "内外多用",
+      "limit": "未定所有卦互相作用的选取、次数、顺序"
+    },
+    {
+      "id": "R2",
+      "scope": "体用",
+      "civil": "頗減其吉",
+      "wiki": "彼滅其吉",
+      "shudan": "頗減其吉",
+      "meaning": "生体者被克，减吉",
+      "limit": "灭/减异文保留，不定量或全取消"
+    },
+    {
+      "id": "R3",
+      "scope": "体用",
+      "civil": "稍解其凶",
+      "wiki": "稍解其窮",
+      "shudan": "稍解其穷",
+      "meaning": "克体者被克，缓解",
+      "limit": "不推必反吉"
+    },
+    {
+      "id": "R4",
+      "scope": "衰旺论",
+      "civil": "生體之卦氣亦宜旺；剋體之卦氣宜衰",
+      "meaning": "施力者自身旺衰",
+      "limit": "未指定强弱函数"
+    },
+    {
+      "id": "R5",
+      "scope": "屋宅田例",
+      "civil": "火雖無氣。終是制金。",
+      "meaning": "无气不等于形式作用消失",
+      "limit": "不是普遍减免系数；下文仍记金年月日损失"
+    },
+    {
+      "id": "R6",
+      "scope": "屋宅王例",
+      "civil": "雖得離火制兌金。亦不純美。用火泄體之氣。",
+      "meaning": "同一火卦制兑且泄木",
+      "limit": "同时保留两条有向关系"
+    },
+    {
+      "id": "R7",
+      "scope": "占卦诀",
+      "civil": "有生體之卦。又有剋體之卦。則事有阻節",
+      "meaning": "混合条件",
+      "limit": "未给抵消或递归算法"
+    },
+    {
+      "id": "R8",
+      "scope": "体用互变诀",
+      "civil": "用為占之即應，互為中間之應，變為事占之終應",
+      "meaning": "事件阶段",
+      "limit": "不直接证明多用一律同时或一律按时间执行"
+    }
+  ],
+  "identities": [
+    {
+      "body": "木",
+      "support": "水",
+      "controller": "金",
+      "attackSupport": "土",
+      "attackController": "火",
+      "attackSupportToBody": "体克",
+      "attackControllerToBody": "体生",
+      "supportGeneratesController": false,
+      "controllerGeneratesSupport": true,
+      "controllerControlsSupport": false,
+      "supportControlsController": false
+    },
+    {
+      "body": "火",
+      "support": "木",
+      "controller": "水",
+      "attackSupport": "金",
+      "attackController": "土",
+      "attackSupportToBody": "体克",
+      "attackControllerToBody": "体生",
+      "supportGeneratesController": false,
+      "controllerGeneratesSupport": true,
+      "controllerControlsSupport": false,
+      "supportControlsController": false
+    },
+    {
+      "body": "土",
+      "support": "火",
+      "controller": "木",
+      "attackSupport": "水",
+      "attackController": "金",
+      "attackSupportToBody": "体克",
+      "attackControllerToBody": "体生",
+      "supportGeneratesController": false,
+      "controllerGeneratesSupport": true,
+      "controllerControlsSupport": false,
+      "supportControlsController": false
+    },
+    {
+      "body": "金",
+      "support": "土",
+      "controller": "火",
+      "attackSupport": "木",
+      "attackController": "水",
+      "attackSupportToBody": "体克",
+      "attackControllerToBody": "体生",
+      "supportGeneratesController": false,
+      "controllerGeneratesSupport": true,
+      "controllerControlsSupport": false,
+      "supportControlsController": false
+    },
+    {
+      "body": "水",
+      "support": "金",
+      "controller": "土",
+      "attackSupport": "火",
+      "attackController": "木",
+      "attackSupportToBody": "体克",
+      "attackControllerToBody": "体生",
+      "supportGeneratesController": false,
+      "controllerGeneratesSupport": true,
+      "controllerControlsSupport": false,
+      "supportControlsController": false
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "F1",
+      "body": "木",
+      "actors": [
+        {
+          "id": "A",
+          "e": "水"
+        },
+        {
+          "id": "B",
+          "e": "土"
+        }
+      ],
+      "note": "土制水且木克土",
+      "direct": [
+        {
+          "id": "A",
+          "relation": "生体"
+        },
+        {
+          "id": "B",
+          "relation": "体克"
+        }
+      ],
+      "edges": [
+        {
+          "from": "B",
+          "to": "A",
+          "kind": "克",
+          "fromStage": null,
+          "toStage": null
+        }
+      ],
+      "verdict": null
+    },
+    {
+      "id": "F2",
+      "body": "木",
+      "actors": [
+        {
+          "id": "A",
+          "e": "金"
+        },
+        {
+          "id": "B",
+          "e": "火"
+        }
+      ],
+      "note": "火制金又泄木",
+      "direct": [
+        {
+          "id": "A",
+          "relation": "克体"
+        },
+        {
+          "id": "B",
+          "relation": "体生"
+        }
+      ],
+      "edges": [
+        {
+          "from": "B",
+          "to": "A",
+          "kind": "克",
+          "fromStage": null,
+          "toStage": null
+        }
+      ],
+      "verdict": null
+    },
+    {
+      "id": "F3",
+      "body": "木",
+      "actors": [
+        {
+          "id": "A",
+          "e": "金",
+          "stage": 0
+        },
+        {
+          "id": "B",
+          "e": "火",
+          "stage": 2
+        }
+      ],
+      "note": "救应候选在后，非事前同时抵消",
+      "direct": [
+        {
+          "id": "A",
+          "relation": "克体"
+        },
+        {
+          "id": "B",
+          "relation": "体生"
+        }
+      ],
+      "edges": [
+        {
+          "from": "B",
+          "to": "A",
+          "kind": "克",
+          "fromStage": 2,
+          "toStage": 0
+        }
+      ],
+      "verdict": null
+    },
+    {
+      "id": "F4",
+      "body": "木",
+      "actors": [
+        {
+          "id": "A",
+          "e": "金",
+          "stage": 2
+        },
+        {
+          "id": "B",
+          "e": "火",
+          "stage": 0
+        }
+      ],
+      "note": "位置互换，阶段不同",
+      "direct": [
+        {
+          "id": "A",
+          "relation": "克体"
+        },
+        {
+          "id": "B",
+          "relation": "体生"
+        }
+      ],
+      "edges": [
+        {
+          "from": "B",
+          "to": "A",
+          "kind": "克",
+          "fromStage": 0,
+          "toStage": 2
+        }
+      ],
+      "verdict": null
+    },
+    {
+      "id": "F5",
+      "body": "木",
+      "actors": [
+        {
+          "id": "A",
+          "e": "金"
+        },
+        {
+          "id": "B",
+          "e": "火"
+        },
+        {
+          "id": "C",
+          "e": "水"
+        }
+      ],
+      "note": "水克火，亦生木；不得递归自动裁定",
+      "direct": [
+        {
+          "id": "A",
+          "relation": "克体"
+        },
+        {
+          "id": "B",
+          "relation": "体生"
+        },
+        {
+          "id": "C",
+          "relation": "生体"
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "C",
+          "kind": "生",
+          "fromStage": null,
+          "toStage": null
+        },
+        {
+          "from": "B",
+          "to": "A",
+          "kind": "克",
+          "fromStage": null,
+          "toStage": null
+        },
+        {
+          "from": "C",
+          "to": "B",
+          "kind": "克",
+          "fromStage": null,
+          "toStage": null
+        }
+      ],
+      "verdict": null
+    },
+    {
+      "id": "F6",
+      "body": "木",
+      "actors": [
+        {
+          "id": "A",
+          "e": "金"
+        },
+        {
+          "id": "B",
+          "e": "金"
+        },
+        {
+          "id": "C",
+          "e": "火"
+        }
+      ],
+      "note": "两金同类但独立槽位，一火两边不等效力倍增",
+      "direct": [
+        {
+          "id": "A",
+          "relation": "克体"
+        },
+        {
+          "id": "B",
+          "relation": "克体"
+        },
+        {
+          "id": "C",
+          "relation": "体生"
+        }
+      ],
+      "edges": [
+        {
+          "from": "C",
+          "to": "A",
+          "kind": "克",
+          "fromStage": null,
+          "toStage": null
+        },
+        {
+          "from": "C",
+          "to": "B",
+          "kind": "克",
+          "fromStage": null,
+          "toStage": null
+        }
+      ],
+      "verdict": null
+    },
+    {
+      "id": "F7",
+      "body": "火",
+      "actors": [
+        {
+          "id": "A",
+          "e": "水"
+        },
+        {
+          "id": "B",
+          "e": "木"
+        }
+      ],
+      "note": "水生木、木生火；后出日注的解释候选，非减吉解凶明文",
+      "direct": [
+        {
+          "id": "A",
+          "relation": "克体"
+        },
+        {
+          "id": "B",
+          "relation": "生体"
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "B",
+          "kind": "生",
+          "fromStage": null,
+          "toStage": null
+        }
+      ],
+      "verdict": null
+    },
+    {
+      "id": "F8",
+      "body": "木",
+      "actors": [
+        {
+          "id": "A0",
+          "e": "木"
+        },
+        {
+          "id": "A1",
+          "e": "火"
+        },
+        {
+          "id": "A2",
+          "e": "土"
+        },
+        {
+          "id": "A3",
+          "e": "金"
+        },
+        {
+          "id": "A4",
+          "e": "水"
+        }
+      ],
+      "note": "抽象五用循环，可含外应；非具体排盘",
+      "direct": [
+        {
+          "id": "A0",
+          "relation": "比和"
+        },
+        {
+          "id": "A1",
+          "relation": "体生"
+        },
+        {
+          "id": "A2",
+          "relation": "体克"
+        },
+        {
+          "id": "A3",
+          "relation": "克体"
+        },
+        {
+          "id": "A4",
+          "relation": "生体"
+        }
+      ],
+      "edges": [
+        {
+          "from": "A0",
+          "to": "A1",
+          "kind": "生",
+          "fromStage": null,
+          "toStage": null
+        },
+        {
+          "from": "A0",
+          "to": "A2",
+          "kind": "克",
+          "fromStage": null,
+          "toStage": null
+        },
+        {
+          "from": "A1",
+          "to": "A2",
+          "kind": "生",
+          "fromStage": null,
+          "toStage": null
+        },
+        {
+          "from": "A1",
+          "to": "A3",
+          "kind": "克",
+          "fromStage": null,
+          "toStage": null
+        },
+        {
+          "from": "A2",
+          "to": "A3",
+          "kind": "生",
+          "fromStage": null,
+          "toStage": null
+        },
+        {
+          "from": "A2",
+          "to": "A4",
+          "kind": "克",
+          "fromStage": null,
+          "toStage": null
+        },
+        {
+          "from": "A3",
+          "to": "A0",
+          "kind": "克",
+          "fromStage": null,
+          "toStage": null
+        },
+        {
+          "from": "A3",
+          "to": "A4",
+          "kind": "生",
+          "fromStage": null,
+          "toStage": null
+        },
+        {
+          "from": "A4",
+          "to": "A0",
+          "kind": "生",
+          "fromStage": null,
+          "toStage": null
+        },
+        {
+          "from": "A4",
+          "to": "A1",
+          "kind": "克",
+          "fromStage": null,
+          "toStage": null
+        }
+      ],
+      "verdict": null
+    }
+  ],
+  "cycleCounterexample": {
+    "scope": "人为假设：任一节点当且仅当无活跃克制者时为活跃；五行五节点同时纳入，非古法、非具体排盘",
+    "assignmentsChecked": 32,
+    "fixedPoints": 0
+  },
+  "findings": [
+    "文明原页为頗減其吉、稍解其凶；维基彼滅其吉、稍解其窮；舒淡頗減、穷。原条位于体用段，不将后标题体用類与电子体用论混作同一条位。",
+    "田例火虽无气终是制金但仍记金年月日损失；王例离制兑又泄体，直接与间接作用并存。旧B105已有，不新增古例。",
+    "五行环恒等式：制生体者必是体克，制克体者必是体生；支持者和克体者不互克，克体者生支持者。仅形式方向，不意味着吉凶相抵或助益实证。",
+    "抽象五用循环中若采用全取消且活跃当且仅当无活跃克制者的规则，32布尔赋值均无固定点。此为人为模型反例，不否定古法；不采模型。",
+    "阶段顺序与外应进入/退出、衰旺以及重复槽位作用范围未定；不直接以日注互生泄气扩展为通则。"
+  ],
+  "checks": {
+    "actual_js_checks": 18,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "C01",
+        "pass": true
+      },
+      {
+        "id": "C02",
+        "pass": true
+      },
+      {
+        "id": "C03",
+        "pass": true
+      },
+      {
+        "id": "C04",
+        "pass": true
+      },
+      {
+        "id": "C05",
+        "pass": true
+      },
+      {
+        "id": "C06",
+        "pass": true
+      },
+      {
+        "id": "C07",
+        "pass": true
+      },
+      {
+        "id": "C08",
+        "pass": true
+      },
+      {
+        "id": "C09",
+        "pass": true
+      },
+      {
+        "id": "C10",
+        "pass": true
+      },
+      {
+        "id": "C11",
+        "pass": true
+      },
+      {
+        "id": "C12",
+        "pass": true
+      },
+      {
+        "id": "C13",
+        "pass": true
+      },
+      {
+        "id": "C14",
+        "pass": true
+      },
+      {
+        "id": "C15",
+        "pass": true
+      },
+      {
+        "id": "C16",
+        "pass": true
+      },
+      {
+        "id": "C17",
+        "pass": true
+      },
+      {
+        "id": "C18",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "五幅旧原页确实在本轮重获；两电子录文，非新增独立版本。B173日文注释仅引用旧审计，本轮未重获其原页。",
+    "5恒等式8关系网络及32布尔赋值为形式研究，不是实际占卦或真实占验；不存在全域结构复算或预测准确率。",
+    "未更改软件、私人书稿、正式断法或其他仓；未重新校验此前其他批次的外部引用。"
+  ],
+  "next": "B360实际文明88/89/95/96/107五旧原页及维基、舒淡卷二；8条款5五行恒等式8抽象关系网络18检查；体用段頗減其吉/彼滅、稍解其凶/窮异文，王例离制兑又泄木，田例火无气仍制金。制生体者必体克、制克体者必体生（纯五行形式，不是断语）；阶段顺序、作用强弱及循环未定，五节点全抵消二值假设无固定点，不采算法。B105/B132/B133旧分析不重计。下一轮核先后天古例爻辞使用：观梅、牡丹、叩门、老人、少年、牛鸣的明引/未引与卦名、卦义、外应功能，实际原页对照方法条文，不以明引缺失断定未用，不重复既有全域枚举。德聚堂/铸记目标页封存待新入口。未找到独立跨术数同段，日辰操作数、姿态主体未闭合，不建算法。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和的时间候选域与比和日具体取期未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}

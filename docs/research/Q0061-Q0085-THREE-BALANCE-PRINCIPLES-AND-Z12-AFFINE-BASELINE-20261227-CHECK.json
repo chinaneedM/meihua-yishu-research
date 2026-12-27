@@ -1,0 +1,347 @@
+{
+  "schema": "MH-RESEARCH-THREE-BALANCE-PRINCIPLES-Z12-AFFINE-BASELINE-V1",
+  "date": "2026-12-27",
+  "baseline": {
+    "head": "c12a4ae9fcc65c057e52a85038fe39ba6224de12",
+    "tree": "6d8456031ccc60dff9c021dcfde9828474e205d4",
+    "recovery_ci": 51984701177,
+    "structure_ci": 51984701142,
+    "recovery_job": 160728976032,
+    "local_startup": false
+  },
+  "prior": {
+    "last_completed_batch": "B951",
+    "current_package": "B952",
+    "status": "PARTIAL",
+    "source_count": 2612,
+    "open_questions": 89,
+    "p0": 4
+  },
+  "input": {
+    "kind": "user-supplied transcript of series video 3",
+    "complete_12_trajectory_table_received": false,
+    "external_url_or_creator_identified": false
+  },
+  "formalization": {
+    "state": "x_i(t) in [0,1]",
+    "direction": "v_i(t)=dx_i/dt",
+    "missing": [
+      "operational natural observable for yin share",
+      "common time parameter and phase origin",
+      "trajectory for each of 12 branches",
+      "definition of complement over a point or interval",
+      "definition of intersection: range, synchronous crossing, or graph intersection",
+      "threshold and coupling function for extreme compensation",
+      "partner-selection and directionality",
+      "classifier and priority or multilabel semantics"
+    ]
+  },
+  "logical_tests": {
+    "pathwise_complement_implies_opposite_derivative": true,
+    "pointwise_complement_does_not_constrain_derivatives": true,
+    "example": {
+      "x0": "1/4",
+      "y0": "3/4",
+      "xprime0": 1,
+      "yprime0": 1
+    },
+    "intersection_ambiguous": true,
+    "extreme_rule_directed": true
+  },
+  "affine_baseline": {
+    "index_order": [
+      "子",
+      "丑",
+      "寅",
+      "卯",
+      "辰",
+      "巳",
+      "午",
+      "未",
+      "申",
+      "酉",
+      "戌",
+      "亥"
+    ],
+    "modulus": 12,
+    "maps": {
+      "liuhe": "R1(i)=1-i mod12",
+      "liuhai": "R7(i)=7-i mod12",
+      "liuchong": "T6(i)=i+6 mod12"
+    },
+    "identity": "R7∘R1=T6; R1²=R7²=id",
+    "results": {
+      "status": "PASS",
+      "unordered_pairs": 66,
+      "ordered_off_diagonal": 132,
+      "liuhe": [
+        "子丑",
+        "寅亥",
+        "卯戌",
+        "辰酉",
+        "巳申",
+        "午未"
+      ],
+      "liuhai": [
+        "子未",
+        "丑午",
+        "寅巳",
+        "卯辰",
+        "申亥",
+        "酉戌"
+      ],
+      "liuchong": [
+        "子午",
+        "丑未",
+        "寅申",
+        "卯酉",
+        "辰戌",
+        "巳亥"
+      ],
+      "union_size": 18,
+      "remaining": 48,
+      "composition": "R7∘R1=T6; R1²=R7²=id",
+      "punishment_overlap_if_pairwise_edges": {
+        "liuhe": [
+          "巳申"
+        ],
+        "liuhai": [
+          "寅巳"
+        ],
+        "liuchong": [
+          "丑未",
+          "寅申"
+        ]
+      },
+      "hidden_stem_candidates": 30,
+      "hidden_stem_at_least_two": 7,
+      "hidden_stem_matches": [
+        {
+          "pair": "子寅",
+          "hits": [
+            "戊癸"
+          ]
+        },
+        {
+          "pair": "子辰",
+          "hits": [
+            "戊癸"
+          ]
+        },
+        {
+          "pair": "子巳",
+          "hits": [
+            "戊癸"
+          ]
+        },
+        {
+          "pair": "子申",
+          "hits": [
+            "戊癸"
+          ]
+        },
+        {
+          "pair": "子戌",
+          "hits": [
+            "戊癸"
+          ]
+        },
+        {
+          "pair": "丑寅",
+          "hits": [
+            "甲己",
+            "丙辛",
+            "戊癸"
+          ]
+        },
+        {
+          "pair": "丑辰",
+          "hits": [
+            "戊癸"
+          ]
+        },
+        {
+          "pair": "丑巳",
+          "hits": [
+            "丙辛",
+            "戊癸"
+          ]
+        },
+        {
+          "pair": "丑申",
+          "hits": [
+            "戊癸"
+          ]
+        },
+        {
+          "pair": "丑戌",
+          "hits": [
+            "戊癸"
+          ]
+        },
+        {
+          "pair": "丑亥",
+          "hits": [
+            "甲己"
+          ]
+        },
+        {
+          "pair": "寅辰",
+          "hits": [
+            "戊癸"
+          ]
+        },
+        {
+          "pair": "寅午",
+          "hits": [
+            "甲己"
+          ]
+        },
+        {
+          "pair": "寅未",
+          "hits": [
+            "甲己"
+          ]
+        },
+        {
+          "pair": "寅酉",
+          "hits": [
+            "丙辛"
+          ]
+        },
+        {
+          "pair": "寅戌",
+          "hits": [
+            "丙辛"
+          ]
+        },
+        {
+          "pair": "卯巳",
+          "hits": [
+            "乙庚"
+          ]
+        },
+        {
+          "pair": "卯申",
+          "hits": [
+            "乙庚"
+          ]
+        },
+        {
+          "pair": "辰巳",
+          "hits": [
+            "乙庚",
+            "戊癸"
+          ]
+        },
+        {
+          "pair": "辰申",
+          "hits": [
+            "乙庚",
+            "戊癸"
+          ]
+        },
+        {
+          "pair": "辰戌",
+          "hits": [
+            "戊癸"
+          ]
+        },
+        {
+          "pair": "巳未",
+          "hits": [
+            "乙庚"
+          ]
+        },
+        {
+          "pair": "巳酉",
+          "hits": [
+            "丙辛"
+          ]
+        },
+        {
+          "pair": "巳戌",
+          "hits": [
+            "丙辛"
+          ]
+        },
+        {
+          "pair": "午申",
+          "hits": [
+            "丁壬"
+          ]
+        },
+        {
+          "pair": "午亥",
+          "hits": [
+            "甲己",
+            "丁壬"
+          ]
+        },
+        {
+          "pair": "未申",
+          "hits": [
+            "乙庚",
+            "丁壬"
+          ]
+        },
+        {
+          "pair": "未亥",
+          "hits": [
+            "甲己",
+            "丁壬"
+          ]
+        },
+        {
+          "pair": "申戌",
+          "hits": [
+            "丁壬"
+          ]
+        },
+        {
+          "pair": "戌亥",
+          "hits": [
+            "丁壬"
+          ]
+        }
+      ]
+    }
+  },
+  "counts": {
+    "unordered_pairs": 66,
+    "ordered_off_diagonal": 132,
+    "base_union": 18,
+    "unassigned_by_these_three": 48,
+    "hidden_stem_candidates_any_match": 30,
+    "hidden_stem_candidates_two_or_more": 7,
+    "new_sources": 0,
+    "source_count": 2612,
+    "new_images": 0,
+    "new_cases": 0,
+    "new_rules": 0,
+    "open_questions": 89,
+    "p0": 4
+  },
+  "prior_dependencies": [
+    "docs/YINYANG-HIGHER-CORRELATION-OBSERVABILITY-B711.json",
+    "docs/SEASON-RELATION-STRENGTH-CLAUSE-AUDIT-B651.json",
+    "docs/OBJECT-RELATION-STATE-AND-SEASON-CONFLICT-B333.json",
+    "docs/BRANCH-STRENGTH-SCOPE-B067.json"
+  ],
+  "validation": {
+    "javascript": "PASS; actual code-mode run, all maps, 66/132 counts, overlap and hidden-stem enumeration",
+    "python": "PASS; independent itertools enumeration, affine composition, hidden-stem candidate counts and derivative counterexample",
+    "scripts": [
+      "scripts/audit-branch-balance-affine-20261227.js",
+      "scripts/audit-branch-balance-affine-20261227.py"
+    ]
+  },
+  "limits": [
+    "No full trajectory table; do not invent 12 state values",
+    "Algebraic encoding is descriptive, not historical origin or natural mechanism",
+    "Hidden-stem candidates use conventional symbol tables and are not independent natural evidence",
+    "No efficacy or prospective test",
+    "No software or casting-rule changes",
+    "B952 remains PARTIAL"
+  ]
+}

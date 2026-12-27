@@ -1,0 +1,527 @@
+{
+  "schema": "meihua-wind-tone-bibliography-narrative-comparison-r1",
+  "batch": "B929",
+  "date": "2026-12-25",
+  "title": "风角五音书目身份与孙守荣叙事来源比较",
+  "baseline": {
+    "head": "4b47b0d778a11a6bf873a73f2cb2d90eb8318615",
+    "tree": "bd160aef92b1e9ad04c5d63aba07090f930b9580",
+    "open_prs": 0,
+    "tree_entries": 1952,
+    "tree_truncated": false,
+    "exact_head_ci": {
+      "recovery": 51770733470,
+      "structure": 51770733580,
+      "result": "success",
+      "recovery_job": 160047261680,
+      "log_read": true
+    },
+    "local_recovery": {
+      "r3": "PASS",
+      "r4": "PAGED_REQUIRED",
+      "task_pages": 3,
+      "current_task_read_from": "same-head B928 audit.next; full value read and prefix/history verified",
+      "next_codepoints": 922119,
+      "next_utf8_bytes": 2271490,
+      "work_paths": 1930
+    },
+    "p0_open": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "historical_semantic_scope": "仅展开当前任务、相关B912/B918/B928记录与四P0题旨，未逐条重读全部历史。"
+  },
+  "work_package": {
+    "goal": "完成六组目录的著录比较、合编说的来源分层、四书人物叙事比较及独立交游材料对照，并同步台账和恢复入口。",
+    "scope": [
+      "隋志34、通志68/艺文略六、旧唐47与新唐59、玉海2、崇文补遗、宋史207",
+      "姚振宗拾补卷五的推断性质",
+      "齐东野语9、宋史462、宋史记208、宋史新编181及可斋26"
+    ],
+    "deliverables": [
+      "本审计JSON",
+      "同批说明及比较表",
+      "来源台账增补与问题进展",
+      "完整旧NEXT保留、活跃NEXT更新及适用CI"
+    ],
+    "acceptance": [
+      "每项书目判断有卷次与获取层级",
+      "明确同条关联、分条著录与作品同一性之间的差别",
+      "原页回执与录文、识读、旧证据分列",
+      "叙事同源推断保留共同中间来源，不计独立占验",
+      "追加定点勘误，来源ID及历史绑定完整",
+      "新提交精确HEAD适用Actions通过后交付"
+    ],
+    "stop_condition": "上述交付与适用验收完成；若具体原图不可得，完成其余比较并交付有定位的缺口，不伪称影像完成。",
+    "status": "research_and_ledger_complete_remote_exact_head_ci_required",
+    "software_scope": "research_documents_only",
+    "checkpoints": "内部阶段检查点不作按时收尾条件。"
+  },
+  "dependencies": [
+    "B912",
+    "B916",
+    "B918",
+    "B928"
+  ],
+  "source_sets": {
+    "added": [
+      "MH-S-2381",
+      "MH-S-2382",
+      "MH-S-2383",
+      "MH-S-2384",
+      "MH-S-2385"
+    ],
+    "rechecked": [
+      "MH-S-1015",
+      "MH-S-2326",
+      "MH-S-2350",
+      "MH-S-2351",
+      "MH-S-2352",
+      "MH-S-2377",
+      "MH-S-2379",
+      "MH-S-2322",
+      "MH-S-2323",
+      "MH-S-2378",
+      "MH-S-2380"
+    ],
+    "updated_questions": [
+      "MH-Q-0018",
+      "MH-Q-0009",
+      "MH-Q-0041"
+    ],
+    "counting_rule": "新增数是来源/载体记录数，不是新增作品、独立证人或独立占验数。"
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "source_ids": [
+        "MH-S-2326",
+        "MH-S-2381"
+      ],
+      "kind": "transcription_and_inspected_page",
+      "url": "https://zh.wikisource.org/wiki/隋書/卷34",
+      "locator": "五行类L1390、1428–1431；四库0264册DjVu644，图底264–639",
+      "refs": [
+        "turn770956111view2",
+        "turn751608378view0"
+      ],
+      "finding": "京房风角要占主目三卷、梁八卷；梁亡书风角五音占五卷附另一条下；风角杂占五音图五卷署翼氏，同条梁十三卷小注同时列京房、翼奉及亡。两个撰字本身不说明合作方式。"
+    },
+    {
+      "id": "E02",
+      "source_ids": [
+        "MH-S-1015",
+        "MH-S-2377",
+        "MH-S-2382"
+      ],
+      "kind": "two_transcription_entries_and_inspected_page",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/NLC511-023031404017784-22952_%E9%80%9A%E5%BF%97%E7%95%A5%EF%BC%88%E4%BA%8C%E5%8D%81%EF%BC%89.pdf#page=77",
+      "locator": "PDF一基77/截图零基76，边题通志略二十、艺文略第六、版内七十五；四库录文L198，另一入口L1875–1879",
+      "refs": [
+        "turn854811741view4",
+        "turn214161899view0",
+        "turn214161899view1"
+      ],
+      "finding": "原页全题五卷，翼氏撰；又十三卷，京房撰。十三卷处未写翼奉、梁、亡。B918已有同样小注的录文记录，本次新增是原页复核与入口差异澄清。刊年本轮未核定。"
+    },
+    {
+      "id": "E03",
+      "source_ids": [
+        "MH-S-2383",
+        "MH-S-2350"
+      ],
+      "kind": "digital_transcription",
+      "urls": [
+        "https://zh.wikisource.org/wiki/舊唐書/卷47",
+        "https://zh.wikisource.org/wiki/新唐書/卷059"
+      ],
+      "locator": "旧唐五行类L750–753；新唐L2464–2482",
+      "refs": [
+        "turn336682430view5",
+        "turn770956111view1",
+        "turn611156567view4",
+        "turn611156567view5"
+      ],
+      "finding": "两志所见列翼奉风角要候一卷及相关风角书；该卷电子录文检索未见本次目标五卷/十三卷题项。缺录不等于当时民间绝传；本轮未核唐志原页。"
+    },
+    {
+      "id": "E04",
+      "source_ids": [
+        "MH-S-2351",
+        "MH-S-2352"
+      ],
+      "kind": "explicit_quotation_chain",
+      "urls": [
+        "https://zh.wikisource.org/zh-hans/玉海_(四庫全書本)/卷002",
+        "https://zh.wikisource.org/wiki/崇文總目輯釋/補遺"
+      ],
+      "locator": "玉海L169–170；补遗天文占书类L221–223",
+      "refs": [
+        "turn751608378view5",
+        "turn854811741view1"
+      ],
+      "finding": "玉海转引崇文目风角五音占一卷，未署作者；钱侗补遗明确据玉海补录。因此二者不能按两份独立宋目录实物见证计。"
+    },
+    {
+      "id": "E05",
+      "source_ids": [
+        "MH-S-2379"
+      ],
+      "kind": "digital_transcription",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷207",
+      "locator": "兵书类L317",
+      "refs": [
+        "turn854811741view2"
+      ],
+      "finding": "风角占一卷注康定间司天台集。应和前述一卷五音占保留为不同著录记录；现据不足以判实体必为两书或同书。"
+    },
+    {
+      "id": "E06",
+      "source_ids": [
+        "MH-S-2384"
+      ],
+      "kind": "pdf_text_layer_not_image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/SSID-10511774_%E4%BA%8C%E5%8D%81%E4%BA%94%E5%8F%B2%E8%A3%9C%E7%B7%A8_%E5%85%A86%E5%86%8A_part_06.pdf#page=25",
+      "locator": "拾补卷五数术略五行家翼奉/京房条；检索层L8565–8585",
+      "refs": [
+        "turn770956111view0",
+        "turn611156567view0",
+        "turn611156567view1",
+        "turn611156567view2"
+      ],
+      "finding": "翼氏条用似字提出十三卷合京房书；京房条以风角要占八卷为题，又推五音占五卷为别本并解释十三卷合翼氏书。属姚氏按语，不是梁隋编纂实录；识读串栏重文待原页。"
+    },
+    {
+      "id": "E07",
+      "source_ids": [
+        "MH-S-2380",
+        "MH-S-2322",
+        "MH-S-2378",
+        "MH-S-2323"
+      ],
+      "kind": "four_narrative_transcriptions",
+      "locator": "齐东野语9 L124；宋史462 L298–304；宋史记208 L105；宋史新编181 L103",
+      "refs": [
+        "turn336682430view3",
+        "turn861182572view3",
+        "turn336682430view1",
+        "turn336682430view2"
+      ],
+      "finding": "共有罕见故事与顺序支持文本同源或承袭推断；宋史记局部识读残误独立保留，不用宋史补写；不能裁直接取材路径或计四次独立占验。"
+    },
+    {
+      "id": "E08",
+      "source_ids": [
+        "MH-S-2385"
+      ],
+      "kind": "first_person_text_and_unproofread_page_transcription",
+      "url": "https://zh.wikisource.org/wiki/可齋雜藁_(四庫全書本)/卷26",
+      "locator": "赠富春子L166–168；四库1179册DjVu448末、449首，扫描序号非古叶码",
+      "refs": [
+        "turn173114843view0",
+        "turn214161899view2",
+        "turn214161899view3"
+      ],
+      "finding": "题序自述金陵督府初识、五年后相访及追问未答。仅称富春子，未署孙守荣或记荐朝；是交游自述入口，身份桥接和占验事实仍待证。两页原图未取得。"
+    }
+  ],
+  "bibliography_identity": [
+    {
+      "record": "SUI-JING-YAO",
+      "title": "风角要占",
+      "volumes": 3,
+      "earlier_volumes": 8,
+      "attribution": "京房",
+      "witness": "隋志；梁卷数附注",
+      "identity_status": "为合编假说的八卷参照，不能自动等同五音占"
+    },
+    {
+      "record": "SUI-JING-FIVE",
+      "title": "风角五音占",
+      "volumes": 5,
+      "attribution": "京房",
+      "witness": "隋志梁有亡附录",
+      "identity_status": "与翼氏五卷分条；作品关系未定"
+    },
+    {
+      "record": "SUI-YI-FIVE",
+      "title": "风角杂占五音图",
+      "volumes": 5,
+      "attribution": "翼氏",
+      "witness": "隋志主目",
+      "identity_status": "与十三卷在同条关联，内容同异未定"
+    },
+    {
+      "record": "SUI-THIRTEEN",
+      "title": "风角杂占五音图（同条承题）",
+      "volumes": 13,
+      "attribution": "小注京房、翼奉",
+      "witness": "隋志梁十三卷、亡",
+      "identity_status": "双署关系不足以决定合著、合编、增损或目录合记"
+    },
+    {
+      "record": "TZ-FIVE-THIRTEEN",
+      "title": "风角杂占五音图及又十三卷",
+      "volumes": [
+        5,
+        13
+      ],
+      "attribution": [
+        "翼氏",
+        "京房"
+      ],
+      "witness": "通志原页",
+      "identity_status": "目录对应可比，不证明宋代实际见存"
+    },
+    {
+      "record": "SONG-YUHai-ONE",
+      "title": "风角五音占",
+      "volumes": 1,
+      "attribution": null,
+      "witness": "玉海转引崇文目；补遗据玉海",
+      "identity_status": "与梁京房五卷同题，未有内容/署名桥接"
+    },
+    {
+      "record": "SONG-KANGDING-ONE",
+      "title": "风角占",
+      "volumes": 1,
+      "attribution": "康定间司天台集",
+      "witness": "宋史207",
+      "identity_status": "另存著录记录；同为一卷不能判同书，异题也不能独断必为异书"
+    }
+  ],
+  "competing_explanations": [
+    {
+      "hypothesis": "五卷与十三卷为同题增损本",
+      "support": "同条及同题目录关联",
+      "missing": "原书篇次、异本内容、版本说明"
+    },
+    {
+      "hypothesis": "十三卷汇入京房与翼氏两家材料",
+      "support": "双署及姚氏解释；8+5与13相容",
+      "missing": "编者、编年、序跋或逐卷对应",
+      "countercheck": "两个五卷相加为10；8来自梁录风角要占，不能偷换成五音占"
+    },
+    {
+      "hypothesis": "小注合记了异本/归属",
+      "support": "注文明列两个撰而不说明关系；通志处理不同",
+      "missing": "更早目录及独立传本校记"
+    },
+    {
+      "hypothesis": "宋一卷为早期五卷节本或别本",
+      "support": "五音占题名相同",
+      "missing": "宋本作者及内容证据；新编、改题、无关同名均未排除"
+    }
+  ],
+  "narrative_comparison": [
+    {
+      "feature": "技艺及来历",
+      "qidung": "风角鸟占",
+      "songshi": "幼瞽、异人、音律五数五行、铁笛",
+      "songshiji": "保留多数框架，授笛细节省略",
+      "songshixinbian": "幼瞽、异人、五数五行、授铁笛"
+    },
+    {
+      "feature": "鼓角—王元春—两月后潘丙",
+      "qidung": "详叙",
+      "songshi": "详叙",
+      "songshiji": "详叙",
+      "songshixinbian": "压缩，省当面先贺"
+    },
+    {
+      "feature": "李曾伯荐朝与池钓",
+      "qidung": "该条未载",
+      "songshi": "有",
+      "songshiji": "有，后续录文残误",
+      "songshixinbian": "该条未载"
+    },
+    {
+      "feature": "相府人物称谓",
+      "qidung": "史卫王",
+      "songshi": "史嵩之",
+      "songshiji": "史嵩之",
+      "songshixinbian": "史嵩之"
+    },
+    {
+      "feature": "鹊占玉柱斧",
+      "qidung": "另有不适用及门吏迟留细节",
+      "songshi": "保留主干",
+      "songshiji": "鹊占段识读破损，进贡段可读",
+      "songshixinbian": "保留主干"
+    },
+    {
+      "feature": "袖书与二十万囊",
+      "qidung": "破囊",
+      "songshi": "布囊",
+      "songshiji": "布囊",
+      "songshixinbian": "该条未载"
+    },
+    {
+      "feature": "朝臣及宋祚议论",
+      "qidung": "该条未载",
+      "songshi": "有",
+      "songshiji": "有",
+      "songshixinbian": "有"
+    }
+  ],
+  "source_dependence": [
+    {
+      "from": "玉海卷二",
+      "to": "钱侗崇文补遗",
+      "relation": "明确标明引据",
+      "certainty": "explicit",
+      "not_established": "没有新增一份宋代原目实物见证"
+    },
+    {
+      "from": "齐东野语与宋史叙事",
+      "to": "宋史记、宋史新编",
+      "relation": "文本同源/承袭的强迹象，可能有中间来源",
+      "certainty": "inference",
+      "not_established": "直接取材本及各事件独立真实性"
+    },
+    {
+      "from": "李曾伯题序",
+      "to": "孙守荣传记",
+      "relation": "可供对读的第一人称交游文本",
+      "certainty": "identity_bridge_pending",
+      "not_established": "富春子实名对应、荐朝、玉斧或识书事件"
+    }
+  ],
+  "correction_notes": [
+    {
+      "target": "B928.summary、evidence[3].finding及batch导语",
+      "correction": "五卷书应保持全题风角杂占五音图；原摘要中的杂占五音图是省称，不能另立无风角的书名。B928正式比较与formal.wind已用全题，不能称整批误名。",
+      "mode": "append_only"
+    },
+    {
+      "target": "B928对MH-S-2377的无作者注可见说明",
+      "correction": "限定为该数字入口的可见性；B918的MH-S-1015早已有作者小注。本批原页验证不能包装成首次发现这些文字。",
+      "mode": "append_only"
+    },
+    {
+      "target": "本次启动输出",
+      "correction": "连接器结果曾误回显状态全文并触发工具截断；已停止重复大输出，用本地R3/R4和定向字段完成绑定。该事故不证明平台容量变化。",
+      "mode": "append_only_governance"
+    }
+  ],
+  "image_receipts": [
+    {
+      "source_id": "MH-S-2381",
+      "target": true,
+      "work": "隋书",
+      "version": "文渊阁四库全书影印传本",
+      "volume": "34",
+      "scan": "0264册DjVu644",
+      "printed_footer": "264–639",
+      "ref": "turn751608378view0",
+      "result": "image_inspected",
+      "scope": "目标五卷与十三卷小注及相邻梁亡五音占条"
+    },
+    {
+      "source_id": "MH-S-2382",
+      "target": true,
+      "work": "通志略",
+      "version": "NLC511-023031404017784-22952；刊年未定",
+      "volume": "二十／艺文略第六",
+      "pdf_page_one_based": 77,
+      "screenshot_page_zero_based": 76,
+      "printed_leaf_label": "七十五",
+      "ref": "turn854811741view4",
+      "result": "image_inspected",
+      "scope": "全题及翼氏/京房作者小注"
+    }
+  ],
+  "retrieval_limits": [
+    {
+      "target": "姚氏拾补目标页",
+      "result": "PDF检索层取得；相关截图不可达",
+      "effect": "不计原页目验",
+      "reopen": "仅新合法影像入口"
+    },
+    {
+      "target": "姚氏1891手稿NCL-04968",
+      "result": "代理核到元数据及封面，未核目标正文",
+      "effect": "只列候选，不计新目标影像或独立正文",
+      "url": "https://commons.wikimedia.org/wiki/File:NCL-04968_%E6%BC%A2%E6%9B%B8%E8%97%9D%E6%96%87%E5%BF%97%E6%8B%BE%E8%A3%9C.pdf"
+    },
+    {
+      "target": "可斋1179册448/449",
+      "result": "页录文及跨页定位取得；原图不可达",
+      "effect": "扫描序号不是古叶码，未校对录文不代替目验",
+      "reopen": "停止已失败尺寸路径，待新合法入口"
+    },
+    {
+      "target": "隋四库直接图址",
+      "result": "一次直接打开失败，随后已存在图像ref打开成功",
+      "effect": "本轮实际影像成功只计一次"
+    },
+    {
+      "target": "通志PDF元数据页",
+      "result": "Commons详情页打开失败",
+      "effect": "保留资源标识及实际页边题，不推刊年"
+    }
+  ],
+  "checks": {
+    "status": "local_data_integrity_pass_remote_exact_head_ci_required",
+    "current_target_images": 2,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_software": 0,
+    "independent_predictive_validation": 0,
+    "remote_ci_rule": "不预写未来success；新提交精确HEAD的两项Actions须实际读取。",
+    "actual_python_checks": 8,
+    "data_integrity": [
+      {
+        "name": "existing_source_records_preserved",
+        "result": "PASS"
+      },
+      {
+        "name": "existing_question_records_and_priorities_preserved",
+        "result": "PASS"
+      },
+      {
+        "name": "exact_next_and_history_binding",
+        "result": "PASS"
+      },
+      {
+        "name": "work_file_paths_and_authority_bindings",
+        "result": "PASS"
+      },
+      {
+        "name": "source_ids_and_audit_links",
+        "result": "PASS"
+      },
+      {
+        "name": "image_counts_and_evidence_levels",
+        "result": "PASS"
+      },
+      {
+        "name": "current_batch_counts",
+        "result": "PASS"
+      },
+      {
+        "name": "protected_history_and_scope",
+        "result": "PASS"
+      }
+    ],
+    "structure_reference": {
+      "command": "node tests/structure.test.mjs",
+      "result": "PASS",
+      "structure_inputs": 384,
+      "policy_requests": 2304,
+      "case_ledger_rows": 15
+    }
+  },
+  "limitations": [
+    "目录条目同异不等于原书内容同异；未取得这几种五卷/十三卷/一卷书的完整正文。",
+    "姚氏按语是其学术判断的一手文本，但不是汉梁编纂过程的一手记录；PDF识读仍待原图校。",
+    "四书可能存在共同中间来源；当前不能建立唯一取材谱系，也没有独立证明神异事件的记录。",
+    "可斋题序尚无孙守荣实名桥接；未答是无答场景，不计作已发出预测的失败或成功。",
+    "五数与五行术语未给可复算映射，不增设梅花规则或认定算法传承。",
+    "软件冻结、私人材料、四P0、天时异文及既有封存事项保持原有门禁。"
+  ],
+  "summary": "B929完成风角五音书目与人物叙事比较包：本轮实看隋书四库0264册644图、通志略二十PDF77图，确认全题、作者小注及梁亡/后出省注差异；B918已有通志小注，新增是原页复核。姚振宗合编说定位于拾补卷五按语，保留似字及八卷参照，不作编纂事实。两唐志缺录限定在所查卷；玉海—崇文补遗为明确转引，一卷五音占与康定司天台风角占分别登记而作品关系未定。四书孙守荣叙事有同源迹象，非四份独立占验；新增可斋卷26交游自述，实名、荐朝及事件真伪未证。新增5来源载体、复核11来源、更新3问题，目标影像2；旧摘要省称与入口缺注作追加勘误。未增规则、占验或软件，完整旧NEXT保留。",
+  "next": "B930组织富春子身份与交游年代证据包：从可斋卷26本人题序出发，定向核李曾伯金陵漕职、督府与五年间隔，寻找把同号人物桥接到孙守荣的姓名/籍贯证据；对王元春授官及李曾伯荐朝优先查本人奏札、官修任官记录，分开同源故事和独立事件资料。史卫王/史嵩之及李全年代差异保留，不以顺年改原文。姚氏十三卷合编、宋一卷本关系待内容或新原页证据；可斋448/449及姚手稿仅新合法影像入口再核，旧失败不循环。风觉天时、B924/925探针及六钩等支线保持原封存条件；完整历史未决、四P0、私人主线与软件冻结保留。"
+}

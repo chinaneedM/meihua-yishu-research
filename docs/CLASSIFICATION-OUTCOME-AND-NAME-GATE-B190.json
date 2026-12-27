@@ -1,0 +1,138 @@
+{
+  "schema": "meihua-classification-outcome-and-name-gate-b190",
+  "date": "2026-12-13",
+  "base": "4320ce4ef516d39e596e352a590fc0020e4a4181",
+  "priorCI": {
+    "run": 49102226951,
+    "conclusion": "success"
+  },
+  "images": [
+    {
+      "source": "MH-S-0004",
+      "zero": 64,
+      "receipt": "turn417963view4",
+      "scope": "人事，体用及互变盛衰"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 67,
+      "receipt": "turn417963view3",
+      "scope": "求谋、求名；用克体不成成亦有害；无克体则名易就"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 68,
+      "receipt": "turn961214view2",
+      "scope": "求财、交易"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 121,
+      "receipt": "turn417963view2",
+      "scope": "诸事响应歌人事总则"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 122,
+      "receipt": "turn417963view1",
+      "scope": "求谋求名求财交易歌诀；交易生体及比和有利必成"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 27,
+      "receipt": "turn782557view0",
+      "scope": "人事以用为人事之应、全卦生体"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 28,
+      "receipt": "turn782557view1",
+      "scope": "人事全卦克体类象续"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 31,
+      "receipt": "turn782557view2",
+      "scope": "求谋求名；无生体之卦则名无成就暂读，求名体克用成迟，体生用难成"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 32,
+      "receipt": "turn782557view3",
+      "scope": "求财交易；体生用成迟、体克用难成、用克体即成亦有财"
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn596004view0 L267–273; turn596004view1 L323–346; turn806394view2 L306–338",
+      "scope": "散文求谋不成谋亦有害、求名无克则易就、歌诀省略若干关系，交易比和有利必成较散文易成更强"
+    }
+  ],
+  "findings": [
+    {
+      "topic": "人事主体与任务",
+      "observation": "庆应人事用为人事之应，文明用为宾；求谋用为所谋之应，现录用为所谋之事。用不必是对方人物；主、事项、相对方与结果字段需分别记录。"
+    },
+    {
+      "topic": "求名条件异文",
+      "observation": "庆应零基31暂读又如无生体之卦则名无成就；文明印14无克体之卦则名易就。两单向条件对无生无克共同输入产生不同文本预测。尚未确定生克范围、是否适用于已在任、原字全校或哪本较原始。不能把无克等同有生。求谋文明成亦有害与维基谋亦有害不同，庆应细字不强判；求名庆应体生用难成较文明不可就弱。"
+    },
+    {
+      "topic": "歌诀压缩",
+      "observation": "文明卷三印20–21与散文人事、求谋体克用迟相容；交易歌诀将生体及比和并列为有利必成，散文仅生体明即成有财、比和易成。未明关系不填入吉凶或概率，歌诀亦可能为异层，不证明编者意图。"
+    },
+    {
+      "topic": "交易传本复核",
+      "observation": "庆应三关系依次体生用迟成、体克用难成或失、用克体即成亦有财；文明体克用迟成、用克体不成、体生用难成或失。复现B187，不计新独立古例。"
+    }
+  ],
+  "formal": {
+    "scope": "仅对求名两单向条件作四种合成逻辑输入；null为原句未给结论，不代表否定；不假定真实卦中四种组合均可达，不重复372枚举；不是占验。",
+    "gates": [
+      {
+        "support": false,
+        "control": false,
+        "civil": "easy",
+        "keio": "not_complete"
+      },
+      {
+        "support": false,
+        "control": true,
+        "civil": null,
+        "keio": "not_complete"
+      },
+      {
+        "support": true,
+        "control": false,
+        "civil": "easy",
+        "keio": null
+      },
+      {
+        "support": true,
+        "control": true,
+        "civil": null,
+        "keio": null
+      }
+    ]
+  },
+  "checks": {
+    "fourInputs": true,
+    "oneExplicitConflict": true,
+    "noConverse": true,
+    "sourceRefs": true,
+    "uniqueState": true,
+    "questionPresent": true,
+    "nineImages": true
+  },
+  "failures": [
+    "turn961214view1 韩国二册整PDF未能访问；turn806394view0仅馆目，未新增目标原页",
+    "未查得新独立实物；庆应细字仍待校"
+  ],
+  "limits": [
+    "九幅为两个既有实物当前实际目验，不计新传本；韩国B161历史范围未重获",
+    "无前瞻效验、无新采纳规则；软件及私人书稿未改",
+    "未可靠采集首工具时间，执行耗时不报估值"
+  ],
+  "next": "继续分类占：优先求名无生体/无克体异文，重获韩国第二册求名原页，并核其他独立传本；区分初次求名、已在任、成功/迟速/得失，原卦、全卦、互变和卦气的范围。对照诸事响应歌与散文，不以歌诀填补未明规则；不重复已有372枚举，软件冻结，私人研习独立。"
+}

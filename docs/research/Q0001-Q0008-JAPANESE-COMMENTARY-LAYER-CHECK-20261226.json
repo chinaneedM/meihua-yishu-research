@@ -1,0 +1,164 @@
+{
+  "schema": "MH-Q0001-Q0008-JAPANESE-COMMENTARY-LAYER-V1",
+  "date": "2026-12-26",
+  "baseline": {
+    "head": "8b8e766bf4a99fd62a2a65d7cd33d80d76e43ecd",
+    "tree": "9621730f69b6717616356127df7973a45f34f1c5",
+    "batch": "B951",
+    "pending": "B952",
+    "ci": [
+      51923242482,
+      51923242501
+    ]
+  },
+  "inheritance": [
+    "B139",
+    "B173",
+    "B174",
+    "B496",
+    "B952 partial records"
+  ],
+  "source_updates": [
+    "MH-S-0244",
+    "MH-S-0246",
+    "MH-S-1161"
+  ],
+  "source_count": 2460,
+  "views": [
+    {
+      "source": "MH-S-0244",
+      "part": "760709",
+      "page": 1,
+      "ref": "turn418917view0",
+      "scope": "封面与藏号；增補校正、特59-322"
+    },
+    {
+      "source": "MH-S-0244",
+      "part": "760709",
+      "page": 2,
+      "ref": "turn924355view0",
+      "scope": "题页中根松伯著、东京文魁堂藏及序首"
+    },
+    {
+      "source": "MH-S-0244",
+      "part": "760709",
+      "page": 3,
+      "ref": "turn452084view0",
+      "scope": "序末安政二乙卯年正月泉田梅翁识、凡例起"
+    },
+    {
+      "source": "MH-S-0244",
+      "part": "760709",
+      "page": 4,
+      "ref": "turn340248view0",
+      "scope": "凡例续与目录初卷、二卷标题"
+    },
+    {
+      "source": "MH-S-0244",
+      "part": "760709",
+      "page": 7,
+      "ref": "turn356726view1",
+      "scope": "目录末、卷一家传序的日文和解"
+    },
+    {
+      "source": "MH-S-0244",
+      "part": "760710",
+      "page": 4,
+      "ref": "turn898671view2",
+      "scope": "普通互卦、乾坤例外、取互图与物见数占起"
+    },
+    {
+      "source": "MH-S-0244",
+      "part": "760710",
+      "page": 61,
+      "ref": "turn656104view0",
+      "scope": "卷四学问篇末与公事诉讼主段起"
+    },
+    {
+      "source": "MH-S-0244",
+      "part": "760710",
+      "page": 62,
+      "ref": "turn656104view1",
+      "scope": "公事诉讼续与私云、坟墓主段与私云、远国音信起"
+    },
+    {
+      "source": "MH-S-0246",
+      "part": "909466 part1",
+      "page": 2,
+      "ref": "turn924355view1",
+      "scope": "增補改訂题页、中根松柏、神宫馆藏版"
+    }
+  ],
+  "views_count": 9,
+  "new_coverage_count": "not asserted; prior page coverage not exhaustively compared",
+  "failed": [
+    "turn835356view0",
+    "turn835356view1",
+    "turn356726view0",
+    "turn898671view0",
+    "turn898671view1",
+    "turn623444view0",
+    "turn958707view0"
+  ],
+  "proof_limits": {
+    "whole_pdf": false,
+    "full_resolution": false,
+    "independent_second_reader": false,
+    "new_ancient_witnesses": 0,
+    "verified_new_prediction_cases": 0
+  },
+  "mutual": {
+    "witness": "NDL760710 p4",
+    "title_candidate": "風水井",
+    "mutual_title_candidate": "山雷頤",
+    "exception_phrase": "其變卦ヲ互卦トス",
+    "normal_rule": "234 lower,345 upper",
+    "candidate_checks": [
+      {
+        "name": "风水涣",
+        "source_bits": "010011",
+        "source_upper": "巽",
+        "source_lower": "坎",
+        "mutual_bits": "100001",
+        "mutual_upper": "艮",
+        "mutual_lower": "震"
+      },
+      {
+        "name": "水风井",
+        "source_bits": "011010",
+        "source_upper": "坎",
+        "source_lower": "巽",
+        "mutual_bits": "110101",
+        "mutual_upper": "离",
+        "mutual_lower": "兑"
+      }
+    ],
+    "canonical_mutual_names": [
+      "山雷颐",
+      "火泽睽"
+    ],
+    "validation": "actual JS exact bit indexing PASS",
+    "correction": "initial chat normalized label 风水井 incorrect; correct 上巽下坎 风水涣; historical title remains provisional; do not silently emend"
+  },
+  "classification": {
+    "litigation": {
+      "pages": [
+        61,
+        62
+      ],
+      "has_private_commentary": true,
+      "additional_labels": [
+        "日辰",
+        "官鬼",
+        "世应"
+      ]
+    },
+    "grave": {
+      "page": 62,
+      "explicit_relation_labels": 5,
+      "has_private_commentary": true,
+      "not_a_completion_of_B952": true
+    }
+  },
+  "report": "docs/research/Q0001-Q0008-JAPANESE-COMMENTARY-LAYER-20261226.md"
+}

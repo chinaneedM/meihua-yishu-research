@@ -1,0 +1,475 @@
+{
+  "schema": "meihua-prediction-revision-and-reveal-boundary-b308",
+  "date": "2026-12-14",
+  "status": "textual_semantics_and_synthetic_checks_not_predictive_validation",
+  "prior": {
+    "head": "4418d144c60172f9ab67db9345e7eb4fbc6017fb",
+    "tree": "6175d491e4d108884e23529662b5010e23c75b34",
+    "ci": [
+      49289882981,
+      49289882967
+    ],
+    "conclusion": "success"
+  },
+  "recovery": {
+    "job": 151654242752,
+    "bindingsMatched": 8,
+    "workPaths": 687,
+    "missing": 0,
+    "sourceCount": 631,
+    "openQuestions": 79,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "fullNextRead": true,
+    "digestIndependentlyRecomputed": false,
+    "query": [
+      991,
+      1181
+    ],
+    "scope": "同对话未变协议章程路线依blob复用，实际取状态、来源、问题、案例、B154/B271/B303；精确HEAD双CI与日志8绑定"
+  },
+  "images": [
+    {
+      "source": "MH-S-0036",
+      "zero": 11,
+      "physical": 12,
+      "receipt": "turn314844view3",
+      "scope": "借物起首及子断锄",
+      "kind": "target"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 12,
+      "physical": 13,
+      "receipt": "turn314844view4",
+      "scope": "先生断斧、未见明确揭晓句、今日动静、西林寺起首",
+      "kind": "target"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 13,
+      "physical": 14,
+      "receipt": "turn314844view5",
+      "scope": "西林寺询僧、添勾及后果",
+      "kind": "target"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 23,
+      "physical": 24,
+      "receipt": "turn798616view0",
+      "scope": "借物起首",
+      "kind": "target"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 24,
+      "physical": 25,
+      "receipt": "turn798616view1",
+      "scope": "借物断锄斧及明确问之果借斧；今日动静起首",
+      "kind": "target"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 25,
+      "physical": 26,
+      "receipt": "turn798616view2",
+      "scope": "今日动静晚间总括反馈；西林寺",
+      "kind": "target"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 126,
+      "physical": 127,
+      "receipt": "turn278484view3",
+      "scope": "观物克应、笼物及钟覆物；文明字面火風升",
+      "kind": "target"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 127,
+      "physical": 128,
+      "receipt": "turn278484view4",
+      "scope": "玉绦环反馈续及十应起首",
+      "kind": "target"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 17,
+      "physical": 18,
+      "receipt": "turn278484view1",
+      "scope": "丈尺等非本题目标",
+      "kind": "context"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 18,
+      "physical": 19,
+      "receipt": "turn278484view2",
+      "scope": "为人占语音等上下文",
+      "kind": "context"
+    }
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn314844view0 L408–430; turn314844view1 L415–430",
+      "scope": "邻夜、今日动静、西林寺的断语及叙事顺序"
+    },
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn314844view2 L407–424",
+      "scope": "观物克应未决之际、笼物与钟覆物揭示"
+    },
+    {
+      "source": "MH-S-0339",
+      "receipt": "turn278484view0 L382–393",
+      "scope": "卷三克应和用易例；鼎恒、视之及开视"
+    }
+  ],
+  "rows": [
+    {
+      "id": "N1",
+      "case": "邻夜借物",
+      "source": "MH-S-0036",
+      "sequence": [
+        "其子断锄",
+        "先生否定并断斧",
+        "其子问故",
+        "场景解释"
+      ],
+      "feedback": "not_explicit_in_passage",
+      "limit": "zero11–12接续未见问/闻之果借斧句；不是否定实际借斧或裁定增删方向"
+    },
+    {
+      "id": "N2",
+      "case": "邻夜借物",
+      "source": "MH-S-0004",
+      "sequence": [
+        "其子断锄",
+        "先生断斧",
+        "问之果借斧",
+        "子问何故"
+      ],
+      "feedback": "narrated_explicit",
+      "limit": "印13明确问之；同一事件二说，非两个独立试验"
+    },
+    {
+      "id": "N3",
+      "case": "邻夜借物",
+      "source": "MH-S-0006",
+      "sequence": [
+        "其子断锄",
+        "先生断斧",
+        "闻之果借斧",
+        "子问何故"
+      ],
+      "feedback": "narrated_explicit",
+      "limit": "问/闻异文，未定获取机制；不把回顾性文字的解释时间当真实时间"
+    },
+    {
+      "id": "D1",
+      "case": "今日动静",
+      "source": "MH-S-0036",
+      "sequence": [
+        "问句起卦",
+        "断相请、客少、酒不醉、鸡黍",
+        "当晚果然",
+        "解释"
+      ],
+      "feedback": "narrated_aggregate",
+      "limit": "概括反馈，不补造各细节逐项核实"
+    },
+    {
+      "id": "D2",
+      "case": "今日动静",
+      "source": "MH-S-0004",
+      "sequence": [
+        "问句起卦",
+        "多项断语",
+        "至晚果然",
+        "解释"
+      ],
+      "feedback": "narrated_aggregate",
+      "limit": "同一事件四项主张，不能当四次独立占验"
+    },
+    {
+      "id": "X1",
+      "case": "西林寺",
+      "source": "MH-S-0036",
+      "sequence": [
+        "原牌额成卦",
+        "断寺中有祸",
+        "询僧果然",
+        "建议添勾",
+        "添勾后叙称无事",
+        "说明新卦"
+      ],
+      "feedback": "past_state_and_post_change_narrated",
+      "limit": "先询后干预；新输入与新目标，未见明确持续观察期限或反事实对照"
+    },
+    {
+      "id": "X2",
+      "case": "西林寺",
+      "source": "MH-S-0004",
+      "sequence": [
+        "原牌额成卦",
+        "断语",
+        "询之果然",
+        "建议添勾",
+        "寺果无事",
+        "新字数推算"
+      ],
+      "feedback": "past_state_and_post_change_narrated",
+      "limit": "未证明添勾产生因果效果；不将后叙复算当作事前冻结新卦"
+    },
+    {
+      "id": "O1",
+      "case": "笼物",
+      "source": "MH-S-0004",
+      "sequence": [
+        "泰初升",
+        "草木、土生、色及根的断语",
+        "爻辞解释",
+        "再述根茎",
+        "视之揭晓"
+      ],
+      "feedback": "narrated_explicit",
+      "limit": "再述是否新增独立命题须依事前评分词典，不凭同义重复计分"
+    },
+    {
+      "id": "O2",
+      "case": "钟覆物",
+      "source": "MH-S-0004",
+      "sequence": [
+        "字面火風升之雷風恒",
+        "圆缺、色白、可用等断语",
+        "爻辞及互卦解释",
+        "开视玉绦环"
+      ],
+      "feedback": "narrated_explicit",
+      "limit": "文明印25字面升，现录鼎；保留旧异文；未逐项核实属性"
+    },
+    {
+      "id": "O3",
+      "case": "钟覆物",
+      "source": "MH-S-0006",
+      "sequence": [
+        "鼎恒",
+        "属性断语",
+        "解释",
+        "开视"
+      ],
+      "feedback": "narrated_explicit",
+      "limit": "现代录文非独立古本"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "same_chart_pre_freeze_no_new_info",
+      "outcomeKnown": false,
+      "newInfo": false,
+      "allowed": true,
+      "beforeFreeze": true,
+      "newInput": false,
+      "newEndpoint": false,
+      "expected": "prefreeze_revision",
+      "actual": "prefreeze_revision"
+    },
+    {
+      "id": "same_chart_allowed_new_context",
+      "outcomeKnown": false,
+      "newInfo": true,
+      "allowed": true,
+      "beforeFreeze": true,
+      "newInput": false,
+      "newEndpoint": false,
+      "expected": "prefreeze_revision",
+      "actual": "prefreeze_revision"
+    },
+    {
+      "id": "same_chart_unallowed_new_context",
+      "outcomeKnown": false,
+      "newInfo": true,
+      "allowed": false,
+      "beforeFreeze": true,
+      "newInput": false,
+      "newEndpoint": false,
+      "expected": "protocol_deviation",
+      "actual": "protocol_deviation"
+    },
+    {
+      "id": "outcome_hint_before_reveal",
+      "outcomeKnown": true,
+      "newInfo": true,
+      "allowed": true,
+      "beforeFreeze": true,
+      "newInput": false,
+      "newEndpoint": false,
+      "expected": "contaminated",
+      "actual": "contaminated"
+    },
+    {
+      "id": "full_reveal_then_revision",
+      "outcomeKnown": true,
+      "newInfo": false,
+      "allowed": true,
+      "beforeFreeze": true,
+      "newInput": false,
+      "newEndpoint": false,
+      "expected": "contaminated",
+      "actual": "contaminated"
+    },
+    {
+      "id": "unknown_order",
+      "outcomeKnown": null,
+      "newInfo": false,
+      "allowed": true,
+      "beforeFreeze": true,
+      "newInput": false,
+      "newEndpoint": false,
+      "expected": "order_unknown",
+      "actual": "order_unknown"
+    },
+    {
+      "id": "after_freeze_before_reveal",
+      "outcomeKnown": false,
+      "newInfo": false,
+      "allowed": true,
+      "beforeFreeze": false,
+      "newInput": false,
+      "newEndpoint": false,
+      "expected": "postfreeze_secondary_only",
+      "actual": "postfreeze_secondary_only"
+    },
+    {
+      "id": "after_freeze_new_context",
+      "outcomeKnown": false,
+      "newInfo": true,
+      "allowed": true,
+      "beforeFreeze": false,
+      "newInput": false,
+      "newEndpoint": false,
+      "expected": "postfreeze_secondary_only",
+      "actual": "postfreeze_secondary_only"
+    },
+    {
+      "id": "new_raw_input_after_old_feedback",
+      "outcomeKnown": true,
+      "newInfo": true,
+      "allowed": true,
+      "beforeFreeze": false,
+      "newInput": true,
+      "newEndpoint": false,
+      "expected": "new_episode_requires_separate_gate",
+      "actual": "new_episode_requires_separate_gate"
+    },
+    {
+      "id": "different_target_same_event",
+      "outcomeKnown": false,
+      "newInfo": false,
+      "allowed": true,
+      "beforeFreeze": true,
+      "newInput": false,
+      "newEndpoint": true,
+      "expected": "new_endpoint_not_independent",
+      "actual": "new_endpoint_not_independent"
+    },
+    {
+      "id": "new_input_no_feedback",
+      "outcomeKnown": false,
+      "newInfo": true,
+      "allowed": true,
+      "beforeFreeze": true,
+      "newInput": true,
+      "newEndpoint": false,
+      "expected": "new_episode_requires_separate_gate",
+      "actual": "new_episode_requires_separate_gate"
+    },
+    {
+      "id": "same_chart_same_endpoint_after_reveal",
+      "outcomeKnown": true,
+      "newInfo": false,
+      "allowed": false,
+      "beforeFreeze": false,
+      "newInput": false,
+      "newEndpoint": false,
+      "expected": "contaminated",
+      "actual": "contaminated"
+    }
+  ],
+  "candidateSelection": {
+    "assumptions": "四个等概率目标，首断0、终断1固定且与目标独立；仅算术反例",
+    "outcomes": [
+      {
+        "y": 0,
+        "first": 1,
+        "final": 0,
+        "any": 1
+      },
+      {
+        "y": 1,
+        "first": 0,
+        "final": 1,
+        "any": 1
+      },
+      {
+        "y": 2,
+        "first": 0,
+        "final": 0,
+        "any": 0
+      },
+      {
+        "y": 3,
+        "first": 0,
+        "final": 0,
+        "any": 0
+      }
+    ],
+    "firstRate": 0.25,
+    "finalRate": 0.25,
+    "anyRate": 0.5,
+    "limit": "任一命中为top2指标，不能当唯一终断；非真实效验"
+  },
+  "versionContract": {
+    "required": [
+      "event_id",
+      "episode_id",
+      "input_version",
+      "chart_id",
+      "prediction_version",
+      "previous_version",
+      "interpreter_id",
+      "target_endpoint",
+      "candidate_budget",
+      "information_available",
+      "information_acquired_order",
+      "prediction_time_or_order",
+      "freeze_time_or_order",
+      "outcome_hint_time_or_order",
+      "reveal_time_or_order",
+      "revision_reason",
+      "protocol_version",
+      "evidence"
+    ],
+    "scope": "同卦同目标同事件的多次断语保留；主评价事前指定首断或冻结终断，其他为单独探索性指标；事前合法修订不自动证明独立预测。缺时序则不可判定，不能靠叙述次序证明真实冻结。新输入另记episode并查事件依赖，不自动算独立样本。"
+  },
+  "checks": {
+    "versionFixtures": 12,
+    "candidateEnumeration": 3,
+    "sourceAndCoverage": 6,
+    "caseIntegrity": 1,
+    "total": 22
+  },
+  "limits": [
+    "现场证据仅本轮实际网页及截图；B303–B307历史外部引用及B303 Python运行未在本轮独立重获，不作为已核实过程，当前实际回执另记；不撤销可复现形式结果。",
+    "庆应及文明是既有见证；无新独立古本。庆应揭示缺句仅定位所读连续目标范围，不裁祖本。",
+    "新贡献为版本化断语记录及本轮原页对照；旧案例、B225/B226/B271所述不重计。",
+    "未真实试验、未定规则、未独立Python复算、无软件及私人进度。"
+  ],
+  "next": "B308现场实见庆应3、文明5目标2上下文，两录文；10传本叙事行、12合成版本情境及四标签枚举、22检查；邻夜揭示句差异及首断终断分记，未实施效验。下一轮优先定向核季本《梅花数》邻夜旧录文及可达原页，与庆应、文明比较揭示句和事理解释顺序、称谓、乾巽数量；核旧B226证据，若仅旧录文则降级，保留竞争传承解释；不反复访问无新入口旧失败源。早本歌诀及韩国正文仅新合法入口再开，不复跑枚举。失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}

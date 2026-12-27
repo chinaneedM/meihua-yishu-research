@@ -1,0 +1,447 @@
+{
+  "schema": "meihua-reading-order-local-priority-and-conflict-b358",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "a1fa2cf84c686e1e8ae842c8ed7b47af4207a49b",
+    "tree": "829c9365c58eeb15515d23f4e4b6f57e7828a953",
+    "ci": [
+      49341784774,
+      49341784754
+    ],
+    "recovery_job": 151838774469,
+    "bindings": 8,
+    "paths": 787,
+    "query": [
+      1115,
+      1337
+    ],
+    "open_prs": 0,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "priorDependencies": [
+    "B133",
+    "B186",
+    "B217",
+    "B294",
+    "B296",
+    "B305",
+    "B316",
+    "B357"
+  ],
+  "images": [
+    {
+      "source": "MH-S-0004",
+      "zero": 54,
+      "ref": "turn188203view0",
+      "print": "卷二1",
+      "scope": "总诀首、变通",
+      "target": true
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 55,
+      "ref": "turn783982view0",
+      "print": "卷二2",
+      "scope": "总诀续、论理",
+      "target": true
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 56,
+      "ref": "turn783982view1",
+      "print": "卷二3",
+      "scope": "先天后天论",
+      "target": true
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 57,
+      "ref": "turn783982view2",
+      "print": "卷二4",
+      "scope": "遗论四例",
+      "target": true
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 58,
+      "ref": "turn783982view3",
+      "print": "卷二5",
+      "scope": "遗论结、体用总诀",
+      "target": true
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 106,
+      "ref": "turn188203view1",
+      "print": "卷三5",
+      "scope": "变卦式、上下文",
+      "target": false
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 107,
+      "ref": "turn188203view2",
+      "print": "卷三6",
+      "scope": "占卦诀、互变",
+      "target": true
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 108,
+      "ref": "turn188203view3",
+      "print": "卷三7",
+      "scope": "体互用互、内外生克",
+      "target": true
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 109,
+      "ref": "turn783982view4",
+      "print": "卷三8",
+      "scope": "外应轻重、旺衰",
+      "target": true
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 110,
+      "ref": "turn783982view5",
+      "print": "卷三9",
+      "scope": "衰旺续、动静",
+      "target": true
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "ref": "turn868436view0",
+      "loc": "L185–224"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn868436view1",
+      "loc": "L211–240"
+    }
+  ],
+  "rows": [
+    {
+      "id": "R1",
+      "ref": "turn188203view0",
+      "chapter": "占卜总诀",
+      "kind": "reading_order",
+      "claim": "成卦后先看周易爻辞"
+    },
+    {
+      "id": "R2",
+      "ref": "turn783982view0",
+      "chapter": "占卜总诀",
+      "kind": "reading_order",
+      "claim": "次看体用，再看克应，复验己身动静"
+    },
+    {
+      "id": "R3",
+      "ref": "turn783982view0",
+      "chapter": "占卜总诀",
+      "kind": "qualified_precedence",
+      "claim": "易卦为主，克应次之；有凶有吉须详审卦辞及克用体应"
+    },
+    {
+      "id": "R4",
+      "ref": "turn783982view1",
+      "chapter": "先天后天论",
+      "kind": "method_scope",
+      "claim": "先天不甚用爻辞，后天用爻辞兼卦辞；不等于先天绝对禁辞"
+    },
+    {
+      "id": "R5",
+      "ref": "turn783982view2",
+      "chapter": "卦断遗论",
+      "kind": "exception",
+      "claim": "固以体用为主，然有不拘体用者"
+    },
+    {
+      "id": "R6",
+      "ref": "turn783982view3",
+      "chapter": "卦断遗论",
+      "kind": "exception",
+      "claim": "用理胜处验之，不可拘执一"
+    },
+    {
+      "id": "R7",
+      "ref": "turn188203view2",
+      "chapter": "体用互变之诀",
+      "kind": "local_precedence",
+      "claim": "用最紧、互次之、变又次之；即应、中间、终应各有职能"
+    },
+    {
+      "id": "R8",
+      "ref": "turn188203view3",
+      "chapter": "体用互变之诀",
+      "kind": "local_precedence",
+      "claim": "体互最紧，用互次之；观梅例的体互选择"
+    },
+    {
+      "id": "R9",
+      "ref": "turn188203view3",
+      "chapter": "体用互变之诀",
+      "kind": "endpoint",
+      "claim": "变克体末后不吉，变生体比和临终吉利"
+    },
+    {
+      "id": "R10",
+      "ref": "turn188203view2",
+      "chapter": "占卦诀",
+      "kind": "endpoint",
+      "claim": "吉事生体在用即成、互渐成、变稍迟；生克并见有阻节"
+    },
+    {
+      "id": "R11",
+      "ref": "turn188203view3",
+      "chapter": "体用生克之诀",
+      "kind": "channel_scope",
+      "claim": "内卦一定生克，外卦须辨真生真克轻重"
+    },
+    {
+      "id": "R12",
+      "ref": "turn783982view4",
+      "chapter": "体用衰旺之诀",
+      "kind": "moderation",
+      "claim": "体乘旺受克亦无大害；不是所有克体自动反转"
+    },
+    {
+      "id": "R13",
+      "ref": "turn783982view5",
+      "chapter": "体用衰旺之诀",
+      "kind": "moderation",
+      "claim": "内外有生体虽衰亦无大害；体党多而皆衰不能独判吉"
+    },
+    {
+      "id": "R14",
+      "ref": "turn783982view0",
+      "chapter": "占卜论理诀",
+      "kind": "contextual_selection",
+      "claim": "饮食龙转鲤鱼，冬震雷转风撼等，属任务和情境限定而非实证气象规则"
+    }
+  ],
+  "oldCases": [
+    {
+      "id": "MH-C-0005",
+      "name": "西林寺原额",
+      "base": "俱比和",
+      "extra": [
+        "重卦剥义"
+      ],
+      "narrative": "不吉",
+      "endpoint": "总体叙述",
+      "logical": "明文例外；不证明一切卦义压倒体用；历史性别类象不作现代价值判断"
+    },
+    {
+      "id": "MH-C-0004",
+      "name": "今日动静如何",
+      "base": "用克体",
+      "extra": [
+        "当日之应",
+        "如何两口"
+      ],
+      "narrative": "终有请、饮食不丰",
+      "endpoint": "邀约和饮食丰足",
+      "logical": "不同端点可共存，不能标为全局翻转"
+    },
+    {
+      "id": "MH-C-0008",
+      "name": "少年有喜色",
+      "base": "用不生体",
+      "extra": [
+        "喜色",
+        "束帛戋戋",
+        "互变俱生"
+      ],
+      "narrative": "吉",
+      "endpoint": "成事/喜事",
+      "logical": "多因素同向，不可识别单项权重；不生体不是必克体"
+    },
+    {
+      "id": "MH-C-0009",
+      "name": "牛哀鸣",
+      "base": "用不生体、用爻不克",
+      "extra": [
+        "哀鸣",
+        "舆尸",
+        "互变俱克"
+      ],
+      "narrative": "凶",
+      "endpoint": "叙事不利",
+      "logical": "多因素同向，不可识别单项权重"
+    }
+  ],
+  "probes": [
+    {
+      "id": "P1",
+      "reading": [
+        "line",
+        "body_use",
+        "response"
+      ],
+      "signals": {
+        "line": "positive",
+        "body_use": "negative",
+        "response": "unknown"
+      },
+      "firstWins": "positive",
+      "bodyWins": "negative",
+      "textResolution": "unknown"
+    },
+    {
+      "id": "P2",
+      "reading": [
+        "line",
+        "body_use",
+        "response"
+      ],
+      "signals": {
+        "line": "negative",
+        "body_use": "positive",
+        "response": "unknown"
+      },
+      "firstWins": "negative",
+      "bodyWins": "positive",
+      "textResolution": "unknown"
+    },
+    {
+      "id": "P3",
+      "use": "positive",
+      "mutual": "unknown",
+      "changed": "negative",
+      "immediate": "positive",
+      "terminal": "negative",
+      "global": "unknown"
+    },
+    {
+      "id": "P4",
+      "use": "negative",
+      "mutual": "unknown",
+      "changed": "positive",
+      "immediate": "negative",
+      "terminal": "positive",
+      "global": "unknown"
+    },
+    {
+      "id": "P5",
+      "method": "先天",
+      "linePolicy": "not_emphasized",
+      "absoluteProhibition": false
+    },
+    {
+      "id": "P6",
+      "method": "后天",
+      "linePolicy": "line_and_hexagram",
+      "absoluteProhibition": false
+    },
+    {
+      "id": "P7",
+      "observation": "outer",
+      "abstractElement": "火",
+      "material": "红色",
+      "automaticDeepControl": false
+    },
+    {
+      "id": "P8",
+      "observation": "outer",
+      "abstractElement": "火",
+      "material": "烈火",
+      "automaticDeepControl": null
+    },
+    {
+      "id": "P9",
+      "method": "unknown",
+      "linePolicy": "unknown",
+      "absoluteProhibition": false
+    }
+  ],
+  "findings": [
+    "总诀读序与混合信号裁决不同，易卦为主、克应次之有明文但非全局量化优先；先后天论条件改变爻辞使用程度。",
+    "用最紧、体互最紧为局部参照；变卦终应不因次序靠后而可忽略。先后事件不宜合并为单一吉凶。",
+    "论理诀限制取象情境；内外应轻重与旺衰限制另分层，理胜仅有具体例示无统一触发标准。",
+    "四遗论案例均已入登记，不新增占验。西林明文例外；今日动静不同端点；少年牛鸣多因素同向，不能识别单项因果权重。恒升问题无直接裁决。"
+  ],
+  "checks": {
+    "actual_js_checks": 16,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "C01",
+        "pass": true
+      },
+      {
+        "id": "C02",
+        "pass": true
+      },
+      {
+        "id": "C03",
+        "pass": true
+      },
+      {
+        "id": "C04",
+        "pass": true
+      },
+      {
+        "id": "C05",
+        "pass": true
+      },
+      {
+        "id": "C06",
+        "pass": true
+      },
+      {
+        "id": "C07",
+        "pass": true
+      },
+      {
+        "id": "C08",
+        "pass": true
+      },
+      {
+        "id": "C09",
+        "pass": true
+      },
+      {
+        "id": "C10",
+        "pass": true
+      },
+      {
+        "id": "C11",
+        "pass": true
+      },
+      {
+        "id": "C12",
+        "pass": true
+      },
+      {
+        "id": "C13",
+        "pass": true
+      },
+      {
+        "id": "C14",
+        "pass": true
+      },
+      {
+        "id": "C15",
+        "pass": true
+      },
+      {
+        "id": "C16",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "十幅均已登记文明实物页；未重获其他独立原本，未完全校勘个别字（卷二印2应...体及印3五金等旧异文不在本轮裁决）。",
+    "九探针为研究者抽象规则比较，不是实际卦或效验；四旧叙事仅文献内部论证，非独立反馈。",
+    "未制定权重或统一算法，不改软件、私人书稿或其他仓。"
+  ],
+  "next": "B358实取文明54–58、106–110十既有原页（9目标1上下文）及维基二三，14条款9类型、4旧遗论案例9逻辑探针16检查；读序、起卦方法、局部参照、阶段、外应轻重、旺衰修正及例外分别记录，读序不等于冲突裁决，理胜未给全局触发，西林等叙事不能识别权重；恒升特殊断语优先级仍开放。下一轮定向核总诀、占卜玄机的变通与观梅体互例：体互用互选择是否只用于同向竞争、观梅的乾兑与泽火革原卦/雷风恒互等字面、及先后天爻辞使用的实际古例对照，先核原页，勿重复B133/B186/B217既有全域分析。德聚堂/铸记目标页封存待新入口。未找到独立跨术数同段，日辰操作数、姿态主体未闭合，不建算法。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和的时间候选域与比和日具体取期未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}

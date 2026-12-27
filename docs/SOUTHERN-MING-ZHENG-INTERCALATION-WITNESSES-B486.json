@@ -1,0 +1,253 @@
+{
+  "schema": "meihua-southern-ming-zheng-intercalation-witnesses-b486",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "09a33d115a0dd833ccdad1ac003ce3d1e9d0f80c",
+    "tree": "9bbc35da011b37ca278017a880419156b0b89a0d",
+    "ci": [
+      49556135422,
+      49556135438
+    ]
+  },
+  "basis": [
+    "meihua-qing-calendar-distribution-and-coexisting-calendars-b485",
+    "docs/FULL-WORK-CROSS-DOMAIN-RESEARCH-REVIEW-B476.json"
+  ],
+  "sources": [
+    "MH-S-0944",
+    "MH-S-0945",
+    "MH-S-0946",
+    "MH-S-0947",
+    "MH-S-0948"
+  ],
+  "updated": [
+    "MH-S-0939",
+    "MH-S-0940",
+    "MH-S-0942"
+  ],
+  "questions": [
+    "MH-Q-0064",
+    "MH-Q-0065",
+    "MH-Q-0066"
+  ],
+  "images": [
+    {
+      "source": "MH-S-0946",
+      "ref": "turn512079view2",
+      "year": 1671,
+      "imageUrl": "https://ytliu0.github.io/ChineseCalendar/N1671_Zheng30.jpg",
+      "year1650Leap": 12,
+      "year1653Leap": 6,
+      "scope": "cropped reduced historical page; printed 30"
+    },
+    {
+      "source": "MH-S-0947",
+      "ref": "turn156392view1",
+      "year": 1676,
+      "imageUrl": "https://ytliu0.github.io/ChineseCalendar/N1676_Zheng30.jpg",
+      "year1650Leap": 12,
+      "year1653Leap": 8,
+      "scope": "cropped reduced historical page"
+    },
+    {
+      "source": "MH-S-0948",
+      "ref": "turn156392view2",
+      "year": 1677,
+      "imageUrl": "https://ytliu0.github.io/ChineseCalendar/N1677_Zheng3.jpg",
+      "year1650Leap": 12,
+      "year1653Leap": 8,
+      "scope": "cropped reduced historical page"
+    }
+  ],
+  "findings": [
+    {
+      "sources": [
+        "MH-S-0944",
+        "MH-S-0940"
+      ],
+      "note": "正文月序支持闰十一说；不等1650历书原件。"
+    },
+    {
+      "sources": [
+        "MH-S-0946",
+        "MH-S-0947",
+        "MH-S-0948"
+      ],
+      "note": "三后出纪年表影像均实读永历四年闰十二月、七年6/8/8；不同印本的表格可能有共同来源，不能以票数裁定1650。"
+    },
+    {
+      "sources": [
+        "MH-S-0939",
+        "MH-S-0940",
+        "MH-S-0942"
+      ],
+      "note": "乙卯/己卯叙事历表冲突；己酉、戊寅叙事历制归属不唯一，保持原文。"
+    },
+    {
+      "sources": [
+        "MH-S-0945"
+      ],
+      "note": "现代研究推算1650冬至12/21、合朔12/23、1651大寒1/21及合朔1/21晚；假设合朔移次日可改变中气归月，非本轮独立天文推步。"
+    }
+  ],
+  "fixtures": [
+    {
+      "date": "1650-12-23",
+      "qing": [
+        3,
+        12,
+        1
+      ],
+      "southern": [
+        3,
+        11,
+        1
+      ],
+      "zhengHyp": [
+        3,
+        12,
+        1
+      ],
+      "qingCast": {
+        "upper": 8,
+        "lower": 7,
+        "moving": 5
+      },
+      "southernCast": {
+        "upper": 7,
+        "lower": 6,
+        "moving": 4
+      },
+      "zhengHypCast": {
+        "upper": 8,
+        "lower": 7,
+        "moving": 5
+      }
+    },
+    {
+      "date": "1651-01-21",
+      "qing": [
+        4,
+        1,
+        1
+      ],
+      "southern": [
+        3,
+        12,
+        1
+      ],
+      "zhengHyp": [
+        3,
+        12,
+        30
+      ],
+      "qingCast": {
+        "upper": 6,
+        "lower": 5,
+        "moving": 1
+      },
+      "southernCast": {
+        "upper": 8,
+        "lower": 7,
+        "moving": 5
+      },
+      "zhengHypCast": {
+        "upper": 5,
+        "lower": 4,
+        "moving": 4
+      }
+    },
+    {
+      "date": "1651-01-22",
+      "qing": [
+        4,
+        1,
+        2
+      ],
+      "southern": [
+        3,
+        12,
+        2
+      ],
+      "zhengHyp": [
+        3,
+        12,
+        1
+      ],
+      "qingCast": {
+        "upper": 7,
+        "lower": 6,
+        "moving": 2
+      },
+      "southernCast": {
+        "upper": 1,
+        "lower": 8,
+        "moving": 6
+      },
+      "zhengHypCast": {
+        "upper": 8,
+        "lower": 7,
+        "moving": 5
+      }
+    }
+  ],
+  "fixtureScope": "现代朔表日期，固定午时数7，年按历年标签，闰月重复月号作条件；ZhengHyp为Liu假设1651-01-22合朔，12/23起十二月、1/22起闰十二月；非真实明郑1650历书日序。未用节气年界作默认。",
+  "limits": [
+    "3幅历史书影实际工具返回，均是授权转载的裁切缩小图片；原藏整册未核，1650–1651同期历书原件0；不公开复制图像。",
+    "从征实录影印PDF直开失败（turn156392view0），Cambridge原馆入口失败（turn972252view1）；牛津原馆页面仅加载提示（turn972252view2）。",
+    "上批其余文献未本轮重读；旧影像计数不自动追认。",
+    "未获独立实际术者用历、效验或时基/闰月规则证据；软件与私人材料未动。",
+    "完整旧NEXT工具层保存，未逐条人工重读历史任务；未运行本地CI。"
+  ],
+  "next": "B487转回D/E/F/G高优先研究域的广度与关键争议：以B476全域矩阵及最近进展定位尚未实证的高影响起卦输入或体用、外应规则，优先新独立原典与版本差异；不继续无增量历法局部追索。C域三P0保持开放：1650–1651当年大统历/时宪历、残明大统历原文、鲁监国历书、南明史稿乙己疑字、地方采用、立春年界与历年界及闰月取数均须具体新合法证据重开；保留宋藤梧大小尽与明清地方表、近代时间制度及实际效验线索。历史NEXT、4 P0、80开放、软件冻结及隐私边界不变。",
+  "checks": [
+    {
+      "name": "948来源唯一",
+      "result": "PASS"
+    },
+    {
+      "name": "3实际影像定位唯一",
+      "result": "PASS"
+    },
+    {
+      "name": "1650三表一致",
+      "result": "PASS"
+    },
+    {
+      "name": "1653三表分歧",
+      "result": "PASS"
+    },
+    {
+      "name": "12月23日至1月22日30天",
+      "result": "PASS"
+    },
+    {
+      "name": "1月21日三候选不同",
+      "result": "PASS"
+    },
+    {
+      "name": "B485前两历1/21复算",
+      "result": "PASS"
+    },
+    {
+      "name": "80问题四P0及15案例",
+      "result": "PASS"
+    },
+    {
+      "name": "发现来源存在",
+      "result": "PASS"
+    },
+    {
+      "name": "旧NEXT原样保留",
+      "result": "PASS"
+    },
+    {
+      "name": "路径唯一旧项保留",
+      "result": "PASS"
+    },
+    {
+      "name": "活动批次路径",
+      "result": "PASS"
+    }
+  ]
+}

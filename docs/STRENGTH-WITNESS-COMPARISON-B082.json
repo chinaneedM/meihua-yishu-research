@@ -1,0 +1,422 @@
+{
+  "schema": "meihua-strength-witness-comparison-b082",
+  "date": "2026-12-11",
+  "prior": {
+    "head": "dbeee2efbf935782ab2f81e0b921858d307877ad",
+    "run": 48709446196,
+    "conclusion": "success",
+    "jobs": [
+      149728744355,
+      149728744731
+    ]
+  },
+  "evidence": [
+    {
+      "source": "MH-S-0116",
+      "pages1based": [
+        35,
+        36
+      ],
+      "receipts": [
+        "turn515115view3",
+        "turn515115view4"
+      ]
+    },
+    {
+      "source": "MH-S-0004",
+      "page1based": 13,
+      "receipt": "turn416891view0"
+    },
+    {
+      "source": "MH-S-0036",
+      "page1based": 27,
+      "receipt": "turn926947view3"
+    },
+    {
+      "source": "MH-S-0007",
+      "receipt": "turn364985view4 L30–31"
+    },
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn930997view0–4"
+    },
+    {
+      "source": "MH-S-0053",
+      "receipt": "turn560178view2 L13–16; turn930997view5"
+    }
+  ],
+  "findings": [
+    "早期抄本体用总诀及明季本录文均明示四季之月坤艮；文明本具体列四土月。均不明确朔/节月界；不证明整土月覆盖。",
+    "五行大义明分五行体休王、支干休王和八卦休王；四季18日与季夏六月用途不同；八节各45日不是可直接套入现代太阳黄经的连续日界算法。",
+    "梅花明列旺、衰与五行休王在相同参照五行下王/死两端形式相符，但其余相休囚不能从梅花两端表自动推断；不把衰等价为所有非旺，也不宣布两体系历史同源。",
+    "八节王卦与四季梅花旺衰可不同；四季比较特意采用季节的木火金水标签，不裁决四土月、朔节月及具体节气时刻。"
+  ],
+  "comparison": {
+    "stats": {
+      "fiveLevelCells": 40,
+      "explicit": 16,
+      "consistent": 16,
+      "unlisted": 24,
+      "eightCells": 64,
+      "kingVsWeak": 1,
+      "kingVsUnlisted": 3,
+      "kingVsWang": 4
+    },
+    "seasonRows": [
+      [
+        "春",
+        "寅",
+        "木火水金土"
+      ],
+      [
+        "夏",
+        "巳",
+        "火土木水金"
+      ],
+      [
+        "六月土",
+        "未",
+        "土金火木水"
+      ],
+      [
+        "秋",
+        "申",
+        "金水土火木"
+      ],
+      [
+        "冬",
+        "亥",
+        "水木金土火"
+      ]
+    ],
+    "examples": [
+      {
+        "term": "立春",
+        "seasonBranchComparison": "寅",
+        "king": "艮",
+        "meihuaState": "衰",
+        "eightStates": [
+          {
+            "trigram": "艮",
+            "state": "王"
+          },
+          {
+            "trigram": "震",
+            "state": "相"
+          },
+          {
+            "trigram": "巽",
+            "state": "胎"
+          },
+          {
+            "trigram": "离",
+            "state": "没"
+          },
+          {
+            "trigram": "坤",
+            "state": "死"
+          },
+          {
+            "trigram": "兑",
+            "state": "囚"
+          },
+          {
+            "trigram": "乾",
+            "state": "废"
+          },
+          {
+            "trigram": "坎",
+            "state": "休"
+          }
+        ]
+      },
+      {
+        "term": "春分",
+        "seasonBranchComparison": "寅",
+        "king": "震",
+        "meihuaState": "旺",
+        "eightStates": [
+          {
+            "trigram": "震",
+            "state": "王"
+          },
+          {
+            "trigram": "巽",
+            "state": "相"
+          },
+          {
+            "trigram": "离",
+            "state": "胎"
+          },
+          {
+            "trigram": "坤",
+            "state": "没"
+          },
+          {
+            "trigram": "兑",
+            "state": "死"
+          },
+          {
+            "trigram": "乾",
+            "state": "囚"
+          },
+          {
+            "trigram": "坎",
+            "state": "废"
+          },
+          {
+            "trigram": "艮",
+            "state": "休"
+          }
+        ]
+      },
+      {
+        "term": "立夏",
+        "seasonBranchComparison": "巳",
+        "king": "巽",
+        "meihuaState": "未明列",
+        "eightStates": [
+          {
+            "trigram": "巽",
+            "state": "王"
+          },
+          {
+            "trigram": "离",
+            "state": "相"
+          },
+          {
+            "trigram": "坤",
+            "state": "胎"
+          },
+          {
+            "trigram": "兑",
+            "state": "没"
+          },
+          {
+            "trigram": "乾",
+            "state": "死"
+          },
+          {
+            "trigram": "坎",
+            "state": "囚"
+          },
+          {
+            "trigram": "艮",
+            "state": "废"
+          },
+          {
+            "trigram": "震",
+            "state": "休"
+          }
+        ]
+      },
+      {
+        "term": "夏至",
+        "seasonBranchComparison": "巳",
+        "king": "离",
+        "meihuaState": "旺",
+        "eightStates": [
+          {
+            "trigram": "离",
+            "state": "王"
+          },
+          {
+            "trigram": "坤",
+            "state": "相"
+          },
+          {
+            "trigram": "兑",
+            "state": "胎"
+          },
+          {
+            "trigram": "乾",
+            "state": "没"
+          },
+          {
+            "trigram": "坎",
+            "state": "死"
+          },
+          {
+            "trigram": "艮",
+            "state": "囚"
+          },
+          {
+            "trigram": "震",
+            "state": "废"
+          },
+          {
+            "trigram": "巽",
+            "state": "休"
+          }
+        ]
+      },
+      {
+        "term": "立秋",
+        "seasonBranchComparison": "申",
+        "king": "坤",
+        "meihuaState": "未明列",
+        "eightStates": [
+          {
+            "trigram": "坤",
+            "state": "王"
+          },
+          {
+            "trigram": "兑",
+            "state": "相"
+          },
+          {
+            "trigram": "乾",
+            "state": "胎"
+          },
+          {
+            "trigram": "坎",
+            "state": "没"
+          },
+          {
+            "trigram": "艮",
+            "state": "死"
+          },
+          {
+            "trigram": "震",
+            "state": "囚"
+          },
+          {
+            "trigram": "巽",
+            "state": "废"
+          },
+          {
+            "trigram": "离",
+            "state": "休"
+          }
+        ]
+      },
+      {
+        "term": "秋分",
+        "seasonBranchComparison": "申",
+        "king": "兑",
+        "meihuaState": "旺",
+        "eightStates": [
+          {
+            "trigram": "兑",
+            "state": "王"
+          },
+          {
+            "trigram": "乾",
+            "state": "相"
+          },
+          {
+            "trigram": "坎",
+            "state": "胎"
+          },
+          {
+            "trigram": "艮",
+            "state": "没"
+          },
+          {
+            "trigram": "震",
+            "state": "死"
+          },
+          {
+            "trigram": "巽",
+            "state": "囚"
+          },
+          {
+            "trigram": "离",
+            "state": "废"
+          },
+          {
+            "trigram": "坤",
+            "state": "休"
+          }
+        ]
+      },
+      {
+        "term": "立冬",
+        "seasonBranchComparison": "亥",
+        "king": "乾",
+        "meihuaState": "未明列",
+        "eightStates": [
+          {
+            "trigram": "乾",
+            "state": "王"
+          },
+          {
+            "trigram": "坎",
+            "state": "相"
+          },
+          {
+            "trigram": "艮",
+            "state": "胎"
+          },
+          {
+            "trigram": "震",
+            "state": "没"
+          },
+          {
+            "trigram": "巽",
+            "state": "死"
+          },
+          {
+            "trigram": "离",
+            "state": "囚"
+          },
+          {
+            "trigram": "坤",
+            "state": "废"
+          },
+          {
+            "trigram": "兑",
+            "state": "休"
+          }
+        ]
+      },
+      {
+        "term": "冬至",
+        "seasonBranchComparison": "亥",
+        "king": "坎",
+        "meihuaState": "旺",
+        "eightStates": [
+          {
+            "trigram": "坎",
+            "state": "王"
+          },
+          {
+            "trigram": "艮",
+            "state": "相"
+          },
+          {
+            "trigram": "震",
+            "state": "胎"
+          },
+          {
+            "trigram": "巽",
+            "state": "没"
+          },
+          {
+            "trigram": "离",
+            "state": "死"
+          },
+          {
+            "trigram": "坤",
+            "state": "囚"
+          },
+          {
+            "trigram": "兑",
+            "state": "废"
+          },
+          {
+            "trigram": "乾",
+            "state": "休"
+          }
+        ]
+      }
+    ],
+    "scope": "实际V8读取B067模块进行形式对照，无实际占验。八节表按图中起始艮震巽离坤兑乾坎轮转，45日规则未算法化。"
+  },
+  "limits": [
+    "五行大义另一PDF的两页截图失败 turn515115view1/2，未计入影像。现有影印本刊年待核。",
+    "庆应其他页本轮获取但未逐字校勘；不声称全本阅读；私人研习本轮未推进。",
+    "未修改任何程序或默认规则。"
+  ],
+  "next": "按原历法和卦气候选的明确显示契约做独立结构适配，日月两轴分开、年轴及全五级冻结；继续明清民初历制史源与扩年。"
+}

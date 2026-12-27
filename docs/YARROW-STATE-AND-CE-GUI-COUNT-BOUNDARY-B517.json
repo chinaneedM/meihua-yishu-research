@@ -1,0 +1,1405 @@
+{
+  "schema": "MH-YARROW-STATE-AND-CE-GUI-COUNT-BOUNDARY-B517",
+  "date": "2026-12-18",
+  "base": {
+    "head": "5bb814fc807d759f59e6ee99b73c2ecf2439aaa0",
+    "tree": "5360e436dbad6a137188eb9a07d101440ad7fc3a",
+    "priorCI": [
+      50031712517,
+      50031712563
+    ],
+    "recoveryJob": 154230911812
+  },
+  "dependencies": [
+    "B188",
+    "B189",
+    "B203",
+    "B320",
+    "B321",
+    "B322",
+    "B516"
+  ],
+  "sources": [
+    {
+      "id": "MH-S-1033",
+      "title": "朱熹《朱熹文集》答程㤗之·策數",
+      "url": "https://www.shidianguji.com/zh/book/SBCK218/chapter/SBCK218_1587",
+      "date": "南宋著述；电子录文",
+      "locator": "L11–13、18–27",
+      "kind": "historical_text_transcription",
+      "assessment": "turn467362view0：明确策为蓍茎，过揲36/32/28/24，乾坤实际爻老少错杂；全老与全少乾坤合360；另批评卦气方案及揲法细节。非经验效验。"
+    },
+    {
+      "id": "MH-S-1034",
+      "title": "朱熹《易學啓蒙》NA00534卷三·明蓍策",
+      "url": "https://www.shidianguji.com/zh/book/NA00534/chapter/1m2s6iyr9af4r",
+      "date": "南宋著述传本；电子录文",
+      "locator": "L16–66、70–143、145–182",
+      "kind": "historical_text_transcription",
+      "assessment": "turn815588view1：三变皆挂，初挂扐五九、后四八，四态过揲数可辨；对独挂法的争论及分类计数。录文多讹字，未据疑文修字或还原图式。"
+    },
+    {
+      "id": "MH-S-1035",
+      "title": "《易學啓蒙意見》NCL056230002A卷四",
+      "url": "https://www.shidianguji.com/zh/book/NCL056230002A/chapter/1lyra0qe7i9lm",
+      "date": "古籍电子录文；版本年代本轮未核",
+      "locator": "L397–408",
+      "kind": "historical_text_transcription",
+      "assessment": "turn553315view1：全老与全少乾坤策合360、上下经阴阳各192，四营一变三变一爻十八变一卦；360是中数的解释，不是精确回归年；录文首句及个别数字疑讹，保留。"
+    }
+  ],
+  "rechecks": [
+    {
+      "id": "MH-S-0654",
+      "note": "turn553315view0 L196–198：大衍50用49、四营、十八变及216/144/360/11520原文。"
+    },
+    {
+      "id": "MH-S-0340",
+      "note": "turn174387view1 L113：王弼对50/49的解释；turn467362view1检索乾之策未命中，不将该页视为已核后段。"
+    },
+    {
+      "id": "MH-S-0341",
+      "note": "turn815588view0 L158–173：策阳36阴24，轨阳128阴112，四库夹注明示整理；L180表坤662与正文672、L186需讼737与L222离736等保留。所取为当前录文，非旧固定oldid或独立原图。"
+    }
+  ],
+  "formal": {
+    "method": "枚举每个六位阴阳串的64种老少赋值，阳28或36、阴24或32。只计状态组合，不赋等概率。固定策=144+12k；轨=672+16k；纯三爻重卦阳数为2k。",
+    "rows": [
+      {
+        "bits": "000000",
+        "k": 0,
+        "baseCe": 144,
+        "gui": 672,
+        "min": 144,
+        "max": 192,
+        "distinct": [
+          144,
+          152,
+          160,
+          168,
+          176,
+          184,
+          192
+        ],
+        "states": 64,
+        "baseMultiplicity": 1
+      },
+      {
+        "bits": "000001",
+        "k": 1,
+        "baseCe": 156,
+        "gui": 688,
+        "min": 148,
+        "max": 196,
+        "distinct": [
+          148,
+          156,
+          164,
+          172,
+          180,
+          188,
+          196
+        ],
+        "states": 64,
+        "baseMultiplicity": 6
+      },
+      {
+        "bits": "000010",
+        "k": 1,
+        "baseCe": 156,
+        "gui": 688,
+        "min": 148,
+        "max": 196,
+        "distinct": [
+          148,
+          156,
+          164,
+          172,
+          180,
+          188,
+          196
+        ],
+        "states": 64,
+        "baseMultiplicity": 6
+      },
+      {
+        "bits": "000011",
+        "k": 2,
+        "baseCe": 168,
+        "gui": 704,
+        "min": 152,
+        "max": 200,
+        "distinct": [
+          152,
+          160,
+          168,
+          176,
+          184,
+          192,
+          200
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "000100",
+        "k": 1,
+        "baseCe": 156,
+        "gui": 688,
+        "min": 148,
+        "max": 196,
+        "distinct": [
+          148,
+          156,
+          164,
+          172,
+          180,
+          188,
+          196
+        ],
+        "states": 64,
+        "baseMultiplicity": 6
+      },
+      {
+        "bits": "000101",
+        "k": 2,
+        "baseCe": 168,
+        "gui": 704,
+        "min": 152,
+        "max": 200,
+        "distinct": [
+          152,
+          160,
+          168,
+          176,
+          184,
+          192,
+          200
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "000110",
+        "k": 2,
+        "baseCe": 168,
+        "gui": 704,
+        "min": 152,
+        "max": 200,
+        "distinct": [
+          152,
+          160,
+          168,
+          176,
+          184,
+          192,
+          200
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "000111",
+        "k": 3,
+        "baseCe": 180,
+        "gui": 720,
+        "min": 156,
+        "max": 204,
+        "distinct": [
+          156,
+          164,
+          172,
+          180,
+          188,
+          196,
+          204
+        ],
+        "states": 64,
+        "baseMultiplicity": 20
+      },
+      {
+        "bits": "001000",
+        "k": 1,
+        "baseCe": 156,
+        "gui": 688,
+        "min": 148,
+        "max": 196,
+        "distinct": [
+          148,
+          156,
+          164,
+          172,
+          180,
+          188,
+          196
+        ],
+        "states": 64,
+        "baseMultiplicity": 6
+      },
+      {
+        "bits": "001001",
+        "k": 2,
+        "baseCe": 168,
+        "gui": 704,
+        "min": 152,
+        "max": 200,
+        "distinct": [
+          152,
+          160,
+          168,
+          176,
+          184,
+          192,
+          200
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "001010",
+        "k": 2,
+        "baseCe": 168,
+        "gui": 704,
+        "min": 152,
+        "max": 200,
+        "distinct": [
+          152,
+          160,
+          168,
+          176,
+          184,
+          192,
+          200
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "001011",
+        "k": 3,
+        "baseCe": 180,
+        "gui": 720,
+        "min": 156,
+        "max": 204,
+        "distinct": [
+          156,
+          164,
+          172,
+          180,
+          188,
+          196,
+          204
+        ],
+        "states": 64,
+        "baseMultiplicity": 20
+      },
+      {
+        "bits": "001100",
+        "k": 2,
+        "baseCe": 168,
+        "gui": 704,
+        "min": 152,
+        "max": 200,
+        "distinct": [
+          152,
+          160,
+          168,
+          176,
+          184,
+          192,
+          200
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "001101",
+        "k": 3,
+        "baseCe": 180,
+        "gui": 720,
+        "min": 156,
+        "max": 204,
+        "distinct": [
+          156,
+          164,
+          172,
+          180,
+          188,
+          196,
+          204
+        ],
+        "states": 64,
+        "baseMultiplicity": 20
+      },
+      {
+        "bits": "001110",
+        "k": 3,
+        "baseCe": 180,
+        "gui": 720,
+        "min": 156,
+        "max": 204,
+        "distinct": [
+          156,
+          164,
+          172,
+          180,
+          188,
+          196,
+          204
+        ],
+        "states": 64,
+        "baseMultiplicity": 20
+      },
+      {
+        "bits": "001111",
+        "k": 4,
+        "baseCe": 192,
+        "gui": 736,
+        "min": 160,
+        "max": 208,
+        "distinct": [
+          160,
+          168,
+          176,
+          184,
+          192,
+          200,
+          208
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "010000",
+        "k": 1,
+        "baseCe": 156,
+        "gui": 688,
+        "min": 148,
+        "max": 196,
+        "distinct": [
+          148,
+          156,
+          164,
+          172,
+          180,
+          188,
+          196
+        ],
+        "states": 64,
+        "baseMultiplicity": 6
+      },
+      {
+        "bits": "010001",
+        "k": 2,
+        "baseCe": 168,
+        "gui": 704,
+        "min": 152,
+        "max": 200,
+        "distinct": [
+          152,
+          160,
+          168,
+          176,
+          184,
+          192,
+          200
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "010010",
+        "k": 2,
+        "baseCe": 168,
+        "gui": 704,
+        "min": 152,
+        "max": 200,
+        "distinct": [
+          152,
+          160,
+          168,
+          176,
+          184,
+          192,
+          200
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "010011",
+        "k": 3,
+        "baseCe": 180,
+        "gui": 720,
+        "min": 156,
+        "max": 204,
+        "distinct": [
+          156,
+          164,
+          172,
+          180,
+          188,
+          196,
+          204
+        ],
+        "states": 64,
+        "baseMultiplicity": 20
+      },
+      {
+        "bits": "010100",
+        "k": 2,
+        "baseCe": 168,
+        "gui": 704,
+        "min": 152,
+        "max": 200,
+        "distinct": [
+          152,
+          160,
+          168,
+          176,
+          184,
+          192,
+          200
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "010101",
+        "k": 3,
+        "baseCe": 180,
+        "gui": 720,
+        "min": 156,
+        "max": 204,
+        "distinct": [
+          156,
+          164,
+          172,
+          180,
+          188,
+          196,
+          204
+        ],
+        "states": 64,
+        "baseMultiplicity": 20
+      },
+      {
+        "bits": "010110",
+        "k": 3,
+        "baseCe": 180,
+        "gui": 720,
+        "min": 156,
+        "max": 204,
+        "distinct": [
+          156,
+          164,
+          172,
+          180,
+          188,
+          196,
+          204
+        ],
+        "states": 64,
+        "baseMultiplicity": 20
+      },
+      {
+        "bits": "010111",
+        "k": 4,
+        "baseCe": 192,
+        "gui": 736,
+        "min": 160,
+        "max": 208,
+        "distinct": [
+          160,
+          168,
+          176,
+          184,
+          192,
+          200,
+          208
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "011000",
+        "k": 2,
+        "baseCe": 168,
+        "gui": 704,
+        "min": 152,
+        "max": 200,
+        "distinct": [
+          152,
+          160,
+          168,
+          176,
+          184,
+          192,
+          200
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "011001",
+        "k": 3,
+        "baseCe": 180,
+        "gui": 720,
+        "min": 156,
+        "max": 204,
+        "distinct": [
+          156,
+          164,
+          172,
+          180,
+          188,
+          196,
+          204
+        ],
+        "states": 64,
+        "baseMultiplicity": 20
+      },
+      {
+        "bits": "011010",
+        "k": 3,
+        "baseCe": 180,
+        "gui": 720,
+        "min": 156,
+        "max": 204,
+        "distinct": [
+          156,
+          164,
+          172,
+          180,
+          188,
+          196,
+          204
+        ],
+        "states": 64,
+        "baseMultiplicity": 20
+      },
+      {
+        "bits": "011011",
+        "k": 4,
+        "baseCe": 192,
+        "gui": 736,
+        "min": 160,
+        "max": 208,
+        "distinct": [
+          160,
+          168,
+          176,
+          184,
+          192,
+          200,
+          208
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "011100",
+        "k": 3,
+        "baseCe": 180,
+        "gui": 720,
+        "min": 156,
+        "max": 204,
+        "distinct": [
+          156,
+          164,
+          172,
+          180,
+          188,
+          196,
+          204
+        ],
+        "states": 64,
+        "baseMultiplicity": 20
+      },
+      {
+        "bits": "011101",
+        "k": 4,
+        "baseCe": 192,
+        "gui": 736,
+        "min": 160,
+        "max": 208,
+        "distinct": [
+          160,
+          168,
+          176,
+          184,
+          192,
+          200,
+          208
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "011110",
+        "k": 4,
+        "baseCe": 192,
+        "gui": 736,
+        "min": 160,
+        "max": 208,
+        "distinct": [
+          160,
+          168,
+          176,
+          184,
+          192,
+          200,
+          208
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "011111",
+        "k": 5,
+        "baseCe": 204,
+        "gui": 752,
+        "min": 164,
+        "max": 212,
+        "distinct": [
+          164,
+          172,
+          180,
+          188,
+          196,
+          204,
+          212
+        ],
+        "states": 64,
+        "baseMultiplicity": 6
+      },
+      {
+        "bits": "100000",
+        "k": 1,
+        "baseCe": 156,
+        "gui": 688,
+        "min": 148,
+        "max": 196,
+        "distinct": [
+          148,
+          156,
+          164,
+          172,
+          180,
+          188,
+          196
+        ],
+        "states": 64,
+        "baseMultiplicity": 6
+      },
+      {
+        "bits": "100001",
+        "k": 2,
+        "baseCe": 168,
+        "gui": 704,
+        "min": 152,
+        "max": 200,
+        "distinct": [
+          152,
+          160,
+          168,
+          176,
+          184,
+          192,
+          200
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "100010",
+        "k": 2,
+        "baseCe": 168,
+        "gui": 704,
+        "min": 152,
+        "max": 200,
+        "distinct": [
+          152,
+          160,
+          168,
+          176,
+          184,
+          192,
+          200
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "100011",
+        "k": 3,
+        "baseCe": 180,
+        "gui": 720,
+        "min": 156,
+        "max": 204,
+        "distinct": [
+          156,
+          164,
+          172,
+          180,
+          188,
+          196,
+          204
+        ],
+        "states": 64,
+        "baseMultiplicity": 20
+      },
+      {
+        "bits": "100100",
+        "k": 2,
+        "baseCe": 168,
+        "gui": 704,
+        "min": 152,
+        "max": 200,
+        "distinct": [
+          152,
+          160,
+          168,
+          176,
+          184,
+          192,
+          200
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "100101",
+        "k": 3,
+        "baseCe": 180,
+        "gui": 720,
+        "min": 156,
+        "max": 204,
+        "distinct": [
+          156,
+          164,
+          172,
+          180,
+          188,
+          196,
+          204
+        ],
+        "states": 64,
+        "baseMultiplicity": 20
+      },
+      {
+        "bits": "100110",
+        "k": 3,
+        "baseCe": 180,
+        "gui": 720,
+        "min": 156,
+        "max": 204,
+        "distinct": [
+          156,
+          164,
+          172,
+          180,
+          188,
+          196,
+          204
+        ],
+        "states": 64,
+        "baseMultiplicity": 20
+      },
+      {
+        "bits": "100111",
+        "k": 4,
+        "baseCe": 192,
+        "gui": 736,
+        "min": 160,
+        "max": 208,
+        "distinct": [
+          160,
+          168,
+          176,
+          184,
+          192,
+          200,
+          208
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "101000",
+        "k": 2,
+        "baseCe": 168,
+        "gui": 704,
+        "min": 152,
+        "max": 200,
+        "distinct": [
+          152,
+          160,
+          168,
+          176,
+          184,
+          192,
+          200
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "101001",
+        "k": 3,
+        "baseCe": 180,
+        "gui": 720,
+        "min": 156,
+        "max": 204,
+        "distinct": [
+          156,
+          164,
+          172,
+          180,
+          188,
+          196,
+          204
+        ],
+        "states": 64,
+        "baseMultiplicity": 20
+      },
+      {
+        "bits": "101010",
+        "k": 3,
+        "baseCe": 180,
+        "gui": 720,
+        "min": 156,
+        "max": 204,
+        "distinct": [
+          156,
+          164,
+          172,
+          180,
+          188,
+          196,
+          204
+        ],
+        "states": 64,
+        "baseMultiplicity": 20
+      },
+      {
+        "bits": "101011",
+        "k": 4,
+        "baseCe": 192,
+        "gui": 736,
+        "min": 160,
+        "max": 208,
+        "distinct": [
+          160,
+          168,
+          176,
+          184,
+          192,
+          200,
+          208
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "101100",
+        "k": 3,
+        "baseCe": 180,
+        "gui": 720,
+        "min": 156,
+        "max": 204,
+        "distinct": [
+          156,
+          164,
+          172,
+          180,
+          188,
+          196,
+          204
+        ],
+        "states": 64,
+        "baseMultiplicity": 20
+      },
+      {
+        "bits": "101101",
+        "k": 4,
+        "baseCe": 192,
+        "gui": 736,
+        "min": 160,
+        "max": 208,
+        "distinct": [
+          160,
+          168,
+          176,
+          184,
+          192,
+          200,
+          208
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "101110",
+        "k": 4,
+        "baseCe": 192,
+        "gui": 736,
+        "min": 160,
+        "max": 208,
+        "distinct": [
+          160,
+          168,
+          176,
+          184,
+          192,
+          200,
+          208
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "101111",
+        "k": 5,
+        "baseCe": 204,
+        "gui": 752,
+        "min": 164,
+        "max": 212,
+        "distinct": [
+          164,
+          172,
+          180,
+          188,
+          196,
+          204,
+          212
+        ],
+        "states": 64,
+        "baseMultiplicity": 6
+      },
+      {
+        "bits": "110000",
+        "k": 2,
+        "baseCe": 168,
+        "gui": 704,
+        "min": 152,
+        "max": 200,
+        "distinct": [
+          152,
+          160,
+          168,
+          176,
+          184,
+          192,
+          200
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "110001",
+        "k": 3,
+        "baseCe": 180,
+        "gui": 720,
+        "min": 156,
+        "max": 204,
+        "distinct": [
+          156,
+          164,
+          172,
+          180,
+          188,
+          196,
+          204
+        ],
+        "states": 64,
+        "baseMultiplicity": 20
+      },
+      {
+        "bits": "110010",
+        "k": 3,
+        "baseCe": 180,
+        "gui": 720,
+        "min": 156,
+        "max": 204,
+        "distinct": [
+          156,
+          164,
+          172,
+          180,
+          188,
+          196,
+          204
+        ],
+        "states": 64,
+        "baseMultiplicity": 20
+      },
+      {
+        "bits": "110011",
+        "k": 4,
+        "baseCe": 192,
+        "gui": 736,
+        "min": 160,
+        "max": 208,
+        "distinct": [
+          160,
+          168,
+          176,
+          184,
+          192,
+          200,
+          208
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "110100",
+        "k": 3,
+        "baseCe": 180,
+        "gui": 720,
+        "min": 156,
+        "max": 204,
+        "distinct": [
+          156,
+          164,
+          172,
+          180,
+          188,
+          196,
+          204
+        ],
+        "states": 64,
+        "baseMultiplicity": 20
+      },
+      {
+        "bits": "110101",
+        "k": 4,
+        "baseCe": 192,
+        "gui": 736,
+        "min": 160,
+        "max": 208,
+        "distinct": [
+          160,
+          168,
+          176,
+          184,
+          192,
+          200,
+          208
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "110110",
+        "k": 4,
+        "baseCe": 192,
+        "gui": 736,
+        "min": 160,
+        "max": 208,
+        "distinct": [
+          160,
+          168,
+          176,
+          184,
+          192,
+          200,
+          208
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "110111",
+        "k": 5,
+        "baseCe": 204,
+        "gui": 752,
+        "min": 164,
+        "max": 212,
+        "distinct": [
+          164,
+          172,
+          180,
+          188,
+          196,
+          204,
+          212
+        ],
+        "states": 64,
+        "baseMultiplicity": 6
+      },
+      {
+        "bits": "111000",
+        "k": 3,
+        "baseCe": 180,
+        "gui": 720,
+        "min": 156,
+        "max": 204,
+        "distinct": [
+          156,
+          164,
+          172,
+          180,
+          188,
+          196,
+          204
+        ],
+        "states": 64,
+        "baseMultiplicity": 20
+      },
+      {
+        "bits": "111001",
+        "k": 4,
+        "baseCe": 192,
+        "gui": 736,
+        "min": 160,
+        "max": 208,
+        "distinct": [
+          160,
+          168,
+          176,
+          184,
+          192,
+          200,
+          208
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "111010",
+        "k": 4,
+        "baseCe": 192,
+        "gui": 736,
+        "min": 160,
+        "max": 208,
+        "distinct": [
+          160,
+          168,
+          176,
+          184,
+          192,
+          200,
+          208
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "111011",
+        "k": 5,
+        "baseCe": 204,
+        "gui": 752,
+        "min": 164,
+        "max": 212,
+        "distinct": [
+          164,
+          172,
+          180,
+          188,
+          196,
+          204,
+          212
+        ],
+        "states": 64,
+        "baseMultiplicity": 6
+      },
+      {
+        "bits": "111100",
+        "k": 4,
+        "baseCe": 192,
+        "gui": 736,
+        "min": 160,
+        "max": 208,
+        "distinct": [
+          160,
+          168,
+          176,
+          184,
+          192,
+          200,
+          208
+        ],
+        "states": 64,
+        "baseMultiplicity": 15
+      },
+      {
+        "bits": "111101",
+        "k": 5,
+        "baseCe": 204,
+        "gui": 752,
+        "min": 164,
+        "max": 212,
+        "distinct": [
+          164,
+          172,
+          180,
+          188,
+          196,
+          204,
+          212
+        ],
+        "states": 64,
+        "baseMultiplicity": 6
+      },
+      {
+        "bits": "111110",
+        "k": 5,
+        "baseCe": 204,
+        "gui": 752,
+        "min": 164,
+        "max": 212,
+        "distinct": [
+          164,
+          172,
+          180,
+          188,
+          196,
+          204,
+          212
+        ],
+        "states": 64,
+        "baseMultiplicity": 6
+      },
+      {
+        "bits": "111111",
+        "k": 6,
+        "baseCe": 216,
+        "gui": 768,
+        "min": 168,
+        "max": 216,
+        "distinct": [
+          168,
+          176,
+          184,
+          192,
+          200,
+          208,
+          216
+        ],
+        "states": 64,
+        "baseMultiplicity": 1
+      }
+    ],
+    "hist": {
+      "0": 1,
+      "1": 6,
+      "2": 15,
+      "3": 20,
+      "4": 15,
+      "5": 6,
+      "6": 1
+    },
+    "pure": [
+      {
+        "name": "乾",
+        "k": 3,
+        "ce": 216,
+        "gui": 768
+      },
+      {
+        "name": "兑",
+        "k": 2,
+        "ce": 192,
+        "gui": 736
+      },
+      {
+        "name": "离",
+        "k": 2,
+        "ce": 192,
+        "gui": 736
+      },
+      {
+        "name": "震",
+        "k": 1,
+        "ce": 168,
+        "gui": 704
+      },
+      {
+        "name": "巽",
+        "k": 2,
+        "ce": 192,
+        "gui": 736
+      },
+      {
+        "name": "坎",
+        "k": 1,
+        "ce": 168,
+        "gui": 704
+      },
+      {
+        "name": "艮",
+        "k": 1,
+        "ce": 168,
+        "gui": 704
+      },
+      {
+        "name": "坤",
+        "k": 0,
+        "ce": 144,
+        "gui": 672
+      }
+    ],
+    "checks": [
+      {
+        "name": "64 binary structures",
+        "pass": true
+      },
+      {
+        "name": "4096 four-state assignments",
+        "pass": true
+      },
+      {
+        "name": "7 distinct actual sums each",
+        "pass": true
+      },
+      {
+        "name": "range 48 with step 8",
+        "pass": true
+      },
+      {
+        "name": "base ce attainable",
+        "pass": true
+      },
+      {
+        "name": "ce total 11520",
+        "pass": true
+      },
+      {
+        "name": "gui total 46080",
+        "pass": true
+      },
+      {
+        "name": "complement ce sum 360 and gui sum 1440",
+        "pass": true
+      },
+      {
+        "name": "complement free states not fixed sum",
+        "pass": true
+      },
+      {
+        "name": "pure trigram 4 distinct pairs",
+        "pass": true
+      },
+      {
+        "name": "Li 736 candidate and raw 763 distinct",
+        "pass": true
+      },
+      {
+        "name": "dry and earth endpoints",
+        "pass": true
+      }
+    ]
+  },
+  "findings": [
+    "B517实核B516精确HEAD双CI及恢复job154230911812、1124树项/1105工作路径无缺失；新取朱熹答程㤗之、易学启蒙NA00534卷三、易学启蒙意见NCL卷四3录文，复核系辞上、正义07.08及稽览图卷下3既有来源（正义该页仅50/49，乾策检索未中）。答程明确老少别在生爻非名卦，乾坤实际不必全老；6/7/8/9过揲24/28/32/36。稽览图策为九六固定36/24，轨为老少合倍128/112，不是实占单次过揲数。独立枚举64卦×64老少状态=4096四态组合，每卦7种过揲合计、跨度48；乾168–216，坤144–192；互补卦任意老少可合312–408，只有相应条件（全老、全少或匹配状态等）方保证360。固定策轨全卦合11520/46080，互补360/1440；纯八卦重卦仅4组不同数，不能反解先天序。离736与文明763、坤正文672/表662/旧671及需讼737疑读保留；未改原文。12项JS检查PASS，非概率或效验。B188/189与B320–322、B203既有研究定向读回：发微、周易数演策及轨操作存在不同附加条件，未在本轮重取其外部原文，不重新认证；梅花实际策轨操作依然无新证。古籍原页0；不据数式认定直接传承或修改软件。",
+    "若互补卦的对应阴阳均取相同老少类别，每位合60；任意老少选择则不保证。卦画相同不决定实际揲蓍状态。"
+  ],
+  "limits": [
+    "仅网页录文，无古籍原页；NA00534及NCL录文疑字未校。",
+    "B188/B189/B320–322/B203为既有仓内成果的定向复读，不当作本轮重新获得其外部证据。",
+    "完整旧NEXT获取并原样保留，未逐条人工重审或独立重算摘要；同对话协议/章程未变部分按条件复用，首工具时间未可靠采集。"
+  ],
+  "next": "B518转Q0037卷三恒/革疑文，先核B242/B243/B359及版本、体用互变适用域，优先寻找新合法独立早本目标段或同作者编纂层线索；若无新证，转B508其他低覆盖主题，不循环旧失败影像。保留Q0077策轨原页、离763/736坤671/672/662及发微128/129和合计疑点、梅花实际用途；四P0、完整历史NEXT、软件冻结、私人边界不变。"
+}

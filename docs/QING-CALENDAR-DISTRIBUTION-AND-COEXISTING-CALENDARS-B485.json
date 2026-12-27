@@ -1,0 +1,233 @@
+{
+  "schema": "meihua-qing-calendar-distribution-and-coexisting-calendars-b485",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "fe0583d6fc0e9bb562b4f4c1c239f7a8f4d6ef33",
+    "tree": "fdc8fbeb4d28a25afcb5d53b8a70de72c90155af",
+    "ci": [
+      49554837321,
+      49554837281
+    ]
+  },
+  "basis": [
+    "docs/TIME-CALENDAR-HISTORICAL-EVIDENCE-MAP-B467.json",
+    "docs/HISTORICAL-TIME-SIGNAL-AND-RECEIPT-CORRECTION-B481.json",
+    "docs/LOCAL-TIME-IMPLEMENTATION-AND-PRACTITIONER-LEADS-B484.json"
+  ],
+  "sources": [
+    "MH-S-0935",
+    "MH-S-0936",
+    "MH-S-0937",
+    "MH-S-0938",
+    "MH-S-0939",
+    "MH-S-0940",
+    "MH-S-0941",
+    "MH-S-0942",
+    "MH-S-0943"
+  ],
+  "questions": [
+    "MH-Q-0064",
+    "MH-Q-0065",
+    "MH-Q-0066"
+  ],
+  "findings": [
+    {
+      "sources": [
+        "MH-S-0935",
+        "MH-S-0936",
+        "MH-S-0937",
+        "MH-S-0938"
+      ],
+      "note": "官方历书编算、地方坐标时刻、地方刊刻、候时制度独立；不同会典层不是同一事件或同一版。"
+    },
+    {
+      "sources": [
+        "MH-S-0939",
+        "MH-S-0940",
+        "MH-S-0941"
+      ],
+      "note": "城乡历标并存记载；后出史书与现代论述可能同源，不算三独立现场报告。明季南略卷十五后段另有辛卯正月己酉及二月朔戊寅，不与南明史稿正月己卯、二月戊申强合。"
+    },
+    {
+      "sources": [
+        "MH-S-0940",
+        "MH-S-0942"
+      ],
+      "note": "朔表支持四个1651标签；后出明郑闰十二异说保留。公历日期是现代对照表投影。"
+    },
+    {
+      "sources": [
+        "MH-S-0943"
+      ],
+      "note": "1658国图馆目新定位，PDF直开失败；不算实见原页。"
+    }
+  ],
+  "fixtures": [
+    {
+      "date": "1651-01-21",
+      "qing": [
+        4,
+        1,
+        1
+      ],
+      "southern": [
+        3,
+        12,
+        1
+      ],
+      "stemBranch": "己酉",
+      "reason": "清辛卯正月朔，南明庚寅十二月朔",
+      "timeBranch": "午",
+      "timeNumber": 7,
+      "qingCast": {
+        "upper": 6,
+        "lower": 5,
+        "moving": 1
+      },
+      "southernCast": {
+        "upper": 8,
+        "lower": 7,
+        "moving": 5
+      }
+    },
+    {
+      "date": "1651-02-20",
+      "qing": [
+        4,
+        2,
+        1
+      ],
+      "southern": [
+        4,
+        1,
+        1
+      ],
+      "stemBranch": "己卯",
+      "reason": "清二月朔，南明辛卯正月朔",
+      "timeBranch": "午",
+      "timeNumber": 7,
+      "qingCast": {
+        "upper": 7,
+        "lower": 6,
+        "moving": 2
+      },
+      "southernCast": {
+        "upper": 6,
+        "lower": 5,
+        "moving": 1
+      }
+    },
+    {
+      "date": "1651-03-21",
+      "qing": [
+        4,
+        2,
+        1
+      ],
+      "southern": [
+        4,
+        2,
+        1
+      ],
+      "stemBranch": "戊申",
+      "reason": "清闰二月以重复月号2假设，南明二月；非闰月规则裁决",
+      "timeBranch": "午",
+      "timeNumber": 7,
+      "qingCast": {
+        "upper": 7,
+        "lower": 6,
+        "moving": 2
+      },
+      "southernCast": {
+        "upper": 7,
+        "lower": 6,
+        "moving": 2
+      }
+    },
+    {
+      "date": "1651-04-20",
+      "qing": [
+        4,
+        3,
+        1
+      ],
+      "southern": [
+        4,
+        3,
+        1
+      ],
+      "stemBranch": "戊寅",
+      "reason": "两历三月朔标签对齐",
+      "timeBranch": "午",
+      "timeNumber": 7,
+      "qingCast": {
+        "upper": 8,
+        "lower": 7,
+        "moving": 3
+      },
+      "southernCast": {
+        "upper": 8,
+        "lower": 7,
+        "moving": 3
+      }
+    }
+  ],
+  "fixtureScope": "固定午时数7，年按农历年标签支数，闰月重复月号仅作候选，八/六余零分别取8/6；现代朔表与后出历志所列条件的数学敏感性演示，不是历史实占、独立历算或效验。",
+  "limits": [
+    "本轮古籍原图0，顺治十五年PDF访问失败；皇朝文献通考直开失败（turn468459view0）；道光八年识典表格OCR严重错乱（turn377509view1），不计新增见证或转录数字。",
+    "B484历史外部回执本轮未重获，不据其声称新影像；B482等历史取证限制继续。",
+    "文献为录文、后出史书、研究、馆目，未取得1650–1651两历原件；现代表非独立算历复核。",
+    "无术者实际用历证明、效验、规则裁决、软件或私人书稿改动；历史NEXT工具层完整保留未逐条人工重读；无本地测试"
+  ],
+  "next": "B486优先复核1650–1651清与南明历书的实际原件及朔闰来源（只在新合法入口时重开顺治本PDF失败；查残明大统历、鲁监国大统历及其他独立史料），校明季南略后段己酉/戊寅历标与乡城异岁两说；明确闰月号重复/顺序、年支标签与节气界的区别，不以现代朔表替历史实物。另保留宋代藤梧大小尽诗话原文、明清地方表原页、时间制度实际使用及前瞻效验；若无新证转其他研究域避免局部无限延伸。全部历史NEXT、四P0、80开放、软件冻结及近代史料封存门槛保留。",
+  "checks": [
+    {
+      "name": "来源934+9且ID唯一",
+      "result": "PASS"
+    },
+    {
+      "name": "四P0及80问题",
+      "result": "PASS"
+    },
+    {
+      "name": "15案例未动",
+      "result": "PASS"
+    },
+    {
+      "name": "1651-01-21双历算式",
+      "result": "PASS"
+    },
+    {
+      "name": "1651-02-20不同",
+      "result": "PASS"
+    },
+    {
+      "name": "闰月重复号候选同值",
+      "result": "PASS"
+    },
+    {
+      "name": "三月同标签",
+      "result": "PASS"
+    },
+    {
+      "name": "正月朔间隔30日",
+      "result": "PASS"
+    },
+    {
+      "name": "证据引用存在",
+      "result": "PASS"
+    },
+    {
+      "name": "旧NEXT逐字保留",
+      "result": "PASS"
+    },
+    {
+      "name": "路径保留唯一",
+      "result": "PASS"
+    },
+    {
+      "name": "活动批次路径",
+      "result": "PASS"
+    }
+  ]
+}

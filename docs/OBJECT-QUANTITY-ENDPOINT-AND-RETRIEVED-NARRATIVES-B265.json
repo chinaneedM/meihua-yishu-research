@@ -1,0 +1,321 @@
+{
+  "schema": "meihua-object-quantity-endpoint-and-retrieved-narratives-b265",
+  "date": "2026-12-14",
+  "base": "ead73c94c9444f1a4a949bb619f227708ab481c7",
+  "priorCI": {
+    "run": 49228610954,
+    "conclusion": "success"
+  },
+  "priorWork": [
+    "docs/PURE-MUTUAL-OBJECT-MODE-IDENTIFIABILITY-B107.json",
+    "docs/OBJECT-QUANTITY-NUMBER-SYSTEMS-B108.json",
+    "docs/OBJECT-QUANTITY-DISCRIMINABILITY-B109.json",
+    "docs/OBJECT-ROLE-AND-ATTRIBUTE-FEEDBACK-B264.json",
+    "docs/CROSS-METHOD-OBJECT-REVIEW-R1.json"
+  ],
+  "newSources": [
+    {
+      "id": "MH-S-0595",
+      "title": "《太平广记》四库全书本卷八十一·梁四公",
+      "url": "https://zh.wikisource.org/zh-hant/太平廣記_(四庫全書本)/卷081",
+      "kind": "electronic_transcription",
+      "receipt": "turn255049view1 L124; turn266919view2 L126",
+      "assessment": "实取蹇之噬嗑、八臣皆未中、金数四、揭示一鼠及妊三子叙事；篇类异人，引梁四公记。仅传世叙事录文，非事件史实/原始记录。",
+      "access_checked": "2026-12-14",
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-0596",
+      "title": "《古今图书集成》博物汇编艺术典第563卷·梁四公记",
+      "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第563卷",
+      "kind": "derivative_electronic_transcription",
+      "receipt": "turn266919view1 L280",
+      "assessment": "明确引梁四公记，保留数四及妊三子；同一故事衍生文本，不能视为第二次独立占验；晉之繇与太平广记四库录文离之繇有异。",
+      "access_checked": "2026-12-14",
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-0597",
+      "title": "《梁四公记》维基文库辑录",
+      "url": "https://zh.wikisource.org/wiki/梁四公記",
+      "kind": "electronic_transcription",
+      "receipt": "turn266919view0 L108",
+      "assessment": "同故事，晉之繇与四库广记离之繇异；底本与辑录关系待核，不当独立早期原件。",
+      "access_checked": "2026-12-14",
+      "redistribution": "link_only"
+    }
+  ],
+  "updatedSources": {
+    "MH-S-0006": {
+      "receipt": "turn301468view0 L388–429",
+      "assessment": "重卦数、卦多为体、阴阳刚柔三类任务；泰升及鼎恒无明确事前物件数量，旧B108/B109已证形式边界不重算。"
+    },
+    "MH-S-0124": {
+      "receipt": "turn301468view1 L364–395; turn301468view3",
+      "assessment": "占物类例至物数为体出现严重缺行，未见两件匹配，不能用缺文证明独立异文或重字原无。"
+    },
+    "MH-S-0047": {
+      "receipt": "turn255049view0 L7–8",
+      "assessment": "原URL本轮实际取到完整目标段，B051历史未核证线索恢复为当前录文证据；仍未取影像，不证明实际事件。"
+    },
+    "MH-S-0048": {
+      "receipt": "turn119495view0 L52–57,77–86",
+      "assessment": "原URL本轮实际取到卷十正文：丰之震火柴、兑之坤纸烟头含两种候选、泰静卦误判为已燃爆竹筒、解之大壮锡纸球误定名。作者自述非前瞻独立实证；两口为物体属性而非两件。"
+    }
+  },
+  "scopes": [
+    {
+      "type": "经卦出现次数",
+      "reference": "本互变角色集合、五行合并规则",
+      "endpoint": "取体/物性",
+      "limit": "未定义全部计数集合"
+    },
+    {
+      "type": "阴阳爻数量",
+      "reference": "指定六爻或经卦范围",
+      "endpoint": "刚柔",
+      "limit": "不自动等于实际件数"
+    },
+    {
+      "type": "经卦数系",
+      "reference": "先天序数/河图五行数/后天宫数",
+      "endpoint": "数值候选",
+      "limit": "不将不出八等同八件"
+    },
+    {
+      "type": "实际物体数",
+      "reference": "事前定义独立物体",
+      "endpoint": "件数",
+      "limit": "部件、内容物与整体不同"
+    },
+    {
+      "type": "物体属性数",
+      "reference": "口、部件、开孔等",
+      "endpoint": "局部结构",
+      "limit": "两口不等于两件物品"
+    },
+    {
+      "type": "候选答案数量",
+      "reference": "答案列表",
+      "endpoint": "预测覆盖率/唯一性",
+      "limit": "两个候选含正确答案不等于唯一命中"
+    }
+  ],
+  "cases": [
+    {
+      "name": "梁四公射鼠",
+      "from": [
+        "坎",
+        "艮"
+      ],
+      "to": [
+        "离",
+        "震"
+      ],
+      "expected": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sources": [
+        "MH-S-0595",
+        "MH-S-0047",
+        "MH-S-0596"
+      ],
+      "note": "金数四；先见一只后叙妊三子；计数对象歧义，八臣未中。",
+      "fromBits": "001010",
+      "toBits": "100101",
+      "changed": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "scope": "端点差仅结构，不能反推起卦过程；未载之卦为未知。"
+    },
+    {
+      "name": "射洋火柴",
+      "from": [
+        "震",
+        "离"
+      ],
+      "to": [
+        "震",
+        "震"
+      ],
+      "expected": [
+        3
+      ],
+      "sources": [
+        "MH-S-0048"
+      ],
+      "note": "一茎为覆物描述，非明确事前件数；自述物名相合，不证明所用梅花法。",
+      "fromBits": "101100",
+      "toBits": "100100",
+      "changed": [
+        3
+      ],
+      "scope": "端点差仅结构，不能反推起卦过程；未载之卦为未知。"
+    },
+    {
+      "name": "射烬余纸烟",
+      "from": [
+        "兑",
+        "兑"
+      ],
+      "to": [
+        "坤",
+        "坤"
+      ],
+      "expected": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "sources": [
+        "MH-S-0048"
+      ],
+      "note": "两口属单物构造；火匣/烟卷两候选，揭晓纸烟头。",
+      "fromBits": "110110",
+      "toBits": "000000",
+      "changed": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "scope": "端点差仅结构，不能反推起卦过程；未载之卦为未知。"
+    },
+    {
+      "name": "又射残纸烟",
+      "from": [
+        "坤",
+        "乾"
+      ],
+      "to": null,
+      "expected": [],
+      "sources": [
+        "MH-S-0048"
+      ],
+      "note": "得泰，未载之卦；作者明示误为已燃爆竹筒；不据无载认原始静爻技术。",
+      "fromBits": "111000",
+      "toBits": null,
+      "changed": null,
+      "scope": "端点差仅结构，不能反推起卦过程；未载之卦为未知。"
+    },
+    {
+      "name": "射包烟卷锡纸球",
+      "from": [
+        "震",
+        "坎"
+      ],
+      "to": [
+        "震",
+        "乾"
+      ],
+      "expected": [
+        1,
+        3
+      ],
+      "sources": [
+        "MH-S-0048"
+      ],
+      "note": "物名圆洋铁片与锡纸球不同；作者回顾称属性相合，不按物名命中。",
+      "fromBits": "010100",
+      "toBits": "111100",
+      "changed": [
+        1,
+        3
+      ],
+      "scope": "端点差仅结构，不能反推起卦过程；未载之卦为未知。"
+    }
+  ],
+  "design": {
+    "status": "proposal_not_run",
+    "unit": "nonliving ordinary objects only",
+    "domain": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "groundTruth": "事前固定容器内独立物品件数；组合物整体与拆分部件采用独立字段；容器是否计入预先规定，默认不计；不使用动物",
+    "blinding": "独立设置者随机选数和物品，受试者及解读人员在揭晓前不可见；条件和方法冻结，全部尝试留档",
+    "primary": "exact_single_count; abstention counted in all trials, separately reported coverage",
+    "secondary": "range or set: separately report hits and width/cardinality; no post hoc expansion; properties separate",
+    "baseline": "uniform random number 0..8 1/9 exact if uniform target distribution; also empirically matched context-only baseline",
+    "scoringExamples": [
+      {
+        "truth": 4,
+        "pred": [
+          4
+        ],
+        "mode": "single",
+        "exact": true,
+        "setHit": true
+      },
+      {
+        "truth": 4,
+        "pred": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "mode": "range",
+        "exact": false,
+        "setHit": true
+      },
+      {
+        "truth": 4,
+        "pred": [],
+        "mode": "abstain",
+        "exact": false,
+        "setHit": false
+      },
+      {
+        "truth": 1,
+        "pred": [
+          2
+        ],
+        "mode": "single",
+        "exact": false,
+        "setHit": false
+      }
+    ],
+    "limitations": "训练方案非已实施、无准确率或样本量承诺；先导后再确定正式样本量及检验，事后修改不得回填。"
+  },
+  "checks": {
+    "priorCI": true,
+    "uniqueSource": true,
+    "uniqueURLs": true,
+    "changed": true,
+    "multi": true,
+    "unknown": true,
+    "oneMove": true,
+    "scopeUnique": true,
+    "links": true,
+    "scoring": true,
+    "questions": true,
+    "priorNotErased": true
+  },
+  "limits": "电子录文层，三新增来源含同故事衍生本，非3次独立占验；历史回执不追认为证，现行新取证单列。识典卷三关键数量段缺行，NCL08507 PDF turn520483view0 无法打开，无图像，原页未核。梁四公异人叙事不判真实，数量目标歧义；尚氏自述非独立实证。数量规则未定，无重复枚举、真实试验、权重或软件改动。私人独立文本复审有推进，不公开定位及观点。",
+  "timing": {
+    "firstToolUTC": "2026-12-14T06:39:23.732Z",
+    "sealingUTC": "2026-12-14T06:42:52.410Z"
+  },
+  "next": "B265恢复B051两历史未核证URL的目标电子录文（MH-S-0047/0048），太平广记卷81、古今图书集成563、梁四公记录文3新增；射鼠五爻端点与尚氏四例（含错误/候选/未载之卦）分层，数量六类型和盲测候选设计，非效验。识典卷三重字/用乾缺行，太平广记NCL08507 PDF不可达，未新增原图；不重复384枚举。下一轮优先按B051现行边界核尚秉和《周易古筮考》卷十民国十五年刊本合法原页或公共机构藏本，定向射烬余/又射残/锡纸球，若无原图则封存转原典类象辨识及失败复盘，继续私人余项。早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}

@@ -1,0 +1,71 @@
+{
+  "schema": "meihua-hexagram-identity-ci-b056",
+  "date": "2026-12-11",
+  "priorCi": {
+    "commit": "f663887a3a0af06a83f2f870c3b14405f4266627",
+    "run_id": 48598554205,
+    "job_id": 149337970379,
+    "conclusion": "success",
+    "node": "v22.23.5",
+    "checkout_sha_logged": "f663887a3a0af06a83f2f870c3b14405f4266627",
+    "steps": [
+      "Runtime and syntax",
+      "Structure regression with full repository ledger",
+      "CLI integration"
+    ],
+    "counts": {
+      "structureInputs": 384,
+      "policyRequests": 2304,
+      "pureInputs": 12,
+      "pureDifferent": 8,
+      "ledgerRows": 15,
+      "ledgerExpectedFull": 10,
+      "ledgerExpectedPartial": 4,
+      "ledgerExpectedConflict": 1,
+      "invalidRequests": 16,
+      "anchors": 4,
+      "validCliRequests": 2,
+      "invalidCliRequests": 7
+    }
+  },
+  "source": {
+    "id": "MH-S-0060",
+    "refs": [
+      "turn188636view0",
+      "turn783058view1"
+    ],
+    "scope": "same electronic page, two arrangements and received sequence; no independent old witness",
+    "failedAlternate": "turn783058view0"
+  },
+  "implementation": {
+    "version": "structure-r0.2.0",
+    "fields": [
+      "kingWenOrder",
+      "shortName",
+      "fullName",
+      "symbol"
+    ],
+    "scope": "identity metadata for each main, changed and mutual hexagram; no casting method adapter",
+    "normalization": "simplified display; e.g. 遯→遁、恆→恒、无妄; no historical orthography ruling"
+  },
+  "checks": {
+    "executedInTool": {
+      "names": 64,
+      "uniqueOrders": 64,
+      "layoutCrosscheck": 64
+    },
+    "persistentSuiteExpected": {
+      "names": 64,
+      "uniqueOrders": 64,
+      "requests": 2304,
+      "identities": 7680,
+      "invalid": 4
+    },
+    "status": "new persistent Node suite not yet executed; CI receipt required"
+  },
+  "limits": [
+    "No new historical manuscript image or independent witness.",
+    "Previous R0.1.0 actual CI verified. R0.2.0 not yet accepted.",
+    "No adapter, calendar, divination or release."
+  ]
+}

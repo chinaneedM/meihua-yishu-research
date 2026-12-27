@@ -1,0 +1,177 @@
+{
+  "schema": "MH-B649-CLASSICAL-QUALIFICATIONS-AND-DUAL-EVALUATION-R1",
+  "batch": "B649",
+  "date": "2026-12-20",
+  "parent_head": "8f6187048dbc53853db7a510175405df752ce5f7",
+  "sources": [
+    "MH-S-1657",
+    "MH-S-1658"
+  ],
+  "reused_sources": [
+    "MH-S-0666",
+    "MH-S-0006",
+    "MH-S-0406"
+  ],
+  "questions": [
+    "MH-Q-0089"
+  ],
+  "actual_target_images": 0,
+  "actual_prediction_cases": 0,
+  "checks": {
+    "source_unique": true,
+    "source_count": true,
+    "paths_unique": true,
+    "history": true,
+    "active_prefix": true,
+    "question_unique": true,
+    "open_count": true,
+    "p0_count": true,
+    "T1": true,
+    "T2": true,
+    "T3": true,
+    "T4": true,
+    "T5": true,
+    "T6": true,
+    "T7": true
+  },
+  "synthetic": {
+    "scope": "纯合成结构测试，非实际卦例、预注册或预测效度",
+    "pre_record": {
+      "fields": [
+        "question",
+        "stakeholder",
+        "target",
+        "comparison_baseline",
+        "deadline",
+        "observable_prediction",
+        "conditional_action",
+        "noncompensatory_risk",
+        "preference_as_of_time"
+      ],
+      "principle": "事实端点、目标和偏好事前冻结；未定值明确未知"
+    },
+    "post_record": {
+      "fields": [
+        "observed_endpoints",
+        "evidence",
+        "actual_action",
+        "followup_status",
+        "factual_hit_by_endpoint",
+        "goal_attainment",
+        "risk_constraint_breach",
+        "preference_before",
+        "preference_after",
+        "overall_evaluation_if_defined"
+      ],
+      "principle": "分别记录，未反馈/未核实不作命中，偏好变化不覆盖原记录"
+    },
+    "tests": [
+      {
+        "id": "T1",
+        "prediction": {
+          "deal": true,
+          "profit": true
+        },
+        "facts": {
+          "deal": true,
+          "profit": false
+        },
+        "preference": "成交优先",
+        "expected": "mixed",
+        "note": "成交命中、获利未中；不能以满意抵消",
+        "result": "mixed",
+        "pass": true
+      },
+      {
+        "id": "T2",
+        "prediction": {
+          "received": true,
+          "loss": false
+        },
+        "facts": {
+          "received": true,
+          "loss": true
+        },
+        "preference": "到账优先",
+        "expected": "mixed",
+        "note": "得财与损失各计",
+        "result": "mixed",
+        "pass": true
+      },
+      {
+        "id": "T3",
+        "prediction": {
+          "achieved": true
+        },
+        "facts": {
+          "achieved": null
+        },
+        "preference": "满意",
+        "expected": "unknown",
+        "note": "未知不可当成功",
+        "result": "unknown",
+        "pass": true
+      },
+      {
+        "id": "T4",
+        "prediction": {
+          "recovered": true
+        },
+        "facts": {
+          "recovered": false
+        },
+        "preference": "事后不再在意",
+        "expected": "miss",
+        "note": "事后改偏好不改变原预测失准",
+        "result": "miss",
+        "pass": true
+      },
+      {
+        "id": "T5",
+        "prediction": {
+          "achieved": true
+        },
+        "facts": {
+          "achieved": true
+        },
+        "preference": "不可接受附带条件已触发",
+        "expected": "hit",
+        "note": "事实命中但价值评价不接受",
+        "result": "hit",
+        "pass": true
+      },
+      {
+        "id": "T6",
+        "prediction": {
+          "achieved": true,
+          "deadline": true
+        },
+        "facts": {
+          "achieved": true,
+          "deadline": false
+        },
+        "preference": "期限必需",
+        "expected": "mixed",
+        "note": "达成与时限独立",
+        "result": "mixed",
+        "pass": true
+      },
+      {
+        "id": "T7",
+        "prediction": {
+          "achieved": true
+        },
+        "facts": {
+          "achieved": true
+        },
+        "preference": null,
+        "expected": "hit",
+        "note": "事实可判、总体价值未定",
+        "result": "hit",
+        "pass": true
+      }
+    ]
+  },
+  "summary": "B649基线8f6187048dbc53853db7a510175405df752ce5f7/tree b140f218129629fcb777e0a97f7596b89b690a31，双CI50515316270/50515316262 success、job155868372114实读R3/R4回执；完整NEXT数据层匹配活跃前缀、历史边界，1369路径、1656来源、89开放、四P0核读，完整树未截断、PR0。固定启动语按约定记上一对话触限信号，不推定轮数或平台根因。新1657阮元周易注疏卷七孔疏明确辨辞意隐显、吉凶未定、善应无咎、规模相形与始终有异，并释悔吝；新1658益六三救难公私与无咎、上九求益无厌而凶；旧0666乾九三危与戒慎无咎、旧0006梅花卷二交易/求财/求谋/失物分端点。B300/301/352/648查重，不重复计证据。拟事前事实预测与目标约束、事后事实命中与价值评价双账，七合成探针只检查记录逻辑，不是效验、权重或正式规则；无新原叶、真实案例、软件修改或跨仓写入。历史义务未逐条语义复审。",
+  "next": "B650继续Q0089收束：比较古典行为条件、时序与现代前瞻检验中的干预、反事实及未观察结果，核可公开方法来源，完善两张记录中条件性预测、实际行为和反馈缺失的边界；不据未发生事件宣称避凶有效。随后恢复旺衰专项：先核B133/333/358/364/504，卷二体用总诀、衰旺论及卷三占卦诀、体用衰旺诀中体旺受克、体衰得生、用互变旺但克体者衰、内外俱生但党多皆衰，分离方向、强弱、体状态、阶段与端点，不造权重。尚秉和易林注原版、CTEXT原页、朱震朱熹异文、魏代富全文、说郛原叶、马辑二卷说及夹注归属待新材料；马中锡原字及独立出处仅新材料重开；郡斋原叶、直斋郑氏条、郑史身份、司马集未决，H1–H4、四P0、Q0081–0089、吴坚、吴澄22章、篇号、声韵、G-R1、1849勘误及完整历史NEXT、软件冻结保留。"
+}

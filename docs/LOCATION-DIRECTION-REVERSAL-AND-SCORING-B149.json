@@ -1,0 +1,181 @@
+{
+  "schema": "meihua-location-direction-reversal-and-scoring-b149",
+  "date": "2026-12-11",
+  "base": "335c190ff3239214463d4def95801f5c609caf5f",
+  "previousCI": {
+    "run": 48802249173,
+    "conclusion": "success"
+  },
+  "sourceIds": [
+    "MH-S-0248",
+    "MH-S-0249",
+    "MH-S-0250"
+  ],
+  "ancientBasis": {
+    "scope": "同轮B148实际目验文明70/庆应33；本批未重新取得图像，不重复计页",
+    "receipts": [
+      "turn636638view4",
+      "turn636638view6"
+    ],
+    "text": "turn121525view1 L372–374"
+  },
+  "directionRows": [
+    {
+      "trigram": "坤",
+      "ancient": "西南",
+      "modern0250": "东北",
+      "delta": 180
+    },
+    {
+      "trigram": "震",
+      "ancient": "东",
+      "modern0250": "西",
+      "delta": 180
+    },
+    {
+      "trigram": "坎",
+      "ancient": "北",
+      "modern0250": "南",
+      "delta": 180
+    },
+    {
+      "trigram": "兑",
+      "ancient": "西",
+      "modern0250": "东",
+      "delta": 180
+    },
+    {
+      "trigram": "艮",
+      "ancient": "东北",
+      "modern0250": "西南",
+      "delta": 180
+    },
+    {
+      "trigram": "离",
+      "ancient": "南",
+      "modern0250": "北",
+      "delta": 180
+    },
+    {
+      "trigram": "巽",
+      "ancient": "东南",
+      "modern0250": "西北",
+      "delta": 180
+    },
+    {
+      "trigram": "乾",
+      "ancient": "西北",
+      "modern0250": "东南",
+      "delta": 180
+    }
+  ],
+  "formal": {
+    "scope": "固定现代八方坐标，对照网页的180度相反映射；非地域或效验",
+    "ordinarySingleMoving": 372,
+    "normalVsReversedMovingEqual": 0,
+    "normalVsReversedMovingDifferent": 372,
+    "normalMovingVsReversedStaticEqual": 44,
+    "bothSideSetsEqual": 44,
+    "normalSetSizeSum": 696,
+    "reversedSetSizeSum": 696
+  },
+  "scoring": {
+    "scope": "合成8方向×8互斥环境标签均匀独立；环境标签非实际古籍词表，现实不独立也可多标签，须按实际设计重算",
+    "rows": [
+      {
+        "environmentLabels": 1,
+        "total": 64,
+        "direction": 8,
+        "environment": 8,
+        "intersection": 1,
+        "union": 15
+      },
+      {
+        "environmentLabels": 2,
+        "total": 64,
+        "direction": 8,
+        "environment": 16,
+        "intersection": 2,
+        "union": 22
+      },
+      {
+        "environmentLabels": 3,
+        "total": 64,
+        "direction": 8,
+        "environment": 24,
+        "intersection": 3,
+        "union": 29
+      },
+      {
+        "environmentLabels": 4,
+        "total": 64,
+        "direction": 8,
+        "environment": 32,
+        "intersection": 4,
+        "union": 36
+      },
+      {
+        "environmentLabels": 5,
+        "total": 64,
+        "direction": 8,
+        "environment": 40,
+        "intersection": 5,
+        "union": 43
+      },
+      {
+        "environmentLabels": 6,
+        "total": 64,
+        "direction": 8,
+        "environment": 48,
+        "intersection": 6,
+        "union": 50
+      },
+      {
+        "environmentLabels": 7,
+        "total": 64,
+        "direction": 8,
+        "environment": 56,
+        "intersection": 7,
+        "union": 57
+      },
+      {
+        "environmentLabels": 8,
+        "total": 64,
+        "direction": 8,
+        "environment": 64,
+        "intersection": 8,
+        "union": 64
+      }
+    ],
+    "requirements": [
+      "方向、场所各自冻结和分别计分",
+      "环境标签及同义词边界预先锁定，不能事后将不同场景归并",
+      "合取和析取分列且各用匹配候选集合基线",
+      "方向原点、向量正反、物理方位及映射政策分列",
+      "未能声明原点/词表或命中范围时弃权，记录覆盖率；仅低风险隐藏物设计"
+    ]
+  },
+  "checks": [
+    "古见证与现代0250方向八个均反向",
+    "372双实现与动侧方向全部不同",
+    "反向静侧与正常动侧同44",
+    "两侧集合正反向相同44",
+    "两方向模型集合大小同696",
+    "合成方向环境64格 k=1",
+    "合成方向环境64格 k=2",
+    "合成方向环境64格 k=3",
+    "合成方向环境64格 k=4",
+    "合成方向环境64格 k=5",
+    "合成方向环境64格 k=6",
+    "合成方向环境64格 k=7",
+    "合成方向环境64格 k=8",
+    "现代教学例水泽节二爻动变水雷屯"
+  ],
+  "limitations": [
+    "新来源是现代网页非独立古籍；两篇现代教学不可代表行业通行率",
+    "0250页面更新日未核历史网页快照；反向原因未证",
+    "本批无新古籍影像或真实占验；不能裁定方向改变与效验",
+    "首工具时间缺测，不能可靠报总耗时"
+  ],
+  "next": "继续：追查MH-S-0250反向八方的底本、同作者其他方位文及是否明示参照，区分现代改法、网页讹变与历史规则；继续失物/求名定位原点、现代环境类象可复核词表和预设隐藏物分项试验方案，寻找非疾病且明确动侧的独立古例；求财及字、第三汉文正文、26争议古例、零侧、中原音韻何、星表、日本注释待查；软件冻结。"
+}

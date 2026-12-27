@@ -1,0 +1,440 @@
+{
+  "schema": "meihua-two-three-character-assignment-evidence-r1",
+  "batch": "B936",
+  "date": "2026-12-25",
+  "summary": "B936取得九州大学馆目标1680本的官方IIIF及5幅新覆盖图，馆方关联与封面藏号连接既有馆目；核心二三字仍只明分组，四字段明转字声。旧源《发微》两录文二字平仄条件分流本轮专题提取，三字后段覆盖差异与句读保留，原图未得；不移植裁定梅花。新增1数字载体记录、0新藏本/规则/占验，完成限定检索与审读；局部教学稿和全项目阶段分开说明。",
+  "work_package": {
+    "start_utc": "2026-12-25T13:06:29Z",
+    "objective": "查二三字分组后的赋值依据，形成出处、载体关系、竞争解释、限定检索与未得材料清单，完成审读、保存及适用CI。",
+    "deliverables": [
+      "docs/TWO-THREE-CHARACTER-ASSIGNMENT-EVIDENCE-B936.json",
+      "docs/batches/B936-TWO-THREE-CHARACTER-ASSIGNMENT-EVIDENCE.md"
+    ],
+    "dependencies": [
+      "B127",
+      "B433",
+      "B877",
+      "B935",
+      "B188",
+      "B321",
+      "MH-Q-0014"
+    ],
+    "acceptance": [
+      "已得原页精确定位及实际读取记录",
+      "同物/同文/独立传承分离",
+      "两份发微录文条件与差异可追索",
+      "不擅补梅花短字算法",
+      "未得原图和限定检索如实保存",
+      "旧NEXT与台账历史无损",
+      "适用新提交CI及远端读回"
+    ],
+    "stop_condition": "完成证据包、独立审读修订、资料完整性验证、远端保存与适用新提交CI；资料缺口限定登记，不为得出确定答案循环失败入口。",
+    "private_manuscript_read_this_batch": false,
+    "private_manuscript_locator": null,
+    "old_private_reading_status_preserved": true,
+    "reader_trial_performed": false,
+    "new_numerical_research_probe": false,
+    "software_changed": false
+  },
+  "baseline": {
+    "head": "e43775b58bf0047d6857419c098f36b2cafab387",
+    "tree": "9120e7afcfbc77b64a51ec9bfad32cf524d92127",
+    "local_candidate_base": "db2a0a9179bfedd7f0d448806b236ab59423fd81",
+    "local_tree_matches_remote": true,
+    "local_commit_is_not_remote_commit": true,
+    "recent_commits_checked": 3,
+    "open_prs": 0,
+    "recursive_tree_entries": 1972,
+    "tree_truncated": false,
+    "exact_head_ci": [
+      {
+        "id": 51788122525,
+        "name": "Exact-head context recovery",
+        "result": "success"
+      },
+      {
+        "id": 51788122278,
+        "name": "Structure reference checks",
+        "result": "success"
+      }
+    ],
+    "source_count": 2415,
+    "question_count": 89,
+    "open_question_count": 89,
+    "current_work_paths": 1949,
+    "p0_open": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "next_utf8_bytes": 2279162,
+    "next_sha256": "3e39fc9e99e3f18b471c958d5c3c685ce6e4cd5d9f1ddd872c2563874a0ac707",
+    "startup_integrity": "R3和R4实际运行于同树本地基线并PASS；远端精确HEAD双CI成功，三台账原文另由连接器固定HEAD取得，当前NEXT前段/历史边界匹配，1949路径存在。",
+    "startup_output_incident": "一次自写投影输出了过长NEXT前段及全部状态键名并触发工具截断；随后停止宽输出，改为白名单及现有R3/R4，不把截断当完整核读，也未改协议阈值。",
+    "all_historical_obligations_semantically_reread": false
+  },
+  "kyushu_witness": {
+    "new_source_id": "MH-S-2416",
+    "existing_related_ids": [
+      "MH-S-0003",
+      "MH-S-1160",
+      "MH-S-1715",
+      "MH-S-2178"
+    ],
+    "manifest_url": "https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/7390498.json",
+    "manifest_bytes": 46694,
+    "manifest_sha256": "b8e6f30eb8d5cd84dc8bf5a1bd7b66cb31a777b25aa6868373dd69beea998627",
+    "manifest_canvas_count": 46,
+    "metadata_date": "1680",
+    "date_level": "馆目/manifest纪年；本轮未核刊记，不据此判文字形成时间。",
+    "official_relation": "https://hdl.handle.net/2324/1001308269",
+    "identity_binding": "manifest Relation直接链接旧1715的本馆书志1001308269；canvas01封面支子文库148シ-1/1与旧馆目一致。按既有实物增加官方数字载体证据，不增新独立古本。",
+    "rights_metadata": "Public Domain；公开成果仅存链接、定位、摘要和取得文件摘要值，不重分发整书图像。",
+    "access_method": "Web manifest/图像不可取；本地Python标准urllib经正常HTTPS取得manifest和指定图像，未禁用证书校验。首次requests导入不可用，未发生网络请求，随后改标准库。",
+    "images": [
+      {
+        "canvas": 1,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p1",
+        "role": "identity_cover",
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330406.tiff/full/2000,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "retrieved_bytes": 853000,
+        "retrieved_sha256": "e79f52f8bcf91ccd9f33af105f687bb88af9d274acab7b7dd0c5e18c6503aa90",
+        "actually_viewed": true,
+        "new_coverage": true
+      },
+      {
+        "canvas": 5,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p5",
+        "role": "contents_context",
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330410.tiff/full/2000,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "retrieved_bytes": 821639,
+        "retrieved_sha256": "f1467ca72d653288a853f4134db50ddb9751edfd433500f1bd5890c4451d75ce",
+        "actually_viewed": true,
+        "new_coverage": true
+      },
+      {
+        "canvas": 7,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p7",
+        "role": "preceding_context",
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330412.tiff/full/2000,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "retrieved_bytes": 888858,
+        "retrieved_sha256": "61dac84ecd3501a5076b505b5c632a9b53a3638bcc7e4e6b7d2a91c6fb8d33ac",
+        "actually_viewed": true,
+        "new_coverage": true
+      },
+      {
+        "canvas": 8,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p8",
+        "role": "target_short_text_clauses",
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330413.tiff/full/3200,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "retrieved_bytes": 1919015,
+        "retrieved_sha256": "a7370510cbfe7885ae6d7e708d4fd38a77bfa3809e1eda8e03198e717c8f888b",
+        "actually_viewed": true,
+        "new_coverage": true
+      },
+      {
+        "canvas": 9,
+        "canvas_id": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p9",
+        "role": "following_context",
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330414.tiff/full/2000,/0/default.jpg",
+        "source_width": 6592,
+        "source_height": 4672,
+        "retrieved_bytes": 949434,
+        "retrieved_sha256": "9af02f0c67fcb18da06b5edaaeb090baa1bbd36265ee8c2ad6533644a8d56b2d",
+        "actually_viewed": true,
+        "new_coverage": true
+      }
+    ],
+    "target_locator": "canvas08左页，版心梅花五；据相邻页为四背—五面，但以canvas及左页直接定位优先。",
+    "findings": [
+      {
+        "id": "KY-2",
+        "text_scope": "二字占",
+        "observed": "上下一字，平分",
+        "assignment_source_repeated": false,
+        "claim_limit": "只限定本局部；不等于古法无赋值，也不排除上下文支持笔画承接。"
+      },
+      {
+        "id": "KY-3",
+        "text_scope": "三字占",
+        "observed": "上组一字、下组二字",
+        "assignment_source_repeated": false,
+        "claim_limit": "不把组长直接充作卦数。"
+      },
+      {
+        "id": "KY-4",
+        "text_scope": "四字占",
+        "observed": "四字以上不必数画数，采用平仄声调，列平1/上2/去3/入4",
+        "claim_limit": "该赋权明文属于此见证；不据此自动填入发微字声。"
+      }
+    ],
+    "independent_image_review": {
+      "canvases": [
+        7,
+        8,
+        9
+      ],
+      "result": "独立目验与根代理对核心条文及印叶定位一致",
+      "additional_page_count": 0
+    },
+    "not_done": [
+      "未逐页通读全书",
+      "未核序年和刊记",
+      "未释一字细小笔形",
+      "未确定作者或文本谱系"
+    ]
+  },
+  "cross_text_evidence": [
+    {
+      "source_id": "MH-S-0318",
+      "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/理學彙編/學行典/第021卷",
+      "locator": "学行典卷21，皇极经世心易发微二，为人占例；本轮网页L313；对应页录文DJVU103（索引51L）",
+      "receipts": [
+        "turn490444438view0",
+        "turn488523277view0",
+        "turn488523277view1",
+        "turn889941670view1"
+      ],
+      "level": "digital_transcription_only",
+      "original_image_seen": false,
+      "conditions": [
+        {
+          "condition": "二字俱平或俱仄",
+          "selection": "上下字笔画"
+        },
+        {
+          "condition": "二字一平一仄",
+          "selection": "上下字声"
+        },
+        {
+          "condition": "三字，按1+2语境的候选句读",
+          "selection": "上一字声、下二字声"
+        }
+      ],
+      "wording_limit": "俱仄可含不同仄声类别；不能改成两个字同一声调。一平一仄不限定先后。",
+      "punctuation": "网页如三字以上、一字聲有现代标点疑点；结合后文四字另列，保留如三字，以上一字聲的候选句读，不据逗号作三字及以上统一范围。",
+      "numeric_contract_complete": false,
+      "missing": [
+        "字声具体赋权",
+        "组内合数",
+        "原数或归约数",
+        "相关动爻与加时适用条件"
+      ]
+    },
+    {
+      "source_id": "MH-S-0319",
+      "url": "https://www.shidianguji.com/zh/book/CADAL02055271/chapter/1l86e824iczdf",
+      "locator": "卷二为人占例，当前L1010–1045；核心L1035–1041",
+      "receipts": [
+        "turn912114600view0",
+        "turn134785021view0"
+      ],
+      "level": "digital_transcription_only",
+      "original_image_seen": false,
+      "conditions": [
+        {
+          "condition": "二字俱平或俱仄",
+          "selection": "上下字笔数"
+        },
+        {
+          "condition": "二字一平一仄",
+          "selection": "上下字声"
+        }
+      ],
+      "transcription_differences": [
+        "筆數对0318筆畫",
+        "内儀定位对0318兩儀定位，保留疑读/OCR可能",
+        "两字句后直接接清浊之理及远取诸物；当前录文未见0318的三字至六七字段"
+      ],
+      "difference_limit": "录文覆盖差异，不判断实体缺页、删增方向、祖本或独立传承。"
+    },
+    {
+      "source_id": "MH-S-0007",
+      "url": "https://www.shidianguji.com/zh/book/7398438943139561524/chapter/1kbmc0gwj26fv",
+      "locator": "易学四同别录梅花数，L21–22",
+      "receipt": "turn912114600view1",
+      "level": "digital_transcription_only",
+      "finding": "所闻之声以字句多寡起数，一语平分、少上多下。",
+      "limit": "语声概括；不直接作书面二三字赋值专条。"
+    }
+  ],
+  "prior_coverage_and_increment": {
+    "old_work": [
+      "B127三路取数为研究者条件算例",
+      "B433已标二三分组与赋值分离",
+      "B877未新增短字赋值明文",
+      "B188及B321已读0318为人占相关录文；0319亦已登记"
+    ],
+    "targeted_dedup": "定向查B188/B189/B321/B582及精确关键短语，未见把两字条件分流单列为结论。此为既有录文的专题再识别和Q0014关联，不称首次发现条文或新增两个古本。",
+    "new_page_coverage": 5,
+    "new_source_records": 1,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_rules": 0,
+    "new_cases": 0,
+    "predictive_validation": false,
+    "new_teaching_artifacts": 0,
+    "existing_teaching_artifacts_appended": 2
+  },
+  "competing_interpretations": [
+    {
+      "candidate": "梅花二三字承接笔画",
+      "support": "相邻一字字画、四字段转声以及既有西林特例的上下文",
+      "status": "有依据的解释候选；本轮新页仍未提供普遍赋值补句，不裁唯一。"
+    },
+    {
+      "candidate": "短字一律字声",
+      "support": "发微部分二字及三字段使用字声",
+      "status": "只支持相关分支；不能推广为所有梅花短字默认。"
+    },
+    {
+      "candidate": "依平仄条件分笔画与字声",
+      "support": "发微两录文的二字段",
+      "status": "条件渠道在录文层可确认，原图/具体赋权/文本关系待证。"
+    },
+    {
+      "candidate": "直接采用分组字符数量",
+      "support": "季本语声与长文法仅作比较背景",
+      "status": "本轮未获书面二三字专条支持，不由组长代替数值。"
+    },
+    {
+      "candidate": "依想得到的结果自由选择取数",
+      "support": null,
+      "status": "本轮无据；不得由省略推为任意补法。"
+    }
+  ],
+  "bounded_unavailable_materials": [
+    {
+      "target": "1587源津本",
+      "sources": [
+        "MH-S-0037",
+        "MH-S-1150"
+      ],
+      "result": "定向机构/SUCRA检索未得桥接211004152的新正文入口；旧OPAC未重复。"
+    },
+    {
+      "target": "1645龍谷本",
+      "sources": [
+        "MH-S-0001",
+        "MH-S-0049"
+      ],
+      "result": "检索仍回旧馆目；旧page/view/manifest多次失败不循环，两ID不倍计实物。"
+    },
+    {
+      "target": "1643/1668/1670已登记日本本",
+      "sources": [
+        "MH-S-0220",
+        "MH-S-0221",
+        "MH-S-0222",
+        "MH-S-0223",
+        "MH-S-1161",
+        "MH-S-1665",
+        "MH-S-2176"
+      ],
+      "result": "定向检索未得新正文，京都100436417/和148.4Sh97仍旧目录线索；不同馆藏属性不互相移配。"
+    },
+    {
+      "target": "韩国PC9C-2/K3-430",
+      "sources": [
+        "MH-S-0983",
+        "MH-S-0984",
+        "MH-S-2177"
+      ],
+      "result": "沿已有失败记录限定保存；本轮未重试旧MF-PDF。"
+    },
+    {
+      "target": "集成598册DJVU103原图",
+      "page_url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_598_(1700-1725).djvu/103",
+      "index_position": "51L -> DJVU103；51R -> DJVU102",
+      "result": "网页录文及索引取得，3840px/1280px图像Web不可取；独立代理标准HTTPS回退403后停止，0原图目验。",
+      "scan_edition": "具体扫描底本未定；文件/索引1725等元数据不当作已核1725原刻。"
+    },
+    {
+      "target": "NLC第4006册候选",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-411999021002-93500_欽定古今圖書集成_第4006冊.pdf",
+      "result": "代理取得文件清单，文件页不可取；尚未证卷21/22，不由册序推定，不计已核版本。"
+    },
+    {
+      "target": "独立二三字古例",
+      "result": "本轮未取得新独立古例，未复算西林或B127条件算例。"
+    }
+  ],
+  "review": {
+    "prior_evidence_inventory": "完成限定旧源、同物关系、失败入口与旧成果查重；代理机构检索6组20式未获目标原页。",
+    "cross_text_independent_review": "完成两录文与季本范围复核，采纳俱仄非同声调、三字句读、赋权未闭合的修订。",
+    "new_image_independent_review": "独立目验九州07/08/09，与根代理一致。",
+    "original_image_attempt_review": "集成原图不可得与准确DJVU定位单列，没有将索引或文字当原图。",
+    "project_stage_review": "依据现state保留既有有限参考实现及第二遍复读完成/残余复核开放状态；本轮未专题对读不推作历史从未阅读。",
+    "final_editorial_review": "两项最终只读审阅通过；采纳摘要不宣称全库首次及三字候选句读去除斜线两项修订。"
+  },
+  "user_question_and_stage_position": {
+    "question_scope": "用户询问进入教学稿是否意味着历史、软件、预测、模型、论文全部完成；随后说明只是询问，按原研究思路继续。",
+    "action": "在本包报告中说明局部初稿与全项目状态；不另立治理专项、不改变既有研究目标及权限。",
+    "literature": "当前主线继续，作者/传本/时代适配等未整体完成。",
+    "software": "既有narrow_reference_implementation_started，明确数字及有限历法参考计算；自动分类/解读与扩展冻结，不宣称产品全部完成。",
+    "model": "已有规则候选、结构表示及有界形式审计；预测模型尚未完成独立验证。",
+    "predictive_validation": "古例复算、结构/浏览器CI不能充实际预测效验；本包未新增独立样本。",
+    "academic_writing": "材料、问题与候选论点积累；本包未完成论文主体、投稿或发表。",
+    "teaching": "B934/B935为局部可修订公开参考稿，编辑审读与实际读者试读分开。",
+    "private_reading_history": "保留state.independent_review的第二遍文本至末及初步综合完成、残余复核开放记录；本轮没有实际专题对读。"
+  },
+  "validation": {
+    "local_integrity": {
+      "result": "PASS",
+      "assertion_groups": 13,
+      "checks": [
+        "complete_old_NEXT_exact_suffix",
+        "all_other_old_state_fields_unchanged",
+        "execution_permissions_and_private_reading_history_preserved",
+        "all_old_work_paths_preserved",
+        "source_history_order_preserved_with_exact_seven_additions",
+        "question_history_order_and_status_preserved",
+        "four_P0_remain_open",
+        "B935_artifacts_preserved_as_exact_prefix",
+        "only_seven_authorized_document_files_changed",
+        "all_relative_links_resolve",
+        "case_registry_byte_identical",
+        "actual_image_receipts_and_counts_consistent",
+        "git_diff_check"
+      ],
+      "relative_links_checked": 34,
+      "old_next_sha256": "3e39fc9e99e3f18b471c958d5c3c685ce6e4cd5d9f1ddd872c2563874a0ac707",
+      "new_next_sha256": "b7e7e7ee1b18f3be8e4ab0c813598f7d87dc254882085c8d5986487041289100",
+      "new_next_utf8_bytes": 2280541,
+      "sources": 2416,
+      "open_questions": 89,
+      "work_paths": 1951,
+      "software_changed": false,
+      "base_local_commit": "db2a0a9179bfedd7f0d448806b236ab59423fd81",
+      "base_remote_head": "e43775b58bf0047d6857419c098f36b2cafab387",
+      "base_tree_match": true
+    },
+    "remote_exact_head_ci": "query after commit; no embedded future success claim",
+    "existing_structure_reference": {
+      "command": "node tests/structure.test.mjs",
+      "exit_code": 0,
+      "result": {
+        "structureInputs": 384,
+        "policyRequests": 2304,
+        "pureInputs": 12,
+        "pureDifferent": 8,
+        "ledgerRows": 15,
+        "ledgerExpectedFull": 10,
+        "ledgerExpectedPartial": 4,
+        "ledgerExpectedConflict": 1,
+        "invalidRequests": 16,
+        "anchors": 4
+      }
+    }
+  },
+  "next": "B937利用已取得的九州大学7390498官方影像，完成该已登记见证的原页身份与目录结构核验：优先序首/序末、目录、尾题及刊记，分开馆目1680、实物刊记、序年与文本形成时间，形成可引用的见证定位和后续对校范围；只取尚未核读的必要图，不重复B936五图充增量，不从同文或早年直接断祖本。二三字默认赋值本轮阶段收束，仅新独立赋值原文、古例或《发微》对应原图足以区分解释时重开；0318/0319三字后段差异、字声赋权和传承关系待证，不重开皇极声音矩阵补法。B934/B935保持局部可修订参考稿，私人书稿既有复读及残余回查记录保留，本轮未专题对读；按研究依赖推进，不把局部完成视为软件、预测模型或论文完成。四P0、完整历史及软件扩展冻结保留。"
+}

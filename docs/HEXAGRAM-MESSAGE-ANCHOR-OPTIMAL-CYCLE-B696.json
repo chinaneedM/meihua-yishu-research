@@ -1,0 +1,155 @@
+{
+  "schema": "meihua-research-audit-b688",
+  "batch": "B696",
+  "date": "2026-12-20",
+  "prior": {
+    "head": "4796172e3f8065dbb7067b4ebbc01e7c0a0ec9f7",
+    "tree": "622160eefe35167bc39f797994e64dbcacf4e666",
+    "ci": [
+      50630513075,
+      50630513056
+    ],
+    "recovery_job": 156228001781
+  },
+  "evidence": [
+    {
+      "source": "MH-S-1773",
+      "locator": "turn755532view1 L5–12"
+    },
+    {
+      "source": "MH-S-1774",
+      "locator": "turn755532view2 L43–47"
+    },
+    {
+      "source": "MH-S-1775",
+      "locator": "turn755532view3 L6"
+    },
+    {
+      "source": "MH-S-1776",
+      "locator": "turn755532view0 L58–88",
+      "failed": "turn429888view1"
+    },
+    {
+      "source": "MH-S-1777",
+      "locator": "turn429888view0 L113–130",
+      "failed": "turn455806view0"
+    }
+  ],
+  "formal": {
+    "encoding": "初爻高位，阳1阴0；复起为索引0；错卦异或63",
+    "anchor_names": [
+      "复",
+      "临",
+      "泰",
+      "大壮",
+      "夬",
+      "乾",
+      "姤",
+      "遁",
+      "否",
+      "观",
+      "剥",
+      "坤"
+    ],
+    "anchor_codes": [
+      32,
+      48,
+      56,
+      60,
+      62,
+      63,
+      31,
+      15,
+      7,
+      3,
+      1,
+      0
+    ],
+    "anchor_positions": [
+      0,
+      16,
+      24,
+      28,
+      30,
+      31,
+      32,
+      48,
+      56,
+      60,
+      62,
+      63
+    ],
+    "gaps": [
+      16,
+      8,
+      4,
+      2,
+      1,
+      1,
+      16,
+      8,
+      4,
+      2,
+      1,
+      1
+    ],
+    "lower_bound_proof": "XOR of edges from each message anchor to next equals their one-bit difference; sum of Hamming lengths has odd parity. An even gap requires at least one even-distance edge and at least one excess above the number of edges. The eight disjoint even gaps require >=8 excess, hence D>=72 and at most56 single edges.",
+    "construction": "For each first-half block starting at a∈[32,48,56,60,62,63], length s∈[16,8,4,2,1,1], emit a+(j XOR (j>>1)) for j=0..s−1. Internal edges flip one bit, exits of nontrivial blocks flip two bits; the two singleton exits each flip one bit. Append the complement of the half. This retains membership as well as anchor positions.",
+    "first_half": [
+      32,
+      33,
+      35,
+      34,
+      38,
+      39,
+      37,
+      36,
+      44,
+      45,
+      47,
+      46,
+      42,
+      43,
+      41,
+      40,
+      48,
+      49,
+      51,
+      50,
+      54,
+      55,
+      53,
+      52,
+      56,
+      57,
+      59,
+      58,
+      60,
+      61,
+      62,
+      63
+    ],
+    "binary_hist": {
+      "1": 34,
+      "2": 16,
+      "3": 8,
+      "4": 4,
+      "5": 2
+    },
+    "binary_sum": 116,
+    "optimal_hist": {
+      "1": 56,
+      "2": 8
+    },
+    "optimal_sum": 72,
+    "checks": "Actual JS verified both 64-point cycles, exact anchor gaps, complement, block membership, histogram and reversal not dihedral."
+  },
+  "limits": [
+    "未逐格目验古图，两截图失败；现代重建不冒充古籍原页",
+    "先天圆图步距非十二月历法实际时长；区分历史诠释与形式约束",
+    "未证明自然动力学、占卜效验或历史生成意图",
+    "历史NEXT完整机器继承未逐项语义重审"
+  ],
+  "summary": "B696基线4796172e3f8065dbb7067b4ebbc01e7c0a0ec9f7/tree 622160eefe35167bc39f797994e64dbcacf4e666，双CI50630513075/50630513056 success、job156228001781实读R3/R4及分页回执；1463路径、1772来源、89开放、四P0，NEXT前缀及历史边界匹配。Q0081/Q0082新增1773易学四同别录季本、1774易学启蒙通释、1775图书编实际录文及1776来瞿唐易经启蒙、1777三才图会PDF提取线索，两截图失败，未逐格目验古图。季本引胡氏明确先天圆图与十二月卦疏密不同，文本隔卦措辞不等现代步距；图书编给复临乾/姤遁坤及八组重卦规则，支持候选圆序重建，不当古图原页。沿用固定初爻高位阳1编码，以复起，B695二进制圆序旋转为32..63接逐项异或63；十二消息卦编码32,48,56,60,62,63,31,15,7,3,1,0，连续圆周步距16,8,4,2,1,1重复两次。各相邻消息卦只差一爻，若固定此12锚点的顺序和位置，八个偶步距区段均至少含一条偶距离边（异或奇偶），全周总爻变>=72，单变边<=56。构造各半周6块长度16,8,4,2,1,1，以消息卦为块首，对块内低位采用反射Gray码j XOR (j>>1)，接逐项全反另一半；实际JS验证64卦不重、32组错对宫、12锚位及每块成员保留、56单变8双变，总72，恰达下界；原二进制圆序34单16双8三4四2五，总116。固定锚点模型与只要求全错对宫的64下界不同；两圆序综卦反转均非圆周二面体变换。结论为明确约束下的数学最优，不等传统历法用法、物理时间尺度、古代设计意图或效验。古籍原页0，软件规则案例私人及他仓不改；历史NEXT完整机器继承未逐项语义重审。",
+  "next": "B697优先Q0081/Q0082追古籍六十四卦圆图实际影像逐格对勘，或检验十二消息卦的等距布局、保留块成员与其他错综约束的竞争模型；无新证按B660轮转Q0085河洛空间/Q0087地中测影，不重复B695/B696。Q0001/Q0005待杨胜祥全文、韩国抄本观梅集及明代书目原页；Q0002待闻见录及同话录原页；Q0064–0066待革节巵言原页、地方用历、马伟华2015及简仪正文。Q0075/0079、Q0089、Q0077/0084、四P0、Q0043/0056、Q0009、Q0012/0052/0072及完整历史NEXT、软件冻结保留。"
+}

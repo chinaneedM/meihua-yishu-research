@@ -1,0 +1,162 @@
+{
+  "schema": "meihua-role-task-scope-and-transcription-b103",
+  "date": "2026-12-11",
+  "base": "aecd782885c78d8119360db81a109783ea42a02e",
+  "previousCI": {
+    "run": 48731183625,
+    "conclusion": "success",
+    "jobs": [
+      149800640385,
+      149800640816
+    ]
+  },
+  "sources": [
+    "MH-S-0006",
+    "MH-S-0124",
+    "MH-S-0157",
+    "MH-S-0158"
+  ],
+  "evidence": {
+    "newImages": 0,
+    "failed": [
+      "turn186286view2",
+      "turn186286view3",
+      "turn186286view4"
+    ],
+    "transcriptions": [
+      "turn186286view0",
+      "turn186286view1",
+      "turn942330view2",
+      "turn224783view3",
+      "turn224783view4",
+      "turn515325view0",
+      "turn515325view1",
+      "turn515325view2",
+      "turn932559view1",
+      "turn230156view0",
+      "turn932559view0"
+    ],
+    "notes": "识典录文缺漏；不确认与韩国实物同底本。"
+  },
+  "formal": {
+    "counts": {
+      "total": 372,
+      "differentTrigram": 336,
+      "differentRelation": 288,
+      "onlyBodySupports": 24,
+      "onlyUseSupports": 60,
+      "onlyBodyControls": 96,
+      "onlyUseControls": 60,
+      "oppositeDirect": 6
+    },
+    "checks": {
+      "domain372": true,
+      "relationDiffSubset": true,
+      "independent372": true,
+      "independentAllRows": true,
+      "oppositeNonzero": true
+    },
+    "relationLegend": [
+      "比和",
+      "体生用",
+      "体克用",
+      "用克体",
+      "用生体"
+    ],
+    "examples": {
+      "bodyOnlySupport": {
+        "upper": "乾",
+        "lower": "离",
+        "moving": 4,
+        "body": "离",
+        "bodyMutual": "巽",
+        "useMutual": "乾",
+        "bodyRelation": 4,
+        "useRelation": 2
+      },
+      "useOnlySupport": {
+        "upper": "乾",
+        "lower": "震",
+        "moving": 1,
+        "body": "乾",
+        "bodyMutual": "巽",
+        "useMutual": "艮",
+        "bodyRelation": 2,
+        "useRelation": 4
+      },
+      "opposite": {
+        "upper": "艮",
+        "lower": "离",
+        "moving": 4,
+        "body": "离",
+        "bodyMutual": "坎",
+        "useMutual": "震",
+        "bodyRelation": 3,
+        "useRelation": 4
+      }
+    },
+    "scope": "372 non-pure Qian/Kun single moving-line structures; no casting distribution or prediction."
+  },
+  "script": "scripts/audit-mutual-role-divergence.mjs",
+  "rework": "首次脚本错误假定两互关系频数对称，2条断言失败，未提交；第二实现按六位整数移位及独立生克映射逐组复算，修正该假设。",
+  "taskScopes": [
+    {
+      "task": "人事吉凶",
+      "locator": "卷三L218–222",
+      "constraint": "体互最紧，用互次之，非数值权重"
+    },
+    {
+      "task": "过程",
+      "locator": "卷三L211–213,218–222",
+      "constraint": "用互变即中终，非固定间隔"
+    },
+    {
+      "task": "观物取象",
+      "locator": "卷三L388–405",
+      "constraint": "物性数量、变卦为主、多者取体分任务"
+    },
+    {
+      "task": "外应",
+      "locator": "卷三L438–479；卷二L583,599",
+      "constraint": "日方闻见天气地点人事；缺记录不等于无外应"
+    },
+    {
+      "task": "爻辞事理",
+      "locator": "卷二L190–206；卷一L412–414",
+      "constraint": "先后天与总诀分别保留"
+    }
+  ],
+  "testDesign": {
+    "status": "candidate",
+    "preOutcome": [
+      "占事目标",
+      "起卦方式与时间参照",
+      "体用两互变",
+      "外应原始观察或未见/未知",
+      "规则及理由",
+      "期限与判分标准"
+    ],
+    "compare": [
+      "保留两互",
+      "体互优先",
+      "预先限定任务的用互选择"
+    ],
+    "avoid": [
+      "事后挑选",
+      "古例当独立效验",
+      "频数当准确率"
+    ]
+  },
+  "limits": [
+    "无新原页，不能裁韩国交易歌诀四列表。",
+    "结构穷举非效验。",
+    "软件不改，私人书稿余项未推进。"
+  ],
+  "next": "优先按断法任务分层建立可复核案例标注（占事、起卦输入、取象、吉凶、阶段、应期、外应与事理）；对照先后天爻辞与占卜总诀、物数另取体的适用范围；韩国后册及缺页作为并行受阻项，继续合法原页定位，不据残缺录文改默认。",
+  "timing": {
+    "t0": "2026-12-11T06:49:32.124Z",
+    "recovered": "2026-12-11T06:49:35.435Z",
+    "seal": "2026-12-11T06:53:43.954Z",
+    "scope": "工具墙钟，非纯推理"
+  }
+}

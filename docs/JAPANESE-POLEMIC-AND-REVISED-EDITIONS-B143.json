@@ -1,0 +1,171 @@
+{
+  "schema": "meihua-japanese-polemic-revised-editions-b143",
+  "date": "2026-12-11",
+  "base": "bb063026dee42fc5600d0731217cf89cbffe6530",
+  "previousCI": {
+    "run": 48785496690,
+    "conclusion": "success"
+  },
+  "images": [
+    {
+      "source": "MH-S-0234",
+      "physicalPage": 1,
+      "receipt": "turn652045view3",
+      "status": "recheck",
+      "scope": "cover only"
+    }
+  ],
+  "access": [
+    {
+      "target": "早稻田E1378",
+      "success": [
+        "turn652045view3"
+      ],
+      "scope": "物理1残封面复核，非新页",
+      "failures": [
+        "turn652045view0",
+        "turn652045view2",
+        "turn949752view0",
+        "turn949752view1",
+        "turn949752view2",
+        "turn949752view3",
+        "turn170896view0",
+        "turn170896view1",
+        "turn170896view2",
+        "turn999141view0",
+        "turn999141view1"
+      ]
+    },
+    {
+      "target": "国书DB及NDL",
+      "failures": [
+        "turn652045view1",
+        "turn554898view1",
+        "turn554898view3",
+        "turn554898view0",
+        "turn367716view4"
+      ],
+      "scope": "入口无法获取正文或仅Input/提示"
+    },
+    {
+      "target": "非白蛾与非白蛾辨",
+      "scope": "本轮未取得馆方独立目录及正文；仅MH-S-0237二手文献线索"
+    }
+  ],
+  "newSources": [
+    {
+      "id": "MH-S-0243",
+      "receipt": "turn170896view3 L9–23,89–116,145–167"
+    },
+    {
+      "id": "MH-S-0244",
+      "receipt": "turn367716view2 L12–37,107–145"
+    },
+    {
+      "id": "MH-S-0245",
+      "receipt": "turn170896view4 L12–37,107–145; turn856034view0 L12–37; turn856034view1 L22–47"
+    },
+    {
+      "id": "MH-S-0246",
+      "receipt": "turn367716view3 L12–44,107–145; turn856034view3 L209–223"
+    },
+    {
+      "id": "MH-S-0247",
+      "receipt": "turn554898view2 L99–108; turn367716view4; turn856034search0"
+    }
+  ],
+  "statements": [
+    {
+      "topic": "生克适用域",
+      "locator": "MH-S-0237; turn577634view0 L58–60",
+      "level": "secondary_quotation",
+      "finding": "转引互卦评语明确区分梅花与自家古易，后者罕用而非禁用生克；百中一二是作者表述，不是统计样本、效验或可直接执行的阈值。"
+    },
+    {
+      "topic": "删节范围",
+      "locator": "MH-S-0237; turn577634view0 L47–50",
+      "level": "secondary_report_and_quotation",
+      "finding": "研究者称掌中指南卷三四解释57项，白蛾省略46–57项，按序号12项；不将这一目录索引与文明十八占逐项等同，也不确认实际原页缺失或有意删节范围。"
+    },
+    {
+      "topic": "批评的指向",
+      "locator": "MH-S-0237; turn577634view0 L51–57",
+      "level": "secondary_interpretation",
+      "finding": "研究者推测批评暗指掌中指南；须区分白蛾评语、被批评著作和现代推断。未获原文实名证据。"
+    },
+    {
+      "topic": "1768批评",
+      "locator": "MH-S-0237; turn272242view0 L72–83; turn999141view2 L211",
+      "level": "secondary_quotation_and_bibliography",
+      "finding": "田龍甫《非白蛾》涉及自创古易的正当性、占具、流派竞争、教学与术语；现代研究转引的馆藏209-104和刊记可用于找原书，不算独立馆目或原图。"
+    },
+    {
+      "topic": "1769回应",
+      "locator": "MH-S-0237; turn463894view0 L85–88; turn999141view2 L217",
+      "level": "secondary_report_and_bibliography",
+      "finding": "田中白賁《非白蛾辨》据称逐项反驳，书目线索210-157、明和己丑春三月。批评与回应均有门户立场，须对读；不是对立双方均已原典核读。"
+    },
+    {
+      "topic": "教学案例偏差",
+      "locator": "MH-S-0237; turn463894view0 L96–98; turn999141view2 L225–226",
+      "level": "secondary_report",
+      "finding": "《一筮萬象》被描述为成功射覆例集。若确实只收成功例，则缺失败及总试次，不可据命中记录计算准确率；原书收录标准待核。"
+    },
+    {
+      "topic": "古易占筮例",
+      "locator": "MH-S-0237; turn577634view0 L69–70",
+      "level": "secondary_report",
+      "finding": "附录据称三白蛾、八门人共11例；不登记为梅花效验，不将同书附录归入汉文底本，先核原文、起卦方法及反馈来源。"
+    }
+  ],
+  "criteria": [
+    {
+      "domain": "占具",
+      "question": "竹/蓍/钱是仪式条件、随机生成机制还是声称影响效验？",
+      "test": "比较相同取爻编码下输入分布与操作偏差；器具传统性与预测有效性独立，不预设任何一方正确。"
+    },
+    {
+      "domain": "选象",
+      "question": "五行约束及多类象之间的选择是否事前可说明？",
+      "test": "固定候选集合、类象依据、选择规则及弃权；比较事理基线、卦象模型与二者结合；记录未知。"
+    },
+    {
+      "domain": "教学/门派",
+      "question": "学员例是否为完整连续样本，还是展示性选例？",
+      "test": "原书目录与选例说明，记录全部已知成功、失败、模糊及未反馈；无分母不计算命中率。"
+    },
+    {
+      "domain": "史源",
+      "question": "批评对象及回应是否可由原文与刊年证明？",
+      "test": "保存具体题名、实物、序刊年、原句、上下文及引用层；不以门派评价替代事实。"
+    }
+  ],
+  "findings": [
+    "早稻田本本轮只有封面重新目验，新增正文0页；第7–10页及第6页重新获取失败，不扩大旧图证据。",
+    "重读奈良場同一研究的互卦评语，区分梅花与自家古易的生克地位；罕用非完全不用，百中一二非量化效验。",
+    "同文提供1768《非白蛾》及1769《非白蛾辨》双向论争、11例古易附录和《一筮萬象》成功选例线索；均保留二手证据与未得原文状态。",
+    "新增5条书目，1855、1888、1893及1926增补《掌中指南》层和1918《古易精義大成》。1893三文件合一套计数，不当作三个独立传本；未获正文。",
+    "建立针对器具、选象、选例及史源的可区分检验，未开展预测试验。"
+  ],
+  "checks": {
+    "newFive": true,
+    "uniqueIds": true,
+    "newSourcesOnlyMetadata": true,
+    "grouped1893": true,
+    "omittedIndexCount": true,
+    "appendixReportedCount": true,
+    "secondaryOnly": true,
+    "noNewPrimary": true
+  },
+  "limits": [
+    "新增原典正文0页，仅一张旧封面复核；没有将旧页图回执重新确认为本轮目验。",
+    "现代引文均来自同一既登记文章，不作独立证人；书目不能证明历史断语或具体谱系。",
+    "本轮无新术理、无实测效验、无程序变更。"
+  ],
+  "next": "继续：优先取得E1378第7以后、古易精义及非白蛾/非白蛾辨原文（NDL藏号209-104与210-157仅二手线索）；追中根增补版数字正文与马场1697/1751原本分层，若访问持续失败转其他开放汉文见证及单字零侧、中原音韻何、星表；不以馆目扩量替代研习；软件冻结。",
+  "execution": {
+    "t0": "2026-12-11T12:50:18.680Z",
+    "restored": "2026-12-11T12:50:21.263Z",
+    "sealUTC": "2026-12-11T12:53:21.547Z"
+  }
+}

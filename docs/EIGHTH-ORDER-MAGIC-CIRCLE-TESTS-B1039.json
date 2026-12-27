@@ -1,0 +1,85 @@
+{
+  "schema": "meihua-eighth-order-magic-circle-tests-r1",
+  "batch": "B1039",
+  "status": "ready_for_exact_head_ci",
+  "script": "scripts/audit-eight-order-magic-circle-b1039.mjs",
+  "expected_total": 28,
+  "planned_checks": [
+    "sample_code_names",
+    "all_64_codes_have_unique_hexagrams",
+    "all_eight_petal_groups_have_eight_codes",
+    "all_eight_petal_groups_sum_252",
+    "each_petal_has_one_outer_pure_trigram",
+    "four_rings_have_eight_codes",
+    "four_rings_sum_252",
+    "four_rings_pairwise_disjoint",
+    "outer_ring_is_9_multiples_and_eight_pure_trigrams",
+    "inner_ring_is_7_multiples_and_three_yang_lines",
+    "all_rings_closed_under_wrong_hexagram_complement",
+    "petal_union_has_48_codes",
+    "central_16_are_green_and_inner_rings",
+    "petal_ring_intersection_is_outer_plus_orange",
+    "eight_adjacent_petal_intersections_are_two_complementary_codes",
+    "nonadjacent_petals_do_not_intersect",
+    "each_petal_shared_and_exclusive_four_each_sum_126",
+    "four_diameters_have_eight_codes_and_sum_252",
+    "four_diameters_partition_all_ring_codes",
+    "each_diameter_contains_four_wrong_hexagram_pairs",
+    "all_16_paths_sum_252",
+    "complement_transform_preserves_each_path_sum",
+    "all_720_bit_permutations_enumerated",
+    "exactly_24_bit_permutations_preserve_all_16_sums",
+    "permutation_survivors_match_characterization",
+    "survivors_are_not_a_group",
+    "bit_reversal_breaks_equal_sums_with_expected_histogram",
+    "historical_one_based_shift_has_exact_260_to_252_arithmetic"
+  ],
+  "fixture_matrix": [
+    {
+      "id": "encoding_samples",
+      "codes": [
+        63,
+        0,
+        46,
+        16,
+        22,
+        58
+      ],
+      "assertion": "与用户截图六个示例卦名一致。"
+    },
+    {
+      "id": "petal_circles",
+      "groups": 8,
+      "assertion": "八组各8码、和252；相邻交集为一对错卦。"
+    },
+    {
+      "id": "concentric_rings",
+      "groups": 4,
+      "assertion": "四环各8码、和252；最外圈9倍数、最内圈7倍数。"
+    },
+    {
+      "id": "diameters",
+      "groups": 4,
+      "assertion": "四径各8码、和252；四错对组成一径。"
+    },
+    {
+      "id": "bit_permutation",
+      "permutations": 720,
+      "assertion": "只有24种爻位置换保持全部16组等和；幸存集合不构成群。"
+    },
+    {
+      "id": "historical_shift",
+      "old_values": "1..64",
+      "new_values": "0..63",
+      "assertion": "统一减一使总和2080变2016、八数组和260变252；仅为条件算术对应。"
+    }
+  ],
+  "source_boundary": {
+    "user_material_only_for_visual_transcription": true,
+    "public_source_entries": 2,
+    "new_physical_page_images": 0,
+    "new_predictive_validation": 0,
+    "production_software_changed": false,
+    "nine_palace_mapping_status": "visual_only"
+  }
+}

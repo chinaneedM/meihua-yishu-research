@@ -1,0 +1,51 @@
+{
+  "schema": "meihua-astronomy-receipt-and-dut1-b076",
+  "date": "2026-12-11",
+  "prior": {
+    "head": "6001cfd0e3bfae7ed8e36faeda3c0d8bd832c7c1",
+    "run": 48706453814,
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "naoj": {
+    "freshScreenshots": [
+      "turn765296view0",
+      "turn765296view1",
+      "turn765296view2",
+      "turn765296view3"
+    ],
+    "match": 122,
+    "actualContainerPython": {
+      "swisseph": "2.10.03",
+      "roundedEquality": 122,
+      "moshierMeanAbs": 0.023513447509690148,
+      "moshierMaxAbs": 0.049910052351151535,
+      "usnoMeanAbs": 0.837800854550486,
+      "usnoMaxAbs": 1.900057665086024
+    },
+    "scope": "Four months at UT1 0h only; no continuous bound; existing B072 fixture retained."
+  },
+  "iers": {
+    "sourceIds": [
+      "MH-S-0094",
+      "MH-S-0095"
+    ],
+    "receipt": "turn307379view0 L14–44",
+    "metadata": "turn629084view0 L29–51",
+    "scope": "Daily final values 0h UTC, not preliminary extension or broadcast DUT1. Values and formal uncertainties in ms. No interpolation or all-day bound.",
+    "stats": {
+      "finalDays": 31,
+      "minMs": 17.7696,
+      "maxMs": 32.5068,
+      "maxFormalSigmaMs": 0.1155,
+      "withinOneSecond": 31
+    },
+    "metadataDiscrepancy": "Metadata max sigma 0.0544 ms differs from text 0.1155 ms (May 5) and 0.1087 ms (May 6); retain original text and do not silently use metadata."
+  },
+  "limitations": [
+    "IERS daily final values only 31 dates, not full coverage or a rigorous interval model.",
+    "No automatic E/DUT1 generator or historical time-basis adoption.",
+    "Earlier citations not reobtained outside stated scope; no historical source audit in this batch."
+  ],
+  "next": "B077 extend time-basis casting by civil-minute partitions preserving physical provenance and no cross-slice cartesian product; no runtime change."
+}

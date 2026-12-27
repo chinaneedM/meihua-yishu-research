@@ -1,0 +1,456 @@
+{
+  "schema": "meihua-temporal-reference-static-observation-b370",
+  "date": "2026-12-15",
+  "base": "35079344badd8d88043bcca86e760c86ab4189d2",
+  "previousCI": {
+    "structure": 49448131622,
+    "recovery": 49448131447,
+    "job": 152214509290,
+    "receipt": "8 bindings,811 paths,4 P0,1127 values/1353 pages PASS"
+  },
+  "priorDependencies": [
+    "B083",
+    "B206",
+    "B210",
+    "B253",
+    "B369"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "pages": [
+        [
+          12,
+          "turn689101view1",
+          "卷一印1卦气旺衰及干支"
+        ],
+        [
+          14,
+          "turn167852view0",
+          "卷一印3年月日時起例"
+        ],
+        [
+          20,
+          "turn689101view2",
+          "卷一印9端法加时取动爻"
+        ],
+        [
+          56,
+          "turn167852view1",
+          "卷二印3先后天论应期及五金/五木旧疑字，不裁"
+        ],
+        [
+          59,
+          "turn833858view6",
+          "卷二印6总诀季节"
+        ],
+        [
+          83,
+          "turn833858view2",
+          "卷二印30时令之应"
+        ],
+        [
+          84,
+          "turn833858view3",
+          "卷二印31续及方卦之应"
+        ],
+        [
+          89,
+          "turn833858view4",
+          "卷二印36衰旺论"
+        ],
+        [
+          92,
+          "turn833858view5",
+          "卷二印39静占"
+        ]
+      ]
+    },
+    {
+      "source": "MH-S-0036",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "pages": [
+        [
+          26,
+          "turn833858view7",
+          "体用总诀四季之月及衰旺"
+        ]
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn689101view0",
+      "loc": "卷一L193–215,261–265"
+    },
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn833858view0",
+      "loc": "卷二L513–523"
+    },
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn833858view1",
+      "loc": "卷二L573–599"
+    }
+  ],
+  "clauses": [
+    {
+      "scope": "年月日時起例",
+      "role": "构造卦数",
+      "input": "年支序数、月序、日序、时支序数",
+      "limit": "不等于四轴旺衰；未定闰月、换日、时标"
+    },
+    {
+      "scope": "端法",
+      "role": "取动爻",
+      "input": "物卦数、方卦数、时数",
+      "limit": "加时不推出时支旺衰"
+    },
+    {
+      "scope": "时令之应",
+      "role": "占时旺衰",
+      "input": "月日支五行",
+      "limit": "未定月日合参权重及月界"
+    },
+    {
+      "scope": "静占",
+      "role": "条件下的占时参照",
+      "input": "静室无闻见；全卦年月日",
+      "limit": "年映射未明，时未明列不等禁止；静室本身不是无闻见的充分条件"
+    },
+    {
+      "scope": "衰旺论/总诀",
+      "role": "季节气",
+      "input": "春夏秋冬四季之月",
+      "limit": "文明卷一四土月与庆应四季之月的边界未决"
+    },
+    {
+      "scope": "先后天论",
+      "role": "未来应期",
+      "input": "卦气、卦数加时及迟速",
+      "limit": "文明五金/五木等旧异文不在本轮裁定"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "F1",
+      "e": "木",
+      "month": "卯",
+      "day": "申",
+      "obs": "confirmed_none",
+      "monthState": "旺",
+      "dayState": "衰",
+      "yearState": "mapping_unresolved",
+      "hourState": "not_specified_in_clause",
+      "staticClause": "candidate",
+      "monthPriorityCandidate": "旺",
+      "dayPriorityCandidate": "衰",
+      "combinedResult": null
+    },
+    {
+      "id": "F2",
+      "e": "木",
+      "month": "申",
+      "day": "卯",
+      "obs": "confirmed_none",
+      "monthState": "衰",
+      "dayState": "旺",
+      "yearState": "mapping_unresolved",
+      "hourState": "not_specified_in_clause",
+      "staticClause": "candidate",
+      "monthPriorityCandidate": "衰",
+      "dayPriorityCandidate": "旺",
+      "combinedResult": null
+    },
+    {
+      "id": "F3",
+      "e": "木",
+      "month": "卯",
+      "day": "卯",
+      "obs": "confirmed_none",
+      "monthState": "旺",
+      "dayState": "旺",
+      "yearState": "mapping_unresolved",
+      "hourState": "not_specified_in_clause",
+      "staticClause": "candidate",
+      "monthPriorityCandidate": "旺",
+      "dayPriorityCandidate": "旺",
+      "combinedResult": null
+    },
+    {
+      "id": "F4",
+      "e": "木",
+      "month": "卯",
+      "day": "子",
+      "obs": "confirmed_none",
+      "monthState": "旺",
+      "dayState": "未明列",
+      "yearState": "mapping_unresolved",
+      "hourState": "not_specified_in_clause",
+      "staticClause": "candidate",
+      "monthPriorityCandidate": "旺",
+      "dayPriorityCandidate": "未明列",
+      "combinedResult": null
+    },
+    {
+      "id": "F5",
+      "e": "木",
+      "month": "卯",
+      "day": null,
+      "obs": "confirmed_none",
+      "monthState": "旺",
+      "dayState": "unknown",
+      "yearState": "mapping_unresolved",
+      "hourState": "not_specified_in_clause",
+      "staticClause": "candidate",
+      "monthPriorityCandidate": "旺",
+      "dayPriorityCandidate": "unknown",
+      "combinedResult": null
+    },
+    {
+      "id": "F6",
+      "e": "木",
+      "month": "卯",
+      "day": "申",
+      "obs": "unknown",
+      "monthState": "旺",
+      "dayState": "衰",
+      "yearState": "mapping_unresolved",
+      "hourState": "not_specified_in_clause",
+      "staticClause": "unknown",
+      "monthPriorityCandidate": "旺",
+      "dayPriorityCandidate": "衰",
+      "combinedResult": null
+    },
+    {
+      "id": "F7",
+      "e": "木",
+      "month": "卯",
+      "day": "申",
+      "obs": "observed",
+      "monthState": "旺",
+      "dayState": "衰",
+      "yearState": "mapping_unresolved",
+      "hourState": "not_specified_in_clause",
+      "staticClause": "not_met",
+      "monthPriorityCandidate": "旺",
+      "dayPriorityCandidate": "衰",
+      "combinedResult": null
+    },
+    {
+      "id": "F8",
+      "e": "土",
+      "month": "辰",
+      "day": "寅",
+      "obs": "confirmed_none",
+      "monthState": "旺",
+      "dayState": "衰",
+      "yearState": "mapping_unresolved",
+      "hourState": "not_specified_in_clause",
+      "staticClause": "candidate",
+      "monthPriorityCandidate": "旺",
+      "dayPriorityCandidate": "衰",
+      "combinedResult": null
+    }
+  ],
+  "casts": [
+    {
+      "id": "A",
+      "input": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "reference": {
+        "month": "卯",
+        "day": "申"
+      },
+      "output": [
+        6,
+        2,
+        4
+      ],
+      "referenceLabels": [
+        [
+          "旺",
+          "衰"
+        ],
+        [
+          "衰",
+          "未明列"
+        ]
+      ]
+    },
+    {
+      "id": "B",
+      "input": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "reference": {
+        "month": "卯",
+        "day": "申"
+      },
+      "output": [
+        6,
+        3,
+        5
+      ],
+      "referenceLabels": [
+        [
+          "旺",
+          "衰"
+        ],
+        [
+          "衰",
+          "未明列"
+        ]
+      ]
+    },
+    {
+      "id": "C",
+      "input": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "reference": {
+        "month": "卯",
+        "day": "卯"
+      },
+      "output": [
+        6,
+        2,
+        4
+      ],
+      "referenceLabels": [
+        [
+          "旺",
+          "旺"
+        ],
+        [
+          "衰",
+          "衰"
+        ]
+      ]
+    },
+    {
+      "id": "D",
+      "input": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "reference": {
+        "month": "辰",
+        "day": "寅"
+      },
+      "output": [
+        6,
+        2,
+        4
+      ],
+      "referenceLabels": [
+        [
+          "未明列",
+          "旺"
+        ],
+        [
+          "旺",
+          "衰"
+        ]
+      ]
+    }
+  ],
+  "findings": [
+    "月日支分类及静占年月日为B210旧证；本轮重获并细分输入语义，不重计。",
+    "月令与日辰的旺衰可以相反、同向或一方未明列；后者不是未知输入或弱。月日标签分存，不从条款排列顺序推优先级。",
+    "静室无闻见是局部条件；无观测记录不等确认无闻见；有闻见不能自动套用静占省略外卦条款。年取干支何者、时支旺衰适用与否未闭合。",
+    "同一抽象年月日时数在不同参照标签下可保持卦结构不变；同月日标签而时数不同可改变卦结构。输入元组仅反事实算术，不声称真实历日对应或采纳某历法。",
+    "未来应期的日时选择不构成当前旺衰的权重证据。"
+  ],
+  "checks": {
+    "actual_js_checks": 16,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "C1",
+        "pass": true
+      },
+      {
+        "id": "C2",
+        "pass": true
+      },
+      {
+        "id": "C3",
+        "pass": true
+      },
+      {
+        "id": "C4",
+        "pass": true
+      },
+      {
+        "id": "C5",
+        "pass": true
+      },
+      {
+        "id": "C6",
+        "pass": true
+      },
+      {
+        "id": "C7",
+        "pass": true
+      },
+      {
+        "id": "C8",
+        "pass": true
+      },
+      {
+        "id": "C9",
+        "pass": true
+      },
+      {
+        "id": "C10",
+        "pass": true
+      },
+      {
+        "id": "C11",
+        "pass": true
+      },
+      {
+        "id": "C12",
+        "pass": true
+      },
+      {
+        "id": "C13",
+        "pass": true
+      },
+      {
+        "id": "C14",
+        "pass": true
+      },
+      {
+        "id": "C15",
+        "pass": true
+      },
+      {
+        "id": "C16",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "10幅均已有实物本轮实际截图，不新增独立古本；庆应仅总诀，不声称具有静占和时令同段。",
+    "8情境4数值元组为人为测试，不是实际历日或占验；未重复B210/B253全域，未裁朔节月、年日时映射或合参权重。",
+    "未修改软件、私人资料或其他仓；首工具时间未可靠采集，不宣称CHAT稳定；B369历史网页回执未独立复核。"
+  ],
+  "next": "B370实取文明12/14/20/56/59/83/84/89/92九幅、庆应26一幅共10目标图，维基卷一二；8月日/闻见情境、4纯数起卦与参照对照、16检查PASS。月日支在时令条款明列，静占年月日但年轴未给映射、时未明列不等禁止；数值日与日支、月序与月支、起卦时间与未来应期独立，月日反向及静占条件未知不裁。B210/B253旧结论不重计，不作权重。下一轮定向核《十应目论》方卦之应与天时之应、时令之应的参照切换：来占者位置、来物方向、观察天气与日历气分别绑定体/用，比较B122/B210/B333旧证，核有无同一事件多轴裁决条款，不重复全域枚举。德聚堂/铸记目标页封存待新入口。未找到独立跨术数同段，日辰操作数、姿态主体未闭合，不建算法。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和的时间候选域与比和日具体取期未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}

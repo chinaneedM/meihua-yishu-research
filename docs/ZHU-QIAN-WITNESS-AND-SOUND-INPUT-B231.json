@@ -1,0 +1,200 @@
+{
+  "schema": "meihua-zhu-qian-witness-and-sound-input-b231",
+  "date": "2026-12-13",
+  "base": "36e9877e98aba7e542ae72f6968988b1db1f8c73",
+  "priorCI": {
+    "run": 49127466120,
+    "conclusion": "success"
+  },
+  "witnesses": [
+    {
+      "object": "经义考所著录作品",
+      "volumes": 12,
+      "year": "序1235（后出录文）",
+      "source": "MH-S-0488",
+      "role": "历史著录"
+    },
+    {
+      "object": "四库观物篇解",
+      "volumes": 5,
+      "appendix": "起数诀1卷",
+      "source": "MH-S-0489",
+      "role": "后出整理"
+    },
+    {
+      "object": "NCL06427",
+      "volumes": 8,
+      "year": "1592（馆目）",
+      "source": "MH-S-0482",
+      "digitalSource": "MH-S-0485",
+      "pages": 602,
+      "role": "不同馆藏号，实见封面"
+    },
+    {
+      "object": "NCL06426",
+      "volumes": 4,
+      "volumeLabels": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "source": "MH-S-0483",
+      "digitalSource": "MH-S-0486",
+      "pages": 235,
+      "role": "不同馆藏号，实见卷首提要"
+    },
+    {
+      "object": "NCL06428",
+      "volumes": 1,
+      "appendix": "指掌图及附录各1卷",
+      "source": "MH-S-0484",
+      "digitalSource": "MH-S-0487",
+      "pages": 119,
+      "role": "不同馆藏号，实见正文首页"
+    }
+  ],
+  "claims": [
+    {
+      "finding": "祝泌字子泾/泾甫及观物老人称号相互支持；吴任臣引文与序署分层，不作所有同名著作归属证明。",
+      "sources": [
+        "MH-S-0488",
+        "MH-S-0490"
+      ],
+      "status": "corroborated_transcription"
+    },
+    {
+      "finding": "1235钤自序与1241声韵序相距六年；四库馆臣据此推测独行与后附，仍属历史解释。",
+      "sources": [
+        "MH-S-0488",
+        "MH-S-0490",
+        "MH-S-0489"
+      ],
+      "status": "dated_text_layers"
+    },
+    {
+      "finding": "五/十二/八/存四/一卷不同记录对象；三馆藏号及首页不同，非三条独立师承谱系；馆目和镜像同件。",
+      "sources": [
+        "MH-S-0482",
+        "MH-S-0483",
+        "MH-S-0484",
+        "MH-S-0485",
+        "MH-S-0486",
+        "MH-S-0487",
+        "MH-S-0489",
+        "MH-S-0488"
+      ],
+      "status": "witness_distinction"
+    },
+    {
+      "finding": "06426首页抄四库提要，现有卷首非未经改动的宋代原稿；该观察仅及卷首，不能裁所有正文年代。",
+      "sources": [
+        "MH-S-0486",
+        "MH-S-0489"
+      ],
+      "status": "visual_layer"
+    },
+    {
+      "finding": "祝氏序称参校韵书并增订字母和音类，明确方言差异；不同历史音系需要独立复核。",
+      "sources": [
+        "MH-S-0490"
+      ],
+      "status": "author_report"
+    },
+    {
+      "finding": "无字咳响以字母调之，欲言前发响与已言成声有别；与梅花听敲击次数不是同一编码。",
+      "sources": [
+        "MH-S-0491"
+      ],
+      "status": "input_distinction"
+    },
+    {
+      "finding": "卷四声用112、音用152、总字母264与图表数字为可核结构；未取到完整起用操作，不移植成梅花算法。",
+      "sources": [
+        "MH-S-0492"
+      ],
+      "status": "bounded_formal"
+    },
+    {
+      "finding": "四库说用法佚失和一书两名为清代馆臣判断，06427/06428完整正文尚未获，不可据此宣布今已全佚或全复原。",
+      "sources": [
+        "MH-S-0489",
+        "MH-S-0482",
+        "MH-S-0484"
+      ],
+      "status": "open"
+    }
+  ],
+  "formalChecks": [
+    {
+      "expression": "112+152",
+      "value": 264,
+      "expected": 264,
+      "meaning": "可用声数与可用音数之和，符合字母总数；非等价性证明"
+    },
+    {
+      "expression": "112*152",
+      "value": 17024,
+      "expected": 17024,
+      "meaning": "假设独立笛卡尔积，仅形式计数；序文17024是所述感知分类，不强作推导"
+    },
+    {
+      "expression": "4*4*2*120",
+      "value": 3840,
+      "expected": 3840,
+      "meaning": "四卷各四篇、上下各120图相容"
+    },
+    {
+      "expression": "2*112*152",
+      "value": 34048,
+      "reported": 34072,
+      "difference": 24,
+      "meaning": "卷四录文总34072与简单双计34048差24；可能异文或计数定义不同，未目验原页，不修数"
+    }
+  ],
+  "images": [
+    {
+      "source": "MH-S-0485",
+      "physical": 1,
+      "receipt": "turn642858view1",
+      "scope": "封面非正文"
+    },
+    {
+      "source": "MH-S-0486",
+      "physical": 1,
+      "receipt": "turn642858view2",
+      "scope": "馆签及卷首提要"
+    },
+    {
+      "source": "MH-S-0487",
+      "physical": 1,
+      "receipt": "turn642858view3",
+      "scope": "正文首页与先天图说"
+    }
+  ],
+  "failed": [
+    "turn870653view2",
+    "turn459067view0",
+    "turn642858view0",
+    "turn262948view0",
+    "turn262948view1",
+    "turn262948view2",
+    "turn262948view3"
+  ],
+  "comparisonGate": {
+    "input": "梅花两段叩声一、五及酉时",
+    "meihua": "原数1、5、10，乾巽四动（既有B225，不计新复算）",
+    "zhu": "无字声音须依字母及声韵识别，纯次数与时支不足；不补造声韵或值辰输入",
+    "fullCalculation": "blocked",
+    "limit": "非同一输入模型；未验证历史传承或效验"
+  },
+  "checks": {
+    "uniqueSourceIds": true,
+    "claimRefs": true,
+    "questionRefs": true,
+    "threeDistinctCatalogueObjects": true,
+    "arithmeticAgreement": true,
+    "uncorrectedMismatch": true
+  },
+  "next": "B231三件NCL06426/06427/06428馆目及首页缩图，卷首提要/封面/正文分列，PDF直开及后页失败；经义考1235序、声音韵谱1241序、四库提要及观物卷四、起数诀卷上；声音字母非敲击次数，34072/34048差24待校。下一轮优先从合法替代图像入口或可定位录文取得1592钤八卷的目录、序跋及具体起例；查06428一卷与指掌图，核值辰、律吕、求爻完整流程及34072原字，黄瑞节原著与傅立、祝氏占例为辅助；证据不足不做同输入全流程。保留B230其他未决及B226异文，仅新入口复查；软件冻结、六虚未决、韩国后册仅新入口、私人研习独立。"
+}

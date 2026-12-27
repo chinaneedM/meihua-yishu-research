@@ -1,0 +1,180 @@
+{
+  "schema": "meihua-research-audit-b688",
+  "batch": "B695",
+  "date": "2026-12-20",
+  "prior": {
+    "head": "afb54020a46092a4a1c910e63c40acb6d84e7bc0",
+    "tree": "3a1b4d932e38d11239b2c3e523905def6db3110b",
+    "ci": [
+      50629924245,
+      50629924208
+    ],
+    "recovery_job": 156226169529
+  },
+  "evidence": [
+    {
+      "source": "MH-S-1772",
+      "locator": "turn633001view0 L105"
+    },
+    {
+      "source": "MH-S-1616",
+      "locator": "turn315825view0 L16–29"
+    },
+    {
+      "source": "MH-S-1617",
+      "locator": "turn633001view1 L215"
+    }
+  ],
+  "formal": {
+    "encoding": "阳1阴0，n位固定顺序；M=2^n−1,H=2^(n−1)",
+    "binary_extension": "a=[0,H,H+1,...,M−1]; p=a.concat(a.map(x=>x XOR M)). This is a modern extension of B693 n=3, not assumed to be the historical hexagram circle.",
+    "binary_sum": "2^(n+1)−2n",
+    "binary_histogram": "n>=2: C1=H+2, Ck=2^(n−k) for 2<=k<n; all others zero; n=1 C1=2",
+    "count_proof": "Half-circle path 0→H then consecutive binary increments H→M. First step has distance 1; increment lower m=n−1 bits flips k bits 2^(m−k) times for 1<=k<=m. Complement repeats distances. Sum gives 2^(n+1)−2n.",
+    "optimal_sum": "n=1 or even n: 2^n; odd n>=3: 2^n+2",
+    "optimal_single_edges": "n=1 or even n: 2^n; odd n>=3: 2^n−2",
+    "lower_bound": "Every edge changes at least one bit. Opposite half repeats distances. XOR across H edges is M, so sum of distances ≡ n mod 2. For odd n>=3 H even, each half needs at least one even-distance edge, raising sum by at least one and reducing single edges by at least one.",
+    "construction": "Hamilton-laceable cube Q_m: for any opposite-parity endpoints, split along a differing coordinate, projected endpoints have same parity; select bridge projection of opposite parity and concatenate inductive spanning paths in each half. Base m=1. For n>=2 take path b on low n−1 bits from 0 to H−1 if n even or H−2 if n odd, then append b XOR M. Boundary edge from endpoint to M has distance 1 or 2. n=1 trivial.",
+    "rows": [
+      {
+        "n": 1,
+        "states": 2,
+        "binary_sum": 2,
+        "min_sum": 2,
+        "binary_single": 2,
+        "max_single": 2
+      },
+      {
+        "n": 2,
+        "states": 4,
+        "binary_sum": 4,
+        "min_sum": 4,
+        "binary_single": 4,
+        "max_single": 4
+      },
+      {
+        "n": 3,
+        "states": 8,
+        "binary_sum": 10,
+        "min_sum": 10,
+        "binary_single": 6,
+        "max_single": 6
+      },
+      {
+        "n": 4,
+        "states": 16,
+        "binary_sum": 24,
+        "min_sum": 16,
+        "binary_single": 10,
+        "max_single": 16
+      },
+      {
+        "n": 5,
+        "states": 32,
+        "binary_sum": 54,
+        "min_sum": 34,
+        "binary_single": 18,
+        "max_single": 30
+      },
+      {
+        "n": 6,
+        "states": 64,
+        "binary_sum": 116,
+        "min_sum": 64,
+        "binary_single": 34,
+        "max_single": 64
+      },
+      {
+        "n": 7,
+        "states": 128,
+        "binary_sum": 242,
+        "min_sum": 130,
+        "binary_single": 66,
+        "max_single": 126
+      },
+      {
+        "n": 8,
+        "states": 256,
+        "binary_sum": 496,
+        "min_sum": 256,
+        "binary_single": 130,
+        "max_single": 256
+      },
+      {
+        "n": 9,
+        "states": 512,
+        "binary_sum": 1006,
+        "min_sum": 514,
+        "binary_single": 258,
+        "max_single": 510
+      },
+      {
+        "n": 10,
+        "states": 1024,
+        "binary_sum": 2028,
+        "min_sum": 1024,
+        "binary_single": 514,
+        "max_single": 1024
+      },
+      {
+        "n": 11,
+        "states": 2048,
+        "binary_sum": 4074,
+        "min_sum": 2050,
+        "binary_single": 1026,
+        "max_single": 2046
+      },
+      {
+        "n": 12,
+        "states": 4096,
+        "binary_sum": 8168,
+        "min_sum": 4096,
+        "binary_single": 2050,
+        "max_single": 4096
+      }
+    ],
+    "six_line_witness_first_half": [
+      0,
+      16,
+      24,
+      8,
+      12,
+      28,
+      20,
+      4,
+      6,
+      22,
+      30,
+      14,
+      10,
+      26,
+      18,
+      2,
+      3,
+      19,
+      27,
+      11,
+      9,
+      25,
+      17,
+      1,
+      5,
+      21,
+      29,
+      13,
+      15,
+      7,
+      23,
+      31
+    ],
+    "checks": "Actual JS n=1..12, all distribution and antipodal checks passed; all 682 ordered opposite-parity endpoint pairs for m=1..5 passed."
+  },
+  "limits": [
+    "未核六十四卦古图原页；二进制延拓仅为明确现代模型",
+    "文献加倍法不证明超立方体路径优化为古人设计意图",
+    "未证明自然动力学、占卜效验或半球适配",
+    "历史NEXT完整机器继承，未逐项语义重审"
+  ],
+  "summary": "B695基线afb54020a46092a4a1c910e63c40acb6d84e7bc0/tree 3a1b4d932e38d11239b2c3e523905def6db3110b，双CI50629924245/50629924208 success、job156226169529实读R3/R4及分页回执；1461路径、1771来源、89开放、四P0，NEXT前缀及历史边界匹配。Q0081/Q0082新增1772皇极经世观物外篇识典录文L105，重核1616易学启蒙及1617二程外书，古籍加倍生成与现代高维优化分离。定义n位M=2^n−1,H=2^(n−1)，先天型现代延拓半圈[0,H,...,M−1]接逐项异或M另一半，n=3恢复B693；未宣称n>3为实际古图。总爻变2^(n+1)−2n；n>=2单爻边2^(n−1)+2，k=2..n−1边数2^(n−k)，无n爻边。全错对宫约束下最小总爻变n为偶数时2^n、奇数n>=3时2^n+2（n=1为2），最大单爻边分别2^n及2^n−2。证明半圈边数H为偶数，逐边异或为全反，距离和奇偶等于n；奇n每半至少一条偶距离边。构造低n−1位超立方体异奇偶端点的Hamilton路径：维1显然，递归选端点不同坐标分半，投影端点同奇偶，选反奇偶桥点并分别递归拼接；半圈路径始0，偶n终H−1，奇n终H−2，接另一半首M分别单爻/双爻；再复制取反，达到下界。实际JS n=1..12的二序列分布、唯一性、对宫、理论总数与单边数全部通过，m=1..5所有682有序异奇偶端点对路径测试通过。n=3二者均10；n=4延拓24而最优16；n=6延拓116而最优64，另有64条单变边且32错对宫的构造。故三爻最优性不能自动外推，不由数学结构推断古人采用Gray序、自然动力学、预测或南北半球适用。无原页、软件规则案例私人他仓不改；完整历史NEXT机器继承未逐项语义重审。",
+  "next": "B696优先Q0081/Q0082比较实际历史先天六十四卦圆图与B695明确的二进制延拓（先核图及爻位编号），再检验错综、十二消息卦或对称性对最优圆序的约束；若无新证按B660轮转Q0085河洛空间/Q0087地中测影，不重复穷举。Q0001/Q0005待杨胜祥全文、韩国抄本观梅集及明代书目原页；Q0002待闻见录及同话录原页；Q0064–0066待革节巵言原页、地方用历、马伟华2015及简仪正文。Q0075/0079、Q0089、Q0077/0084、四P0、Q0043/0056、Q0009、Q0012/0052/0072及完整历史NEXT、软件冻结保留。"
+}

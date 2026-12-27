@@ -1,0 +1,962 @@
+{
+  "schema": "MH-late-chapters-image-collation-v1",
+  "batch": "B952",
+  "status": "principal_passages_checked_with_open_readings",
+  "summary": "B952三册官讼、坟墓六段26列及结语接缝完成，另核文明两段6列。非惟／非為分存，庆应墓仅两关系明列，10个局部疑槽及全训点未决。",
+  "recovery": {
+    "protocol": "R1 + R5 local PASS",
+    "baseline_push_success": [
+      52053722205,
+      52053722247
+    ],
+    "open_pr": 0,
+    "previous_partial": "docs/research/B952-HANDOFF-AND-BRANCH-PHASE-SAMPLING-20261227.md",
+    "previous_note_blob": "13d8763c73cf51234ff63689c813569e4839c809",
+    "startup": "按重发启动语恢复，未推断单轮异常。"
+  },
+  "coverage": {
+    "required_passages": 6,
+    "supplemental_passages": 2,
+    "target_pages": 6,
+    "supplemental_pages": 2,
+    "keio_comparison_pages": [
+      21,
+      22,
+      29
+    ],
+    "principal_columns": 32,
+    "principal_positions": 624,
+    "unresolved_working_slots": 10,
+    "full_annotation_transcription": false
+  },
+  "witnesses": [
+    {
+      "id": "MH-S-2418",
+      "images": [
+        "f0",
+        "f1"
+      ],
+      "columns": [
+        {
+          "at": "44L04",
+          "kind": "heading",
+          "text": "官訟占第十六"
+        },
+        {
+          "at": "44L05",
+          "kind": "官訟",
+          "text": "凡占官訟以體為求卦之人用為對訟之人與官訟"
+        },
+        {
+          "at": "44L06",
+          "kind": "官訟",
+          "text": "之應體卦宜旺及宜尅用用卦宜衰及宜生體故體"
+        },
+        {
+          "at": "44L07",
+          "kind": "官訟",
+          "text": "尅用者己勝人用剋體者人勝己體生用非惟失理"
+        },
+        {
+          "at": "44L08",
+          "kind": "官訟",
+          "text": "或因官而有所喪用生體不止得理或因訟而有所"
+        },
+        {
+          "at": "44L09",
+          "kind": "官訟",
+          "text": "成體用比和官訟最吉非止扶協之力必有和動之"
+        },
+        {
+          "at": "44L10",
+          "kind": "官訟",
+          "text": "義"
+        },
+        {
+          "at": "44L11",
+          "kind": "heading",
+          "text": "墳墓占第十七"
+        },
+        {
+          "at": "44L12",
+          "kind": "墳墓",
+          "text": "凡占墳墓以體為主用為墳墓體尅用宜葬之　用"
+        },
+        {
+          "at": "45R01",
+          "kind": "墳墓",
+          "text": "尅體必葬之凶體生用葬之主冷退有損後人用生"
+        },
+        {
+          "at": "45R02",
+          "kind": "墳墓",
+          "text": "體葬之主興進有益後嗣體用比和斯為吉地大宜"
+        },
+        {
+          "at": "45R03",
+          "kind": "墳墓",
+          "text": "安葬葬之吉昌"
+        },
+        {
+          "at": "45R04",
+          "kind": "next_start",
+          "text": "右體用之訣"
+        }
+      ],
+      "principal_column_counts": [
+        6,
+        4
+      ],
+      "principal_position_counts": [
+        101,
+        65
+      ],
+      "exact_formula_positions": {
+        "官訟": {
+          "体克用": [
+            40
+          ],
+          "用克体": [
+            47
+          ],
+          "体生用": [
+            54
+          ],
+          "用生体": [
+            68
+          ],
+          "体用比和": [
+            82
+          ]
+        },
+        "墳墓": {
+          "体克用": [
+            13
+          ],
+          "用克体": [
+            19
+          ],
+          "体生用": [
+            26
+          ],
+          "用生体": [
+            38
+          ],
+          "体用比和": [
+            50
+          ]
+        }
+      }
+    },
+    {
+      "id": "MH-S-2416",
+      "images": [
+        "f3",
+        "f6"
+      ],
+      "columns": [
+        {
+          "at": "44L04",
+          "kind": "heading",
+          "text": "官訟占第十六"
+        },
+        {
+          "at": "44L05",
+          "kind": "官訟",
+          "text": "凡占官訟以體為求卦之人用為對訟之人與官訟"
+        },
+        {
+          "at": "44L06",
+          "kind": "官訟",
+          "text": "之應體卦宜旺及宜尅用用卦宜衰及宜生體故體"
+        },
+        {
+          "at": "44L07",
+          "kind": "官訟",
+          "text": "尅用者己勝人用剋體者人勝己體生用非惟失理"
+        },
+        {
+          "at": "44L08",
+          "kind": "官訟",
+          "text": "或因官而有所喪用生體不止得理或因訟而有所"
+        },
+        {
+          "at": "44L09",
+          "kind": "官訟",
+          "text": "成體用比和官訟最吉非止扶協之力必有和動之"
+        },
+        {
+          "at": "44L10",
+          "kind": "官訟",
+          "text": "義"
+        },
+        {
+          "at": "44L11",
+          "kind": "heading",
+          "text": "墳墓占第十七"
+        },
+        {
+          "at": "44L12",
+          "kind": "墳墓",
+          "text": "凡占墳墓以體為主用為墳墓體尅用宜葬之　用"
+        },
+        {
+          "at": "45R01",
+          "kind": "墳墓",
+          "text": "尅體必葬之凶體生用葬之主冷退有損後人用生"
+        },
+        {
+          "at": "45R02",
+          "kind": "墳墓",
+          "text": "體葬之主興進有益後嗣體用比和斯為吉地大宜"
+        },
+        {
+          "at": "45R03",
+          "kind": "墳墓",
+          "text": "安葬葬之吉昌"
+        },
+        {
+          "at": "45R04",
+          "kind": "next_start",
+          "text": "右體用之訣"
+        }
+      ],
+      "principal_column_counts": [
+        6,
+        4
+      ],
+      "principal_position_counts": [
+        101,
+        65
+      ],
+      "exact_formula_positions": {
+        "官訟": {
+          "体克用": [
+            40
+          ],
+          "用克体": [
+            47
+          ],
+          "体生用": [
+            54
+          ],
+          "用生体": [
+            68
+          ],
+          "体用比和": [
+            82
+          ]
+        },
+        "墳墓": {
+          "体克用": [
+            13
+          ],
+          "用克体": [
+            19
+          ],
+          "体生用": [
+            26
+          ],
+          "用生体": [
+            38
+          ],
+          "体用比和": [
+            50
+          ]
+        }
+      }
+    },
+    {
+      "id": "MH-S-0036",
+      "images": [
+        "f8",
+        "f9"
+      ],
+      "columns": [
+        {
+          "at": "35L08",
+          "kind": "heading",
+          "text": "官訟占第十七"
+        },
+        {
+          "at": "35L09",
+          "kind": "官訟",
+          "text": "凡占官訟以体爲求卦之人用爲對訟之与官訟之應体卦宜"
+        },
+        {
+          "at": "35L10",
+          "kind": "官訟",
+          "text": "旺及宜克用〻卦宜衰及宜生体故体克用者己勝人用克体"
+        },
+        {
+          "at": "36R01",
+          "kind": "官訟",
+          "text": "者人勝己体生用非惟失理或因官而有所喪用生体不止得"
+        },
+        {
+          "at": "36R02",
+          "kind": "官訟",
+          "text": "理或因訟而有所成体用比和官訟最上"
+        },
+        {
+          "at": "36R03",
+          "kind": "heading",
+          "text": "墳墓占第十八"
+        },
+        {
+          "at": "36R04",
+          "kind": "墳墓",
+          "text": "凡占墳墓以体爲主用爲墳墓体克用宜葬之主興進有益后"
+        },
+        {
+          "at": "36R05",
+          "kind": "墳墓",
+          "text": "嗣体用比和斯爲吉地大宜安葬之吉昌"
+        },
+        {
+          "at": "36R06",
+          "kind": "next_start",
+          "text": "右体用之訣"
+        }
+      ],
+      "principal_column_counts": [
+        4,
+        2
+      ],
+      "principal_position_counts": [
+        88,
+        40
+      ],
+      "exact_formula_positions": {
+        "官訟": {
+          "体克用": [
+            39
+          ],
+          "用克体": [
+            46
+          ],
+          "体生用": [
+            53
+          ],
+          "用生体": [
+            67
+          ],
+          "体用比和": [
+            81
+          ]
+        },
+        "墳墓": {
+          "体克用": [
+            13
+          ],
+          "用克体": [],
+          "体生用": [],
+          "用生体": [],
+          "体用比和": [
+            26
+          ]
+        }
+      }
+    },
+    {
+      "id": "MH-S-0004",
+      "images": [
+        "f10"
+      ],
+      "columns": [
+        {
+          "at": "73C11",
+          "kind": "heading",
+          "text": "官訟占第十七"
+        },
+        {
+          "at": "73C12",
+          "kind": "官訟",
+          "text": "占官訟。以體為主。用為對辭之人。與官訟之應。體卦宜旺。用卦宜衰。體宜用生。不宜生"
+        },
+        {
+          "at": "74C01",
+          "kind": "官訟",
+          "text": "用。用宜生體。不宜尅體。是故體尅用者。己勝人。用尅體者。人勝己。體生用。非為失理。"
+        },
+        {
+          "at": "74C02",
+          "kind": "官訟",
+          "text": "或因官有所喪。用生體。不止得理。或因訟有所得。體用比和。官訟最吉。非但扶持之"
+        },
+        {
+          "at": "74C03",
+          "kind": "官訟",
+          "text": "力。必有主和之義。"
+        },
+        {
+          "at": "74C04",
+          "kind": "heading",
+          "text": "墳墓占第十八"
+        },
+        {
+          "at": "74C05",
+          "kind": "墳墓",
+          "text": "占墳墓。以體為主。用為墳墓。體尅用。葬之吉。用尅體。葬之凶。體生用。葬之主冷退。用生"
+        },
+        {
+          "at": "74C06",
+          "kind": "墳墓",
+          "text": "體。葬之主興隆。有蔭益後嗣。體用比和。永為吉地。大宜安葬。葬之吉昌。"
+        },
+        {
+          "at": "74C07",
+          "kind": "next_start",
+          "text": "右用體之訣"
+        }
+      ],
+      "principal_column_counts": [
+        4,
+        2
+      ],
+      "principal_position_counts": [
+        104,
+        60
+      ],
+      "exact_formula_positions": {
+        "官訟": {
+          "体克用": [
+            45
+          ],
+          "用克体": [
+            52
+          ],
+          "体生用": [
+            59
+          ],
+          "用生体": [
+            72
+          ],
+          "体用比和": [
+            85
+          ]
+        },
+        "墳墓": {
+          "体克用": [
+            12
+          ],
+          "用克体": [
+            18
+          ],
+          "体生用": [
+            24
+          ],
+          "用生体": [
+            32
+          ],
+          "体用比和": [
+            45
+          ]
+        }
+      }
+    }
+  ],
+  "uncertainties": [
+    {
+      "at": "35L09.17",
+      "working": "与",
+      "alternatives": "与形或合写，不能径补人",
+      "why": "之下独立一位似与，未见另一个人。句法和墨笔层级仍待解释。",
+      "accepted_reading": null
+    },
+    {
+      "at": "35L10.6",
+      "working": "〻",
+      "alternatives": "重文、之或记号，未展开",
+      "why": "用下短折横点，旧稿径作之。",
+      "accepted_reading": null
+    },
+    {
+      "at": "35L10.18",
+      "working": "者",
+      "alternatives": "者或未定",
+      "why": "上部残，己与其前字各占一位。",
+      "accepted_reading": null
+    },
+    {
+      "at": "35L10.20",
+      "working": "勝",
+      "alternatives": "勝或未定",
+      "why": "中下部有纸损及细字。",
+      "accepted_reading": null
+    },
+    {
+      "at": "35L10.22",
+      "working": "用",
+      "alternatives": "用或未定",
+      "why": "上界纸损，右竖与下克仍可定位。",
+      "accepted_reading": null
+    },
+    {
+      "at": "36R01.18",
+      "working": "喪",
+      "alternatives": "喪或未定",
+      "why": "所下残形与29左5或喪后半部可比，整字未全。",
+      "accepted_reading": null
+    },
+    {
+      "at": "36R01.20",
+      "working": "生",
+      "alternatives": "生或未定",
+      "why": "用与体之间损笔。",
+      "accepted_reading": null
+    },
+    {
+      "at": "36R01.22",
+      "working": "不",
+      "alternatives": "不或未定",
+      "why": "止上残笔，存位。",
+      "accepted_reading": null
+    },
+    {
+      "at": "36R02.15",
+      "working": "最",
+      "alternatives": "最或未定",
+      "why": "耳与弯钩同21左10取決的取部相近，最优先，上部写法未定。",
+      "accepted_reading": null
+    },
+    {
+      "at": "36R04.20",
+      "working": "興",
+      "alternatives": "興略、具形或其形，旧身候选暂降",
+      "why": "左斜、内框、长横与下两笔，和22左6興及35右其形比较。22左6中部更繁，不能只凭后本同词补。",
+      "accepted_reading": null
+    }
+  ],
+  "policy": [
+    "物理页/画布从1计，L左半、R右半、C整页，列从右向左，题、接缝不计主文。工作转写不等摹字。题号略体以第标，己已依义，常用异体酌归一。两刊44左7己形近已，尅剋按可见右旁分记，非原雕字形定本。",
+    "字位排除全角空位及圈点，含未决槽。〻只占一个图位不展开。工作疑读以uncertainties覆盖columns字段，不得仅取正文作定本。关系位置在两段各自拼接文中从1计，仅体/體与克/尅/剋归一。明列检索不等同全部语义。",
+    "庆应35左9對訟旁墨字、35左10勝侧残墨、36右1惟旁ナリ形、右2上旁朱笔、右4墳墓旁フン/ホ形、右5葬下短画与レ形、昌旁ナリ形另层。斯与昌明见。训点、朱墨全部释读和写手未审定。"
+  ],
+  "review": [
+    "主审从四册目标返图分别目验，另一路逐图独立校两刊与文明，另一路独立校庆应。分阅均为模型复读，非外聘专家或盲法。旧阶段稿可见，不充作本次图验。",
+    "两刊四个源图摘要与分阅记录分别核同。两刊、文明两篇逐列与分阅工作稿对照相合。庆应以纸损和独立复读分歧留槽，主审回裁复看。庆应36首次全幅输出受限，单图重显后才计。",
+    "取图变化为本次馆方接口返回实际字节。九州manifest的max与本次full路径并列。庆应21按manifest为021-2，猜号021失败未作证。文明原PDF232页由既登记转存取得。"
+  ],
+  "corrections": [
+    "B135–137的摘要“有所失”不能替代原字，旧最上保留为暂读。阶段稿“對訟之人”“之卦”“自己”及“主身”依新图修订或降为疑读。",
+    "文明前稿蔭／陰疑槽由原页艹形改作蔭，圈点处理与字形分开。B944七标题按20261226补核记录继承，不复计。"
+  ],
+  "comparison": {
+    "體生用": [
+      "两刊与庆应非惟失理，或因官而有所喪",
+      "文明非為失理，或因官有所喪。非為是否讹字未判，亦不等同必得理。"
+    ],
+    "用生體": [
+      "两刊、庆应得理外接或因訟而有所成",
+      "文明或因訟有所得。成、得不硬等同。"
+    ],
+    "比和": [
+      "两刊扶協与和動",
+      "庆应止上",
+      "文明扶持与主和。不可据主和倒改和動。"
+    ],
+    "墓": [
+      "两刊用生體后接興進及後嗣",
+      "庆应体克用后见主□進有益后嗣，未明列用克体、体生用、用生体。无从按别本移动归属。",
+      "文明用生體接興隆与蔭益後嗣"
+    ]
+  },
+  "assets": {
+    "files": {
+      "f0": {
+        "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000044/full/full/0/default.jpg",
+        "bytes": 2849950,
+        "sha256": "5e199aed4c2b04ad8eb3533f85be2fbd9928efa22160af5cd612b85ef6f82698",
+        "manifest": "f5",
+        "physical": 44,
+        "canvas": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/44",
+        "download_wh": [
+          7321,
+          5381
+        ],
+        "canvas_wh": [
+          7321,
+          5381
+        ],
+        "declared_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000044/full/full/0/default.jpg"
+      },
+      "f1": {
+        "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000045/full/full/0/default.jpg",
+        "bytes": 2379844,
+        "sha256": "23fb939661b120082f00c4435ac74d5ed4654a8038d553f74cf07513a6e5930e",
+        "manifest": "f5",
+        "physical": 45,
+        "canvas": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/45",
+        "download_wh": [
+          7305,
+          5381
+        ],
+        "canvas_wh": [
+          7305,
+          5381
+        ],
+        "declared_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000045/full/full/0/default.jpg"
+      },
+      "f2": {
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/7390498.json",
+        "bytes": 46694,
+        "sha256": "b8e6f30eb8d5cd84dc8bf5a1bd7b66cb31a777b25aa6868373dd69beea998627",
+        "canvases": 46
+      },
+      "f3": {
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330452.tiff/full/full/0/default.jpg",
+        "bytes": 5971868,
+        "sha256": "dc8f9d312bf5a834d69e28751fba996a1f4aeee2693e10f04fdeb39c174ebeb4",
+        "manifest": "f2",
+        "physical": 44,
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p44",
+        "download_wh": [
+          6592,
+          4672
+        ],
+        "canvas_wh": [
+          6592,
+          4672
+        ],
+        "declared_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330452.tiff/full/max/0/default.jpg"
+      },
+      "f4": {
+        "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+        "bytes": 9785627,
+        "sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+        "pdf_pages": 41
+      },
+      "f5": {
+        "url": "https://dl.ndl.go.jp/api/iiif/14488297/manifest.json",
+        "bytes": 28483,
+        "sha256": "a8aab226a46257d90d99fdfebde4e4e2ecde98ed75f2324af8ed58a54d207952",
+        "canvases": 47
+      },
+      "f6": {
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330453.tiff/full/full/0/default.jpg",
+        "bytes": 6117194,
+        "sha256": "5abef60dd64606c4d1d1f49ed0e330db0c48b5caf011a1d784984ee3fd5105d6",
+        "manifest": "f2",
+        "physical": 45,
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p45",
+        "download_wh": [
+          6592,
+          4672
+        ],
+        "canvas_wh": [
+          6592,
+          4672
+        ],
+        "declared_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330453.tiff/full/max/0/default.jpg"
+      },
+      "f7": {
+        "url": "https://dcollections.lib.keio.ac.jp/sites/default/files/iiif/KAN/132X-32_4-1/manifest.json",
+        "bytes": 31993,
+        "sha256": "d6cff102a303c105f9aceabf01522cf20faac5e599dcf33b3308671ecc58c580",
+        "canvases": 41
+      },
+      "f8": {
+        "url": "https://iiif.lib.keio.ac.jp/iipsrv/KAN/132X-32_4-1/tif/035.tif/full/full/0/default.jpg",
+        "bytes": 4222813,
+        "sha256": "46160a3b57a59d5a3c6917ecc3d994a6700b7d7f877e8f295ed937b38b93490d",
+        "manifest": "f7",
+        "physical": 35,
+        "canvas": "https://dcollections.lib.keio.ac.jp/sites/default/files/iiif/KAN/132X-32_4-1/page35",
+        "download_wh": [
+          4501,
+          3252
+        ],
+        "canvas_wh": [
+          3800,
+          2933
+        ],
+        "declared_url": "https://iiif.lib.keio.ac.jp/iipsrv/KAN/132X-32_4-1/tif/035.tif/full/full/0/default.jpg"
+      },
+      "f9": {
+        "url": "https://iiif.lib.keio.ac.jp/iipsrv/KAN/132X-32_4-1/tif/036.tif/full/full/0/default.jpg",
+        "bytes": 3794966,
+        "sha256": "b1749188ef73e527c1463b3955970f6b5df15f618e8d88f23e76f2c40f4060fa",
+        "manifest": "f7",
+        "physical": 36,
+        "canvas": "https://dcollections.lib.keio.ac.jp/sites/default/files/iiif/KAN/132X-32_4-1/page36",
+        "download_wh": [
+          4501,
+          3252
+        ],
+        "canvas_wh": [
+          3800,
+          2933
+        ],
+        "declared_url": "https://iiif.lib.keio.ac.jp/iipsrv/KAN/132X-32_4-1/tif/036.tif/full/full/0/default.jpg"
+      },
+      "f10": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_梅花易數.pdf",
+        "bytes": 5621631,
+        "sha256": "af608094ab11ae209eae91a9365565e7c9cff604aac3da5e753e04d1cc4598c0",
+        "pdf_pages": 232
+      },
+      "f11": {
+        "url": "https://iiif.lib.keio.ac.jp/iipsrv/KAN/132X-32_4-1/tif/021-2.tif/full/full/0/default.jpg",
+        "bytes": 4142654,
+        "sha256": "b18098a210a0e3f94beb6d1b8bcc8facedf2b93c03cac634eba89ee5236fae13",
+        "manifest": "f7",
+        "physical": 21,
+        "canvas": "https://dcollections.lib.keio.ac.jp/sites/default/files/iiif/KAN/132X-32_4-1/page21",
+        "download_wh": [
+          4501,
+          3252
+        ],
+        "canvas_wh": [
+          3800,
+          2933
+        ],
+        "declared_url": "https://iiif.lib.keio.ac.jp/iipsrv/KAN/132X-32_4-1/tif/021-2.tif/full/full/0/default.jpg"
+      },
+      "f12": {
+        "url": "https://iiif.lib.keio.ac.jp/iipsrv/KAN/132X-32_4-1/tif/022.tif/full/full/0/default.jpg",
+        "bytes": 4145896,
+        "sha256": "aa954bdc589146ab11f5babd7d87fde4f581194bcea4961c3de707dba845617d",
+        "manifest": "f7",
+        "physical": 22,
+        "canvas": "https://dcollections.lib.keio.ac.jp/sites/default/files/iiif/KAN/132X-32_4-1/page22",
+        "download_wh": [
+          4501,
+          3252
+        ],
+        "canvas_wh": [
+          3800,
+          2933
+        ],
+        "declared_url": "https://iiif.lib.keio.ac.jp/iipsrv/KAN/132X-32_4-1/tif/022.tif/full/full/0/default.jpg"
+      },
+      "f13": {
+        "url": "https://iiif.lib.keio.ac.jp/iipsrv/KAN/132X-32_4-1/tif/029.tif/full/full/0/default.jpg",
+        "bytes": 3908689,
+        "sha256": "75185793d54046fd3124648126e6e5e97f4ee780da1201193636feebbc5feea4",
+        "manifest": "f7",
+        "physical": 29,
+        "canvas": "https://dcollections.lib.keio.ac.jp/sites/default/files/iiif/KAN/132X-32_4-1/page29",
+        "download_wh": [
+          4501,
+          3252
+        ],
+        "canvas_wh": [
+          3800,
+          2933
+        ],
+        "declared_url": "https://iiif.lib.keio.ac.jp/iipsrv/KAN/132X-32_4-1/tif/029.tif/full/full/0/default.jpg"
+      }
+    },
+    "views": {
+      "n44": {
+        "source": "f0",
+        "xywh": [
+          1280,
+          1420,
+          1800,
+          3110
+        ],
+        "display_width": 1100,
+        "view_sha256": "a245f6541c22d755a188cfb0f74652a62603d74cb0a5513cb1c1740f7b4ba58b"
+      },
+      "n45": {
+        "source": "f1",
+        "xywh": [
+          5060,
+          1370,
+          768,
+          3070
+        ],
+        "display_width": 490,
+        "view_sha256": "7d95294f97956328f676de188505cd7900a4c531bbeccbeeba795e7d149fcd0a"
+      },
+      "q44": {
+        "source": "f3",
+        "xywh": [
+          820,
+          620,
+          1980,
+          3690
+        ],
+        "display_width": 1020,
+        "view_sha256": "f15de40142b9b452bd373040a283d14782921293c73c8b1eed9826bac0d950d3"
+      },
+      "q45": {
+        "source": "f6",
+        "xywh": [
+          5050,
+          690,
+          1025,
+          3650
+        ],
+        "display_width": 506,
+        "view_sha256": "3848c9ba1a0b785cca6e0b5ed7b99b0126ab839d719a512aebf201aa5baa7140"
+      },
+      "k35": {
+        "source": "f8",
+        "xywh": [
+          105,
+          310,
+          760,
+          2820
+        ],
+        "display_width": 580,
+        "view_sha256": "9218234ca35fb769e4b16296b12b655dc78ed41896b3a74624eb987e7efdc208"
+      },
+      "k36": {
+        "source": "f9",
+        "xywh": [
+          2960,
+          310,
+          1450,
+          2815
+        ],
+        "display_width": 960,
+        "view_sha256": "0372e038075b0e7b00794f252b29f4f6d4f7568b1435272c77ee82735e666fa5"
+      },
+      "qfix": {
+        "source": "f3",
+        "xywh": [
+          1430,
+          2340,
+          350,
+          1785
+        ],
+        "display_width": 246,
+        "view_sha256": "7550da36943f7832e82d369f114f891f00888f47bb0f5e7695772ef206cc0266"
+      },
+      "nfix": {
+        "source": "f0",
+        "xywh": [
+          1925,
+          2790,
+          332,
+          1580
+        ],
+        "display_width": 245,
+        "view_sha256": "1ac42cdda73590b59cf7698d11205dd53196cbf5cd8e4606fe538c6bc8e77981"
+      },
+      "k21": {
+        "source": "f11",
+        "xywh": [
+          115,
+          335,
+          405,
+          560
+        ],
+        "display_width": 290,
+        "view_sha256": "6e0e3a43380611241c1dc47577c8c8d75d47e5e2443896ca0fb4934fa390f7c2"
+      },
+      "k22": {
+        "source": "f12",
+        "xywh": [
+          936,
+          970,
+          302,
+          510
+        ],
+        "display_width": 300,
+        "view_sha256": "9fef6cfcee978da25d993882b4d06d24d640aecb13a99570c89d4f03104dda41"
+      },
+      "k29": {
+        "source": "f13",
+        "xywh": [
+          1110,
+          1710,
+          260,
+          820
+        ],
+        "display_width": 230,
+        "view_sha256": "9282c35da68ee126e74bf8f2cd224c0a44eaf02aa3dc05512daf7b2a8f234ac8"
+      },
+      "k36a": {
+        "source": "f9",
+        "xywh": [
+          3710,
+          1770,
+          492,
+          455
+        ],
+        "display_width": 420,
+        "view_sha256": "1b80a2b9eb78140333fcfd2f7435132f2155c0ae2facf77f91cd0c097eacd573"
+      },
+      "k36b": {
+        "source": "f9",
+        "xywh": [
+          3480,
+          2190,
+          207,
+          615
+        ],
+        "display_width": 210,
+        "view_sha256": "80fa5184e0d9fd060fa5ae2a14c3a995173f4fae004e1127f459b87a56b45ae9"
+      },
+      "k36c": {
+        "source": "f9",
+        "xywh": [
+          4010,
+          1970,
+          344,
+          1110
+        ],
+        "display_width": 250,
+        "view_sha256": "0e635340c34cc04ca40c66d97b61c6a1748db3ac5a5ded17e221ea9096fade05"
+      }
+    },
+    "view_policy": "实见图。裁区左上原点、像素，适用于返图尺寸。ImageMagick -crop WxH+X+Y +repage -resize 宽x，视图摘要仅标识本次临时 PNG，跨环境以源文件摘要和图位为准。未入库图档。",
+    "pdf_views": {
+      "f10": {
+        "physical": [
+          73,
+          74
+        ],
+        "zero_based": [
+          72,
+          73
+        ],
+        "printed": [
+          19,
+          20
+        ],
+        "command": "pdftoppm -f 73 -l 74 -scale-to 1720 -png",
+        "view_sha256": [
+          "0bab9d294f872223d6fb06c7e4ba5f207d6d09567bc18338a93906d27a736e78",
+          "96c47d8799186d74c1942e279dd98ff3bf72f37b79f881e7e96b349693f4c39b"
+        ],
+        "detail": "物理74，300 dpi，x755 y605 w158 h285，最近邻放大3倍，蔭上有艹",
+        "detail_sha256": "6d12b842c582bfb3a66e15a2509ff3d570b9435169e75924a7dc9ad1c2080f50"
+      },
+      "f4": "41页PDF只作身份和字形对照。35、36内嵌1441×1041。主读采用 f8、f9 返图4501×3252，勿按manifest的3800×2933剪裁。"
+    }
+  },
+  "recorded_on": "2026-12-27",
+  "timezone": "Asia/Shanghai",
+  "baseline": {
+    "head": "3a5e43ba962768985406950abbfd97946c1d93e1",
+    "tree": "0687de06c05b9277b84150a68a79db97198cb982",
+    "previous": "docs/DISEASE-THREE-WITNESS-COLLATION-B951.json"
+  },
+  "ledger": {
+    "sources": [
+      "MH-S-2418",
+      "MH-S-2416",
+      "MH-S-0036",
+      "MH-S-0004"
+    ],
+    "questions": [
+      "MH-Q-0017",
+      "MH-Q-0039",
+      "MH-Q-0001"
+    ],
+    "mode": "append progress_B952 only",
+    "new_rules": 0,
+    "new_sources": 0,
+    "new_questions": 0,
+    "new_cases": 0,
+    "new_historical_pages": 0,
+    "new_independent_lineages": 0,
+    "software_changed": false
+  },
+  "next": "B953 单独核四册结语全文、尾题与接缝。依两刊45右4起、庆应36右6起、文明物理74列7起实读，复核姑／結／始及章、占计数、九州纪年墨迹。用B938–944和文明七题追加回执核重题与同号，不从末号推篇数或谱系。庆应尾题后另行查人年与当年、八六取余。B952十槽、B951十八槽、B950四槽、B949小符、B948十七区、全训点、四P0和历史未决保留。文明七标题已定位，软件冻结。"
+}

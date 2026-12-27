@@ -1,0 +1,1202 @@
+{
+  "schema": "meihua-dipper-observation-scope-b113",
+  "date": "2026-12-11",
+  "base": "5a7910dbb7a2fd6be4ca214c7d4586d23cf93890",
+  "previousCI": {
+    "run": 48744781308,
+    "conclusion": "success"
+  },
+  "evidence": {
+    "primaryTranscriptions": [
+      "turn665276view0 L11",
+      "turn507125view1 L150",
+      "turn215683view0 L5",
+      "turn479886view0 L169–173",
+      "turn507125view0 L215–223",
+      "turn479886view2 L387–399",
+      "turn557554view3 L455–468,489–499"
+    ],
+    "external": [
+      "turn557554view0 L71–79",
+      "turn683652view1 L36–44",
+      "turn507125view4 L46–48",
+      "turn683652view3 L305–328"
+    ],
+    "notes": "无新增原书影像。淮南子斗指子检索摘要可见，但本轮直接打开未取得该目标正文，不能计入已核。"
+  },
+  "historical": [
+    {
+      "id": "H1",
+      "finding": "鶡冠子环流将四方与四季并列，该句无时刻或纬度；不把天下解释为现代地球全球。",
+      "source": "MH-S-0167"
+    },
+    {
+      "id": "H2",
+      "finding": "史记正文三建以不同部位和昏/夜半/平旦对应，孟康以同一寅建解释；方位映射不能脱离参照。古文未给现代太阳高度定义，不能据此判梅花起卦时基。",
+      "source": "MH-S-0056"
+    },
+    {
+      "id": "H3",
+      "finding": "同一恒星日内地平位置变化；岁差改变历元赤经赤纬，须另用适当星历转换，不能直接加岁差常数。",
+      "source": "MH-S-0171"
+    }
+  ],
+  "commentary": [
+    {
+      "image": "离大腹",
+      "zhu": "坤腹有容、乾成离、阳大、内虚外坚，使用卦变与结构；并有井瓮等用途。",
+      "other": "周易集说形态解释及项氏疾证解释，后者不作医学依据。",
+      "refs": [
+        "turn479886view0 L169–173",
+        "turn479886view2 L387–399"
+      ]
+    },
+    {
+      "image": "兑毁折",
+      "zhu": "阴见阳毁、阴升阳折；卦爻例及秋季刑杀不同层。",
+      "other": "周易集说秋气摇落及张载上柔折，传统语境对照。",
+      "refs": [
+        "turn507125view0 L216–218",
+        "turn557554view3 L460–468"
+      ]
+    }
+  ],
+  "formal": {
+    "epoch": "J2000 fixed coordinate ideal horizon",
+    "stars": [
+      {
+        "name": "Dubhe",
+        "raDeg": 165.93208333333334,
+        "decDeg": 61.75083333333333
+      },
+      {
+        "name": "Merak",
+        "raDeg": 165.4604166666667,
+        "decDeg": 56.3825
+      },
+      {
+        "name": "Phecda",
+        "raDeg": 178.45749999999998,
+        "decDeg": 53.69472222222222
+      },
+      {
+        "name": "Megrez",
+        "raDeg": 183.85666666666668,
+        "decDeg": 57.0325
+      },
+      {
+        "name": "Alioth",
+        "raDeg": 193.50708333333336,
+        "decDeg": 55.959722222222226
+      },
+      {
+        "name": "Mizar",
+        "raDeg": 200.98125,
+        "decDeg": 54.92527777777777
+      },
+      {
+        "name": "Alkaid",
+        "raDeg": 206.885,
+        "decDeg": 49.31333333333333
+      }
+    ],
+    "thresholds": {
+      "allCircumpolarNorth": 40.68666666666667,
+      "allNeverRiseSouth": -40.68666666666667,
+      "firstNeverRiseSouth": -28.249166666666667,
+      "note": "严格地平上/下，等号为相切；J2000理想地平，不含折射、地形、光照、星体自行或古历元转换。"
+    },
+    "extrema": [
+      {
+        "lat": -60,
+        "stars": [
+          {
+            "name": "Dubhe",
+            "upper": -31.750833333333333,
+            "lower": -88.24916666666667,
+            "status": "never_rises"
+          },
+          {
+            "name": "Merak",
+            "upper": -26.382499999999993,
+            "lower": -86.3825,
+            "status": "never_rises"
+          },
+          {
+            "name": "Phecda",
+            "upper": -23.694722222222225,
+            "lower": -83.69472222222223,
+            "status": "never_rises"
+          },
+          {
+            "name": "Megrez",
+            "upper": -27.0325,
+            "lower": -87.0325,
+            "status": "never_rises"
+          },
+          {
+            "name": "Alioth",
+            "upper": -25.959722222222226,
+            "lower": -85.95972222222223,
+            "status": "never_rises"
+          },
+          {
+            "name": "Mizar",
+            "upper": -24.92527777777778,
+            "lower": -84.92527777777778,
+            "status": "never_rises"
+          },
+          {
+            "name": "Alkaid",
+            "upper": -19.313333333333333,
+            "lower": -79.31333333333333,
+            "status": "never_rises"
+          }
+        ],
+        "always": 0,
+        "never": 7
+      },
+      {
+        "lat": -45,
+        "stars": [
+          {
+            "name": "Dubhe",
+            "upper": -16.750833333333333,
+            "lower": -73.24916666666667,
+            "status": "never_rises"
+          },
+          {
+            "name": "Merak",
+            "upper": -11.382499999999993,
+            "lower": -78.6175,
+            "status": "never_rises"
+          },
+          {
+            "name": "Phecda",
+            "upper": -8.694722222222225,
+            "lower": -81.30527777777777,
+            "status": "never_rises"
+          },
+          {
+            "name": "Megrez",
+            "upper": -12.032499999999999,
+            "lower": -77.9675,
+            "status": "never_rises"
+          },
+          {
+            "name": "Alioth",
+            "upper": -10.959722222222226,
+            "lower": -79.04027777777777,
+            "status": "never_rises"
+          },
+          {
+            "name": "Mizar",
+            "upper": -9.92527777777778,
+            "lower": -80.07472222222222,
+            "status": "never_rises"
+          },
+          {
+            "name": "Alkaid",
+            "upper": -4.313333333333333,
+            "lower": -85.68666666666667,
+            "status": "never_rises"
+          }
+        ],
+        "always": 0,
+        "never": 7
+      },
+      {
+        "lat": -40,
+        "stars": [
+          {
+            "name": "Dubhe",
+            "upper": -11.750833333333333,
+            "lower": -68.24916666666667,
+            "status": "never_rises"
+          },
+          {
+            "name": "Merak",
+            "upper": -6.382499999999993,
+            "lower": -73.6175,
+            "status": "never_rises"
+          },
+          {
+            "name": "Phecda",
+            "upper": -3.694722222222225,
+            "lower": -76.30527777777777,
+            "status": "never_rises"
+          },
+          {
+            "name": "Megrez",
+            "upper": -7.032499999999999,
+            "lower": -72.9675,
+            "status": "never_rises"
+          },
+          {
+            "name": "Alioth",
+            "upper": -5.959722222222226,
+            "lower": -74.04027777777777,
+            "status": "never_rises"
+          },
+          {
+            "name": "Mizar",
+            "upper": -4.925277777777779,
+            "lower": -75.07472222222222,
+            "status": "never_rises"
+          },
+          {
+            "name": "Alkaid",
+            "upper": 0.6866666666666674,
+            "lower": -80.68666666666667,
+            "status": "rises_sets"
+          }
+        ],
+        "always": 0,
+        "never": 6
+      },
+      {
+        "lat": -35,
+        "stars": [
+          {
+            "name": "Dubhe",
+            "upper": -6.750833333333333,
+            "lower": -63.24916666666667,
+            "status": "never_rises"
+          },
+          {
+            "name": "Merak",
+            "upper": -1.3824999999999932,
+            "lower": -68.6175,
+            "status": "never_rises"
+          },
+          {
+            "name": "Phecda",
+            "upper": 1.3052777777777749,
+            "lower": -71.30527777777777,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Megrez",
+            "upper": -2.032499999999999,
+            "lower": -67.9675,
+            "status": "never_rises"
+          },
+          {
+            "name": "Alioth",
+            "upper": -0.9597222222222257,
+            "lower": -69.04027777777777,
+            "status": "never_rises"
+          },
+          {
+            "name": "Mizar",
+            "upper": 0.07472222222222058,
+            "lower": -70.07472222222222,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Alkaid",
+            "upper": 5.686666666666667,
+            "lower": -75.68666666666667,
+            "status": "rises_sets"
+          }
+        ],
+        "always": 0,
+        "never": 4
+      },
+      {
+        "lat": -30,
+        "stars": [
+          {
+            "name": "Dubhe",
+            "upper": -1.7508333333333326,
+            "lower": -58.24916666666667,
+            "status": "never_rises"
+          },
+          {
+            "name": "Merak",
+            "upper": 3.617500000000007,
+            "lower": -63.6175,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Phecda",
+            "upper": 6.305277777777775,
+            "lower": -66.30527777777777,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Megrez",
+            "upper": 2.967500000000001,
+            "lower": -62.9675,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Alioth",
+            "upper": 4.040277777777774,
+            "lower": -64.04027777777777,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Mizar",
+            "upper": 5.074722222222221,
+            "lower": -65.07472222222222,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Alkaid",
+            "upper": 10.686666666666667,
+            "lower": -70.68666666666667,
+            "status": "rises_sets"
+          }
+        ],
+        "always": 0,
+        "never": 1
+      },
+      {
+        "lat": -25,
+        "stars": [
+          {
+            "name": "Dubhe",
+            "upper": 3.2491666666666674,
+            "lower": -53.24916666666667,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Merak",
+            "upper": 8.617500000000007,
+            "lower": -58.6175,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Phecda",
+            "upper": 11.305277777777775,
+            "lower": -61.30527777777778,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Megrez",
+            "upper": 7.967500000000001,
+            "lower": -57.9675,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Alioth",
+            "upper": 9.040277777777774,
+            "lower": -59.040277777777774,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Mizar",
+            "upper": 10.07472222222222,
+            "lower": -60.07472222222223,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Alkaid",
+            "upper": 15.686666666666667,
+            "lower": -65.68666666666667,
+            "status": "rises_sets"
+          }
+        ],
+        "always": 0,
+        "never": 0
+      },
+      {
+        "lat": 0,
+        "stars": [
+          {
+            "name": "Dubhe",
+            "upper": 28.249166666666667,
+            "lower": -28.249166666666667,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Merak",
+            "upper": 33.6175,
+            "lower": -33.6175,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Phecda",
+            "upper": 36.30527777777778,
+            "lower": -36.30527777777778,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Megrez",
+            "upper": 32.9675,
+            "lower": -32.9675,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Alioth",
+            "upper": 34.040277777777774,
+            "lower": -34.040277777777774,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Mizar",
+            "upper": 35.07472222222223,
+            "lower": -35.07472222222223,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Alkaid",
+            "upper": 40.68666666666667,
+            "lower": -40.68666666666667,
+            "status": "rises_sets"
+          }
+        ],
+        "always": 0,
+        "never": 0
+      },
+      {
+        "lat": 25,
+        "stars": [
+          {
+            "name": "Dubhe",
+            "upper": 53.24916666666667,
+            "lower": -3.2491666666666674,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Merak",
+            "upper": 58.6175,
+            "lower": -8.617500000000007,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Phecda",
+            "upper": 61.30527777777778,
+            "lower": -11.305277777777775,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Megrez",
+            "upper": 57.9675,
+            "lower": -7.967500000000001,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Alioth",
+            "upper": 59.040277777777774,
+            "lower": -9.040277777777774,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Mizar",
+            "upper": 60.07472222222223,
+            "lower": -10.07472222222222,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Alkaid",
+            "upper": 65.68666666666667,
+            "lower": -15.686666666666667,
+            "status": "rises_sets"
+          }
+        ],
+        "always": 0,
+        "never": 0
+      },
+      {
+        "lat": 30,
+        "stars": [
+          {
+            "name": "Dubhe",
+            "upper": 58.24916666666667,
+            "lower": 1.7508333333333326,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Merak",
+            "upper": 63.6175,
+            "lower": -3.617500000000007,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Phecda",
+            "upper": 66.30527777777777,
+            "lower": -6.305277777777775,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Megrez",
+            "upper": 62.9675,
+            "lower": -2.967500000000001,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Alioth",
+            "upper": 64.04027777777777,
+            "lower": -4.040277777777774,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Mizar",
+            "upper": 65.07472222222222,
+            "lower": -5.074722222222221,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Alkaid",
+            "upper": 70.68666666666667,
+            "lower": -10.686666666666667,
+            "status": "rises_sets"
+          }
+        ],
+        "always": 1,
+        "never": 0
+      },
+      {
+        "lat": 35,
+        "stars": [
+          {
+            "name": "Dubhe",
+            "upper": 63.24916666666667,
+            "lower": 6.750833333333333,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Merak",
+            "upper": 68.6175,
+            "lower": 1.3824999999999932,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Phecda",
+            "upper": 71.30527777777777,
+            "lower": -1.3052777777777749,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Megrez",
+            "upper": 67.9675,
+            "lower": 2.032499999999999,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Alioth",
+            "upper": 69.04027777777777,
+            "lower": 0.9597222222222257,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Mizar",
+            "upper": 70.07472222222222,
+            "lower": -0.07472222222222058,
+            "status": "rises_sets"
+          },
+          {
+            "name": "Alkaid",
+            "upper": 75.68666666666667,
+            "lower": -5.686666666666667,
+            "status": "rises_sets"
+          }
+        ],
+        "always": 4,
+        "never": 0
+      },
+      {
+        "lat": 40,
+        "stars": [
+          {
+            "name": "Dubhe",
+            "upper": 68.24916666666667,
+            "lower": 11.750833333333333,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Merak",
+            "upper": 73.6175,
+            "lower": 6.382499999999993,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Phecda",
+            "upper": 76.30527777777777,
+            "lower": 3.694722222222225,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Megrez",
+            "upper": 72.9675,
+            "lower": 7.032499999999999,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Alioth",
+            "upper": 74.04027777777777,
+            "lower": 5.959722222222226,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Mizar",
+            "upper": 75.07472222222222,
+            "lower": 4.925277777777779,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Alkaid",
+            "upper": 80.68666666666667,
+            "lower": -0.6866666666666674,
+            "status": "rises_sets"
+          }
+        ],
+        "always": 6,
+        "never": 0
+      },
+      {
+        "lat": 45,
+        "stars": [
+          {
+            "name": "Dubhe",
+            "upper": 73.24916666666667,
+            "lower": 16.750833333333333,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Merak",
+            "upper": 78.6175,
+            "lower": 11.382499999999993,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Phecda",
+            "upper": 81.30527777777777,
+            "lower": 8.694722222222225,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Megrez",
+            "upper": 77.9675,
+            "lower": 12.032499999999999,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Alioth",
+            "upper": 79.04027777777777,
+            "lower": 10.959722222222226,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Mizar",
+            "upper": 80.07472222222222,
+            "lower": 9.92527777777778,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Alkaid",
+            "upper": 85.68666666666667,
+            "lower": 4.313333333333333,
+            "status": "circumpolar"
+          }
+        ],
+        "always": 7,
+        "never": 0
+      },
+      {
+        "lat": 60,
+        "stars": [
+          {
+            "name": "Dubhe",
+            "upper": 88.24916666666667,
+            "lower": 31.750833333333333,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Merak",
+            "upper": 86.3825,
+            "lower": 26.382499999999993,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Phecda",
+            "upper": 83.69472222222223,
+            "lower": 23.694722222222225,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Megrez",
+            "upper": 87.0325,
+            "lower": 27.0325,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Alioth",
+            "upper": 85.95972222222223,
+            "lower": 25.959722222222226,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Mizar",
+            "upper": 84.92527777777778,
+            "lower": 24.92527777777778,
+            "status": "circumpolar"
+          },
+          {
+            "name": "Alkaid",
+            "upper": 79.31333333333333,
+            "lower": 19.313333333333333,
+            "status": "circumpolar"
+          }
+        ],
+        "always": 7,
+        "never": 0
+      }
+    ],
+    "sampled": [
+      {
+        "lat": -60,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "min": 0,
+        "max": 0,
+        "allSevenHours": 0
+      },
+      {
+        "lat": -45,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "min": 0,
+        "max": 0,
+        "allSevenHours": 0
+      },
+      {
+        "lat": -40,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "min": 0,
+        "max": 1,
+        "allSevenHours": 0
+      },
+      {
+        "lat": -35,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "min": 0,
+        "max": 2,
+        "allSevenHours": 0
+      },
+      {
+        "lat": -30,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          5,
+          6,
+          6,
+          5,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "min": 0,
+        "max": 6,
+        "allSevenHours": 0
+      },
+      {
+        "lat": -25,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          6,
+          7,
+          7,
+          7,
+          6,
+          5,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "min": 0,
+        "max": 7,
+        "allSevenHours": 3
+      },
+      {
+        "lat": 0,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          5,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          4,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "min": 0,
+        "max": 7,
+        "allSevenHours": 10
+      },
+      {
+        "lat": 25,
+        "counts": [
+          0,
+          0,
+          1,
+          2,
+          5,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          5,
+          1,
+          0
+        ],
+        "min": 0,
+        "max": 7,
+        "allSevenHours": 14
+      },
+      {
+        "lat": 30,
+        "counts": [
+          1,
+          1,
+          2,
+          5,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          5,
+          2
+        ],
+        "min": 1,
+        "max": 7,
+        "allSevenHours": 17
+      },
+      {
+        "lat": 35,
+        "counts": [
+          5,
+          5,
+          6,
+          6,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6
+        ],
+        "min": 5,
+        "max": 7,
+        "allSevenHours": 18
+      },
+      {
+        "lat": 40,
+        "counts": [
+          7,
+          6,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "min": 6,
+        "max": 7,
+        "allSevenHours": 22
+      },
+      {
+        "lat": 45,
+        "counts": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "min": 7,
+        "max": 7,
+        "allSevenHours": 24
+      },
+      {
+        "lat": 60,
+        "counts": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "min": 7,
+        "max": 7,
+        "allSevenHours": 24
+      }
+    ],
+    "altitudeChecks": 2184,
+    "extremaChecks": 91,
+    "maxDiffDegrees": 8.526512829121202e-14,
+    "formulaA": "asin(sin(phi)sin(dec)+cos(phi)cos(dec)cos(H))",
+    "formulaB": "atan2(up,hypot(east,north))",
+    "LST": "0..23 integer hours; geometric above horizon not night visibility, sampling not exact joint window",
+    "limits": "不模拟古代真实星空、不算日照/天气、不推实际占验或方位规则。"
+  },
+  "checks": {
+    "uniqueStarNames": true,
+    "independentAltitudeAgreement": true,
+    "expectedSamples": true,
+    "expectedExtrema": true,
+    "oppositeLatitudes": true,
+    "north45all": true,
+    "south45none": true,
+    "north35notAll": true,
+    "south35partial": true,
+    "equatorNoCircumpolar": true,
+    "allSampleCountsValid": true,
+    "allUpdatedLinks": true,
+    "uniqueSources": true
+  },
+  "blocked": [
+    "韩国后册、借物异文本轮未重试",
+    "私人余项本轮未推进",
+    "星表未独立核原始目录；无历史历元复算"
+  ],
+  "next": "继续斗柄与八节历史天文：取得独立恒星表与历元转换依据，比较汉、宋及J2000代表历元的斗柄极坐标与实际地平投影，分昏/夜半/平旦，不把天文参照直接当梅花规则；继续古注传承与梅花方位具体条文、借物计数异文、韩国后册受阻项及授权私人余项；软件不改。",
+  "execution": {
+    "firstToolUTC": "2026-12-11T08:27:56.254Z",
+    "sealUTC": "2026-12-11T08:30:19.981Z",
+    "restorationEndUTC": null,
+    "readbackUTC": null,
+    "note": "首工具与封存为工具实测墙钟；恢复结束和纯推理耗时未测，读回另报；不凑时长。"
+  }
+}

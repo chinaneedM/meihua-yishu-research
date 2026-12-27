@@ -1,0 +1,189 @@
+{
+  "schema": "meihua-early-japanese-holdings-and-casting-semantics-b501",
+  "date": "2026-12-16",
+  "prior": {
+    "head": "8ede058678796bd62675f58e129917fc201650f3",
+    "tree": "2cf6cfa6cdb8d6f9671602f7c7908983f790bcfe",
+    "ci": [
+      49714314045,
+      49714314076
+    ],
+    "recovery_job": 153142211965,
+    "receipt": {
+      "next_sha256": "adb3a954849b66d4a12d22b41a18ce2f12fdb6de05b3031cb872fc4bfb820fab",
+      "next_codepoints": 63208,
+      "paths": 1073,
+      "scope": "PATH_IDENTITY_LEDGER_COUNTS_AND_NEXT_DIGEST_ONLY"
+    }
+  },
+  "dependencies": [
+    "B327",
+    "B380",
+    "B466",
+    "B500"
+  ],
+  "correction": "B500证据边界：当前可见前轮工具记录缺少B500所报外部web回执，故本轮不追认其8幅书影及网页计数；历史记录不删除，本轮没有重获韩国第三册书影，保留待证，不以CI通过替代文献核阅。",
+  "summary": "B501新增3个经过URL、NCID及馆藏号去重的目录记录：东京大学青洲文库江户前期残本41丁（馆目称据宽永中古活字本刊）、三重县立1670年前川本46丁、关西大学1670年前川本L23 C 6710。既有京都1670本41丁（MH-S-0002）、关西大学L23 C 937（MH-S-0222）实核；同刊年同刊者及不同丁数或题名依据仅提示进一步实体对校，不证明异版、增删或独立文本。三重NDL与馆方、关西NDL与CiNii分别同一记录，不重复统计。Japan Search PID14488298为数字入口线索，NDL页面未获正文及明确版本，不另计来源。实得文明卷二印3/4原页（零基56/57），核先天不甚用易爻辞、后天兼卦爻辞、全卦体用生克参易辞、卦断遗论局部事理；维基卷二L190–206及首页附录季本录文L160–170，季本不用与文明不甚用语气不同，保留严格/弱优先两候选，不据现代录文定祖本。文明五金/五木及乾戌亥与维基申金/支木及坤戌亥为B327/B380旧异文，不重计。易学网古本正文直开失败，仅搜索摘要线索，未立新规则或效验。",
+  "evidence": {
+    "new_catalogs": [
+      "turn651146view1 L108–188",
+      "turn651146view2 L52–62,99–114",
+      "turn751589view2 L22–45",
+      "turn345689view1 L108–166",
+      "turn651146view3 L144–175"
+    ],
+    "existing_catalogs": [
+      "turn989554view0 L54–64,106–159",
+      "turn857060view1 L108–172"
+    ],
+    "images": [
+      {
+        "source": "MH-S-0004",
+        "zero_based": 56,
+        "printed": 3,
+        "ref": "turn989554view1"
+      },
+      {
+        "source": "MH-S-0004",
+        "zero_based": 57,
+        "printed": 4,
+        "ref": "turn989554view2"
+      }
+    ],
+    "texts": [
+      "turn460792view0 L190–194",
+      "turn591400view3 L206",
+      "turn857060view0 L160–170"
+    ],
+    "digital_lead": [
+      "turn345689view0 L7–37",
+      "turn751589view0 无正文",
+      "turn956680view0 失败"
+    ],
+    "failures": [
+      "turn591400view0 易学网古本正文",
+      "turn857060view2 京都OPAC",
+      "turn751589view1 东京OPAC"
+    ]
+  },
+  "holdings": [
+    {
+      "item": "京都",
+      "record": "MH-S-0002",
+      "year": "1670",
+      "leaves": 41,
+      "holding": "110987732",
+      "status": "catalog_only"
+    },
+    {
+      "item": "三重",
+      "record": "MH-S-0981",
+      "year": "1670",
+      "leaves": 46,
+      "holding": "140086620",
+      "status": "catalog_only"
+    },
+    {
+      "item": "关西C937",
+      "record": "MH-S-0222",
+      "year": "1670.4",
+      "leaves": null,
+      "holding": "206581858",
+      "status": "catalog_only"
+    },
+    {
+      "item": "关西C6710",
+      "record": "MH-S-0982",
+      "year": "1670.4",
+      "leaves": null,
+      "holding": "210010568",
+      "status": "catalog_only"
+    },
+    {
+      "item": "东京",
+      "record": "MH-S-0980",
+      "year": "江户前期",
+      "leaves": 41,
+      "holding": "0005638523",
+      "status": "catalog_only_incomplete"
+    }
+  ],
+  "checks": [
+    {
+      "name": "bindings",
+      "pass": true
+    },
+    {
+      "name": "tree complete",
+      "pass": true
+    },
+    {
+      "name": "old paths exist",
+      "pass": true
+    },
+    {
+      "name": "new paths absent",
+      "pass": true
+    },
+    {
+      "name": "paths unique",
+      "pass": true
+    },
+    {
+      "name": "NEXT preserved",
+      "pass": true
+    },
+    {
+      "name": "sources unique",
+      "pass": true
+    },
+    {
+      "name": "new catalog URLs distinct",
+      "pass": true
+    },
+    {
+      "name": "80 open",
+      "pass": true
+    },
+    {
+      "name": "P0 preserved",
+      "pass": true
+    },
+    {
+      "name": "software unchanged",
+      "pass": true
+    },
+    {
+      "name": "cases untouched",
+      "pass": true
+    },
+    {
+      "name": "distinct holdings",
+      "pass": true
+    },
+    {
+      "name": "catalogs not images",
+      "pass": true
+    },
+    {
+      "name": "actual two unique screenshots",
+      "pass": true
+    },
+    {
+      "name": "catalog leaves not assumed complete",
+      "pass": true
+    },
+    {
+      "name": "no digital source counted",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "新增三项为馆目记录，不是原页或独立文本见证；五条馆藏记录不等五个版系。",
+    "仅两幅文明旧原页重核，非新原页；未见韩国第三册原页或新日本正文。",
+    "完整NEXT工具层读取保留，未逐项人工复读历史断点或独立重算摘要。",
+    "同对话未重读未变R2/章程/路线原文；旧核阅的完整可见性不足时下一轮重取。不以CI证明术理或效验。",
+    "未改软件、案例或私人书稿。"
+  ],
+  "next": "B502优先核新登记早期藏本可用正文入口或其他D/E/G新证；三重46丁与京都41丁同年仅目录差，东京残本据宽永本之馆目记载非刊记，关西双馆藏待原页确认。数字PID14488298先辨身份再尝试合法原页，不猜图或版次；如无新页则转其他核心条件而非反复请求旧入口。保留全部旧NEXT、80开放、四P0、软件冻结及私人边界。"
+}

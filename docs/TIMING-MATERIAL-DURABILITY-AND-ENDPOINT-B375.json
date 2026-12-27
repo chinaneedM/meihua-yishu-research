@@ -1,0 +1,355 @@
+{
+  "schema": "meihua-timing-material-durability-endpoint-b375",
+  "date": "2026-12-15",
+  "base": "64ba025bcaf7d549fdb9057f2923da081bca92a2",
+  "previousCI": {
+    "structure": 49451087606,
+    "recovery": 49451087674,
+    "job": 152224448257,
+    "receipt": "8 bindings,821 paths,4 P0,1132 values/1358 pages PASS"
+  },
+  "priorDependencies": [
+    "B278",
+    "B326",
+    "B327",
+    "B374"
+  ],
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "pages": [
+        [
+          95,
+          "turn321760view0",
+          "卷二印42田宅六卦之成数、终毁与周期"
+        ],
+        [
+          96,
+          "turn321760view1",
+          "印43王韩宅、器物占耐用与毁折"
+        ],
+        [
+          97,
+          "turn321760view2",
+          "印44器物成毁、体受克及年/月/日尺度"
+        ],
+        [
+          112,
+          "turn617082view1",
+          "卷三印11数克理克、全卦数"
+        ],
+        [
+          113,
+          "turn617082view2",
+          "印12材质、砚笔墨、日卦之数、普通占事"
+        ],
+        [
+          114,
+          "turn617082view3",
+          "印13行人应期续及万物赋开头"
+        ]
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "ref": "turn617082view0",
+      "locator": "卷三L265"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn957226view0",
+      "locator": "卷二L202,L206"
+    }
+  ],
+  "clauses": [
+    {
+      "id": "C1",
+      "loc": "卷三印11–12",
+      "object": "屋宅初创",
+      "endpoint": "朽坏/终应",
+      "number": "全卦数",
+      "unit": "年",
+      "limit": "屋宅可长期存在；终应与中途财利分开"
+    },
+    {
+      "id": "C2",
+      "loc": "卷三印12",
+      "object": "墳墓方葬",
+      "endpoint": "吉凶",
+      "number": "不计成败",
+      "unit": "不定",
+      "limit": "不因可损坏而必须预测毁坏日期"
+    },
+    {
+      "id": "C3",
+      "loc": "卷三印12",
+      "object": "始婚",
+      "endpoint": "吉凶及吉凶之期",
+      "number": "全卦数或生体/比和、克体年月",
+      "unit": "年/月候选",
+      "limit": "不必刻期；不等于婚姻持续年数或必须离婚"
+    },
+    {
+      "id": "C4",
+      "loc": "卷三印12",
+      "object": "器物新置",
+      "endpoint": "耐久/成毁",
+      "number": "全卦数",
+      "unit": "远年、近月、又近日",
+      "limit": "金石/草木材质只是篇中定性线索"
+    },
+    {
+      "id": "C5",
+      "loc": "卷三印12",
+      "object": "砚",
+      "endpoint": "器物刻期",
+      "number": "全卦数",
+      "unit": "岁",
+      "limit": "不明具体破损或报废判据"
+    },
+    {
+      "id": "C6",
+      "loc": "卷三印12",
+      "object": "笔墨",
+      "endpoint": "器物刻期",
+      "number": "全卦",
+      "unit": "岁",
+      "limit": "小者另言日卦之数；日卦操作数待释"
+    },
+    {
+      "id": "C7",
+      "loc": "卷二印43–44",
+      "object": "器物",
+      "endpoint": "成毁/耐用",
+      "number": "全卦数（可久）",
+      "unit": "年/月/日",
+      "limit": "体无克久长、体逢克不久，需视器物气数；未定义冲突优先"
+    },
+    {
+      "id": "C8",
+      "loc": "卷三印12",
+      "object": "观梅牡丹",
+      "endpoint": "花事",
+      "number": "卦理",
+      "unit": "旦夕",
+      "limit": "短事不必决远日"
+    },
+    {
+      "id": "C9",
+      "loc": "卷三印12",
+      "object": "老少鸡牛",
+      "endpoint": "具体事件",
+      "number": "方卦物卦之数合计",
+      "unit": "日",
+      "limit": "同数不等于全卦六数，时数另见卷一例"
+    },
+    {
+      "id": "C10",
+      "loc": "卷三印12–13",
+      "object": "普通占事",
+      "endpoint": "吉凶日期",
+      "number": "生体/克体卦气",
+      "unit": "年/月/日",
+      "limit": "比和、无生体及归期旧疑句仍未裁"
+    }
+  ],
+  "unitCases": [
+    {
+      "id": "U1",
+      "material": "金石",
+      "bodyControl": "none",
+      "materialCandidate": "long",
+      "relationCandidate": "long",
+      "expect": "aligned_long"
+    },
+    {
+      "id": "U2",
+      "material": "金石",
+      "bodyControl": "present",
+      "materialCandidate": "long",
+      "relationCandidate": "short",
+      "expect": "tension"
+    },
+    {
+      "id": "U3",
+      "material": "草木",
+      "bodyControl": "none",
+      "materialCandidate": "short",
+      "relationCandidate": "long",
+      "expect": "tension"
+    },
+    {
+      "id": "U4",
+      "material": "草木",
+      "bodyControl": "present",
+      "materialCandidate": "short",
+      "relationCandidate": "short",
+      "expect": "aligned_short"
+    },
+    {
+      "id": "U5",
+      "material": "复合/未知",
+      "bodyControl": "unknown",
+      "materialCandidate": null,
+      "relationCandidate": null,
+      "expect": "unknown"
+    },
+    {
+      "id": "U6",
+      "material": "金石",
+      "bodyControl": "unknown",
+      "materialCandidate": "long",
+      "relationCandidate": null,
+      "expect": "partial"
+    }
+  ],
+  "lifetime": [
+    {
+      "id": "L1",
+      "endpoint": "首次破损",
+      "observed": "破损",
+      "time": 5,
+      "complete": true,
+      "expected": "observed"
+    },
+    {
+      "id": "L2",
+      "endpoint": "失去功能",
+      "observed": "破损仍可用",
+      "time": 5,
+      "complete": true,
+      "expected": "not_yet"
+    },
+    {
+      "id": "L3",
+      "endpoint": "物理毁坏",
+      "observed": "转售后不再观察",
+      "time": 5,
+      "complete": false,
+      "expected": "censored"
+    },
+    {
+      "id": "L4",
+      "endpoint": "原件耗尽",
+      "observed": "更换耗材",
+      "time": 5,
+      "complete": true,
+      "expected": "observed"
+    },
+    {
+      "id": "L5",
+      "endpoint": "整器报废",
+      "observed": "更换耗材",
+      "time": 5,
+      "complete": true,
+      "expected": "not_yet"
+    },
+    {
+      "id": "L6",
+      "endpoint": "整器报废",
+      "observed": null,
+      "time": null,
+      "complete": false,
+      "expected": "unknown"
+    }
+  ],
+  "findings": [
+    "文明112以数而刻期必详其理；数克和理克不必互斥，卦气定期为研究分类。",
+    "文明95田宅全卦六卦之成数，支持三宅局部六槽解释；B326旧证不重计。未授权把重复静侧、六经卦序数统一移植器物或一切占事。",
+    "文明113笔墨小者即以日卦之数可也，维基同词；保留日卦，不擅改全卦或日数。文明同页婚姻不必刻期及墓不计成败，属于任务范围而非终止日期。",
+    "文明97器物成毁另以体无克久长、体逢克不久、视器物气数而断，与113金石草木质地的远近线索并读。两组线索方向可异，但未明统一优先级、寿命阈值或数值；合成tension不等实际占断矛盾。",
+    "寿限评价需分首次破损、功能失效、耗材耗尽、整器报废及观察终止；在定义允许时，转售后失访为删失，不是毁坏命中。材料更换和维修需另记。古籍未规定这些现代操作端点。",
+    "不根据现代寿命、材料或古籍断语声称真实耐久性；研究候选不用于建筑安全判断。"
+  ],
+  "checks": {
+    "actual_js_checks": 16,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "U1",
+        "actual": "aligned_long",
+        "pass": true
+      },
+      {
+        "id": "U2",
+        "actual": "tension",
+        "pass": true
+      },
+      {
+        "id": "U3",
+        "actual": "tension",
+        "pass": true
+      },
+      {
+        "id": "U4",
+        "actual": "aligned_short",
+        "pass": true
+      },
+      {
+        "id": "U5",
+        "actual": "unknown",
+        "pass": true
+      },
+      {
+        "id": "U6",
+        "actual": "partial",
+        "pass": true
+      },
+      {
+        "id": "L1",
+        "actual": "observed",
+        "pass": true
+      },
+      {
+        "id": "L2",
+        "actual": "not_yet",
+        "pass": true
+      },
+      {
+        "id": "L3",
+        "actual": "censored",
+        "pass": true
+      },
+      {
+        "id": "L4",
+        "actual": "observed",
+        "pass": true
+      },
+      {
+        "id": "L5",
+        "actual": "not_yet",
+        "pass": true
+      },
+      {
+        "id": "L6",
+        "actual": "unknown",
+        "pass": true
+      },
+      {
+        "id": "C13",
+        "pass": true
+      },
+      {
+        "id": "C14",
+        "pass": true
+      },
+      {
+        "id": "C15",
+        "pass": true
+      },
+      {
+        "id": "C16",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "6张截图为本轮实际web返回的同一既有文明本，非新增独立版本。维基录文不是独立实物。B374既往网页回执未逐项重新获取，不作本轮原页证据。",
+    "12个合成情境与4额外检查不是实际占验，未采纳数期、寿限规则、材料权重或日卦解释。",
+    "同一对话R1/R2及章程绑定未变，前轮实际核读已见；本轮另读案例及路线图。未改软件、私人材料或其他仓；首工具UTC缺测，不宣称CHAT稳定。"
+  ],
+  "next": "B375实际web文明95/96/97及112/113/114六目标图、维基卷二三；10条任务/端点/数/单位对照，6材质与体受克条件、6寿限反馈情境及4附加检查共16 PASS。数克须详理；屋宅六卦成数及周期/终毁、器物与字、笔墨日卦之数皆旧证复核，不重计B326/B327/B278；新增器物材质耐久与体受克两条件的可区分反例及寿限破损/失功能/报废/耗材/失访反馈分层，单位未定不生成具体日期。下一轮定向核《万物赋》应远全卦相同、应近各时同断及乾坤否/泽火革例与《占卜克应之诀》全卦数、卷二屋宅六卦成数，区分本卦上下数与主互变全数、日卦未释；先查旧工作，实际原页优先，不重跑三宅或设默认数系。德聚堂/铸记目标页封存待新入口。未找到独立跨术数同段，日辰操作数、姿态主体未闭合，不建算法。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和的时间候选域与比和日具体取期未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}

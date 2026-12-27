@@ -1,0 +1,353 @@
+{
+  "schema": "meihua-strength-temporal-scope-b087",
+  "date": "2026-12-11",
+  "prior": {
+    "head": "b4dc69168c6c40652e636ae5ad19ff71fcf2b5d8",
+    "run": 48712610167,
+    "conclusion": "success",
+    "structureJob": 149739366324,
+    "browserJob": 149739365943,
+    "exact2027Log": {
+      "daily": 365,
+      "anchors": 24,
+      "continuity": 365,
+      "minutes": 17280,
+      "monthAmb": 24,
+      "yearAmb": 2,
+      "nonTransition": 353,
+      "castingChecks": 4378,
+      "solarChecks": 13134,
+      "roleChecks": 48158,
+      "edgeChecks": 7,
+      "rejected": 3
+    },
+    "browserCalendarChecks": 9
+  },
+  "images": [
+    {
+      "volume": 2,
+      "printedPage": 30,
+      "pdfPage": 84,
+      "receipt": "turn928489view0",
+      "finding": "复明时令之应以月日支五行衰旺为参照，未分优先级。"
+    },
+    {
+      "volume": 2,
+      "printedPage": 31,
+      "pdfPage": 85,
+      "receipt": "turn928489view1",
+      "finding": "时令段末生体宜旺、克体宜衰；方卦之应另以方位生克论卦气旺衰，不可直接当成月份状态。"
+    },
+    {
+      "volume": 2,
+      "printedPage": 36,
+      "pdfPage": 90,
+      "receipt": "turn928489view2",
+      "finding": "衰旺论季节例，体旺又生、重遇克、衰逢克、衰遇生分别论；不支持单一生克次数权重。"
+    },
+    {
+      "volume": 2,
+      "printedPage": 39,
+      "pdfPage": 93,
+      "receipt": "turn864726view2",
+      "finding": "静占在静室无所闻见、无外卦条件下提年月日，未给年轴算法或优先级。"
+    },
+    {
+      "volume": 3,
+      "printedPage": 8,
+      "pdfPage": 110,
+      "receipt": "turn928489view3",
+      "finding": "体得令旺、他卦克亦无大害；克体气旺与体气衰为另条件，不能把单克、多克和旺克合并。"
+    },
+    {
+      "volume": 3,
+      "printedPage": 9,
+      "pdfPage": 111,
+      "receipt": "turn623002view0",
+      "finding": "内外有生体时体虽衰无大害；其后清晰读作内外並無生體，与电子录文並也生體有异；体党多而皆衰仍不吉。前句有疑字，未擅改。"
+    },
+    {
+      "volume": 3,
+      "printedPage": 11,
+      "pdfPage": 113,
+      "receipt": "turn928489view4",
+      "finding": "克应分数、理及事端迟速。"
+    },
+    {
+      "volume": 3,
+      "printedPage": 12,
+      "pdfPage": 114,
+      "receipt": "turn928489view5",
+      "finding": "远年近月更近日为应期尺度；求名例金体、生体土月日。不是起卦时旺衰日月权重。"
+    },
+    {
+      "volume": 3,
+      "printedPage": 13,
+      "pdfPage": 115,
+      "receipt": "turn928489view6",
+      "finding": "行人例以生体之日为归期，说明具体类别有不同应期尺度。非效验。"
+    }
+  ],
+  "additionalImage": {
+    "source": "MH-S-0036",
+    "pdfPage": 27,
+    "receipt": "turn864726view6"
+  },
+  "transcription": [
+    [
+      "turn247235view3",
+      "L517,523"
+    ],
+    [
+      "turn247235view4",
+      "L577"
+    ],
+    [
+      "turn247235view5",
+      "L599"
+    ],
+    [
+      "turn481676view4",
+      "L231"
+    ],
+    [
+      "turn247235view6",
+      "L265"
+    ]
+  ],
+  "variant": {
+    "source": "MH-S-0004",
+    "page": 111,
+    "printed": "內外並無生體",
+    "otherSource": "MH-S-0006",
+    "other": "內外並也生體",
+    "status": "image-vs-transcription variant, no full collation or universal textual correction",
+    "effect": "Negation changes condition of the subsequent all-weak allied-trigram clause. Preserve exact original wording and compare other witnesses; do not silently implement."
+  },
+  "scopeDistinctions": [
+    "Current reference: 时令之应月日地支; static reading specifically includes year/month/day when outside signs absent.",
+    "Current structural qualification: support and control, strong/weak body, repeated controlling trigrams; not numeric addition or automatic verdict.",
+    "Future response horizon: remote year/near month/nearer day in 克应; different issue than weighting current month/day strength.",
+    "Directional strength: 方卦之应 uses directional relationship and not calendar branch; different reference semantics."
+  ],
+  "formal2027": {
+    "stats": {
+      "days": 365,
+      "lunarOpposedDays": 145,
+      "jieAnyOpposedDays": 147,
+      "jieAllOpposedDays": 143,
+      "jieOptionPairs": 377,
+      "jieOpposedPairs": 150,
+      "monthElementDifferentDays": 42,
+      "transitionDays": 12
+    },
+    "examples": [
+      {
+        "date": "2027-01-01",
+        "monthBranch": "子",
+        "dayGanzhi": "庚辰",
+        "dayBranch": "辰",
+        "opposite": [
+          {
+            "trigram": "坎",
+            "monthState": "旺",
+            "dayState": "衰",
+            "opposed": true
+          }
+        ]
+      },
+      {
+        "date": "2027-01-08",
+        "monthBranch": "丑",
+        "dayGanzhi": "丁亥",
+        "dayBranch": "亥",
+        "opposite": [
+          {
+            "trigram": "坎",
+            "monthState": "衰",
+            "dayState": "旺",
+            "opposed": true
+          }
+        ]
+      },
+      {
+        "date": "2027-02-06",
+        "monthBranch": "寅",
+        "dayGanzhi": "丙辰",
+        "dayBranch": "辰",
+        "opposite": [
+          {
+            "trigram": "艮",
+            "monthState": "衰",
+            "dayState": "旺",
+            "opposed": true
+          },
+          {
+            "trigram": "坤",
+            "monthState": "衰",
+            "dayState": "旺",
+            "opposed": true
+          }
+        ]
+      },
+      {
+        "date": "2027-03-08",
+        "monthBranch": "卯",
+        "dayGanzhi": "丙戌",
+        "dayBranch": "戌",
+        "opposite": [
+          {
+            "trigram": "艮",
+            "monthState": "衰",
+            "dayState": "旺",
+            "opposed": true
+          },
+          {
+            "trigram": "坤",
+            "monthState": "衰",
+            "dayState": "旺",
+            "opposed": true
+          }
+        ]
+      },
+      {
+        "date": "2027-04-14",
+        "monthBranch": "辰",
+        "dayGanzhi": "癸亥",
+        "dayBranch": "亥",
+        "opposite": [
+          {
+            "trigram": "坎",
+            "monthState": "衰",
+            "dayState": "旺",
+            "opposed": true
+          }
+        ]
+      },
+      {
+        "date": "2027-05-08",
+        "monthBranch": "巳",
+        "dayGanzhi": "丁亥",
+        "dayBranch": "亥",
+        "opposite": [
+          {
+            "trigram": "离",
+            "monthState": "旺",
+            "dayState": "衰",
+            "opposed": true
+          }
+        ]
+      },
+      {
+        "date": "2027-06-10",
+        "monthBranch": "午",
+        "dayGanzhi": "庚申",
+        "dayBranch": "申",
+        "opposite": [
+          {
+            "trigram": "乾",
+            "monthState": "衰",
+            "dayState": "旺",
+            "opposed": true
+          },
+          {
+            "trigram": "兑",
+            "monthState": "衰",
+            "dayState": "旺",
+            "opposed": true
+          }
+        ]
+      },
+      {
+        "date": "2027-07-08",
+        "monthBranch": "未",
+        "dayGanzhi": "戊子",
+        "dayBranch": "子",
+        "opposite": [
+          {
+            "trigram": "坎",
+            "monthState": "衰",
+            "dayState": "旺",
+            "opposed": true
+          }
+        ]
+      },
+      {
+        "date": "2027-08-15",
+        "monthBranch": "申",
+        "dayGanzhi": "丙寅",
+        "dayBranch": "寅",
+        "opposite": [
+          {
+            "trigram": "震",
+            "monthState": "衰",
+            "dayState": "旺",
+            "opposed": true
+          },
+          {
+            "trigram": "巽",
+            "monthState": "衰",
+            "dayState": "旺",
+            "opposed": true
+          }
+        ]
+      },
+      {
+        "date": "2027-09-09",
+        "monthBranch": "酉",
+        "dayGanzhi": "辛卯",
+        "dayBranch": "卯",
+        "opposite": [
+          {
+            "trigram": "震",
+            "monthState": "衰",
+            "dayState": "旺",
+            "opposed": true
+          },
+          {
+            "trigram": "巽",
+            "monthState": "衰",
+            "dayState": "旺",
+            "opposed": true
+          }
+        ]
+      },
+      {
+        "date": "2027-10-11",
+        "monthBranch": "戌",
+        "dayGanzhi": "癸亥",
+        "dayBranch": "亥",
+        "opposite": [
+          {
+            "trigram": "坎",
+            "monthState": "衰",
+            "dayState": "旺",
+            "opposed": true
+          }
+        ]
+      },
+      {
+        "date": "2027-11-09",
+        "monthBranch": "亥",
+        "dayGanzhi": "壬辰",
+        "dayBranch": "辰",
+        "opposite": [
+          {
+            "trigram": "坎",
+            "monthState": "旺",
+            "dayState": "衰",
+            "opposed": true
+          }
+        ]
+      }
+    ],
+    "scope": "365 date labels; actual civil day branch, named lunar month and date-level Jie options, 12 transition dates retain both. Not observed practice distributions or predictive accuracy."
+  },
+  "newQuestion": "MH-Q-0067",
+  "limits": [
+    "One 1925 printed witness and one earlier manuscript page, not exhaustive transmission collation; wording prior to variant includes unclear character; no automatic correction or weight.",
+    "No actual trials, no year-axis adoption, no historical time-basis verdict.",
+    "No runtime/UI changes this batch."
+  ],
+  "next": "Optional strength reference-only UI with explicit user toggle, labels and no combined verdict; verify B087 CI; seek third witness of 并无/并也 variant, continue Ming/Qing/Republic source history and private review."
+}

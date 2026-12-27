@@ -1,0 +1,899 @@
+{
+  "schema": "MH-QIAN-LEZHI-GROUPS-HE-CHENGTIAN-CLOSURE-V1",
+  "batch": "B760",
+  "date": "2026-12-21",
+  "prior": {
+    "head": "71a303632f17b6a7c35e4c1f02aae198b98d4f2c",
+    "tree": "1598ca1e03ee7f0d959fe1dec113540317a2e392",
+    "ci": [
+      50727735068,
+      50727735093
+    ],
+    "recoveryJob": 156534322217
+  },
+  "evidence": [
+    {
+      "source": "MH-S-1929",
+      "locator": "turn867078view0 L365–379；turn879004view0 L391–414",
+      "scope": "郑注夫妻子母、损益术语与12律寸数；夷则分母录727，复算候选729；文字交替方向与后5条表值实际损益不同，注又言五下六上。贾疏前六律逐步算例。未见原图。"
+    },
+    {
+      "source": "MH-S-1930",
+      "locator": "turn867078view1 L232–260；turn879004view1 L258–308；turn639611view0 L313–383",
+      "scope": "作者明确径围以十、相生以九；十二辰3次幂数列，原始十二分数及大吕夹钟仲吕倍数处理；数值与B759模型一致。底本图像未核，部分数字电子录文缺字保留。"
+    },
+    {
+      "source": "MH-S-1931",
+      "locator": "turn639611view1 L23–24",
+      "scope": "律历志有交替损益方向文字，并明确度量十分为寸；与京房律实分数除法区分，不由此确定九进位发明者或制度变革时间。"
+    },
+    {
+      "source": "MH-S-1932",
+      "locator": "turn639611search1 检索摘录夷则条",
+      "scope": "所见转引《礼记》夷则五寸729分寸451支持复算候选；未读完整条及原注影像，不能作直接郑注定本。"
+    },
+    {
+      "source": "MH-S-1904",
+      "locator": "turn720871view3 L118–127",
+      "scope": "实读京房律术，19683为法，余数两次乘十取分及小分。60项基于B751已录实数复算十进制商区间，未逐项对照原载分小分，不能算作原文60项校勘。"
+    }
+  ],
+  "model": {
+    "zheng": [
+      {
+        "name": "黄钟",
+        "record": {
+          "whole": 9,
+          "rem": 0,
+          "den": 1
+        },
+        "calculated": {
+          "num": "9",
+          "den": "1"
+        },
+        "equal": true
+      },
+      {
+        "name": "林钟",
+        "record": {
+          "whole": 6,
+          "rem": 0,
+          "den": 1
+        },
+        "calculated": {
+          "num": "6",
+          "den": "1"
+        },
+        "equal": true
+      },
+      {
+        "name": "太蔟",
+        "record": {
+          "whole": 8,
+          "rem": 0,
+          "den": 1
+        },
+        "calculated": {
+          "num": "8",
+          "den": "1"
+        },
+        "equal": true
+      },
+      {
+        "name": "南吕",
+        "record": {
+          "whole": 5,
+          "rem": 1,
+          "den": 3
+        },
+        "calculated": {
+          "num": "16",
+          "den": "3"
+        },
+        "equal": true
+      },
+      {
+        "name": "姑洗",
+        "record": {
+          "whole": 7,
+          "rem": 1,
+          "den": 9
+        },
+        "calculated": {
+          "num": "64",
+          "den": "9"
+        },
+        "equal": true
+      },
+      {
+        "name": "应钟",
+        "record": {
+          "whole": 4,
+          "rem": 20,
+          "den": 27
+        },
+        "calculated": {
+          "num": "128",
+          "den": "27"
+        },
+        "equal": true
+      },
+      {
+        "name": "蕤宾",
+        "record": {
+          "whole": 6,
+          "rem": 26,
+          "den": 81
+        },
+        "calculated": {
+          "num": "512",
+          "den": "81"
+        },
+        "equal": true
+      },
+      {
+        "name": "大吕",
+        "record": {
+          "whole": 8,
+          "rem": 104,
+          "den": 243
+        },
+        "calculated": {
+          "num": "2048",
+          "den": "243"
+        },
+        "equal": true
+      },
+      {
+        "name": "夷则",
+        "record": {
+          "whole": 5,
+          "rem": 451,
+          "den": 727
+        },
+        "calculated": {
+          "num": "4096",
+          "den": "729"
+        },
+        "equal": false
+      },
+      {
+        "name": "夹钟",
+        "record": {
+          "whole": 7,
+          "rem": 1075,
+          "den": 2187
+        },
+        "calculated": {
+          "num": "16384",
+          "den": "2187"
+        },
+        "equal": true
+      },
+      {
+        "name": "无射",
+        "record": {
+          "whole": 4,
+          "rem": 6524,
+          "den": 6561
+        },
+        "calculated": {
+          "num": "32768",
+          "den": "6561"
+        },
+        "equal": true
+      },
+      {
+        "name": "仲吕",
+        "record": {
+          "whole": 6,
+          "rem": 12974,
+          "den": 19683
+        },
+        "calculated": {
+          "num": "131072",
+          "den": "19683"
+        },
+        "equal": true
+      }
+    ],
+    "edges": [
+      {
+        "from": "黄钟",
+        "to": "林钟",
+        "written": "down",
+        "calculated": "down",
+        "match": true
+      },
+      {
+        "from": "林钟",
+        "to": "太蔟",
+        "written": "up",
+        "calculated": "up",
+        "match": true
+      },
+      {
+        "from": "太蔟",
+        "to": "南吕",
+        "written": "down",
+        "calculated": "down",
+        "match": true
+      },
+      {
+        "from": "南吕",
+        "to": "姑洗",
+        "written": "up",
+        "calculated": "up",
+        "match": true
+      },
+      {
+        "from": "姑洗",
+        "to": "应钟",
+        "written": "down",
+        "calculated": "down",
+        "match": true
+      },
+      {
+        "from": "应钟",
+        "to": "蕤宾",
+        "written": "up",
+        "calculated": "up",
+        "match": true
+      },
+      {
+        "from": "蕤宾",
+        "to": "大吕",
+        "written": "down",
+        "calculated": "up",
+        "match": false
+      },
+      {
+        "from": "大吕",
+        "to": "夷则",
+        "written": "up",
+        "calculated": "down",
+        "match": false
+      },
+      {
+        "from": "夷则",
+        "to": "夹钟",
+        "written": "down",
+        "calculated": "up",
+        "match": false
+      },
+      {
+        "from": "夹钟",
+        "to": "无射",
+        "written": "up",
+        "calculated": "down",
+        "match": false
+      },
+      {
+        "from": "无射",
+        "to": "仲吕",
+        "written": "down",
+        "calculated": "up",
+        "match": false
+      }
+    ],
+    "cai": [
+      {
+        "name": "黄钟",
+        "index": 0,
+        "rawNumerator": 1,
+        "rawDenominator": "1",
+        "octaveFactor": 1,
+        "normalizedNumerator": "1",
+        "integerReal": "177147"
+      },
+      {
+        "name": "林钟",
+        "index": 1,
+        "rawNumerator": 2,
+        "rawDenominator": "3",
+        "octaveFactor": 1,
+        "normalizedNumerator": "2",
+        "integerReal": "118098"
+      },
+      {
+        "name": "太蔟",
+        "index": 2,
+        "rawNumerator": 8,
+        "rawDenominator": "9",
+        "octaveFactor": 1,
+        "normalizedNumerator": "8",
+        "integerReal": "157464"
+      },
+      {
+        "name": "南吕",
+        "index": 3,
+        "rawNumerator": 16,
+        "rawDenominator": "27",
+        "octaveFactor": 1,
+        "normalizedNumerator": "16",
+        "integerReal": "104976"
+      },
+      {
+        "name": "姑洗",
+        "index": 4,
+        "rawNumerator": 64,
+        "rawDenominator": "81",
+        "octaveFactor": 1,
+        "normalizedNumerator": "64",
+        "integerReal": "139968"
+      },
+      {
+        "name": "应钟",
+        "index": 5,
+        "rawNumerator": 128,
+        "rawDenominator": "243",
+        "octaveFactor": 1,
+        "normalizedNumerator": "128",
+        "integerReal": "93312"
+      },
+      {
+        "name": "蕤宾",
+        "index": 6,
+        "rawNumerator": 512,
+        "rawDenominator": "729",
+        "octaveFactor": 1,
+        "normalizedNumerator": "512",
+        "integerReal": "124416"
+      },
+      {
+        "name": "大吕",
+        "index": 7,
+        "rawNumerator": 1024,
+        "rawDenominator": "2187",
+        "octaveFactor": 2,
+        "normalizedNumerator": "2048",
+        "integerReal": "165888"
+      },
+      {
+        "name": "夷则",
+        "index": 8,
+        "rawNumerator": 4096,
+        "rawDenominator": "6561",
+        "octaveFactor": 1,
+        "normalizedNumerator": "4096",
+        "integerReal": "110592"
+      },
+      {
+        "name": "夹钟",
+        "index": 9,
+        "rawNumerator": 8192,
+        "rawDenominator": "19683",
+        "octaveFactor": 2,
+        "normalizedNumerator": "16384",
+        "integerReal": "147456"
+      },
+      {
+        "name": "无射",
+        "index": 10,
+        "rawNumerator": 32768,
+        "rawDenominator": "59049",
+        "octaveFactor": 1,
+        "normalizedNumerator": "32768",
+        "integerReal": "98304"
+      },
+      {
+        "name": "仲吕",
+        "index": 11,
+        "rawNumerator": 65536,
+        "rawDenominator": "177147",
+        "octaveFactor": 2,
+        "normalizedNumerator": "131072",
+        "integerReal": "131072"
+      }
+    ],
+    "powers": [
+      "1",
+      "3",
+      "9",
+      "27",
+      "81",
+      "243",
+      "729",
+      "2187",
+      "6561",
+      "19683",
+      "59049",
+      "177147"
+    ],
+    "decimalDivision": [
+      {
+        "name": "黄钟",
+        "real": 177147,
+        "cun": "9",
+        "fen": "0",
+        "smallFen": "0",
+        "remaining": "0"
+      },
+      {
+        "name": "林钟",
+        "real": 118098,
+        "cun": "6",
+        "fen": "0",
+        "smallFen": "0",
+        "remaining": "0"
+      },
+      {
+        "name": "太蔟",
+        "real": 157464,
+        "cun": "8",
+        "fen": "0",
+        "smallFen": "0",
+        "remaining": "0"
+      },
+      {
+        "name": "南吕",
+        "real": 104976,
+        "cun": "5",
+        "fen": "3",
+        "smallFen": "3",
+        "remaining": "6561"
+      },
+      {
+        "name": "姑洗",
+        "real": 139968,
+        "cun": "7",
+        "fen": "1",
+        "smallFen": "1",
+        "remaining": "2187"
+      },
+      {
+        "name": "应钟",
+        "real": 93312,
+        "cun": "4",
+        "fen": "7",
+        "smallFen": "4",
+        "remaining": "1458"
+      },
+      {
+        "name": "蕤宾",
+        "real": 124416,
+        "cun": "6",
+        "fen": "3",
+        "smallFen": "2",
+        "remaining": "1944"
+      },
+      {
+        "name": "大吕",
+        "real": 165888,
+        "cun": "8",
+        "fen": "4",
+        "smallFen": "2",
+        "remaining": "15714"
+      },
+      {
+        "name": "夷则",
+        "real": 110592,
+        "cun": "5",
+        "fen": "6",
+        "smallFen": "1",
+        "remaining": "17037"
+      },
+      {
+        "name": "夹钟",
+        "real": 147456,
+        "cun": "7",
+        "fen": "4",
+        "smallFen": "9",
+        "remaining": "3033"
+      },
+      {
+        "name": "无射",
+        "real": 98304,
+        "cun": "4",
+        "fen": "9",
+        "smallFen": "9",
+        "remaining": "8583"
+      },
+      {
+        "name": "中吕",
+        "real": 131072,
+        "cun": "6",
+        "fen": "6",
+        "smallFen": "5",
+        "remaining": "18005"
+      },
+      {
+        "name": "执始",
+        "real": 174762,
+        "cun": "8",
+        "fen": "8",
+        "smallFen": "7",
+        "remaining": "17379"
+      },
+      {
+        "name": "去灭",
+        "real": 116508,
+        "cun": "5",
+        "fen": "9",
+        "smallFen": "1",
+        "remaining": "18147"
+      },
+      {
+        "name": "时息",
+        "real": 155344,
+        "cun": "7",
+        "fen": "8",
+        "smallFen": "9",
+        "remaining": "4513"
+      },
+      {
+        "name": "结躬",
+        "real": 103563,
+        "cun": "5",
+        "fen": "2",
+        "smallFen": "6",
+        "remaining": "3042"
+      },
+      {
+        "name": "变虞",
+        "real": 138084,
+        "cun": "7",
+        "fen": "0",
+        "smallFen": "1",
+        "remaining": "10617"
+      },
+      {
+        "name": "迟内",
+        "real": 92056,
+        "cun": "4",
+        "fen": "6",
+        "smallFen": "7",
+        "remaining": "13639"
+      },
+      {
+        "name": "盛变",
+        "real": 122741,
+        "cun": "6",
+        "fen": "2",
+        "smallFen": "3",
+        "remaining": "11591"
+      },
+      {
+        "name": "分否",
+        "real": 163654,
+        "cun": "8",
+        "fen": "3",
+        "smallFen": "1",
+        "remaining": "8827"
+      },
+      {
+        "name": "解形",
+        "real": 119103,
+        "cun": "6",
+        "fen": "0",
+        "smallFen": "5",
+        "remaining": "2085"
+      },
+      {
+        "name": "开时",
+        "real": 145470,
+        "cun": "7",
+        "fen": "3",
+        "smallFen": "9",
+        "remaining": "1263"
+      },
+      {
+        "name": "闭掩",
+        "real": 96980,
+        "cun": "4",
+        "fen": "9",
+        "smallFen": "2",
+        "remaining": "13964"
+      },
+      {
+        "name": "南中",
+        "real": 129308,
+        "cun": "6",
+        "fen": "5",
+        "smallFen": "6",
+        "remaining": "18752"
+      },
+      {
+        "name": "丙盛",
+        "real": 172410,
+        "cun": "8",
+        "fen": "7",
+        "smallFen": "5",
+        "remaining": "18375"
+      },
+      {
+        "name": "安度",
+        "real": 114940,
+        "cun": "5",
+        "fen": "8",
+        "smallFen": "3",
+        "remaining": "18811"
+      },
+      {
+        "name": "屈齐",
+        "real": 153253,
+        "cun": "7",
+        "fen": "7",
+        "smallFen": "8",
+        "remaining": "11926"
+      },
+      {
+        "name": "归期",
+        "real": 102169,
+        "cun": "5",
+        "fen": "1",
+        "smallFen": "9",
+        "remaining": "1423"
+      },
+      {
+        "name": "路时",
+        "real": 136225,
+        "cun": "6",
+        "fen": "9",
+        "smallFen": "2",
+        "remaining": "1864"
+      },
+      {
+        "name": "未育",
+        "real": 90817,
+        "cun": "4",
+        "fen": "6",
+        "smallFen": "1",
+        "remaining": "7837"
+      },
+      {
+        "name": "离宫",
+        "real": 121819,
+        "cun": "6",
+        "fen": "1",
+        "smallFen": "8",
+        "remaining": "17806"
+      },
+      {
+        "name": "凌阴",
+        "real": 161452,
+        "cun": "8",
+        "fen": "2",
+        "smallFen": "0",
+        "remaining": "5140"
+      },
+      {
+        "name": "去南",
+        "real": 107635,
+        "cun": "5",
+        "fen": "4",
+        "smallFen": "6",
+        "remaining": "16582"
+      },
+      {
+        "name": "族嘉",
+        "real": 143513,
+        "cun": "7",
+        "fen": "2",
+        "smallFen": "9",
+        "remaining": "2393"
+      },
+      {
+        "name": "邻齐",
+        "real": 95675,
+        "cun": "4",
+        "fen": "8",
+        "smallFen": "6",
+        "remaining": "1562"
+      },
+      {
+        "name": "内负",
+        "real": 127567,
+        "cun": "6",
+        "fen": "4",
+        "smallFen": "8",
+        "remaining": "2116"
+      },
+      {
+        "name": "分动",
+        "real": 170089,
+        "cun": "8",
+        "fen": "6",
+        "smallFen": "4",
+        "remaining": "2788"
+      },
+      {
+        "name": "归嘉",
+        "real": 113393,
+        "cun": "5",
+        "fen": "7",
+        "smallFen": "6",
+        "remaining": "1892"
+      },
+      {
+        "name": "随期",
+        "real": 151190,
+        "cun": "7",
+        "fen": "6",
+        "smallFen": "8",
+        "remaining": "2456"
+      },
+      {
+        "name": "未卯",
+        "real": 100794,
+        "cun": "5",
+        "fen": "1",
+        "smallFen": "2",
+        "remaining": "1704"
+      },
+      {
+        "name": "形始",
+        "real": 134392,
+        "cun": "6",
+        "fen": "8",
+        "smallFen": "2",
+        "remaining": "15394"
+      },
+      {
+        "name": "迟时",
+        "real": 89595,
+        "cun": "4",
+        "fen": "5",
+        "smallFen": "5",
+        "remaining": "3735"
+      },
+      {
+        "name": "制时",
+        "real": 119460,
+        "cun": "6",
+        "fen": "0",
+        "smallFen": "6",
+        "remaining": "18102"
+      },
+      {
+        "name": "少出",
+        "real": 159280,
+        "cun": "8",
+        "fen": "0",
+        "smallFen": "9",
+        "remaining": "4453"
+      },
+      {
+        "name": "分积",
+        "real": 106188,
+        "cun": "5",
+        "fen": "3",
+        "smallFen": "9",
+        "remaining": "9663"
+      },
+      {
+        "name": "争南",
+        "real": 141582,
+        "cun": "7",
+        "fen": "1",
+        "smallFen": "9",
+        "remaining": "6123"
+      },
+      {
+        "name": "期保",
+        "real": 94388,
+        "cun": "4",
+        "fen": "7",
+        "smallFen": "9",
+        "remaining": "10643"
+      },
+      {
+        "name": "物应",
+        "real": 125850,
+        "cun": "6",
+        "fen": "3",
+        "smallFen": "9",
+        "remaining": "7563"
+      },
+      {
+        "name": "质末",
+        "real": 167800,
+        "cun": "8",
+        "fen": "5",
+        "smallFen": "2",
+        "remaining": "10084"
+      },
+      {
+        "name": "否与",
+        "real": 111867,
+        "cun": "5",
+        "fen": "6",
+        "smallFen": "8",
+        "remaining": "6756"
+      },
+      {
+        "name": "形晋",
+        "real": 149155,
+        "cun": "7",
+        "fen": "5",
+        "smallFen": "7",
+        "remaining": "15469"
+      },
+      {
+        "name": "夷汗",
+        "real": 99437,
+        "cun": "5",
+        "fen": "0",
+        "smallFen": "5",
+        "remaining": "3785"
+      },
+      {
+        "name": "依行",
+        "real": 132582,
+        "cun": "6",
+        "fen": "7",
+        "smallFen": "3",
+        "remaining": "11541"
+      },
+      {
+        "name": "色育",
+        "real": 176776,
+        "cun": "8",
+        "fen": "9",
+        "smallFen": "8",
+        "remaining": "2266"
+      },
+      {
+        "name": "谦待",
+        "real": 117851,
+        "cun": "5",
+        "fen": "9",
+        "smallFen": "8",
+        "remaining": "14666"
+      },
+      {
+        "name": "未知",
+        "real": 157134,
+        "cun": "7",
+        "fen": "9",
+        "smallFen": "8",
+        "remaining": "6366"
+      },
+      {
+        "name": "白吕",
+        "real": 104756,
+        "cun": "5",
+        "fen": "3",
+        "smallFen": "2",
+        "remaining": "4244"
+      },
+      {
+        "name": "南授",
+        "real": 139670,
+        "cun": "7",
+        "fen": "0",
+        "smallFen": "9",
+        "remaining": "11753"
+      },
+      {
+        "name": "分乌",
+        "real": 93117,
+        "cun": "4",
+        "fen": "7",
+        "smallFen": "3",
+        "remaining": "1641"
+      },
+      {
+        "name": "南事",
+        "real": 124154,
+        "cun": "6",
+        "fen": "3",
+        "smallFen": "0",
+        "remaining": "15110"
+      }
+    ]
+  },
+  "checks": {
+    "actual_js_checks": 108,
+    "failed": 0
+  },
+  "limits": [
+    "电子录文非原版，检索摘录非全文",
+    "郑注文字与数值区分，未证错误来源",
+    "蔡氏倍半解释为文本及数学，不证明历史起源",
+    "京房60项为继承旧实数计算而非原分小分校勘",
+    "历史NEXT未逐义务语义重审"
+  ],
+  "summary": "B760基线71a303632f17b6a7c35e4c1f02aae198b98d4f2c/tree1598ca1e03ee7f0d959fe1dec113540317a2e392，双CI50727735068/50727735093 success，job156534322217实读R3/R4 PASS；1591路径、1928来源、89开放、四P0实读、NEXT匹配、PR0、树1613项未截断。周礼注疏四库本卷23郑注寸数12项与B759旧律分数比较11同，夷则原录727分寸451而模型729；记纂渊海引礼记检索摘录支持729，未定原字；郑注相生术语后五边与表值损益方向不一致，而表值为五下六上与郑注总计同，保留音区倍半及传本问题，贾疏前六律逐算实读。蔡元定律吕新书卷一L232–308明确径围十进、相生九进，因三分损益立九法；十二辰3^0至3^11，黄钟实177147、寸法19683；原始12分数大吕夹钟仲吕乘2后与B759归一分数全部同，明确区分音区与比例。后汉书律术明确余数连续乘十取分/小分，基于B751既有60律实数按整数除法复算，60项商区间成立，未逐行对照原载分小分。汉书律历志实读十分为寸及交替损益文字，证明文献中十进度量与三分生成并存，不证明京房首创十进或九进历史普遍性；原版影像、性理大全及旧未决保留。历史NEXT完整继承未逐义务语义重审，软件冻结不变。",
+  "next": "B761继续Q0085/Q0086：追周礼注疏夷则727/729异文与礼记月令郑注、晋书律历志蕤宾重上生、大吕夹钟仲吕倍半及五下六上解释；独立核京房60律原载寸分小分与整数复算，追性理大全及九分寸历史证据、朱载堉原版影像和四库批评、周寿昌原版与候日口径、360律14异名及安运独立相生见证、戒𮮇原字；追宋书新律中吕小分古版影像、陈应时2005五行说、晏昌贵2007孔家坡原刊、张文智原刊、马王堆出行占原整理页、周家寨汉简岁篇原整理图版。保留瑞桂堂暇录、江永洛书配律原图、淮南补注旋宫图、参同契日用二卦、三才通考宿度原页及井30/33、四交整页、图3细字、韩邦奇洪范页732、刘牧余数、李氏胡氏身份。保持四P0、历史NEXT、私人主线、未知结构假说及软件冻结。"
+}

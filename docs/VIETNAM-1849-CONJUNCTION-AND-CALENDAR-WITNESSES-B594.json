@@ -1,0 +1,164 @@
+{
+  "schema": "meihua-vietnam-1849-conjunction-and-calendar-witnesses-b594",
+  "batch": "B594",
+  "date": "2026-12-18",
+  "parent_head": "cb6fddfd47479cfdb8a09c87d3a527fa360a6a9f",
+  "questions": [
+    "MH-Q-0064",
+    "MH-Q-0065",
+    "MH-Q-0066"
+  ],
+  "sources": [
+    "MH-S-1455",
+    "MH-S-1456",
+    "MH-S-1457",
+    "MH-S-1458",
+    "MH-S-1459",
+    "MH-S-1460",
+    "MH-S-1461"
+  ],
+  "rechecks": [
+    "MH-S-1449",
+    "MH-S-1451",
+    "MH-S-1452",
+    "MH-S-1454"
+  ],
+  "evidence": {
+    "historical_text": "MH-S-1455",
+    "catalogues": [
+      "MH-S-1456",
+      "MH-S-1457"
+    ],
+    "direct_scan_pages": [
+      {
+        "source": "MH-S-1459",
+        "pages": [
+          6,
+          60
+        ],
+        "refs": [
+          "turn918803view2",
+          "turn649373view3"
+        ]
+      },
+      {
+        "source": "MH-S-1461",
+        "pages": [
+          23
+        ],
+        "refs": [
+          "turn806196view0"
+        ]
+      }
+    ],
+    "contemporaneous_1849_official_almanac_pages": 0,
+    "failed_screenshots": [
+      "turn275253view1",
+      "turn918803view1",
+      "turn528327view3",
+      "turn528327view4"
+    ]
+  },
+  "formal": {
+    "assumptions": [
+      "NASA UT at minute precision",
+      "fixed offset projections, not historical legal time",
+      "civil midnight",
+      "JDN=2440588 on Gregorian 1970-01-01; index=(JDN+49) mod 60;甲子=0"
+    ],
+    "phases": [
+      [
+        "1849-08-18",
+        "05:33"
+      ],
+      [
+        "1849-09-16",
+        "16:02"
+      ],
+      [
+        "1849-10-16",
+        "05:14"
+      ]
+    ],
+    "projections": [
+      {
+        "offset": 420,
+        "dates": [
+          "1849-08-18T12:33",
+          "1849-09-16T23:02",
+          "1849-10-16T12:14"
+        ],
+        "monthLengths": [
+          29,
+          30
+        ]
+      },
+      {
+        "offset": 466,
+        "dates": [
+          "1849-08-18T13:19",
+          "1849-09-16T23:48",
+          "1849-10-16T13:00"
+        ],
+        "monthLengths": [
+          29,
+          30
+        ]
+      },
+      {
+        "offset": 480,
+        "dates": [
+          "1849-08-18T13:33",
+          "1849-09-17T00:02",
+          "1849-10-16T13:14"
+        ],
+        "monthLengths": [
+          30,
+          29
+        ]
+      }
+    ],
+    "days": [
+      {
+        "date": "1849-08-18",
+        "ganzhi": "丙申"
+      },
+      {
+        "date": "1849-09-16",
+        "ganzhi": "乙丑"
+      },
+      {
+        "date": "1849-09-17",
+        "ganzhi": "丙寅"
+      },
+      {
+        "date": "1849-10-16",
+        "ganzhi": "乙未"
+      }
+    ],
+    "thresholdMinutes": 478
+  },
+  "conflict": {
+    "vietnamRecord": "丙寅日分子正初刻；七大八小；称清历为的",
+    "almanacImage": "七月大丙申、八月小丙寅",
+    "fritsche": "1849-09-16 23:48 mean Peking time; quoted Wan Nien Shu date Sep16",
+    "status": "no resolution without original edition, time basis and official issuance evidence"
+  },
+  "checks": {
+    "receipt": true,
+    "ci": true,
+    "tree": true,
+    "paths": true,
+    "nextLength": true,
+    "ledger": true,
+    "questions": true,
+    "p0": true,
+    "newUnique": true,
+    "ganZhi": true,
+    "monthLength": true,
+    "crossing": true,
+    "rechecks": true
+  },
+  "summary": "B594定向P0 Q0064–0066：B593精确HEAD双CI50286968979/50286968824 success（初见结构运行中，写前复核通过），恢复job155107227547实取PASS，8绑定与完整树一致、1279树项/1259工作路径无缺失、1454来源、81开放、PR0、四P0。同对话协议章程未变blob沿用。新增7实际入口（2古籍录文/目录、1馆目、1现代天文表、1历史历学著作、2万年历扫描，其中1仅提取）。《大南寔錄》四纪卷四turn752696view0 L128明确八月合朔丙寅日分子正初刻、七月大八月小、从实遵行；turn649373view1 L268七月朔丙申，八月段L284未标首日干支。目录turn528327view0 L136定卷四嗣德二年；中研院馆目turn270320view0 L15、turn752696view1 L49–57列第四纪1894成、1899刻，A.2772/1-67闕第四纪、A.27/1-66闕第六纪，不等原档；1849更正谕令原件未获。实际重核旧MH-S-1449越南档案机构turn832686view0 L24–26/82引朱本，记正月十一日更正、此前已颁历；史录提供合朔干支及刻点增量，但非同期奏折原件。NASA 1801–1900 turn719081view4 L898–900现代回算1849-08-18 05:33、09-16 16:02、10-16 05:14 UT；以固定+7/+7:46/+8条件投影分别得七八月29/30、29/30、30/29；9/16 16:02的跨日阈值+7:58。以JDN+49模60换算8/18丙申、9/16乙丑、9/17丙寅、10/16乙未。不得将现代固定时区等同1849官方时制或把原错误必认现代地方重算所致。Fritsche 1886题名页turn918803view2及印51 turn649373view3实际目验，1849-09-16 23:48为其北京平太阳时后算，《万年书》列9/16；与越南录文所称清历丙寅及清历扫描形成冲突，不能裁所有清历版本。其引文L3577给北京经度时差7h45.9m，现代固定+7:46投影恰同分钟，不证明其使用现代数据。NLC《新編增補萬年曆》零基23 turn806196view0实见道光29年闰四小、七月大丙申、八月小丙寅；OCR提取turn275253view0 L1054–1055干支颠倒，原图优先；非当年官颁原件，年代待核。NCPSSD《欽定萬年曆》提取turn955273view0 L3657–3658同七大八小，截图turn275253view1失败，不计图验。同期Chinese Repository只获文字层无目标表影像，截图turn918803view1失败；不计确认历日。另重获MH-S-1451 turn270320view1 L965–971与MH-S-1452 turn968157view0 L41–47，两现代研究同法是否同朔日仍冲突；论文截图turn528327view3/4失败，四朔具体日期未得。实际重获MH-S-1454 NASA turn968157view3 L1235–1247，B593所用1968年12朔数据一致。B593当轮可见记录缺实际web调用，不追认其6入口实际取得时点和截图回执，以上4源本轮实际复验；其余MH-S-1450/1453及B592补验未重获，不倒填。实见扫描3页（Fritsche题名/印51、万年历1页），无1849同期清越官历或奏折原件、无术者采用及预测效验。13项JS检查PASS（含恢复及条件算术）。完整历史NEXT机器原样继承，未逐项人工重审；软件规则案例私人及他仓不改。",
+  "next": "B595依B508广度路线转其他低覆盖开放问题（优先Q0001底本或Q0021/Q0026新材料），不在同一日期无限深化；P0保留1849清越同期官历与朱本、Fritsche万年书身份及9/16–17差异、丙寅子正初刻基准、四朔具体日期及历算与个体采用分离，遇新独立材料重开。全部旧未决、G-R1、软件冻结及私人边界不变。"
+}

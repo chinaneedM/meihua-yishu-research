@@ -1,0 +1,154 @@
+{
+  "schema": "MH-Q0001-Q0002-DADING-CALCULATION-EAST-ASIAN-WITNESSES-V1",
+  "date": "2026-12-26",
+  "baseline": {
+    "head": "ff4030fb6a11b3c66b462ef48b4b6ceb4f1b41ae",
+    "tree": "02134e60ad9a6919911d384325a0faf8596f3cb8",
+    "batch": "B951",
+    "pending": "B952",
+    "ci": [
+      51932319665,
+      51932319649
+    ],
+    "recovery": "exact-head Actions R5 receipt; not local run"
+  },
+  "source_counts": {
+    "before": 2479,
+    "after": 2483,
+    "new_ids": [
+      "MH-S-2480",
+      "MH-S-2481",
+      "MH-S-2482",
+      "MH-S-2483"
+    ],
+    "rechecked": [
+      "MH-S-2476",
+      "MH-S-2477",
+      "MH-S-2478"
+    ]
+  },
+  "target_images": [
+    {
+      "id": "MH-S-2480",
+      "zero_based": 65,
+      "printed": 66,
+      "ref": "turn829402view0",
+      "layer": "modern institutional catalogue"
+    },
+    {
+      "id": "MH-S-2481",
+      "zero_based": 6,
+      "printed": 31,
+      "ref": "turn829402view1",
+      "layer": "modern institutional bibliography"
+    }
+  ],
+  "non_target_images": [
+    {
+      "id": "MH-S-2476",
+      "physical": 2,
+      "ref": "turn684327view1",
+      "scope": "old contents"
+    },
+    {
+      "id": "MH-S-2477",
+      "physical": 2,
+      "ref": "turn708847view2",
+      "scope": "blank"
+    }
+  ],
+  "math": {
+    "examples": [
+      {
+        "input": "甲子",
+        "z": 12,
+        "c": 6,
+        "result": 84,
+        "expected": 84,
+        "pass": true,
+        "naive_result": 84
+      },
+      {
+        "input": "庚子",
+        "z": 8,
+        "c": 5,
+        "result": 48,
+        "expected": 48,
+        "pass": true,
+        "naive_result": 48
+      },
+      {
+        "input": "甲戌",
+        "z": 9,
+        "c": 12,
+        "result": 117,
+        "expected": 117,
+        "pass": true,
+        "naive_result": 234
+      }
+    ],
+    "digit_sum_1155": 12,
+    "four_16": 64,
+    "three_7": 21,
+    "inclusive_42_64": 23,
+    "extension_to_80": 80,
+    "overlap_65_80": 16
+  },
+  "claims": {
+    "candidate_rule": "z*(1+c), same-trigram dedup; three textual examples only",
+    "age_issue": "42..64 inclusive 23 vs 21; 65..80 overlap; reading unresolved",
+    "institutional_items": [
+      {
+        "source": "MH-S-2480",
+        "identifier": "306-0008",
+        "copying_completion_verified": false
+      },
+      {
+        "source": "MH-S-2481",
+        "identifier_working": "823-7",
+        "ascribed_author_questioned": true,
+        "edition": "Korean movable type per 1985 catalogue",
+        "original_image_verified": false
+      },
+      {
+        "source": "MH-S-2482",
+        "identifier": "NDL2537625",
+        "same_physical_item_as_2481": "candidate"
+      },
+      {
+        "source": "MH-S-2483",
+        "identifier": "CTP res=3181",
+        "cadal_relation": "unresolved"
+      }
+    ]
+  },
+  "counts": {
+    "new_modern_bibliographic_target_images": 2,
+    "new_ancient_text_target_images": 0,
+    "new_meihua_witnesses": 0,
+    "new_cases": 0,
+    "new_rules": 0,
+    "new_page_coverage": 0
+  },
+  "failed": [
+    "turn117303view0",
+    "turn117303view1",
+    "turn117303view2",
+    "turn117303view3",
+    "turn708847view0",
+    "turn708847view1",
+    "turn131580view0",
+    "turn131580view1",
+    "turn230549view1",
+    "turn316936view0",
+    "turn316936view1",
+    "turn297016view0"
+  ],
+  "governance": {
+    "startup": "R5 receipt read from exact-head CI",
+    "bounded_output_deviation": "one state field-name list mistakenly returned; no full state values echoed",
+    "primary_package": "PARTIAL; original four missing images not retried",
+    "write_recovery": "first connection error; main unchanged before retry"
+  },
+  "report": "docs/research/Q0001-Q0002-DADING-CALCULATION-AND-EAST-ASIAN-WITNESSES-20261226.md"
+}

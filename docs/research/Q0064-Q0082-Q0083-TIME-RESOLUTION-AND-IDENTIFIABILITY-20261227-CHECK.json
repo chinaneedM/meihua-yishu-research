@@ -1,0 +1,104 @@
+{
+  "schema": "MH-RESEARCH-TIME-RESOLUTION-IDENTIFIABILITY-V1",
+  "date": "2026-12-27",
+  "baseline": {
+    "head": "2861bb3cbe458c8972d932288eb17bb5de6b8bae",
+    "tree": "9d2fe183355ef9cbeb2c524262ebc0f8f3069b3d",
+    "recovery_ci": 51974270429,
+    "structure_ci": 51974270405,
+    "recovery_job": 160695954931,
+    "local_startup": false
+  },
+  "prior": {
+    "last_completed_batch": "B951",
+    "current_package": "B952",
+    "status": "PARTIAL",
+    "source_count": 2600,
+    "open_questions": 89,
+    "p0": 4
+  },
+  "model": {
+    "phase": "one idealized 24h cycle, uniform measure, equal half-open bins",
+    "observation": "mathematical bin averages, not traditional casting",
+    "frequency": "integer harmonics, no observed natural signal",
+    "excluded": [
+      "real calendar and actual hour boundaries",
+      "actual physical mechanism",
+      "independent outcome data",
+      "natural bandlimit assumption as established fact"
+    ]
+  },
+  "theorems": {
+    "nonzero_multiples_of_m": "annihilated",
+    "alias": "A_m(exp(i*(k+m)*theta))=k/(k+m)*A_m(exp(i*k*theta)) for positive k not a multiple of m",
+    "bandlimited_rank": "min(m,2K+1)",
+    "known_bandlimit_min_bins": "2K+1",
+    "nested_squared_error_decrease": "E[(P_2m f-P_m f)^2]"
+  },
+  "results": {
+    "status": "PASS",
+    "rankChecks": 188,
+    "nestingChecks": 720,
+    "nullChecks": 16,
+    "aliasChecks": 352,
+    "rows": [
+      {
+        "bins": 12,
+        "minutes": 120,
+        "rank_K5": 11,
+        "rank_K6": 12,
+        "retained_k12_sin": 0,
+        "retained_k12_cos": 0
+      },
+      {
+        "bins": 24,
+        "minutes": 60,
+        "rank_K5": 11,
+        "rank_K6": 13,
+        "retained_k12_sin": 0.810569469,
+        "retained_k12_cos": 0
+      },
+      {
+        "bins": 48,
+        "minutes": 30,
+        "rank_K5": 11,
+        "rank_K6": 13,
+        "retained_k12_sin": 0.810569469,
+        "retained_k12_cos": 0.810569469
+      },
+      {
+        "bins": 96,
+        "minutes": 15,
+        "rank_K5": 11,
+        "rank_K6": 13,
+        "retained_k12_sin": 0.949641204,
+        "retained_k12_cos": 0.949641204
+      }
+    ]
+  },
+  "validation": {
+    "python": "Actual container execution; endpoint integral and numpy numerical rank, 188 rank matrices, 720 frequency/phase nested checks, 16 null checks; output PASS.",
+    "js": "Actual code-mode execution; midpoint-sinc formula and residue rank; 188 rank checks, 720 nesting and energy checks, 16 null, 352 alias checks; PASS.",
+    "scripts": [
+      "scripts/audit-time-resolution-identifiability-20261227.py",
+      "scripts/audit-time-resolution-identifiability-20261227.js"
+    ]
+  },
+  "limits": [
+    "Hypothetical functions and uniform measure",
+    "Energy ratio, not Shannon information or prediction accuracy",
+    "No proof of traditional or refined optimal hour division",
+    "No new physical mechanism or case data",
+    "No rule or software changes",
+    "B952 PARTIAL"
+  ],
+  "counts": {
+    "new_sources": 0,
+    "new_images": 0,
+    "new_cases": 0,
+    "new_rules": 0,
+    "open_questions": 89,
+    "source_count": 2600,
+    "p0": 4
+  }
+}

@@ -1,0 +1,2405 @@
+{
+  "schema": "meihua-ndl-eighteen-topic-comparison-b941",
+  "batch": "B941",
+  "date": "2026-12-25",
+  "timezone": "Asia/Shanghai",
+  "status": "bounded_original_image_research_complete; exact_resulting_commit_CI_to_be_observed_after_publication",
+  "baseline": {
+    "branch": "main",
+    "head": "a57f4d783d0cb9dfe0fa8f3cef308f8a5041b487",
+    "tree": "171daafc28cada1a7a1322d88f44abf633536244",
+    "open_pr_count": 0,
+    "exact_head_actions": [
+      {
+        "id": 51801466836,
+        "name": "Exact-head context recovery",
+        "conclusion": "success"
+      },
+      {
+        "id": 51801466806,
+        "name": "Structure reference checks",
+        "conclusion": "success",
+        "jobs": {
+          "structure": "success",
+          "browser": "success"
+        }
+      }
+    ],
+    "startup_R3": "PASS",
+    "startup_R4": "PASS",
+    "protocol_R1_blob": "6ae2bf52eff4e3f1e2fe015e8f6a9354f61b7de2",
+    "protocol_R2_blob": "88c84342ddfec9fb689368efc8846e8282f3ecef",
+    "work_package_policy_blob": "eba6c2a3d69c76d991c364e492689733bd0b649f",
+    "reuse_basis": "同一对话已读连续性规范和章程，当前blob与已读一致；当前NEXT/相关台账定向实核。",
+    "old_next_sha256": "afc3d649947b8a42aa89709c0685570421bc7702b566091823fbf838bbc25514",
+    "old_next_utf8_bytes": 2285870,
+    "sources": 2418,
+    "questions": 89,
+    "work_paths": 1959,
+    "p0_open": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "work_package": {
+    "goal": "补齐NDL末段原题、原号与正文起点，并与B938九州逐项对应；分开共享重号、局部重题、目录层与结语。",
+    "scope": "天時起首至墳墓正文及结语的连续画布36–45；标题/起点定位，未作全文逐字校勘。",
+    "deliverables": [
+      "docs/NDL-EIGHTEEN-TOPIC-COMPARISON-B941.json",
+      "docs/batches/B941-NDL-EIGHTEEN-TOPICS-AND-KYUSHU.md",
+      "两来源/一问题进展追加与完整NEXT"
+    ],
+    "finish_condition": "连续原图及18行对应、题次差异、竞争解释、审读、保存及精确提交验收完成。",
+    "software_changed": false,
+    "predictive_validation": false,
+    "private_manuscript_read_this_batch": false,
+    "whole_project_completed": false,
+    "extra_whole_book_expansion": false,
+    "new_external_search": false,
+    "restricted_access_bypassed": false
+  },
+  "summary": "B941补齐NDL特2-1429末段：连续36–45共10图实读，5新5旧；18类18题次，原号1至17且入學/生產同第五，待人第十二无占，结语17/18保留。与B938九州18类主标题、原号及正文起点18/18对应，九州额外生产H05另列，题次19不折叠。NDL生产一次的已核范围扩至整段，目录/全文完整性及同版谱系仍未证。0新来源/实物/规则/占验，2418源89开放问题、四P0和软件冻结保持。",
+  "next": "B942据两册完整末段对应，完成NDL特2-1429与九州7390498的版面关系核验包：从已取得图像选择能区分相同排版、覆刻或同板重印候选的对应页，核必要字形、行款、训点和版框特征，结合既有序/目录/末记差异形成证据等级表与未决清单。只取为清晰辨字所需的合法原图，不以同位编号或图像相似率直接裁同版、刷印先后、祖本或传承方向；旧页复读按旧页计。完成图证、竞争解释、独立审读、台账保存与精确提交验收再收尾。NDL目录、关西原页、1972影印、庆应目录及文明7题缺口保留；二三字按B936条件重开，《发微》、字声赋权、私人复读余项、四P0及完整历史NEXT保持，软件不解冻。",
+  "witnesses": {
+    "NDL": {
+      "source_id": "MH-S-2418",
+      "holder": "国立国会図書館",
+      "call_number": "特2-1429",
+      "bibliographic_id": "000007566482",
+      "pid": "14488297",
+      "catalogue_url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000007566482",
+      "manifest_url": "https://dl.ndl.go.jp/api/iiif/14488297/manifest.json",
+      "manifest_sha256_from_B940": "a8aab226a46257d90d99fdfebde4e4e2ecde98ed75f2324af8ed58a54d207952",
+      "manifest_canvases": 47,
+      "identity_basis": "复用B940已核书目/manifest/藏票桥接；本轮未重复访问书目。",
+      "date_scope": "B940原刊记寛永廿癸未年；不直接判具体刷印或文本初撰年。"
+    },
+    "Kyushu": {
+      "source_id": "MH-S-2416",
+      "object": "7390498",
+      "prior_audit": "docs/KYUSHU-EIGHTEEN-TOPIC-BODY-COLLATION-B938.json",
+      "evidence_reuse_only": true,
+      "current_images_retrieved_or_rechecked": 0,
+      "date_scope": "既有馆目及末页墨记的性质区分保留；本轮不推印刷先后。"
+    }
+  },
+  "reading_convention": {
+    "canvas_side_column": "每个数字对象自己的1起算canvas，图左/右半面，主字列从右往左；不计训点小字与版心。",
+    "body_opening_is_not_full_text": "只核可定位正文起点及必要相邻连续范围，不宣称段内无脱文。",
+    "category_order": "comparison_order是研究者索引；original_number是原题值，不互相替换。",
+    "join_key": "逐原题与明确主正文对应；生產使用九州H07为主，H05独立保留；不以非唯一号5作键。",
+    "title_forms": "保留各审读记录的原题录字与占/第有无；不将待人改行人或补占。",
+    "folio_uncertainty": "NDL36左/37左窄边疑读与B938九州旧疑读各自保留，位置匹配不升级读字。"
+  },
+  "category_comparison_rows": [
+    {
+      "comparison_order": 1,
+      "ndl_heading_id": "NDL-H01",
+      "ndl": {
+        "id": "NDL-H01",
+        "heading_raw": "天時占第一",
+        "title_raw": "天時占",
+        "original_number": 1,
+        "heading_location": {
+          "canvas": 36,
+          "side": "left",
+          "column_from_right": 8
+        },
+        "body_opening": {
+          "canvas": 36,
+          "side": "left",
+          "column_from_right": 9,
+          "short_anchor": "凡占天時"
+        },
+        "navigational_folio": "34r",
+        "current_original_image_verified": true,
+        "body_start_verified": true,
+        "full_section_text_collated": false,
+        "reviewer": "early_heading_review"
+      },
+      "kyushu_B938": {
+        "source_id": "MH-S-2416",
+        "current_image_reading": false,
+        "primary_heading_id": "H01",
+        "all_heading_occurrence_ids_for_category": [
+          "H01"
+        ],
+        "heading_raw": "天時占第一",
+        "title_raw": "天時占",
+        "original_number": 1,
+        "heading_location": {
+          "canvas": 36,
+          "side": "left",
+          "column_from_right": 8
+        },
+        "body_opening": {
+          "canvas": 36,
+          "side": "left",
+          "column_from_right": 9,
+          "short_anchor": "凡占天時"
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330444.tiff/full/2800,/0/default.jpg",
+        "printed_folio_reading_from_B938": "三十四",
+        "printed_folio_certainty_from_B938": "read",
+        "directory_title_raw": "天時占",
+        "directory_internal_order": 1
+      },
+      "ndl_directory_title_raw": null,
+      "matches": {
+        "literal_primary_heading": true,
+        "literal_body_title": true,
+        "original_number": true,
+        "primary_heading_coordinates": true,
+        "body_opening_coordinates": true,
+        "short_body_opening_anchor": true
+      }
+    },
+    {
+      "comparison_order": 2,
+      "ndl_heading_id": "NDL-H02",
+      "ndl": {
+        "id": "NDL-H02",
+        "heading_raw": "人事占第二",
+        "title_raw": "人事占",
+        "original_number": 2,
+        "heading_location": {
+          "canvas": 37,
+          "side": "right",
+          "column_from_right": 3
+        },
+        "body_opening": {
+          "canvas": 37,
+          "side": "right",
+          "column_from_right": 4,
+          "short_anchor": "凡占人事"
+        },
+        "navigational_folio": "34v",
+        "current_original_image_verified": true,
+        "body_start_verified": true,
+        "full_section_text_collated": false,
+        "reviewer": "early_heading_review"
+      },
+      "kyushu_B938": {
+        "source_id": "MH-S-2416",
+        "current_image_reading": false,
+        "primary_heading_id": "H02",
+        "all_heading_occurrence_ids_for_category": [
+          "H02"
+        ],
+        "heading_raw": "人事占第二",
+        "title_raw": "人事占",
+        "original_number": 2,
+        "heading_location": {
+          "canvas": 37,
+          "side": "right",
+          "column_from_right": 3
+        },
+        "body_opening": {
+          "canvas": 37,
+          "side": "right",
+          "column_from_right": 4,
+          "short_anchor": "凡占人事"
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330445.tiff/full/2800,/0/default.jpg",
+        "printed_folio_reading_from_B938": "三十四",
+        "printed_folio_certainty_from_B938": "read",
+        "directory_title_raw": "人事占",
+        "directory_internal_order": 2
+      },
+      "ndl_directory_title_raw": null,
+      "matches": {
+        "literal_primary_heading": true,
+        "literal_body_title": true,
+        "original_number": true,
+        "primary_heading_coordinates": true,
+        "body_opening_coordinates": true,
+        "short_body_opening_anchor": true
+      }
+    },
+    {
+      "comparison_order": 3,
+      "ndl_heading_id": "NDL-H03",
+      "ndl": {
+        "id": "NDL-H03",
+        "heading_raw": "家宅占第三",
+        "title_raw": "家宅占",
+        "original_number": 3,
+        "heading_location": {
+          "canvas": 39,
+          "side": "right",
+          "column_from_right": 2
+        },
+        "body_opening": {
+          "canvas": 39,
+          "side": "right",
+          "column_from_right": 3,
+          "short_anchor": "凡占家宅"
+        },
+        "navigational_folio": "36v",
+        "current_original_image_verified": true,
+        "body_start_verified": true,
+        "full_section_text_collated": false,
+        "reviewer": "early_heading_review"
+      },
+      "kyushu_B938": {
+        "source_id": "MH-S-2416",
+        "current_image_reading": false,
+        "primary_heading_id": "H03",
+        "all_heading_occurrence_ids_for_category": [
+          "H03"
+        ],
+        "heading_raw": "家宅占第三",
+        "title_raw": "家宅占",
+        "original_number": 3,
+        "heading_location": {
+          "canvas": 39,
+          "side": "right",
+          "column_from_right": 2
+        },
+        "body_opening": {
+          "canvas": 39,
+          "side": "right",
+          "column_from_right": 3,
+          "short_anchor": "凡占家宅"
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330447.tiff/full/2800,/0/default.jpg",
+        "printed_folio_reading_from_B938": "三十六",
+        "printed_folio_certainty_from_B938": "read",
+        "directory_title_raw": "家宅占",
+        "directory_internal_order": 3
+      },
+      "ndl_directory_title_raw": null,
+      "matches": {
+        "literal_primary_heading": true,
+        "literal_body_title": true,
+        "original_number": true,
+        "primary_heading_coordinates": true,
+        "body_opening_coordinates": true,
+        "short_body_opening_anchor": true
+      }
+    },
+    {
+      "comparison_order": 4,
+      "ndl_heading_id": "NDL-H04",
+      "ndl": {
+        "id": "NDL-H04",
+        "heading_raw": "婚姻占第四",
+        "title_raw": "婚姻占",
+        "original_number": 4,
+        "heading_location": {
+          "canvas": 39,
+          "side": "right",
+          "column_from_right": 7
+        },
+        "body_opening": {
+          "canvas": 39,
+          "side": "right",
+          "column_from_right": 8,
+          "short_anchor": "凡占婚姻"
+        },
+        "navigational_folio": "36v",
+        "current_original_image_verified": true,
+        "body_start_verified": true,
+        "full_section_text_collated": false,
+        "reviewer": "early_heading_review"
+      },
+      "kyushu_B938": {
+        "source_id": "MH-S-2416",
+        "current_image_reading": false,
+        "primary_heading_id": "H04",
+        "all_heading_occurrence_ids_for_category": [
+          "H04"
+        ],
+        "heading_raw": "婚姻占第四",
+        "title_raw": "婚姻占",
+        "original_number": 4,
+        "heading_location": {
+          "canvas": 39,
+          "side": "right",
+          "column_from_right": 7
+        },
+        "body_opening": {
+          "canvas": 39,
+          "side": "right",
+          "column_from_right": 8,
+          "short_anchor": "凡占婚姻"
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330447.tiff/full/2800,/0/default.jpg",
+        "printed_folio_reading_from_B938": "三十六",
+        "printed_folio_certainty_from_B938": "read",
+        "directory_title_raw": "婚姻占",
+        "directory_internal_order": 4
+      },
+      "ndl_directory_title_raw": null,
+      "matches": {
+        "literal_primary_heading": true,
+        "literal_body_title": true,
+        "original_number": true,
+        "primary_heading_coordinates": true,
+        "body_opening_coordinates": true,
+        "short_body_opening_anchor": true
+      }
+    },
+    {
+      "comparison_order": 5,
+      "ndl_heading_id": "NDL-H05",
+      "ndl": {
+        "id": "NDL-H05",
+        "heading_raw": "入學占第五",
+        "title_raw": "入學占",
+        "original_number": 5,
+        "heading_location": {
+          "canvas": 39,
+          "side": "left",
+          "column_from_right": 1
+        },
+        "body_opening": {
+          "canvas": 39,
+          "side": "left",
+          "column_from_right": 2,
+          "short_anchor": "凡占入學"
+        },
+        "navigational_folio": "37r",
+        "current_original_image_verified": true,
+        "body_start_verified": true,
+        "full_section_text_collated": false,
+        "reviewer": "early_heading_review"
+      },
+      "kyushu_B938": {
+        "source_id": "MH-S-2416",
+        "current_image_reading": false,
+        "primary_heading_id": "H06",
+        "all_heading_occurrence_ids_for_category": [
+          "H06"
+        ],
+        "heading_raw": "入學占第五",
+        "title_raw": "入學占",
+        "original_number": 5,
+        "heading_location": {
+          "canvas": 39,
+          "side": "left",
+          "column_from_right": 1
+        },
+        "body_opening": {
+          "canvas": 39,
+          "side": "left",
+          "column_from_right": 2,
+          "short_anchor": "凡占入學"
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330447.tiff/full/2800,/0/default.jpg",
+        "printed_folio_reading_from_B938": "三十七〔末字局部磨损，保留疑读〕",
+        "printed_folio_certainty_from_B938": "tentative",
+        "directory_title_raw": "入學占",
+        "directory_internal_order": 5
+      },
+      "ndl_directory_title_raw": null,
+      "matches": {
+        "literal_primary_heading": true,
+        "literal_body_title": true,
+        "original_number": true,
+        "primary_heading_coordinates": true,
+        "body_opening_coordinates": true,
+        "short_body_opening_anchor": true
+      }
+    },
+    {
+      "comparison_order": 6,
+      "ndl_heading_id": "NDL-H06",
+      "ndl": {
+        "id": "NDL-H06",
+        "heading_raw": "生產占第五",
+        "title_raw": "生產占",
+        "original_number": 5,
+        "heading_location": {
+          "canvas": 40,
+          "side": "right",
+          "column_from_right": 12
+        },
+        "body_opening": {
+          "canvas": 40,
+          "side": "left",
+          "column_from_right": 1,
+          "short_anchor": "凡占生產"
+        },
+        "navigational_folio": "37v題／38r正文",
+        "current_original_image_verified": true,
+        "body_start_verified": true,
+        "full_section_text_collated": false,
+        "reviewer": "early_heading_review"
+      },
+      "kyushu_B938": {
+        "source_id": "MH-S-2416",
+        "current_image_reading": false,
+        "primary_heading_id": "H07",
+        "all_heading_occurrence_ids_for_category": [
+          "H05",
+          "H07"
+        ],
+        "heading_raw": "生產占第五",
+        "title_raw": "生產占",
+        "original_number": 5,
+        "heading_location": {
+          "canvas": 40,
+          "side": "right",
+          "column_from_right": 12
+        },
+        "body_opening": {
+          "canvas": 40,
+          "side": "left",
+          "column_from_right": 1,
+          "short_anchor": "凡占生產"
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330448.tiff/full/2800,/0/default.jpg",
+        "printed_folio_reading_from_B938": "三十七〔版心磨损，读字保留疑读〕",
+        "printed_folio_certainty_from_B938": "tentative",
+        "directory_title_raw": "生產占",
+        "directory_internal_order": 6
+      },
+      "ndl_directory_title_raw": null,
+      "matches": {
+        "literal_primary_heading": true,
+        "literal_body_title": true,
+        "original_number": true,
+        "primary_heading_coordinates": true,
+        "body_opening_coordinates": true,
+        "short_body_opening_anchor": true
+      }
+    },
+    {
+      "comparison_order": 7,
+      "ndl_heading_id": "NDL-H07",
+      "ndl": {
+        "id": "NDL-H07",
+        "heading_raw": "飲食占第六",
+        "title_raw": "飲食占",
+        "original_number": 6,
+        "heading_location": {
+          "canvas": 40,
+          "side": "left",
+          "column_from_right": 10
+        },
+        "body_opening": {
+          "canvas": 40,
+          "side": "left",
+          "column_from_right": 11,
+          "short_anchor": "凡占飲食"
+        },
+        "navigational_folio": "38r",
+        "current_original_image_verified": true,
+        "body_start_verified": true,
+        "full_section_text_collated": false,
+        "reviewer": "early_heading_review"
+      },
+      "kyushu_B938": {
+        "source_id": "MH-S-2416",
+        "current_image_reading": false,
+        "primary_heading_id": "H08",
+        "all_heading_occurrence_ids_for_category": [
+          "H08"
+        ],
+        "heading_raw": "飲食占第六",
+        "title_raw": "飲食占",
+        "original_number": 6,
+        "heading_location": {
+          "canvas": 40,
+          "side": "left",
+          "column_from_right": 10
+        },
+        "body_opening": {
+          "canvas": 40,
+          "side": "left",
+          "column_from_right": 11,
+          "short_anchor": "凡占飲食"
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330448.tiff/full/2800,/0/default.jpg",
+        "printed_folio_reading_from_B938": "三十八〔页缘有磨损〕",
+        "printed_folio_certainty_from_B938": "tentative",
+        "directory_title_raw": "飲食占",
+        "directory_internal_order": 7
+      },
+      "ndl_directory_title_raw": null,
+      "matches": {
+        "literal_primary_heading": true,
+        "literal_body_title": true,
+        "original_number": true,
+        "primary_heading_coordinates": true,
+        "body_opening_coordinates": true,
+        "short_body_opening_anchor": true
+      }
+    },
+    {
+      "comparison_order": 8,
+      "ndl_heading_id": "NDL-H08",
+      "ndl": {
+        "id": "NDL-H08",
+        "heading_raw": "求謀占第七",
+        "title_raw": "求謀占",
+        "original_number": 7,
+        "heading_location": {
+          "canvas": 41,
+          "side": "right",
+          "column_from_right": 5
+        },
+        "body_opening": {
+          "canvas": 41,
+          "side": "right",
+          "column_from_right": 6,
+          "short_anchor": "凡占求謀"
+        },
+        "navigational_folio": null,
+        "folio_limit": "本轮后半未强定窄边原叶码，使用直接可复核的画布/左右/主列定位。",
+        "current_original_image_verified": true,
+        "body_start_verified": true,
+        "full_section_text_collated": false,
+        "reviewer": "late_heading_review"
+      },
+      "kyushu_B938": {
+        "source_id": "MH-S-2416",
+        "current_image_reading": false,
+        "primary_heading_id": "H09",
+        "all_heading_occurrence_ids_for_category": [
+          "H09"
+        ],
+        "heading_raw": "求謀占第七",
+        "title_raw": "求謀占",
+        "original_number": 7,
+        "heading_location": {
+          "canvas": 41,
+          "side": "right",
+          "column_from_right": 5
+        },
+        "body_opening": {
+          "canvas": 41,
+          "side": "right",
+          "column_from_right": 6,
+          "short_anchor": "凡占求謀"
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330449.tiff/full/2800,/0/default.jpg",
+        "printed_folio_reading_from_B938": "三十八",
+        "printed_folio_certainty_from_B938": "read",
+        "directory_title_raw": "求謀占",
+        "directory_internal_order": 8
+      },
+      "ndl_directory_title_raw": null,
+      "matches": {
+        "literal_primary_heading": true,
+        "literal_body_title": true,
+        "original_number": true,
+        "primary_heading_coordinates": true,
+        "body_opening_coordinates": true,
+        "short_body_opening_anchor": true
+      }
+    },
+    {
+      "comparison_order": 9,
+      "ndl_heading_id": "NDL-H09",
+      "ndl": {
+        "id": "NDL-H09",
+        "heading_raw": "求名占第八",
+        "title_raw": "求名占",
+        "original_number": 8,
+        "heading_location": {
+          "canvas": 41,
+          "side": "right",
+          "column_from_right": 9
+        },
+        "body_opening": {
+          "canvas": 41,
+          "side": "right",
+          "column_from_right": 10,
+          "short_anchor": "凡占求名"
+        },
+        "navigational_folio": null,
+        "folio_limit": "本轮后半未强定窄边原叶码，使用直接可复核的画布/左右/主列定位。",
+        "current_original_image_verified": true,
+        "body_start_verified": true,
+        "full_section_text_collated": false,
+        "reviewer": "late_heading_review"
+      },
+      "kyushu_B938": {
+        "source_id": "MH-S-2416",
+        "current_image_reading": false,
+        "primary_heading_id": "H10",
+        "all_heading_occurrence_ids_for_category": [
+          "H10"
+        ],
+        "heading_raw": "求名占第八",
+        "title_raw": "求名占",
+        "original_number": 8,
+        "heading_location": {
+          "canvas": 41,
+          "side": "right",
+          "column_from_right": 9
+        },
+        "body_opening": {
+          "canvas": 41,
+          "side": "right",
+          "column_from_right": 10,
+          "short_anchor": "凡占求名"
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330449.tiff/full/2800,/0/default.jpg",
+        "printed_folio_reading_from_B938": "三十八",
+        "printed_folio_certainty_from_B938": "read",
+        "directory_title_raw": "求名占",
+        "directory_internal_order": 9
+      },
+      "ndl_directory_title_raw": null,
+      "matches": {
+        "literal_primary_heading": true,
+        "literal_body_title": true,
+        "original_number": true,
+        "primary_heading_coordinates": true,
+        "body_opening_coordinates": true,
+        "short_body_opening_anchor": true
+      }
+    },
+    {
+      "comparison_order": 10,
+      "ndl_heading_id": "NDL-H10",
+      "ndl": {
+        "id": "NDL-H10",
+        "heading_raw": "求財占第九",
+        "title_raw": "求財占",
+        "original_number": 9,
+        "heading_location": {
+          "canvas": 41,
+          "side": "left",
+          "column_from_right": 7
+        },
+        "body_opening": {
+          "canvas": 41,
+          "side": "left",
+          "column_from_right": 8,
+          "short_anchor": "凡占求財"
+        },
+        "navigational_folio": null,
+        "folio_limit": "本轮后半未强定窄边原叶码，使用直接可复核的画布/左右/主列定位。",
+        "current_original_image_verified": true,
+        "body_start_verified": true,
+        "full_section_text_collated": false,
+        "reviewer": "late_heading_review"
+      },
+      "kyushu_B938": {
+        "source_id": "MH-S-2416",
+        "current_image_reading": false,
+        "primary_heading_id": "H11",
+        "all_heading_occurrence_ids_for_category": [
+          "H11"
+        ],
+        "heading_raw": "求財占第九",
+        "title_raw": "求財占",
+        "original_number": 9,
+        "heading_location": {
+          "canvas": 41,
+          "side": "left",
+          "column_from_right": 7
+        },
+        "body_opening": {
+          "canvas": 41,
+          "side": "left",
+          "column_from_right": 8,
+          "short_anchor": "凡占求財"
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330449.tiff/full/2800,/0/default.jpg",
+        "printed_folio_reading_from_B938": "三十九",
+        "printed_folio_certainty_from_B938": "read",
+        "directory_title_raw": "求財占",
+        "directory_internal_order": 10
+      },
+      "ndl_directory_title_raw": null,
+      "matches": {
+        "literal_primary_heading": true,
+        "literal_body_title": true,
+        "original_number": true,
+        "primary_heading_coordinates": true,
+        "body_opening_coordinates": true,
+        "short_body_opening_anchor": true
+      }
+    },
+    {
+      "comparison_order": 11,
+      "ndl_heading_id": "NDL-H11",
+      "ndl": {
+        "id": "NDL-H11",
+        "heading_raw": "交易占第十",
+        "title_raw": "交易占",
+        "original_number": 10,
+        "heading_location": {
+          "canvas": 41,
+          "side": "left",
+          "column_from_right": 12
+        },
+        "body_opening": {
+          "canvas": 42,
+          "side": "right",
+          "column_from_right": 1,
+          "short_anchor": "凡占交易"
+        },
+        "navigational_folio": null,
+        "folio_limit": "本轮后半未强定窄边原叶码，使用直接可复核的画布/左右/主列定位。",
+        "current_original_image_verified": true,
+        "body_start_verified": true,
+        "full_section_text_collated": false,
+        "reviewer": "late_heading_review"
+      },
+      "kyushu_B938": {
+        "source_id": "MH-S-2416",
+        "current_image_reading": false,
+        "primary_heading_id": "H12",
+        "all_heading_occurrence_ids_for_category": [
+          "H12"
+        ],
+        "heading_raw": "交易占第十",
+        "title_raw": "交易占",
+        "original_number": 10,
+        "heading_location": {
+          "canvas": 41,
+          "side": "left",
+          "column_from_right": 12
+        },
+        "body_opening": {
+          "canvas": 42,
+          "side": "right",
+          "column_from_right": 1,
+          "short_anchor": "凡占交易"
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330449.tiff/full/2800,/0/default.jpg",
+        "printed_folio_reading_from_B938": "三十九",
+        "printed_folio_certainty_from_B938": "read",
+        "directory_title_raw": "交易占",
+        "directory_internal_order": 11
+      },
+      "ndl_directory_title_raw": null,
+      "matches": {
+        "literal_primary_heading": true,
+        "literal_body_title": true,
+        "original_number": true,
+        "primary_heading_coordinates": true,
+        "body_opening_coordinates": true,
+        "short_body_opening_anchor": true
+      }
+    },
+    {
+      "comparison_order": 12,
+      "ndl_heading_id": "NDL-H12",
+      "ndl": {
+        "id": "NDL-H12",
+        "heading_raw": "出行占第十一",
+        "title_raw": "出行占",
+        "original_number": 11,
+        "heading_location": {
+          "canvas": 42,
+          "side": "right",
+          "column_from_right": 5
+        },
+        "body_opening": {
+          "canvas": 42,
+          "side": "right",
+          "column_from_right": 6,
+          "short_anchor": "凡占出行"
+        },
+        "navigational_folio": null,
+        "folio_limit": "本轮后半未强定窄边原叶码，使用直接可复核的画布/左右/主列定位。",
+        "current_original_image_verified": true,
+        "body_start_verified": true,
+        "full_section_text_collated": false,
+        "reviewer": "late_heading_review"
+      },
+      "kyushu_B938": {
+        "source_id": "MH-S-2416",
+        "current_image_reading": false,
+        "primary_heading_id": "H13",
+        "all_heading_occurrence_ids_for_category": [
+          "H13"
+        ],
+        "heading_raw": "出行占第十一",
+        "title_raw": "出行占",
+        "original_number": 11,
+        "heading_location": {
+          "canvas": 42,
+          "side": "right",
+          "column_from_right": 5
+        },
+        "body_opening": {
+          "canvas": 42,
+          "side": "right",
+          "column_from_right": 6,
+          "short_anchor": "凡占出行"
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330450.tiff/full/2800,/0/default.jpg",
+        "printed_folio_reading_from_B938": "三十九",
+        "printed_folio_certainty_from_B938": "read",
+        "directory_title_raw": "出行占",
+        "directory_internal_order": 12
+      },
+      "ndl_directory_title_raw": null,
+      "matches": {
+        "literal_primary_heading": true,
+        "literal_body_title": true,
+        "original_number": true,
+        "primary_heading_coordinates": true,
+        "body_opening_coordinates": true,
+        "short_body_opening_anchor": true
+      }
+    },
+    {
+      "comparison_order": 13,
+      "ndl_heading_id": "NDL-H13",
+      "ndl": {
+        "id": "NDL-H13",
+        "heading_raw": "待人第十二",
+        "title_raw": "待人",
+        "original_number": 12,
+        "heading_location": {
+          "canvas": 42,
+          "side": "right",
+          "column_from_right": 12
+        },
+        "body_opening": {
+          "canvas": 42,
+          "side": "left",
+          "column_from_right": 1,
+          "short_anchor": "凡占待人"
+        },
+        "navigational_folio": null,
+        "folio_limit": "本轮后半未强定窄边原叶码，使用直接可复核的画布/左右/主列定位。",
+        "current_original_image_verified": true,
+        "body_start_verified": true,
+        "full_section_text_collated": false,
+        "reviewer": "late_heading_review"
+      },
+      "kyushu_B938": {
+        "source_id": "MH-S-2416",
+        "current_image_reading": false,
+        "primary_heading_id": "H14",
+        "all_heading_occurrence_ids_for_category": [
+          "H14"
+        ],
+        "heading_raw": "待人第十二",
+        "title_raw": "待人",
+        "original_number": 12,
+        "heading_location": {
+          "canvas": 42,
+          "side": "right",
+          "column_from_right": 12
+        },
+        "body_opening": {
+          "canvas": 42,
+          "side": "left",
+          "column_from_right": 1,
+          "short_anchor": "凡占待人"
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330450.tiff/full/2800,/0/default.jpg",
+        "printed_folio_reading_from_B938": "三十九",
+        "printed_folio_certainty_from_B938": "read",
+        "directory_title_raw": "待人占",
+        "directory_internal_order": 13
+      },
+      "ndl_directory_title_raw": null,
+      "matches": {
+        "literal_primary_heading": true,
+        "literal_body_title": true,
+        "original_number": true,
+        "primary_heading_coordinates": true,
+        "body_opening_coordinates": true,
+        "short_body_opening_anchor": true
+      }
+    },
+    {
+      "comparison_order": 14,
+      "ndl_heading_id": "NDL-H14",
+      "ndl": {
+        "id": "NDL-H14",
+        "heading_raw": "謁見占第十三",
+        "title_raw": "謁見占",
+        "original_number": 13,
+        "heading_location": {
+          "canvas": 42,
+          "side": "left",
+          "column_from_right": 6
+        },
+        "body_opening": {
+          "canvas": 42,
+          "side": "left",
+          "column_from_right": 7,
+          "short_anchor": "凡占謁見"
+        },
+        "navigational_folio": null,
+        "folio_limit": "本轮后半未强定窄边原叶码，使用直接可复核的画布/左右/主列定位。",
+        "current_original_image_verified": true,
+        "body_start_verified": true,
+        "full_section_text_collated": false,
+        "reviewer": "late_heading_review"
+      },
+      "kyushu_B938": {
+        "source_id": "MH-S-2416",
+        "current_image_reading": false,
+        "primary_heading_id": "H15",
+        "all_heading_occurrence_ids_for_category": [
+          "H15"
+        ],
+        "heading_raw": "謁見占第十三",
+        "title_raw": "謁見占",
+        "original_number": 13,
+        "heading_location": {
+          "canvas": 42,
+          "side": "left",
+          "column_from_right": 6
+        },
+        "body_opening": {
+          "canvas": 42,
+          "side": "left",
+          "column_from_right": 7,
+          "short_anchor": "凡占謁見"
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330450.tiff/full/2800,/0/default.jpg",
+        "printed_folio_reading_from_B938": "四十",
+        "printed_folio_certainty_from_B938": "read",
+        "directory_title_raw": "謁見占",
+        "directory_internal_order": 14
+      },
+      "ndl_directory_title_raw": null,
+      "matches": {
+        "literal_primary_heading": true,
+        "literal_body_title": true,
+        "original_number": true,
+        "primary_heading_coordinates": true,
+        "body_opening_coordinates": true,
+        "short_body_opening_anchor": true
+      }
+    },
+    {
+      "comparison_order": 15,
+      "ndl_heading_id": "NDL-H15",
+      "ndl": {
+        "id": "NDL-H15",
+        "heading_raw": "失物占第十四",
+        "title_raw": "失物占",
+        "original_number": 14,
+        "heading_location": {
+          "canvas": 42,
+          "side": "left",
+          "column_from_right": 10
+        },
+        "body_opening": {
+          "canvas": 42,
+          "side": "left",
+          "column_from_right": 11,
+          "short_anchor": "凡占失物"
+        },
+        "navigational_folio": null,
+        "folio_limit": "本轮后半未强定窄边原叶码，使用直接可复核的画布/左右/主列定位。",
+        "current_original_image_verified": true,
+        "body_start_verified": true,
+        "full_section_text_collated": false,
+        "reviewer": "late_heading_review"
+      },
+      "kyushu_B938": {
+        "source_id": "MH-S-2416",
+        "current_image_reading": false,
+        "primary_heading_id": "H16",
+        "all_heading_occurrence_ids_for_category": [
+          "H16"
+        ],
+        "heading_raw": "失物占第十四",
+        "title_raw": "失物占",
+        "original_number": 14,
+        "heading_location": {
+          "canvas": 42,
+          "side": "left",
+          "column_from_right": 10
+        },
+        "body_opening": {
+          "canvas": 42,
+          "side": "left",
+          "column_from_right": 11,
+          "short_anchor": "凡占失物"
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330450.tiff/full/2800,/0/default.jpg",
+        "printed_folio_reading_from_B938": "四十",
+        "printed_folio_certainty_from_B938": "read",
+        "directory_title_raw": "失物占",
+        "directory_internal_order": 15
+      },
+      "ndl_directory_title_raw": null,
+      "matches": {
+        "literal_primary_heading": true,
+        "literal_body_title": true,
+        "original_number": true,
+        "primary_heading_coordinates": true,
+        "body_opening_coordinates": true,
+        "short_body_opening_anchor": true
+      }
+    },
+    {
+      "comparison_order": 16,
+      "ndl_heading_id": "NDL-H16",
+      "ndl": {
+        "id": "NDL-H16",
+        "heading_raw": "疾病占第十五",
+        "title_raw": "疾病占",
+        "original_number": 15,
+        "heading_location": {
+          "canvas": 43,
+          "side": "left",
+          "column_from_right": 5
+        },
+        "body_opening": {
+          "canvas": 43,
+          "side": "left",
+          "column_from_right": 6,
+          "short_anchor": "凡占疾病"
+        },
+        "navigational_folio": null,
+        "folio_limit": "本轮后半未强定窄边原叶码，使用直接可复核的画布/左右/主列定位。",
+        "current_original_image_verified": true,
+        "body_start_verified": true,
+        "full_section_text_collated": false,
+        "reviewer": "late_heading_review"
+      },
+      "kyushu_B938": {
+        "source_id": "MH-S-2416",
+        "current_image_reading": false,
+        "primary_heading_id": "H17",
+        "all_heading_occurrence_ids_for_category": [
+          "H17"
+        ],
+        "heading_raw": "疾病占第十五",
+        "title_raw": "疾病占",
+        "original_number": 15,
+        "heading_location": {
+          "canvas": 43,
+          "side": "left",
+          "column_from_right": 5
+        },
+        "body_opening": {
+          "canvas": 43,
+          "side": "left",
+          "column_from_right": 6,
+          "short_anchor": "凡占疾病"
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330451.tiff/full/2800,/0/default.jpg",
+        "printed_folio_reading_from_B938": "四十一",
+        "printed_folio_certainty_from_B938": "read",
+        "directory_title_raw": "疾病占",
+        "directory_internal_order": 16
+      },
+      "ndl_directory_title_raw": null,
+      "matches": {
+        "literal_primary_heading": true,
+        "literal_body_title": true,
+        "original_number": true,
+        "primary_heading_coordinates": true,
+        "body_opening_coordinates": true,
+        "short_body_opening_anchor": true
+      }
+    },
+    {
+      "comparison_order": 17,
+      "ndl_heading_id": "NDL-H17",
+      "ndl": {
+        "id": "NDL-H17",
+        "heading_raw": "官訟占第十六",
+        "title_raw": "官訟占",
+        "original_number": 16,
+        "heading_location": {
+          "canvas": 44,
+          "side": "left",
+          "column_from_right": 4
+        },
+        "body_opening": {
+          "canvas": 44,
+          "side": "left",
+          "column_from_right": 5,
+          "short_anchor": "凡占官訟"
+        },
+        "navigational_folio": null,
+        "folio_limit": "本轮后半未强定窄边原叶码，使用直接可复核的画布/左右/主列定位。",
+        "current_original_image_verified": true,
+        "body_start_verified": true,
+        "full_section_text_collated": false,
+        "reviewer": "late_heading_review"
+      },
+      "kyushu_B938": {
+        "source_id": "MH-S-2416",
+        "current_image_reading": false,
+        "primary_heading_id": "H18",
+        "all_heading_occurrence_ids_for_category": [
+          "H18"
+        ],
+        "heading_raw": "官訟占第十六",
+        "title_raw": "官訟占",
+        "original_number": 16,
+        "heading_location": {
+          "canvas": 44,
+          "side": "left",
+          "column_from_right": 4
+        },
+        "body_opening": {
+          "canvas": 44,
+          "side": "left",
+          "column_from_right": 5,
+          "short_anchor": "凡占官訟"
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330452.tiff/full/2800,/0/default.jpg",
+        "printed_folio_reading_from_B938": "四十二",
+        "printed_folio_certainty_from_B938": "read",
+        "directory_title_raw": "官訟占",
+        "directory_internal_order": 17
+      },
+      "ndl_directory_title_raw": null,
+      "matches": {
+        "literal_primary_heading": true,
+        "literal_body_title": true,
+        "original_number": true,
+        "primary_heading_coordinates": true,
+        "body_opening_coordinates": true,
+        "short_body_opening_anchor": true
+      }
+    },
+    {
+      "comparison_order": 18,
+      "ndl_heading_id": "NDL-H18",
+      "ndl": {
+        "id": "NDL-H18",
+        "heading_raw": "墳墓占第十七",
+        "title_raw": "墳墓占",
+        "original_number": 17,
+        "heading_location": {
+          "canvas": 44,
+          "side": "left",
+          "column_from_right": 11
+        },
+        "body_opening": {
+          "canvas": 44,
+          "side": "left",
+          "column_from_right": 12,
+          "short_anchor": "凡占墳墓"
+        },
+        "navigational_folio": null,
+        "folio_limit": "本轮后半未强定窄边原叶码，使用直接可复核的画布/左右/主列定位。",
+        "current_original_image_verified": true,
+        "body_start_verified": true,
+        "full_section_text_collated": false,
+        "reviewer": "late_heading_review"
+      },
+      "kyushu_B938": {
+        "source_id": "MH-S-2416",
+        "current_image_reading": false,
+        "primary_heading_id": "H19",
+        "all_heading_occurrence_ids_for_category": [
+          "H19"
+        ],
+        "heading_raw": "墳墓占第十七",
+        "title_raw": "墳墓占",
+        "original_number": 17,
+        "heading_location": {
+          "canvas": 44,
+          "side": "left",
+          "column_from_right": 11
+        },
+        "body_opening": {
+          "canvas": 44,
+          "side": "left",
+          "column_from_right": 12,
+          "short_anchor": "凡占墳墓"
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330452.tiff/full/2800,/0/default.jpg",
+        "printed_folio_reading_from_B938": "四十二",
+        "printed_folio_certainty_from_B938": "read",
+        "directory_title_raw": "墳墓占",
+        "directory_internal_order": 18
+      },
+      "ndl_directory_title_raw": null,
+      "matches": {
+        "literal_primary_heading": true,
+        "literal_body_title": true,
+        "original_number": true,
+        "primary_heading_coordinates": true,
+        "body_opening_coordinates": true,
+        "short_body_opening_anchor": true
+      }
+    }
+  ],
+  "literal_heading_occurrence_sequences": {
+    "ndl": [
+      {
+        "id": "NDL-H01",
+        "heading_raw": "天時占第一",
+        "original_number": 1,
+        "heading_location": {
+          "canvas": 36,
+          "side": "left",
+          "column_from_right": 8
+        }
+      },
+      {
+        "id": "NDL-H02",
+        "heading_raw": "人事占第二",
+        "original_number": 2,
+        "heading_location": {
+          "canvas": 37,
+          "side": "right",
+          "column_from_right": 3
+        }
+      },
+      {
+        "id": "NDL-H03",
+        "heading_raw": "家宅占第三",
+        "original_number": 3,
+        "heading_location": {
+          "canvas": 39,
+          "side": "right",
+          "column_from_right": 2
+        }
+      },
+      {
+        "id": "NDL-H04",
+        "heading_raw": "婚姻占第四",
+        "original_number": 4,
+        "heading_location": {
+          "canvas": 39,
+          "side": "right",
+          "column_from_right": 7
+        }
+      },
+      {
+        "id": "NDL-H05",
+        "heading_raw": "入學占第五",
+        "original_number": 5,
+        "heading_location": {
+          "canvas": 39,
+          "side": "left",
+          "column_from_right": 1
+        }
+      },
+      {
+        "id": "NDL-H06",
+        "heading_raw": "生產占第五",
+        "original_number": 5,
+        "heading_location": {
+          "canvas": 40,
+          "side": "right",
+          "column_from_right": 12
+        }
+      },
+      {
+        "id": "NDL-H07",
+        "heading_raw": "飲食占第六",
+        "original_number": 6,
+        "heading_location": {
+          "canvas": 40,
+          "side": "left",
+          "column_from_right": 10
+        }
+      },
+      {
+        "id": "NDL-H08",
+        "heading_raw": "求謀占第七",
+        "original_number": 7,
+        "heading_location": {
+          "canvas": 41,
+          "side": "right",
+          "column_from_right": 5
+        }
+      },
+      {
+        "id": "NDL-H09",
+        "heading_raw": "求名占第八",
+        "original_number": 8,
+        "heading_location": {
+          "canvas": 41,
+          "side": "right",
+          "column_from_right": 9
+        }
+      },
+      {
+        "id": "NDL-H10",
+        "heading_raw": "求財占第九",
+        "original_number": 9,
+        "heading_location": {
+          "canvas": 41,
+          "side": "left",
+          "column_from_right": 7
+        }
+      },
+      {
+        "id": "NDL-H11",
+        "heading_raw": "交易占第十",
+        "original_number": 10,
+        "heading_location": {
+          "canvas": 41,
+          "side": "left",
+          "column_from_right": 12
+        }
+      },
+      {
+        "id": "NDL-H12",
+        "heading_raw": "出行占第十一",
+        "original_number": 11,
+        "heading_location": {
+          "canvas": 42,
+          "side": "right",
+          "column_from_right": 5
+        }
+      },
+      {
+        "id": "NDL-H13",
+        "heading_raw": "待人第十二",
+        "original_number": 12,
+        "heading_location": {
+          "canvas": 42,
+          "side": "right",
+          "column_from_right": 12
+        }
+      },
+      {
+        "id": "NDL-H14",
+        "heading_raw": "謁見占第十三",
+        "original_number": 13,
+        "heading_location": {
+          "canvas": 42,
+          "side": "left",
+          "column_from_right": 6
+        }
+      },
+      {
+        "id": "NDL-H15",
+        "heading_raw": "失物占第十四",
+        "original_number": 14,
+        "heading_location": {
+          "canvas": 42,
+          "side": "left",
+          "column_from_right": 10
+        }
+      },
+      {
+        "id": "NDL-H16",
+        "heading_raw": "疾病占第十五",
+        "original_number": 15,
+        "heading_location": {
+          "canvas": 43,
+          "side": "left",
+          "column_from_right": 5
+        }
+      },
+      {
+        "id": "NDL-H17",
+        "heading_raw": "官訟占第十六",
+        "original_number": 16,
+        "heading_location": {
+          "canvas": 44,
+          "side": "left",
+          "column_from_right": 4
+        }
+      },
+      {
+        "id": "NDL-H18",
+        "heading_raw": "墳墓占第十七",
+        "original_number": 17,
+        "heading_location": {
+          "canvas": 44,
+          "side": "left",
+          "column_from_right": 11
+        }
+      }
+    ],
+    "kyushu_B938": [
+      {
+        "id": "H01",
+        "heading_raw": "天時占第一",
+        "original_number": 1,
+        "heading_location": {
+          "canvas": 36,
+          "side": "left",
+          "column_from_right": 8
+        }
+      },
+      {
+        "id": "H02",
+        "heading_raw": "人事占第二",
+        "original_number": 2,
+        "heading_location": {
+          "canvas": 37,
+          "side": "right",
+          "column_from_right": 3
+        }
+      },
+      {
+        "id": "H03",
+        "heading_raw": "家宅占第三",
+        "original_number": 3,
+        "heading_location": {
+          "canvas": 39,
+          "side": "right",
+          "column_from_right": 2
+        }
+      },
+      {
+        "id": "H04",
+        "heading_raw": "婚姻占第四",
+        "original_number": 4,
+        "heading_location": {
+          "canvas": 39,
+          "side": "right",
+          "column_from_right": 7
+        }
+      },
+      {
+        "id": "H05",
+        "heading_raw": "生產占第五",
+        "original_number": 5,
+        "heading_location": {
+          "canvas": 39,
+          "side": "right",
+          "column_from_right": 12
+        }
+      },
+      {
+        "id": "H06",
+        "heading_raw": "入學占第五",
+        "original_number": 5,
+        "heading_location": {
+          "canvas": 39,
+          "side": "left",
+          "column_from_right": 1
+        }
+      },
+      {
+        "id": "H07",
+        "heading_raw": "生產占第五",
+        "original_number": 5,
+        "heading_location": {
+          "canvas": 40,
+          "side": "right",
+          "column_from_right": 12
+        }
+      },
+      {
+        "id": "H08",
+        "heading_raw": "飲食占第六",
+        "original_number": 6,
+        "heading_location": {
+          "canvas": 40,
+          "side": "left",
+          "column_from_right": 10
+        }
+      },
+      {
+        "id": "H09",
+        "heading_raw": "求謀占第七",
+        "original_number": 7,
+        "heading_location": {
+          "canvas": 41,
+          "side": "right",
+          "column_from_right": 5
+        }
+      },
+      {
+        "id": "H10",
+        "heading_raw": "求名占第八",
+        "original_number": 8,
+        "heading_location": {
+          "canvas": 41,
+          "side": "right",
+          "column_from_right": 9
+        }
+      },
+      {
+        "id": "H11",
+        "heading_raw": "求財占第九",
+        "original_number": 9,
+        "heading_location": {
+          "canvas": 41,
+          "side": "left",
+          "column_from_right": 7
+        }
+      },
+      {
+        "id": "H12",
+        "heading_raw": "交易占第十",
+        "original_number": 10,
+        "heading_location": {
+          "canvas": 41,
+          "side": "left",
+          "column_from_right": 12
+        }
+      },
+      {
+        "id": "H13",
+        "heading_raw": "出行占第十一",
+        "original_number": 11,
+        "heading_location": {
+          "canvas": 42,
+          "side": "right",
+          "column_from_right": 5
+        }
+      },
+      {
+        "id": "H14",
+        "heading_raw": "待人第十二",
+        "original_number": 12,
+        "heading_location": {
+          "canvas": 42,
+          "side": "right",
+          "column_from_right": 12
+        }
+      },
+      {
+        "id": "H15",
+        "heading_raw": "謁見占第十三",
+        "original_number": 13,
+        "heading_location": {
+          "canvas": 42,
+          "side": "left",
+          "column_from_right": 6
+        }
+      },
+      {
+        "id": "H16",
+        "heading_raw": "失物占第十四",
+        "original_number": 14,
+        "heading_location": {
+          "canvas": 42,
+          "side": "left",
+          "column_from_right": 10
+        }
+      },
+      {
+        "id": "H17",
+        "heading_raw": "疾病占第十五",
+        "original_number": 15,
+        "heading_location": {
+          "canvas": 43,
+          "side": "left",
+          "column_from_right": 5
+        }
+      },
+      {
+        "id": "H18",
+        "heading_raw": "官訟占第十六",
+        "original_number": 16,
+        "heading_location": {
+          "canvas": 44,
+          "side": "left",
+          "column_from_right": 4
+        }
+      },
+      {
+        "id": "H19",
+        "heading_raw": "墳墓占第十七",
+        "original_number": 17,
+        "heading_location": {
+          "canvas": 44,
+          "side": "left",
+          "column_from_right": 11
+        }
+      }
+    ],
+    "kyushu_extra_occurrence": {
+      "heading_raw": "生產占第五",
+      "title_raw": "生產占",
+      "number": 5,
+      "canvas": 39,
+      "side": "right",
+      "column_from_right": 12,
+      "folio_reading": "三十六",
+      "folio_certainty": "read",
+      "occurrence_id": "H05",
+      "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330447.tiff/full/2800,/0/default.jpg",
+      "heading_present": true,
+      "number_present": true,
+      "actually_viewed_by_root_and_independent_reviewer": true,
+      "role": "额外生产题名；按B938在其后先进入入学，不能另造生产正文起点。",
+      "separate_production_body_opening": null,
+      "current_image_reading": false,
+      "ndl_corresponding_location": {
+        "canvas": 39,
+        "side": "right",
+        "column_from_right": 12,
+        "observed_state": "blank",
+        "current_original_image_verified": true
+      }
+    },
+    "secondary_title_is_not_second_body_opening": true
+  },
+  "counts": {
+    "scope": "仅所核末段天时至坟墓题序及结语，不是全书标题计数。",
+    "NDL": {
+      "topic_categories": 18,
+      "heading_occurrences": 18,
+      "body_openings": 18,
+      "distinct_original_number_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "distinct_original_number_count": 17,
+      "original_number_sequence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "original_number_frequencies": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 2,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "15": 1,
+        "16": 1,
+        "17": 1
+      },
+      "fifth_occurrences": 2,
+      "production_heading_occurrences": 1,
+      "last_heading_number": 17
+    },
+    "Kyushu_B938": {
+      "topic_categories": 18,
+      "heading_occurrences": 19,
+      "body_openings": 18,
+      "distinct_original_number_count": 17,
+      "fifth_occurrences": 3,
+      "production_heading_occurrences": 2,
+      "last_heading_number": 17
+    },
+    "match_counts_of_18_category_rows": {
+      "literal_primary_heading": 18,
+      "literal_body_title": 18,
+      "original_number": 18,
+      "primary_heading_coordinates": 18,
+      "body_opening_coordinates": 18,
+      "short_body_opening_anchor": 18
+    }
+  },
+  "continuous_window_evidence": {
+    "all_current_canvas_positions": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "early_window": {
+      "previous_section_to_weather": "36左1–7續前節，左7止「之期」，左8天時題、左9正文；無插入的另題。前節起首題名不在本窗口，未另取圖補讀。",
+      "weather_to_human_affairs": "36左9–12接37右1–2；37右3人事題、右4正文。",
+      "human_affairs_to_household": "人事連續跨37、38至39右1；39右2家宅題、右3正文。",
+      "household_to_marriage": "39右3–6家宅正文，右7婚姻題、右8正文。",
+      "marriage_to_school": "39右8–11婚姻正文，右12空主列；39左1入學題、左2正文。",
+      "school_to_production": "39左2–12續40右1–7，40右8–11四空主列，右12生產題，40左1開始生產正文。",
+      "production_to_food": "40左1–9生產正文，左10飲食題，左11飲食正文。"
+    },
+    "first_heading": {
+      "canvas": 36,
+      "side": "left",
+      "column_from_right": 8,
+      "raw": "天時占第一"
+    },
+    "preceding_boundary": {
+      "canvas": 36,
+      "side": "left",
+      "column_from_right": 7,
+      "short_raw": "之期",
+      "scope": "前段续文收尾，仅用来界定本题序起首。"
+    },
+    "last_topic_heading": {
+      "canvas": 44,
+      "side": "left",
+      "column_from_right": 11,
+      "raw": "墳墓占第十七"
+    },
+    "last_body_opening": {
+      "canvas": 44,
+      "side": "left",
+      "column_from_right": 12,
+      "raw": "凡占墳墓"
+    },
+    "last_body_continuation": {
+      "canvas": 45,
+      "side": "right",
+      "main_columns": [
+        1,
+        2,
+        3
+      ]
+    },
+    "end_title_excluded_from_topic_count": {
+      "canvas": 45,
+      "side": "right",
+      "raw": "邵康節先生心易卦數終"
+    },
+    "new_title_coverage_since_B940": 11,
+    "previous_seven_titles_rechecked_not_new_titles": true
+  },
+  "waiting_person_title": {
+    "NDL_raw_heading": "待人第十二",
+    "NDL_raw_body_title": "待人",
+    "contains_占": false,
+    "contains_第": true,
+    "heading_location": {
+      "canvas": 42,
+      "side": "right",
+      "column_from_right": 12
+    },
+    "body_opening": {
+      "canvas": 42,
+      "side": "left",
+      "column_from_right": 1,
+      "raw": "凡占待人"
+    },
+    "Kyushu_raw_heading_from_B938": "待人第十二",
+    "Kyushu_directory_title_from_B938": "待人占",
+    "NDL_directory_title": null,
+    "semantic_replacement_with_行人": false
+  },
+  "production_difference": {
+    "complete_target_chain_inspected": true,
+    "NDL_occurrences_in_target_chain": 1,
+    "Kyushu_occurrences_from_B938": 2,
+    "local_evidence": {
+      "window": [
+        39,
+        40
+      ],
+      "occurrences": 1,
+      "location": {
+        "canvas_position": 40,
+        "side": "right",
+        "main_column_from_right": 12
+      },
+      "prior_expected_position_checked": {
+        "canvas_position": 39,
+        "side": "right",
+        "main_column_from_right": 12,
+        "observed": "空白，沒有生產題名"
+      },
+      "production_body_openings": 1,
+      "production_body_opening": {
+        "canvas_position": 40,
+        "side": "left",
+        "main_column_from_right": 1
+      },
+      "global_whole_book_absence_inferred": false,
+      "absence_of_intervening_topic_within_window": "實際逐列看39右到40左，未見另一無編號題、預置生產題或插入題；不將空列當刪文證據。"
+    },
+    "school_end_gap_NDL": {
+      "canvas": 40,
+      "side": "right",
+      "blank_main_columns_from_right": [
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "pre_school_location": {
+      "canvas": 39,
+      "side": "right",
+      "column_from_right": 12,
+      "NDL": "blank",
+      "Kyushu_B938": "生產占第五"
+    },
+    "primary_production_title": {
+      "canvas": 40,
+      "side": "right",
+      "column_from_right": 12
+    },
+    "primary_body_start": {
+      "canvas": 40,
+      "side": "left",
+      "column_from_right": 1
+    },
+    "scope_extension": "B940仅39–40窗口一次；B941连续36–45目标段一次。没有把旧局部发现充作本轮初次发现。",
+    "whole_book_occurrence_count": null,
+    "addition_or_deletion_direction": null,
+    "Kyushu_four_blank_columns_rechecked_this_batch": false
+  },
+  "closing": {
+    "NDL_current": {
+      "canvas": 45,
+      "side": "right",
+      "main_columns": [
+        4,
+        5,
+        6
+      ],
+      "opening_word_order_raw": "右體用之訣",
+      "glyph_after_訣": "未定，本輪不強定；不影響兩處數字",
+      "numeric_occurrences": [
+        {
+          "number": 17,
+          "unit": "章",
+          "raw_short": "以十七章占則",
+          "main_column_from_right": 4
+        },
+        {
+          "number": 18,
+          "unit": "占",
+          "raw_short": "特此十八占乃人事切",
+          "main_column_from_right": 5
+        }
+      ],
+      "continuation_short": {
+        "main_column_from_right": 6,
+        "raw": "要者占者以類推之可也"
+      },
+      "numeric_occurrences_count": 2,
+      "explicit_counting_rule_in_observed_text": null,
+      "body_end_title_raw": "邵康節先生心易卦數終",
+      "body_end_title_main_column_from_right": 8,
+      "body_end_title_not_counted_as_topic_heading": true,
+      "conclusion": "結語同段保留十七章與十八占；本窗口沒有說明章/占如何換算，不指定哪一類被排除。"
+    },
+    "Kyushu_B938_numeric_phrases": [
+      {
+        "value": 17,
+        "unit": "章",
+        "column_from_right": 4
+      },
+      {
+        "value": 18,
+        "unit": "占",
+        "column_from_right": 5
+      }
+    ],
+    "numeric_count_not_a_class_count_rule": true,
+    "explicit_conversion_rule": null,
+    "nonessential_glyph_after_訣_fixed": false
+  },
+  "directory_boundary": {
+    "NDL_directory_page_obtained_this_batch": false,
+    "NDL_directory_entries": null,
+    "NDL_directory_57_verified": false,
+    "prior_front_window_result": "B940前置1–5未见目录，本轮没有重新读该组前置图；整书目录有无仍不由此断言。",
+    "Kyushu_prior_directory_total": 57,
+    "Kyushu_prior_target_directory_orders": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ],
+    "body_derived_NDL_directory_generated": false,
+    "whole_book_integrity_verified": false
+  },
+  "image_receipts": [
+    {
+      "source_id": "MH-S-2418",
+      "canvas": 36,
+      "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/36",
+      "official_image_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000036/full/2400,/0/default.jpg",
+      "bytes": 1187889,
+      "sha256": "61b97f832b3540154d104b514cdc826cf30663858128d68dfadd4d5b13681a0a",
+      "actually_viewed_this_batch": true,
+      "reviewer": "early_heading_review",
+      "view_confirmed_utc": "2026-12-25T14:51:59.279508+00:00",
+      "view_method": "逐張tools.view_image實看，非OCR替代",
+      "network_request_this_batch": true,
+      "http_status_this_batch": 200,
+      "retrieved_utc_this_batch": "2026-12-25T14:50:05.943937+00:00",
+      "prior_batch": null,
+      "coverage_class": "new_original_canvas",
+      "new_page_coverage": 1,
+      "observation": {
+        "right": {
+          "content": "前節體用義理續文；本面未見新事占題。",
+          "heading_columns": [],
+          "printed_folio_reading": null,
+          "navigational_folio": "33v"
+        },
+        "left": {
+          "content": "前節續文至第7主列「之期」；第8列天時占第一，第9列正文起，續至本面第12列。",
+          "heading_columns": [
+            8
+          ],
+          "printed_folio_reading": null,
+          "tentative_folio_reading": "三十四",
+          "folio_uncertainty": "窄邊版心僅暫讀，不固定為已核清原字。",
+          "navigational_folio": "34r"
+        }
+      }
+    },
+    {
+      "source_id": "MH-S-2418",
+      "canvas": 37,
+      "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/37",
+      "official_image_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000037/full/2400,/0/default.jpg",
+      "bytes": 1161520,
+      "sha256": "0c8e9b9b3cd4616cdf41732db237c8ea94cbc93c1cc502d29df8e834b04e23fb",
+      "actually_viewed_this_batch": true,
+      "reviewer": "early_heading_review",
+      "view_confirmed_utc": "2026-12-25T14:51:59.279508+00:00",
+      "view_method": "逐張tools.view_image實看，非OCR替代",
+      "network_request_this_batch": true,
+      "http_status_this_batch": 200,
+      "retrieved_utc_this_batch": "2026-12-25T14:50:05.945108+00:00",
+      "prior_batch": null,
+      "coverage_class": "new_original_canvas",
+      "new_page_coverage": 1,
+      "observation": {
+        "right": {
+          "content": "第1–2主列天時續文；第3列人事占第二，第4列起人事正文。",
+          "heading_columns": [
+            3
+          ],
+          "printed_folio_reading": null,
+          "navigational_folio": "34v"
+        },
+        "left": {
+          "content": "全半葉人事續文，無新增事占題。",
+          "heading_columns": [],
+          "printed_folio_reading": null,
+          "tentative_folio_reading": "三十五",
+          "folio_uncertainty": "窄邊版心僅暫讀，不固定為已核清原字。",
+          "navigational_folio": "35r"
+        }
+      }
+    },
+    {
+      "source_id": "MH-S-2418",
+      "canvas": 38,
+      "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/38",
+      "official_image_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000038/full/2400,/0/default.jpg",
+      "bytes": 1113474,
+      "sha256": "5fc9a4943c87bfe9cc1d36d6e637b93e0e3a19cde89e6c0f3e290bf5e059d4f1",
+      "actually_viewed_this_batch": true,
+      "reviewer": "early_heading_review",
+      "view_confirmed_utc": "2026-12-25T14:51:59.279508+00:00",
+      "view_method": "逐張tools.view_image實看，非OCR替代",
+      "network_request_this_batch": false,
+      "http_status_this_batch": null,
+      "retrieved_utc_this_batch": null,
+      "prior_batch": "B940",
+      "coverage_class": "old_page_recheck",
+      "new_page_coverage": 0,
+      "observation": {
+        "right": {
+          "content": "全半葉人事續文，無新增事占題。",
+          "heading_columns": [],
+          "printed_folio_reading": null,
+          "navigational_folio": "35v"
+        },
+        "left": {
+          "content": "全半葉人事續文，無新增事占題。",
+          "heading_columns": [],
+          "printed_folio_reading": null,
+          "navigational_folio": "36r"
+        }
+      }
+    },
+    {
+      "source_id": "MH-S-2418",
+      "canvas": 39,
+      "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/39",
+      "official_image_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000039/full/2400,/0/default.jpg",
+      "bytes": 1121300,
+      "sha256": "d947434578ccb6ea6806d1f37aa729c5232349a32a41cb75681c772dd95c5198",
+      "actually_viewed_this_batch": true,
+      "reviewer": "early_heading_review",
+      "view_confirmed_utc": "2026-12-25T14:51:59.279508+00:00",
+      "view_method": "逐張tools.view_image實看，非OCR替代",
+      "network_request_this_batch": false,
+      "http_status_this_batch": null,
+      "retrieved_utc_this_batch": null,
+      "prior_batch": "B940",
+      "coverage_class": "old_page_recheck",
+      "new_page_coverage": 0,
+      "observation": {
+        "right": {
+          "content": "第1列人事續末；第2列家宅占第三、3–6列正文；第7列婚姻占第四、8–11列正文；第12主列位置空白。",
+          "heading_columns": [
+            2,
+            7
+          ],
+          "printed_folio_reading": null,
+          "navigational_folio": "36v",
+          "blank_main_columns": [
+            12
+          ]
+        },
+        "left": {
+          "content": "第1列入學占第五，第2列正文起，續至第12列。",
+          "heading_columns": [
+            1
+          ],
+          "printed_folio_reading": "三十七",
+          "folio_reading_status": "本輪原圖重讀清楚",
+          "navigational_folio": "37r"
+        }
+      }
+    },
+    {
+      "source_id": "MH-S-2418",
+      "canvas": 40,
+      "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/40",
+      "official_image_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000040/full/2400,/0/default.jpg",
+      "bytes": 1105581,
+      "sha256": "f77c4621ceffd65bf7d9deba035fb4a06f192dca9ff98b90ef0bc919382bded3",
+      "actually_viewed_this_batch": true,
+      "reviewer": "early_heading_review",
+      "view_confirmed_utc": "2026-12-25T14:51:59.279508+00:00",
+      "view_method": "逐張tools.view_image實看，非OCR替代",
+      "network_request_this_batch": false,
+      "http_status_this_batch": null,
+      "retrieved_utc_this_batch": null,
+      "prior_batch": "B940",
+      "coverage_class": "old_page_recheck",
+      "new_page_coverage": 0,
+      "observation": {
+        "right": {
+          "content": "第1–7主列入學續文，8–11四空主列，第12列生產占第五。",
+          "heading_columns": [
+            12
+          ],
+          "printed_folio_reading": null,
+          "navigational_folio": "37v",
+          "blank_main_columns": [
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "left": {
+          "content": "第1–9主列生產正文；第10列飲食占第六、第11列正文起，第12列續；飲食後文超出本代理窗口。",
+          "heading_columns": [
+            10
+          ],
+          "printed_folio_reading": null,
+          "navigational_folio": "38r"
+        }
+      }
+    },
+    {
+      "source_id": "MH-S-2418",
+      "canvas": 41,
+      "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/41",
+      "official_image_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000041/full/2400,/0/default.jpg",
+      "bytes": 1248197,
+      "sha256": "5d25b55e4d0c078f0e288d73f39cb4b21120316c4857a10f478a1644b1846f83",
+      "actually_viewed_this_batch": true,
+      "reviewer": "late_heading_review",
+      "view_confirmed_utc": "2026-12-25T14:53:10.772195+00:00",
+      "view_method": "functions tools.view_image，整張逐圖實際視讀；不以OCR替代",
+      "network_request_this_batch": true,
+      "http_status_this_batch": 200,
+      "retrieved_utc_this_batch": "2026-12-25T14:50:28.824326+00:00",
+      "prior_batch": null,
+      "coverage_class": "new_original_canvas",
+      "new_page_coverage": 1,
+      "observation": "右面飲食續文之後見求謀、求名；左面求財、交易。交易題名位左12，正文跨下一畫布42右1。"
+    },
+    {
+      "source_id": "MH-S-2418",
+      "canvas": 42,
+      "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/42",
+      "official_image_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000042/full/2400,/0/default.jpg",
+      "bytes": 1232429,
+      "sha256": "d2de9eab74c48257816cc0ec98d7c75b11a8819431b32503297c95fc385d6fe2",
+      "actually_viewed_this_batch": true,
+      "reviewer": "late_heading_review",
+      "view_confirmed_utc": "2026-12-25T14:53:10.772195+00:00",
+      "view_method": "functions tools.view_image，整張逐圖實際視讀；不以OCR替代",
+      "network_request_this_batch": true,
+      "http_status_this_batch": 200,
+      "retrieved_utc_this_batch": "2026-12-25T14:50:28.445970+00:00",
+      "prior_batch": null,
+      "coverage_class": "new_original_canvas",
+      "new_page_coverage": 1,
+      "observation": "右面交易正文後見出行；右12為待人第十二，有第無占；其正文42左1。左面另見謁見、失物。"
+    },
+    {
+      "source_id": "MH-S-2418",
+      "canvas": 43,
+      "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/43",
+      "official_image_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000043/full/2400,/0/default.jpg",
+      "bytes": 1266521,
+      "sha256": "0f3a3dc01a7a53e399fe457719e5862876a4b02b3069fac4362ab5a4da23ef01",
+      "actually_viewed_this_batch": true,
+      "reviewer": "late_heading_review",
+      "view_confirmed_utc": "2026-12-25T14:53:10.772195+00:00",
+      "view_method": "functions tools.view_image，整張逐圖實際視讀；不以OCR替代",
+      "network_request_this_batch": true,
+      "http_status_this_batch": 200,
+      "retrieved_utc_this_batch": "2026-12-25T14:50:29.107089+00:00",
+      "prior_batch": null,
+      "coverage_class": "new_original_canvas",
+      "new_page_coverage": 1,
+      "observation": "右面及左1–4為失物續文；左5疾病占第十五，左6正文。"
+    },
+    {
+      "source_id": "MH-S-2418",
+      "canvas": 44,
+      "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/44",
+      "official_image_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000044/full/2400,/0/default.jpg",
+      "bytes": 1221987,
+      "sha256": "ae17ada2192fcf447bacb7ae28529fea7933ef46e6d60d1d00cd29929fa5ea21",
+      "actually_viewed_this_batch": true,
+      "reviewer": "late_heading_review",
+      "view_confirmed_utc": "2026-12-25T14:53:10.772195+00:00",
+      "view_method": "functions tools.view_image，B941重新逐圖實際視讀既有原字節",
+      "network_request_this_batch": false,
+      "http_status_this_batch": null,
+      "retrieved_utc_this_batch": null,
+      "prior_batch": "B940",
+      "coverage_class": "old_page_recheck",
+      "new_page_coverage": 0,
+      "observation": "右面及左1–3為疾病續文；左4官訟、左5正文；左11墳墓、左12正文。"
+    },
+    {
+      "source_id": "MH-S-2418",
+      "canvas": 45,
+      "canvas_id": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/45",
+      "official_image_url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000045/full/2400,/0/default.jpg",
+      "bytes": 972557,
+      "sha256": "b17b5abe4bd85c6dd54a1d35ba0232847dfda0917dc7513a0f44f1b0078fb009",
+      "actually_viewed_this_batch": true,
+      "reviewer": "late_heading_review",
+      "view_confirmed_utc": "2026-12-25T14:53:10.772195+00:00",
+      "view_method": "functions tools.view_image，B941重新逐圖實際視讀既有原字節",
+      "network_request_this_batch": false,
+      "http_status_this_batch": null,
+      "retrieved_utc_this_batch": null,
+      "prior_batch": "B940",
+      "coverage_class": "old_page_recheck",
+      "new_page_coverage": 0,
+      "observation": "右1–3為墳墓續文；右4–6結語，右4十七章、右5此十八占；尾題與刊記不列為事占題名。左面藏票及手書不作新增事占條目。"
+    }
+  ],
+  "coverage_accounting": {
+    "new_historical_page_coverage": 5,
+    "new_canvas_positions": [
+      36,
+      37,
+      41,
+      42,
+      43
+    ],
+    "old_pages_actually_rechecked": 5,
+    "old_canvas_positions": [
+      38,
+      39,
+      40,
+      44,
+      45
+    ],
+    "current_unique_images": 10,
+    "current_canvas_positions": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "prior_B940_unique_images": 11,
+    "cumulative_unique_images": 16,
+    "cumulative_canvas_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "current_original_image_witnesses": 1,
+    "Kyushu_current_image_work": 0,
+    "new_source_records": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_manifest_requests": 0,
+    "new_catalogue_requests": 0,
+    "root_review_positions": [
+      36,
+      37,
+      41,
+      42,
+      43
+    ],
+    "root_review_extra_coverage": 0,
+    "ledger_reviewer_current_image_views": 0,
+    "region_requests": 0
+  },
+  "competing_explanations": [
+    {
+      "hypothesis": "末题十七意味着这一目标段只有17类",
+      "status": "不符合完整18类标题及正文起点的本轮证据",
+      "limit": "仍不评价每段全文无脱句或全书装订完整。"
+    },
+    {
+      "hypothesis": "九州的19次标题代表19类事占",
+      "status": "不符合主正文对应",
+      "basis": "生产两次原题只有一处主生产正文起点，额外H05不得另造正文。"
+    },
+    {
+      "hypothesis": "共享编号只是第五附近的局部相似",
+      "status": "本轮扩大了可见共享范围",
+      "basis": "18类原题原号及主标题/正文起点位置18/18对应，但不据此裁同版。"
+    },
+    {
+      "hypothesis": "入学加入原有编号后保留旧号",
+      "status": "候选，历史事件与时间未证",
+      "missing": "更早见证、可定位编辑过程及有方向性的异文。"
+    },
+    {
+      "hypothesis": "传写/刊刻重题或整理删改形成生产题差别",
+      "status": "竞争候选，方向未定",
+      "missing": "可区分同板、覆刻、补版或其他过程的物质/版面证据。"
+    },
+    {
+      "hypothesis": "十七章与十八占有明确不同计数口径",
+      "status": "本轮未得原文解释",
+      "not_permitted": "不自行排除某一类、不改原文数字以消除差异。"
+    },
+    {
+      "hypothesis": "同位坐标就证明同一版木、同版或直接传承",
+      "status": "当前证据不足",
+      "missing": "字形、行款、训点、版框或其他可区分过程的具体证据；数字画布号非实物身份证明。"
+    }
+  ],
+  "independent_review": {
+    "front_original_image_review": "early_heading_review，36–40；2新3旧",
+    "back_original_image_review": "late_heading_review，41–45；3新2旧",
+    "root_independent_new_image_review": [
+      36,
+      37,
+      41,
+      42,
+      43
+    ],
+    "ledger_comparison_review": {
+      "reviewer": "ledger_review",
+      "status": "PASS_for_actual_record_join",
+      "kind": "对两份实际读图JSON与B938的逐行独立核对，不冒作第三次全段目验。",
+      "match_counts": {
+        "literal_primary_heading": 18,
+        "literal_body_title": 18,
+        "original_number": 18,
+        "primary_heading_coordinates": 18,
+        "body_opening_coordinates": 18,
+        "short_body_opening_anchor": 18
+      },
+      "extra_H05_preserved": true
+    },
+    "review_input_sha256": {
+      "early/early-review.json": "bf29eecbd7f30a0507f0532629dd0d0eb23930e386c2c9a0d7fdf4d7131821f7",
+      "late/late-heading-review.json": "34c498c9c1b314e379d5874e641bbda701a2aad81cc8530d9ab3d56861e8568c",
+      "ledger/comparison-join-review.json": "b56ea664fc7e6e68cb1f6988c8d3956c429510c2e87f632f879a2def7826fe2c"
+    },
+    "final_draft_reviews": [
+      {
+        "reviewer": "early",
+        "status": "PASS",
+        "receipt_sha256": "dcd3a47c842ec86518bf8750a655238827a2cba1ed181b2a8123c4f96050882f"
+      },
+      {
+        "reviewer": "late",
+        "status": "PASS",
+        "receipt_sha256": "57918f180300b106f5f1580f551afe7fdaf4988568c923734d2db4cca2a6df54"
+      },
+      {
+        "reviewer": "ledger",
+        "status": "PASS",
+        "receipt_sha256": "b00bba2d7f059f73cec1169c4d32aea7deafbd499f50565118a0dd922e192530"
+      }
+    ],
+    "final_draft_review_scope": "三份审读回执核对合成底稿。审读后仅追加本审读摘要、去除已经完成的审读待办字样，并将NDL57目录改为NDL目录，避免给未取得的目录预填条数；史实记录不变。"
+  },
+  "retained_gaps": [
+    "NDL目录与全书完整性未核；全文逐字校勘未完成。",
+    "两册是否同版木、不同刷印或覆刻及传承方向未定。",
+    "关西古书原页、1972译注影印与原件桥接未完成。",
+    "庆应目录及文明7题正文缺口保留。",
+    "作者身份、成书过程、四P0与私人复读余项保持开放。"
+  ],
+  "ledger_increment": {
+    "sources_added": 0,
+    "sources_updated": [
+      "MH-S-2418",
+      "MH-S-2416"
+    ],
+    "sources_total": 2418,
+    "questions_added": 0,
+    "questions_updated": [
+      "MH-Q-0001"
+    ],
+    "questions_total": 89,
+    "p0_closed": 0,
+    "rules_added": 0,
+    "cases_added": 0,
+    "cases_updated": 0
+  },
+  "validation_scope": "原页实读＋程序核对题序/计数/回执/旧历史保全；不把程序通过当历史解释证明。"
+}

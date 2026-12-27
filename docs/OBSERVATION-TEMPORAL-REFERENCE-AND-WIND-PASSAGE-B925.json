@@ -1,0 +1,268 @@
+{
+  "batch": "B925",
+  "baseline": {
+    "head": "2eaae69865e9f06434cb590e86fd472d509dff56",
+    "tree": "b09bec84841b2448cb053a0c91cbd605997b2998",
+    "ci": [
+      51760432094,
+      51760432080
+    ],
+    "recovery_job": 160014123947,
+    "r4": "PAGED_REQUIRED; authoritative state/audit full active prefix and history boundary matched; CI log manifest not standalone proof of semantic reading",
+    "next_utf8_bytes": 2252260,
+    "tree_entries": 1943,
+    "work_paths": 1921,
+    "open_pr": 0,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "dependencies": [
+    "B923",
+    "B924",
+    "MH-Q-0041",
+    "MH-Q-0042",
+    "MH-Q-0071"
+  ],
+  "evidence": [
+    {
+      "source_id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+      "loc": "L226–240",
+      "refs": [
+        "turn808950view1",
+        "turn615934view0"
+      ],
+      "finding": "真生真克与形色轻重；内卦结构动静、外物动静速度、占者动静速度分轴。"
+    },
+    {
+      "source_id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+      "loc": "L245–272,438–471",
+      "refs": [
+        "turn615934view0",
+        "turn615934view1",
+        "turn808950view2"
+      ],
+      "finding": "坐端以己坐为中，家中成员按宫；克应时间尺度；万物赋成卦前闻见已生、卦定后未来；方应来占者坐立方、刻应占卜之頃、外应偶见来物，不能把全部术法归为单一时间门槛。"
+    },
+    {
+      "source_id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "loc": "L470,489–500,588–599",
+      "refs": [
+        "turn615934view4",
+        "turn615934view2"
+      ],
+      "finding": "内外混合仍详理；群动选择、向背来去及静占无闻见。吉凶性质与目标时间独立。"
+    },
+    {
+      "source_id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+      "loc": "L398–467,480–502",
+      "refs": [
+        "turn410291view0",
+        "turn808950view0",
+        "turn615934view3"
+      ],
+      "finding": "老人往巽方非相对观察者背向，少年从离方来亦须参照；前置观察可起卦并断未来；风觉风声来去全过程吉兆，鸟占/听声数与悲喜用途分离。"
+    },
+    {
+      "source_id": "MH-S-2374",
+      "url": "https://wuguo.org/read/751/33106",
+      "loc": "L277–324",
+      "refs": [
+        "turn480880view0",
+        "turn480880view2"
+      ],
+      "finding": "老人/少年、鸡牛、风觉及听声文字近维基；风声完整来去句一致，未知底本。"
+    },
+    {
+      "source_id": "MH-S-2375",
+      "url": "https://getziwei.com/library/meihua-yishu/39",
+      "loc": "L14",
+      "refs": [
+        "turn480880view1"
+      ],
+      "finding": "风觉专条同文；题署托名为站点现代标注，非作者证据。"
+    }
+  ],
+  "comparisons": [
+    "风觉声势来去是一段过程的形态描述；向背的来去是外应相对方位及目标时态线索，不同任务不能只按同字合并。",
+    "万物赋前后与向背只有在假设同一目标事件、两条同时适用时才形成显式冲突探针；可能分属不同事件或任务。",
+    "卷一老人往巽方并非已证背离占者；既有古例前置观察后预测未来，故不能将万物赋泛化为一切起卦前信息只可断过去。",
+    "内卦动静、外物状态、占者动作、风声全过程、应期分别记录。",
+    "同一观察含多特征可参与多角色，信息身份不等于证据独立性；现代记录方案另设观察时刻与断语冻结点。"
+  ],
+  "formal": {
+    "scope": "同一目标且两条时间规则同时适用的刻意强假设；仅逻辑对照，不是占验或裁决算法",
+    "counts": {
+      "rows": 8,
+      "agree": 4,
+      "conflict": 4,
+      "undetermined": 4
+    },
+    "rows": [
+      {
+        "phase": "before_cast",
+        "bearing": "toward",
+        "sign": "positive",
+        "wanwufu": "past",
+        "xiangbei": "future",
+        "same_target_assumption": true,
+        "agreement": false,
+        "decision": "undetermined"
+      },
+      {
+        "phase": "before_cast",
+        "bearing": "toward",
+        "sign": "negative",
+        "wanwufu": "past",
+        "xiangbei": "future",
+        "same_target_assumption": true,
+        "agreement": false,
+        "decision": "undetermined"
+      },
+      {
+        "phase": "before_cast",
+        "bearing": "away",
+        "sign": "positive",
+        "wanwufu": "past",
+        "xiangbei": "past",
+        "same_target_assumption": true,
+        "agreement": true,
+        "decision": "past"
+      },
+      {
+        "phase": "before_cast",
+        "bearing": "away",
+        "sign": "negative",
+        "wanwufu": "past",
+        "xiangbei": "past",
+        "same_target_assumption": true,
+        "agreement": true,
+        "decision": "past"
+      },
+      {
+        "phase": "after_cast",
+        "bearing": "toward",
+        "sign": "positive",
+        "wanwufu": "future",
+        "xiangbei": "future",
+        "same_target_assumption": true,
+        "agreement": true,
+        "decision": "future"
+      },
+      {
+        "phase": "after_cast",
+        "bearing": "toward",
+        "sign": "negative",
+        "wanwufu": "future",
+        "xiangbei": "future",
+        "same_target_assumption": true,
+        "agreement": true,
+        "decision": "future"
+      },
+      {
+        "phase": "after_cast",
+        "bearing": "away",
+        "sign": "positive",
+        "wanwufu": "future",
+        "xiangbei": "past",
+        "same_target_assumption": true,
+        "agreement": false,
+        "decision": "undetermined"
+      },
+      {
+        "phase": "after_cast",
+        "bearing": "away",
+        "sign": "negative",
+        "wanwufu": "future",
+        "xiangbei": "past",
+        "same_target_assumption": true,
+        "agreement": false,
+        "decision": "undetermined"
+      }
+    ],
+    "edge": [
+      {
+        "id": "E1",
+        "case": "风声洋洋而来、徐徐而去的完整序列",
+        "roles": [
+          "trajectory",
+          "direct_sign"
+        ],
+        "decision": "专条标吉庆，不能单取最后离去断吉已过；目标时态未明"
+      },
+      {
+        "id": "E2",
+        "case": "老人往巽方",
+        "roles": [
+          "absolute_direction",
+          "casting"
+        ],
+        "decision": "相对向背未知；前置触发而古例叙述未来"
+      },
+      {
+        "id": "E3",
+        "case": "少年从离方来",
+        "roles": [
+          "origin_direction",
+          "casting"
+        ],
+        "decision": "不能只凭地理来方认定相向观察者"
+      },
+      {
+        "id": "E4",
+        "case": "静室无所见但有声",
+        "roles": [
+          "auditory",
+          "casting",
+          "interpretation"
+        ],
+        "decision": "非无闻见；不得套静占无外卦"
+      },
+      {
+        "id": "E5",
+        "case": "外物初见在成卦前，移动穿过成卦时点",
+        "roles": [
+          "cross_boundary",
+          "event_identity"
+        ],
+        "decision": "保持同一事件ID，多个观察时间；无古籍明确终点判准，不自动重复计证"
+      },
+      {
+        "id": "E6",
+        "case": "风觉来向取下卦，同风色和声势参断",
+        "roles": [
+          "casting",
+          "direct_sign"
+        ],
+        "decision": "同源多特征允许，独立证据数量不因此增加"
+      }
+    ]
+  },
+  "checks": {
+    "matrix_rows": true,
+    "agreement": true,
+    "conflicts": true,
+    "undetermined": true,
+    "sign_invariance": true,
+    "conflict_no_default": true,
+    "edge_count": true,
+    "edge_unique": true,
+    "temporal_and_direction_independent": true,
+    "history_preservation": true
+  },
+  "limitations": [
+    "无新原版目验，新增两电子录文不计独立古本，未得风觉色/声/季时与体用混合冲突明确古例。",
+    "B924历史外部引用不在本轮可核回执内；本轮实际重读原文及明确引用，不追认全部旧网页查证。B924模拟加时仍假设。",
+    "R4清单为PAGED_REQUIRED，已通过权威state与审计全文核对活跃任务与边界；不宣称逐项研读完整历史或执行独立分页脚本。",
+    "本轮没有可靠墙钟计时，不推断平台容量。"
+  ],
+  "summary": "B925基线2eaae69865e9f06434cb590e86fd472d509dff56/tree b09bec84841b2448cb053a0c91cbd605997b2998，双CI51760432094/51760432080 success，job160014123947实读R3 PASS/R4 PAGED_REQUIRED，NEXT2252260字节，权威状态与审计完整活跃及边界核对，PR0、树1943项未截断、1921路径无缺、四P0实读。实际web维基卷一二三、WUGUO及getziwei录文；风觉声势来去合成吉兆与向背离去吉已过不可机械等同；万物赋成卦前后与向背同目标假设8格4相合4冲突探针，非古法权重。卷一老人往巽仅方位非背向，既有老人少年牛鸡等起卦前观察指未来事件，反对无条件泛化万物赋。区分观察时间、物态、方位、向背、目标时间、断语冻结；听声非无闻见。新增2电子来源非独立古本、更新1旧来源/3问题、10形式检查，0新规则/占验/古版原页/软件。B924历史网页回执当轮不独立可追溯，以本轮实际回执重核相关原文，不追认全部旧查证；未取得明确风觉混合吉凶古例。",
+  "next": "B926核卷一风觉声势整段与卷二复明天时、方卦、内外论及卷三外应真生真克、日刻天时，比较风来方、当前风态、风势全过程和相体作用不同任务；以旧例与明确条文核观察资格及同一目标的时间指向，不机械推广向背；风觉加时及混合冲突古例/旧版原页有新合法入口再核；B924/925合成探针不扩量，待独立约束；六钩形式支线已封存，戴前抄本、71叶后图及24方完整配音仅新合法入口再核；CTP旧直开失败不循环；观象五岳南宫北徵异文待新合法原页，不循环旧失败；通志已定位，追风角杂占五音图翼五京十三与隋志梁有亡、宋目同名卷数关系及汉晋引文原始出处，李先生身份及张氏底本保留；月相纳甲晦离朔坎/晦坤及月相日期方位已有旁证，原图及实历有新增独立约束再核；京房风角五音占梁有亡与宋一卷本同名关系、通志艺文略待定位，御览候雨引文异本待校；明抄天一阁善2833/冯平山第7册、上图清初GJ2301166仅新合法原页入口再核，NDL馆内限定不绕过，保留六疑点；保留梅花风觉占旧版原页、声音分组与加时未决；齐东野语富春子元刻/明补本目标页及李曾伯荐朝、王元春乡郡授官原证有新入口再核，李全纪年冲突不裁。同时保留牛奂志1673原页/刊记合法影像、钱志与光绪志壬/士三画及集成所引早期杭州府志；明确何春畿1567录考与1575选贡廷对区别，陆文宰1576应试原榜及邵继稷姻弟身份待证；追孙守荣风角鸟占与音律五数较早文献，不混梅花算法；王之献续志存佚、万历杭州府志人物卷、权子及太平府志原引、瑞桂堂暇录更早见证待新证。张德元/张乘槎丰涤器依霏雪录异本新入口核；范时行原页棋/碁及刊年待证。富阳县志光绪本第32页PDF截图失败不循环，四库0524册353/354及霏雪录抄本影像、指明心法八卦辨六神原页有新入口再核；孟超然己卯/丁卯榜录保留。《字触补》辛卯题页/十八年序、昙迁原页及缺字仅有新合法入口再核，不循环旧失败。亥算位原图与二月三月、二万二千/六千、73/74异议仅新合法高清入口重开；NLC第9册截图、识典内嵌图、CTP失败不循环，士粟德酉待新证。若有新合法入口再核Harvard8/9凡例、第二册外部原页或NLC1936卷首，旧失败不循环。保留四点水火、末点土水、冷木水、土化水木、己巳及总诀专条主用神重叠不裁优先。C9A^40、韩国第二册4/58、3/59、第三册52及官方失败路径、延世1886刊记、K3-430、1645/1680/1587旧失败路径封存，卷三五首页待新证。人物身份、老人疑有字及夏昂履历封存；保留长文本原/余与恰11、百餘边界及加时待证、K3-430旧回执与零基11–20；Q0016/Q0041/Q0048/Q0089及D/G/DG、群体支线封存，物数/单组声音独立算例、静占年字、王宅年限、失败书影待新证，此卦指代三候选、静占年轴、B851–902、926/978/918、四P0、完整历史未决、私人主线与软件冻结。 支线Q0082 B905已封存：有新增独立约束再比较先天圆图、格雷码、互综及动爻路径，不将形式模型当物理或预测机制。 Q0082 B907化学支线封存：若有原视频及固定无自由调参规则或独立电子结构约束再重启，不改梅花变卦法。"
+}

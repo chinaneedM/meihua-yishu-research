@@ -1,0 +1,282 @@
+{
+  "schema": "meihua-household-observation-modern-applicability-b318",
+  "date": "2026-12-14",
+  "status": "documentary_comparison_and_unimplemented_evaluation_draft",
+  "prior": {
+    "head": "56a56db2520a383a698ff62e61ebc00ee2fc64ec",
+    "tree": "2d68f4bac924259a8169a37b06af57a60d883bcd",
+    "ci": [
+      49299524935,
+      49299524922
+    ],
+    "conclusion": "success"
+  },
+  "recovery": {
+    "job": 151687829948,
+    "bindingsMatched": 8,
+    "workPaths": 707,
+    "missing": 0,
+    "sourceCount": 633,
+    "openQuestions": 79,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "query": [
+      1003,
+      1205
+    ],
+    "fullNextRead": true,
+    "digestIndependentlyRecomputed": false,
+    "scope": "同对话未变协议章程路线及案例按blob复用；变更台账和完整NEXT及P0实际核对，双CI精确HEAD；实读现代适用性标注R1"
+  },
+  "sources": [
+    {
+      "id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "loc": "L608–647",
+      "receipts": [
+        "turn763213view0"
+      ],
+      "scope": "洞玄歌目标条款及篇末趋避"
+    },
+    {
+      "id": "MH-S-0032",
+      "url": "https://www.ztymh.cn/book/4/218",
+      "loc": "L391–470",
+      "receipts": [
+        "turn553936view0"
+      ],
+      "scope": "对应观察条款；古籍电子录文"
+    },
+    {
+      "id": "MH-S-0634",
+      "url": "https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html",
+      "loc": "L22–32,47–81",
+      "receipts": [
+        "turn825126view0"
+      ],
+      "scope": "鼠类进入条件及食水巢穴等现实背景；非占验"
+    },
+    {
+      "id": "MH-S-0635",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=53439",
+      "loc": "2022-08-15 article; 2020 RECS cooking fuel and frequency",
+      "receipts": [
+        "turn825126search0"
+      ],
+      "scope": "美国18,496户调查的烹饪能源及频率报告；非全球代表或效验"
+    }
+  ],
+  "rows": [
+    {
+      "id": "H1",
+      "loc": "维基619/舒淡413",
+      "input": "门前墙壁缺",
+      "traditionalTarget": "家道衰歇",
+      "type": "existing_condition_to_broad_future",
+      "modern": "墙体材料、建龄、产权、维修责任、缺损性质",
+      "ordinary": "需区分装饰损坏与结构问题；现有缺损可提示维修需求；不能由外观确认结构风险",
+      "annotation": "条件适用（现状观察）；传统家运推断待证",
+      "test": "先记录现状、既有维修计划与专业意见；不能以已知缺损算未来损失"
+    },
+    {
+      "id": "H2",
+      "loc": "维基629/舒淡433",
+      "input": "屋檐瓦坠",
+      "traditionalTarget": "诸事破败",
+      "type": "existing_event_to_broad_future",
+      "modern": "屋面类型、天气、老化、维护",
+      "ordinary": "现实坠物风险须立即处理；已发生损坏不是预测结果",
+      "annotation": "历史参考（瓦屋条件）；不可泛化至其他事情",
+      "test": "不为观察延误处置；维修结果与其他事件分别记"
+    },
+    {
+      "id": "H3",
+      "loc": "维基632/舒淡438",
+      "input": "白昼鼠出现",
+      "traditionalTarget": "短期耗财",
+      "type": "observable_event_to_future_cost",
+      "modern": "鼠种/识别、时间、食物与入口、季节、建筑类型及治理措施",
+      "ordinary": "CDC说明鼠类进入机会与食水、巢穴有关；防治相关支出可有普通因果路径，非已证必然结果",
+      "annotation": "条件适用（观察）；额外兆义待证",
+      "test": "区分已计划费用、鼠相关费用、非鼠相关意外维修费用"
+    },
+    {
+      "id": "H4",
+      "loc": "维基643/舒淡462",
+      "input": "三餐炊烟早",
+      "traditionalTarget": "家道渐好",
+      "type": "proxy_to_broad_future",
+      "modern": "燃料、排烟、家庭烹饪次数、工作时段、地域",
+      "ordinary": "EIA 2020美国调查显示烹饪以电力最常见；无可见炊烟不推出无烹饪",
+      "annotation": "需要现代化（输入代理）；家运效验待证",
+      "test": "炊烟与自愿记录的真实烹饪时间分开；不可把做饭规律替代家运"
+    },
+    {
+      "id": "H5",
+      "loc": "维基633/舒淡440–442",
+      "input": "牝鸡或犬的行为（异文未裁）",
+      "traditionalTarget": "家宅衰落或灾厄",
+      "type": "animal_behavior_to_broad_future",
+      "modern": "种类、性别、饲养情境、环境刺激；文本输入不同",
+      "ordinary": "动物行为可有多种解释；无本轮动物行为专业来源，具体机制仅待证候选",
+      "annotation": "历史参考；异文未决且预测未经验证",
+      "test": "不由鸣叫推定家庭灾厄；不刺激动物或收集医疗结果"
+    },
+    {
+      "id": "H6",
+      "loc": "维基644/舒淡464",
+      "input": "连宵宿火不成",
+      "traditionalTarget": "人散财离",
+      "type": "historical_technology_to_broad_future",
+      "modern": "燃料、取暖和烹饪设备、消防规则；宿火字义及具体操作待考",
+      "ordinary": "现代家庭未必存在留存炉火的习惯；不要求实际留火",
+      "annotation": "历史参考；输入不具备时不适用",
+      "test": "不人为改变用火行为，先核历史术语"
+    },
+    {
+      "id": "H7",
+      "loc": "维基641/舒淡458",
+      "input": "阶石多残折",
+      "traditionalTarget": "成事多衰灭",
+      "type": "existing_condition_to_broad_future",
+      "modern": "建材、无障碍设施、维护及使用频率",
+      "ordinary": "通行风险与计划维修优先按现实检查；不从台阶状态推出事业",
+      "annotation": "条件适用（观察）；附加预测待证",
+      "test": "缺损、修复时间及其他结果独立记录"
+    }
+  ],
+  "draft": {
+    "id": "B318-DESIGN-R0.1",
+    "status": "draft_not_registered_not_implemented",
+    "basis": "H3；原典不日耗财，30日与具体维修端点为现代操作化候选，非原义唯一解释",
+    "population": "自愿同意的成年住户；限定地域和房屋类型后另拟招募；不观察他人私宅、不诱导鼠出现",
+    "unit": "家庭首次满足预先定义观察条件的索引日；同户重复及同楼共享环境绑定；无鼠对照须固定相同观察时段/强度",
+    "exposure": "在预设7日观察窗内自然看见可识别鼠于当地白昼；阴性需完成相同观察记录；不确识、缺测与观察强度不足各自登记；不要求捕捉、接触或刻意寻找鼠",
+    "t0": "观察窗口结束且任何预测与结果尚未获知时冻结；窗口内已知费用与已计划维修另记，不算后续事件",
+    "primaryEndpoint": "索引日后30日内新出现、基线未列计划且经住户自愿确认的非鼠害直接相关家庭维修支出事件（有/无/不明）；归因不清作未决，金额不收集",
+    "secondaryEndpoints": [
+      "鼠害直接相关新增防治或维修支出",
+      "全部新增非计划家庭维修支出",
+      "后续记录完成率"
+    ],
+    "informationArms": [
+      "A：基线常规信息（包括同一鼠观察、房屋类型、既有故障/维修计划、季节、观察强度及已知处置）",
+      "B：同一信息加冻结的古法兆义解释规则；预测者独立、训练与测试住户隔离；B不能获取额外原始信息",
+      "C：预先确定的简单发生率基线；仅从训练样本估计"
+    ],
+    "analysis": "若开展，预先确定样本量、冻结解释规则及训练校准，用留出家庭的概率评分（Brier差）比较A/B；规则仅有阳性兆义时，阴性不可自动反推无损失，未评分样本及覆盖率另报；条件化分层和不明结局敏感性预先规定。不用事后挑选期限或支出类型。可见鼠为A/B共享信息，B只是另一种解释方式，不能声称独立信息或因果；若同一充分模型可生成B，增量可能为零。",
+    "ethics": "不向住户告知灾祸断语，不改变维修/鼠害处理，不提供财务医疗建议；发现安全或卫生风险应及时按专业建议处理；仅自愿、匿名最少字段、不收住址金额财务凭证或家庭身份；尚未招募或获得伦理审查，实施前另确认。"
+  },
+  "fixtures": [
+    {
+      "input": {
+        "followup": "complete",
+        "event": true,
+        "day": 1,
+        "planned": false,
+        "related": false
+      },
+      "expected": "primary_positive"
+    },
+    {
+      "input": {
+        "followup": "complete",
+        "event": true,
+        "day": 30,
+        "planned": false,
+        "related": false
+      },
+      "expected": "primary_positive"
+    },
+    {
+      "input": {
+        "followup": "complete",
+        "event": true,
+        "day": 31,
+        "planned": false,
+        "related": false
+      },
+      "expected": "outside_primary"
+    },
+    {
+      "input": {
+        "followup": "complete",
+        "event": true,
+        "day": 0,
+        "planned": false,
+        "related": false
+      },
+      "expected": "outside_primary"
+    },
+    {
+      "input": {
+        "followup": "complete",
+        "event": true,
+        "day": 2,
+        "planned": true,
+        "related": false
+      },
+      "expected": "outside_primary"
+    },
+    {
+      "input": {
+        "followup": "complete",
+        "event": true,
+        "day": 4,
+        "planned": false,
+        "related": true
+      },
+      "expected": "direct_cost_only"
+    },
+    {
+      "input": {
+        "followup": "complete",
+        "event": true,
+        "day": 5,
+        "planned": false,
+        "related": null
+      },
+      "expected": "unknown"
+    },
+    {
+      "input": {
+        "followup": "missing",
+        "event": false
+      },
+      "expected": "unknown"
+    },
+    {
+      "input": {
+        "followup": "complete",
+        "event": false
+      },
+      "expected": "negative"
+    },
+    {
+      "input": {
+        "followup": "complete",
+        "event": true,
+        "day": 7,
+        "planned": null,
+        "related": false
+      },
+      "expected": "unknown"
+    }
+  ],
+  "checks": {
+    "actualJS": 16,
+    "synthetic": 10,
+    "scope": "单一候选事件端点边界；家庭多事件汇总规则及分析脚本未实现"
+  },
+  "limits": [
+    "两既有古籍电子录文，原图0，未重新裁异文；两现代资料为真实环境对照，不证明古法时代背景或预测效验。EIA限美国2020调查，不能代表全球及全部时代。",
+    "观察代理变化与历史形成机制分离；现代注释不回写古法，不裁古人原意。墙瓦鸡犬等机制未作全面专业文献核证，仅普通观察解释候选。",
+    "30日与维修支出端点是现代自定候选，非原典唯一语义；单事件合成检查不证明预测能力，正式样本量、伦理、归因复核及多事件汇总待定。",
+    "不因研究推迟现实安全处置；无软件修改、私人材料或真实占验进度。"
+  ],
+  "next": "B318实核2古籍录文及2新现代机构来源，7观察条款现代标注、1白昼见鼠/30日维修支出前瞻草案、10合成情境及16检查；炊烟代理与烹饪实际分开，现实风险先处置，兆义附加预测须独立评价。草案期限、目标均为现代操作化，不改原典，未实施。下一轮优先考牛思晦入宅观察的署名与史料源流（洞玄歌篇首），检索牛思晦/牛思诲等异名及古籍可靠出处，分离人物身份、作品归属、文献层和术法传承；无确证不裁年代。若无可读新史料则转观物洞玄歌与相宅/宅气传统的文献关系，限定文本对照不混用术法；不复跑B316–318矩阵。早本歌诀及韩国正文仅新合法入口再开。失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目/原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标、翼传、天一阁、TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节/祝氏钤/34072/除一256、季本及韩后册、Q0037、六虚未决，软件冻结。"
+}

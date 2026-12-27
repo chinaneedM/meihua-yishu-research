@@ -1,0 +1,812 @@
+{
+  "batch": "B866",
+  "summary": "B866基线7f90771bb40d7c30df1f5bca4d09ceb46a02715d/tree301fa57a6db47b59d68c74977e8bf706548bcd98，双CI51322178651/51322178715 success，job158547894352实读R3/R4 PASS，NEXT2084264字节、活跃前缀及四P0核对。定向核B224/B346/B645旧分组、跨时、观察用途，B120/B436沿既有依赖不声称本轮全文重读。实际web读维基卷一L325–327、L412–419、L481–491，句法分组、扣门有停顿而无量化时长、鸟占及听声数目/方所/声源/悲喜分层；旧案例不重计，无新增独立算例。新增条件反例：观察时间戳0,6,12，整数窗内允许至多漏一声（空或1..11除6共11补全）；人为相邻间隔≤d归组，d=1..6，66组。d=3时2种补全有两组；d=4时6种为两组(3,1)/(1,3)，其余5种三组；d=5时10种两组、1种三组；d=6全单组。d=4若仅允许两组采用扣门式计数候选、假定酉时10，则六补全皆动2但本卦分离3/1与1/3；完整无漏观测为三组，不具该两组公式资格。漏听不仅影响数量亦可改变分组及方法适格性，不能凭目标反馈补声或选阈值。首次检查误将d=1的四组数预期写10，实际6，四个漏声位置与邻声合并；修正预期不改计算，14项实际JS检查通过。仅人工离散窗，不是实际声学阈值、遗漏概率或古法裁定。增量记录：原始有序事件与时间精度、声源/通道、覆盖缺口及已知漏失上界、独立于结果预定闭窗与阈值边界、各补全适格性和候选、时间基准与跨时处理版本；无法核实完整性则保留未知。复核1旧电子录文、更新Q0032/Q0041/Q0048，零新原页、独立古本、真实占验、规则或软件。历史义务未逐项语义复读、未独立拉取整树。",
+  "next": "B867承接观察适格性研究，定向核卷一占动物、鸟占、听声音占与卷二动静/外应，重点比较声源分离、群体计数与同一对象多属性的任务边界，查B119/B120/B224/B346/B426/B645/B866。检验声源标签缺失或混杂对单对象端法、群体物数及声音计数的适格性影响；只计新直接文献或可区分条件反例，不重复停顿枚举、旧依赖模型或强定现代声学参数，不设默认、不改软件。物数/单组声音独立算例封存待新证。静占年字、王宅年限及失败书影封存待新证，保留此卦指代三候选、静占年轴、B851–866、926/978/918、四P0、完整历史未决、私人主线及软件冻结。",
+  "baseline": {
+    "head": "7f90771bb40d7c30df1f5bca4d09ceb46a02715d",
+    "tree": "301fa57a6db47b59d68c74977e8bf706548bcd98",
+    "ci": [
+      51322178651,
+      51322178715
+    ],
+    "job": 158547894352
+  },
+  "evidence": [
+    {
+      "id": "MH-S-1693",
+      "loc": "turn921591view1 L325–327；turn921591view0 L412–419；turn309359view2 L481–491",
+      "note": "同一既有维基卷一录文，分句、停顿及听声属性；不设停顿阈值，不计独立古本。"
+    }
+  ],
+  "priorDependencies": [
+    "B224",
+    "B346",
+    "B645"
+  ],
+  "model": {
+    "status": "synthetic_eligibility_only",
+    "observed": [
+      0,
+      6,
+      12
+    ],
+    "missingCandidates": [
+      null,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "thresholds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "rule": "adjacent gap <= d stays in group; otherwise starts new group",
+    "rows": [
+      {
+        "d": 1,
+        "missing": null,
+        "groups": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "d": 1,
+        "missing": 1,
+        "groups": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "d": 1,
+        "missing": 2,
+        "groups": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "d": 1,
+        "missing": 3,
+        "groups": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "d": 1,
+        "missing": 4,
+        "groups": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "d": 1,
+        "missing": 5,
+        "groups": [
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "d": 1,
+        "missing": 7,
+        "groups": [
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "d": 1,
+        "missing": 8,
+        "groups": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "d": 1,
+        "missing": 9,
+        "groups": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "d": 1,
+        "missing": 10,
+        "groups": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "d": 1,
+        "missing": 11,
+        "groups": [
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "d": 2,
+        "missing": null,
+        "groups": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "d": 2,
+        "missing": 1,
+        "groups": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "d": 2,
+        "missing": 2,
+        "groups": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "d": 2,
+        "missing": 3,
+        "groups": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "d": 2,
+        "missing": 4,
+        "groups": [
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "d": 2,
+        "missing": 5,
+        "groups": [
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "d": 2,
+        "missing": 7,
+        "groups": [
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "d": 2,
+        "missing": 8,
+        "groups": [
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "d": 2,
+        "missing": 9,
+        "groups": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "d": 2,
+        "missing": 10,
+        "groups": [
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "d": 2,
+        "missing": 11,
+        "groups": [
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "d": 3,
+        "missing": null,
+        "groups": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "d": 3,
+        "missing": 1,
+        "groups": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "d": 3,
+        "missing": 2,
+        "groups": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "d": 3,
+        "missing": 3,
+        "groups": [
+          3,
+          1
+        ]
+      },
+      {
+        "d": 3,
+        "missing": 4,
+        "groups": [
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "d": 3,
+        "missing": 5,
+        "groups": [
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "d": 3,
+        "missing": 7,
+        "groups": [
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "d": 3,
+        "missing": 8,
+        "groups": [
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "d": 3,
+        "missing": 9,
+        "groups": [
+          1,
+          3
+        ]
+      },
+      {
+        "d": 3,
+        "missing": 10,
+        "groups": [
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "d": 3,
+        "missing": 11,
+        "groups": [
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "d": 4,
+        "missing": null,
+        "groups": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "d": 4,
+        "missing": 1,
+        "groups": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "d": 4,
+        "missing": 2,
+        "groups": [
+          3,
+          1
+        ]
+      },
+      {
+        "d": 4,
+        "missing": 3,
+        "groups": [
+          3,
+          1
+        ]
+      },
+      {
+        "d": 4,
+        "missing": 4,
+        "groups": [
+          3,
+          1
+        ]
+      },
+      {
+        "d": 4,
+        "missing": 5,
+        "groups": [
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "d": 4,
+        "missing": 7,
+        "groups": [
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "d": 4,
+        "missing": 8,
+        "groups": [
+          1,
+          3
+        ]
+      },
+      {
+        "d": 4,
+        "missing": 9,
+        "groups": [
+          1,
+          3
+        ]
+      },
+      {
+        "d": 4,
+        "missing": 10,
+        "groups": [
+          1,
+          3
+        ]
+      },
+      {
+        "d": 4,
+        "missing": 11,
+        "groups": [
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "d": 5,
+        "missing": null,
+        "groups": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "d": 5,
+        "missing": 1,
+        "groups": [
+          3,
+          1
+        ]
+      },
+      {
+        "d": 5,
+        "missing": 2,
+        "groups": [
+          3,
+          1
+        ]
+      },
+      {
+        "d": 5,
+        "missing": 3,
+        "groups": [
+          3,
+          1
+        ]
+      },
+      {
+        "d": 5,
+        "missing": 4,
+        "groups": [
+          3,
+          1
+        ]
+      },
+      {
+        "d": 5,
+        "missing": 5,
+        "groups": [
+          3,
+          1
+        ]
+      },
+      {
+        "d": 5,
+        "missing": 7,
+        "groups": [
+          1,
+          3
+        ]
+      },
+      {
+        "d": 5,
+        "missing": 8,
+        "groups": [
+          1,
+          3
+        ]
+      },
+      {
+        "d": 5,
+        "missing": 9,
+        "groups": [
+          1,
+          3
+        ]
+      },
+      {
+        "d": 5,
+        "missing": 10,
+        "groups": [
+          1,
+          3
+        ]
+      },
+      {
+        "d": 5,
+        "missing": 11,
+        "groups": [
+          1,
+          3
+        ]
+      },
+      {
+        "d": 6,
+        "missing": null,
+        "groups": [
+          3
+        ]
+      },
+      {
+        "d": 6,
+        "missing": 1,
+        "groups": [
+          4
+        ]
+      },
+      {
+        "d": 6,
+        "missing": 2,
+        "groups": [
+          4
+        ]
+      },
+      {
+        "d": 6,
+        "missing": 3,
+        "groups": [
+          4
+        ]
+      },
+      {
+        "d": 6,
+        "missing": 4,
+        "groups": [
+          4
+        ]
+      },
+      {
+        "d": 6,
+        "missing": 5,
+        "groups": [
+          4
+        ]
+      },
+      {
+        "d": 6,
+        "missing": 7,
+        "groups": [
+          4
+        ]
+      },
+      {
+        "d": 6,
+        "missing": 8,
+        "groups": [
+          4
+        ]
+      },
+      {
+        "d": 6,
+        "missing": 9,
+        "groups": [
+          4
+        ]
+      },
+      {
+        "d": 6,
+        "missing": 10,
+        "groups": [
+          4
+        ]
+      },
+      {
+        "d": 6,
+        "missing": 11,
+        "groups": [
+          4
+        ]
+      }
+    ],
+    "hist": [
+      {
+        "d": 1,
+        "counts": {
+          "3": 5,
+          "4": 6
+        },
+        "partitions": [
+          "1+1+1",
+          "2+1+1",
+          "1+1+1+1",
+          "1+2+1",
+          "1+1+2"
+        ]
+      },
+      {
+        "d": 2,
+        "counts": {
+          "3": 9,
+          "4": 2
+        },
+        "partitions": [
+          "1+1+1",
+          "2+1+1",
+          "1+1+1+1",
+          "1+2+1",
+          "1+1+2"
+        ]
+      },
+      {
+        "d": 3,
+        "counts": {
+          "2": 2,
+          "3": 9
+        },
+        "partitions": [
+          "1+1+1",
+          "2+1+1",
+          "3+1",
+          "1+2+1",
+          "1+3",
+          "1+1+2"
+        ]
+      },
+      {
+        "d": 4,
+        "counts": {
+          "2": 6,
+          "3": 5
+        },
+        "partitions": [
+          "1+1+1",
+          "2+1+1",
+          "3+1",
+          "1+2+1",
+          "1+3",
+          "1+1+2"
+        ]
+      },
+      {
+        "d": 5,
+        "counts": {
+          "2": 10,
+          "3": 1
+        },
+        "partitions": [
+          "1+1+1",
+          "3+1",
+          "1+3"
+        ]
+      },
+      {
+        "d": 6,
+        "counts": {
+          "1": 11
+        },
+        "partitions": [
+          "3",
+          "4"
+        ]
+      }
+    ],
+    "d4": [
+      {
+        "d": 4,
+        "missing": 2,
+        "groups": [
+          3,
+          1
+        ],
+        "chart": [
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "d": 4,
+        "missing": 3,
+        "groups": [
+          3,
+          1
+        ],
+        "chart": [
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "d": 4,
+        "missing": 4,
+        "groups": [
+          3,
+          1
+        ],
+        "chart": [
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "d": 4,
+        "missing": 8,
+        "groups": [
+          1,
+          3
+        ],
+        "chart": [
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "d": 4,
+        "missing": 9,
+        "groups": [
+          1,
+          3
+        ],
+        "chart": [
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "d": 4,
+        "missing": 10,
+        "groups": [
+          1,
+          3
+        ],
+        "chart": [
+          1,
+          3,
+          2
+        ]
+      }
+    ],
+    "notes": [
+      "At most one omitted event on integer grid; fixed endpoints and no missed events outside window assumed.",
+      "Two-group formula eligible only as stipulated in this synthetic comparison, not a historical exclusion rule for all other groups.",
+      "Counts of completions are not probabilities; neither thresholds nor missing-event assumptions are established empirically.",
+      "B224 already compared fixed partitions and crossing hour; new focus is changes in eligibility under omitted observations."
+    ]
+  },
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "correction": "first run expected ten four-group completions at d=1; six correct; four positions adjacent to recorded events merge; corrected assertion only",
+  "limits": [
+    "one existing electronic text",
+    "no original image or independent case",
+    "no actual experiment",
+    "software frozen",
+    "historical obligations not semantically reread"
+  ]
+}

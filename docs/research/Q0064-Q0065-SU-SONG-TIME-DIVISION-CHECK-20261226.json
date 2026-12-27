@@ -1,0 +1,279 @@
+{
+  "schema": "MH-Q0064-Q0065-SU-SONG-TIME-DIVISION-V1",
+  "date": "2026-12-26",
+  "baseline": {
+    "head": "938247b930f211446f0bb33d24f5741e5a9741fe",
+    "tree": "3bf6ddadc37315dc7f29c008263802bcdf918413",
+    "last_completed_batch": "B951",
+    "pending_package": "B952",
+    "push_ci": [
+      51912365036,
+      51912365043
+    ]
+  },
+  "sources": [
+    "MH-S-2443",
+    "MH-S-2444",
+    "MH-S-2445",
+    "MH-S-2446",
+    "MH-S-2447",
+    "MH-S-2448"
+  ],
+  "existing_rechecked": [
+    "MH-S-0109"
+  ],
+  "source_counts": {
+    "before": 2442,
+    "after": 2448
+  },
+  "evidence": {
+    "new_historical_print_pages_actually_seen": [
+      {
+        "id": "MH-S-2446",
+        "page_print": 19,
+        "pdf_zero_based": 22,
+        "ref": "turn572457view0",
+        "scope": "right four columns"
+      }
+    ],
+    "instrument_target_images_obtained": 0,
+    "transcription_difference": {
+      "scope": "not a confirmed historical variant",
+      "NGJ_L73": "六牙距",
+      "other_two": "六百牙距"
+    },
+    "failed_images": [
+      "turn554153view0",
+      "turn834631view1",
+      "turn834631view2",
+      "turn463287view0"
+    ],
+    "additional_unobtained": [
+      "Su Song original timing wheel diagram and labels",
+      "1077 actual Song and Liao computational ephemerides and timestamps",
+      "earliest source of the embassy anecdote"
+    ]
+  },
+  "model": {
+    "cycle_teeth": 600,
+    "tick_stride": 6,
+    "hour_stride": 50,
+    "initial_count": 12,
+    "center_count": 12,
+    "midpoint_stride": 25,
+    "overlap_period_teeth": 150,
+    "compatible_phases_mod_6": [
+      0,
+      2,
+      4
+    ],
+    "phases": [
+      {
+        "phase": 0,
+        "overlap_start": [
+          0,
+          150,
+          300,
+          450
+        ],
+        "overlap_center": [],
+        "reports_excluding_initial": 96,
+        "distinct_times": 120,
+        "strict_interior_tick_counts": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      {
+        "phase": 1,
+        "overlap_start": [],
+        "overlap_center": [
+          25,
+          175,
+          325,
+          475
+        ],
+        "reports_excluding_initial": 100,
+        "distinct_times": 120,
+        "strict_interior_tick_counts": [
+          9,
+          8,
+          8,
+          9,
+          8,
+          8,
+          9,
+          8,
+          8,
+          9,
+          8,
+          8
+        ]
+      },
+      {
+        "phase": 2,
+        "overlap_start": [
+          50,
+          200,
+          350,
+          500
+        ],
+        "overlap_center": [],
+        "reports_excluding_initial": 96,
+        "distinct_times": 120,
+        "strict_interior_tick_counts": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      {
+        "phase": 3,
+        "overlap_start": [],
+        "overlap_center": [
+          75,
+          225,
+          375,
+          525
+        ],
+        "reports_excluding_initial": 100,
+        "distinct_times": 120,
+        "strict_interior_tick_counts": [
+          8,
+          9,
+          8,
+          8,
+          9,
+          8,
+          8,
+          9,
+          8,
+          8,
+          9,
+          8
+        ]
+      },
+      {
+        "phase": 4,
+        "overlap_start": [
+          100,
+          250,
+          400,
+          550
+        ],
+        "overlap_center": [],
+        "reports_excluding_initial": 96,
+        "distinct_times": 120,
+        "strict_interior_tick_counts": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      {
+        "phase": 5,
+        "overlap_start": [],
+        "overlap_center": [
+          125,
+          275,
+          425,
+          575
+        ],
+        "reports_excluding_initial": 100,
+        "distinct_times": 120,
+        "strict_interior_tick_counts": [
+          8,
+          8,
+          9,
+          8,
+          8,
+          9,
+          8,
+          8,
+          9,
+          8,
+          8,
+          9
+        ]
+      }
+    ],
+    "normalized_seconds": {
+      "tooth": 144,
+      "ke": 864,
+      "shi": 7200,
+      "half_shi": 3600
+    },
+    "proof": "gcd(6,50)=2; if phase is even, simultaneous residues for ticks and hour starts have four solutions spaced 150 teeth in a 600-tooth cycle. Odd phases instead overlap hour centers. This constrains relative alignment, not absolute named-hour labels."
+  },
+  "validation": {
+    "python": {
+      "script": "scripts/audit-su-song-time-division.py",
+      "git_blob": "a5883e5f6420a2205a99a69a5bfb537ffc42432a",
+      "sha256": "4e216d425b0e375d28ca439c669e6d2043f035dab68d77e7a9c3985d514dab6b",
+      "local_run": "PASS",
+      "phase_count": 6
+    },
+    "js": {
+      "method": "scan all 600 positions for each of six phases, count intersections and reports",
+      "positions_checked": 3600,
+      "result": "PASS",
+      "independence": "algorithmic; same assistant"
+    }
+  },
+  "historical_boundary": {
+    "event_year": 1077,
+    "reported_difference": "宋曆先遼曆一日",
+    "three_works": [
+      "墨莊漫錄卷二",
+      "續資治通鑑長編卷284",
+      "宋史卷340"
+    ],
+    "difference_in_text": [
+      "逾數刻",
+      "踰刻",
+      "踰數刻"
+    ],
+    "limits": [
+      "chronicles may share earlier accounts",
+      "reported calendar day, not measured clock instant",
+      "not unique proof of late-zi or midnight day change",
+      "different calendars do not automatically imply different physical solar term instants"
+    ]
+  },
+  "limits": [
+    "no full original Su Song wheel image",
+    "not an ancient exact mechanical error measurement",
+    "no regional or universal time standard inference",
+    "no new predictive cases, software rules, or closure of P0",
+    "B952 missing images not retried"
+  ],
+  "report": "docs/research/Q0064-Q0065-SU-SONG-TIME-DIVISION-20261226.md"
+}

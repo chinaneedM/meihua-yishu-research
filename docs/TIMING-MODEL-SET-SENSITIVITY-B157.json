@@ -1,0 +1,156 @@
+{
+  "schema": "meihua-timing-model-set-sensitivity-b157",
+  "date": "2026-12-12",
+  "base": "3ddf29a1670b8515d921039ec738c48523dfca04",
+  "priorCI": {
+    "run": 48979915056,
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "scope": "继承B155/B156证据，不新增原页",
+  "metrics": {
+    "baseGain": {
+      "equal": 191,
+      "emptyBoth": 191,
+      "disjointNonempty": 26,
+      "overlapUnequal": 155,
+      "trigramSubset": 93,
+      "elementSubset": 0,
+      "trigramCoverage": 317,
+      "elementCoverage": 458,
+      "shared": 172,
+      "combined": 603,
+      "nonempty": 181
+    },
+    "baseLoss": {
+      "equal": 125,
+      "emptyBoth": 125,
+      "disjointNonempty": 28,
+      "overlapUnequal": 219,
+      "trigramSubset": 143,
+      "elementSubset": 0,
+      "trigramCoverage": 422,
+      "elementCoverage": 556,
+      "shared": 232,
+      "combined": 746,
+      "nonempty": 247
+    },
+    "expandedGain": {
+      "equal": 78,
+      "emptyBoth": 78,
+      "disjointNonempty": 31,
+      "overlapUnequal": 263,
+      "trigramSubset": 114,
+      "elementSubset": 0,
+      "trigramCoverage": 786,
+      "elementCoverage": 1078,
+      "shared": 470,
+      "combined": 1394,
+      "nonempty": 294
+    },
+    "expandedLoss": {
+      "equal": 78,
+      "emptyBoth": 78,
+      "disjointNonempty": 25,
+      "overlapUnequal": 269,
+      "trigramSubset": 155,
+      "elementSubset": 0,
+      "trigramCoverage": 706,
+      "elementCoverage": 962,
+      "shared": 431,
+      "combined": 1237,
+      "nonempty": 294
+    }
+  },
+  "sameDay": {
+    "base": {
+      "trigram": 0,
+      "element": 0,
+      "mixed": 18
+    },
+    "expanded": {
+      "trigram": 0,
+      "element": 0,
+      "mixed": 102
+    }
+  },
+  "cross60": {
+    "stemOnly": 5136,
+    "branchOnly": 5390,
+    "or": 8762,
+    "and": 1764,
+    "trigram": 3930,
+    "trigramVsOrIntersection": 2856,
+    "trigramVsOrUnion": 9836
+  },
+  "examples": {
+    "mixedOverlap": {
+      "u": "坤",
+      "moving": 2,
+      "body": "坤",
+      "roles": [
+        [
+          "离",
+          "生体"
+        ],
+        [
+          "震",
+          "克体"
+        ],
+        [
+          "坎",
+          "体克"
+        ],
+        [
+          "乾",
+          "体生"
+        ]
+      ],
+      "gain": [
+        "午",
+        "子",
+        "巳",
+        "亥"
+      ],
+      "loss": [
+        "卯",
+        "戌",
+        "亥",
+        "寅",
+        "申",
+        "酉"
+      ]
+    }
+  },
+  "checks": [
+    "372 structures",
+    "B155 gain/loss eligibility reproduced",
+    "each total partitions",
+    "all set identity",
+    "both independent mapping systems disjoint across opposite endpoints",
+    "mixed labels may overlap",
+    "60 unique sexagenary pairs",
+    "60 cycle stem branch union cardinality",
+    "expanded gain branch-label count times5",
+    "cross 60 union identity"
+  ],
+  "models": {
+    "trigram": "文明卷一明列经卦支序",
+    "element": "时令之应五行支代理",
+    "mixed": "两类标签并集，仅敏感性反例",
+    "stem": "现代形式候选五行所属天干；先后天论乾兑庚辛、震巽甲乙有直接例，其余由传统五行干映射机械扩充",
+    "calendar": "60干支配对循环，均匀标签枚举，不是实历日期"
+  },
+  "limits": [
+    "无新文献或真实占验；不重复计B156影像",
+    "时序标签不等于可验证日期；干/支条件未裁，年月日时尺度未选",
+    "同一支上得失可分别发生、不同事件也可能同日；不是净现金流断言",
+    "纯乾坤原卦排除，变纯按机械经卦，互卦候选固定；不作财务决策"
+  ],
+  "timing": {
+    "firstToolUtc": "2026-12-12T13:27:07.949Z",
+    "b156ReadbackUtc": "2026-12-12T13:29:14.641Z",
+    "sealUtc": "2026-12-12T13:30:15.542Z"
+  },
+  "next": "继续：对照求名/行人/牡丹等非医疗古例与先后天时序适用条件，寻找明确干支纪日的独立见证；若材料不足则阶段封存时序差异并恢复第三汉文正文、26争议古例、零侧、中原音韻何、星表、日本注释；软件冻结。"
+}

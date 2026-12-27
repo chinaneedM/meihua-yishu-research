@@ -1,0 +1,822 @@
+{
+  "schema": "meihua-minimal-low-risk-pilot-and-blinding-b438",
+  "date": "2026-12-15",
+  "status": "draft_stage_closed_not_preregistered_not_executed",
+  "prior": {
+    "head": "099c045fef4b1e75766d610345a80de191e255b1",
+    "tree": "9966e4c15eccba2013317a66b8cf922f306ebf49",
+    "tree_entries": 966,
+    "ci": [
+      49510225941,
+      49510225880
+    ],
+    "recovery_job": 152422748272,
+    "bindingsMatched": 8,
+    "paths": 947,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "ddbdd5b36bcec6d1f5b1a0452232b83f44ebc5fdade1f7db117e82c8bf374370",
+    "scope": "同对话未变绑定复用；完整NEXT程序保留，现行段核读，旧尾未逐项复审，摘要取CI未独立重算；首工具时间未可靠采集。"
+  },
+  "dependencies": [
+    "B154",
+    "B300",
+    "B301",
+    "B302",
+    "B303",
+    "B304",
+    "B436",
+    "B437",
+    "docs/PROSPECTIVE-EVALUATION-DESIGN-R1.json"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "receipt": "turn538080view1 L185–211; turn538080view2 L584–599",
+      "scope": "占卜总决、论理、先后天、遗论、动静、向背、静占；电子录文并非原页。本轮独立获取，不证明B436/B437之前所写引用确曾获得。"
+    }
+  ],
+  "pilot": {
+    "task": "低风险已封存四标签识别（射覆式封闭候选），独立均匀抽取只是拟议机制；不宣称等同古例或可外推到自然预测、失物、婚姻等。每事件一目标，候选预算top1，拒答允许，输出不影响任何现实决策。",
+    "roles": [
+      {
+        "role": "方案负责人",
+        "access": "事前任务/资格/规则/比较/最大预算，不见目标"
+      },
+      {
+        "role": "目标保管者",
+        "access": "独立均匀抽取、秘密随机盐和封存；不向分配者或解释者透露目标"
+      },
+      {
+        "role": "输入与分配者",
+        "access": "事前原始观察/版本/图表；无目标；分配与置换按预定种子和规则"
+      },
+      {
+        "role": "解释者",
+        "access": "限定语境及本臂所需卦象，不见目标与其他臂；无卦语境臂显然不能对有卦与无卦完全盲化"
+      },
+      {
+        "role": "评分者",
+        "access": "冻结断语/固定词表/真实标签，屏蔽方法身份，独立评分并保留分歧"
+      },
+      {
+        "role": "审计者",
+        "access": "揭晓后核对提交、时序、分配、权限日志及偏离"
+      }
+    ],
+    "workflow": [
+      "冻结任务定义、资格、原始输入选择、允许规则和时制、固定四标签词表、主要端点、停止规则及评分；真实试验尚须用户授权和独立保管者。",
+      "每事件目标由独立保管者按预定机制抽取并以B154独立秘密盐SHA-256承诺封存；只公开必要摘要，摘要不证明公平抽取或实际保密。",
+      "按B436记录各通道的原输入、时戳、原数、余数、域外与失败；首个试点固定一个已明确版本而非同时筛选所有起卦法。真实卦与置换卦使用同分布、同任务语境、同信息窗口，语境基线不含卦。",
+      "事前规划配对/读者轮换，同事件各臂给不同解释者，统一说明/候选预算。真实/置换图表不得附原始输入或可推断出处的字段；需要起卦原输入的断法另作透明方法包比较，不能兼称盲化。",
+      "全块输出冻结，任何提前反馈、泄漏或未冻结臂记录为偏离，不事后改判、补造或删除；按预注册处理并完整披露。",
+      "整块揭晓后核对承诺、实际目标证据、独立评分、解释者来源猜测与泄漏路径；报告全部入组与可用、回答、已核结果的分母。"
+    ],
+    "stages": [
+      {
+        "stage": "合成干跑",
+        "gate": "时序、分配、评分及缺项检查；本轮只达此层"
+      },
+      {
+        "stage": "真实可行性探索",
+        "gate": "另需授权、独立人员、真实保密与盲化验收、资源及固定可行性门槛；允许改进，完整记录，不声称效验"
+      },
+      {
+        "stage": "确认性试验",
+        "gate": "在独立样本上冻结主比较、最小有意义差、误差控制、样本量和停止；样本参数由真实先验/探索而非本轮合成记录确定"
+      },
+      {
+        "stage": "独立复验",
+        "gate": "独立样本和独立实施者复核；单一射覆式任务不外推主用方法，另需自然任务分层"
+      }
+    ],
+    "limits": "此为操作草案，不是正式预注册或安全证明；不实施实际试验。真实评分人员、物理隔离、随机源、权限、时间戳、密钥与效应均未验证。"
+  },
+  "synthetic": {
+    "disclaimer": "仅固定虚拟事件和符号卦A/B/C，非实际起卦、目标抽取、独立随机分配、密码学实现、真实盲法或效验。",
+    "events": [
+      {
+        "id": "E1",
+        "context": "CE1",
+        "chart": "A",
+        "inputAvailable": true
+      },
+      {
+        "id": "E2",
+        "context": "CE2",
+        "chart": "A",
+        "inputAvailable": true
+      },
+      {
+        "id": "E3",
+        "context": "CE3",
+        "chart": "B",
+        "inputAvailable": true
+      },
+      {
+        "id": "E4",
+        "context": "CE4",
+        "chart": "B",
+        "inputAvailable": true
+      },
+      {
+        "id": "E5",
+        "context": "CE5",
+        "chart": "C",
+        "inputAvailable": true
+      },
+      {
+        "id": "E6",
+        "context": "CE6",
+        "chart": "C",
+        "inputAvailable": true
+      }
+    ],
+    "assignments": [
+      {
+        "event": "E1",
+        "arm": "context",
+        "reader": "R1",
+        "chart": null,
+        "sourceEvent": null,
+        "context": "CE1"
+      },
+      {
+        "event": "E1",
+        "arm": "true_chart",
+        "reader": "R2",
+        "chart": "A",
+        "sourceEvent": "E1",
+        "context": "CE1"
+      },
+      {
+        "event": "E1",
+        "arm": "shuffled_chart",
+        "reader": "R3",
+        "chart": "B",
+        "sourceEvent": "E3",
+        "context": "CE1"
+      },
+      {
+        "event": "E2",
+        "arm": "context",
+        "reader": "R2",
+        "chart": null,
+        "sourceEvent": null,
+        "context": "CE2"
+      },
+      {
+        "event": "E2",
+        "arm": "true_chart",
+        "reader": "R3",
+        "chart": "A",
+        "sourceEvent": "E2",
+        "context": "CE2"
+      },
+      {
+        "event": "E2",
+        "arm": "shuffled_chart",
+        "reader": "R1",
+        "chart": "B",
+        "sourceEvent": "E4",
+        "context": "CE2"
+      },
+      {
+        "event": "E3",
+        "arm": "context",
+        "reader": "R3",
+        "chart": null,
+        "sourceEvent": null,
+        "context": "CE3"
+      },
+      {
+        "event": "E3",
+        "arm": "true_chart",
+        "reader": "R1",
+        "chart": "B",
+        "sourceEvent": "E3",
+        "context": "CE3"
+      },
+      {
+        "event": "E3",
+        "arm": "shuffled_chart",
+        "reader": "R2",
+        "chart": "C",
+        "sourceEvent": "E5",
+        "context": "CE3"
+      },
+      {
+        "event": "E4",
+        "arm": "context",
+        "reader": "R1",
+        "chart": null,
+        "sourceEvent": null,
+        "context": "CE4"
+      },
+      {
+        "event": "E4",
+        "arm": "true_chart",
+        "reader": "R2",
+        "chart": "B",
+        "sourceEvent": "E4",
+        "context": "CE4"
+      },
+      {
+        "event": "E4",
+        "arm": "shuffled_chart",
+        "reader": "R3",
+        "chart": "C",
+        "sourceEvent": "E6",
+        "context": "CE4"
+      },
+      {
+        "event": "E5",
+        "arm": "context",
+        "reader": "R2",
+        "chart": null,
+        "sourceEvent": null,
+        "context": "CE5"
+      },
+      {
+        "event": "E5",
+        "arm": "true_chart",
+        "reader": "R3",
+        "chart": "C",
+        "sourceEvent": "E5",
+        "context": "CE5"
+      },
+      {
+        "event": "E5",
+        "arm": "shuffled_chart",
+        "reader": "R1",
+        "chart": "A",
+        "sourceEvent": "E1",
+        "context": "CE5"
+      },
+      {
+        "event": "E6",
+        "arm": "context",
+        "reader": "R3",
+        "chart": null,
+        "sourceEvent": null,
+        "context": "CE6"
+      },
+      {
+        "event": "E6",
+        "arm": "true_chart",
+        "reader": "R1",
+        "chart": "C",
+        "sourceEvent": "E6",
+        "context": "CE6"
+      },
+      {
+        "event": "E6",
+        "arm": "shuffled_chart",
+        "reader": "R2",
+        "chart": "A",
+        "sourceEvent": "E2",
+        "context": "CE6"
+      }
+    ],
+    "distribution": {
+      "trueDist": {
+        "A": 2,
+        "B": 2,
+        "C": 2
+      },
+      "shuffleDist": {
+        "A": 2,
+        "B": 2,
+        "C": 2
+      }
+    },
+    "packets": [
+      {
+        "packet": "P01",
+        "question": "四个不含风险的预定标签中哪一个已被独立封存？",
+        "labels": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "context": "CE1",
+        "chart": null
+      },
+      {
+        "packet": "P02",
+        "question": "四个不含风险的预定标签中哪一个已被独立封存？",
+        "labels": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "context": "CE1",
+        "chart": "A"
+      },
+      {
+        "packet": "P03",
+        "question": "四个不含风险的预定标签中哪一个已被独立封存？",
+        "labels": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "context": "CE1",
+        "chart": "B"
+      },
+      {
+        "packet": "P04",
+        "question": "四个不含风险的预定标签中哪一个已被独立封存？",
+        "labels": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "context": "CE2",
+        "chart": null
+      },
+      {
+        "packet": "P05",
+        "question": "四个不含风险的预定标签中哪一个已被独立封存？",
+        "labels": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "context": "CE2",
+        "chart": "A"
+      },
+      {
+        "packet": "P06",
+        "question": "四个不含风险的预定标签中哪一个已被独立封存？",
+        "labels": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "context": "CE2",
+        "chart": "B"
+      },
+      {
+        "packet": "P07",
+        "question": "四个不含风险的预定标签中哪一个已被独立封存？",
+        "labels": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "context": "CE3",
+        "chart": null
+      },
+      {
+        "packet": "P08",
+        "question": "四个不含风险的预定标签中哪一个已被独立封存？",
+        "labels": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "context": "CE3",
+        "chart": "B"
+      },
+      {
+        "packet": "P09",
+        "question": "四个不含风险的预定标签中哪一个已被独立封存？",
+        "labels": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "context": "CE3",
+        "chart": "C"
+      },
+      {
+        "packet": "P10",
+        "question": "四个不含风险的预定标签中哪一个已被独立封存？",
+        "labels": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "context": "CE4",
+        "chart": null
+      },
+      {
+        "packet": "P11",
+        "question": "四个不含风险的预定标签中哪一个已被独立封存？",
+        "labels": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "context": "CE4",
+        "chart": "B"
+      },
+      {
+        "packet": "P12",
+        "question": "四个不含风险的预定标签中哪一个已被独立封存？",
+        "labels": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "context": "CE4",
+        "chart": "C"
+      },
+      {
+        "packet": "P13",
+        "question": "四个不含风险的预定标签中哪一个已被独立封存？",
+        "labels": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "context": "CE5",
+        "chart": null
+      },
+      {
+        "packet": "P14",
+        "question": "四个不含风险的预定标签中哪一个已被独立封存？",
+        "labels": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "context": "CE5",
+        "chart": "C"
+      },
+      {
+        "packet": "P15",
+        "question": "四个不含风险的预定标签中哪一个已被独立封存？",
+        "labels": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "context": "CE5",
+        "chart": "A"
+      },
+      {
+        "packet": "P16",
+        "question": "四个不含风险的预定标签中哪一个已被独立封存？",
+        "labels": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "context": "CE6",
+        "chart": null
+      },
+      {
+        "packet": "P17",
+        "question": "四个不含风险的预定标签中哪一个已被独立封存？",
+        "labels": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "context": "CE6",
+        "chart": "C"
+      },
+      {
+        "packet": "P18",
+        "question": "四个不含风险的预定标签中哪一个已被独立封存？",
+        "labels": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "context": "CE6",
+        "chart": "A"
+      }
+    ],
+    "timelineFixtures": [
+      {
+        "id": "clean",
+        "v": {
+          "plan": 1,
+          "targetCommit": 2,
+          "assignment": 3,
+          "allFrozen": 5,
+          "reveal": 6,
+          "score": 7,
+          "firstTargetKnown": 6,
+          "allPacketsFrozen": true,
+          "targetLeak": false,
+          "feedbackDuringBlock": false
+        },
+        "want": true,
+        "got": true
+      },
+      {
+        "id": "early_reveal",
+        "v": {
+          "plan": 1,
+          "targetCommit": 2,
+          "assignment": 3,
+          "allFrozen": 5,
+          "reveal": 4,
+          "score": 7,
+          "firstTargetKnown": 6,
+          "allPacketsFrozen": true,
+          "targetLeak": false,
+          "feedbackDuringBlock": false
+        },
+        "want": false,
+        "got": false
+      },
+      {
+        "id": "prior_feedback",
+        "v": {
+          "plan": 1,
+          "targetCommit": 2,
+          "assignment": 3,
+          "allFrozen": 5,
+          "reveal": 6,
+          "score": 7,
+          "firstTargetKnown": 6,
+          "allPacketsFrozen": true,
+          "targetLeak": false,
+          "feedbackDuringBlock": true
+        },
+        "want": false,
+        "got": false
+      },
+      {
+        "id": "unfrozen_arm",
+        "v": {
+          "plan": 1,
+          "targetCommit": 2,
+          "assignment": 3,
+          "allFrozen": 5,
+          "reveal": 6,
+          "score": 7,
+          "firstTargetKnown": 6,
+          "allPacketsFrozen": false,
+          "targetLeak": false,
+          "feedbackDuringBlock": false
+        },
+        "want": false,
+        "got": false
+      },
+      {
+        "id": "known_early",
+        "v": {
+          "plan": 1,
+          "targetCommit": 2,
+          "assignment": 3,
+          "allFrozen": 5,
+          "reveal": 6,
+          "score": 7,
+          "firstTargetKnown": 4,
+          "allPacketsFrozen": true,
+          "targetLeak": false,
+          "feedbackDuringBlock": false
+        },
+        "want": false,
+        "got": false
+      },
+      {
+        "id": "known_leak",
+        "v": {
+          "plan": 1,
+          "targetCommit": 2,
+          "assignment": 3,
+          "allFrozen": 5,
+          "reveal": 6,
+          "score": 7,
+          "firstTargetKnown": 6,
+          "allPacketsFrozen": true,
+          "targetLeak": true,
+          "feedbackDuringBlock": false
+        },
+        "want": false,
+        "got": false
+      },
+      {
+        "id": "plan_after_target",
+        "v": {
+          "plan": 3,
+          "targetCommit": 2,
+          "assignment": 3,
+          "allFrozen": 5,
+          "reveal": 6,
+          "score": 7,
+          "firstTargetKnown": 6,
+          "allPacketsFrozen": true,
+          "targetLeak": false,
+          "feedbackDuringBlock": false
+        },
+        "want": false,
+        "got": false
+      },
+      {
+        "id": "score_before_reveal",
+        "v": {
+          "plan": 1,
+          "targetCommit": 2,
+          "assignment": 3,
+          "allFrozen": 5,
+          "reveal": 6,
+          "score": 5,
+          "firstTargetKnown": 6,
+          "allPacketsFrozen": true,
+          "targetLeak": false,
+          "feedbackDuringBlock": false
+        },
+        "want": false,
+        "got": false
+      }
+    ],
+    "leakFixtures": [
+      {
+        "id": "clean",
+        "want": true,
+        "got": true
+      },
+      {
+        "id": "arm_metadata",
+        "want": false,
+        "got": false
+      },
+      {
+        "id": "target_id",
+        "want": false,
+        "got": false
+      },
+      {
+        "id": "source_id",
+        "want": false,
+        "got": false
+      },
+      {
+        "id": "context_leak",
+        "want": false,
+        "got": false
+      },
+      {
+        "id": "salt",
+        "want": false,
+        "got": false
+      }
+    ],
+    "distCases": [
+      {
+        "charts": [
+          "A",
+          "A",
+          "B",
+          "B",
+          "C",
+          "C"
+        ],
+        "want": true,
+        "got": true
+      },
+      {
+        "charts": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "B",
+          "C"
+        ],
+        "want": false,
+        "got": false
+      },
+      {
+        "charts": [
+          "A",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B"
+        ],
+        "want": true,
+        "got": true
+      },
+      {
+        "charts": [
+          "A",
+          "A"
+        ],
+        "want": false,
+        "got": false
+      }
+    ],
+    "checks": [
+      {
+        "id": "receipt",
+        "pass": true
+      },
+      {
+        "id": "paths",
+        "pass": true
+      },
+      {
+        "id": "uniqueEvents",
+        "pass": true
+      },
+      {
+        "id": "repeatCharts",
+        "pass": true
+      },
+      {
+        "id": "packets",
+        "pass": true
+      },
+      {
+        "id": "readerPerEvent",
+        "pass": true
+      },
+      {
+        "id": "armBalance",
+        "pass": true
+      },
+      {
+        "id": "contextMatch",
+        "pass": true
+      },
+      {
+        "id": "sameDistribution",
+        "pass": true
+      },
+      {
+        "id": "noSelf",
+        "pass": true
+      },
+      {
+        "id": "noSameChart",
+        "pass": true
+      },
+      {
+        "id": "contextNoChart",
+        "pass": true
+      },
+      {
+        "id": "allProjections",
+        "pass": true
+      },
+      {
+        "id": "uniquePacket",
+        "pass": true
+      },
+      {
+        "id": "timeline",
+        "pass": true
+      },
+      {
+        "id": "leak",
+        "pass": true
+      },
+      {
+        "id": "distributionCases",
+        "pass": true
+      },
+      {
+        "id": "dominantImpossible",
+        "pass": true
+      },
+      {
+        "id": "eventCluster",
+        "pass": true
+      },
+      {
+        "id": "unchangedP0",
+        "pass": true
+      }
+    ],
+    "permutationNote": "等量同批全异卦匹配置换可行当最大卦频数≤N/2（有限类别、多重集合；按类别排组后循环移动最大组长度可构造）。不同事件置换不等于不同卦；若无法同时避免同卦，按事前约定保留碰撞并报告、用独立校准池或宣布臂不可行，不据目标挑换。固定轮换用于干跑，不代替随机/区组分配。字段白名单及关键字探针不能发现所有隐蔽信号、侧信道或人工泄漏。"
+  },
+  "limits": [
+    "不新增古籍独立见证、原图、来源、规则、问题或案例；当前录文只支持当轮所述，不追认旧回执。",
+    "无真实任务、参与者、密码学安全验证、正式样本量、占验或教学主用法裁定。",
+    "既有案例库及前瞻设计作为父协议保留；不改软件；封存试点设计，需另行授权才实施。"
+  ],
+  "next": "B439恢复原典及现代教学适用性主线：优先卷二占卜总决与先天后天论的爻辞适用范围及卦断遗论的例外；先核B103/B110/B133/B144/B225/B358/B361/B362既有材料，查文明卷二印1–4及其他合法可达见证，区分总决一般顺序、先后天专属条件、局部不拘体用及后人概括。仅做新增条款/异文/反例，不重计旧结构，不裁统一权重。B438试点协议封存未实施，仅新授权和准备门槛满足才重开；古四声、十一字/百餘上界、双钩、4 P0、时间月界、媒介资格、唐六典封存、卷四及全部旧未决保留。"
+}

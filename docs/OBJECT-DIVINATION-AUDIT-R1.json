@@ -1,0 +1,190 @@
+{
+  "schema": "meihua-object-divination-scope-r1",
+  "sources": [
+    "MH-S-0004",
+    "MH-S-0006"
+  ],
+  "new_text_pages_1based": [
+    104,
+    105,
+    110,
+    112,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    127,
+    133,
+    134,
+    135,
+    137,
+    138,
+    139
+  ],
+  "new_diagram_pages_1based": [
+    103
+  ],
+  "new_nontext_pages_1based": [
+    102
+  ],
+  "rechecked_pages_1based": [
+    126,
+    132,
+    136
+  ],
+  "scope": "文明本卷三印页1–37的缺页补核；印页1八卦方位图；印页2–37正文累计覆盖（部分继承）；卷三末尚未确定。录文卷三相关段落本轮核。非逐字校勘。",
+  "role_scope": [
+    {
+      "section": "占物类例",
+      "printed": "22–24",
+      "physical": "124–126",
+      "summary": "爻辞、八卦类象、体用关系、互卦物数与旺衰分开；同一生克关系用于物品属性而非人事吉凶。"
+    },
+    {
+      "section": "物数为体诀",
+      "printed": 24,
+      "physical": 126,
+      "summary": "观物不局限常规体卦，卦多者亦可取体；阳爻多刚、阴爻多柔。卦多之计数范围、同票、五行合并、重卦重复未明。"
+    },
+    {
+      "section": "观物看变爻为主",
+      "printed": 24,
+      "physical": 126,
+      "summary": "取变卦主观物；乾经卦初、二、三爻变化三例，不能直接推广六爻取体。"
+    },
+    {
+      "section": "观物克应法、观物趣时诀",
+      "printed": 25,
+      "physical": 127,
+      "summary": "外应形态与季节解释，预先限定候选及时间窗口以避免结果后取象。"
+    },
+    {
+      "section": "论事十大应",
+      "printed": "30–31",
+      "physical": "132–133",
+      "summary": "十条起始行、立、坐、卧、擔、券（字形待校）、策头、跌足、喜、怒；内容涉及官讼、财、疾病等。与卷二十一类、卷三占卜十应诀分开；不是已证实的判断规则。"
+    }
+  ],
+  "formal": {
+    "trigram_change_checks": [
+      {
+        "input": "乾",
+        "line": 1,
+        "expected": "巽",
+        "actual": "巽"
+      },
+      {
+        "input": "乾",
+        "line": 2,
+        "expected": "离",
+        "actual": "离"
+      },
+      {
+        "input": "乾",
+        "line": 3,
+        "expected": "兑",
+        "actual": "兑"
+      }
+    ],
+    "object_case_diagnostics": [
+      {
+        "title": "笼盛物",
+        "up": "坤",
+        "lo": "乾",
+        "m": 1,
+        "body": "坤",
+        "mutualUpper": "震",
+        "mutualLower": "兑",
+        "changedUpper": "坤",
+        "changedLower": "巽",
+        "changedUse": "巽",
+        "expectedChanged": [
+          "坤",
+          "巽"
+        ],
+        "expectedMutual": [
+          "震",
+          "兑"
+        ]
+      },
+      {
+        "title": "钟覆物",
+        "up": "离",
+        "lo": "巽",
+        "m": 6,
+        "body": "巽",
+        "mutualUpper": "兑",
+        "mutualLower": "乾",
+        "changedUpper": "震",
+        "changedLower": "巽",
+        "changedUse": "震",
+        "expectedChanged": [
+          "震",
+          "巽"
+        ],
+        "expectedMutual": [
+          "兑",
+          "乾"
+        ]
+      }
+    ],
+    "mode_sensitivity": {
+      "scope": "普通互卦、单动爻384输入；研究者构造的两种计数范围，不是古籍明定规则；五行合并，六位置含变卦未动一侧，五位置不重复该侧；取众数只作敏感性检验，不作为取体规则",
+      "counts": {
+        "inputs": 384,
+        "six_unique": 282,
+        "five_unique": 256,
+        "six_ties": 102,
+        "five_ties": 128,
+        "mode_sets_differ": 206,
+        "six_unique_differs_from_body": 36,
+        "five_unique_differs_from_body": 114
+      },
+      "counter": {
+        "up": "乾",
+        "lo": "兑",
+        "m": 2,
+        "body": "乾",
+        "mutualUpper": "巽",
+        "mutualLower": "离",
+        "changedUpper": "乾",
+        "changedLower": "震",
+        "changedUse": "震",
+        "six": [
+          "金",
+          "金",
+          "木",
+          "火",
+          "金",
+          "木"
+        ],
+        "five": [
+          "金",
+          "金",
+          "木",
+          "火",
+          "木"
+        ],
+        "six_modes": [
+          "金"
+        ],
+        "five_modes": [
+          "木",
+          "金"
+        ]
+      }
+    }
+  },
+  "unresolved": [
+    "独立版本未取得",
+    "卦多计数边界与并列",
+    "卷三卦应剩余页",
+    "观物外应与卦象优先级",
+    "射覆独立效验；历史叙事不作实证"
+  ]
+}

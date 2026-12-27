@@ -1,0 +1,92 @@
+{
+  "schema": "MH-TANG-TIME-SCAN-AND-OKAYAMA-CATALOG-B661",
+  "batch": "B661",
+  "summary": "B661基线e2925a16db9b25214b29a5c130006bd32dff5f61/tree 0844475b6acc2902bc0fa3b11518645944e017ff，双CI50521985313/50521985366 success、job155889174146实际读取R3/R4与分页回执；全树未截断、PR0、1393路径无缺失、1662来源、89开放、四P0，NEXT当前前缀和历史边界匹配。启动一次误回显Q0064全部进展字段，立即改精确白名单，不宣称CHAT稳定。定向核旧0072/0091/1039/1044/1098及1661/1662。新获1663唐会要馆藏扫描提取层印284、1664唐六典率更寺扫描提取层PDF49，两截图均失败，原页0；同事件不重算独立证据，百刻折14.4现代分钟仅等长1440分钟日假设，非实测误差或地方真太阳时。按B660队列转版本馆目，1665冈山县立馆直目确认1668中野是誰、上下二册及两个册号、馆内利用；NDL聚合关联旧0221京都CiNii记录，不能把刊记/尺寸/藏印无条件分配给冈山，两个册号不是两版本。东京大学青洲本0980旧馆目复读不重计。新增3入口（2提取、1直目），6项条件算术PASS，Q0001/0064/0065增证不关闭。未改正式规则、软件、真实案例、私人资料或他仓；完整历史NEXT机器继承，未逐条语义审阅。",
+  "next": "B662按B660七域队列转Q0073/0074域外传承或Q0077策轨源流新证入口，避免重复已登记馆目及失败截图；冈山1668本仅待合法正文、刊记及册号级核对，NTUL唐会要和NAJDA唐六典原页待新访问入口，不反复试探；Q0001/0005、Q0064–0066四P0及全部B660未决继续保留，广度优先。Q0089待前瞻样本及伦理设计，软件冻结不变。",
+  "baseline": {
+    "head": "e2925a16db9b25214b29a5c130006bd32dff5f61",
+    "tree": "0844475b6acc2902bc0fa3b11518645944e017ff",
+    "ci": [
+      50521985313,
+      50521985366
+    ],
+    "recovery_job": 155889174146,
+    "paths": 1393,
+    "source_count": 1662,
+    "open": 89,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "sources": [
+    "MH-S-1663",
+    "MH-S-1664",
+    "MH-S-1665"
+  ],
+  "rechecked": [
+    "MH-S-0221",
+    "MH-S-0980",
+    "MH-S-1661",
+    "MH-S-1662"
+  ],
+  "findings": [
+    {
+      "domain": "time",
+      "evidence": "1663 scan extraction, 1664 scan extraction; both screenshots inaccessible",
+      "boundary": "No page visual verification, no measured relay delay, no divination time policy; 100 ke per day is a specified division, not evidence of uniform real clock rate."
+    },
+    {
+      "domain": "bibliography",
+      "evidence": "Okayama holding institution title code 1009810225577; two volume-level identifiers; NDL aggregator and existing CiNii Kyoto record",
+      "boundary": "No original page, no proof of authorship, independent edition, or identity of Kyoto and Okayama copies."
+    }
+  ],
+  "checks": [
+    {
+      "name": "百刻條件折算",
+      "actual": 14.4,
+      "expected": 14.4,
+      "pass": true
+    },
+    {
+      "name": "冬至晝夜總刻",
+      "actual": 100,
+      "expected": 100,
+      "pass": true
+    },
+    {
+      "name": "夏至晝夜總刻",
+      "actual": 100,
+      "expected": 100,
+      "pass": true
+    },
+    {
+      "name": "二分晝夜總刻",
+      "actual": 100,
+      "expected": 100,
+      "pass": true
+    },
+    {
+      "name": "等長日條件下冬至晝刻分鐘",
+      "actual": 576,
+      "expected": 576,
+      "pass": true
+    },
+    {
+      "name": "等長日條件下夏至晝刻分鐘",
+      "actual": 864,
+      "expected": 864,
+      "pass": true
+    }
+  ],
+  "limits": [
+    "原頁0",
+    "不裁傳播機制及時支政策",
+    "歷史義務未逐項語義核讀",
+    "一次過寬問題進展回顯；不認定CHAT穩定"
+  ],
+  "rollback": "仅回退B661增量；保留基线历史。"
+}

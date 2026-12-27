@@ -1,0 +1,426 @@
+{
+  "schema": "MH-LUOSHU-TERNARY-ROTATION-NINE-PALACE-V1",
+  "date": "2026-12-26",
+  "baseline": {
+    "head": "f6c70c530e07e005af8300eda68741b810b893b5",
+    "tree": "4b4086ecfc926520fee760a5db6085283aa9e642",
+    "ci": [
+      51952771611,
+      51952771354
+    ],
+    "last_completed": "B951",
+    "pending": "B952",
+    "recovery": "unchanged R1, exact preceding workflows confirmed success; no local script run"
+  },
+  "source_counts": {
+    "before": 2554,
+    "after": 2561,
+    "new_ids": [
+      "MH-S-2555",
+      "MH-S-2556",
+      "MH-S-2557",
+      "MH-S-2558",
+      "MH-S-2559",
+      "MH-S-2560",
+      "MH-S-2561"
+    ]
+  },
+  "prior_research": [
+    "B521",
+    "B680 normal 3x3 enumeration 9! and 8 squares",
+    "B723 Han Bangqi nine-palace before pairing",
+    "RGB cube",
+    "Hetu cube"
+  ],
+  "prior_source_rechecked": [
+    {
+      "id": "MH-S-1832",
+      "ref": "turn460571view0",
+      "scope": "L180–204; L252–275; electronic transcription only"
+    }
+  ],
+  "math": {
+    "construction": "odd m; centered screen coordinates x,y; h=(m-1)/2; a=(h+x-y) mod m; b=(h-x-y) mod m; n=ma+b+1; clockwise (-y,x) gives a'=b,b'=m-1-a; n'=mn mod(m^2+1)",
+    "tests": [
+      {
+        "m": 3,
+        "distinct": 9,
+        "magic": true,
+        "rotate": true,
+        "opposite": true,
+        "center": 5,
+        "K": 15
+      },
+      {
+        "m": 5,
+        "distinct": 25,
+        "magic": true,
+        "rotate": true,
+        "opposite": true,
+        "center": 13,
+        "K": 65
+      },
+      {
+        "m": 7,
+        "distinct": 49,
+        "magic": true,
+        "rotate": true,
+        "opposite": true,
+        "center": 25,
+        "K": 175
+      },
+      {
+        "m": 9,
+        "distinct": 81,
+        "magic": true,
+        "rotate": true,
+        "opposite": true,
+        "center": 41,
+        "K": 369
+      },
+      {
+        "m": 11,
+        "distinct": 121,
+        "magic": true,
+        "rotate": true,
+        "opposite": true,
+        "center": 61,
+        "K": 671
+      },
+      {
+        "m": 13,
+        "distinct": 169,
+        "magic": true,
+        "rotate": true,
+        "opposite": true,
+        "center": 85,
+        "K": 1105
+      },
+      {
+        "m": 15,
+        "distinct": 225,
+        "magic": true,
+        "rotate": true,
+        "opposite": true,
+        "center": 113,
+        "K": 1695
+      },
+      {
+        "m": 17,
+        "distinct": 289,
+        "magic": true,
+        "rotate": true,
+        "opposite": true,
+        "center": 145,
+        "K": 2465
+      },
+      {
+        "m": 19,
+        "distinct": 361,
+        "magic": true,
+        "rotate": true,
+        "opposite": true,
+        "center": 181,
+        "K": 3439
+      },
+      {
+        "m": 21,
+        "distinct": 441,
+        "magic": true,
+        "rotate": true,
+        "opposite": true,
+        "center": 221,
+        "K": 4641
+      },
+      {
+        "m": 23,
+        "distinct": 529,
+        "magic": true,
+        "rotate": true,
+        "opposite": true,
+        "center": 265,
+        "K": 6095
+      },
+      {
+        "m": 25,
+        "distinct": 625,
+        "magic": true,
+        "rotate": true,
+        "opposite": true,
+        "center": 313,
+        "K": 7825
+      },
+      {
+        "m": 27,
+        "distinct": 729,
+        "magic": true,
+        "rotate": true,
+        "opposite": true,
+        "center": 365,
+        "K": 9855
+      },
+      {
+        "m": 29,
+        "distinct": 841,
+        "magic": true,
+        "rotate": true,
+        "opposite": true,
+        "center": 421,
+        "K": 12209
+      },
+      {
+        "m": 31,
+        "distinct": 961,
+        "magic": true,
+        "rotate": true,
+        "opposite": true,
+        "center": 481,
+        "K": 14911
+      },
+      {
+        "m": 33,
+        "distinct": 1089,
+        "magic": true,
+        "rotate": true,
+        "opposite": true,
+        "center": 545,
+        "K": 17985
+      }
+    ],
+    "example5": [
+      [
+        12,
+        16,
+        25,
+        4,
+        8
+      ],
+      [
+        6,
+        15,
+        19,
+        23,
+        2
+      ],
+      [
+        5,
+        9,
+        13,
+        17,
+        21
+      ],
+      [
+        24,
+        3,
+        7,
+        11,
+        20
+      ],
+      [
+        18,
+        22,
+        1,
+        10,
+        14
+      ]
+    ],
+    "counterexample5": [
+      [
+        25,
+        6,
+        17,
+        3,
+        14
+      ],
+      [
+        2,
+        13,
+        24,
+        10,
+        16
+      ],
+      [
+        9,
+        20,
+        1,
+        12,
+        23
+      ],
+      [
+        11,
+        22,
+        8,
+        19,
+        5
+      ],
+      [
+        18,
+        4,
+        15,
+        21,
+        7
+      ]
+    ],
+    "counterVerification": {
+      "m": 5,
+      "distinct": 25,
+      "magic": true,
+      "rotate": false,
+      "opposite": false,
+      "center": 1,
+      "K": 65
+    },
+    "graph": {
+      "commutes": true,
+      "orbit": [
+        {
+          "k": 0,
+          "l": 0,
+          "n": 1
+        },
+        {
+          "k": 0,
+          "l": 1,
+          "n": 6
+        },
+        {
+          "k": 1,
+          "l": 0,
+          "n": 3
+        },
+        {
+          "k": 1,
+          "l": 1,
+          "n": 8
+        },
+        {
+          "k": 2,
+          "l": 0,
+          "n": 9
+        },
+        {
+          "k": 2,
+          "l": 1,
+          "n": 4
+        },
+        {
+          "k": 3,
+          "l": 0,
+          "n": 7
+        },
+        {
+          "k": 3,
+          "l": 1,
+          "n": 2
+        }
+      ],
+      "centerOrbit": [
+        0,
+        5
+      ],
+      "loShuEdges": [
+        "1-3",
+        "1-6",
+        "2-6",
+        "2-7",
+        "3-9",
+        "3-8",
+        "2-4",
+        "4-9",
+        "6-8",
+        "1-7",
+        "4-8",
+        "7-9"
+      ],
+      "heTuEdges": [
+        "1-3",
+        "1-6",
+        "6-8",
+        "2-3",
+        "3-8",
+        "7-8",
+        "2-4",
+        "2-7",
+        "7-9",
+        "1-4",
+        "4-9",
+        "6-9"
+      ],
+      "shared": [
+        "1-3",
+        "1-6",
+        "2-7",
+        "3-8",
+        "2-4",
+        "4-9",
+        "6-8",
+        "7-9"
+      ]
+    },
+    "timeline": [
+      {
+        "palace": 1,
+        "length": 46,
+        "start": 0,
+        "end": 46
+      },
+      {
+        "palace": 8,
+        "length": 46,
+        "start": 46,
+        "end": 92
+      },
+      {
+        "palace": 3,
+        "length": 46,
+        "start": 92,
+        "end": 138
+      },
+      {
+        "palace": 4,
+        "length": 45,
+        "start": 138,
+        "end": 183
+      },
+      {
+        "palace": 9,
+        "length": 46,
+        "start": 183,
+        "end": 229
+      },
+      {
+        "palace": 2,
+        "length": 46,
+        "start": 229,
+        "end": 275
+      },
+      {
+        "palace": 7,
+        "length": 46,
+        "start": 275,
+        "end": 321
+      },
+      {
+        "palace": 6,
+        "length": 45,
+        "start": 321,
+        "end": 366
+      }
+    ],
+    "idealAnnualDays": 366,
+    "dayCycle": 9,
+    "idealJointPeriodDays": 1098
+  },
+  "limits": {
+    "new_ancient_original_images": 0,
+    "new_meihua_witnesses": 0,
+    "new_cases": 0,
+    "new_rules": 0,
+    "new_primary_package_page_coverage": 0,
+    "physical_higher_dimension_verified": false,
+    "actual_historical_calendar_reconstructed": false,
+    "artifact_original_inspected": false,
+    "video_source_unidentified": true
+  },
+  "report": "docs/research/Q0029-Q0064-Q0082-Q0085-LUOSHU-TERNARY-ROTATION-AND-NINE-PALACE-20261226.md"
+}

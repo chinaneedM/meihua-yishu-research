@@ -1,0 +1,149 @@
+{
+  "schema": "meihua-joseon-dating-correction-and-cross-tradition-b503",
+  "date": "2026-12-16",
+  "prior": {
+    "head": "98996212b22ba7ebaf2cfea0deec46d091a1f2fd",
+    "tree": "4326856ea2b70823b380241f0b9251476e6d4975",
+    "ci": [
+      49715738904,
+      49715739025
+    ],
+    "recovery_job": 153146879941,
+    "receipt": {
+      "next_sha256": "3caaf3baaea0e81613eab1db2c35e51bb8ee39c9f76b6ed66c83880b796ef05e",
+      "next_codepoints": 64702,
+      "paths": 1077,
+      "scope": "PATH_IDENTITY_LEDGER_COUNTS_AND_NEXT_DIGEST_ONLY"
+    }
+  },
+  "dependencies": [
+    "B466",
+    "B477",
+    "B478",
+    "B502"
+  ],
+  "correction": "B502证据核验：当前可见前轮工具记录缺外部web回执，故不追认其两幅文明书影或其他取证计数。本轮确实重新打开藏书阁两个馆目，证实主要著录字段，未重新取得文明书影；不以双CI代替外部证据。B502对PC9C-2两个日期字段的‘冲突’应更谨慎：壬乱以前与1591—未详可有重叠，不能断两者必矛盾，刊年仍未核。",
+  "summary": "B503实际取得韩国藏书阁PC9C-2、K3-430两馆目，后者L57/60标1454端宗5，L89标景泰5；官方端宗实录L108、147、153证1454为端宗2、景泰5，追加明确馆目纪年勘误，保留原字段，不推现存抄年。PC9C-2标壬乱以前、1591—未详及1454序，首末影像标识L78可定位但不等可访问。两MF-PDF官方链接实际失败，不重试、不猜原图URL。1430世宗实录汉文L135–136明分欄江綱、觀梅數，韩译L124连排江綱觀梅數，属B477/478已知问题，本轮复核不重计。1430题名先于1454序纪年24年，仅两年份相减，不证明同一正文、首次传入、作者或全书成书。CiNii 1680本为既有MH-S-0003的馆目互证，序末录景秦甲戌，保留著录字形差不裁原字；不另计。实际复核经国大典诸科L305及取才L320–327，均未列观梅数；取才与科试是不同书目，不能由未列断全面撤除或未用；藏书阁解题称法典后退出，与实录词条称列入法典相抵，词条1866/1886、3卷/5卷旧内部差异再核，均待原叶与版次。新增两来源为1454官方纪年核对及2025欄江網论文元数据/参考文献；后者引用1430书目分列两题，可作跨天问八字、大六壬、梅花研究线索，不证栏江纲与今本同一、术法同源或传承。李水东2016观梅数论文摘要与实录词条同作者，不能当两个独立作者论证；未通读全文。",
+  "evidence": {
+    "catalogs": [
+      "turn608396view1 L29–97",
+      "turn608396view2 L29–78",
+      "turn465465view1 L114–190"
+    ],
+    "chronology": [
+      "turn465465view0 L108–110,147–153",
+      "turn802530view0 L135–138",
+      "turn465465view5 L124"
+    ],
+    "law": [
+      "turn392330view2 L305–306",
+      "turn926044view0 L320–327"
+    ],
+    "secondary": [
+      "turn610401view1 L92–100",
+      "turn802530view1 L20–26,41–59",
+      "turn608396view3 L34–65",
+      "turn392330view1 L80–103",
+      "turn123674view0 L129–138"
+    ],
+    "failed": [
+      "turn465465view3 K3-430 MF-PDF",
+      "turn465465view4 PC9C-2 MF-PDF",
+      "turn465465view2 易学网序文"
+    ],
+    "images": []
+  },
+  "chronology": [
+    {
+      "kind": "official_record",
+      "year": 1430,
+      "claim": "取才书目获准",
+      "text": "觀梅數",
+      "scope": "题名非全文"
+    },
+    {
+      "kind": "preface_catalog",
+      "year": 1454,
+      "claim": "刘剡序纪年",
+      "scope": "馆目载录，原页未核"
+    },
+    {
+      "kind": "date_crosscheck",
+      "year": 1454,
+      "claim": "端宗二年、景泰五年",
+      "scope": "纠目录，不推抄年"
+    },
+    {
+      "kind": "catalog",
+      "year": 1680,
+      "claim": "延宝八年刊本",
+      "scope": "馆目，序文不等刊年"
+    }
+  ],
+  "checks": [
+    {
+      "name": "bindings",
+      "pass": true
+    },
+    {
+      "name": "tree complete",
+      "pass": true
+    },
+    {
+      "name": "old paths present",
+      "pass": true
+    },
+    {
+      "name": "new paths absent",
+      "pass": true
+    },
+    {
+      "name": "paths unique",
+      "pass": true
+    },
+    {
+      "name": "NEXT preserved",
+      "pass": true
+    },
+    {
+      "name": "source IDs unique",
+      "pass": true
+    },
+    {
+      "name": "80 open",
+      "pass": true
+    },
+    {
+      "name": "P0 preserved",
+      "pass": true
+    },
+    {
+      "name": "software unchanged",
+      "pass": true
+    },
+    {
+      "name": "cases untouched",
+      "pass": true
+    },
+    {
+      "name": "date interval",
+      "pass": true
+    },
+    {
+      "name": "no image claims",
+      "pass": true
+    },
+    {
+      "name": "new URLs distinct",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "本轮原页0；仅官方录文、馆目、现代摘要及参考文献。",
+    "1430及1454题名关联尚未证正文同一；不能确定作者、抄年、刊年及直接传播链。",
+    "论文参考文献转引官方史料非新增独立古证；未通读全文。",
+    "完整NEXT工具层取得保留，未人工逐条复读全部旧任务或独立重算摘要；不作上下文稳定验收。",
+    "未改软件、私人书稿、案例或其他仓。"
+  ],
+  "next": "B504阶段收束朝鲜馆目支线：两藏书阁MF-PDF、1454序原页、1430实录原叶及经国大典版次需新合法入口再重开；不反复访问已失败链接。回到D/E/G高影响核心术理条件及可复算反例，或有新证的早期版本；跨术数只登记公开书目关联，不修改他库、不移植断法。保留完整旧NEXT、80开放、四P0、软件冻结与私人边界。"
+}

@@ -1,0 +1,149 @@
+{
+  "schema": "meihua-research-audit-b737",
+  "batch": "B737",
+  "date": "2026-12-21",
+  "prior": {
+    "head": "a5d607cc2e9187c60fb195682fea8519a2d5e9f9",
+    "tree": "20a9595f59185da4ae49fa7f6bb18bdc94941114",
+    "ci": [
+      50652840053,
+      50652840075
+    ],
+    "recovery_job": 156298053146
+  },
+  "evidence": [
+    {
+      "id": "MH-S-1870",
+      "title": "张理《易像图说内篇》LSDZ0155卷二数字录文及四象生八卦局部图像",
+      "url": "https://www.shidianguji.com/book/LSDZ0155/chapter/1m4nc6v1b47wp",
+      "locator": "turn351709view0 L24–51,65–71；turn982461view1 图3",
+      "assessment": "实际核读图3：八卦成列题、天在上地在下、太极中央、上方文字倒向而下方文字正向、上下分枝及相交曲线可辨；个别细小字与边缘残缺，不据之完整判定逐爻顺序。与文字仰而反观、俯而顺察互证。局部图像非元刻完整页，版本独立性未定。",
+      "kind": "classical_transcription_and_image",
+      "image_verified": true
+    },
+    {
+      "id": "MH-S-1871",
+      "title": "张理《易象图说内篇》DZ0161卷中数字录文",
+      "url": "https://www.shidianguji.com/book/DZ0161/chapter/1kxsa4xx9smxw",
+      "locator": "turn351709view1 L19–46,52–57",
+      "assessment": "复核四象上下相生、反观正观及后天五行定方；六十四卦上下体动静另有陈述，待分层核算。OCR多误，不以缺字补造，不作为独立思想来源。",
+      "kind": "classical_transcription",
+      "image_verified": false
+    },
+    {
+      "id": "MH-S-1868",
+      "locator": "turn324865view0 L20–34,49–65；turn657736view1 图2；turn657736view0 图3失败",
+      "assessment": "图2可见阳仪上、阴仪下，太阳少阴文字倒向，少阳太阴正向，四象向中土交叉；图3直链仍失败，已从MH-S-1870取得替代局部图。文字明言天仰反观地俯顺察、中四反观旁四正观。"
+    },
+    {
+      "id": "MH-S-1867",
+      "locator": "turn324865view1 L18–30；turn657736view2 图4失败",
+      "assessment": "核四交与蒋师文明确调位、生成数动静；四交整页未获。"
+    },
+    {
+      "id": "MH-S-1865",
+      "locator": "turn982461view0 L531–605；turn812350view0 PDF零基26页截图失败",
+      "assessment": "现代论文提取文本复述先后天图式；机器图像描述与正文不一致处不作为图证，实际截图失败。"
+    }
+  ],
+  "model": {
+    "type": "bounded identifiability test of B736 candidate triples",
+    "positions": [
+      "南",
+      "西南",
+      "西",
+      "西北",
+      "北",
+      "东北",
+      "东",
+      "东南"
+    ],
+    "triples": {
+      "南": [
+        2,
+        7,
+        4
+      ],
+      "东": [
+        2,
+        8,
+        3
+      ],
+      "北": [
+        3,
+        6,
+        1
+      ],
+      "西": [
+        4,
+        9,
+        1
+      ],
+      "东南": [
+        7,
+        4,
+        8
+      ],
+      "东北": [
+        8,
+        2,
+        6
+      ],
+      "西北": [
+        9,
+        3,
+        6
+      ],
+      "西南": [
+        7,
+        1,
+        9
+      ]
+    },
+    "encoding": "odd=solid, even=broken, read listed permuted triple top-to-bottom; convert to bottom-first binary",
+    "partialConstraint": {
+      "南": "坎",
+      "北": "离",
+      "西南": "乾",
+      "东北": "坤",
+      "status": "modern operationalization of Jiang repositioning commentary, not independently established complete starting map"
+    },
+    "global": {
+      "total": 6,
+      "allEight": 6,
+      "partial": 2,
+      "exactB736": 1
+    },
+    "group": {
+      "total": 36,
+      "allEight": 6,
+      "distinctOutputs": 6,
+      "partial": 2,
+      "exactB736": 1
+    },
+    "local": {
+      "total": 1679616,
+      "allEight": 82944,
+      "distinctOutputs": 36,
+      "partial": 9216,
+      "exactB736": 2304,
+      "exactPost": 0
+    },
+    "counterexample": "B736 south triple 2,7,4 has one odd; Li needs two, so any permutation fails direct post-heaven output",
+    "limits": "equal parity swaps count as separate input permutations; not independent theoretical explanations; finite candidate set not all possible historical models"
+  },
+  "checks": {
+    "actual_js_enumerations": 3,
+    "failed": 0
+  },
+  "limits": {
+    "legible_cropped_historical_figures": 2,
+    "full_original_pages": 0,
+    "pdf_screenshot_success": 0,
+    "physical_tests": 0,
+    "predictions": 0,
+    "historical_next_semantic_review": false
+  },
+  "summary": "B737基线a5d607cc2e9187c60fb195682fea8519a2d5e9f9/tree20a9595f59185da4ae49fa7f6bb18bdc94941114，双CI50652840053/50652840075 success，job156298053146实读R3/R4 PASS；1545工作路径、1869来源、89开放、四P0、NEXT匹配、PR0。新增2见证重核3：LSDZ0155图3八卦成列替代局部图实见，HY2790图2两仪生四象实见，上方倒向下方正向，中央交叉及分枝，佐仰反观俯顺察文字；细字不全判，不能等同四交三数取序。HY2790图3、卷上图4及论文截图失败。DZ0161录文支持中四反观旁四正观及后天五行定方，另有64卦下体静上体动线索待研。B736固定三数候选读序穷举：统一全局6排列均全8卦，其中2符合蒋氏四项推导约束；四正四隅分别统一36方案仅6全8卦、其中2符合约束、1复现B736中间图。各方位独立6^8=1679616方案，82944全8卦，36不同中间卦位输出；9216满足四项推导约束，2304复现B736中间图，0直接生成标准后天（固定南2,7,4仅一阳无法生成两阳离）。方案计数含同奇偶置换重复，不等于独立理论。四项约束是根据蒋氏调位语对中间图的操作化，不是原文逐项给定起始位置；限定读序集合、不推断真实历史算法。新图显示观察方向有文献根据，仍未锁定三数逐爻映射。完整NEXT保留，未逐义务语义重审；无物理实测及效验。",
+  "next": "B738继续Q0085/Q0086：重点考察张理《易象图说》六十四卦循环的下体静上体动、各宫顺序与四交层模型的关系，以原文逐卦复算并寻反例；继续追四交整页、LSDZ0155图3细字与读向、刘牧余数画卦、韩邦奇洪范页732、声律及李氏胡氏身份。四P0、完整历史NEXT、私人主线、开放未知结构假设与软件冻结保持。"
+}

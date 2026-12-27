@@ -1,0 +1,176 @@
+{
+  "schema": "meihua-research-audit-b744",
+  "batch": "B744",
+  "date": "2026-12-21",
+  "prior": {
+    "head": "74ced8d944652dd428947a1b7e96bf4bfc50a07e",
+    "tree": "e278858b1315f52d71fc00546cdde1cca8f3d55d",
+    "ci": [
+      50712780850,
+      50712780868
+    ],
+    "recovery_job": 156486847943
+  },
+  "evidence": [
+    {
+      "id": "MH-S-1887",
+      "assessment": "turn348207view2 L6–7、turn851712view0 L8–12,89–105：江永按语明确援引道生一一生二二生三三生万物、三才及3^11=177147等古代解释，批评以三分损益为唯一自然数；夹钟补法以蕤宾倍律乘5后开平方得8.408964寸，现代模型同值；不证明老子提出三进制。"
+    },
+    {
+      "id": "MH-S-1888",
+      "assessment": "turn348207view3 L427–449、turn851712view1 L1141：后世注释区分生律、建月、全半律，提出旋宫60律再六之360日及正逆节气读法；明确为推淮南之意，未取图版，不称汉代原法。"
+    },
+    {
+      "title": "朱载堉《乐律全书》律吕本源第一、约率律度相求第二·四库录文",
+      "url": "https://www.shidianguji.com/book/SK0600/chapter/1l9weuj4co5yr",
+      "locator": "turn348207view0 L5–24",
+      "assessment": "直接见朱氏河图55洛书45合100均50之解释、纵黍每级9横黍每级10、黄钟同长分别九寸与十寸，大吕旧律8寸3分7厘6毫换横黍9寸3分6厘4毫4丝2忽；九进位与十进位是度量记数模型，不等于自然律证明。",
+      "kind": "historical_text_witness",
+      "id": "MH-S-1889",
+      "access_checked": "2026-12-21",
+      "image_verified": false,
+      "redistribution": "link_only"
+    },
+    {
+      "title": "朱载堉《乐律全书》密率律度相求第三·四库录文",
+      "url": "https://www.shidianguji.com/book/SK0600/chapter/1l9weuj4cov8z",
+      "locator": "turn851712search0 正文段",
+      "assessment": "朱氏自述依朱熹三分损益求琴位与琴音不合，改密率十二遍，并以琴音校正；属作者自述，未独立实测；横黍十寸与纵黍九寸同长。",
+      "kind": "historical_text_witness",
+      "id": "MH-S-1890",
+      "access_checked": "2026-12-21",
+      "image_verified": false,
+      "redistribution": "link_only"
+    },
+    {
+      "title": "朱载堉《乐律全书》密率求方积第四·四库录文",
+      "url": "https://www.shidianguji.com/book/SK0600/chapter/1l9weuj4cp7w3",
+      "locator": "turn348207view1 L7–34",
+      "assessment": "明确另算积实递减，不能与纵长等同；录文数字复杂，暂未复原全部体积单位。",
+      "kind": "historical_text_witness",
+      "id": "MH-S-1891",
+      "access_checked": "2026-12-21",
+      "image_verified": false,
+      "redistribution": "link_only"
+    },
+    {
+      "title": "《乐律全书》四库按语批评朱载堉·识典录文",
+      "url": "https://www.shidianguji.com/zh/book/SK0600/chapter/1l9weo8qbynua",
+      "locator": "turn851712search2 条目正文",
+      "assessment": "后世按语反对舍三分损益，质疑勾股命名及隔八相生；作为批评史料，不自动裁定其正确；需核署名和完整卷页。",
+      "kind": "historical_text_witness",
+      "id": "MH-S-1892",
+      "access_checked": "2026-12-21",
+      "image_verified": false,
+      "redistribution": "link_only"
+    }
+  ],
+  "model": {
+    "radixConversion": {
+      "nineDigits": "8.376",
+      "nineValue": 8.427983539094651,
+      "tenValue": 9.364426154549612,
+      "transcribedTen": "9.36442",
+      "scale": "same Huangzhong length represented as 9 vs 10 cun; old approximate method"
+    },
+    "jiazhong": {
+      "jiang": 8.408964152537145,
+      "normal": 8.408964152537145
+    },
+    "crt": {
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "inverse": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "scope": "modern residue group isomorphism; no claim of historical group theory or metaphysical identification"
+    },
+    "checks": {
+      "heLuoTotals": true,
+      "huangzhongUnits": true,
+      "radixDigits": true,
+      "radixConversion": true,
+      "recordedTruncation": true,
+      "jiangJiazhong": true,
+      "jiangDouble": true,
+      "rootFactorization": true,
+      "crtBijection": true,
+      "crtInverse": true,
+      "crtAddition": true,
+      "sixBits": true,
+      "sixtyCycle": true
+    }
+  },
+  "checks": {
+    "actual_js_checks": 13,
+    "failed": 0
+  },
+  "limits": {
+    "full_original_pages": 0,
+    "actual_frequency_measurements": 0,
+    "ephemeris_observations": 0,
+    "predictions": 0,
+    "historical_next_semantic_review": false
+  },
+  "summary": "B744基线74ced8d944652dd428947a1b7e96bf4bfc50a07e/treee278858b1315f52d71fc00546cdde1cca8f3d55d，双CI50712780850/50712780868 success，job156486847943实读R3/R4 PASS；1559路径、1888来源、89开放、四P0实读、NEXT匹配、PR0、树1581项未截断。新增4见证、重核2；朱载堉律吕本源、约率、密率原文明确河洛55/45合100均50、纵黍逐级9横黍逐级10，黄钟同长九寸十寸，大吕旧法8.376九进位数值乘10/9=9.3644261545横黍寸，与录文9.36442吻合；密率自述琴音不协而改法，非独立实验；另得四库批评条目，未裁署名原页。江永按语明引老子一二三、三才及3^11=177147，批评三分损益唯一自然性；补夹钟正律sqrt(10sqrt2×5)=8.4089641525，与10×2^(-3/12)同值。淮南补注提出旋宫60律、再六之360日与正逆音比，为后世推释，图未见。现代形式模型Z12与Z4×Z3同构，逆9a+4b mod12，12=2²×3、两次平方根一次立方根次序可交换；不同于三进位或六爻二值64，三值六位729，不能以数字2/3共同证明体系同一。13项JS断言通过；未取原页、实际声学或效验；历史NEXT原值继承未逐义务语义重审。",
+  "next": "B745继续Q0085/Q0086：核江永河图洛书精蕴中数律关系及其原图，检验朱载堉九/十进位与河洛图形是否存在独立推导、方圆相函与精确圆率的界限；追淮南补注旋宫60律原图、参同契日用二卦注义、嘉靖三才通考宿度原页及井30/33，四交整页、图3细字、韩邦奇洪范页732、刘牧余数、李氏胡氏身份仍未决；保持四P0、历史NEXT、私人主线、未知结构假说及软件冻结。"
+}

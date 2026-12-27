@@ -1,0 +1,484 @@
+{
+  "schema": "meihua-casting-response-dual-role-and-task-selection-b345",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "5c056eaa606643600e47fd4a144bd491360946b3",
+    "tree": "143d611377425e90d6cccb78c224e96ba704af42",
+    "ci": [
+      49332077509,
+      49332077442
+    ],
+    "recovery_job": 151803714738,
+    "bindings": 8,
+    "paths": 761,
+    "query": [
+      1095,
+      1312
+    ],
+    "next_digest_reported": "801150fcfdfdcb356cf90388d5a20ad3733d96458802f2d36cd7c067e94a5b51",
+    "next_digest_independently_recomputed": false
+  },
+  "priorDependencies": [
+    "B222",
+    "B224",
+    "B271",
+    "B291",
+    "B307",
+    "B308",
+    "B317",
+    "B344"
+  ],
+  "images": [
+    {
+      "source": "MH-S-0004",
+      "index": 18,
+      "print": "卷一7",
+      "ref": "turn228292view2",
+      "scope": "为人占：多种起卦入口、一句两句多句及首末候选"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 19,
+      "print": "卷一8",
+      "ref": "turn228292view3",
+      "scope": "外物、自占、群物动占及静物"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 30,
+      "print": "卷一19",
+      "ref": "turn131378view1",
+      "scope": "鸟占与听声音占、声源声数及助断"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 31,
+      "print": "卷一20",
+      "ref": "turn131378view2",
+      "scope": "金声属乾、悲喜助断及形物颜色"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 90,
+      "print": "卷二37",
+      "ref": "turn131378view4",
+      "scope": "动静开端、群动与内外合断"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 91,
+      "print": "卷二38",
+      "ref": "turn429927view2",
+      "scope": "近耳目、先见、事绪、起念；求名、求财、占讼及向背"
+    },
+    {
+      "source": "MH-S-0004",
+      "index": 92,
+      "print": "卷二39",
+      "ref": "turn429927view3",
+      "scope": "静室无闻见无外卦"
+    }
+  ],
+  "reads": [
+    {
+      "source": "MH-S-0006",
+      "loc": "卷一L273–358",
+      "ref": "turn402834view1"
+    },
+    {
+      "source": "MH-S-0006",
+      "loc": "卷一L394–491",
+      "refs": [
+        "turn228292view0",
+        "turn402834view2"
+      ]
+    },
+    {
+      "source": "MH-S-0006",
+      "loc": "卷二L211,588–599",
+      "refs": [
+        "turn429927view1",
+        "turn429927view0"
+      ]
+    },
+    {
+      "source": "MH-S-0032",
+      "loc": "卷二L381–388",
+      "ref": "turn685055view0"
+    }
+  ],
+  "clauses": [
+    {
+      "id": "C1",
+      "source": "卷一7",
+      "scope": "为人占",
+      "statement": "语声、人品、身体、持物、服色、外物、时间、书写均为可选择的起卦输入入口",
+      "limit": "原文或字并列，不是所有入口必须混合，部分入口未在此段给完整下卦与动爻公式"
+    },
+    {
+      "id": "C2",
+      "source": "卷一7",
+      "scope": "语言分段",
+      "statement": "一句分字；两句前后分别为上下；多句可取首听或末闻一句",
+      "limit": "首末并列无绝对优先；末闻须定义观察终点，不得结果揭晓后选择"
+    },
+    {
+      "id": "C3",
+      "source": "卷一19",
+      "scope": "鸟占",
+      "statement": "鸟数、方位、声数、羽色可取数，同时审鸟名及鸣声助断",
+      "limit": "同鸟群的多个特征不是多个独立事件，群物动占与鸟占的范围差异保留"
+    },
+    {
+      "id": "C4",
+      "source": "卷一19–20",
+      "scope": "听声音占",
+      "statement": "数、方、物声归属供起卦，悲喜供辅助判断",
+      "limit": "支持双角色，但未明必须一切特征并用；不以同源重复计独立证据"
+    },
+    {
+      "id": "C5",
+      "source": "卷一20",
+      "scope": "声源",
+      "statement": "此篇明确金声属乾；人及动物口声属兑，静物扣击属震",
+      "limit": "B344金属声的乾兑候选不能直接代替这一局部原文明示；声源及材质的路径分开"
+    },
+    {
+      "id": "C6",
+      "source": "卷二37–38",
+      "scope": "动静选择",
+      "statement": "近耳目、先见、事分明、念所在为候选条件，并按所占事类取应",
+      "limit": "未见四条件总排序，不能从或字推强制首见或任意挑选"
+    },
+    {
+      "id": "C7",
+      "source": "卷二38",
+      "scope": "求财",
+      "statement": "商贾、钱宝货财为求财题域候选",
+      "limit": "文明与舒淡有该段，维基本轮未见；不证明古本增删方向或现实财利"
+    },
+    {
+      "id": "C8",
+      "source": "卷二38–39",
+      "scope": "向背",
+      "statement": "相来相去分别影响传统时间/吉凶解释",
+      "limit": "先确定主体、物体及方向，未知不补；不将过往状态直接计作未来命中"
+    },
+    {
+      "id": "C9",
+      "source": "卷二39",
+      "scope": "静占",
+      "statement": "无闻见时不论外卦",
+      "limit": "无观察不等于观察未知、不采用或已发生但未记；不赋比和"
+    },
+    {
+      "id": "C10",
+      "source": "卷二卦断遗论",
+      "scope": "同源再解释",
+      "statement": "今日问句中如何二字带口被再次用于语义解释；少年喜色与卦辞相合",
+      "limit": "遗论属于事后解释文本层，不证明所有线索实际在首次预测前使用"
+    }
+  ],
+  "cases": [
+    {
+      "id": "MH-C-0001",
+      "name": "观梅",
+      "trigger": "雀争枝坠地",
+      "input": "年月日时",
+      "aux": "雀坠为触发；独立外应未明确",
+      "limit": "不能以雀坠等同女子坠地反馈"
+    },
+    {
+      "id": "MH-C-0002",
+      "name": "牡丹",
+      "trigger": "客问花盛",
+      "input": "年月日时",
+      "aux": "花开场景",
+      "limit": "问话不是该例计数输入"
+    },
+    {
+      "id": "MH-C-0003",
+      "name": "邻夜",
+      "trigger": "叩门借物",
+      "input": "两段声数及酉时",
+      "aux": "冬夕拥炉及借物语境",
+      "limit": "斧锄首断与终断保留，不采揭晓为事前输入"
+    },
+    {
+      "id": "MH-C-0004",
+      "name": "今日动静",
+      "trigger": "六字问句",
+      "input": "六字历史四声",
+      "aux": "卷二遗论重取如何带口",
+      "limit": "同一问句再解释，不等独立证据；遗论记述不证明首断使用时点"
+    },
+    {
+      "id": null,
+      "name": "少年喜色",
+      "trigger": "喜形于色",
+      "input": "少年艮、离方、午时",
+      "aux": "遗论明示喜色助断",
+      "limit": "人物、表情同源不同属性"
+    }
+  ],
+  "variants": [
+    {
+      "id": "V1",
+      "location": "卷二38 动静 求名与占讼之间",
+      "civil": "若求財利則遇巨商富賈或有錢寶貨財之物則厥為獲利之應",
+      "shudan": "求财利则遇巨富商贾，或有钱宝货财之物",
+      "wiki": "本次完整L588未见求财段",
+      "decision": "巨商富贾/巨富商贾异文；维基缺段仅当前录文差，原因及底本待核",
+      "refs": [
+        "turn429927view2",
+        "turn685055view0",
+        "turn429927view0"
+      ]
+    },
+    {
+      "id": "V2",
+      "location": "卷一20 听声音占",
+      "civil": "金聲屬乾",
+      "wiki": "金聲屬乾",
+      "decision": "限定声源归卦的具体篇章；B344泛称乾兑只可作一般类象候选，不替代此条",
+      "refs": [
+        "turn131378view2",
+        "turn402834view2"
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "id": "S1",
+      "obs": [
+        "speech1"
+      ],
+      "roles": [
+        "casting",
+        "aux"
+      ],
+      "registered": true,
+      "available": true,
+      "before": true,
+      "outcomeKnown": false,
+      "expected": "eligible_dual_role",
+      "actual": "eligible_dual_role",
+      "observationCount": 1
+    },
+    {
+      "id": "S2",
+      "obs": [
+        "bell1"
+      ],
+      "roles": [
+        "casting",
+        "aux"
+      ],
+      "registered": true,
+      "available": true,
+      "before": true,
+      "outcomeKnown": false,
+      "expected": "eligible_dual_role",
+      "actual": "eligible_dual_role",
+      "observationCount": 1
+    },
+    {
+      "id": "S3",
+      "obs": [
+        "bell1"
+      ],
+      "roles": [
+        "casting",
+        "aux"
+      ],
+      "registered": false,
+      "available": true,
+      "before": true,
+      "outcomeKnown": false,
+      "expected": "exploratory_not_confirmatory",
+      "actual": "exploratory_not_confirmatory",
+      "observationCount": 1
+    },
+    {
+      "id": "S4",
+      "obs": [
+        "bell1"
+      ],
+      "roles": [
+        "casting",
+        "aux"
+      ],
+      "registered": true,
+      "available": false,
+      "before": true,
+      "outcomeKnown": false,
+      "expected": "missing_feature",
+      "actual": "missing_feature",
+      "observationCount": 1
+    },
+    {
+      "id": "S5",
+      "obs": [
+        "speech1"
+      ],
+      "roles": [
+        "casting",
+        "aux"
+      ],
+      "registered": true,
+      "available": true,
+      "before": false,
+      "outcomeKnown": false,
+      "expected": "new_version_not_first",
+      "actual": "new_version_not_first",
+      "observationCount": 1
+    },
+    {
+      "id": "S6",
+      "obs": [
+        "speech1"
+      ],
+      "roles": [
+        "casting",
+        "aux"
+      ],
+      "registered": true,
+      "available": true,
+      "before": false,
+      "outcomeKnown": true,
+      "expected": "retrospective_only",
+      "actual": "retrospective_only",
+      "observationCount": 1
+    },
+    {
+      "id": "S7",
+      "obs": [],
+      "roles": [],
+      "registered": true,
+      "available": true,
+      "before": true,
+      "outcomeKnown": false,
+      "expected": "no_observation",
+      "actual": "no_observation",
+      "observationCount": 0
+    },
+    {
+      "id": "S8",
+      "obs": [
+        "speech1",
+        "bell1"
+      ],
+      "roles": [
+        "casting",
+        "aux"
+      ],
+      "registered": true,
+      "available": true,
+      "before": true,
+      "outcomeKnown": false,
+      "expected": "eligible_multiple_observations",
+      "actual": "eligible_multiple_observations",
+      "observationCount": 2
+    },
+    {
+      "id": "S9",
+      "obs": [
+        "speech1"
+      ],
+      "roles": [
+        "casting"
+      ],
+      "registered": true,
+      "available": true,
+      "before": true,
+      "outcomeKnown": false,
+      "expected": "eligible_single_role",
+      "actual": "eligible_single_role",
+      "observationCount": 1
+    },
+    {
+      "id": "S10",
+      "obs": [
+        "speech1"
+      ],
+      "roles": [
+        "casting"
+      ],
+      "registered": true,
+      "available": true,
+      "before": true,
+      "outcomeKnown": true,
+      "expected": "retrospective_only",
+      "actual": "retrospective_only",
+      "observationCount": 1
+    }
+  ],
+  "checks": {
+    "actual_js_checks": 13,
+    "all_pass": true,
+    "tests": [
+      {
+        "id": "S1",
+        "pass": true
+      },
+      {
+        "id": "S2",
+        "pass": true
+      },
+      {
+        "id": "S3",
+        "pass": true
+      },
+      {
+        "id": "S4",
+        "pass": true
+      },
+      {
+        "id": "S5",
+        "pass": true
+      },
+      {
+        "id": "S6",
+        "pass": true
+      },
+      {
+        "id": "S7",
+        "pass": true
+      },
+      {
+        "id": "S8",
+        "pass": true
+      },
+      {
+        "id": "S9",
+        "pass": true
+      },
+      {
+        "id": "S10",
+        "pass": true
+      },
+      {
+        "id": "D1",
+        "pass": true
+      },
+      {
+        "id": "D2",
+        "pass": true
+      },
+      {
+        "id": "D3",
+        "pass": true
+      }
+    ],
+    "scope": "现代记录门禁的形式一致性，非古人明确规定的实验协议、非预测效验"
+  },
+  "limits": [
+    "七图均同一既有文明本，不新增独立古本",
+    "旧例只定向复核角色，不重计案例；今日遗论属于解释层，无法确证初断信息",
+    "同事件双角色不禁止，但不当独立样本；两个事件也不保证统计独立",
+    "现代事前登记门槛为自主研究设计，不是原文算法；未执行真实试验",
+    "维基当前缺段不证明历史版本故意删除；B344钟声乾兑泛候选须限域",
+    "无软件、私人进度或真实占验；首工具UTC及NEXT独立摘要未采"
+  ],
+  "next": "B345文明卷一7/8/19/20、卷二37–39七既有原页、维基卷一二及舒淡卷二现场核读；10条操作约束、5旧例定向角色对照不重计、10合成记录13形式检查；听声音占明确同源起卦与助断，金声属乾限域，动静求财段文明及舒淡有而维基本次未见，首末及四选择条件无全局排序。下一轮优先为人占多句首末与动静四选择条件的有界候选选择、观察终点及事前固定策略，比较何时允许同源多角色与不同方法组合，勿重做B222/B224/B271/B308旧枚举；如无增量转其他未决。月将仅跨术数文献关联，不裁六壬换将。三要灵经牛氏洞玄相宅及早本歌诀韩国正文仅新合法入口重开；失物反馈设计未实施、克应无生体比和断句未决；武侯书线仅新合法馆目原页重开。私人余项仅实际可读才计；现实寻人依真实调查及应急，不作占卜定位。数量数系未决；早本目标翼传天一阁TK322仅新合法入口；改闰历本封存、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，软件冻结。"
+}

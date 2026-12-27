@@ -1,0 +1,455 @@
+{
+  "schema": "meihua-research-audit-b705",
+  "batch": "B705",
+  "date": "2026-12-20",
+  "prior": {
+    "head": "88c941534ca2e865bcc838d4763de489f914d64e",
+    "tree": "3b6856bddfbe1ea22ba5d9ceebf15d087ffe8e98",
+    "ci": [
+      50636137841,
+      50636137907
+    ],
+    "recovery_job": 156245678058
+  },
+  "evidence": [
+    {
+      "path": "docs/HELICAL-DYNAMICS-AND-SUBSTRATE-BOUNDARIES-B704.json",
+      "assessment": "Fixed HEAD prior projection model; no new physical evidence."
+    }
+  ],
+  "formal": {
+    "assumptions": "Four cardinal directions with fixed label order [1,3,2,4], two layers n and n+5. Central 5/10 omitted. Discrete invertible deterministic forward rotation, one binary switch per departing direction. Not a continuous helix.",
+    "equation": "T(q,b)=(q+1 mod4,b XOR m_q)",
+    "proof": [
+      "T^4 returns q and changes b by H=XOR_{q=0}^3 m_q. If H=0, all eight states have exact period 4 and form two cycles; if H=1, all eight states have exact period 8 and form one cycle. No shorter period since direction increments by one.",
+      "Relabel b by b XOR g(q): m'_q=m_q XOR g(q) XOR g(q+1). H invariant by cancellation. Conversely any difference with XOR zero admits g via recurrence, hence two classes each eight masks. This equivalence forgets physical or numerical layer identity.",
+      "Actual label parity is p(q) XOR b, p(q)=[1,1,0,0]. Opposite parity each step requires m_q=1 XOR p(q) XOR p(q+1), i.e. [1,0,1,0] mask5. Its H is zero.",
+      "Rotation equivariance with fixed layer labels requires all four switches equal, mask0 or15. Neither equals mask5.",
+      "Observe direction only: all masks yield same sequence. Tracking one starting layer after four steps distinguishes H but not the individual mask; tracking each transition resolves the mask in this deterministic family."
+    ],
+    "counts": {
+      "period4": 8,
+      "period8": 8,
+      "allAlternate": [
+        5
+      ],
+      "rotationInvariant": [
+        0,
+        15
+      ],
+      "gaugeClasses": 2
+    },
+    "rows": [
+      {
+        "mask": 0,
+        "period": 4,
+        "holonomy": 0,
+        "allAlternate": false,
+        "rotationInvariant": true,
+        "gaugeOrbit": [
+          0,
+          3,
+          5,
+          6,
+          9,
+          10,
+          12,
+          15
+        ],
+        "sequence": [
+          1,
+          3,
+          2,
+          4
+        ]
+      },
+      {
+        "mask": 1,
+        "period": 8,
+        "holonomy": 1,
+        "allAlternate": false,
+        "rotationInvariant": false,
+        "gaugeOrbit": [
+          1,
+          2,
+          4,
+          7,
+          8,
+          11,
+          13,
+          14
+        ],
+        "sequence": [
+          1,
+          8,
+          7,
+          9,
+          6,
+          3,
+          2,
+          4
+        ]
+      },
+      {
+        "mask": 2,
+        "period": 8,
+        "holonomy": 1,
+        "allAlternate": false,
+        "rotationInvariant": false,
+        "gaugeOrbit": [
+          1,
+          2,
+          4,
+          7,
+          8,
+          11,
+          13,
+          14
+        ],
+        "sequence": [
+          1,
+          3,
+          7,
+          9,
+          6,
+          8,
+          2,
+          4
+        ]
+      },
+      {
+        "mask": 3,
+        "period": 4,
+        "holonomy": 0,
+        "allAlternate": false,
+        "rotationInvariant": false,
+        "gaugeOrbit": [
+          0,
+          3,
+          5,
+          6,
+          9,
+          10,
+          12,
+          15
+        ],
+        "sequence": [
+          1,
+          8,
+          2,
+          4
+        ]
+      },
+      {
+        "mask": 4,
+        "period": 8,
+        "holonomy": 1,
+        "allAlternate": false,
+        "rotationInvariant": false,
+        "gaugeOrbit": [
+          1,
+          2,
+          4,
+          7,
+          8,
+          11,
+          13,
+          14
+        ],
+        "sequence": [
+          1,
+          3,
+          2,
+          9,
+          6,
+          8,
+          7,
+          4
+        ]
+      },
+      {
+        "mask": 5,
+        "period": 4,
+        "holonomy": 0,
+        "allAlternate": true,
+        "rotationInvariant": false,
+        "gaugeOrbit": [
+          0,
+          3,
+          5,
+          6,
+          9,
+          10,
+          12,
+          15
+        ],
+        "sequence": [
+          1,
+          8,
+          7,
+          4
+        ]
+      },
+      {
+        "mask": 6,
+        "period": 4,
+        "holonomy": 0,
+        "allAlternate": false,
+        "rotationInvariant": false,
+        "gaugeOrbit": [
+          0,
+          3,
+          5,
+          6,
+          9,
+          10,
+          12,
+          15
+        ],
+        "sequence": [
+          1,
+          3,
+          7,
+          4
+        ]
+      },
+      {
+        "mask": 7,
+        "period": 8,
+        "holonomy": 1,
+        "allAlternate": false,
+        "rotationInvariant": false,
+        "gaugeOrbit": [
+          1,
+          2,
+          4,
+          7,
+          8,
+          11,
+          13,
+          14
+        ],
+        "sequence": [
+          1,
+          8,
+          2,
+          9,
+          6,
+          3,
+          7,
+          4
+        ]
+      },
+      {
+        "mask": 8,
+        "period": 8,
+        "holonomy": 1,
+        "allAlternate": false,
+        "rotationInvariant": false,
+        "gaugeOrbit": [
+          1,
+          2,
+          4,
+          7,
+          8,
+          11,
+          13,
+          14
+        ],
+        "sequence": [
+          1,
+          3,
+          2,
+          4,
+          6,
+          8,
+          7,
+          9
+        ]
+      },
+      {
+        "mask": 9,
+        "period": 4,
+        "holonomy": 0,
+        "allAlternate": false,
+        "rotationInvariant": false,
+        "gaugeOrbit": [
+          0,
+          3,
+          5,
+          6,
+          9,
+          10,
+          12,
+          15
+        ],
+        "sequence": [
+          1,
+          8,
+          7,
+          9
+        ]
+      },
+      {
+        "mask": 10,
+        "period": 4,
+        "holonomy": 0,
+        "allAlternate": false,
+        "rotationInvariant": false,
+        "gaugeOrbit": [
+          0,
+          3,
+          5,
+          6,
+          9,
+          10,
+          12,
+          15
+        ],
+        "sequence": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "mask": 11,
+        "period": 8,
+        "holonomy": 1,
+        "allAlternate": false,
+        "rotationInvariant": false,
+        "gaugeOrbit": [
+          1,
+          2,
+          4,
+          7,
+          8,
+          11,
+          13,
+          14
+        ],
+        "sequence": [
+          1,
+          8,
+          2,
+          4,
+          6,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "mask": 12,
+        "period": 4,
+        "holonomy": 0,
+        "allAlternate": false,
+        "rotationInvariant": false,
+        "gaugeOrbit": [
+          0,
+          3,
+          5,
+          6,
+          9,
+          10,
+          12,
+          15
+        ],
+        "sequence": [
+          1,
+          3,
+          2,
+          9
+        ]
+      },
+      {
+        "mask": 13,
+        "period": 8,
+        "holonomy": 1,
+        "allAlternate": false,
+        "rotationInvariant": false,
+        "gaugeOrbit": [
+          1,
+          2,
+          4,
+          7,
+          8,
+          11,
+          13,
+          14
+        ],
+        "sequence": [
+          1,
+          8,
+          7,
+          4,
+          6,
+          3,
+          2,
+          9
+        ]
+      },
+      {
+        "mask": 14,
+        "period": 8,
+        "holonomy": 1,
+        "allAlternate": false,
+        "rotationInvariant": false,
+        "gaugeOrbit": [
+          1,
+          2,
+          4,
+          7,
+          8,
+          11,
+          13,
+          14
+        ],
+        "sequence": [
+          1,
+          3,
+          7,
+          4,
+          6,
+          8,
+          2,
+          9
+        ]
+      },
+      {
+        "mask": 15,
+        "period": 4,
+        "holonomy": 0,
+        "allAlternate": false,
+        "rotationInvariant": true,
+        "gaugeOrbit": [
+          0,
+          3,
+          5,
+          6,
+          9,
+          10,
+          12,
+          15
+        ],
+        "sequence": [
+          1,
+          8,
+          2,
+          9
+        ]
+      }
+    ],
+    "check": "Actual JS enumeration of 16 transition laws and 16 local relabelings for each, exact integer arithmetic."
+  },
+  "limits": [
+    "Central labels omitted; not complete Hetu reconstruction.",
+    "Neither geometric helix nor biological or planetary mechanism inferred.",
+    "Parity is an explicit numeric convention, not proven ancient dynamic rule.",
+    "No new original source, physical measurement or predictive evidence."
+  ],
+  "correction": "B704 user-facing larger positive rate was constant per step, not acceleration; audit equation unchanged.",
+  "summary": "B705基线88c941534ca2e865bcc838d4763de489f914d64e/tree 3b6856bddfbe1ea22ba5d9ceebf15d087ffe8e98，双CI50636137841/50636137907 success、job156245678058实读R3/R4/分页PASS；1481路径、1795来源、89开放、四P0，NEXT前缀历史边界匹配、开放PR零。Q0085/Q0086承B704，将四方1,3,2,4循环与两层n,n+5抽象为八状态(q,b)∈Z4×Z2，中央5/10暂不参与（非完整河图）。固定生成律T(q,b)=(q+1 mod4,b XOR m_q)，四个方位独立二元换层开关。实际JS穷举16律：8个全状态周期4、8个周期8，方向投影均4；一周换层奇偶H=XOR m_q为周期判据，H=0双四循环、H=1单八循环。局部重新命名层g(q)使m'_q=m_q XOR g(q) XOR g(q+1)，H不变且穷举得到两类各8律；仅是忘却原始数字/阴阳着色后的等价，固定标签时不可据此合并。固定数字奇偶要求每步异奇偶，仅掩码5（q=0,2换层）满足且周期4；固定层名的旋转平移对称仅掩码0/15，均不能全程异奇偶，故两约束在此族不兼容。观察每个相位只看方向无法识别内部周期；一周后追踪原标签/层可区分H。掩码1从1出发1,8,7,9,6,3,2,4后复位，四步后同方异层。模型为离散置换及局部二元重标记，不证明真实螺旋、物理拓扑或古人生成。B704用户汇报“加速率推进”措辞澄清为恒定较大轴向步长、不是加速度；原审计公式不改。无新文献/原页/规则/案例/效验，完整历史NEXT机器继承未逐项语义核读。",
+  "next": "B706继续Q0085/Q0086，比较中央5/10与外围八状态耦合、双链相反旋向及观测可识别性；探索不依赖固定几何的演化律，优先给出独立反例与可区分观察，不重算B680/B681/B701–B705。Q0087待唐会要、沈本、旧唐书校勘记原页、实际尺制和古角制。Q0081/Q0082待圆图原页及多环模型。Q0001/Q0005待杨胜祥全文、韩国抄本观梅集及明代书目原页；Q0002待闻见录及同话录原页；Q0064–0066待革节巵言原页、地方用历、马伟华2015及简仪正文。Q0075/0079、Q0089、Q0077/0084、四P0、Q0043/0056、Q0009、Q0012/0052/0072及完整历史NEXT、软件冻结保留。"
+}

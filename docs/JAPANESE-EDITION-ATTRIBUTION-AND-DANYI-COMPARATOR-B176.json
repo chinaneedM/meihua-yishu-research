@@ -1,0 +1,142 @@
+{
+  "schema": "meihua-japanese-edition-attribution-and-danyi-comparator-b176",
+  "date": "2026-12-13",
+  "base": "cdc9f3c0fb548b0703d06eff37f606b900adf0dd",
+  "priorCI": {
+    "run": 49027806731,
+    "conclusion": "success"
+  },
+  "newSources": [
+    {
+      "id": "MH-S-0289",
+      "kind": "catalogue_metadata",
+      "receipt": "turn524866view1 L137–147"
+    },
+    {
+      "id": "MH-S-0290",
+      "kind": "catalogue_metadata",
+      "receipt": "turn524866view2 L2581–2592"
+    },
+    {
+      "id": "MH-S-0291",
+      "kind": "commercial_catalogue_lead",
+      "receipt": "turn862420view3 L119–151"
+    },
+    {
+      "id": "MH-S-0292",
+      "kind": "catalogue_metadata",
+      "receipt": "turn862420view0 L114–160"
+    },
+    {
+      "id": "MH-S-0293",
+      "kind": "catalogue_metadata",
+      "receipt": "turn348531view2 L231–232"
+    },
+    {
+      "id": "MH-S-0294",
+      "kind": "catalogue_image_verified",
+      "receipt": "turn294508view3 (zero-based39); turn348531view3 (zero-based40)"
+    },
+    {
+      "id": "MH-S-0295",
+      "kind": "catalogue_image_verified",
+      "receipt": "turn727141view2 (zero-based17)"
+    },
+    {
+      "id": "MH-S-0296",
+      "kind": "catalogue_metadata",
+      "receipt": "turn952261view1 L12–60,127–132,191–246; turn820284view0 L151–190"
+    },
+    {
+      "id": "MH-S-0297",
+      "kind": "catalogue_metadata",
+      "receipt": "turn820284view1 L12–44; turn952261view2 L12–37,138–200"
+    }
+  ],
+  "catalogueImages": [
+    {
+      "source": "MH-S-0294",
+      "pageIndex": 39,
+      "receipt": "turn294508view3",
+      "scope": "印35 414/415"
+    },
+    {
+      "source": "MH-S-0294",
+      "pageIndex": 40,
+      "receipt": "turn348531view3",
+      "scope": "印36 424/427"
+    },
+    {
+      "source": "MH-S-0295",
+      "pageIndex": 17,
+      "receipt": "turn727141view2",
+      "scope": "序号290"
+    }
+  ],
+  "findings": [
+    {
+      "topic": "1855序款",
+      "evidence": [
+        "MH-S-0243",
+        "MH-S-0289",
+        "MH-S-0290",
+        "MH-S-0291"
+      ],
+      "observation": "1855两种馆藏册数及东京明治印记录，书商序款描述与1888所见相容；非1855原图，不能裁年款改写时间或直接谱系。"
+    },
+    {
+      "topic": "1903/1917",
+      "evidence": [
+        "MH-S-0292",
+        "MH-S-0293",
+        "MH-S-0294"
+      ],
+      "observation": "大阪目录提取误二十六，实际图三十六；1917三版所指1903初版，不能直接归1893版系。目录初版仅该再版记录的版本陈述，不能当全部作品首刊。"
+    },
+    {
+      "topic": "1751责任者",
+      "evidence": [
+        "MH-S-0295",
+        "MH-S-0226",
+        "MH-S-0228"
+      ],
+      "observation": "目录图1751五册作者中根松伯，其他1751著录马场；年代与后出增补记录张力，未核实物，原记录保留。图中为朴斋非搜索提取村斋。"
+    },
+    {
+      "topic": "断易对照",
+      "evidence": [
+        "MH-S-0294",
+        "MH-S-0296",
+        "MH-S-0297"
+      ],
+      "observation": "1703和1895各有明确别题/版本记录，可供同作者不同术法比较，未获取正文、不移植规则。"
+    }
+  ],
+  "checks": {
+    "uniqueSourceIds": true,
+    "uniqueNewUrls": true,
+    "sourceRefs": true,
+    "meiji36": true,
+    "taisho6": true,
+    "not1893": true,
+    "grouped1703": true
+  },
+  "failures": [
+    "turn348531view1 1697整PDF；turn294508view0/1 13/50页入口；turn727141view0/1 预览",
+    "turn862420view2 名古屋馆页",
+    "turn820284view3 国书入口仅一行",
+    "turn952261view0 NDL第三册IIIF",
+    "turn348531view4 带锚点目录截图失败，turn727141view2 整目录截图成功"
+  ],
+  "limits": [
+    "3实际目录截图，0古籍正文新增；新增9项系馆目/商业线索，非9已目验实物",
+    "不购买书商资料；没有1855原序、1697末刊记、纳甲新原页或新古例",
+    "未完成凡例引用著作逐条原文匹配；不将同作者别题视作梅花技法，软件冻结"
+  ],
+  "execution": {
+    "firstToolUtc": "2026-12-12T21:22:24.708Z",
+    "sealUtc": "2026-12-12T21:24:53.569Z",
+    "restoreEnd": "未单独采时"
+  },
+  "next": "继续：优先寻找1855序及刊记实际影像、1903聚荣堂本与1917第三版，核泉大津1751中根责任者异常。用马场1703初学擲钱抄及1895断易指南钞作为不同作品对照，仅新入口取原页，区分纳甲本法/附收；1697卷五末刊记、13以后和白蛾正文仍待新入口，优先回到已有可访问汉文及日文原页或一代本卦历元的实质核证，勿反复同URL或以馆目扩量替代正文。26差分仍待独立古例，软件冻结。"
+}

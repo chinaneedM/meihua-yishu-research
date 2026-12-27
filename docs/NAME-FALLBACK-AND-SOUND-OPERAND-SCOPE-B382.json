@@ -1,0 +1,218 @@
+{
+  "schema": "meihua-name-fallback-sound-operand-scope-b382",
+  "date": "2026-12-15",
+  "base": "9cb42831b611956640f7cce43cb4c22a49e3d117",
+  "priorCI": {
+    "structure": 49454978308,
+    "recovery": 49454978327,
+    "job": 152237593769,
+    "receipt": "8 bindings,835 paths,709 sources,79 open,4 P0,1143 values/1371 pages PASS"
+  },
+  "priorDependencies": [
+    "B224",
+    "B340",
+    "B344",
+    "B346",
+    "B381"
+  ],
+  "images": [
+    {
+      "source": "MH-S-0004",
+      "zero": 94,
+      "ref": "turn810512view2",
+      "scope": "卷二41王例及加姓上下文"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 95,
+      "ref": "turn810512view3",
+      "scope": "卷二42无姓有名、不辨其字则数其声音、又无名则随所寓"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 15,
+      "ref": "turn810512view4",
+      "scope": "卷一4声响计数与一字占"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 16,
+      "ref": "turn810512view5",
+      "scope": "卷一5四字以上平上去入权重"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 18,
+      "ref": "turn810512view6",
+      "scope": "卷一7为人占听语声及其他选材"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 24,
+      "ref": "turn623291view1",
+      "scope": "卷一13两段叩声与今日六字四声实例"
+    }
+  ],
+  "readings": [
+    {
+      "source": "MH-S-0006",
+      "ref": "turn623291view0",
+      "locator": "L652",
+      "scope": "数声音省其字；无名随所寓同义"
+    },
+    {
+      "source": "MH-S-0006",
+      "ref": "turn810512view1",
+      "locator": "L277,294,308,325–341",
+      "scope": "响声、四声、长语及多种起卦选材分别明示"
+    }
+  ],
+  "correction": {
+    "prior": "B381聊天汇报图把又无名放在声音取数后的线性流程",
+    "new": "无姓而有名、不辨字则数其声音；又无名为名字不存在的独立条件，不是声音取数失败的明文后继。B381仓内原文记录不删；以后使用本条分支说明。"
+  },
+  "findings": [
+    "加数例从三宅同一年月日时分家问题出发，单姓笔画有明确算例。无姓有名段没有明确写名字的笔画计数公式，仅上下文类推。原文极北人无姓为历史叙述，不作现代民族或姓名事实。",
+    "不辨其字首先指无法辨明字，不等于无姓名、无法发声或声音未听清。原文未给有姓但不识姓字、无名但有语声、非汉语姓名等分支的明确规则。随所寓也没有指定固定数字或选材算法。",
+    "卷一声响计数、四字以上历史四声、为人占听语声分句、叩门和今日六字各自是不同任务或操作。它们提供竞争类比，不足以证明姓名声音加数采用任一口径，尤其一至三字姓名不自动适用四字以上规则。",
+    "直接将现代普通话调号作为历史平上去入权重未获支持。两音节例只为操作数敏感性，不是古籍音系或真实预测。"
+  ],
+  "fixtures": [
+    {
+      "id": 1,
+      "x": {
+        "surname": true,
+        "name": true,
+        "glyph": true,
+        "audio": true
+      },
+      "expect": "surname",
+      "actual": "surname",
+      "pass": true
+    },
+    {
+      "id": 2,
+      "x": {
+        "surname": false,
+        "name": true,
+        "glyph": true,
+        "audio": true
+      },
+      "expect": "name_candidate",
+      "actual": "name_candidate",
+      "pass": true
+    },
+    {
+      "id": 3,
+      "x": {
+        "surname": false,
+        "name": true,
+        "glyph": false,
+        "audio": true
+      },
+      "expect": "sound_operand_unspecified",
+      "actual": "sound_operand_unspecified",
+      "pass": true
+    },
+    {
+      "id": 4,
+      "x": {
+        "surname": false,
+        "name": true,
+        "glyph": false,
+        "audio": false
+      },
+      "expect": "sound_unavailable_or_unknown",
+      "actual": "sound_unavailable_or_unknown",
+      "pass": true
+    },
+    {
+      "id": 5,
+      "x": {
+        "surname": false,
+        "name": true,
+        "glyph": false,
+        "audio": null
+      },
+      "expect": "sound_unavailable_or_unknown",
+      "actual": "sound_unavailable_or_unknown",
+      "pass": true
+    },
+    {
+      "id": 6,
+      "x": {
+        "surname": false,
+        "name": false,
+        "glyph": null,
+        "audio": false
+      },
+      "expect": "context_unspecified",
+      "actual": "context_unspecified",
+      "pass": true
+    },
+    {
+      "id": 7,
+      "x": {
+        "surname": false,
+        "name": null,
+        "glyph": null,
+        "audio": true
+      },
+      "expect": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "id": 8,
+      "x": {
+        "surname": null,
+        "name": true,
+        "glyph": true,
+        "audio": true
+      },
+      "expect": "unknown",
+      "actual": "unknown",
+      "pass": true
+    },
+    {
+      "id": 9,
+      "x": {
+        "surname": false,
+        "name": true,
+        "glyph": null,
+        "audio": true
+      },
+      "expect": "unknown",
+      "actual": "unknown",
+      "pass": true
+    }
+  ],
+  "nameExample": {
+    "scope": "synthetic two-syllable name, fixed 16+7 from Wang arithmetic; not an attested name or method",
+    "syllables": 2,
+    "toneWeights": [
+      1,
+      4
+    ],
+    "countCandidate": [
+      2,
+      1,
+      1
+    ],
+    "toneCandidate": [
+      5,
+      4,
+      4
+    ]
+  },
+  "checks": {
+    "actual_js_checks": 12,
+    "all_pass": true
+  },
+  "limits": [
+    "6幅同一旧文明本书影，无新独立传本；维基查找完整数其声音无匹配，转L652得数声音省其；未把电子录文作独立古本。",
+    "9状态为现代记录设计，unknown不可当不存在；姓名候选并不授权自动笔画、声数或其他算法；未实施试验。",
+    "软件、私人材料和其他仓不变；首工具UTC未可靠采集，CHAT稳定未验。"
+  ],
+  "next": "B382实际重获文明94/95、15/16/18/24六幅（2加数目标、4比较目标），维基二L652、一L277/294/325–327；文明数其声音、维基数声音；无名是独立条件，纠正B381汇报线性图把无名置于声音取数之后的过度推断。卷一响数与四声分组均有明文，但卷二不辨字的姓名声音加数未见明确操作数或完整算例；9条件状态探针及3形式检查12 PASS，现代记录门禁非古法。封存声音加数候选待独立文证，不重复B224/B340/B344/B346。下一轮转同一段屋宅之占诀王姓‘不见震巽’与本互变明确见震巽的表面冲突，核文明95/96、维基二L659、B218/B219及相关内外/旺衰材料，区分槽范围、泛论与原例、日期映射；无新证即转其他可得原典。B377日卦文明暂读之可也、维基有數及勘误；日辰操作数、姿态主体、比和日具体取期、行人候选日域、时序数字词义未决；德聚堂/铸记、早本翼传天一阁TK322、三要灵经牛氏洞玄相宅及早本歌诀韩国正文、武侯书线、改闰历本仅新合法入口重开；月将仅跨术数文献关联不裁六壬换将；失物反馈设计未实施，现实寻人依真实调查及应急不作占卜定位；数量数系、六壬四课日干1883、黄瑞节祝氏钤34072除一256、季本及韩后册Q0037六虚未决，私人余项仅实际可读才计，软件冻结。"
+}

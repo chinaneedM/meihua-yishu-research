@@ -1,0 +1,67 @@
+{
+  "schema": "meihua-time-anchor-method-tests-b1040",
+  "batch": "B1040",
+  "status": "ready_for_exact_head_ci",
+  "script": "scripts/audit-time-anchor-method-crosswalk-b1040.py",
+  "expected_total": 36,
+  "planned_checks": [
+    "all_19_method_ids_unique",
+    "all_19_methods_have_explicit_mapping_status",
+    "all_19_methods_separate_casting_input_from_other_time_use",
+    "M01_date_time_formula_selects_casting_time",
+    "M02_object_count_plus_hour_selects_casting_time",
+    "M03_sound_count_and_heard_time_are_distinct",
+    "M04_first_and_last_heard_are_not_numeric_clock_input",
+    "M04_last_observed_is_identified_as_missing_type",
+    "M05_external_object_observation_is_not_automatically_time_input",
+    "M06_self_divination_branches_remain_alternatives",
+    "M07_moving_object_direction_is_spatial_not_temporal",
+    "M08_birth_and_purchase_are_distinct_selected_origins",
+    "M08_purchase_precision_does_not_invent_hour",
+    "M09_house_tree_and_utensil_origins_are_separate",
+    "M09_house_construction_start_scope_is_flagged",
+    "M10_trigger_event_is_not_target_event",
+    "M10_forecast_window_is_not_casting_time",
+    "M11_question_formed_does_not_auto_enter_numeric_mapping",
+    "M12_toward_back_is_relative_temporal_relation",
+    "M13_static_divination_calendar_is_interpretive_context",
+    "M14_chart_stage_and_observation_are_separate",
+    "M15_pre_post_chart_phase_is_not_casting_time",
+    "M16_ten_responses_are_heterogeneous_reference_axes",
+    "M17_response_horizon_basis_is_not_initial_casting_input",
+    "M18_prediction_horizon_is_not_event_timestamp",
+    "M19_posture_and_seat_are_not_time_anchors",
+    "all_12_case_and_clause_ids_unique",
+    "C01_plum_casting_input_and_trigger_are_separate",
+    "C02_peony_question_cast_and_response_window_are_separate",
+    "C03_night_knock_preserves_season_hour_and_sound_counts",
+    "C04_today_word_is_not_a_calendar_anchor",
+    "C05_animal_birth_uses_object_birth",
+    "C06_animal_purchase_preserves_day_precision",
+    "C07_house_origin_semantics_are_not_overclaimed",
+    "C10_cow_slaughter_target_is_not_object_purchase_origin",
+    "C12_branch_fall_is_not_tree_planting_origin"
+  ],
+  "fixture_matrix": [
+    {
+      "id": "method_crosswalk",
+      "methods": 19
+    },
+    {
+      "id": "case_crosswalk",
+      "cases": 12
+    },
+    {
+      "id": "schema_semantics",
+      "gaps": 8
+    }
+  ],
+  "data_boundary": {
+    "new_sources": 0,
+    "new_original_pages": 0,
+    "real_cases": false,
+    "predictive_validation": false,
+    "schema_changed": false,
+    "software_changed": false
+  }
+}

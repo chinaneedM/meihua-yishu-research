@@ -1,0 +1,802 @@
+{
+  "schema": "meihua-sound-segmentation-and-observation-window-b224",
+  "date": "2026-12-13",
+  "base": "1c4d9a03ef4c5cfc9fd9f5d2e8b1b75a71b4706d",
+  "priorCI": {
+    "run": 49124248296,
+    "conclusion": "success"
+  },
+  "images": [
+    {
+      "source": "MH-S-0004",
+      "zero": 14,
+      "receipt": "turn379910view0",
+      "scope": "印3通则取爻加时、年月日"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 15,
+      "receipt": "turn379910view1",
+      "scope": "印4物数配时、声数加时"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 16,
+      "receipt": "turn379910view2",
+      "scope": "印5四字以上四声"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 17,
+      "receipt": "turn379910view3",
+      "scope": "印6十一字以上字数、丈尺"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 18,
+      "receipt": "turn379910view4",
+      "scope": "印7尺寸加时、为人占一句两句多句"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 23,
+      "receipt": "turn379910view5",
+      "scope": "印12借物一声而止继五声"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 24,
+      "receipt": "turn379910view6",
+      "scope": "印13借物16四爻、三乾二巽、今日八五"
+    },
+    {
+      "source": "MH-S-0004",
+      "zero": 25,
+      "receipt": "turn379910view7",
+      "scope": "印14今日解释震兑、牌额"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 6,
+      "receipt": "turn379910view8",
+      "scope": "物理7物数配时"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 7,
+      "receipt": "turn379910view9",
+      "scope": "物理8声音加时并总数除六、四声"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 8,
+      "receipt": "turn379910view10",
+      "scope": "物理9多语初上后下、尺寸无加时"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 11,
+      "receipt": "turn379910view11",
+      "scope": "物理12两段叩声16四爻，金木二乾二巽暂读"
+    },
+    {
+      "source": "MH-S-0036",
+      "zero": 12,
+      "receipt": "turn379910view12",
+      "scope": "物理13今日六字及反馈"
+    },
+    {
+      "source": "MH-S-0038",
+      "zero": 33,
+      "receipt": "turn762607view0",
+      "scope": "印33物数/声音"
+    },
+    {
+      "source": "MH-S-0038",
+      "zero": 36,
+      "receipt": "turn762607view1",
+      "scope": "印36十一字及尺寸夹注"
+    },
+    {
+      "source": "MH-S-0038",
+      "zero": 37,
+      "receipt": "turn762607view2",
+      "scope": "印37为人占合末后暂读"
+    },
+    {
+      "source": "MH-S-0038",
+      "zero": 42,
+      "receipt": "turn762607view3",
+      "scope": "印42牡丹因问上下文"
+    },
+    {
+      "source": "MH-S-0038",
+      "zero": 43,
+      "receipt": "turn762607view4",
+      "scope": "印43借物1/5/10及三乾二巽"
+    },
+    {
+      "source": "MH-S-0038",
+      "zero": 44,
+      "receipt": "turn762607view5",
+      "scope": "印44六字例与震兑"
+    }
+  ],
+  "reads": [
+    {
+      "source": "MH-S-0006",
+      "receipt": "turn465557view0 L242–347; turn522666view1 L408–430"
+    },
+    {
+      "source": "MH-S-0038",
+      "receipt": "turn522666view0 L107,123–131; turn157646view0",
+      "scope": "第一册78页，既有实物"
+    }
+  ],
+  "findings": [
+    {
+      "topic": "声音分组",
+      "scope": "三本叩门一声停止、继五声，加酉10只参与动爻；不与声音单数加时取下混用。古例未规定停顿长度、漏听及跨时辰如何处理。",
+      "refs": [
+        "turn379910view5",
+        "turn379910view6",
+        "turn379910view11",
+        "turn762607view4"
+      ]
+    },
+    {
+      "topic": "话语分组",
+      "scope": "今日六字按今平1日入4动去3与静去3如平1何平1取8/5，无时数明载；三本题内属于声音占例，实际规则为历史四声分组，不能由类别标题认定必加时。",
+      "refs": [
+        "turn379910view6",
+        "turn379910view12",
+        "turn762607view5"
+      ]
+    },
+    {
+      "topic": "句末边界",
+      "scope": "文明为人占一句按字数分、两句先上后下、多语初或末一句；庆应多语初一句上后一句下；韩国合末后字暂读。三个传本均未给可量化停顿、闭窗或重占判据。",
+      "refs": [
+        "turn379910view4",
+        "turn379910view10",
+        "turn762607view2"
+      ]
+    },
+    {
+      "topic": "金木计数",
+      "scope": "文明及韩国三乾二巽清晰；庆应左面末列二乾二巽为单人暂读，须再校。五槽计数符合前两本，合并相同本互可形式复现二乾二巽，但不证明庆应采用这种方式。",
+      "refs": [
+        "turn379910view6",
+        "turn379910view11",
+        "turn762607view4"
+      ]
+    },
+    {
+      "topic": "观察与反馈",
+      "scope": "借物先知来者借物，再要求暂勿说明具体物名（文明韩勿言，庆应缓言字候选），儿子断锄、先生断斧，后闻借斧；不可把先断锄从效验记录删除，也不声称有独立事实核验。今日事后仅笼统果然，不能逐项当实证。",
+      "refs": [
+        "turn379910view5",
+        "turn379910view6",
+        "turn379910view7",
+        "turn379910view11",
+        "turn379910view12",
+        "turn762607view4",
+        "turn762607view5"
+      ]
+    },
+    {
+      "topic": "加时范围",
+      "scope": "文明爻通则取爻当加时；庆应声音专条有总数除六；物数下配时、声数加时下配、尺寸文明韩国加时而庆应无明加时；本轮不重设算法，也不由无记时断言所有字占不加时。",
+      "refs": [
+        "turn379910view0",
+        "turn379910view1",
+        "turn379910view4",
+        "turn379910view9",
+        "turn379910view10",
+        "turn762607view0",
+        "turn762607view1"
+      ]
+    }
+  ],
+  "formal": {
+    "actual": {
+      "upper": "乾",
+      "lower": "巽",
+      "total": 16,
+      "moving": 4,
+      "changed": [
+        "巽",
+        "巽"
+      ],
+      "mutual": [
+        "乾",
+        "乾"
+      ],
+      "body": "巽"
+    },
+    "today": {
+      "upper": "坤",
+      "lower": "巽",
+      "total": 13,
+      "moving": 1,
+      "changed": [
+        "坤",
+        "乾"
+      ],
+      "mutual": [
+        "震",
+        "兑"
+      ],
+      "body": "坤"
+    },
+    "segmentation": [
+      {
+        "groups": [
+          1,
+          5
+        ],
+        "upper": "乾",
+        "lower": "巽",
+        "total": 16,
+        "moving": 4,
+        "changed": [
+          "巽",
+          "巽"
+        ],
+        "mutual": [
+          "乾",
+          "乾"
+        ],
+        "body": "巽"
+      },
+      {
+        "groups": [
+          2,
+          4
+        ],
+        "upper": "兑",
+        "lower": "震",
+        "total": 16,
+        "moving": 4,
+        "changed": [
+          "坎",
+          "震"
+        ],
+        "mutual": [
+          "巽",
+          "艮"
+        ],
+        "body": "震"
+      },
+      {
+        "groups": [
+          3,
+          3
+        ],
+        "upper": "离",
+        "lower": "离",
+        "total": 16,
+        "moving": 4,
+        "changed": [
+          "艮",
+          "离"
+        ],
+        "mutual": [
+          "兑",
+          "巽"
+        ],
+        "body": "离"
+      },
+      {
+        "groups": [
+          4,
+          2
+        ],
+        "upper": "震",
+        "lower": "兑",
+        "total": 16,
+        "moving": 4,
+        "changed": [
+          "坤",
+          "兑"
+        ],
+        "mutual": [
+          "坎",
+          "离"
+        ],
+        "body": "兑"
+      },
+      {
+        "groups": [
+          5,
+          1
+        ],
+        "upper": "巽",
+        "lower": "乾",
+        "total": 16,
+        "moving": 4,
+        "changed": [
+          "乾",
+          "乾"
+        ],
+        "mutual": [
+          "离",
+          "兑"
+        ],
+        "body": "乾"
+      }
+    ],
+    "soundAlternatives": [
+      {
+        "id": "recorded",
+        "kind": "two groups",
+        "groups": [
+          1,
+          5
+        ],
+        "upper": "乾",
+        "lower": "巽",
+        "total": 16,
+        "moving": 4,
+        "changed": [
+          "巽",
+          "巽"
+        ],
+        "mutual": [
+          "乾",
+          "乾"
+        ],
+        "body": "巽"
+      },
+      {
+        "id": "merge",
+        "kind": "single sound count plus hour; assumption about moving total",
+        "groups": [
+          6
+        ],
+        "upper": "坎",
+        "lower": "坤",
+        "total": 16,
+        "moving": 4,
+        "changed": [
+          "兑",
+          "坤"
+        ],
+        "mutual": [
+          "艮",
+          "坤"
+        ],
+        "body": "坤"
+      },
+      {
+        "id": "first_closed",
+        "kind": "single group first",
+        "groups": [
+          1
+        ],
+        "upper": "乾",
+        "lower": "离",
+        "total": 11,
+        "moving": 5,
+        "changed": [
+          "离",
+          "离"
+        ],
+        "mutual": [
+          "乾",
+          "巽"
+        ],
+        "body": "离"
+      },
+      {
+        "id": "last_only",
+        "kind": "single group last",
+        "groups": [
+          5
+        ],
+        "upper": "巽",
+        "lower": "艮",
+        "total": 15,
+        "moving": 3,
+        "changed": [
+          "巽",
+          "坤"
+        ],
+        "mutual": [
+          "离",
+          "坎"
+        ],
+        "body": "巽"
+      },
+      {
+        "id": "object_count",
+        "kind": "formal direct hour lower; not actual sound rule",
+        "groups": [
+          6
+        ],
+        "upper": "坎",
+        "lower": "兑",
+        "total": 16,
+        "moving": 4,
+        "changed": [
+          "兑",
+          "兑"
+        ],
+        "mutual": [
+          "艮",
+          "震"
+        ],
+        "body": "兑"
+      }
+    ],
+    "crossing": [
+      {
+        "hour": 9,
+        "upper": "乾",
+        "lower": "巽",
+        "total": 15,
+        "moving": 3,
+        "changed": [
+          "乾",
+          "坎"
+        ],
+        "mutual": [
+          "乾",
+          "乾"
+        ],
+        "body": "乾"
+      },
+      {
+        "hour": 10,
+        "upper": "乾",
+        "lower": "巽",
+        "total": 16,
+        "moving": 4,
+        "changed": [
+          "巽",
+          "巽"
+        ],
+        "mutual": [
+          "乾",
+          "乾"
+        ],
+        "body": "巽"
+      },
+      {
+        "hour": 11,
+        "upper": "乾",
+        "lower": "巽",
+        "total": 17,
+        "moving": 5,
+        "changed": [
+          "离",
+          "巽"
+        ],
+        "mutual": [
+          "乾",
+          "乾"
+        ],
+        "body": "巽"
+      }
+    ],
+    "partitionSweep": [
+      {
+        "total": 2,
+        "partitionCount": 1,
+        "mainDistinct": 1,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 1,
+        "differentMoving": 0
+      },
+      {
+        "total": 3,
+        "partitionCount": 2,
+        "mainDistinct": 2,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 1,
+        "differentMoving": 0
+      },
+      {
+        "total": 4,
+        "partitionCount": 3,
+        "mainDistinct": 3,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 1,
+        "differentMoving": 0
+      },
+      {
+        "total": 5,
+        "partitionCount": 4,
+        "mainDistinct": 4,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 1,
+        "differentMoving": 0
+      },
+      {
+        "total": 6,
+        "partitionCount": 5,
+        "mainDistinct": 5,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 1,
+        "differentMoving": 0
+      },
+      {
+        "total": 7,
+        "partitionCount": 6,
+        "mainDistinct": 6,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 1,
+        "differentMoving": 0
+      },
+      {
+        "total": 8,
+        "partitionCount": 7,
+        "mainDistinct": 7,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 1,
+        "differentMoving": 0
+      },
+      {
+        "total": 9,
+        "partitionCount": 8,
+        "mainDistinct": 8,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 1,
+        "differentMoving": 0
+      },
+      {
+        "total": 10,
+        "partitionCount": 9,
+        "mainDistinct": 8,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 2,
+        "differentMoving": 2
+      },
+      {
+        "total": 11,
+        "partitionCount": 10,
+        "mainDistinct": 8,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 2,
+        "differentMoving": 4
+      },
+      {
+        "total": 12,
+        "partitionCount": 11,
+        "mainDistinct": 8,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 2,
+        "differentMoving": 6
+      },
+      {
+        "total": 13,
+        "partitionCount": 12,
+        "mainDistinct": 8,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 2,
+        "differentMoving": 8
+      },
+      {
+        "total": 14,
+        "partitionCount": 13,
+        "mainDistinct": 8,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 2,
+        "differentMoving": 10
+      },
+      {
+        "total": 15,
+        "partitionCount": 14,
+        "mainDistinct": 8,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 2,
+        "differentMoving": 12
+      },
+      {
+        "total": 16,
+        "partitionCount": 15,
+        "mainDistinct": 8,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 2,
+        "differentMoving": 14
+      },
+      {
+        "total": 17,
+        "partitionCount": 16,
+        "mainDistinct": 8,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 1,
+        "differentMoving": 16
+      },
+      {
+        "total": 18,
+        "partitionCount": 17,
+        "mainDistinct": 8,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 2,
+        "differentMoving": 17
+      },
+      {
+        "total": 19,
+        "partitionCount": 18,
+        "mainDistinct": 8,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 2,
+        "differentMoving": 18
+      },
+      {
+        "total": 20,
+        "partitionCount": 19,
+        "mainDistinct": 8,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 2,
+        "differentMoving": 19
+      },
+      {
+        "total": 21,
+        "partitionCount": 20,
+        "mainDistinct": 8,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 2,
+        "differentMoving": 20
+      },
+      {
+        "total": 22,
+        "partitionCount": 21,
+        "mainDistinct": 8,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 2,
+        "differentMoving": 21
+      },
+      {
+        "total": 23,
+        "partitionCount": 22,
+        "mainDistinct": 8,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 2,
+        "differentMoving": 22
+      },
+      {
+        "total": 24,
+        "partitionCount": 23,
+        "mainDistinct": 8,
+        "rawMovingDistinct": 1,
+        "reducedMovingDistinct": 2,
+        "differentMoving": 23
+      }
+    ],
+    "counts": [
+      {
+        "mode": "本卦＋两互",
+        "slots": [
+          "乾",
+          "巽",
+          "乾",
+          "乾"
+        ],
+        "count": {
+          "乾": 3,
+          "巽": 1
+        }
+      },
+      {
+        "mode": "本卦＋两互＋变用",
+        "slots": [
+          "乾",
+          "巽",
+          "乾",
+          "乾",
+          "巽"
+        ],
+        "count": {
+          "乾": 3,
+          "巽": 2
+        }
+      },
+      {
+        "mode": "本卦＋两互＋变卦上下",
+        "slots": [
+          "乾",
+          "巽",
+          "乾",
+          "乾",
+          "巽",
+          "巽"
+        ],
+        "count": {
+          "乾": 3,
+          "巽": 3
+        }
+      },
+      {
+        "mode": "本卦＋相同本互仅计一次＋变用",
+        "slots": [
+          "乾",
+          "巽",
+          "乾",
+          "巽"
+        ],
+        "count": {
+          "乾": 2,
+          "巽": 2
+        }
+      }
+    ],
+    "scope": "正整数总响数2–24，恰两段、固定时10、先天数及正余数；反事实不称古法或实际观测。归约比较是分段专项，非重复旧单声枚举。9/10/11仅假定不同时间输入。"
+  },
+  "checks": [
+    {
+      "name": "19图唯一",
+      "pass": true
+    },
+    {
+      "name": "三见证8/5/6",
+      "pass": true
+    },
+    {
+      "name": "借物原卦爻",
+      "pass": true
+    },
+    {
+      "name": "今日原卦爻",
+      "pass": true
+    },
+    {
+      "name": "六响五划分五本卦",
+      "pass": true
+    },
+    {
+      "name": "六响原数动爻固定四",
+      "pass": true
+    },
+    {
+      "name": "单数替代各异",
+      "pass": true
+    },
+    {
+      "name": "时辰边界三不同爻",
+      "pass": true
+    },
+    {
+      "name": "分割N候选数min(N-1,8)",
+      "pass": true
+    },
+    {
+      "name": "原始总数不受分段影响",
+      "pass": true
+    },
+    {
+      "name": "超过8有归约敏感",
+      "pass": true
+    },
+    {
+      "name": "五槽3乾2巽",
+      "pass": true
+    },
+    {
+      "name": "六槽3乾3巽",
+      "pass": true
+    },
+    {
+      "name": "合并本互形式2乾2巽",
+      "pass": true
+    },
+    {
+      "name": "B047/B125原例回归",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "19张三既有实物，韩国仅第一册，无新增独立版本、真实占验、原始录音或实验。",
+    "庆应二乾二巽与缓言单人暂读；五槽/去重互等只是形式相容，不能反证谱系或判定古法。",
+    "四声非现代普通话调号；不把任何分段/起止时间规则设为默认，不改软件。",
+    "私人材料未推进，后册未尝试；既有文献重新复核不新增来源。"
+  ],
+  "execution": {
+    "t0": "2026-12-13T14:55:21.741Z",
+    "recovery": "2026-12-13T14:55:26.069Z",
+    "sealed": "2026-12-13T14:57:33.829Z",
+    "scope": "工具UTC墙钟含检索等待，非纯思考"
+  },
+  "next": "B224三既有实物19图；声数、四声问句、语句闭窗、时数范围及借物金木计数四口径、固定响数分段敏感性；继续定向核庆应借物二乾二巽和缓言疑字与原书写计数，找第四有明确底本见证；再对照卷二论理诀、卦断遗论及同结构老人占，研究任务限定、斧锄竞争断语、起卦前信息与反馈的分离及重复起卦边界；若无新见证先形成明确证据与未知分层，避免重复B047/B125枚举。韩国后册仅新入口、六虚未决、入学史及私人研习独立，软件冻结。"
+}

@@ -1,0 +1,221 @@
+{
+  "schema": "meihua-timing-sexagenary-overlap-correction-b158",
+  "date": "2026-12-12",
+  "base": "3c13911a96b6439fb517224fd38846d1be88f8a1",
+  "priorCI": {
+    "run": 48980043507,
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "scope": "B156/157已有证据的独立形式复核与勘误",
+  "correction": {
+    "target": "docs/TIMING-MODEL-SET-SENSITIVITY-B157.json#examples.mixedOverlap",
+    "reason": "下卦字段遗漏，循环内部变量遮蔽；非原古例",
+    "old": {
+      "u": "坤",
+      "moving": 2,
+      "body": "坤",
+      "roles": [
+        [
+          "离",
+          "生体"
+        ],
+        [
+          "震",
+          "克体"
+        ],
+        [
+          "坎",
+          "体克"
+        ],
+        [
+          "乾",
+          "体生"
+        ]
+      ],
+      "gain": [
+        "午",
+        "子",
+        "巳",
+        "亥"
+      ],
+      "loss": [
+        "卯",
+        "戌",
+        "亥",
+        "寅",
+        "申",
+        "酉"
+      ]
+    },
+    "corrected": {
+      "upper": "坤",
+      "lower": "离",
+      "hexagram": "地火明夷",
+      "moving": 2,
+      "changed": "地天泰",
+      "body": "坤",
+      "roles": [
+        [
+          "离",
+          "生体"
+        ],
+        [
+          "震",
+          "克体"
+        ],
+        [
+          "坎",
+          "体克"
+        ],
+        [
+          "乾",
+          "体生"
+        ]
+      ],
+      "gain": [
+        "午",
+        "巳",
+        "子",
+        "亥"
+      ],
+      "loss": [
+        "卯",
+        "寅",
+        "戌",
+        "亥",
+        "申",
+        "酉"
+      ],
+      "shared": [
+        "亥"
+      ]
+    },
+    "impact": "汇总计数通过独立复算，示例字段修正不改变B157计数；保留历史原件"
+  },
+  "totals": {
+    "base": {
+      "stem": {
+        "structuresWithOverlap": 0,
+        "overlapCells": 0,
+        "gainCells": 2172,
+        "lossCells": 2964
+      },
+      "branch": {
+        "structuresWithOverlap": 0,
+        "overlapCells": 0,
+        "gainCells": 2290,
+        "lossCells": 2780
+      },
+      "or": {
+        "structuresWithOverlap": 86,
+        "overlapCells": 390,
+        "gainCells": 4004,
+        "lossCells": 5188
+      },
+      "and": {
+        "structuresWithOverlap": 0,
+        "overlapCells": 0,
+        "gainCells": 458,
+        "lossCells": 556
+      },
+      "trigram": {
+        "structuresWithOverlap": 0,
+        "overlapCells": 0,
+        "gainCells": 1585,
+        "lossCells": 2110
+      },
+      "mixedBranch": {
+        "structuresWithOverlap": 18,
+        "overlapCells": 90,
+        "gainCells": 3015,
+        "lossCells": 3730
+      }
+    },
+    "expanded": {
+      "stem": {
+        "structuresWithOverlap": 0,
+        "overlapCells": 0,
+        "gainCells": 5136,
+        "lossCells": 5136
+      },
+      "branch": {
+        "structuresWithOverlap": 0,
+        "overlapCells": 0,
+        "gainCells": 5390,
+        "lossCells": 4810
+      },
+      "or": {
+        "structuresWithOverlap": 220,
+        "overlapCells": 1790,
+        "gainCells": 8762,
+        "lossCells": 8368
+      },
+      "and": {
+        "structuresWithOverlap": 0,
+        "overlapCells": 0,
+        "gainCells": 1764,
+        "lossCells": 1578
+      },
+      "trigram": {
+        "structuresWithOverlap": 0,
+        "overlapCells": 0,
+        "gainCells": 3930,
+        "lossCells": 3530
+      },
+      "mixedBranch": {
+        "structuresWithOverlap": 102,
+        "overlapCells": 585,
+        "gainCells": 6970,
+        "lossCells": 6185
+      }
+    }
+  },
+  "firstOrOverlap": {
+    "upper": "坤",
+    "lower": "震",
+    "moving": 3,
+    "body": "坤",
+    "roles": [
+      {
+        "trigram": "震",
+        "relation": "克体"
+      },
+      {
+        "trigram": "坤",
+        "relation": "比和"
+      },
+      {
+        "trigram": "坤",
+        "relation": "比和"
+      },
+      {
+        "trigram": "离",
+        "relation": "生体"
+      }
+    ],
+    "day": "丙寅"
+  },
+  "checks": [
+    "旧例唯一缺下卦字段、保留历史",
+    "例中候选集合独立复算一致",
+    "372 structures",
+    "复现B157混合地支重叠",
+    "复现B157得财60标签",
+    "单干、单支、经卦支各自不交",
+    "干或支混合存在重叠",
+    "60周期总格数及计数边界",
+    "各标签日重复五次"
+  ],
+  "limits": [
+    "合成结构及60干支标签，不是历法日期或效验",
+    "五行干且支/或支均是研究者候选；各卦和两组条件不代表古籍已规定的实际断法",
+    "未取得新原页、第三见证或独立校读者；软件冻结"
+  ],
+  "timing": {
+    "firstToolUtc": "2026-12-12T13:27:07.949Z",
+    "b157ReadbackUtc": "2026-12-12T13:30:34.464Z",
+    "sealUtc": "2026-12-12T13:31:35.056Z"
+  },
+  "next": "继续：对照求名、行人及牡丹等非医疗古例中应期尺度与取法，核独立干支纪日证据；若缺乏直接条件则阶段封存，恢复第三汉文正文、26争议古例、零侧、中原音韻何、星表、日本注释；软件冻结。"
+}

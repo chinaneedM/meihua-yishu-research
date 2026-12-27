@@ -1,0 +1,4170 @@
+{
+  "schema": "meihua-research-audit-b706",
+  "batch": "B706",
+  "date": "2026-12-20",
+  "prior": {
+    "head": "0ca04757d89f00d481400ff17e6bc08338099b77",
+    "tree": "4b68c89379c9e1d32716cc8cedc8c97a0c2dc841",
+    "ci": [
+      50636469759,
+      50636469743
+    ],
+    "recovery_job": 156246733348
+  },
+  "evidence": [
+    {
+      "path": "docs/HETU-TWO-LAYER-DYNAMICS-HOLONOMY-B705.json",
+      "assessment": "Fixed HEAD previous eight-state model; no new historical evidence."
+    }
+  ],
+  "formal": {
+    "central": {
+      "assumptions": "Four fixed cardinal labels [1,3,2,4]; insert 5 into one of four cyclic gaps, add 5 for second layer. Five phases advance in fixed order and one binary switch per departing phase.",
+      "equation": "T(q,b)=(q+1 mod5,b XOR m_q)",
+      "proof": [
+        "T^5 changes layer by XOR of all five switches. Exactly half of 32 masks have either parity, giving two cycles of length five or one cycle of length ten.",
+        "For each insertion, numeric parity p(q) of base label fixes unique switch m_q=1 XOR p(q) XOR p(q+1) if every step alternates parity. XOR over five switches is 1, so this rule has a ten-cycle.",
+        "Rotational symmetry obstruction: define R fixing central labels 5 and 10 and rotating each of the outer four labels in each layer. If T is bijective and commutes with R, T maps Fix(R) onto Fix(R), so central and outer labels cannot couple. Insertion family therefore does not preserve that fixed-label C4 action."
+      ],
+      "counts": {
+        "candidates": 128,
+        "period5": 64,
+        "period10": 64,
+        "alternate": [
+          {
+            "k": 0,
+            "base": [
+              1,
+              5,
+              3,
+              2,
+              4
+            ],
+            "mask": 11,
+            "cycles": [
+              [
+                1,
+                10,
+                3,
+                2,
+                9,
+                6,
+                5,
+                8,
+                7,
+                4
+              ]
+            ],
+            "lengths": [
+              10
+            ],
+            "alternate": true
+          },
+          {
+            "k": 1,
+            "base": [
+              1,
+              3,
+              5,
+              2,
+              4
+            ],
+            "mask": 11,
+            "cycles": [
+              [
+                1,
+                8,
+                5,
+                2,
+                9,
+                6,
+                3,
+                10,
+                7,
+                4
+              ]
+            ],
+            "lengths": [
+              10
+            ],
+            "alternate": true
+          },
+          {
+            "k": 2,
+            "base": [
+              1,
+              3,
+              2,
+              5,
+              4
+            ],
+            "mask": 1,
+            "cycles": [
+              [
+                1,
+                8,
+                7,
+                10,
+                9,
+                6,
+                3,
+                2,
+                5,
+                4
+              ]
+            ],
+            "lengths": [
+              10
+            ],
+            "alternate": true
+          },
+          {
+            "k": 3,
+            "base": [
+              1,
+              3,
+              2,
+              4,
+              5
+            ],
+            "mask": 21,
+            "cycles": [
+              [
+                1,
+                8,
+                7,
+                4,
+                5,
+                6,
+                3,
+                2,
+                9,
+                10
+              ]
+            ],
+            "lengths": [
+              10
+            ],
+            "alternate": true
+          }
+        ]
+      },
+      "enumeration": [
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 0,
+          "cycles": [
+            [
+              1,
+              5,
+              3,
+              2,
+              4
+            ],
+            [
+              6,
+              10,
+              8,
+              7,
+              9
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 1,
+          "cycles": [
+            [
+              1,
+              10,
+              8,
+              7,
+              9,
+              6,
+              5,
+              3,
+              2,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 2,
+          "cycles": [
+            [
+              1,
+              5,
+              8,
+              7,
+              9,
+              6,
+              10,
+              3,
+              2,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 3,
+          "cycles": [
+            [
+              1,
+              10,
+              3,
+              2,
+              4
+            ],
+            [
+              5,
+              8,
+              7,
+              9,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 4,
+          "cycles": [
+            [
+              1,
+              5,
+              3,
+              7,
+              9,
+              6,
+              10,
+              8,
+              2,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 5,
+          "cycles": [
+            [
+              1,
+              10,
+              8,
+              2,
+              4
+            ],
+            [
+              5,
+              3,
+              7,
+              9,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 6,
+          "cycles": [
+            [
+              1,
+              5,
+              8,
+              2,
+              4
+            ],
+            [
+              3,
+              7,
+              9,
+              6,
+              10
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 7,
+          "cycles": [
+            [
+              1,
+              10,
+              3,
+              7,
+              9,
+              6,
+              5,
+              8,
+              2,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 8,
+          "cycles": [
+            [
+              1,
+              5,
+              3,
+              2,
+              9,
+              6,
+              10,
+              8,
+              7,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 9,
+          "cycles": [
+            [
+              1,
+              10,
+              8,
+              7,
+              4
+            ],
+            [
+              5,
+              3,
+              2,
+              9,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 10,
+          "cycles": [
+            [
+              1,
+              5,
+              8,
+              7,
+              4
+            ],
+            [
+              3,
+              2,
+              9,
+              6,
+              10
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 11,
+          "cycles": [
+            [
+              1,
+              10,
+              3,
+              2,
+              9,
+              6,
+              5,
+              8,
+              7,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": true
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 12,
+          "cycles": [
+            [
+              1,
+              5,
+              3,
+              7,
+              4
+            ],
+            [
+              2,
+              9,
+              6,
+              10,
+              8
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 13,
+          "cycles": [
+            [
+              1,
+              10,
+              8,
+              2,
+              9,
+              6,
+              5,
+              3,
+              7,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 14,
+          "cycles": [
+            [
+              1,
+              5,
+              8,
+              2,
+              9,
+              6,
+              10,
+              3,
+              7,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 15,
+          "cycles": [
+            [
+              1,
+              10,
+              3,
+              7,
+              4
+            ],
+            [
+              5,
+              8,
+              2,
+              9,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 16,
+          "cycles": [
+            [
+              1,
+              5,
+              3,
+              2,
+              4,
+              6,
+              10,
+              8,
+              7,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 17,
+          "cycles": [
+            [
+              1,
+              10,
+              8,
+              7,
+              9
+            ],
+            [
+              5,
+              3,
+              2,
+              4,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 18,
+          "cycles": [
+            [
+              1,
+              5,
+              8,
+              7,
+              9
+            ],
+            [
+              3,
+              2,
+              4,
+              6,
+              10
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 19,
+          "cycles": [
+            [
+              1,
+              10,
+              3,
+              2,
+              4,
+              6,
+              5,
+              8,
+              7,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 20,
+          "cycles": [
+            [
+              1,
+              5,
+              3,
+              7,
+              9
+            ],
+            [
+              2,
+              4,
+              6,
+              10,
+              8
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 21,
+          "cycles": [
+            [
+              1,
+              10,
+              8,
+              2,
+              4,
+              6,
+              5,
+              3,
+              7,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 22,
+          "cycles": [
+            [
+              1,
+              5,
+              8,
+              2,
+              4,
+              6,
+              10,
+              3,
+              7,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 23,
+          "cycles": [
+            [
+              1,
+              10,
+              3,
+              7,
+              9
+            ],
+            [
+              5,
+              8,
+              2,
+              4,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 24,
+          "cycles": [
+            [
+              1,
+              5,
+              3,
+              2,
+              9
+            ],
+            [
+              4,
+              6,
+              10,
+              8,
+              7
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 25,
+          "cycles": [
+            [
+              1,
+              10,
+              8,
+              7,
+              4,
+              6,
+              5,
+              3,
+              2,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 26,
+          "cycles": [
+            [
+              1,
+              5,
+              8,
+              7,
+              4,
+              6,
+              10,
+              3,
+              2,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 27,
+          "cycles": [
+            [
+              1,
+              10,
+              3,
+              2,
+              9
+            ],
+            [
+              5,
+              8,
+              7,
+              4,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 28,
+          "cycles": [
+            [
+              1,
+              5,
+              3,
+              7,
+              4,
+              6,
+              10,
+              8,
+              2,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 29,
+          "cycles": [
+            [
+              1,
+              10,
+              8,
+              2,
+              9
+            ],
+            [
+              5,
+              3,
+              7,
+              4,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 30,
+          "cycles": [
+            [
+              1,
+              5,
+              8,
+              2,
+              9
+            ],
+            [
+              3,
+              7,
+              4,
+              6,
+              10
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 0,
+          "base": [
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "mask": 31,
+          "cycles": [
+            [
+              1,
+              10,
+              3,
+              7,
+              4,
+              6,
+              5,
+              8,
+              2,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 0,
+          "cycles": [
+            [
+              1,
+              3,
+              5,
+              2,
+              4
+            ],
+            [
+              6,
+              8,
+              10,
+              7,
+              9
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 1,
+          "cycles": [
+            [
+              1,
+              8,
+              10,
+              7,
+              9,
+              6,
+              3,
+              5,
+              2,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 2,
+          "cycles": [
+            [
+              1,
+              3,
+              10,
+              7,
+              9,
+              6,
+              8,
+              5,
+              2,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 3,
+          "cycles": [
+            [
+              1,
+              8,
+              5,
+              2,
+              4
+            ],
+            [
+              3,
+              10,
+              7,
+              9,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 4,
+          "cycles": [
+            [
+              1,
+              3,
+              5,
+              7,
+              9,
+              6,
+              8,
+              10,
+              2,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 5,
+          "cycles": [
+            [
+              1,
+              8,
+              10,
+              2,
+              4
+            ],
+            [
+              3,
+              5,
+              7,
+              9,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 6,
+          "cycles": [
+            [
+              1,
+              3,
+              10,
+              2,
+              4
+            ],
+            [
+              5,
+              7,
+              9,
+              6,
+              8
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 7,
+          "cycles": [
+            [
+              1,
+              8,
+              5,
+              7,
+              9,
+              6,
+              3,
+              10,
+              2,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 8,
+          "cycles": [
+            [
+              1,
+              3,
+              5,
+              2,
+              9,
+              6,
+              8,
+              10,
+              7,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 9,
+          "cycles": [
+            [
+              1,
+              8,
+              10,
+              7,
+              4
+            ],
+            [
+              3,
+              5,
+              2,
+              9,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 10,
+          "cycles": [
+            [
+              1,
+              3,
+              10,
+              7,
+              4
+            ],
+            [
+              5,
+              2,
+              9,
+              6,
+              8
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 11,
+          "cycles": [
+            [
+              1,
+              8,
+              5,
+              2,
+              9,
+              6,
+              3,
+              10,
+              7,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": true
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 12,
+          "cycles": [
+            [
+              1,
+              3,
+              5,
+              7,
+              4
+            ],
+            [
+              2,
+              9,
+              6,
+              8,
+              10
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 13,
+          "cycles": [
+            [
+              1,
+              8,
+              10,
+              2,
+              9,
+              6,
+              3,
+              5,
+              7,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 14,
+          "cycles": [
+            [
+              1,
+              3,
+              10,
+              2,
+              9,
+              6,
+              8,
+              5,
+              7,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 15,
+          "cycles": [
+            [
+              1,
+              8,
+              5,
+              7,
+              4
+            ],
+            [
+              3,
+              10,
+              2,
+              9,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 16,
+          "cycles": [
+            [
+              1,
+              3,
+              5,
+              2,
+              4,
+              6,
+              8,
+              10,
+              7,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 17,
+          "cycles": [
+            [
+              1,
+              8,
+              10,
+              7,
+              9
+            ],
+            [
+              3,
+              5,
+              2,
+              4,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 18,
+          "cycles": [
+            [
+              1,
+              3,
+              10,
+              7,
+              9
+            ],
+            [
+              5,
+              2,
+              4,
+              6,
+              8
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 19,
+          "cycles": [
+            [
+              1,
+              8,
+              5,
+              2,
+              4,
+              6,
+              3,
+              10,
+              7,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 20,
+          "cycles": [
+            [
+              1,
+              3,
+              5,
+              7,
+              9
+            ],
+            [
+              2,
+              4,
+              6,
+              8,
+              10
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 21,
+          "cycles": [
+            [
+              1,
+              8,
+              10,
+              2,
+              4,
+              6,
+              3,
+              5,
+              7,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 22,
+          "cycles": [
+            [
+              1,
+              3,
+              10,
+              2,
+              4,
+              6,
+              8,
+              5,
+              7,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 23,
+          "cycles": [
+            [
+              1,
+              8,
+              5,
+              7,
+              9
+            ],
+            [
+              3,
+              10,
+              2,
+              4,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 24,
+          "cycles": [
+            [
+              1,
+              3,
+              5,
+              2,
+              9
+            ],
+            [
+              4,
+              6,
+              8,
+              10,
+              7
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 25,
+          "cycles": [
+            [
+              1,
+              8,
+              10,
+              7,
+              4,
+              6,
+              3,
+              5,
+              2,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 26,
+          "cycles": [
+            [
+              1,
+              3,
+              10,
+              7,
+              4,
+              6,
+              8,
+              5,
+              2,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 27,
+          "cycles": [
+            [
+              1,
+              8,
+              5,
+              2,
+              9
+            ],
+            [
+              3,
+              10,
+              7,
+              4,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 28,
+          "cycles": [
+            [
+              1,
+              3,
+              5,
+              7,
+              4,
+              6,
+              8,
+              10,
+              2,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 29,
+          "cycles": [
+            [
+              1,
+              8,
+              10,
+              2,
+              9
+            ],
+            [
+              3,
+              5,
+              7,
+              4,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 30,
+          "cycles": [
+            [
+              1,
+              3,
+              10,
+              2,
+              9
+            ],
+            [
+              5,
+              7,
+              4,
+              6,
+              8
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 1,
+          "base": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "mask": 31,
+          "cycles": [
+            [
+              1,
+              8,
+              5,
+              7,
+              4,
+              6,
+              3,
+              10,
+              2,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 0,
+          "cycles": [
+            [
+              1,
+              3,
+              2,
+              5,
+              4
+            ],
+            [
+              6,
+              8,
+              7,
+              10,
+              9
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 1,
+          "cycles": [
+            [
+              1,
+              8,
+              7,
+              10,
+              9,
+              6,
+              3,
+              2,
+              5,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": true
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 2,
+          "cycles": [
+            [
+              1,
+              3,
+              7,
+              10,
+              9,
+              6,
+              8,
+              2,
+              5,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 3,
+          "cycles": [
+            [
+              1,
+              8,
+              2,
+              5,
+              4
+            ],
+            [
+              3,
+              7,
+              10,
+              9,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 4,
+          "cycles": [
+            [
+              1,
+              3,
+              2,
+              10,
+              9,
+              6,
+              8,
+              7,
+              5,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 5,
+          "cycles": [
+            [
+              1,
+              8,
+              7,
+              5,
+              4
+            ],
+            [
+              3,
+              2,
+              10,
+              9,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 6,
+          "cycles": [
+            [
+              1,
+              3,
+              7,
+              5,
+              4
+            ],
+            [
+              2,
+              10,
+              9,
+              6,
+              8
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 7,
+          "cycles": [
+            [
+              1,
+              8,
+              2,
+              10,
+              9,
+              6,
+              3,
+              7,
+              5,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 8,
+          "cycles": [
+            [
+              1,
+              3,
+              2,
+              5,
+              9,
+              6,
+              8,
+              7,
+              10,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 9,
+          "cycles": [
+            [
+              1,
+              8,
+              7,
+              10,
+              4
+            ],
+            [
+              3,
+              2,
+              5,
+              9,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 10,
+          "cycles": [
+            [
+              1,
+              3,
+              7,
+              10,
+              4
+            ],
+            [
+              2,
+              5,
+              9,
+              6,
+              8
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 11,
+          "cycles": [
+            [
+              1,
+              8,
+              2,
+              5,
+              9,
+              6,
+              3,
+              7,
+              10,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 12,
+          "cycles": [
+            [
+              1,
+              3,
+              2,
+              10,
+              4
+            ],
+            [
+              5,
+              9,
+              6,
+              8,
+              7
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 13,
+          "cycles": [
+            [
+              1,
+              8,
+              7,
+              5,
+              9,
+              6,
+              3,
+              2,
+              10,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 14,
+          "cycles": [
+            [
+              1,
+              3,
+              7,
+              5,
+              9,
+              6,
+              8,
+              2,
+              10,
+              4
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 15,
+          "cycles": [
+            [
+              1,
+              8,
+              2,
+              10,
+              4
+            ],
+            [
+              3,
+              7,
+              5,
+              9,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 16,
+          "cycles": [
+            [
+              1,
+              3,
+              2,
+              5,
+              4,
+              6,
+              8,
+              7,
+              10,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 17,
+          "cycles": [
+            [
+              1,
+              8,
+              7,
+              10,
+              9
+            ],
+            [
+              3,
+              2,
+              5,
+              4,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 18,
+          "cycles": [
+            [
+              1,
+              3,
+              7,
+              10,
+              9
+            ],
+            [
+              2,
+              5,
+              4,
+              6,
+              8
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 19,
+          "cycles": [
+            [
+              1,
+              8,
+              2,
+              5,
+              4,
+              6,
+              3,
+              7,
+              10,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 20,
+          "cycles": [
+            [
+              1,
+              3,
+              2,
+              10,
+              9
+            ],
+            [
+              5,
+              4,
+              6,
+              8,
+              7
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 21,
+          "cycles": [
+            [
+              1,
+              8,
+              7,
+              5,
+              4,
+              6,
+              3,
+              2,
+              10,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 22,
+          "cycles": [
+            [
+              1,
+              3,
+              7,
+              5,
+              4,
+              6,
+              8,
+              2,
+              10,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 23,
+          "cycles": [
+            [
+              1,
+              8,
+              2,
+              10,
+              9
+            ],
+            [
+              3,
+              7,
+              5,
+              4,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 24,
+          "cycles": [
+            [
+              1,
+              3,
+              2,
+              5,
+              9
+            ],
+            [
+              4,
+              6,
+              8,
+              7,
+              10
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 25,
+          "cycles": [
+            [
+              1,
+              8,
+              7,
+              10,
+              4,
+              6,
+              3,
+              2,
+              5,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 26,
+          "cycles": [
+            [
+              1,
+              3,
+              7,
+              10,
+              4,
+              6,
+              8,
+              2,
+              5,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 27,
+          "cycles": [
+            [
+              1,
+              8,
+              2,
+              5,
+              9
+            ],
+            [
+              3,
+              7,
+              10,
+              4,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 28,
+          "cycles": [
+            [
+              1,
+              3,
+              2,
+              10,
+              4,
+              6,
+              8,
+              7,
+              5,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 29,
+          "cycles": [
+            [
+              1,
+              8,
+              7,
+              5,
+              9
+            ],
+            [
+              3,
+              2,
+              10,
+              4,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 30,
+          "cycles": [
+            [
+              1,
+              3,
+              7,
+              5,
+              9
+            ],
+            [
+              2,
+              10,
+              4,
+              6,
+              8
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 2,
+          "base": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "mask": 31,
+          "cycles": [
+            [
+              1,
+              8,
+              2,
+              10,
+              4,
+              6,
+              3,
+              7,
+              5,
+              9
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 0,
+          "cycles": [
+            [
+              1,
+              3,
+              2,
+              4,
+              5
+            ],
+            [
+              6,
+              8,
+              7,
+              9,
+              10
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 1,
+          "cycles": [
+            [
+              1,
+              8,
+              7,
+              9,
+              10,
+              6,
+              3,
+              2,
+              4,
+              5
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 2,
+          "cycles": [
+            [
+              1,
+              3,
+              7,
+              9,
+              10,
+              6,
+              8,
+              2,
+              4,
+              5
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 3,
+          "cycles": [
+            [
+              1,
+              8,
+              2,
+              4,
+              5
+            ],
+            [
+              3,
+              7,
+              9,
+              10,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 4,
+          "cycles": [
+            [
+              1,
+              3,
+              2,
+              9,
+              10,
+              6,
+              8,
+              7,
+              4,
+              5
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 5,
+          "cycles": [
+            [
+              1,
+              8,
+              7,
+              4,
+              5
+            ],
+            [
+              3,
+              2,
+              9,
+              10,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 6,
+          "cycles": [
+            [
+              1,
+              3,
+              7,
+              4,
+              5
+            ],
+            [
+              2,
+              9,
+              10,
+              6,
+              8
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 7,
+          "cycles": [
+            [
+              1,
+              8,
+              2,
+              9,
+              10,
+              6,
+              3,
+              7,
+              4,
+              5
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 8,
+          "cycles": [
+            [
+              1,
+              3,
+              2,
+              4,
+              10,
+              6,
+              8,
+              7,
+              9,
+              5
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 9,
+          "cycles": [
+            [
+              1,
+              8,
+              7,
+              9,
+              5
+            ],
+            [
+              3,
+              2,
+              4,
+              10,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 10,
+          "cycles": [
+            [
+              1,
+              3,
+              7,
+              9,
+              5
+            ],
+            [
+              2,
+              4,
+              10,
+              6,
+              8
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 11,
+          "cycles": [
+            [
+              1,
+              8,
+              2,
+              4,
+              10,
+              6,
+              3,
+              7,
+              9,
+              5
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 12,
+          "cycles": [
+            [
+              1,
+              3,
+              2,
+              9,
+              5
+            ],
+            [
+              4,
+              10,
+              6,
+              8,
+              7
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 13,
+          "cycles": [
+            [
+              1,
+              8,
+              7,
+              4,
+              10,
+              6,
+              3,
+              2,
+              9,
+              5
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 14,
+          "cycles": [
+            [
+              1,
+              3,
+              7,
+              4,
+              10,
+              6,
+              8,
+              2,
+              9,
+              5
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 15,
+          "cycles": [
+            [
+              1,
+              8,
+              2,
+              9,
+              5
+            ],
+            [
+              3,
+              7,
+              4,
+              10,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 16,
+          "cycles": [
+            [
+              1,
+              3,
+              2,
+              4,
+              5,
+              6,
+              8,
+              7,
+              9,
+              10
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 17,
+          "cycles": [
+            [
+              1,
+              8,
+              7,
+              9,
+              10
+            ],
+            [
+              3,
+              2,
+              4,
+              5,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 18,
+          "cycles": [
+            [
+              1,
+              3,
+              7,
+              9,
+              10
+            ],
+            [
+              2,
+              4,
+              5,
+              6,
+              8
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 19,
+          "cycles": [
+            [
+              1,
+              8,
+              2,
+              4,
+              5,
+              6,
+              3,
+              7,
+              9,
+              10
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 20,
+          "cycles": [
+            [
+              1,
+              3,
+              2,
+              9,
+              10
+            ],
+            [
+              4,
+              5,
+              6,
+              8,
+              7
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 21,
+          "cycles": [
+            [
+              1,
+              8,
+              7,
+              4,
+              5,
+              6,
+              3,
+              2,
+              9,
+              10
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": true
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 22,
+          "cycles": [
+            [
+              1,
+              3,
+              7,
+              4,
+              5,
+              6,
+              8,
+              2,
+              9,
+              10
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 23,
+          "cycles": [
+            [
+              1,
+              8,
+              2,
+              9,
+              10
+            ],
+            [
+              3,
+              7,
+              4,
+              5,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 24,
+          "cycles": [
+            [
+              1,
+              3,
+              2,
+              4,
+              10
+            ],
+            [
+              5,
+              6,
+              8,
+              7,
+              9
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 25,
+          "cycles": [
+            [
+              1,
+              8,
+              7,
+              9,
+              5,
+              6,
+              3,
+              2,
+              4,
+              10
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 26,
+          "cycles": [
+            [
+              1,
+              3,
+              7,
+              9,
+              5,
+              6,
+              8,
+              2,
+              4,
+              10
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 27,
+          "cycles": [
+            [
+              1,
+              8,
+              2,
+              4,
+              10
+            ],
+            [
+              3,
+              7,
+              9,
+              5,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 28,
+          "cycles": [
+            [
+              1,
+              3,
+              2,
+              9,
+              5,
+              6,
+              8,
+              7,
+              4,
+              10
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 29,
+          "cycles": [
+            [
+              1,
+              8,
+              7,
+              4,
+              10
+            ],
+            [
+              3,
+              2,
+              9,
+              5,
+              6
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 30,
+          "cycles": [
+            [
+              1,
+              3,
+              7,
+              4,
+              10
+            ],
+            [
+              2,
+              9,
+              5,
+              6,
+              8
+            ]
+          ],
+          "lengths": [
+            5,
+            5
+          ],
+          "alternate": false
+        },
+        {
+          "k": 3,
+          "base": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "mask": 31,
+          "cycles": [
+            [
+              1,
+              8,
+              2,
+              9,
+              5,
+              6,
+              3,
+              7,
+              4,
+              10
+            ]
+          ],
+          "lengths": [
+            10
+          ],
+          "alternate": false
+        }
+      ]
+    },
+    "counterrotation": {
+      "assumptions": "Eight outer states, not central; q mod4, b mod2; direction of step depends on departing layer.",
+      "equation": "T(q,b)=(q+(-1)^b mod4,b XOR m_q)",
+      "proof": "At arrival q the two candidates come from q-1 layer0 and q+1 layer1; their output layers distinct iff m_(q-1)=m_(q+1). Hence exactly four bijective switch masks, no eight-cycle in this family.",
+      "enumeration": [
+        {
+          "mask": 0,
+          "bij": true,
+          "cycles": [
+            4,
+            4
+          ]
+        },
+        {
+          "mask": 1,
+          "bij": false,
+          "cycles": null
+        },
+        {
+          "mask": 2,
+          "bij": false,
+          "cycles": null
+        },
+        {
+          "mask": 3,
+          "bij": false,
+          "cycles": null
+        },
+        {
+          "mask": 4,
+          "bij": false,
+          "cycles": null
+        },
+        {
+          "mask": 5,
+          "bij": true,
+          "cycles": [
+            4,
+            4
+          ]
+        },
+        {
+          "mask": 6,
+          "bij": false,
+          "cycles": null
+        },
+        {
+          "mask": 7,
+          "bij": false,
+          "cycles": null
+        },
+        {
+          "mask": 8,
+          "bij": false,
+          "cycles": null
+        },
+        {
+          "mask": 9,
+          "bij": false,
+          "cycles": null
+        },
+        {
+          "mask": 10,
+          "bij": true,
+          "cycles": [
+            4,
+            4
+          ]
+        },
+        {
+          "mask": 11,
+          "bij": false,
+          "cycles": null
+        },
+        {
+          "mask": 12,
+          "bij": false,
+          "cycles": null
+        },
+        {
+          "mask": 13,
+          "bij": false,
+          "cycles": null
+        },
+        {
+          "mask": 14,
+          "bij": false,
+          "cycles": null
+        },
+        {
+          "mask": 15,
+          "bij": true,
+          "cycles": [
+            2,
+            2,
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    "check": "Actual JS integer enumeration, bijection and cycle decomposition; non-bijective laws not decomposed."
+  },
+  "limits": [
+    "Central insertion and two-layer dynamics are independent modern assumptions; not historical reconstruction.",
+    "Fixed rotation action obstruction is conditional and does not exclude enlarged state spaces or different symmetry actions.",
+    "Opposite directions are discrete state transitions, not physical helices.",
+    "No new historical or empirical predictive evidence."
+  ],
+  "summary": "B706基线0ca04757d89f00d481400ff17e6bc08338099b77/tree 4b68c89379c9e1d32716cc8cedc8c97a0c2dc841，双CI50636469759/50636469743 success、job156246733348实读R3/R4/分页PASS；1483路径、1795来源、89开放、四P0，NEXT前缀历史边界匹配、开放PR零。Q0085/Q0086承B705，外围四方1,3,2,4循环中任一间隙插入中央5，两层n,n+5，同步五相位及五个二元换层开关。四插入位置×32律=128标记参数候选（非独立同构类），实际JS得64个双五循环、64个单十循环；全程异奇偶每插入位置唯一，共4个，皆单十循环（五步奇数次奇偶翻转，回同方必换层）。例如中央置4之后，掩码21，1,8,7,4,5,6,3,2,9,10依次复位。严格四方轮转等变的十状态可逆映射不可能耦合中央与外围：中央为旋转固定点，等变映射及其逆保固定点集，故单十循环必须破此特定对称、改变状态表示或放宽假设。另外围逆向模型T(q,b)=(q+(-1)^b mod4,b XOR m_q)，中央暂排除，16律中仅m_q=m_(q+2)的4律可逆；掩码0/5/10为双四循环，15为四个二循环，无单八循环，异向不自动产生长周期。非可逆律仅标注未分类，不泛称无动态意义。两项分别是离散生成律而非DNA或天体轨迹；中心顺序不是古法证据，方向观测是否包含中心需明确。无新文献/原页/规则/案例/效验，历史NEXT机器继承未逐项语义核读。",
+  "next": "B707继续Q0085/Q0086，研究放宽固定中心或扩大状态空间后的对称耦合、可观察周期与隐藏信息，优先比较独立生成律及反例，或转动态聚散阈值定义；不重算B680/B681/B701–B706。Q0087待唐会要、沈本、旧唐书校勘记原页、实际尺制和古角制。Q0081/Q0082待圆图原页及多环模型。Q0001/Q0005待杨胜祥全文、韩国抄本观梅集及明代书目原页；Q0002待闻见录及同话录原页；Q0064–0066待革节巵言原页、地方用历、马伟华2015及简仪正文。Q0075/0079、Q0089、Q0077/0084、四P0、Q0043/0056、Q0009、Q0012/0052/0072及完整历史NEXT、软件冻结保留。"
+}

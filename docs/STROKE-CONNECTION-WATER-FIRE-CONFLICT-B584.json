@@ -1,0 +1,293 @@
+{
+  "schema": "meihua-research-audit-b584",
+  "date": "2026-12-18",
+  "base_head": "3351336b9f2485fc6def630f24253904e676afb9",
+  "question": "MH-Q-0052",
+  "new_sources": [
+    "MH-S-1412",
+    "MH-S-1413"
+  ],
+  "linked_sources": [
+    "MH-S-0633",
+    "MH-S-1412",
+    "MH-S-1413"
+  ],
+  "images": [
+    {
+      "page_zero": 182,
+      "ref": "turn534004view3",
+      "printed": 39
+    },
+    {
+      "page_zero": 184,
+      "ref": "turn534004view4",
+      "printed": 41
+    },
+    {
+      "page_zero": 185,
+      "ref": "turn534004view5",
+      "printed": 42
+    },
+    {
+      "page_zero": 186,
+      "ref": "turn534004view6",
+      "printed": 43
+    }
+  ],
+  "repair_images": [
+    {
+      "page_zero": 15,
+      "ref": "turn411288view4"
+    },
+    {
+      "page_zero": 17,
+      "ref": "turn411288view5"
+    },
+    {
+      "page_zero": 18,
+      "ref": "turn411288view6"
+    }
+  ],
+  "conditional_model": {
+    "assumptions": [
+      "仅四点按给定顺序的相邻间隙，非笔顺或古法普遍模型",
+      "断连全极端按已核文字记录，部分连接与未知不作五行裁定"
+    ],
+    "states": [
+      {
+        "gaps": [
+          0,
+          0,
+          0
+        ],
+        "result": "fire_supported"
+      },
+      {
+        "gaps": [
+          0,
+          0,
+          1
+        ],
+        "result": "partial_connection_underdetermined"
+      },
+      {
+        "gaps": [
+          0,
+          0,
+          null
+        ],
+        "result": "unknown_observation"
+      },
+      {
+        "gaps": [
+          0,
+          1,
+          0
+        ],
+        "result": "partial_connection_underdetermined"
+      },
+      {
+        "gaps": [
+          0,
+          1,
+          1
+        ],
+        "result": "partial_connection_underdetermined"
+      },
+      {
+        "gaps": [
+          0,
+          1,
+          null
+        ],
+        "result": "unknown_observation"
+      },
+      {
+        "gaps": [
+          0,
+          null,
+          0
+        ],
+        "result": "unknown_observation"
+      },
+      {
+        "gaps": [
+          0,
+          null,
+          1
+        ],
+        "result": "unknown_observation"
+      },
+      {
+        "gaps": [
+          0,
+          null,
+          null
+        ],
+        "result": "unknown_observation"
+      },
+      {
+        "gaps": [
+          1,
+          0,
+          0
+        ],
+        "result": "partial_connection_underdetermined"
+      },
+      {
+        "gaps": [
+          1,
+          0,
+          1
+        ],
+        "result": "partial_connection_underdetermined"
+      },
+      {
+        "gaps": [
+          1,
+          0,
+          null
+        ],
+        "result": "unknown_observation"
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          0
+        ],
+        "result": "partial_connection_underdetermined"
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          1
+        ],
+        "result": "water_fire_conflict"
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          null
+        ],
+        "result": "unknown_observation"
+      },
+      {
+        "gaps": [
+          1,
+          null,
+          0
+        ],
+        "result": "unknown_observation"
+      },
+      {
+        "gaps": [
+          1,
+          null,
+          1
+        ],
+        "result": "unknown_observation"
+      },
+      {
+        "gaps": [
+          1,
+          null,
+          null
+        ],
+        "result": "unknown_observation"
+      },
+      {
+        "gaps": [
+          null,
+          0,
+          0
+        ],
+        "result": "unknown_observation"
+      },
+      {
+        "gaps": [
+          null,
+          0,
+          1
+        ],
+        "result": "unknown_observation"
+      },
+      {
+        "gaps": [
+          null,
+          0,
+          null
+        ],
+        "result": "unknown_observation"
+      },
+      {
+        "gaps": [
+          null,
+          1,
+          0
+        ],
+        "result": "unknown_observation"
+      },
+      {
+        "gaps": [
+          null,
+          1,
+          1
+        ],
+        "result": "unknown_observation"
+      },
+      {
+        "gaps": [
+          null,
+          1,
+          null
+        ],
+        "result": "unknown_observation"
+      },
+      {
+        "gaps": [
+          null,
+          null,
+          0
+        ],
+        "result": "unknown_observation"
+      },
+      {
+        "gaps": [
+          null,
+          null,
+          1
+        ],
+        "result": "unknown_observation"
+      },
+      {
+        "gaps": [
+          null,
+          null,
+          null
+        ],
+        "result": "unknown_observation"
+      }
+    ],
+    "counts": {
+      "fire_supported": 1,
+      "partial_connection_underdetermined": 6,
+      "unknown_observation": 19,
+      "water_fire_conflict": 1
+    },
+    "checks": 9
+  },
+  "corrections": {
+    "B583": "B583可见执行记录未有web调用，撤回当轮三原页/两新增录文及旧外证实际取得声明，不追认旧ref；本轮实际复取文明印4/6/7（turn411288view4–6，零基15/17/18）、维基卷一turn534004view0 L265–319、刘恒turn534004view1 L90–102、另一录文turn534004view2 L130–136。上一轮用户报告卦符䷌误用于天泽履，应为䷉（第10卦）；雷火丰䷶（第55卦）正确。8,748条件运算保留，但丈尺和尺寸分别有对象类别与取数域，原文未授权同一长物自由改尺度；实验不证明古法可互换。",
+    "B582": "B583所称B582补取亦缺实际web回执；本轮真实重获识典离763及巽186/736（turn860203view0 L391/453）、知命离736（turn860203view1 L163）、鸿鹄现代整理注释完整八轨表（turn860203view2 L833，离768坎672）、另一梅花坎704离763（turn570695view4 L326–373）、汪敬乾216坤144及11520（turn570695view0 L33–45；坤144文字本轮明确，最后算式录文另有错字）。MH-S-1409扫描尚未取得，其他旧断言未全部复核。保留B582数学反例与历史记录，不追认旧证据时点。"
+  },
+  "limits": [
+    "集成两录文同作品，未目验原叶",
+    "不认现代规范字形等于实际书写",
+    "保留原文矛盾及其竞争解释",
+    "非预测效验"
+  ],
+  "next": "B585按B508广度路线择其他低覆盖开放问题（如Q0079庆应全卦阴阳或Q0031制器尚象），先核台账真实标题、独立材料和旧证据；Q0052保留集成实际原叶、韩藏早本、连笔语义和水火冲突，遇新证再深研；Q0013/Q0077保留勘误及全部旧未决，四P0、G-R1、软件冻结和私人边界不变。"
+}

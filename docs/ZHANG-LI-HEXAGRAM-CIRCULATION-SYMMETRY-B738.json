@@ -1,0 +1,526 @@
+{
+  "schema": "meihua-research-audit-b738",
+  "batch": "B738",
+  "date": "2026-12-21",
+  "prior": {
+    "head": "193c4649eaa40eec1c8a1efe6cdd70af15d0bdf4",
+    "tree": "ee7b821485a3631f3a594db083b8c74d097cb750",
+    "ci": [
+      50708275822,
+      50708275840
+    ],
+    "recovery_job": 156472723516
+  },
+  "evidence": [
+    {
+      "id": "MH-S-1868",
+      "locator": "turn858714view0 L77–105；图8 turn201191view0、图9 turn201191view1",
+      "assessment": "当轮实取卷中64卦循环完整录文及两幅可辨局部半圆图：一幅巽坎艮坤、一幅乾兑离震；每宫八枝、卦名卦画及每宫第4、第8卦圈记可辨。图文相互校核，非元刻完整页，未完成64幅逐爻图像独立转录；64卦名按录文逐项核算。原文下体静守、上体动转、一贞八悔及16卦三位相间，另列年节月相传统对应，未作自然机制验证。"
+    },
+    {
+      "id": "MH-S-1871",
+      "locator": "turn858714view1 L48–88,107–108",
+      "assessment": "当轮实取同书另一数字录文，64卦段多处OCR残损，主要用作旁证；震宫首段缺字，不从残文臆补。方图四正与圆图四正的节气卦不同，后续分图复核。"
+    }
+  ],
+  "model": {
+    "type": "modern formalization of recorded cycle",
+    "ring": [
+      "乾",
+      "兑",
+      "离",
+      "震",
+      "坤",
+      "艮",
+      "坎",
+      "巽"
+    ],
+    "indexFormula": "upper=(7-i-j) mod 8, zero-based i=lower index, j=within-palace step",
+    "bits": "least significant bit represents bottom line",
+    "matrix": [
+      [
+        "乾",
+        "夬",
+        "大有",
+        "大壮",
+        "泰",
+        "大畜",
+        "需",
+        "小畜"
+      ],
+      [
+        "履",
+        "兑",
+        "睽",
+        "归妹",
+        "临",
+        "损",
+        "节",
+        "中孚"
+      ],
+      [
+        "同人",
+        "革",
+        "离",
+        "丰",
+        "明夷",
+        "贲",
+        "既济",
+        "家人"
+      ],
+      [
+        "无妄",
+        "随",
+        "噬嗑",
+        "震",
+        "复",
+        "颐",
+        "屯",
+        "益"
+      ],
+      [
+        "否",
+        "萃",
+        "晋",
+        "豫",
+        "坤",
+        "剥",
+        "比",
+        "观"
+      ],
+      [
+        "遁",
+        "咸",
+        "旅",
+        "小过",
+        "谦",
+        "艮",
+        "蹇",
+        "渐"
+      ],
+      [
+        "讼",
+        "困",
+        "未济",
+        "解",
+        "师",
+        "蒙",
+        "坎",
+        "涣"
+      ],
+      [
+        "姤",
+        "大过",
+        "鼎",
+        "恒",
+        "升",
+        "蛊",
+        "井",
+        "巽"
+      ]
+    ],
+    "transcribedTextRows": {
+      "震": "复 震 噬嗑 随 无妄 益 屯 颐",
+      "离": "贲 明夷 丰 离 革 同人 家人 既济",
+      "兑": "节 损 临 归妹 睽 兑 履 中孚",
+      "乾": "小畜 需 大畜 泰 大壮 大有 夬 乾",
+      "巽": "姤 巽 井 蛊 升 恒 鼎 大过",
+      "坎": "困 讼 涣 坎 蒙 师 解 未济",
+      "艮": "旅 咸 遁 渐 蹇 艮 谦 小过",
+      "坤": "豫 晋 萃 否 观 比 剥 坤"
+    },
+    "rows": [
+      {
+        "lower": "震",
+        "steps": [
+          {
+            "upper": "坤",
+            "hexagram": "复",
+            "symmetry": null
+          },
+          {
+            "upper": "震",
+            "hexagram": "震",
+            "symmetry": null
+          },
+          {
+            "upper": "离",
+            "hexagram": "噬嗑",
+            "symmetry": null
+          },
+          {
+            "upper": "兑",
+            "hexagram": "随",
+            "symmetry": "reverse_complement"
+          },
+          {
+            "upper": "乾",
+            "hexagram": "无妄",
+            "symmetry": null
+          },
+          {
+            "upper": "巽",
+            "hexagram": "益",
+            "symmetry": null
+          },
+          {
+            "upper": "坎",
+            "hexagram": "屯",
+            "symmetry": null
+          },
+          {
+            "upper": "艮",
+            "hexagram": "颐",
+            "symmetry": "reverse_fixed"
+          }
+        ]
+      },
+      {
+        "lower": "离",
+        "steps": [
+          {
+            "upper": "艮",
+            "hexagram": "贲",
+            "symmetry": null
+          },
+          {
+            "upper": "坤",
+            "hexagram": "明夷",
+            "symmetry": null
+          },
+          {
+            "upper": "震",
+            "hexagram": "丰",
+            "symmetry": null
+          },
+          {
+            "upper": "离",
+            "hexagram": "离",
+            "symmetry": "reverse_fixed"
+          },
+          {
+            "upper": "兑",
+            "hexagram": "革",
+            "symmetry": null
+          },
+          {
+            "upper": "乾",
+            "hexagram": "同人",
+            "symmetry": null
+          },
+          {
+            "upper": "巽",
+            "hexagram": "家人",
+            "symmetry": null
+          },
+          {
+            "upper": "坎",
+            "hexagram": "既济",
+            "symmetry": "reverse_complement"
+          }
+        ]
+      },
+      {
+        "lower": "兑",
+        "steps": [
+          {
+            "upper": "坎",
+            "hexagram": "节",
+            "symmetry": null
+          },
+          {
+            "upper": "艮",
+            "hexagram": "损",
+            "symmetry": null
+          },
+          {
+            "upper": "坤",
+            "hexagram": "临",
+            "symmetry": null
+          },
+          {
+            "upper": "震",
+            "hexagram": "归妹",
+            "symmetry": "reverse_complement"
+          },
+          {
+            "upper": "离",
+            "hexagram": "睽",
+            "symmetry": null
+          },
+          {
+            "upper": "兑",
+            "hexagram": "兑",
+            "symmetry": null
+          },
+          {
+            "upper": "乾",
+            "hexagram": "履",
+            "symmetry": null
+          },
+          {
+            "upper": "巽",
+            "hexagram": "中孚",
+            "symmetry": "reverse_fixed"
+          }
+        ]
+      },
+      {
+        "lower": "乾",
+        "steps": [
+          {
+            "upper": "巽",
+            "hexagram": "小畜",
+            "symmetry": null
+          },
+          {
+            "upper": "坎",
+            "hexagram": "需",
+            "symmetry": null
+          },
+          {
+            "upper": "艮",
+            "hexagram": "大畜",
+            "symmetry": null
+          },
+          {
+            "upper": "坤",
+            "hexagram": "泰",
+            "symmetry": "reverse_complement"
+          },
+          {
+            "upper": "震",
+            "hexagram": "大壮",
+            "symmetry": null
+          },
+          {
+            "upper": "离",
+            "hexagram": "大有",
+            "symmetry": null
+          },
+          {
+            "upper": "兑",
+            "hexagram": "夬",
+            "symmetry": null
+          },
+          {
+            "upper": "乾",
+            "hexagram": "乾",
+            "symmetry": "reverse_fixed"
+          }
+        ]
+      },
+      {
+        "lower": "巽",
+        "steps": [
+          {
+            "upper": "乾",
+            "hexagram": "姤",
+            "symmetry": null
+          },
+          {
+            "upper": "巽",
+            "hexagram": "巽",
+            "symmetry": null
+          },
+          {
+            "upper": "坎",
+            "hexagram": "井",
+            "symmetry": null
+          },
+          {
+            "upper": "艮",
+            "hexagram": "蛊",
+            "symmetry": "reverse_complement"
+          },
+          {
+            "upper": "坤",
+            "hexagram": "升",
+            "symmetry": null
+          },
+          {
+            "upper": "震",
+            "hexagram": "恒",
+            "symmetry": null
+          },
+          {
+            "upper": "离",
+            "hexagram": "鼎",
+            "symmetry": null
+          },
+          {
+            "upper": "兑",
+            "hexagram": "大过",
+            "symmetry": "reverse_fixed"
+          }
+        ]
+      },
+      {
+        "lower": "坎",
+        "steps": [
+          {
+            "upper": "兑",
+            "hexagram": "困",
+            "symmetry": null
+          },
+          {
+            "upper": "乾",
+            "hexagram": "讼",
+            "symmetry": null
+          },
+          {
+            "upper": "巽",
+            "hexagram": "涣",
+            "symmetry": null
+          },
+          {
+            "upper": "坎",
+            "hexagram": "坎",
+            "symmetry": "reverse_fixed"
+          },
+          {
+            "upper": "艮",
+            "hexagram": "蒙",
+            "symmetry": null
+          },
+          {
+            "upper": "坤",
+            "hexagram": "师",
+            "symmetry": null
+          },
+          {
+            "upper": "震",
+            "hexagram": "解",
+            "symmetry": null
+          },
+          {
+            "upper": "离",
+            "hexagram": "未济",
+            "symmetry": "reverse_complement"
+          }
+        ]
+      },
+      {
+        "lower": "艮",
+        "steps": [
+          {
+            "upper": "离",
+            "hexagram": "旅",
+            "symmetry": null
+          },
+          {
+            "upper": "兑",
+            "hexagram": "咸",
+            "symmetry": null
+          },
+          {
+            "upper": "乾",
+            "hexagram": "遁",
+            "symmetry": null
+          },
+          {
+            "upper": "巽",
+            "hexagram": "渐",
+            "symmetry": "reverse_complement"
+          },
+          {
+            "upper": "坎",
+            "hexagram": "蹇",
+            "symmetry": null
+          },
+          {
+            "upper": "艮",
+            "hexagram": "艮",
+            "symmetry": null
+          },
+          {
+            "upper": "坤",
+            "hexagram": "谦",
+            "symmetry": null
+          },
+          {
+            "upper": "震",
+            "hexagram": "小过",
+            "symmetry": "reverse_fixed"
+          }
+        ]
+      },
+      {
+        "lower": "坤",
+        "steps": [
+          {
+            "upper": "震",
+            "hexagram": "豫",
+            "symmetry": null
+          },
+          {
+            "upper": "离",
+            "hexagram": "晋",
+            "symmetry": null
+          },
+          {
+            "upper": "兑",
+            "hexagram": "萃",
+            "symmetry": null
+          },
+          {
+            "upper": "乾",
+            "hexagram": "否",
+            "symmetry": "reverse_complement"
+          },
+          {
+            "upper": "巽",
+            "hexagram": "观",
+            "symmetry": null
+          },
+          {
+            "upper": "坎",
+            "hexagram": "比",
+            "symmetry": null
+          },
+          {
+            "upper": "艮",
+            "hexagram": "剥",
+            "symmetry": null
+          },
+          {
+            "upper": "坤",
+            "hexagram": "坤",
+            "symmetry": "reverse_fixed"
+          }
+        ]
+      }
+    ],
+    "checks": {
+      "all64NameMatches": true,
+      "distinct64": true,
+      "distinctPairs": true,
+      "initialBottomLineToggle": true,
+      "markedSetMatch": true,
+      "markedPositions": true,
+      "eightEach": true
+    },
+    "rejected": {
+      "claim": "step 4 always reverse-complement and step 8 always reversal-fixed",
+      "counterexample": [
+        "离宫 step4 离; step8 既济",
+        "坎宫 step4 坎; step8 未济"
+      ]
+    },
+    "limits": "no historical uniqueness, physical geometry or divinatory validity; manual conventional name matrix not independent manuscript"
+  },
+  "checks": {
+    "actual_js_checks": 7,
+    "failed": 0,
+    "rejected_claims": 1
+  },
+  "limits": {
+    "legible_cropped_historical_figures": 2,
+    "full_original_pages": 0,
+    "physical_tests": 0,
+    "predictions": 0,
+    "historical_next_semantic_review": false
+  },
+  "summary": "B738基线193c4649eaa40eec1c8a1efe6cdd70af15d0bdf4/treeee7b821485a3631f3a594db083b8c74d097cb750，双CI50708275822/50708275840 success，job156472723516实读R3/R4 PASS；1547工作路径、1871来源、89开放、四P0、NEXT匹配、PR0。重核2来源：HY2790卷中实读64卦全序及图8/9左右半圆两幅局部图，八宫八枝及第4、第8位圈记可辨；DZ0161同书录文OCR缺损，仅旁证。下体静守上体动转、一贞八悔原文明确。令乾兑离震坤艮坎巽索引0..7，固定下卦i，宫内步j=0..7的上卦索引为(7−i−j) mod8；独立手录上下卦名矩阵与文献64卦逐名对照全部吻合，64不同卦及配对、每宫起点上卦等于下卦仅初爻阴阳反转。圈记16卦恰为六爻上下反转不变8卦、反转后逐爻阴阳互补8卦；分别在每宫第4、第8位出现，离坎宫两类次序与其余六宫相反。先试固定第4位为反转互补、第8位为反转不变的推论失败，已保留反例。7项最终断言通过；图像非完整元刻原页，未独立转录64卦逐爻图像。原文季节月相关联仅历史主张，未验证天文物理或效验；现代索引表达不证明原作者使用模运算符号或唯一空间原型。宫名不混用京房八宫。历史NEXT原值完整保留，未逐义务语义重审。",
+  "next": "B739继续Q0085/Q0086：核张理64卦圆图一年八节与月相配置、三位相间的16卦及六爻对称类型；对读同卷因重方图子午卯酉与二分二至对应差异，区分图式、历法模型与实际天文证据。继续追四交整页、LSDZ0155图3细字、刘牧余数画卦、韩邦奇洪范页732、声律和李氏胡氏身份。保持四P0、完整历史NEXT、私人主线、未知结构开放猜想与软件冻结。"
+}

@@ -1,0 +1,539 @@
+{
+  "schema": "meihua-casting-method-coverage-b468",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "e43e6f61cbacff305bb3d93eed6e4551cbbde74b",
+    "tree": "4670b548525f33a9a6bd82f867c6e6192d1b6d7c",
+    "ci": [
+      49534765297,
+      49534765274
+    ],
+    "recoveryJob": 152508071444,
+    "nextSha256": "5e8a1a62a8e8308048068a2e3bd7c7bbb173785780fdb0bf25bf5279b67fd2e3",
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "pdf": "turn674452view0",
+      "zero": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        23,
+        24,
+        25,
+        28,
+        29,
+        30,
+        31
+      ],
+      "refs": [
+        "turn785367view0",
+        "turn785367view1",
+        "turn785367view2",
+        "turn785367view3",
+        "turn785367view4",
+        "turn785367view5",
+        "turn785367view6",
+        "turn785367view7",
+        "turn168905view1",
+        "turn168905view2",
+        "turn168905view3",
+        "turn168905view4",
+        "turn168905view5",
+        "turn168905view6",
+        "turn726952view4"
+      ]
+    },
+    {
+      "source": "MH-S-0036",
+      "pdf": "turn168905view0",
+      "zero": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "refs": [
+        "turn726952view0",
+        "turn726952view1",
+        "turn726952view2",
+        "turn726952view3"
+      ]
+    },
+    {
+      "source": "MH-S-0006",
+      "transcription": "turn674452view1 L242–368"
+    }
+  ],
+  "rows": [
+    {
+      "id": "M01",
+      "name": "年月日時",
+      "input": "历日年月数、日数、时支数",
+      "locator": "一3、庆应6",
+      "formula": "r8(y+m+d), r8(y+m+d+t), r6(y+m+d+t)",
+      "limits": "时基、日界、闰月、官历与地方历日待裁",
+      "software": "datetime",
+      "teaching": "条件式基础教学"
+    },
+    {
+      "id": "M02",
+      "name": "物数",
+      "input": "有明确单位的可数物、时数",
+      "locator": "一3–4、庆应6",
+      "formula": "r8(c),r8(t),r6(c+t)或r6(r8(c)+t)",
+      "limits": "卦数是原数还是归约数，物体单位需预定",
+      "software": "object_count",
+      "teaching": "候选并列"
+    },
+    {
+      "id": "M03",
+      "name": "单段声数",
+      "input": "可分辨的声音次数、时数",
+      "locator": "一4、庆应7",
+      "formula": "r8(c),r8(c+t)或r8(t)；动爻原数/归约另核",
+      "limits": "加时配下歧义；声音事件边界和回声",
+      "software": "single_sound",
+      "teaching": "候选；现软件仅声时和下卦"
+    },
+    {
+      "id": "M04",
+      "name": "双段声数",
+      "input": "先后两段及各次数、时数",
+      "locator": "一12–13",
+      "formula": "r8(a),r8(b),r6(a+b+t)或归约和",
+      "limits": "邻夜案例支持1/5/10，不能任意重分段",
+      "software": "two_sound_groups",
+      "teaching": "条件式古例"
+    },
+    {
+      "id": "M05",
+      "name": "单字左右笔画",
+      "input": "实际楷书笔形，左右分派",
+      "locator": "一4、庆应7",
+      "formula": "r8(a),r8(b),r6(a+b)",
+      "limits": "草书不明不可取；零侧无证，不作自动识字",
+      "software": "stroke_groups",
+      "teaching": "专项"
+    },
+    {
+      "id": "M06",
+      "name": "二三字及分组笔画",
+      "input": "原字形、分组及实际笔画",
+      "locator": "一4–5、14、庆应7",
+      "formula": "人工组数输入；r8(a),r8(b),r6(a+b)",
+      "limits": "二三字分组与计画的具体衔接须核；西林7/8为例非所有字体",
+      "software": "stroke_groups",
+      "teaching": "专项"
+    },
+    {
+      "id": "M07",
+      "name": "四至十字古四声",
+      "input": "历史音系分类、分组声调值",
+      "locator": "一5–6、13、庆应7–8",
+      "formula": "r8(a),r8(b),r6(a+b)",
+      "limits": "平上去入不是现代普通话四调；语音与字形分开",
+      "software": "tone_groups",
+      "teaching": "历史保留，非现代默认"
+    },
+    {
+      "id": "M08",
+      "name": "长文本字数",
+      "input": "已声明的字数及分割",
+      "locator": "一4、6、庆应8",
+      "formula": "r8(floor(n/2)),r8(ceil(n/2)),r6(n)为组合候选",
+      "limits": "十一界、百余/百字、标点及混合文字待证；庆应明确奇数少上多下",
+      "software": "character_count",
+      "teaching": "候选；软件11–100是工程范围"
+    },
+    {
+      "id": "M09",
+      "name": "丈尺",
+      "input": "丈、尺两独立单位的数",
+      "locator": "一6、庆应8",
+      "formula": "r8(a),r8(b),r6(a+b)",
+      "limits": "舍寸；现代度量换算与零侧未裁",
+      "software": "zhang_chi",
+      "teaching": "专项"
+    },
+    {
+      "id": "M10",
+      "name": "尺寸",
+      "input": "尺、寸、按版本选时数",
+      "locator": "一7、庆应8",
+      "formula": "r8(a),r8(b),r6(a+b+t)或r6(a+b)",
+      "limits": "文明加时、庆应未见加时；不强统一",
+      "software": "chi_cun",
+      "teaching": "版本比较"
+    },
+    {
+      "id": "M11",
+      "name": "端法",
+      "input": "经人工确定物卦、方位卦、时数",
+      "locator": "一9、17、庆应9",
+      "formula": "u,l,r6(u+l+t)",
+      "limits": "方位参照、取象多候选，不能自动唯一归卦",
+      "software": "object_direction_hour",
+      "teaching": "条件式基础教学，分类待证"
+    },
+    {
+      "id": "M12",
+      "name": "为人/自己占",
+      "input": "听语、外物、身体、服色、时间等",
+      "locator": "一7–8、庆应8–9",
+      "formula": "方法选择层，非唯一新公式",
+      "limits": "多句话首末、何种观察优先、选择停止条件",
+      "software": "none",
+      "teaching": "讲选择和拒绝边界"
+    },
+    {
+      "id": "M13",
+      "name": "动物占",
+      "input": "单只动物与方向，或初生/初买时",
+      "locator": "一8、庆应9",
+      "formula": "端法或年月日時分支",
+      "limits": "群物限制与鸟占例外分域；事件参照不同",
+      "software": "none",
+      "teaching": "条件式历史教学"
+    },
+    {
+      "id": "M14",
+      "name": "静物占",
+      "input": "初创、初植、初置成或异常触发",
+      "locator": "一8–9、庆应9",
+      "formula": "先判断资格再选具体方法",
+      "limits": "无故不占，不能由任意可见物自动起卦",
+      "software": "none",
+      "teaching": "讲资格与停止条件"
+    },
+    {
+      "id": "M15",
+      "name": "风觉、鸟占、听声、形物、验色",
+      "input": "方向、数量、声源、形态、颜色",
+      "locator": "一18–20",
+      "formula": "观察维度和类象；未必具完整上下卦动爻",
+      "limits": "鸟群数与一般动物限制不同；一物多象不设固定优先",
+      "software": "none",
+      "teaching": "专项；不混同外应"
+    },
+    {
+      "id": "M16",
+      "name": "姓名特征加数",
+      "input": "年月日时与人工特征数",
+      "locator": "B053卷二旧录文定位",
+      "formula": "r8(y+m+d+f),r8(y+m+d+f+t),r6(y+m+d+f+t)",
+      "limits": "旧王姓动爻冲突，未在当轮重获卷二原页",
+      "software": "datetime_name",
+      "teaching": "旧候选待复核"
+    }
+  ],
+  "variants": [
+    {
+      "topic": "尺寸加时",
+      "modern": "文明一7明示加时",
+      "early": "庆应8合尺寸数取爻，未见加时",
+      "status": "两候选保留"
+    },
+    {
+      "topic": "长文本上限",
+      "modern": "文明一6百余字；维基百字",
+      "early": "庆应8百余字",
+      "status": "非硬性100上限"
+    },
+    {
+      "topic": "长文本奇数",
+      "modern": "文明一4通则少上多下，一6长字段仅均平",
+      "early": "庆应8长字段明确少上多下",
+      "status": "早本局部支持，不裁所有临界"
+    },
+    {
+      "topic": "整六",
+      "modern": "文明一2–3说余数，未明整六取六",
+      "early": "庆应6同样未明",
+      "status": "余零政策仍显式"
+    },
+    {
+      "topic": "静物资格",
+      "modern": "文明无故不占",
+      "early": "庆应9无故不占不动不占",
+      "status": "局部语句区别；不作全部方法禁令"
+    }
+  ],
+  "software": {
+    "path": "src/numeric-plan.mjs",
+    "profiles": [
+      "datetime",
+      "object_count",
+      "single_sound",
+      "two_sound_groups",
+      "stroke_groups",
+      "tone_groups",
+      "character_count",
+      "zhang_chi",
+      "chi_cun",
+      "object_direction_hour",
+      "datetime_name"
+    ],
+    "scope": "显式数字输入；无自动历史音调、字形、物象及方位分类；现有有限历法另层，保持冻结"
+  },
+  "questionIds": [
+    "MH-Q-0004",
+    "MH-Q-0007",
+    "MH-Q-0009",
+    "MH-Q-0012",
+    "MH-Q-0013",
+    "MH-Q-0014",
+    "MH-Q-0016",
+    "MH-Q-0058",
+    "MH-Q-0072"
+  ],
+  "probes": [
+    {
+      "id": "date_plum",
+      "actual": [
+        2,
+        3,
+        1
+      ],
+      "expected": [
+        2,
+        3,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "id": "peony",
+      "actual": [
+        1,
+        5,
+        5
+      ],
+      "expected": [
+        1,
+        5,
+        5
+      ],
+      "pass": true
+    },
+    {
+      "id": "two_sound",
+      "actual": [
+        1,
+        5,
+        4
+      ],
+      "expected": [
+        1,
+        5,
+        4
+      ],
+      "pass": true
+    },
+    {
+      "id": "tone",
+      "actual": [
+        8,
+        5,
+        1
+      ],
+      "expected": [
+        8,
+        5,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "id": "xilin",
+      "actual": [
+        7,
+        8,
+        3
+      ],
+      "expected": [
+        7,
+        8,
+        3
+      ],
+      "pass": true
+    },
+    {
+      "id": "xilin_changed",
+      "actual": [
+        7,
+        2,
+        5
+      ],
+      "expected": [
+        7,
+        2,
+        5
+      ],
+      "pass": true
+    },
+    {
+      "id": "object_raw_reduced",
+      "actual": [
+        6,
+        4
+      ],
+      "expected": [
+        6,
+        4
+      ],
+      "pass": true
+    },
+    {
+      "id": "sound_lower_variants",
+      "actual": [
+        4,
+        3
+      ],
+      "expected": [
+        4,
+        3
+      ],
+      "pass": true
+    },
+    {
+      "id": "size_variants",
+      "actual": [
+        6,
+        1
+      ],
+      "expected": [
+        6,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "id": "long_13",
+      "actual": [
+        6,
+        7,
+        1
+      ],
+      "expected": [
+        6,
+        7,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "id": "same_result_different_method",
+      "actual": [
+        1,
+        5,
+        4,
+        1,
+        5,
+        4
+      ],
+      "expected": [
+        1,
+        5,
+        4,
+        1,
+        5,
+        4
+      ],
+      "pass": true
+    }
+  ],
+  "checks": [
+    {
+      "id": "date_plum",
+      "pass": true
+    },
+    {
+      "id": "peony",
+      "pass": true
+    },
+    {
+      "id": "two_sound",
+      "pass": true
+    },
+    {
+      "id": "tone",
+      "pass": true
+    },
+    {
+      "id": "xilin",
+      "pass": true
+    },
+    {
+      "id": "xilin_changed",
+      "pass": true
+    },
+    {
+      "id": "object_raw_reduced",
+      "pass": true
+    },
+    {
+      "id": "sound_lower_variants",
+      "pass": true
+    },
+    {
+      "id": "size_variants",
+      "pass": true
+    },
+    {
+      "id": "long_13",
+      "pass": true
+    },
+    {
+      "id": "same_result_different_method",
+      "pass": true
+    },
+    {
+      "id": "16 methods",
+      "pass": true
+    },
+    {
+      "id": "11 existing numeric profiles",
+      "pass": true
+    },
+    {
+      "id": "19 image receipts",
+      "pass": true
+    },
+    {
+      "id": "9 D-domain questions open",
+      "pass": true
+    },
+    {
+      "id": "exact receipt",
+      "pass": true
+    },
+    {
+      "id": "next length",
+      "pass": true
+    },
+    {
+      "id": "p0 retained",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "16域含输入方法、选择层、资格层及取象层，不是16独立起卦算法。",
+    "古例形式输入非历史真实性或预测有效性证明。正余数r6只作明确比较假设。",
+    "本轮19图均既有实物，未重新校核全部历史记录；卷二姓名旧例仅仓内资料。",
+    "现有软件范围不等教学或术法验收；本轮不运行完整本地测试、不改默认、不访问私人书稿。"
+  ],
+  "next": "B469按B465 E域进入体用、分类占与综合判断宏观复审：梳理本互变、动静、体互用互、先后天卦爻辞、旺衰、事理和所问端点的适用关系，先比较原典卷二三及已有专题，不设统一固定权重或自动吉凶。随后F/G/J继续广度扫描。B468保留起卦9问题及跨域争议：整六、原数余数、声时配下、古四声、零侧、长文本边界、尺寸加时、取象方位、动静与多观察资格、姓名特征数旧异文；保留全部旧NEXT、4 P0、软件冻结。"
+}

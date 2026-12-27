@@ -1,0 +1,781 @@
+{
+  "schema": "meihua-remote-medium-event-and-knowledge-time-b444",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "0dc6792a7c6a44330810c45114263062d323b5fb",
+    "tree": "c94d67c4b6eea641f3280e1965cc88aabd85499b",
+    "tree_entries": 978,
+    "ci": [
+      49515960543,
+      49515960598
+    ],
+    "recovery_job": 152442560094,
+    "bindingsMatched": 8,
+    "paths": 959,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "e18ba371024975830092b8bd69813711f1cbfc47ec3ea0f824d6d80e90939d86",
+    "scope": "同对话定向恢复；现行NEXT核读，完整旧串程序保留，旧尾未逐项复审，摘要取CI未独立重算；首工具时间未可靠记录；一次读取分流脚本误将EVENT-STATE视作STATE，重试成功。"
+  },
+  "dependencies": [
+    "B299",
+    "B373",
+    "B422",
+    "B424",
+    "B271",
+    "B344",
+    "B224",
+    "B443",
+    "MH-Q-0071"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0004",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC416-12jh005426-44577_梅花易數.pdf",
+      "pdf": "turn326619view0",
+      "pages": [
+        {
+          "zero": 18,
+          "volume": 1,
+          "print": 7,
+          "ref": "turn655330view1",
+          "target": true
+        },
+        {
+          "zero": 19,
+          "volume": 1,
+          "print": 8,
+          "ref": "turn655330view2",
+          "target": true
+        },
+        {
+          "zero": 30,
+          "volume": 1,
+          "print": 19,
+          "ref": "turn455692view0",
+          "target": true
+        },
+        {
+          "zero": 31,
+          "volume": 1,
+          "print": 20,
+          "ref": "turn655330view3",
+          "target": true
+        },
+        {
+          "zero": 114,
+          "volume": 3,
+          "print": 13,
+          "ref": "turn455692view1",
+          "target": true
+        },
+        {
+          "zero": 115,
+          "volume": 3,
+          "print": 14,
+          "ref": "turn655330view4",
+          "target": true
+        },
+        {
+          "zero": 116,
+          "volume": 3,
+          "print": 15,
+          "ref": "turn655330view5",
+          "target": false
+        }
+      ]
+    },
+    {
+      "id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+      "locators": [
+        "turn326619view1 L321–347",
+        "turn326619view2 L487–491"
+      ]
+    },
+    {
+      "id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+      "locator": "turn655330view0 L269–272"
+    }
+  ],
+  "clauses": [
+    {
+      "id": "C1",
+      "loc": "文明一7–8，维基一321–347",
+      "text": "为人占可取语声、身、物、服色、外物、年月日時、书写来意；自己占另列当时所触。",
+      "limit": "书写来意证明文字输入古已有之，不证明异步传送应取发送或接收时。"
+    },
+    {
+      "id": "C2",
+      "loc": "文明一7，维基一327",
+      "text": "一句分之、二句先后、多语取初或末一句。",
+      "limit": "不定义聊天气泡、编辑、转发或录音剪辑的语句边界；不重计B224。"
+    },
+    {
+      "id": "C3",
+      "loc": "文明一19–20，维基一491",
+      "text": "静室无所见可取耳闻，分别计数、方所、物声、悲喜。",
+      "limit": "声源与播放设备、声音语义、方向、声数分离；原页方所非远程设备定位规则。"
+    },
+    {
+      "id": "C4",
+      "loc": "文明三13，维基三272",
+      "text": "未成卦求应，成卦后观刻应；我耳目闻见；成卦前闻见已生之事，定卦后观察未来之机。",
+      "limit": "闻见时与原事件时不同；不以播放时倒改事件时，不从此强定所有任务的时间规则。"
+    },
+    {
+      "id": "C5",
+      "loc": "文明三14–15，维基三272",
+      "text": "万物赋求财、婚姻、饮食等各有克应与原卦配合。",
+      "limit": "本轮不裁类象有效性；信息可用于何任务先登记。"
+    }
+  ],
+  "synthetic": {
+    "scope": "时间为虚拟同一坐标轴闭区间，不是实际日期、真实传输或随机试验。before/after要求严格分离；同刻可用独立序列证据补足，本夹具未提供。部分空字段不表示完整链可验证；no_detected_reversal不证明真实顺序、信任或来源。共同源是依赖标志而非统计独立检验。targetClass仅事件发生时，不代表解释者是否已经获知结果；实际仍须记录target_first_known及信息泄漏、事前定义目标、跨时区精度。recordEligibility仅记录筛选非原典方法资格。",
+    "results": [
+      {
+        "id": "T1",
+        "medium": "live_call",
+        "origin": "A",
+        "observation": "o1",
+        "occur": [
+          1,
+          1
+        ],
+        "capture": [
+          1,
+          1
+        ],
+        "sent": [
+          1,
+          1
+        ],
+        "receive": [
+          2,
+          2
+        ],
+        "known": [
+          2,
+          2
+        ],
+        "cast": [
+          3,
+          3
+        ],
+        "freeze": [
+          5,
+          5
+        ],
+        "target": [
+          8,
+          8
+        ],
+        "trust": true,
+        "originCast": "before",
+        "knowCast": "before",
+        "knowFreeze": "before",
+        "freezeTarget": "before",
+        "sequence": "no_detected_reversal",
+        "recordEligibility": "pre_freeze_record_candidate",
+        "targetClass": "future_at_freeze",
+        "adoptedTime": null,
+        "mediumEquivalence": null
+      },
+      {
+        "id": "T2",
+        "medium": "recording",
+        "origin": "A",
+        "observation": "o2",
+        "occur": [
+          1,
+          1
+        ],
+        "capture": [
+          1,
+          1
+        ],
+        "sent": [
+          3,
+          3
+        ],
+        "receive": [
+          4,
+          4
+        ],
+        "known": [
+          4,
+          4
+        ],
+        "cast": [
+          3,
+          3
+        ],
+        "freeze": [
+          5,
+          5
+        ],
+        "target": [
+          8,
+          8
+        ],
+        "trust": true,
+        "originCast": "before",
+        "knowCast": "after",
+        "knowFreeze": "before",
+        "freezeTarget": "before",
+        "sequence": "no_detected_reversal",
+        "recordEligibility": "pre_freeze_record_candidate",
+        "targetClass": "future_at_freeze",
+        "adoptedTime": null,
+        "mediumEquivalence": null
+      },
+      {
+        "id": "T3",
+        "medium": "forwarded_recording",
+        "origin": "A",
+        "observation": "o3",
+        "occur": [
+          1,
+          1
+        ],
+        "capture": [
+          1,
+          1
+        ],
+        "sent": [
+          2,
+          2
+        ],
+        "receive": [
+          4,
+          4
+        ],
+        "known": [
+          4,
+          4
+        ],
+        "cast": [
+          3,
+          3
+        ],
+        "freeze": [
+          5,
+          5
+        ],
+        "target": [
+          8,
+          8
+        ],
+        "trust": true,
+        "originCast": "before",
+        "knowCast": "after",
+        "knowFreeze": "before",
+        "freezeTarget": "before",
+        "sequence": "no_detected_reversal",
+        "recordEligibility": "pre_freeze_record_candidate",
+        "targetClass": "future_at_freeze",
+        "adoptedTime": null,
+        "mediumEquivalence": null
+      },
+      {
+        "id": "T4",
+        "medium": "chat",
+        "origin": "B",
+        "observation": "o4",
+        "occur": [
+          1,
+          1
+        ],
+        "capture": null,
+        "sent": [
+          2,
+          2
+        ],
+        "receive": [
+          3,
+          3
+        ],
+        "known": [
+          4,
+          4
+        ],
+        "cast": [
+          3,
+          3
+        ],
+        "freeze": [
+          5,
+          5
+        ],
+        "target": [
+          8,
+          8
+        ],
+        "trust": true,
+        "originCast": "before",
+        "knowCast": "after",
+        "knowFreeze": "before",
+        "freezeTarget": "before",
+        "sequence": "no_detected_reversal",
+        "recordEligibility": "pre_freeze_record_candidate",
+        "targetClass": "future_at_freeze",
+        "adoptedTime": null,
+        "mediumEquivalence": null
+      },
+      {
+        "id": "T5",
+        "medium": "chat",
+        "origin": "C",
+        "observation": "o5",
+        "occur": null,
+        "capture": null,
+        "sent": [
+          2,
+          2
+        ],
+        "receive": [
+          3,
+          3
+        ],
+        "known": [
+          4,
+          4
+        ],
+        "cast": [
+          3,
+          3
+        ],
+        "freeze": [
+          5,
+          5
+        ],
+        "target": [
+          8,
+          8
+        ],
+        "trust": false,
+        "originCast": "unknown",
+        "knowCast": "after",
+        "knowFreeze": "before",
+        "freezeTarget": "before",
+        "sequence": "no_detected_reversal",
+        "recordEligibility": "provenance_unresolved",
+        "targetClass": "future_at_freeze",
+        "adoptedTime": null,
+        "mediumEquivalence": null
+      },
+      {
+        "id": "T6",
+        "medium": "replay",
+        "origin": "A",
+        "observation": "o6",
+        "occur": [
+          1,
+          1
+        ],
+        "capture": [
+          1,
+          1
+        ],
+        "sent": [
+          4,
+          4
+        ],
+        "receive": [
+          5,
+          5
+        ],
+        "known": [
+          6,
+          6
+        ],
+        "cast": [
+          3,
+          3
+        ],
+        "freeze": [
+          5,
+          5
+        ],
+        "target": [
+          8,
+          8
+        ],
+        "trust": true,
+        "originCast": "before",
+        "knowCast": "after",
+        "knowFreeze": "after",
+        "freezeTarget": "before",
+        "sequence": "no_detected_reversal",
+        "recordEligibility": "post_freeze",
+        "targetClass": "future_at_freeze",
+        "adoptedTime": null,
+        "mediumEquivalence": null
+      },
+      {
+        "id": "T7",
+        "medium": "live_call",
+        "origin": "D",
+        "observation": "o7",
+        "occur": [
+          2,
+          4
+        ],
+        "capture": [
+          2,
+          4
+        ],
+        "sent": [
+          2,
+          4
+        ],
+        "receive": [
+          2,
+          4
+        ],
+        "known": [
+          2,
+          4
+        ],
+        "cast": [
+          3,
+          3
+        ],
+        "freeze": [
+          5,
+          5
+        ],
+        "target": [
+          8,
+          8
+        ],
+        "trust": true,
+        "originCast": "overlap_or_equal",
+        "knowCast": "overlap_or_equal",
+        "knowFreeze": "before",
+        "freezeTarget": "before",
+        "sequence": "no_detected_reversal",
+        "recordEligibility": "pre_freeze_record_candidate",
+        "targetClass": "future_at_freeze",
+        "adoptedTime": null,
+        "mediumEquivalence": null
+      },
+      {
+        "id": "T8",
+        "medium": "chat",
+        "origin": "E",
+        "observation": "o8",
+        "occur": [
+          1,
+          1
+        ],
+        "capture": null,
+        "sent": [
+          2,
+          2
+        ],
+        "receive": [
+          3,
+          3
+        ],
+        "known": [
+          5,
+          5
+        ],
+        "cast": [
+          3,
+          3
+        ],
+        "freeze": [
+          5,
+          5
+        ],
+        "target": [
+          8,
+          8
+        ],
+        "trust": true,
+        "originCast": "before",
+        "knowCast": "after",
+        "knowFreeze": "overlap_or_equal",
+        "freezeTarget": "before",
+        "sequence": "no_detected_reversal",
+        "recordEligibility": "freeze_order_unresolved",
+        "targetClass": "future_at_freeze",
+        "adoptedTime": null,
+        "mediumEquivalence": null
+      },
+      {
+        "id": "T9",
+        "medium": "live_call",
+        "origin": "F",
+        "observation": "o9",
+        "occur": [
+          1,
+          1
+        ],
+        "capture": [
+          1,
+          1
+        ],
+        "sent": [
+          1,
+          1
+        ],
+        "receive": [
+          2,
+          2
+        ],
+        "known": [
+          2,
+          2
+        ],
+        "cast": [
+          3,
+          3
+        ],
+        "freeze": [
+          5,
+          5
+        ],
+        "target": [
+          4,
+          4
+        ],
+        "trust": true,
+        "originCast": "before",
+        "knowCast": "before",
+        "knowFreeze": "before",
+        "freezeTarget": "after",
+        "sequence": "no_detected_reversal",
+        "recordEligibility": "pre_freeze_record_candidate",
+        "targetClass": "already_occurred_at_freeze",
+        "adoptedTime": null,
+        "mediumEquivalence": null
+      },
+      {
+        "id": "T10",
+        "medium": "chat",
+        "origin": "G",
+        "observation": "o10",
+        "occur": [
+          1,
+          1
+        ],
+        "capture": null,
+        "sent": [
+          2,
+          2
+        ],
+        "receive": [
+          3,
+          3
+        ],
+        "known": [
+          4,
+          4
+        ],
+        "cast": [
+          3,
+          3
+        ],
+        "freeze": [
+          5,
+          5
+        ],
+        "target": [
+          6,
+          7
+        ],
+        "trust": true,
+        "originCast": "before",
+        "knowCast": "after",
+        "knowFreeze": "before",
+        "freezeTarget": "before",
+        "sequence": "no_detected_reversal",
+        "recordEligibility": "pre_freeze_record_candidate",
+        "targetClass": "future_at_freeze",
+        "adoptedTime": null,
+        "mediumEquivalence": null
+      },
+      {
+        "id": "T11",
+        "medium": "live_call",
+        "origin": "H",
+        "observation": "o11",
+        "occur": [
+          4,
+          4
+        ],
+        "capture": [
+          4,
+          4
+        ],
+        "sent": [
+          2,
+          2
+        ],
+        "receive": [
+          3,
+          3
+        ],
+        "known": [
+          3,
+          3
+        ],
+        "cast": [
+          3,
+          3
+        ],
+        "freeze": [
+          5,
+          5
+        ],
+        "target": [
+          8,
+          8
+        ],
+        "trust": true,
+        "originCast": "after",
+        "knowCast": "overlap_or_equal",
+        "knowFreeze": "before",
+        "freezeTarget": "before",
+        "sequence": "inconsistent",
+        "recordEligibility": "inconsistent",
+        "targetClass": "future_at_freeze",
+        "adoptedTime": null,
+        "mediumEquivalence": null
+      },
+      {
+        "id": "T12",
+        "medium": "photo",
+        "origin": null,
+        "observation": "o12",
+        "occur": null,
+        "capture": null,
+        "sent": null,
+        "receive": [
+          2,
+          2
+        ],
+        "known": [
+          2,
+          2
+        ],
+        "cast": [
+          3,
+          3
+        ],
+        "freeze": [
+          5,
+          5
+        ],
+        "target": null,
+        "trust": false,
+        "originCast": "unknown",
+        "knowCast": "before",
+        "knowFreeze": "before",
+        "freezeTarget": "unknown",
+        "sequence": "no_detected_reversal",
+        "recordEligibility": "provenance_unresolved",
+        "targetClass": "target_order_unresolved",
+        "adoptedTime": null,
+        "mediumEquivalence": null
+      }
+    ],
+    "checks": [
+      {
+        "id": "receipt",
+        "pass": true
+      },
+      {
+        "id": "bindings",
+        "pass": true
+      },
+      {
+        "id": "p0",
+        "pass": true
+      },
+      {
+        "id": "targets",
+        "pass": true
+      },
+      {
+        "id": "context",
+        "pass": true
+      },
+      {
+        "id": "clauses",
+        "pass": true
+      },
+      {
+        "id": "fixtures",
+        "pass": true
+      },
+      {
+        "id": "preCast",
+        "pass": true
+      },
+      {
+        "id": "delayed",
+        "pass": true
+      },
+      {
+        "id": "sameSource",
+        "pass": true
+      },
+      {
+        "id": "receiptNotReading",
+        "pass": true
+      },
+      {
+        "id": "untrusted",
+        "pass": true
+      },
+      {
+        "id": "late",
+        "pass": true
+      },
+      {
+        "id": "intervalOverlap",
+        "pass": true
+      },
+      {
+        "id": "equalFreeze",
+        "pass": true
+      },
+      {
+        "id": "pastAtFreeze",
+        "pass": true
+      },
+      {
+        "id": "future",
+        "pass": true
+      },
+      {
+        "id": "reversal",
+        "pass": true
+      },
+      {
+        "id": "unknown",
+        "pass": true
+      },
+      {
+        "id": "noAdoption",
+        "pass": true
+      }
+    ]
+  },
+  "limits": [
+    "6目标与1上下文同一既有文明本，不新增独立古籍；未重获庆应或其他传本。",
+    "无真实试验、实际媒介数据或统一起卦时间；现代记录设计由研究者提出，不能视作古籍规则。",
+    "此前B443等外部引用未逐项独立核验，不以本轮影像追认；本轮回执均为实际web返回。",
+    "未改软件、来源、问题或案例台账。"
+  ],
+  "next": "B445进一步检索远程媒介与时间参照的具体未决，但避免重复B444：优先转同一原始占事反复转述、重复起卦与初占/再占界限，先查远端既有重占、重复观察、成卦选择及Q0071相关成果；核卷一为人占与静物无故不占、卷二玄机关及周易蒙初筮告再三渎的具体文脉，若无梅花桥梁不得直接移植蒙卦为禁重占规则。保持原始输入和事前选定方法，区分同一事件重述与新事件；无新证则转具体原典未决，不重复旧枚举。B442取期、B441回退、B440术语待新证，B438试点未实施；古四声、十一字/百餘上界、双钩、4 P0、时间月界、媒介资格、唐六典封存、卷四及全部旧未决保留。"
+}

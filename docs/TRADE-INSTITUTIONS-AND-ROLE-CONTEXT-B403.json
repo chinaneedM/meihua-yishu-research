@@ -1,0 +1,253 @@
+{
+  "schema": "meihua-trade-institutions-and-role-context-b403",
+  "date": "2026-12-15",
+  "prior": {
+    "head": "f3a7d8d9f675c263b0e24440f16c865f07ff56df",
+    "tree": "91e9fc4ad6e63238c6b790168b12e7a937337fb9",
+    "tree_entries": 896,
+    "open_pr": 0,
+    "ci": [
+      49472026886,
+      49472026917
+    ],
+    "conclusion": "success",
+    "recovery_job": 152294476854,
+    "bindingsMatched": 8,
+    "paths": 877,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "4d9060d0dbbd20487a9c132042fdd1eae719c6e54f52d80348fdde6943a7d393",
+    "scope": "本轮实核HEAD/tree/开放PR/双CI/恢复回执/完整NEXT及4个P0问题正文；同对话R1/R2/章程未变blob沿上轮实核，未独立重算NEXT摘要。"
+  },
+  "prior_dependencies": [
+    "B288",
+    "B339",
+    "B352",
+    "B353",
+    "B396",
+    "B402"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0006",
+      "locator": "turn984152view0 L334–346",
+      "scope": "通行电子录文交易用为财；B353两旧实物用为交易之应及关系异文只引用旧研究，不追认新图。"
+    },
+    {
+      "id": "MH-S-0754",
+      "locator": "turn920994view0 L462–472; turn920994view1 L242–256; turn920994view2 L422–461",
+      "scope": "398/399债务逾期及强取、418–422商品质量、估价、度量衡、市场操纵及特定对象过价与立券、旧病退悔；特定法条范围不推广所有买卖；历史奴婢制度不采为现代交易分类。"
+    },
+    {
+      "id": "MH-S-0755",
+      "locator": "turn321495search7 正文；turn984152view1 L118",
+      "scope": "市易特定制度记载、结保贷请、金银抵当、货物贸易及政策争议、费用和息钱；不能据官营市易概括全社会买卖。"
+    },
+    {
+      "id": "MH-S-0756",
+      "locator": "turn234256view0 L6–60",
+      "scope": "牙行埠头资质、文簿、牙钱及评估、把持行市和秤尺校勘；录文有字误不静默订正，法令不等同实际执行。"
+    },
+    {
+      "id": "MH-S-0757",
+      "locator": "turn253846view0 L22–44",
+      "scope": "2026-07-03文章转录令狐宠宠卖牛契，麦粟支付、当日交付、保人、三日旧疾退悔、他人追索条件；纪年288？保留，所有权延迟转移为现代解释，非原件核验或统一法律结论。"
+    }
+  ],
+  "new_sources": [
+    "MH-S-0754",
+    "MH-S-0755",
+    "MH-S-0756",
+    "MH-S-0757"
+  ],
+  "rows": [
+    {
+      "id": "T1",
+      "role": "卖方",
+      "type": "买卖",
+      "facts": "已经交货但欠付价款",
+      "delivered": true,
+      "considerationReceived": false,
+      "net": null,
+      "lesson": "交货不等于收款",
+      "synthetic": true,
+      "assignedTrigram": null
+    },
+    {
+      "id": "T2",
+      "role": "买方",
+      "type": "买卖",
+      "facts": "已经支付且未交货",
+      "delivered": false,
+      "considerationReceived": true,
+      "net": null,
+      "lesson": "付款不等于取得标的",
+      "synthetic": true,
+      "assignedTrigram": null
+    },
+    {
+      "id": "T3",
+      "role": "卖方",
+      "type": "易货",
+      "facts": "以粮换牛，双方交付",
+      "delivered": true,
+      "considerationReceived": true,
+      "net": null,
+      "lesson": "对价非必货币；不据此断获利",
+      "synthetic": true,
+      "assignedTrigram": null
+    },
+    {
+      "id": "T4",
+      "role": "借款人",
+      "type": "抵当借贷",
+      "facts": "取得贷款，尚有还款义务",
+      "delivered": null,
+      "considerationReceived": true,
+      "net": null,
+      "lesson": "现金流入不等于净资产增加",
+      "synthetic": true,
+      "assignedTrigram": null
+    },
+    {
+      "id": "T5",
+      "role": "中介",
+      "type": "撮合",
+      "facts": "买卖双方未成交，费用未明",
+      "delivered": false,
+      "considerationReceived": null,
+      "net": null,
+      "lesson": "中介收益不能由买卖一方推定",
+      "synthetic": true,
+      "assignedTrigram": null
+    },
+    {
+      "id": "T6",
+      "role": "买方",
+      "type": "买卖",
+      "facts": "货物已交，发现约定范围旧疾",
+      "delivered": true,
+      "considerationReceived": true,
+      "net": null,
+      "lesson": "可退悔条件与是否已退独立",
+      "synthetic": true,
+      "assignedTrigram": null
+    },
+    {
+      "id": "T7",
+      "role": "买方",
+      "type": "买卖",
+      "facts": "他人追索标的，保人责任待确认",
+      "delivered": true,
+      "considerationReceived": true,
+      "net": null,
+      "lesson": "争议不等于最终损失",
+      "synthetic": true,
+      "assignedTrigram": null
+    },
+    {
+      "id": "T8",
+      "role": "卖方",
+      "type": "买卖",
+      "facts": "收入100，成本及费用120",
+      "delivered": true,
+      "considerationReceived": true,
+      "net": -20,
+      "lesson": "交易完成且收款仍可能亏损",
+      "synthetic": true,
+      "assignedTrigram": null
+    },
+    {
+      "id": "T9",
+      "role": "卖方",
+      "type": "买卖",
+      "facts": "收入100，成本及费用80",
+      "delivered": true,
+      "considerationReceived": true,
+      "net": 20,
+      "lesson": "同一收款不同净收益",
+      "synthetic": true,
+      "assignedTrigram": null
+    },
+    {
+      "id": "T10",
+      "role": "估价人",
+      "type": "估价",
+      "facts": "给出估价，未有交易证据",
+      "delivered": null,
+      "considerationReceived": null,
+      "net": null,
+      "lesson": "估价不等于成交",
+      "synthetic": true,
+      "assignedTrigram": null
+    }
+  ],
+  "checks": [
+    {
+      "id": "unique",
+      "pass": true
+    },
+    {
+      "id": "synthetic_only",
+      "pass": true
+    },
+    {
+      "id": "unassigned",
+      "pass": true
+    },
+    {
+      "id": "delivery_not_payment",
+      "pass": true
+    },
+    {
+      "id": "payment_not_delivery",
+      "pass": true
+    },
+    {
+      "id": "barter_non_cash",
+      "pass": true
+    },
+    {
+      "id": "loan_not_profit",
+      "pass": true
+    },
+    {
+      "id": "intermediary_distinct",
+      "pass": true
+    },
+    {
+      "id": "claim_not_loss",
+      "pass": true
+    },
+    {
+      "id": "same_receipt_different_profit",
+      "pass": true
+    },
+    {
+      "id": "valuation_not_sale",
+      "pass": true
+    },
+    {
+      "id": "unknown_not_false",
+      "pass": true
+    }
+  ],
+  "findings": [
+    "唐律422特定买卖已过价而未立市券的期限、立券后旧病三日退悔与官司出券义务分离；不从现代签约必先于付款反投古代。398负债违契不偿与399强牵财物为不同事件。",
+    "宋史市易三途包括结保借贷、金银抵当及货物贸易；官司或牙侩的收益与客户利益不必相同。利息、费用、偿付与净收益必须明确主体与期段。",
+    "明代牙行埠头规范、牙钱、评估及度量衡是不同功能，不能以现代网络平台一律替代牙行或自动赋卦。",
+    "敦煌卖牛契转录显示非现金对价、当日交相付、退悔条件与保人责任；明确三日是个别契约条款，不是梅花应期，纪年及所有权解释未裁。",
+    "未来交易占记录买方/卖方/中介等角色、交易类型、目标标的、预测端点、观察期限及实际反馈；净额仅在成本费用完整时算，未知不当零；不据普通市场信息算作预测命中。"
+  ],
+  "limits": [
+    "4新增来源为录文与现代研究，原图0；敦煌法学研究另一网页直开失败未计，古籍史实与术数源流不混同。",
+    "10合成情境为人工构造的逻辑反例，12检查为编码一致性而非真实效验；不做商业或投资决策预测。",
+    "B353已研究交易过程和异文，B352已研究净额，B396已研究货币用途，本轮增量为实际社会制度证据及角色/交易类型分层。",
+    "未系统扫描卷一，后续补做；未改私人研习或软件。"
+  ],
+  "next": "下一轮优先查卷一八卦万物类象中的器物、文书、印信及契约相关词，重点核文书作为身份、许可、产权、支付凭证或普通记载的不同用途；先查旧类象与文书研究避免重计。古代契约原件、用为财/交易之应的版本优先级及效验待证。"
+}

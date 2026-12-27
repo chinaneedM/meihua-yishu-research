@@ -1,0 +1,205 @@
+{
+  "schema": "meihua-witness-and-sound-input-audit-b046",
+  "date": "2026-12-11",
+  "witness": {
+    "date": "2026-12-11",
+    "catalog": "https://dcollections.lib.keio.ac.jp/ja/kanseki/132x-32_4-1",
+    "catalog_receipt": "turn855874view3",
+    "pdf": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+    "pdf_receipt": "turn155940view3",
+    "page_count": 41,
+    "observations": [
+      {
+        "page_1based": 7,
+        "receipt": "turn294489view1",
+        "finding": "八整为坤；六除取零，无整六取六明文；乾坤无互互其变卦；中四爻条文后分卦数字措辞仍需细校。物数上卦取物数、时数配下卦。"
+      },
+      {
+        "page_1based": 8,
+        "receipt": "turn209185view1",
+        "finding": "声音占加时数配下卦并写总数除六；现行维基声音占专条未写总数除六。四字以上历史四声法明载。总数具体采用原始数或归约数仍未确定。"
+      },
+      {
+        "page_1based": 9,
+        "receipt": "turn294489view2",
+        "finding": "十一字以上至百余字以字数，奇数上少下多；尺寸合数取爻，不见加时字样。"
+      },
+      {
+        "page_1based": 13,
+        "receipt": "turn294489view3",
+        "finding": "今日动静如何六字取数8、5、13，地风升初动变泰，互见震兑，与现行录文及普通互卦复算相合。"
+      }
+    ],
+    "failed": [
+      {
+        "page_1based": 15,
+        "receipt": "turn209185view2"
+      }
+    ],
+    "comparison_limits": "文明书局PDF直开失败turn845143view0；本轮未复核文明本旧异文。第8、13页为本轮实际重新取得，不能按历史未追溯记录累计。"
+  },
+  "gen": {
+    "date": "2026-12-11",
+    "ndls_receipt": "turn855874view1 L138–176",
+    "cinii_url": "https://ci.nii.ac.jp/ncid/BB08460286",
+    "cinii_receipt": "turn294489view0 L86–155",
+    "holding": "埼玉大学図書館 教養 211004152",
+    "ncid": "BB08460286",
+    "leaves": 24,
+    "size_cm": 23.1,
+    "dated": "天正15年 (1587)",
+    "scribe": "源津",
+    "title_variants": [
+      "邵康節先生心易梅花数",
+      "家傳邵康節先生心易卦数",
+      "梅花心易藪"
+    ],
+    "status": "catalog only; colophon date reported by catalog, not image verified",
+    "opac_failed": "turn209185view0"
+  },
+  "civilization_access_failed": "turn845143view0",
+  "other_catalog_access_failed": "turn855874view2",
+  "sound_sensitivity": {
+    "assumptions": "positive residue 1..8 and 1..6, single-count plus time branch; no claim these formulas are adopted",
+    "domain": {
+      "sound_count": [
+        1,
+        24
+      ],
+      "hour_number": [
+        1,
+        12
+      ]
+    },
+    "candidates": {
+      "raw": "upper=r8(c),lower=r8(c+t),moving=r6(c+t)",
+      "reduced": "upper=r8(c),lower=r8(r8(c)+t),moving=r6(r8(c)+t)"
+    },
+    "total": 288,
+    "main_hexagram_difference": 0,
+    "moving_line_difference": 192,
+    "moving_trigram_side_difference": 128,
+    "rows": [
+      {
+        "count": 1,
+        "different_moving_lines": 0
+      },
+      {
+        "count": 2,
+        "different_moving_lines": 0
+      },
+      {
+        "count": 3,
+        "different_moving_lines": 0
+      },
+      {
+        "count": 4,
+        "different_moving_lines": 0
+      },
+      {
+        "count": 5,
+        "different_moving_lines": 0
+      },
+      {
+        "count": 6,
+        "different_moving_lines": 0
+      },
+      {
+        "count": 7,
+        "different_moving_lines": 0
+      },
+      {
+        "count": 8,
+        "different_moving_lines": 0
+      },
+      {
+        "count": 9,
+        "different_moving_lines": 12
+      },
+      {
+        "count": 10,
+        "different_moving_lines": 12
+      },
+      {
+        "count": 11,
+        "different_moving_lines": 12
+      },
+      {
+        "count": 12,
+        "different_moving_lines": 12
+      },
+      {
+        "count": 13,
+        "different_moving_lines": 12
+      },
+      {
+        "count": 14,
+        "different_moving_lines": 12
+      },
+      {
+        "count": 15,
+        "different_moving_lines": 12
+      },
+      {
+        "count": 16,
+        "different_moving_lines": 12
+      },
+      {
+        "count": 17,
+        "different_moving_lines": 12
+      },
+      {
+        "count": 18,
+        "different_moving_lines": 12
+      },
+      {
+        "count": 19,
+        "different_moving_lines": 12
+      },
+      {
+        "count": 20,
+        "different_moving_lines": 12
+      },
+      {
+        "count": 21,
+        "different_moving_lines": 12
+      },
+      {
+        "count": 22,
+        "different_moving_lines": 12
+      },
+      {
+        "count": 23,
+        "different_moving_lines": 12
+      },
+      {
+        "count": 24,
+        "different_moving_lines": 12
+      }
+    ],
+    "example": {
+      "c": 9,
+      "t": 3,
+      "upper": 1,
+      "lower": 4,
+      "raw_moving": 6,
+      "reduced_moving": 4
+    },
+    "identity": "moving same iff floor((c-1)/8) divisible by 3; r8(c+t)=r8(r8(c)+t)",
+    "limits": "not actual casting frequency, not historical rule adoption, not prediction efficacy. Does not test direct hour lower trigram or two-group sound branch."
+  },
+  "case_recheck": {
+    "id": "MH-C-0004",
+    "actual": {
+      "upper": 8,
+      "lower": 5,
+      "moving": 1,
+      "changed_upper": 8,
+      "changed_lower": 1,
+      "mutual_upper": 4,
+      "mutual_lower": 2
+    },
+    "match": true
+  },
+  "next_priority": "Continue witness and input contract review, favor new page and specific ambiguity, not repeated inaccessible requests."
+}

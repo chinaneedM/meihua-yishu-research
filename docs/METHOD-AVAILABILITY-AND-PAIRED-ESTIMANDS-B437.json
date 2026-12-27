@@ -1,0 +1,411 @@
+{
+  "schema": "meihua-method-availability-and-paired-estimands-b437",
+  "date": "2026-12-15",
+  "status": "draft_not_preregistered_not_executed",
+  "prior": {
+    "head": "d154e12bc197812ba4a976df6829d2d2fa3c1e77",
+    "tree": "2a73524d91f274adcacee696ffcdec1180788b8f",
+    "tree_entries": 964,
+    "ci": [
+      49509251957,
+      49509251978
+    ],
+    "recovery_job": 152419371933,
+    "bindingsMatched": 8,
+    "paths": 945,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "nextDigest": "a2d84e2903284a0fee95c431d76eb0f5c52fe9ac5231261d404757de87971f7d",
+    "scope": "同对话绑定复用未变文件，现行NEXT定向核读、完整程序保留；旧尾未逐项复审，摘要取CI未独立重算；首工具时间未可靠采集。"
+  },
+  "dependencies": [
+    "B300",
+    "B301",
+    "B302",
+    "B303",
+    "B304",
+    "B436",
+    "docs/PROSPECTIVE-EVALUATION-DESIGN-R1.json"
+  ],
+  "evidence": [
+    {
+      "id": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "receipt": "turn409932view0 L185–211; turn409932view1 L583–599",
+      "scope": "本轮实际取得总决、论理、先后天、动静、静占录文。B436先前两个工具ref本轮不可独立核验，不追认；新回执只证明本轮实取。"
+    }
+  ],
+  "methodNote": "本轮检索NCBI Bookshelf McNemar and Mann-Whitney U Tests（turn814168search1）正文节选，核配对二元与不一致对原理；既有B302为具体精确检验基础，不将检索节选作为独立统计学原始证据。",
+  "estimands": [
+    {
+      "id": "E1",
+      "set": "all enrolled with resolved labels",
+      "metric": "correct per enrolled, report availability, answer and label rates",
+      "limit": "不可用/域外/拒答记0命中产出不是错误断语；若反馈缺失按B304另列界限，不默认0"
+    },
+    {
+      "id": "E2",
+      "set": "common pre-outcome eligibility",
+      "metric": "paired method policy on shared eligible events including abstention",
+      "limit": "资格在得知结果前决定，共同作答另作描述；不保证适用于所有事件"
+    },
+    {
+      "id": "E3",
+      "set": "each method answered",
+      "metric": "conditional accuracy",
+      "limit": "方法各自选择的事件集可能不同，不作公平单独优劣裁定"
+    },
+    {
+      "id": "E4",
+      "set": "common answered",
+      "metric": "paired correct conditional on both answering",
+      "limit": "事后依回答选择的子集，非全体效应；即使回答先于结局也可能存在难度选择"
+    },
+    {
+      "id": "E5",
+      "set": "all enrolled",
+      "metric": "paired availability and answer rate separately",
+      "limit": "方法可用性不同于卦象有效性"
+    }
+  ],
+  "synthetic": {
+    "disclaimer": "12事件及标签、预测命中状态人为指定；无真实数据或效验，所有标签已知只是本反例前提。共同资格定义为非unavailable且非out_of_domain，abstain仍合资格。",
+    "rows": [
+      {
+        "id": "E01",
+        "actual": 1,
+        "A": "hit",
+        "B": "hit",
+        "chartGroup": "shared-chart-demo"
+      },
+      {
+        "id": "E02",
+        "actual": 0,
+        "A": "hit",
+        "B": "hit",
+        "chartGroup": "E02"
+      },
+      {
+        "id": "E03",
+        "actual": 1,
+        "A": "hit",
+        "B": "miss",
+        "chartGroup": "E03"
+      },
+      {
+        "id": "E04",
+        "actual": 0,
+        "A": "miss",
+        "B": "miss",
+        "chartGroup": "E04"
+      },
+      {
+        "id": "E05",
+        "actual": 1,
+        "A": "unavailable",
+        "B": "hit",
+        "chartGroup": "E05"
+      },
+      {
+        "id": "E06",
+        "actual": 0,
+        "A": "unavailable",
+        "B": "hit",
+        "chartGroup": "E06"
+      },
+      {
+        "id": "E07",
+        "actual": 1,
+        "A": "out_of_domain",
+        "B": "hit",
+        "chartGroup": "E07"
+      },
+      {
+        "id": "E08",
+        "actual": 0,
+        "A": "abstain",
+        "B": "miss",
+        "chartGroup": "E08"
+      },
+      {
+        "id": "E09",
+        "actual": 1,
+        "A": "miss",
+        "B": "unavailable",
+        "chartGroup": "shared-chart-demo"
+      },
+      {
+        "id": "E10",
+        "actual": 0,
+        "A": "miss",
+        "B": "out_of_domain",
+        "chartGroup": "E10"
+      },
+      {
+        "id": "E11",
+        "actual": 1,
+        "A": "unavailable",
+        "B": "unavailable",
+        "chartGroup": "E11"
+      },
+      {
+        "id": "E12",
+        "actual": 0,
+        "A": "abstain",
+        "B": "abstain",
+        "chartGroup": "E12"
+      }
+    ],
+    "all": {
+      "A": {
+        "N": 12,
+        "eligible": 8,
+        "answered": 6,
+        "hits": 3,
+        "miss": 3,
+        "abstain": 2,
+        "unavailable": 3,
+        "outOfDomain": 1,
+        "accuracy": 0.5,
+        "coverage": 0.5,
+        "yield": 0.25
+      },
+      "B": {
+        "N": 12,
+        "eligible": 9,
+        "answered": 8,
+        "hits": 5,
+        "miss": 3,
+        "abstain": 1,
+        "unavailable": 2,
+        "outOfDomain": 1,
+        "accuracy": 0.625,
+        "coverage": 0.6666666666666666,
+        "yield": 0.4166666666666667
+      }
+    },
+    "commonEligibility": {
+      "A": {
+        "N": 6,
+        "eligible": 6,
+        "answered": 4,
+        "hits": 3,
+        "miss": 1,
+        "abstain": 2,
+        "unavailable": 0,
+        "outOfDomain": 0,
+        "accuracy": 0.75,
+        "coverage": 0.6666666666666666,
+        "yield": 0.5
+      },
+      "B": {
+        "N": 6,
+        "eligible": 6,
+        "answered": 5,
+        "hits": 2,
+        "miss": 3,
+        "abstain": 1,
+        "unavailable": 0,
+        "outOfDomain": 0,
+        "accuracy": 0.4,
+        "coverage": 0.8333333333333334,
+        "yield": 0.3333333333333333
+      }
+    },
+    "commonAnswer": {
+      "A": {
+        "N": 4,
+        "eligible": 4,
+        "answered": 4,
+        "hits": 3,
+        "miss": 1,
+        "abstain": 0,
+        "unavailable": 0,
+        "outOfDomain": 0,
+        "accuracy": 0.75,
+        "coverage": 1,
+        "yield": 0.75
+      },
+      "B": {
+        "N": 4,
+        "eligible": 4,
+        "answered": 4,
+        "hits": 2,
+        "miss": 2,
+        "abstain": 0,
+        "unavailable": 0,
+        "outOfDomain": 0,
+        "accuracy": 0.5,
+        "coverage": 1,
+        "yield": 0.5
+      }
+    },
+    "pairs": {
+      "eligibility": {
+        "both": 6,
+        "Aonly": 2,
+        "Bonly": 3,
+        "neither": 1,
+        "n": 12,
+        "difference": -0.08333333333333333,
+        "exactTwoSided": 1
+      },
+      "answer": {
+        "both": 4,
+        "Aonly": 2,
+        "Bonly": 4,
+        "neither": 2,
+        "n": 12,
+        "difference": -0.16666666666666666,
+        "exactTwoSided": 0.6875
+      },
+      "commonAnswerHit": {
+        "both": 2,
+        "Aonly": 1,
+        "Bonly": 0,
+        "neither": 1,
+        "n": 4,
+        "difference": 0.25,
+        "exactTwoSided": 1
+      },
+      "allEnrolledYield": {
+        "both": 2,
+        "Aonly": 1,
+        "Bonly": 3,
+        "neither": 6,
+        "n": 12,
+        "difference": -0.16666666666666666,
+        "exactTwoSided": 0.625
+      }
+    },
+    "accrual": {
+      "assumptions": "沿B302差0.1、分歧率0.2、单侧0.05、目标功效0.8的134独立完整配对旧假设。新增计算 P(Bin(N,q)>=134)>=0.9，仅共通资格且完整可评分概率的独立同分布假设下的招募数量；q须同时含实际可评分概率，否则不足；不等同总体90%功效、不能与条件功效直接混合，不是正式样本量。固定N与预先仅按不依赖结果的资格入组停止分立，后者仍需最大N及不可完成处理。",
+      "rows": [
+        {
+          "q": 0.25,
+          "targetCommonPairs": 134,
+          "expectedOnly": 536,
+          "nFor90PercentAccrual": 588,
+          "probability": 0.9016974207860204,
+          "previous": 0.8976123468391821
+        },
+        {
+          "q": 0.5,
+          "targetCommonPairs": 134,
+          "expectedOnly": 268,
+          "nFor90PercentAccrual": 289,
+          "probability": 0.9022308963170537,
+          "previous": 0.8920725980221381
+        },
+        {
+          "q": 0.75,
+          "targetCommonPairs": 134,
+          "expectedOnly": 179,
+          "nFor90PercentAccrual": 189,
+          "probability": 0.9153498387921516,
+          "previous": 0.8954195558081298
+        }
+      ]
+    },
+    "checks": [
+      {
+        "id": "bindings",
+        "pass": true
+      },
+      {
+        "id": "paths",
+        "pass": true
+      },
+      {
+        "id": "p0",
+        "pass": true
+      },
+      {
+        "id": "next",
+        "pass": true
+      },
+      {
+        "id": "uniqueEvents",
+        "pass": true
+      },
+      {
+        "id": "chartCollision",
+        "pass": true
+      },
+      {
+        "id": "commonEligible",
+        "pass": true
+      },
+      {
+        "id": "commonAnswered",
+        "pass": true
+      },
+      {
+        "id": "commonRank",
+        "pass": true
+      },
+      {
+        "id": "ownRank",
+        "pass": true
+      },
+      {
+        "id": "policyRank",
+        "pass": true
+      },
+      {
+        "id": "counts",
+        "pass": true
+      },
+      {
+        "id": "ceDiff",
+        "pass": true
+      },
+      {
+        "id": "allPaired",
+        "pass": true
+      },
+      {
+        "id": "commonPaired",
+        "pass": true
+      },
+      {
+        "id": "pValue",
+        "pass": true
+      },
+      {
+        "id": "zeroDiscord",
+        "pass": true
+      },
+      {
+        "id": "pairedSymmetry",
+        "pass": true
+      },
+      {
+        "id": "accrualThreshold",
+        "pass": true
+      },
+      {
+        "id": "accrualExpected",
+        "pass": true
+      }
+    ]
+  },
+  "designGates": [
+    "同一事件多方法、多解释者及多次起卦按事件聚类；同卦跨独立事件不自动同簇，但共用预测、解释者、批次、事件相关性须考虑；不能按64卦或384结构硬定独立N。",
+    "情境基线/真卦/分布匹配置换卦应有相同任务、时间和可见信息，置换约束、解释者分配、学习反馈隔离预定；仅评分者盲而解释者获知来源并非双盲。",
+    "同一原输入的规则分支与不同通道的完整方法包分开；每个方法的不可用原因及拒答机制单独记录，不给失败输入补造卦象。",
+    "配对检验依独立事件对及二元端点，双侧精确条件二项为示例；共同作答与全纳入命中产出是不同目标，示例p不作真实显著性；效应量与区间另设计。",
+    "探索期允许改规则但保留全部版本；确认期预先确定主比较、最小意义差、统计方向、家族及停止，独立复验不得重用探索结果作为确认；不按合成数定阈值。"
+  ],
+  "limits": [
+    "本轮无原图；旧B436引用不追认，补证不计新独立文献。",
+    "不新增来源、规则、问题或实际案例；NCBI仅作方法交叉查证节选，未通读。",
+    "不实施试验或统计推断；没有实际共通资格率、效应、ICC或正式N，真实盲法未验证。",
+    "完整历史NEXT原样保留，未逐项复审；不改软件。"
+  ],
+  "next": "B438在B436/B437基础上收束主用法验证设计：优先复查已有B154、B300–304、B301评分和B436输入字段；构建最小可执行低风险试点的任务、入组/结果保管、同卦不同事件/同事件不同方法的分配及盲化泄漏探针；区分探索、确认、独立复验及通过门槛候选，不实施实际试验、不裁主用法、不重建案例库，完成后回到具体原典未决与现代教学适用性梳理。古四声、十一字/百餘上界、双钩、4 P0、时间月界、媒介资格、唐六典封存、卷四及全部旧未决保留。"
+}

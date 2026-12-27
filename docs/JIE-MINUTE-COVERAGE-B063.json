@@ -1,0 +1,114 @@
+{
+  "schema": "meihua-jie-minute-coverage-b063",
+  "baseline": {
+    "head": "e6bed1c6f6e083e954150a26ada9f91279751e02",
+    "tree": "5585df1ab0f9ffdf2145b99b34bc05c8f5165b48",
+    "entries": 152,
+    "open_prs": 0
+  },
+  "priorCI": {
+    "commit": "e6bed1c6f6e083e954150a26ada9f91279751e02",
+    "run": 48607625649,
+    "conclusion": "success",
+    "structure": {
+      "job": 149370851842,
+      "node": "v22.23.5",
+      "icu": "78.3",
+      "days": 730,
+      "minutes": 5760,
+      "extraCases": 5
+    },
+    "browser": {
+      "job": 149370852400,
+      "version": "143.0.7499.4",
+      "mode": "file-navigation",
+      "methods": 11,
+      "renderedHexagrams": 76,
+      "candidateChecks": 6,
+      "invalidChecks": 2,
+      "viewportChecks": 2,
+      "staleChecks": 1
+    }
+  },
+  "sourceReceipts": [
+    {
+      "id": "MH-S-0065",
+      "kind": "official_astronomical_table",
+      "title": "日本国立天文台《令和7年（2025）暦要項 二十四節気および雑節》",
+      "url": "https://eco.mtk.nao.ac.jp/koyomi/yoko/2025/rekiyou252.html",
+      "locator": "L18–45，按285°起每30°取十二节",
+      "receipt": "turn336182view1",
+      "assessment": "官方JST分钟数据，2024-02-01发布；转UTC+8。仅作为现代天文参考，不是梅花规则证据。",
+      "access_checked": "2026-12-11",
+      "redistribution": "factual_timestamps_only"
+    },
+    {
+      "id": "MH-S-0066",
+      "kind": "official_astronomical_table",
+      "title": "日本国立天文台《令和8年（2026）暦要項 二十四節気および雑節》",
+      "url": "https://eco.mtk.nao.ac.jp/koyomi/yoko/2026/rekiyou262.html",
+      "locator": "L18–45，按285°起每30°取十二节",
+      "receipt": "turn336182view0",
+      "assessment": "官方JST分钟数据，2025-02-03发布；芒种JST 6月6日00:48换UTC+8为6月5日23:48；现代天文参考。",
+      "access_checked": "2026-12-11",
+      "redistribution": "factual_timestamps_only"
+    }
+  ],
+  "definition": {
+    "url": "https://eco.mtk.nao.ac.jp/koyomi/yoko/index.html",
+    "ref": "turn975302view0",
+    "lines": "20–25",
+    "meaning": "solar apparent longitude"
+  },
+  "hkoPage": {
+    "ref": "turn336182view2",
+    "lines": "8–9",
+    "scope": "definition and offset only; dynamic year table not returned"
+  },
+  "data": "docs/JIE-PUBLISHED-TIMES-2025-2026.json",
+  "coverage": {
+    "years": [
+      2025,
+      2026
+    ],
+    "jie": 24,
+    "additional": 20,
+    "historicalHkoLedgerMatches": 4,
+    "scope": "NAOJ complete twelve-jie tables; four B062 stored HKO values match, no fresh HKO image reread this batch; not 48 solar terms"
+  },
+  "ephemeris": {
+    "engine": "Swiss Ephemeris 2.10.03",
+    "mode": "FLG_MOSEPH",
+    "maxAbsDifferenceSeconds": 28.92,
+    "actualLocalRootChecks": 24,
+    "script": "scripts/audit-jie-ephemeris.py",
+    "scriptStatus": "same calculation as local executed script, standalone wrapper not separately executed before seal",
+    "limits": "Independent implementation comparison to rounded published minute, not direct observation or official seconds. No runtime dependency; no bundled library."
+  },
+  "design": "R0.3 treats HH:mm as interval of unknown seconds; conservative ambiguity in published minute P and preceding minute P-1, assuming ordinary nearest-minute or truncation convention with less than one-minute publication discrepancy. This is engineering policy, not proof of rounding rule or guaranteed astronomical instant. On the two Lichun windows, year input remains unresolved if lichun policy; lunar year input independent. Actual civil date, effective lunar date, all other policies retained.",
+  "local": {
+    "node": "v22.16.0",
+    "checks": {
+      "minutes": 34560,
+      "ambiguousMonth": 48,
+      "ambiguousYear": 4,
+      "nonTransition": 706,
+      "extraCases": 5
+    },
+    "blobs": {
+      "src/calendar-reference.mjs": "c758dbcd409830cae436d2cc88f7a018beba0876",
+      "src/calendar-minute-reference.mjs": "c9b304c530593f8411d6631991a99562f17f4b63",
+      "tests/calendar-minute-reference.test.mjs": "3d218e4d0501060a8722895c9f2f727b4fb7622e",
+      "docs/JIE-PUBLISHED-TIMES-2025-2026.json": "8f6a56fa1611d1647391c2870daf165d4be0cdc9"
+    },
+    "baseCalendarBlobMatched": true,
+    "execution": "Actual local Node persistent test; exact hashes checked in tree before publication."
+  },
+  "timing": {
+    "t0": "2026-12-10T17:44:54.291Z",
+    "recovery": "2026-12-10T17:44:57.234Z",
+    "sourceAndProtocolCheckpoint": "2026-12-10T17:46:35.229Z",
+    "seal": "2026-12-10T17:49:24.926Z"
+  },
+  "limits": "New CI pending. Complete 24 monthly jie records from NAOJ, not full 48 two-year solar terms. No new HKO image or ancient source verification. No true solar time, other years, timezone expansion or UI integration."
+}

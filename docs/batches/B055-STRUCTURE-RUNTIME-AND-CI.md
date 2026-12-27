@@ -1,0 +1,2 @@
+# B055 真实Node运行与CI配置
+2026-12-11；起始HEAD e0dcb816778511f8080d0d27b3a6694dc16b5ad6，tree 97d3ce0dcde1e8530882f718de3141e48945c5c7，113项完整tree、近5提交、PR0、push Actions0；按R1/R2读取章程、状态、策略、来源问题规则案例、B054程序及检查记录。容器Node v22.16.0实际执行，三程序Git blob完全一致；raw.githubusercontent.com DNS失败，15例从连接器读取必要字段后投影，完整台账字节未重建。384基础/2304策略、15计算字段、16异常、4固定及新CLI 2正常7异常均通过。新增持久CLI测试与固定提交的官方Actions工作流；完整仓库检出执行需精确提交CI回执。无设置变更、核心代码改动、新史料或定稿规则。详docs/STRUCTURE-RUNTIME-AND-CI-B055.json；耗时未知。NEXT核CI，再进入卦名表和方法适配。

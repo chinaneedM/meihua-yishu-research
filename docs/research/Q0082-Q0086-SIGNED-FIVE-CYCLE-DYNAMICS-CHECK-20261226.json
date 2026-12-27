@@ -1,0 +1,323 @@
+{
+  "schema": "MH-Q0082-Q0086-SIGNED-FIVE-CYCLE-DYNAMICS-V1",
+  "date": "2026-12-26",
+  "baseline": {
+    "head": "d32673191682cf4c7801478be126663187bd81f6",
+    "tree": "8a63714b1613c80fce34591c65794d6d22e41f26",
+    "last_completed_batch": "B951",
+    "pending": "B952",
+    "ci": [
+      51918842856,
+      51918842808
+    ]
+  },
+  "source_ids": [
+    "MH-S-2455"
+  ],
+  "source_counts": {
+    "before": 2454,
+    "after": 2455
+  },
+  "method_references": [
+    {
+      "url": "https://epubs.siam.org/doi/abs/10.1137/17M1134172",
+      "scope": "abstract",
+      "ref": "turn792859view1"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.03362",
+      "scope": "introduction",
+      "ref": "turn792859view2"
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/resources/lecture-31-eigenvectors-of-circulant-matrices-fourier-matrix/",
+      "scope": "rechecked lecture summary",
+      "ref": "turn792859view0"
+    }
+  ],
+  "models": {
+    "coordinates": "real states; continuous-time, homogeneous linear coefficients, a>0, b>=0",
+    "direction": "S e_j = e_(j+1), generation S, control S^2",
+    "R": "a(S-I)-b(S^2-I)",
+    "O": "a(S-I)-b(S^2+I)",
+    "same_off_diagonal": true,
+    "conservation": {
+      "R": true,
+      "O": false
+    },
+    "a_normalized_to": 1
+  },
+  "proof": {
+    "phi": 1.618033988749895,
+    "alpha": 0.6909830056250525,
+    "beta": 1.8090169943749475,
+    "critical_ratios": [
+      0.38196601125010515,
+      2.618033988749895
+    ],
+    "general_first_threshold": "1/(4 cos(pi/n)^2) for n>=3",
+    "even_n_exception": "k=n/2 has zero denominator but negative real part",
+    "zero_mode_R": 0,
+    "opposing_all_negative_when_b_positive": true
+  },
+  "cases": [
+    {
+      "ratio": 0,
+      "repelling_nonconstant": {
+        "negative": 4,
+        "neutral": 0,
+        "positive": 0
+      },
+      "mode_real_parts": [
+        -0.6909830056250525,
+        -1.8090169943749475
+      ],
+      "opposing_all": {
+        "negative": 4,
+        "neutral": 1,
+        "positive": 0
+      }
+    },
+    {
+      "ratio": 0.19098300562505258,
+      "repelling_nonconstant": {
+        "negative": 4,
+        "neutral": 0,
+        "positive": 0
+      },
+      "mode_real_parts": [
+        -0.3454915028125263,
+        -1.6770509831248424
+      ],
+      "opposing_all": {
+        "negative": 5,
+        "neutral": 0,
+        "positive": 0
+      }
+    },
+    {
+      "ratio": 0.38196601125010515,
+      "repelling_nonconstant": {
+        "negative": 2,
+        "neutral": 2,
+        "positive": 0
+      },
+      "mode_real_parts": [
+        0,
+        -1.5450849718747373
+      ],
+      "opposing_all": {
+        "negative": 5,
+        "neutral": 0,
+        "positive": 0
+      }
+    },
+    {
+      "ratio": 1,
+      "repelling_nonconstant": {
+        "negative": 2,
+        "neutral": 0,
+        "positive": 2
+      },
+      "mode_real_parts": [
+        1.118033988749895,
+        -1.118033988749895
+      ],
+      "opposing_all": {
+        "negative": 5,
+        "neutral": 0,
+        "positive": 0
+      }
+    },
+    {
+      "ratio": 2.618033988749895,
+      "repelling_nonconstant": {
+        "negative": 0,
+        "neutral": 2,
+        "positive": 2
+      },
+      "mode_real_parts": [
+        4.045084971874737,
+        0
+      ],
+      "opposing_all": {
+        "negative": 5,
+        "neutral": 0,
+        "positive": 0
+      }
+    },
+    {
+      "ratio": 3,
+      "repelling_nonconstant": {
+        "negative": 0,
+        "neutral": 0,
+        "positive": 4
+      },
+      "mode_real_parts": [
+        4.73606797749979,
+        0.2639320225002102
+      ],
+      "opposing_all": {
+        "negative": 5,
+        "neutral": 0,
+        "positive": 0
+      }
+    }
+  ],
+  "thresholds": [
+    {
+      "n": 3,
+      "first_threshold": 0.9999999999999996
+    },
+    {
+      "n": 4,
+      "first_threshold": 0.4999999999999999
+    },
+    {
+      "n": 5,
+      "first_threshold": 0.38196601125010515
+    },
+    {
+      "n": 6,
+      "first_threshold": 0.33333333333333326
+    },
+    {
+      "n": 7,
+      "first_threshold": 0.30797852836990414
+    },
+    {
+      "n": 8,
+      "first_threshold": 0.2928932188134525
+    },
+    {
+      "n": 9,
+      "first_threshold": 0.28311858285794855
+    },
+    {
+      "n": 10,
+      "first_threshold": 0.27639320225002106
+    },
+    {
+      "n": 11,
+      "first_threshold": 0.2715541293388212
+    },
+    {
+      "n": 12,
+      "first_threshold": 0.2679491924311227
+    },
+    {
+      "n": 13,
+      "first_threshold": 0.26518783424120257
+    },
+    {
+      "n": 14,
+      "first_threshold": 0.2630237709004217
+    },
+    {
+      "n": 15,
+      "first_threshold": 0.2612950729772454
+    },
+    {
+      "n": 16,
+      "first_threshold": 0.25989153247414504
+    },
+    {
+      "n": 17,
+      "first_threshold": 0.2587359302721336
+    },
+    {
+      "n": 18,
+      "first_threshold": 0.25777280103144085
+    },
+    {
+      "n": 19,
+      "first_threshold": 0.2569614397922605
+    },
+    {
+      "n": 20,
+      "first_threshold": 0.25627140773422913
+    },
+    {
+      "n": 21,
+      "first_threshold": 0.25567956279643594
+    },
+    {
+      "n": 22,
+      "first_threshold": 0.2551680494560263
+    },
+    {
+      "n": 23,
+      "first_threshold": 0.25472290820545795
+    },
+    {
+      "n": 24,
+      "first_threshold": 0.2543330950302498
+    },
+    {
+      "n": 25,
+      "first_threshold": 0.253989777964645
+    },
+    {
+      "n": 26,
+      "first_threshold": 0.25368582450240673
+    },
+    {
+      "n": 27,
+      "first_threshold": 0.25341542275876555
+    },
+    {
+      "n": 28,
+      "first_threshold": 0.2531737978464335
+    },
+    {
+      "n": 29,
+      "first_threshold": 0.2529569970096656
+    },
+    {
+      "n": 30,
+      "first_threshold": 0.2527617250676957
+    },
+    {
+      "n": 31,
+      "first_threshold": 0.25258521711656373
+    },
+    {
+      "n": 32,
+      "first_threshold": 0.25242513913381587
+    }
+  ],
+  "validation": {
+    "python": {
+      "script": "scripts/audit-signed-five-cycle-dynamics.py",
+      "git_blob": "3581cb34aa8f59e027650632db2a170d1f3fec16",
+      "sha256": "97bfd6352c8e4e7c6eed1c321333c40ad577750fe0ea8a927b34193831b21b96",
+      "components_checked": 34905,
+      "result": "PASS"
+    },
+    "numpy": {
+      "version": "2.3.5",
+      "method": "dense cyclic roll matrices and eigvals, multiset comparison",
+      "matrix_spectra_checked": 420,
+      "max_abs_error": 3.221943381496337e-14,
+      "result": "PASS"
+    },
+    "js": {
+      "classification_rows": 6,
+      "cycle_sizes_checked": [
+        3,
+        32
+      ],
+      "result": "PASS"
+    },
+    "independence": "different methods, same assistant"
+  },
+  "negative_transfer_counterexample": {
+    "initial": "e_0",
+    "a": 1,
+    "b": 0.5,
+    "target_index": 2,
+    "derivative": -0.5
+  },
+  "scope": "conditional mathematics only; not historical adoption, measured physical mechanism, or divination efficacy",
+  "report": "docs/research/Q0082-Q0086-SIGNED-FIVE-CYCLE-DYNAMICS-20261226.md"
+}
