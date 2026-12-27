@@ -7635,7 +7635,8 @@
         "receipt": "turn636672view1",
         "location": "L3–40",
         "finding": "现代节气黄经、节中交替、朔望月和置闰区别。"
-      }
+      },
+      "progress_B961": "立春315度、立夏45度用于三日求交。日期与时刻来源分列。 见docs/CALENDAR-DISCRIMINATION-AND-CONTROLS-B961.json"
     },
     {
       "id": "MH-S-0023",
@@ -12711,7 +12712,8 @@
       "receipt": "turn128936view0 L10973–11009",
       "assessment": "LAT-LMT定义实读；该处C签名注释tjd_et与本地Python接口明确UT不同，实际审计按本地接口及独立恒星时/太阳赤经计算复核；不直接采用其历史陈述。",
       "access_checked": "2026-12-11",
-      "redistribution": "link_only"
+      "redistribution": "link_only",
+      "progress_B961": "按实际Python接口以UT求太阳视黄经，恒星时与视赤经验时差。仅条件钟面。 见docs/CALENDAR-DISCRIMINATION-AND-CONTROLS-B961.json"
     },
     {
       "id": "MH-S-0087",
@@ -47531,6 +47533,49 @@
       "image_verified": false,
       "redistribution": "link_and_brief_original_paraphrase_only",
       "audit": "docs/research/Q0064-Q0066-Q0083-SANTONG-EPOCH-CLOSURE-AND-CHAPTER-TABLE-20261227-CHECK.json",
+      "new_historical_witness": false
+    },
+    {
+      "id": "MH-S-2613",
+      "kind": "modern_institutional_reference",
+      "title": "香港天文台《公曆與農曆日期對照表》纯文字年表系列",
+      "date": "1904–2097选年",
+      "locator": "1901–2100入口。首批17对辰、巳年，34份Tyyyyc.txt及逐年摘要见B961。",
+      "url": "https://www.hko.gov.hk/tc/gts/time/conversion1_text.htm",
+      "assessment": "核年表标记、初一、月日与节气所在日。系列按一个来源登记，非34个独立来历。无交节时分，不证明古历或古占。",
+      "text_verified_scope": "1901–2100入口。首批17对辰、巳年，34份Tyyyyc.txt及逐年摘要见B961。",
+      "current_receipts": [
+        "turn356152835view0",
+        "turn606697640view0",
+        "turn606697640view1",
+        "turn606697640view2",
+        "turn606697640view3"
+      ],
+      "text_verified": true,
+      "access_checked": "2026-12-27",
+      "image_verified": false,
+      "redistribution": "link_and_brief_original_paraphrase_only",
+      "audit": "docs/CALENDAR-DISCRIMINATION-AND-CONTROLS-B961.json",
+      "new_historical_witness": false
+    },
+    {
+      "id": "MH-S-2614",
+      "kind": "modern_institutional_reference",
+      "title": "日本国立天文台所藏《昭和52年 暦要項》",
+      "date": "昭和52年",
+      "locator": "PDF物理第2页 二十四節気及び雑節，左列立春。",
+      "url": "https://eco.mtk.nao.ac.jp/koyomi/yoko/pdf/yoko1977.pdf",
+      "assessment": "据图立春315度，2月4日中央標準時7时34分。用于1977对照，不能移作宋代计时。",
+      "text_verified_scope": "PDF物理第2页 二十四節気及び雑節，左列立春。",
+      "current_receipts": [
+        "turn141337601view0",
+        "turn853649490view0"
+      ],
+      "text_verified": true,
+      "access_checked": "2026-12-27",
+      "image_verified": true,
+      "redistribution": "link_and_brief_original_paraphrase_only",
+      "audit": "docs/CALENDAR-DISCRIMINATION-AND-CONTROLS-B961.json",
       "new_historical_witness": false
     }
   ],

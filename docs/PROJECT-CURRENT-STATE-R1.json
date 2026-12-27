@@ -2168,9 +2168,12 @@
     "docs/batches/B959-CASTING-SEASON-AND-RESPONSE-GLYPHS.md",
     "docs/CASTING-EXAMPLES-AND-BOUNDARY-EVIDENCE-B960.json",
     "docs/batches/B960-CASTING-EXAMPLES-AND-BOUNDARY-EVIDENCE.md",
-    "scripts/audit-casting-examples-b960.py"
+    "scripts/audit-casting-examples-b960.py",
+    "docs/CALENDAR-DISCRIMINATION-AND-CONTROLS-B961.json",
+    "docs/batches/B961-CALENDAR-DISCRIMINATION-AND-CONTROLS.md",
+    "scripts/audit-calendar-discrimination-b961.py"
   ],
-  "next": "B960 两刊、庆应、文明十例39可定位例首，11条复算。年月日时入式仅观梅、牡丹；庆应观梅日期不补。牛总数21，期限分20/21，购牛叙事20。 B961 按B960实见的辰年十二月十七申、巳年三月十六卯，用香港天文台可核历表全取同标签的普通月日期，闰月另列。交节同日用独立时刻核验，分开年、月、日、时及旺衰，给出可分辨对照并验收，不认定古案年代。B960牛限期及疑干、B959用/月、B958接缝与回指等未决。B957疑位、B956逢進、B955正月、B954人年与附记、B953旁记、B952及历次疑槽、全训点、四P0及历史未决保留，软件冻结。",
+  "next": "B961 二花同标签的34个普通月样本中，按交节瞬间只一例不同月，按节日零点两例。初一与廿九各15例严格界外。现代条件检验，不裁古法。 B962 将B961的月初筛法用于文明94–96《起卦加數例》《屋宅之占訣》。复核寅年十二月初一午时田王韓三家、田六王四韓二十一与同刻约束，结合B090/B207/B219/B326/B381查月数能否独立恢复。用同标签月初对照，分别测试换月与姓画变化是否混淆，查近春、火虽无气能否选定月界。以有无独立时锚收束。B960牛限期与字形、B959用/月、B958接缝与回指等仍未决。B957疑位、B956逢進、B955正月、B954人年与附记、B953旁记、B952及历次疑槽、全训点、四P0及历史未决保留，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2256,16 +2259,16 @@
     }
   },
   "last_batch": {
-    "id": "B960",
-    "kind": "casting_examples_and_boundary_evidence",
-    "public_audit": "docs/CASTING-EXAMPLES-AND-BOUNDARY-EVIDENCE-B960.json",
-    "new_sources": 0,
-    "updated_sources": 4,
+    "id": "B961",
+    "kind": "calendar_discrimination_and_controls",
+    "public_audit": "docs/CALENDAR-DISCRIMINATION-AND-CONTROLS-B961.json",
+    "new_sources": 2,
+    "updated_sources": 2,
     "new_questions": 0,
     "updated_questions": 4,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 19,
+    "new_page_coverage": 0,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "ndl_cumulative_unique_canvases": 47,
@@ -2273,12 +2276,11 @@
     "full_annotation_transcription_completed": false,
     "wenming_remaining_heading_gaps": 0,
     "ci": "query_exact_main_commit_actions_no_future_pass_claim",
-    "old_physical_pages_rechecked": 18,
-    "current_original_image_witnesses": 4,
-    "located_example_heads": 39,
-    "traditional_examples": 10,
-    "arithmetic_paths": 11,
-    "calendar_examples": 2
+    "modern_annual_files": 34,
+    "calendar_rows": 12427,
+    "ordinary_analogues": 34,
+    "leap_controls": 1,
+    "independent_minute_checks": 1
   },
   "execution_policy": {
     "version": "R1",
@@ -2289,7 +2291,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B961 用同年月日时标签检验节界区分力",
+    "current_research_anchor": "B962 月初同刻三家起屋的月数与姓画分辨",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -3366,6 +3368,12 @@
         "audit": "docs/CASTING-EXAMPLES-AND-BOUNDARY-EVIDENCE-B960.json",
         "active_sha256": "e967bc07e6dfdbdbd9c155c7ecc1b82cbd61edc18a6918aa7d52b4fa87e4b3c7",
         "audit_sha256": "caa2b56a3cf82a6287f13a2cba1af95a41350743751dc06da1dcab80918073e1"
+      },
+      {
+        "batch": "B961",
+        "audit": "docs/CALENDAR-DISCRIMINATION-AND-CONTROLS-B961.json",
+        "active_sha256": "3de63cc2844bbcb2509c183d3f6dad1eea300e92a0722c205b4ca84ad92f006b",
+        "audit_sha256": "0d9e4ad56c7897fe699958056087baa030a303685789c8af0de3204e449d6f3c"
       }
     ]
   }
