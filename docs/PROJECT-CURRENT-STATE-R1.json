@@ -2174,9 +2174,11 @@
     "scripts/audit-calendar-discrimination-b961.py",
     "docs/HOUSEHOLD-MONTH-AND-STROKE-CONTROLS-B962.json",
     "docs/batches/B962-HOUSEHOLD-MONTH-AND-STROKE-CONTROLS.md",
-    "scripts/audit-household-month-b962.py"
+    "scripts/audit-household-month-b962.py",
+    "docs/HOUSEHOLD-MANUSCRIPT-AND-NUMERIC-CONFLICT-B963.json",
+    "docs/batches/B963-HOUSEHOLD-MANUSCRIPT-AND-NUMERIC-CONFLICT.md"
   ],
-  "next": "B962 同刻三宅分反推。固定原书姓画、寅三初一，三宅各唯一月12时7，单凭本卦尚余4月。韓原印两处一横，算得益；官讼酉年月後不见日。田取11月六卦合仍29。17个同标签初一8在小寒前、9在后。 B963 继续时基，锁定月支与月数的独立证据。以B962寅年十二月初一三宅、B959四季之用／月、B090和B207已知缺口为锚，优先查可核原页的异本、注本或独立起卦记录是否在同一条中另记月建、交节先后、时刻、闰字或卦气取舍。对照用数和用气分别落在哪个对象，复核「得一」与酉年月後的实物异读。无新增可区分证据时记访问边界，转回能约束梅花时支的实际测时、报时与事件地点，不再扩年枚举。B962原字与时锚、B960牛限期与疑干、B959用/月、B958接缝与回指仍未决。B957疑位、B956逢進、B955正月、B954人年与附记、B953旁记、B952及历次疑槽、全训点、四P0及历史未决保留，软件冻结。",
+  "next": "B963 韩藏第二文件实见54–57。韩宅加数三十一画、得一，天头残作益，复述得〔益〕。照31画成蒙上之师，改二月可救一宅却与同刻两宅冲突。王宅期限疑二十七，官讼无日，寅卯年下非月。 B964 续校韩藏卷一、二和两种心易卦数的起例、气与时，定用/月、夏衰及定期异读。继核东北大学两注闰月、同时异占，1922钟点实例与牡丹旁证。保留B963王数、残批、B962时锚及此前未决，四P0开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2262,16 +2264,16 @@
     }
   },
   "last_batch": {
-    "id": "B962",
-    "kind": "household_month_and_stroke_controls",
-    "public_audit": "docs/HOUSEHOLD-MONTH-AND-STROKE-CONTROLS-B962.json",
+    "id": "B963",
+    "kind": "household_manuscript_and_numeric_conflict",
+    "public_audit": "docs/HOUSEHOLD-MANUSCRIPT-AND-NUMERIC-CONFLICT-B963.json",
     "new_sources": 0,
     "updated_sources": 2,
     "new_questions": 0,
     "updated_questions": 4,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 0,
+    "new_page_coverage": 4,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "ndl_cumulative_unique_canvases": 47,
@@ -2279,12 +2281,12 @@
     "full_annotation_transcription_completed": false,
     "wenming_remaining_heading_gaps": 0,
     "ci": "query_exact_main_commit_actions_no_future_pass_claim",
-    "current_original_image_witnesses": 1,
-    "old_physical_pages_rechecked": 4,
-    "households_checked": 3,
-    "modern_annual_files": 34,
-    "calendar_rows": 12410,
-    "opposite_month_controls": 8
+    "korean_household": [
+      54,
+      55,
+      56,
+      57
+    ]
   },
   "execution_policy": {
     "version": "R1",
@@ -2295,7 +2297,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B963 由同案原始月建与节候查明起数和卦气各自边界",
+    "current_research_anchor": "B963 韩藏第二文件实见54–57。韩宅加数三十一画、得一，天头残作益，复述得〔益〕。照31画成蒙上之师，改二月可救一宅却与同刻两宅冲突。王宅期限疑二十七，官讼无日，寅卯年下非月。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -3384,6 +3386,12 @@
         "audit": "docs/HOUSEHOLD-MONTH-AND-STROKE-CONTROLS-B962.json",
         "active_sha256": "08f5eea62012bc102706424feddaf59e528842198a7927e07671d068973cc0f9",
         "audit_sha256": "2d5f7affec150b8015e92118e1868912ff164c62276dd5e0cc6b8feaddd3e919"
+      },
+      {
+        "batch": "B963",
+        "audit": "docs/HOUSEHOLD-MANUSCRIPT-AND-NUMERIC-CONFLICT-B963.json",
+        "active_sha256": "030261ccda2b41dbce499de5aeea5e1bc556a1da4ef0077f0a38a259a9092032",
+        "audit_sha256": "f596bc32ade04bf8b476c601a5409cb4673e8ab836931c68e633178e7cacdb27"
       }
     ]
   }
