@@ -1,3 +1,0 @@
-# B952｜庆应旧页复读及日本历日／时制交接
-
-基线 6e66b141bbe9e94ab1cc2869aa4c4e74086eddba；B951最后完整批、B952 PARTIAL。承接[天文周期交接](B952-HANDOFF-AND-CELESTIAL-QUANTIZATION-20261226.md) blob e1dd690029a9bd5fbe721d520637180142229e32，文明18/18标题和起点已补，不回报七缺。庆应35–36实际重见2旧图（turn595491view0/1），原有官讼4列、墓2列及结语接缝一致，疑字/训点/独立审读未完成；NDL/九州44–45四图访问仍失败，九州45编号候选，PDF本地DNS失败，无新历史页覆盖。独立[日本时制研究](Q0064-Q0065-Q0066-JAPAN-CALENDAR-TIME-REFORMS-20261226.md)、[审计](Q0064-Q0065-Q0066-JAPAN-CALENDAR-TIME-REFORMS-20261226-CHECK.json)、[JS](../../scripts/audit-japan-calendar-time-reforms-20261226.js)：1685里差、1798昏晓、1873历日和等时、1888标准经线四层；历面与日常计时分开，三季模型及5个日期标签条件取数Python/JS PASS。新增2594–2600七来源，未取得日本制度史原图、实际术者取时证据，不裁规则。89问题4P0、B951 audit、权威NEXT及软件冻结不变。优先有实际可用原图时完成两刊本及庆应独立终审；不循环失败路径，支线仅回流具体梅花问题。

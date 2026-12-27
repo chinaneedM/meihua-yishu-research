@@ -1,3 +1,0 @@
-# B952｜第三期三平衡原则数学审计交接
-
-基线 c12a4ae9fcc65c057e52a85038fe39ba6224de12；恢复CI51984701177、结构CI51984701142均success；R5 job160728976032实读。B951为最后完整批；B952三册官讼/坟墓六段及结语接缝仍PARTIAL，4个P0保持开放。承接[三统历交接](B952-HANDOFF-AND-SANTONG-EPOCH-20261227.md) blob b4ec9df7ba8c05e5e00b2fc3814fa57716fad113；NDL/九州四图、庆应疑字/训点/独立终审未决，本轮不重试失败入口。独立[研究](Q0061-Q0085-THREE-BALANCE-PRINCIPLES-AND-Z12-AFFINE-BASELINE-20261227.md)、[审计](Q0061-Q0085-THREE-BALANCE-PRINCIPLES-AND-Z12-AFFINE-BASELINE-20261227-CHECK.json)、[JS](../../scripts/audit-branch-balance-affine-20261227.js)、[Python](../../scripts/audit-branch-balance-affine-20261227.py)：三原则可定义性审计、Z12六合/六害/六冲仿射恒等、66无序/132有序、刑与合害冲重叠、藏干五合候选30/7，双算法PASS。无新来源/原页/案例/规则/软件改动，2612来源89问题4P0不变；仅更新MH-Q-0061。此支线不替代B952主包，下一步若用户提供第四期或完整12轨迹图，先固定操作定义后检验；无轨迹/独立变量则不补造数值。
