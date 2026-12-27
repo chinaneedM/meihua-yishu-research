@@ -2196,9 +2196,12 @@
     "docs/batches/B970-INCENSE-CHRONOLOGY-AND-MUTUALS.md",
     "scripts/audit-incense-b970.py",
     "docs/HOUR-INPUT-DUE-DATE-AND-KETTLE-B971.json",
-    "docs/batches/B971-HOUR-INPUT-DUE-DATE-AND-KETTLE.md"
+    "docs/batches/B971-HOUR-INPUT-DUE-DATE-AND-KETTLE.md",
+    "docs/SEASONAL-BOXES-AND-DAILY-TERMS-B972.json",
+    "docs/batches/B972-SEASONAL-BOXES-AND-DAILY-TERMS.md",
+    "scripts/audit-month-terms-b972.py"
   ],
-  "next": "B971 《即座考》离时表四见巳，问日与配支两处用午。七项加时复算与附录釜鸣不合，1914传记月份与取卦法又异。 B972 复核《即座考》消息、冬至与六十卦用事表。对B776两种日分实证四正前邻与时间分歧，查《唐书》原图，回到同一时点梅花取数、卦气、应期边界做整包验收。保留B971两处异读、B969土用、四P0及既往未决，软件冻结。",
+  "next": "B972 复核六十卦用事表76处。四正前邻逐一是颐晋井大畜，合《唐书》京氏短卦集合。两种配日法同年长而复始差73/80日。 B973 复核D71–72《评注》附表实列多少卦，盲抄、对月错卦、逐爻核验，查第二见证并与B972逐月交叉；若有缺项仅列拟补，完成本包验收。四P0、B971两处异读、B969土用、B967校读及此前未决保留，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2284,16 +2287,16 @@
     }
   },
   "last_batch": {
-    "id": "B971",
-    "kind": "hour_input_due_date_and_kettle",
-    "public_audit": "docs/HOUR-INPUT-DUE-DATE-AND-KETTLE-B971.json",
-    "new_sources": 2,
-    "updated_sources": 1,
+    "id": "B972",
+    "kind": "seasonal_boxes_and_daily_terms",
+    "public_audit": "docs/SEASONAL-BOXES-AND-DAILY-TERMS-B972.json",
+    "new_sources": 1,
+    "updated_sources": 2,
     "new_questions": 0,
-    "updated_questions": 6,
+    "updated_questions": 5,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 21,
+    "new_page_coverage": 8,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "ndl_cumulative_unique_canvases": 47,
@@ -2311,7 +2314,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B971 《即座考》离时表四见巳，问日与配支两处用午。七项加时复算与附录釜鸣不合，1914传记月份与取卦法又异。",
+    "current_research_anchor": "B972 复核六十卦用事表76处。四正前邻逐一是颐晋井大畜，合《唐书》京氏短卦集合。两种配日法同年长而复始差73/80日。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -3454,6 +3457,12 @@
         "audit": "docs/HOUR-INPUT-DUE-DATE-AND-KETTLE-B971.json",
         "active_sha256": "d9b88ef067d6eb1e5915b820604b3633f16e055065be29613bbde00fe220f02d",
         "audit_sha256": "4ded0332cdf9b85bddf2508369f1c78f619588ae630812bdba2000dadd54bacf"
+      },
+      {
+        "batch": "B972",
+        "audit": "docs/SEASONAL-BOXES-AND-DAILY-TERMS-B972.json",
+        "active_sha256": "b7f21050e5f07ed7e9209bf1a1b2d442972cc936cd182c2ba46cb451f43e6607",
+        "audit_sha256": "1e2c4a524692c25b43304fd92a0e0fcb427974bddbcfbd3a38af03fe99e4ec27"
       }
     ]
   }
