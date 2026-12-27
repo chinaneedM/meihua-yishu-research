@@ -2283,9 +2283,12 @@
     "scripts/audit-length-inputs-b1003.py",
     "docs/SI-HOUR-AND-SEVEN-MINIMUM-B1004.json",
     "docs/batches/B1004-SI-HOUR-AND-SEVEN-MINIMUM.md",
-    "scripts/audit-branch-hour-and-minimum-b1004.py"
+    "scripts/audit-branch-hour-and-minimum-b1004.py",
+    "docs/OBJECT-COUNTS-MOVING-LINES-AND-LOST-HOURS-B1005.json",
+    "docs/batches/B1005-OBJECT-COUNTS-MOVING-LINES-AND-LOST-HOURS.md",
+    "scripts/audit-object-count-and-hour-b1005.py"
   ],
-  "next": "B1004 《谚解》下限七和巳四与鼓数模型相合，九道实算七道能区别两制，七道都合支序，另两道同值。《評註》另举巳六。 B1005 核《谚解》物数取卦、下卦与动爻的小注，沿内指查鸟占，再与《掌中指南》卷三明用物数处对读。保留超八实题缺口。 保留B967三月、B970两互、B971异读、B974拟补及四P0和既往未决。软件冻结。",
+  "next": "B1005 谚解小注取所得卦数加时，掌中指南接物之数而未举超八实算。固定物数和支序范围，九物下坎可在缺时情况下区分，九物履四则可重合。 B1006 回查少年题横线字形，复核《評註》略图声明及互卦的图文冲突。合验本包三月问答、分时、整六与取数证据。 保留B967三月、B970两互、B971异读、B974拟补及四P0和既往未决。软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2371,16 +2374,16 @@
     }
   },
   "last_batch": {
-    "id": "B1004",
-    "kind": "si_hour_and_seven_minimum",
-    "public_audit": "docs/SI-HOUR-AND-SEVEN-MINIMUM-B1004.json",
+    "id": "B1005",
+    "kind": "object_counts_moving_lines_and_lost_hours",
+    "public_audit": "docs/OBJECT-COUNTS-MOVING-LINES-AND-LOST-HOURS-B1005.json",
     "new_sources": 0,
-    "updated_sources": 4,
+    "updated_sources": 5,
     "new_questions": 0,
-    "updated_questions": 4,
+    "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 20,
+    "new_page_coverage": 14,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "ndl_cumulative_unique_canvases": 47,
@@ -3739,6 +3742,12 @@
         "audit": "docs/SI-HOUR-AND-SEVEN-MINIMUM-B1004.json",
         "active_sha256": "8cd244608176dfcb82f7becae72bb4fda74b9631839f1b10b21f93250825c472",
         "audit_sha256": "211d13f09e247911ab1320278446645ae4a6a58b63443ab60ffc091d31add2ae"
+      },
+      {
+        "batch": "B1005",
+        "audit": "docs/OBJECT-COUNTS-MOVING-LINES-AND-LOST-HOURS-B1005.json",
+        "active_sha256": "3cca2db0b2de49b7cf8b791b987c60a17b8f017fbcefc61c8624094ec9649b72",
+        "audit_sha256": "c657c20928cec2d2bb1bf68c42ea872a9dc09fcea93ee99d0e19bbf5d9fd06d9"
       }
     ]
   }
