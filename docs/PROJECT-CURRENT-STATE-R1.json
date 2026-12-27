@@ -2504,12 +2504,57 @@
     "real_case_data_collected": false,
     "personal_data_collected": false,
     "production_software_changed": false,
-    "ci": "pending exact-head Actions after rebuilding B1039 on accepted B1038 parent",
-    "audit_chain_transition": "B1039 audit and active NEXT SHA-256 recomputed with SHA-256 self-test (abc vector PASS); superseded unaccepted drafts 9b40155 and 3a796959; accepted parent B1038 570e499.",
+    "ci": "PASS 8/8 exact-head workflows at 8d638b8c12533a7c851823c48e58a5235a430954; B1034 35/35, B1035 31/31, B1038 46/46, B1039 28/28; R5 recovery and append-only transition PASS.",
+    "audit_chain_transition": "PASS; B1039 appended as item 91; previous 90 entries unchanged; audit SHA-256 and active NEXT verified; unaccepted drafts superseded.",
     "superseded_unaccepted_drafts": [
       "9b40155eb201b5d33459a47093252ff65c2dbcb9",
       "3a7969597ae899da0b7424bbaa54c4c17b12a501"
-    ]
+    ],
+    "ci_exact_head": {
+      "head": "8d638b8c12533a7c851823c48e58a5235a430954",
+      "workflows": {
+        "Exact-head context recovery": {
+          "run_id": 52128692797,
+          "conclusion": "success"
+        },
+        "Structure reference checks": {
+          "run_id": 52128692447,
+          "conclusion": "success"
+        },
+        "Meihua temporal-reference matrix": {
+          "run_id": 52128692387,
+          "conclusion": "success"
+        },
+        "Prospective record schema checks": {
+          "run_id": 52128692393,
+          "conclusion": "success"
+        },
+        "Prospective record boundary checks": {
+          "run_id": 52128692790,
+          "conclusion": "success"
+        },
+        "Historical time-anchor case collation checks": {
+          "run_id": 52128692599,
+          "conclusion": "success"
+        },
+        "Prospective time-anchor compatibility checks": {
+          "run_id": 52128692395,
+          "conclusion": "success"
+        },
+        "Eighth-order magic circle and 64-hexagram audit": {
+          "run_id": 52128692392,
+          "conclusion": "success"
+        }
+      },
+      "passed": 8,
+      "total": 8
+    },
+    "test_receipts": {
+      "B1034": "35/35 PASS",
+      "B1035": "31/31 PASS",
+      "B1038": "46/46 PASS",
+      "B1039": "28/28 PASS"
+    }
   },
   "execution_policy": {
     "version": "R1",
