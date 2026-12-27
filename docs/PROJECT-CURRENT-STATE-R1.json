@@ -2171,9 +2171,12 @@
     "scripts/audit-casting-examples-b960.py",
     "docs/CALENDAR-DISCRIMINATION-AND-CONTROLS-B961.json",
     "docs/batches/B961-CALENDAR-DISCRIMINATION-AND-CONTROLS.md",
-    "scripts/audit-calendar-discrimination-b961.py"
+    "scripts/audit-calendar-discrimination-b961.py",
+    "docs/HOUSEHOLD-MONTH-AND-STROKE-CONTROLS-B962.json",
+    "docs/batches/B962-HOUSEHOLD-MONTH-AND-STROKE-CONTROLS.md",
+    "scripts/audit-household-month-b962.py"
   ],
-  "next": "B961 二花同标签的34个普通月样本中，按交节瞬间只一例不同月，按节日零点两例。初一与廿九各15例严格界外。现代条件检验，不裁古法。 B962 将B961的月初筛法用于文明94–96《起卦加數例》《屋宅之占訣》。复核寅年十二月初一午时田王韓三家、田六王四韓二十一与同刻约束，结合B090/B207/B219/B326/B381查月数能否独立恢复。用同标签月初对照，分别测试换月与姓画变化是否混淆，查近春、火虽无气能否选定月界。以有无独立时锚收束。B960牛限期与字形、B959用/月、B958接缝与回指等仍未决。B957疑位、B956逢進、B955正月、B954人年与附记、B953旁记、B952及历次疑槽、全训点、四P0及历史未决保留，软件冻结。",
+  "next": "B962 同刻三宅分反推。固定原书姓画、寅三初一，三宅各唯一月12时7，单凭本卦尚余4月。韓原印两处一横，算得益；官讼酉年月後不见日。田取11月六卦合仍29。17个同标签初一8在小寒前、9在后。 B963 继续时基，锁定月支与月数的独立证据。以B962寅年十二月初一三宅、B959四季之用／月、B090和B207已知缺口为锚，优先查可核原页的异本、注本或独立起卦记录是否在同一条中另记月建、交节先后、时刻、闰字或卦气取舍。对照用数和用气分别落在哪个对象，复核「得一」与酉年月後的实物异读。无新增可区分证据时记访问边界，转回能约束梅花时支的实际测时、报时与事件地点，不再扩年枚举。B962原字与时锚、B960牛限期与疑干、B959用/月、B958接缝与回指仍未决。B957疑位、B956逢進、B955正月、B954人年与附记、B953旁记、B952及历次疑槽、全训点、四P0及历史未决保留，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2259,10 +2262,10 @@
     }
   },
   "last_batch": {
-    "id": "B961",
-    "kind": "calendar_discrimination_and_controls",
-    "public_audit": "docs/CALENDAR-DISCRIMINATION-AND-CONTROLS-B961.json",
-    "new_sources": 2,
+    "id": "B962",
+    "kind": "household_month_and_stroke_controls",
+    "public_audit": "docs/HOUSEHOLD-MONTH-AND-STROKE-CONTROLS-B962.json",
+    "new_sources": 0,
     "updated_sources": 2,
     "new_questions": 0,
     "updated_questions": 4,
@@ -2276,11 +2279,12 @@
     "full_annotation_transcription_completed": false,
     "wenming_remaining_heading_gaps": 0,
     "ci": "query_exact_main_commit_actions_no_future_pass_claim",
+    "current_original_image_witnesses": 1,
+    "old_physical_pages_rechecked": 4,
+    "households_checked": 3,
     "modern_annual_files": 34,
-    "calendar_rows": 12427,
-    "ordinary_analogues": 34,
-    "leap_controls": 1,
-    "independent_minute_checks": 1
+    "calendar_rows": 12410,
+    "opposite_month_controls": 8
   },
   "execution_policy": {
     "version": "R1",
@@ -2291,7 +2295,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B962 月初同刻三家起屋的月数与姓画分辨",
+    "current_research_anchor": "B963 由同案原始月建与节候查明起数和卦气各自边界",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -3374,6 +3378,12 @@
         "audit": "docs/CALENDAR-DISCRIMINATION-AND-CONTROLS-B961.json",
         "active_sha256": "3de63cc2844bbcb2509c183d3f6dad1eea300e92a0722c205b4ca84ad92f006b",
         "audit_sha256": "0d9e4ad56c7897fe699958056087baa030a303685789c8af0de3204e449d6f3c"
+      },
+      {
+        "batch": "B962",
+        "audit": "docs/HOUSEHOLD-MONTH-AND-STROKE-CONTROLS-B962.json",
+        "active_sha256": "08f5eea62012bc102706424feddaf59e528842198a7927e07671d068973cc0f9",
+        "audit_sha256": "2d5f7affec150b8015e92118e1868912ff164c62276dd5e0cc6b8feaddd3e919"
       }
     ]
   }
