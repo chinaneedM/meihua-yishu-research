@@ -2512,8 +2512,58 @@
     "real_case_data_collected": false,
     "personal_data_collected": false,
     "production_software_changed": false,
-    "ci": "pending exact-head Actions",
-    "audit_chain_transition": "B1040 appended as item 92; previous 91 entries unchanged; SHA-256 self-test PASS."
+    "ci": "PASS 9/9 exact-head workflows at 836289b24b22b0bc6bd0ee092b080c589328a205; B1034 35/35, B1035 31/31, B1038 46/46, B1039 28/28, B1040 36/36; R5 recovery and append-only transition PASS.",
+    "audit_chain_transition": "PASS; B1040 appended as item 92; previous 91 entries unchanged; audit SHA-256 and active NEXT verified; R5 exact-head transition PASS.",
+    "ci_exact_head": {
+      "head": "836289b24b22b0bc6bd0ee092b080c589328a205",
+      "workflows": {
+        "Exact-head context recovery": {
+          "run_id": 52130688796,
+          "conclusion": "success"
+        },
+        "Structure reference checks": {
+          "run_id": 52130688797,
+          "conclusion": "success"
+        },
+        "Meihua temporal-reference matrix": {
+          "run_id": 52130688838,
+          "conclusion": "success"
+        },
+        "Prospective record schema checks": {
+          "run_id": 52130688783,
+          "conclusion": "success"
+        },
+        "Prospective record boundary checks": {
+          "run_id": 52130688806,
+          "conclusion": "success"
+        },
+        "Historical time-anchor case collation checks": {
+          "run_id": 52130688813,
+          "conclusion": "success"
+        },
+        "Prospective time-anchor compatibility checks": {
+          "run_id": 52130688816,
+          "conclusion": "success"
+        },
+        "Eighth-order magic circle and 64-hexagram audit": {
+          "run_id": 52130688754,
+          "conclusion": "success"
+        },
+        "Meihua time-anchor method crosswalk": {
+          "run_id": 52130688792,
+          "conclusion": "success"
+        }
+      },
+      "passed": 9,
+      "total": 9
+    },
+    "test_receipts": {
+      "B1034": "35/35 PASS",
+      "B1035": "31/31 PASS",
+      "B1038": "46/46 PASS",
+      "B1039": "28/28 PASS",
+      "B1040": "36/36 PASS"
+    }
   },
   "execution_policy": {
     "version": "R1",
