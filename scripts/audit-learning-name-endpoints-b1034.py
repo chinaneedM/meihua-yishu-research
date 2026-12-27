@@ -49,7 +49,266 @@ LOCAL_TIME_FORMATS = {
     "second": (r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}$", "%Y-%m-%dT%H:%M:%S")
 }
 ANCHOR_TIME_PRECISIONS = {"hour","minute","second"}
-NON_INPUT_def validate_record(record):
+NON_INPUT_ANCHOR_TYPES = {"target_event","result_first_known","recorded"}
+
+def valid_anchor_utc_offset(value):
+    if not isinstance(value, str):
+        return False
+    if value == "Z":
+        return True
+    match = re.fullmatch(r"([+-])(\d{2}):(\d{2})", value)
+    if not match:
+        return False
+    hours, minutes = int(match.group(2)), int(match.group(3))
+    return minutes <= 59 and (hours < 14 or (hours == 14 and minutes == 0))
+
+def time_anchor_errors(anchor):
+    errors = []
+    if not isinstance(anchor, dict):
+        return ["time_anchor_must_be_object"]
+    if set(anchor) - ANCHOR_ALLOWED_FIELDS:
+        errors.append("unknown_time_anchor_field")
+    for field in ANCHOR_REQUIRED_FIELDS:
+        if field not in anchor:
+            errors.append("missing_time_anchor_field:" + field)
+    anchor_id = anchor.get("anchor_id")
+    if not isinstance(anchor_id, str) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{0,31}", anchor_id):
+        errors.append("invalid_time_anchor_id")
+    anchor_type = anchor.get("anchor_type")
+    if not isinstance(anchor_type, str) or anchor_type not in ANCHOR_TYPES:
+        errors.append("invalid_time_anchor_type")
+    raw = anchor.get("raw_time_text")
+    if not isinstance(raw, str) or not raw.strip() or len(raw) > 200:
+        errors.append("invalid_time_anchor_raw_text")
+    precision = anchor.get("precision")
+    if not isinstance(precision, str) or precision not in ANCHOR_PRECISIONS:
+        errors.append("invalid_time_anchor_precision")
+    calendar_basis = anchor.get("calendar_basis")
+    if calendar_basis is not None and (not isinstance(calendar_basis, str) or calendar_basis not in ANCHOR_CALENDAR_BASES):
+        errors.append("invalid_time_anchor_calendar_basis")
+    reference_role = anchor.get("reference_role")
+    if not isinstance(reference_role, str) or reference_role not in ANCHOR_REFERENCE_ROLES:
+        errors.append("invalid_time_anchor_reference_role")
+    evidence_status = anchor.get("evidence_status")
+    if not isinstance(evidence_status, str) or evidence_status not in ANCHOR_EVIDENCE_STATUSES:
+        errors.append("invalid_time_anchor_evidence_status")
+    source_ref = anchor.get("source_ref")
+    if source_ref is not None and (not isinstance(source_ref, str) or not source_ref.strip() or len(source_ref) > 160):
+        errors.append("invalid_time_anchor_source_ref")
+
+    normalized = anchor.get("normalized_local_datetime")
+    naive = None
+    if normalized is not None:
+        if not isinstance(normalized, str) or not isinstance(precision, str) or precision not in LOCAL_TIME_FORMATS:
+            errors.append("time_anchor_normalized_precision_mismatch")
+        else:
+            pattern, fmt = LOCAL_TIME_FORMATS[precision]
+            if not re.fullmatch(pattern, normalized):
+                errors.append("time_anchor_normalized_precision_mismatch")
+            else:
+                try:
+                    naive = datetime.strptime(normalized, fmt)
+                except ValueError:
+                    errors.append("time_anchor_normalized_datetime_invalid")
+        if calendar_basis in (None, "unknown"):
+            errors.append("time_anchor_normalized_requires_calendar_basis")
+
+    zone_name = anchor.get("iana_timezone")
+    zone = None
+    if zone_name is not None:
+        if not isinstance(zone_name, str) or not zone_name.strip():
+            errors.append("invalid_time_anchor_iana_timezone")
+        else:
+            try:
+                zone = ZoneInfo(zone_name)
+            except (ZoneInfoNotFoundError, ValueError):
+                errors.append("unknown_time_anchor_iana_timezone")
+
+    offset = anchor.get("utc_offset")
+    offset_valid = offset is None or valid_anchor_utc_offset(offset)
+    if not offset_valid:
+        errors.append("invalid_time_anchor_utc_offset")
+    if offset is not None:
+        if naive is None:
+            errors.append("time_anchor_utc_offset_requires_normalized_time")
+        elif precision not in ANCHOR_TIME_PRECISIONS:
+            errors.append("time_anchor_utc_offset_requires_time_precision")
+
+    fold_raw = anchor.get("dst_fold")
+    fold = None
+    if fold_raw is not None:
+        if type(fold_raw) is not int or fold_raw not in (0, 1):
+            errors.append("invalid_time_anchor_dst_fold")
+        else:
+            fold = fold_raw
+        if zone is None or naive is None or precision not in ANCHOR_TIME_PRECISIONS:
+            errors.append("time_anchor_dst_fold_requires_iana_timezone_and_time")
+
+    if zone is not None and naive is not None and precision in ANCHOR_TIME_PRECISIONS:
+        candidates = []
+        for candidate_fold in (0, 1):
+            candidate = naive.replace(tzinfo=zone, fold=candidate_fold)
+            round_trip = candidate.astimezone(timezone.utc).astimezone(zone).replace(tzinfo=None)
+            instant = candidate.astimezone(timezone.utc)
+            if round_trip == naive and all(existing[1] != instant for existing in candidates):
+                candidates.append((candidate_fold, instant, candidate))
+        selected = None
+        if not candidates:
+            errors.append("time_anchor_nonexistent_local_datetime")
+        elif len(candidates) > 1:
+            if fold not in (0, 1):
+                errors.append("time_anchor_ambiguous_local_datetime_requires_fold")
+            else:
+                selected = next((item for item in candidates if item[0] == fold), None)
+                if selected is None:
+                    errors.append("time_anchor_dst_fold_not_found")
+        else:
+            if fold is not None:
+                errors.append("time_anchor_dst_fold_not_applicable")
+            selected = candidates[0]
+        if selected is not None and offset_valid and offset is not None:
+            actual = selected[2].strftime("%z")
+            actual = actual[:3] + ":" + actual[3:] if actual else None
+            expected = "+00:00" if offset == "Z" else offset
+            if actual != expected:
+                errors.append("time_anchor_timezone_offset_mismatch")
+    return errors
+
+def validate_time_anchors(record):
+    casting = record.get("casting_input")
+    if not isinstance(casting, dict):
+        return ["time_anchor_casting_input_invalid"]
+    has_anchors = "time_anchors" in record
+    has_selected = "selected_time_anchor_ids" in casting
+    if not has_anchors and not has_selected:
+        return []
+    errors = []
+    if has_anchors and not has_selected:
+        errors.append("selected_time_anchor_ids_required_when_time_anchors_present")
+    if has_selected and not has_anchors:
+        errors.append("time_anchors_required_when_selected_ids_present")
+    anchors = record.get("time_anchors")
+    selected = casting.get("selected_time_anchor_ids")
+    if not isinstance(anchors, list):
+        errors.append("time_anchors_must_be_array")
+        anchors = []
+    if not isinstance(selected, list):
+        errors.append("selected_time_anchor_ids_must_be_array")
+        selected = []
+    if len(anchors) > 32:
+        errors.append("too_many_time_anchors")
+    if len(selected) > 32:
+        errors.append("too_many_selected_time_anchor_ids")
+
+    anchor_map = {}
+    for item in anchors:
+        errors.extend(time_anchor_errors(item))
+        if isinstance(item, dict):
+            anchor_id = item.get("anchor_id")
+            if isinstance(anchor_id, str) and anchor_id:
+                if anchor_id in anchor_map:
+                    errors.append("duplicate_time_anchor_id")
+                else:
+                    anchor_map[anchor_id] = item
+
+    if any(not isinstance(item, str) for item in selected):
+        errors.append("invalid_selected_time_anchor_id")
+    if len(selected) != len(set(item for item in selected if isinstance(item, str))):
+        errors.append("duplicate_selected_time_anchor_id")
+    mapping_policy_id = casting.get("mapping_policy_id")
+    if selected and not (isinstance(mapping_policy_id, str) and mapping_policy_id.strip()):
+        errors.append("selected_time_anchors_require_mapping_policy_id")
+    if has_anchors and casting.get("method") == "date_time" and not selected:
+        errors.append("date_time_method_requires_selected_time_anchor")
+    for anchor_id in selected:
+        if not isinstance(anchor_id, str):
+            continue
+        item = anchor_map.get(anchor_id)
+        if item is None:
+            errors.append("selected_time_anchor_id_not_found")
+        elif isinstance(item.get("anchor_type"), str) and item.get("anchor_type") in NON_INPUT_ANCHOR_TYPES:
+            errors.append("non_input_time_anchor_selected")
+    return errors
+
+
+def parse_dt(value):
+    if not isinstance(value, str):
+        raise ValueError("datetime must be text")
+    return datetime.fromisoformat(value.replace("Z", "+00:00"))
+
+def walk_keys(value):
+    if isinstance(value, dict):
+        for key, child in value.items():
+            yield key
+            yield from walk_keys(child)
+    elif isinstance(value, list):
+        for child in value:
+            yield from walk_keys(child)
+
+def freeze_payload(record):
+    excluded = {"record_state", "freeze", "outcome", "evaluation", "audit_trail"}
+    return {key: value for key, value in record.items() if key not in excluded}
+
+def canonical_digest(value):
+    encoded = json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
+    return hashlib.sha256(encoded).hexdigest()
+
+def freeze_digest(record):
+    return canonical_digest(freeze_payload(record))
+
+def audit_event_digest(event):
+    payload = {key: value for key, value in event.items() if key != "event_hash"}
+    return canonical_digest(payload)
+
+def valid_audit_chain(events):
+    previous = None
+    for event in events:
+        if event.get("previous_hash") != previous:
+            return False
+        if event.get("event_hash") != audit_event_digest(event):
+            return False
+        previous = event["event_hash"]
+    return True
+
+def timezone_errors(calendar):
+    errors = []
+    value = calendar.get("civil_datetime")
+    zone_name = calendar.get("iana_timezone")
+    if not value or not zone_name:
+        return errors
+    try:
+        parsed = parse_dt(value)
+        zone = ZoneInfo(zone_name)
+        naive = parsed.replace(tzinfo=None)
+        candidates = []
+        for fold in (0, 1):
+            candidate = naive.replace(tzinfo=zone, fold=fold)
+            round_trip = candidate.astimezone(timezone.utc).astimezone(zone).replace(tzinfo=None)
+            if round_trip == naive:
+                instant = candidate.astimezone(timezone.utc)
+                if instant not in candidates:
+                    candidates.append(instant)
+        if not candidates:
+            errors.append("nonexistent_local_datetime")
+            return errors
+        fold = calendar.get("dst_fold")
+        if len(candidates) > 1 and fold not in (0, 1):
+            errors.append("ambiguous_local_datetime_requires_fold")
+            return errors
+        selected = naive.replace(tzinfo=zone, fold=fold if fold in (0, 1) else 0)
+        if selected.utcoffset() != parsed.utcoffset():
+            errors.append("timezone_offset_mismatch")
+        offset = selected.strftime("%z")
+        normalized = offset[:3] + ":" + offset[3:] if offset else None
+        if calendar.get("utc_offset") and normalized != calendar.get("utc_offset"):
+            errors.append("calendar_utc_offset_mismatch")
+    except ZoneInfoNotFoundError:
+        errors.append("unknown_iana_timezone")
+    except (TypeError, ValueError, OverflowError):
+        errors.append("invalid_calendar_datetime")
+    return errors
+
+def validate_record(record):
     errors = []
     required = ("schema_version","record_id","study_mode","record_state","anonymized","consent_status",
                 "task_context","question","observation","calendar_representation","casting_input","chart",
