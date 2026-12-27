@@ -2149,9 +2149,11 @@
     "scripts/audit-branch-phase-sampling-20261227.py",
     "docs/research/B952-HANDOFF-AND-BRANCH-PHASE-SAMPLING-20261227.md",
     "docs/LITIGATION-GRAVE-FOUR-WITNESS-COLLATION-B952.json",
-    "docs/batches/B952-LITIGATION-GRAVE-FOUR-WITNESS-COLLATION.md"
+    "docs/batches/B952-LITIGATION-GRAVE-FOUR-WITNESS-COLLATION.md",
+    "docs/FOUR-WITNESS-CLOSINGS-AND-CHAPTER-COUNTS-B953.json",
+    "docs/batches/B953-FOUR-WITNESS-CLOSINGS-AND-CHAPTER-COUNTS.md"
   ],
-  "next": "B952三册官讼、坟墓六段26列及结语接缝完成，另核文明两段6列。非惟／非為分存，庆应墓仅两关系明列，10个局部疑槽及全训点未决。 B953 单独核四册结语全文、尾题与接缝。依两刊45右4起、庆应36右6起、文明物理74列7起实读，复核姑／結／始及章、占计数、九州纪年墨迹。用B938–944和文明七题追加回执核重题与同号，不从末号推篇数或谱系。庆应尾题后另行查人年与当年、八六取余。B952十槽、B951十八槽、B950四槽、B949小符、B948十七区、全训点、四P0和历史未决保留。文明七标题已定位，软件冻结。",
+  "next": "B953四册结语11列与尾题接缝复核。两刊均读姑、十七章／十八占。四册章数均合末号及不同号数，占数均合不同题名数，成因尚未识别。 B954 优先核庆应书终后36左、37右“人年”附记，与3左、28和30眉批及6–7正文、12牡丹例分层对读。核其人支序、当年排除、上中下三重置与时字，设计受控复算，检验年数换源与时数变动的可辨性。不据附记替换正文、不当预测证据。三册全文尚缺天时、人事、生产、饮食的同规格验收。B953旁记及旧疑槽、四P0、全历史未决保留，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2237,13 +2239,13 @@
     }
   },
   "last_batch": {
-    "id": "B952",
-    "kind": "litigation_grave_four_witness_collation",
-    "public_audit": "docs/LITIGATION-GRAVE-FOUR-WITNESS-COLLATION-B952.json",
+    "id": "B953",
+    "kind": "four_witness_closings_and_chapter_counts",
+    "public_audit": "docs/FOUR-WITNESS-CLOSINGS-AND-CHAPTER-COUNTS-B953.json",
     "new_sources": 0,
     "updated_sources": 4,
     "new_questions": 0,
-    "updated_questions": 3,
+    "updated_questions": 1,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
@@ -2254,12 +2256,10 @@
     "full_annotation_transcription_completed": false,
     "wenming_remaining_heading_gaps": 0,
     "ci": "query_exact_main_commit_actions_no_future_pass_claim",
-    "old_physical_pages_rechecked": 11,
-    "passage_pages": 8,
-    "comparative_pages": 3,
-    "principal_columns": 32,
-    "current_unresolved_character_slots": 10,
-    "current_original_image_witnesses": 4
+    "old_physical_pages_rechecked": 4,
+    "current_original_image_witnesses": 4,
+    "closing_columns": 11,
+    "current_unresolved_character_or_interpretation_slots": 5
   },
   "execution_policy": {
     "version": "R1",
@@ -2270,7 +2270,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B953 四册结语、尾题、章占数字与重号对照，庆应附记另列。",
+    "current_research_anchor": "B954 庆应人年、当年、三层数与时数，正文、眉批及后附和文分层核验。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -3299,6 +3299,12 @@
         "audit": "docs/LITIGATION-GRAVE-FOUR-WITNESS-COLLATION-B952.json",
         "active_sha256": "d2333031e82326fc682d60966d52f622bb986499ac724166e6fdfceb226d650e",
         "audit_sha256": "787b7afabfe62b8b2eb127d50a3399eb53349900013a26a1ca0521f643bd62a0"
+      },
+      {
+        "batch": "B953",
+        "audit": "docs/FOUR-WITNESS-CLOSINGS-AND-CHAPTER-COUNTS-B953.json",
+        "active_sha256": "792625f1a8c17fa6b093f1e3866abdb8860306dd11641958e7827f038451dde6",
+        "audit_sha256": "4eaaf437876e3f43773010bdd0a8f93e3538efc5ba6bae192da3f6b34a23224a"
       }
     ]
   }
