@@ -2393,9 +2393,14 @@
     "docs/EIGHTH-ORDER-MAGIC-CIRCLE-TESTS-B1039.json",
     "docs/batches/B1039-EIGHTH-ORDER-MAGIC-CIRCLE-AND-NINE-PALACE-AUDIT.md",
     "scripts/audit-eight-order-magic-circle-b1039.mjs",
-    ".github/workflows/eight-order-magic-circle-b1039.yml"
+    ".github/workflows/eight-order-magic-circle-b1039.yml",
+    "docs/MEIHUA-TIME-ANCHOR-METHOD-CROSSWALK-B1040.json",
+    "docs/MEIHUA-TIME-ANCHOR-METHOD-TESTS-B1040.json",
+    "docs/batches/B1040-METHOD-LEVEL-TIME-ANCHOR-CROSSWALK.md",
+    "scripts/audit-time-anchor-method-crosswalk-b1040.py",
+    ".github/workflows/time-anchor-method-crosswalk-b1040.yml"
   ],
-  "next": "B1039完成八阶幻圆与九宫图式的有界数学审计：以阳1、阴0、初爻为最高位的0—63编码，复算12个圆周和4条直径共16组252等和；确认八瓣圆每组8卦、相邻圈共享一对错卦、四条直径各含4对错卦，中心16卦与四环关系明确。720种六爻位次置换仅24种保留全部16组等和，但这24种不构成置换群。杨辉《续古摘奇筭法》与胡煦《周易函书约存》提供1—64、260等和的历史先例，和现代0—63、252有精确减一算术对应；古图与现代12圆+4径拓扑的同一性尚未证明。第一套九宫图式仅作视觉记录，分配规则未恢复。未做预测效验或软件变更。 B1040恢复原定时间锚点方法级审计：回接B1036/B1037原典占例，区分叙事/观察/起念/起卦/对象起源/目标应期，验证哪些在具体方法中真正进入取数；不裁定民用标准时、地方平太阳时、地方真太阳时，不新增预测规则或前瞻效验。",
+  "next": "B1040完成B1036的19类方法与B1037的12项案例/规则逐项回接B1038时间锚点原型。明确区分成卦数值输入、观察/选择、起念、对象起源、解释性历日参照、成卦阶段、预测应期与结果知悉。B1038 selected_time_anchor_ids只能表达进入起卦数值映射的锚点，无法标记静占/日应的解释性历日用途、后天应期的时间计算用途及初听/末后所闻的观察选择用途；anchor_type缺last_observed。另发现B1038把预测时间窗示例放入target_event存在语义混淆，relative_horizon也不是精度。B1034已有chart.chart_frozen_at、freeze.frozen_at及prediction.endpoint.observation_window可分别承接部分角色；本批不修改Schema、不裁定时基、不新增预测规则。 B1041形成B1038时间锚点记录层的最小语义修订提案与向后兼容夹具：评估last_observed、time_use_roles、house_established_or_created及relative_horizon表达层调整；明确selected_time_anchor_ids仅限起卦数值映射，预测窗口归prediction.endpoints，实际发生归outcome。先提出竞争字段设计、反例和兼容测试，不立即修改生产排盘软件或指定民用标准时/平太阳时/真太阳时。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2481,80 +2486,34 @@
     }
   },
   "last_batch": {
-    "id": "B1039",
-    "kind": "eighth_order_magic_circle_and_nine_palace_audit",
-    "public_audit": "docs/EIGHTH-ORDER-MAGIC-CIRCLE-AND-NINE-PALACE-AUDIT-B1039.json",
-    "test_manifest": "docs/EIGHTH-ORDER-MAGIC-CIRCLE-TESTS-B1039.json",
-    "new_sources": 2,
-    "updated_sources": 0,
+    "id": "B1040",
+    "kind": "method_level_time_anchor_crosswalk",
+    "public_audit": "docs/MEIHUA-TIME-ANCHOR-METHOD-CROSSWALK-B1040.json",
+    "test_manifest": "docs/MEIHUA-TIME-ANCHOR-METHOD-TESTS-B1040.json",
+    "new_sources": 0,
+    "updated_sources": 1,
     "new_questions": 0,
     "updated_questions": 1,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
     "new_independent_physical_items": 0,
-    "new_independent_textual_lineages": 1,
+    "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "synthetic_tests": 28,
-    "validation_checks": 28,
+    "methods_mapped": 19,
+    "cases_and_method_clauses_mapped": 12,
+    "synthetic_tests": 36,
+    "validation_checks": 36,
     "source_count_after": 2658,
     "open_questions_after": 89,
+    "schema_modified": false,
     "schema_version_unchanged": true,
     "private_manuscript_read": false,
     "real_case_data_collected": false,
     "personal_data_collected": false,
     "production_software_changed": false,
-    "ci": "PASS 8/8 exact-head workflows at 8d638b8c12533a7c851823c48e58a5235a430954; B1034 35/35, B1035 31/31, B1038 46/46, B1039 28/28; R5 recovery and append-only transition PASS.",
-    "audit_chain_transition": "PASS; B1039 appended as item 91; previous 90 entries unchanged; audit SHA-256 and active NEXT verified; unaccepted drafts superseded.",
-    "superseded_unaccepted_drafts": [
-      "9b40155eb201b5d33459a47093252ff65c2dbcb9",
-      "3a7969597ae899da0b7424bbaa54c4c17b12a501"
-    ],
-    "ci_exact_head": {
-      "head": "8d638b8c12533a7c851823c48e58a5235a430954",
-      "workflows": {
-        "Exact-head context recovery": {
-          "run_id": 52128692797,
-          "conclusion": "success"
-        },
-        "Structure reference checks": {
-          "run_id": 52128692447,
-          "conclusion": "success"
-        },
-        "Meihua temporal-reference matrix": {
-          "run_id": 52128692387,
-          "conclusion": "success"
-        },
-        "Prospective record schema checks": {
-          "run_id": 52128692393,
-          "conclusion": "success"
-        },
-        "Prospective record boundary checks": {
-          "run_id": 52128692790,
-          "conclusion": "success"
-        },
-        "Historical time-anchor case collation checks": {
-          "run_id": 52128692599,
-          "conclusion": "success"
-        },
-        "Prospective time-anchor compatibility checks": {
-          "run_id": 52128692395,
-          "conclusion": "success"
-        },
-        "Eighth-order magic circle and 64-hexagram audit": {
-          "run_id": 52128692392,
-          "conclusion": "success"
-        }
-      },
-      "passed": 8,
-      "total": 8
-    },
-    "test_receipts": {
-      "B1034": "35/35 PASS",
-      "B1035": "31/31 PASS",
-      "B1038": "46/46 PASS",
-      "B1039": "28/28 PASS"
-    }
+    "ci": "pending exact-head Actions",
+    "audit_chain_transition": "B1040 appended as item 92; previous 91 entries unchanged; SHA-256 self-test PASS."
   },
   "execution_policy": {
     "version": "R1",
@@ -2565,7 +2524,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B1039完成Q0082八阶幻圆/九宫图式有界复算；古图同一性未证。B1040回归B1038原定时间锚点方法级审计。",
+    "current_research_anchor": "B1040完成19类方法/12项案例的时间锚点回接，发现用途维度与末后所闻字段缺口；B1041先形成最小向后兼容字段修订提案与反例夹具，不先改生产Schema。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -4116,8 +4075,15 @@
         "audit": "docs/EIGHTH-ORDER-MAGIC-CIRCLE-AND-NINE-PALACE-AUDIT-B1039.json",
         "active_sha256": "0bd9dbba05837e7b259d328511ee0754ba2f738b60ca81f7a937d954216e7f50",
         "audit_sha256": "f1146eb304fd7dcd9a0f653e38a5b1d63e07cf02ed446fa8a30a6da3136bccc6"
+      },
+      {
+        "batch": "B1040",
+        "audit": "docs/MEIHUA-TIME-ANCHOR-METHOD-CROSSWALK-B1040.json",
+        "active_sha256": "485c306c530ea367fb0554be756acb0ccb59386b2b3bb84f5d436b22e2d1413e",
+        "audit_sha256": "8d14bcf84e31168d1654a829817899a4fa535c9fd651983ca963c836fdd7ca34"
       }
     ]
   },
-  "progress_B1039": "B1039完成八阶幻圆与九宫图式的有界数学审计：以阳1、阴0、初爻为最高位的0—63编码，复算12个圆周和4条直径共16组252等和；确认八瓣圆每组8卦、相邻圈共享一对错卦、四条直径各含4对错卦，中心16卦与四环关系明确。720种六爻位次置换仅24种保留全部16组等和，但这24种不构成置换群。杨辉《续古摘奇筭法》与胡煦《周易函书约存》提供1—64、260等和的历史先例，和现代0—63、252有精确减一算术对应；古图与现代12圆+4径拓扑的同一性尚未证明。第一套九宫图式仅作视觉记录，分配规则未恢复。未做预测效验或软件变更。 详docs/EIGHTH-ORDER-MAGIC-CIRCLE-AND-NINE-PALACE-AUDIT-B1039.json；28项合成检查待精确HEAD CI。"
+  "progress_B1039": "B1039完成八阶幻圆与九宫图式的有界数学审计：以阳1、阴0、初爻为最高位的0—63编码，复算12个圆周和4条直径共16组252等和；确认八瓣圆每组8卦、相邻圈共享一对错卦、四条直径各含4对错卦，中心16卦与四环关系明确。720种六爻位次置换仅24种保留全部16组等和，但这24种不构成置换群。杨辉《续古摘奇筭法》与胡煦《周易函书约存》提供1—64、260等和的历史先例，和现代0—63、252有精确减一算术对应；古图与现代12圆+4径拓扑的同一性尚未证明。第一套九宫图式仅作视觉记录，分配规则未恢复。未做预测效验或软件变更。 详docs/EIGHTH-ORDER-MAGIC-CIRCLE-AND-NINE-PALACE-AUDIT-B1039.json；28项合成检查待精确HEAD CI。",
+  "progress_B1040": "B1040完成B1036的19类方法与B1037的12项案例/规则逐项回接B1038时间锚点原型。明确区分成卦数值输入、观察/选择、起念、对象起源、解释性历日参照、成卦阶段、预测应期与结果知悉。B1038 selected_time_anchor_ids只能表达进入起卦数值映射的锚点，无法标记静占/日应的解释性历日用途、后天应期的时间计算用途及初听/末后所闻的观察选择用途；anchor_type缺last_observed。另发现B1038把预测时间窗示例放入target_event存在语义混淆，relative_horizon也不是精度。B1034已有chart.chart_frozen_at、freeze.frozen_at及prediction.endpoint.observation_window可分别承接部分角色；本批不修改Schema、不裁定时基、不新增预测规则。 详docs/MEIHUA-TIME-ANCHOR-METHOD-CROSSWALK-B1040.json；36项方法/案例语义断言待精确HEAD CI。"
 }

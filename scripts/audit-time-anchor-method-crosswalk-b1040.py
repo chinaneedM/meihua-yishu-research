@@ -1,0 +1,47 @@
+#!/usr/bin/env python3
+import json
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+A=json.loads((ROOT/"docs/MEIHUA-TIME-ANCHOR-METHOD-CROSSWALK-B1040.json").read_text(encoding="utf-8"))
+M={x["id"]:x for x in A["method_crosswalk"]}; C={x["id"]:x for x in A["case_crosswalk"]}; G={x["id"] for x in A["schema_gap_findings"]}
+checks={}
+def t(n,ok):
+    if not ok: raise AssertionError(n)
+    checks[n]=True
+t("all_19_method_ids_unique",len(M)==19 and len(A["method_crosswalk"])==19)
+t("all_19_methods_have_explicit_mapping_status",all(x.get("mapping_status") for x in M.values()))
+t("all_19_methods_separate_casting_input_from_other_time_use",all("selected_casting_time_input" in x and "finding" in x for x in M.values()))
+t("M01_date_time_formula_selects_casting_time","casting_started" in M["M01"]["selected_casting_time_input"])
+t("M02_object_count_plus_hour_selects_casting_time","casting_started" in M["M02"]["selected_casting_time_input"])
+t("M03_sound_count_and_heard_time_are_distinct",{"event_occurrence","first_observed","casting_started"}.issubset(set(M["M03"]["anchor_types"])))
+t("M04_first_and_last_heard_are_not_numeric_clock_input",not M["M04"]["selected_casting_time_input"])
+t("M04_last_observed_is_identified_as_missing_type","G01_LAST_OBSERVED" in G)
+t("M05_external_object_observation_is_not_automatically_time_input",not M["M05"]["selected_casting_time_input"])
+t("M06_self_divination_branches_remain_alternatives",M["M06"]["mapping_status"]=="branch_dependent")
+t("M07_moving_object_direction_is_spatial_not_temporal","空间参照" in M["M07"]["finding"])
+t("M08_birth_and_purchase_are_distinct_selected_origins",{"object_birth","object_purchase"}.issubset(set(M["M08"]["anchor_types"])))
+t("M08_purchase_precision_does_not_invent_hour","不能补时" in M["M08"]["finding"])
+t("M09_house_tree_and_utensil_origins_are_separate",{"tree_planting","object_completed_or_placed"}.issubset(set(M["M09"]["anchor_types"])))
+t("M09_house_construction_start_scope_is_flagged","屋宅初创不一定" in M["M09"]["finding"])
+t("M10_trigger_event_is_not_target_event","触发/观察" in M["M10"]["finding"])
+t("M10_forecast_window_is_not_casting_time","预测窗口写endpoint" in M["M10"]["finding"])
+t("M11_question_formed_does_not_auto_enter_numeric_mapping",not M["M11"]["selected_casting_time_input"])
+t("M12_toward_back_is_relative_temporal_relation",M["M12"]["mapping_status"]=="relative_temporal_relation")
+t("M13_static_divination_calendar_is_interpretive_context",M["M13"]["mapping_status"]=="interpretive_calendar_context_only")
+t("M14_chart_stage_and_observation_are_separate",M["M14"]["mapping_status"]=="post_chart_pre_judgment_observation")
+t("M15_pre_post_chart_phase_is_not_casting_time",not M["M15"]["selected_casting_time_input"])
+t("M16_ten_responses_are_heterogeneous_reference_axes",M["M16"]["mapping_status"]=="heterogeneous_reference_axes")
+t("M17_response_horizon_basis_is_not_initial_casting_input",not M["M17"]["selected_casting_time_input"])
+t("M18_prediction_horizon_is_not_event_timestamp",M["M18"]["mapping_status"]=="prediction_horizon_not_anchor")
+t("M19_posture_and_seat_are_not_time_anchors",not M["M19"]["anchor_types"])
+t("all_12_case_and_clause_ids_unique",len(C)==12 and len(A["case_crosswalk"])==12)
+t("C01_plum_casting_input_and_trigger_are_separate",C["C01_PLUM"]["anchors"][-1][0]=="casting_started" and C["C01_PLUM"]["anchors"][-1][2] is True)
+t("C02_peony_question_cast_and_response_window_are_separate",C["C02_PEONY"]["anchors"][0][0]=="question_formed" and "明日午时" in C["C02_PEONY"]["forecast"])
+t("C03_night_knock_preserves_season_hour_and_sound_counts","冬夕酉时" in C["C03_NIGHT_KNOCK"]["anchors"][-1][1])
+t("C04_today_word_is_not_a_calendar_anchor",not C["C04_TODAY_MOTION"]["anchors"])
+t("C05_animal_birth_uses_object_birth",C["C05_ANIMAL_BIRTH"]["anchors"][0][0]=="object_birth")
+t("C06_animal_purchase_preserves_day_precision","年月日" in C["C06_ANIMAL_PURCHASE"]["anchors"][0][1])
+t("C07_house_origin_semantics_are_not_overclaimed","不一定严格等于施工开工" in C["C07_HOUSE"]["boundary"])
+t("C10_cow_slaughter_target_is_not_object_purchase_origin","不是该牛出生/初置买" in C["C10_OX_CALL"]["boundary"])
+t("C12_branch_fall_is_not_tree_planting_origin","树木初植时间" in C["C12_DEAD_BRANCH"]["boundary"])
+print(json.dumps({"status":"PASS","passed":len(checks),"total":36,"checks":checks},ensure_ascii=False,indent=2))

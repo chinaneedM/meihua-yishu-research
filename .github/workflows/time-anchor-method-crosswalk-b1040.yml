@@ -1,0 +1,19 @@
+name: Meihua time-anchor method crosswalk
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  method-crosswalk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify 19 methods, 12 cases and B1038 semantic crosswalk
+        run: python3 scripts/audit-time-anchor-method-crosswalk-b1040.py
