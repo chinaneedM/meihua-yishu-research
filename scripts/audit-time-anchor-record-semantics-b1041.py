@@ -45,7 +45,7 @@ test("last_heard_selection_supported", "last_heard" in selection["selection_rule
 test("selection_requires_selected_item_reference", any("必须有selected_item_ref" in x for x in A["semantic_findings"][1]["invariants"]))
 test("same_timestamp_sequence_order_counterexample", "同一接收/播放时间戳" in A["semantic_findings"][0]["counterexamples"][0])
 test("interpretive_calendar_context_role_supported", "interpretive_calendar_context" in roles["allowed_roles"])
-test("one_anchor_may_have_multiple_nonexclusive_roles", any("同时进入selected_time_anchor_ids" in x for x in A["semantic_findings"][2]["constraints"]))
+test("one_anchor_may_have_multiple_nonexclusive_roles", any("同时进入selected_time_anchor_ids" in x for x in A["semantic_findings"][2]["proposed_shape"]["constraints"]))
 test("time_use_roles_uses_object_shape", roles["shape"] == "array<object>")
 test("response_horizon_basis_requires_endpoint_id", "endpoint_id" in roles["response_horizon_basis_requires"])
 test("multiple_endpoints_are_disambiguated", "P1" in A["semantic_findings"][2]["counterexamples"][0] and "P2" in A["semantic_findings"][2]["counterexamples"][0])
