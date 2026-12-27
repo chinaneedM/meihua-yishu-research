@@ -47,7 +47,9 @@ def main():
     checks["wanwufu_has_cross_checks"] = len(data["temporal_semantics"]["wanwu_fu"]["cross_checks"]) >= 3
     checks["transcription_discrepancy_logged"] = (
         len(data["transcription_discrepancies"]) == 1
-        and "方应" in data["transcription_discrepancies"][0]["assessment"]
+        and "方应" in data["transcription_discrepancies"][0]["topic"]
+        and "方应" in data["transcription_discrepancies"][0]["original_image"]["reading"]
+        and "方应" in data["transcription_discrepancies"][0]["modern_transcription"]["reading"]
     )
     checks["response_horizons_separate"] = len(data["response_time_models"]) == 5
     checks["schema_change_deferred"] = "本轮不修改Schema" in data["schema_gap"]["status"]
