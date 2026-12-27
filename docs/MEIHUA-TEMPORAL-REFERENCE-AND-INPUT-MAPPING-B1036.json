@@ -1,0 +1,740 @@
+{
+  "schema": "meihua-temporal-reference-and-input-mapping-r1",
+  "batch": "B1036",
+  "date": "2026-12-27",
+  "title": "梅花易数时间参照与起卦输入映射矩阵",
+  "summary": "B1036将原典中年月日时、声音、外物、对象出生/置买/建置、静占、动静向背、万物赋、观物克应、十应及克应应期拆为不同时间角色。实际目验既有1925年文明书局本12个PDF页；确认十应总目原图有“方应”，现代维基录文总目漏列，但后续方应专节仍在。原典未指定地方平太阳时、真太阳时、标准钟面、远程发送/接收或统一参照者；不选定唯一时基，不新增预测规则或效验。",
+  "next": "B1037把B1036的分法用于一项有具体历史时间输入的占例与早期见证对校：优先核《观梅》《牡丹》《邻夜扣门》及动物初生/置买、静物初创/置成的时间锚点在庆应早期抄本与NDL/九州现有原图中的对应；区分叙事时间、起卦输入时间和应期语义。只重开有可用原图的既有页，不循环失败入口；再据对校结果提出B1034记录Schema的最小字段增补建议。继续把民用标准时、地方平太阳时、地方真太阳时、官历日期、远程参照者作为竞争候选，不预设答案；不做预测效验、不改排盘软件。",
+  "baseline": {
+    "head": "ca084b849476f00fe8bef310981fa56fcb403296",
+    "tree": "6a5e044817380d4b52b620d1009f8825af0ceda1",
+    "previous_batch": "B1035",
+    "source_count": 2656,
+    "question_count": 89,
+    "open_questions": 89,
+    "current_work_paths": 2370,
+    "history_chain": 87,
+    "p0_open": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "b1035_exact_head_ci": "all green; B1034 35/35 and B1035 31/31 synthetic checks PASS"
+  },
+  "scope": {
+    "goal": "从原典文本中分离时间锚点、观察阶段、历法输入、对象起源时点和预测应期；建立方法级候选映射，而不是寻找一个适用于所有占法的统一时钟。",
+    "excluded": [
+      "不重新开展B952历史测时/报时制度研究",
+      "不判断真太阳时或地方平太阳时为唯一正确时基",
+      "不把现代记录字段倒推为古代术数规则",
+      "不开展真实案例或预测效验",
+      "不解冻或修改排盘软件"
+    ]
+  },
+  "evidence": {
+    "existing_witness": {
+      "source_id": "MH-S-0004",
+      "title": "《梅花易數》文明書局本",
+      "institution": "中国国家图书馆",
+      "call_number": "MG/B992.2/25/:1-2",
+      "catalog_id": "NLC416-12jh005426-44577",
+      "publisher": "文明书局",
+      "publication_date": "1925-11",
+      "source_status": "既有来源；本轮新核12个PDF页，不是新实物或新传本",
+      "warning": "此为1925年印本/扫描见证，不称明代原刊、邵雍亲笔或早期独立谱系。"
+    },
+    "page_images": [
+      {
+        "pdf_index": 18,
+        "pdf_ordinal": 19,
+        "receipt": "turn270942view0",
+        "scope": "卷一为人占：听语声、观人品、取身、取物、服色、触外物；页首接尺寸占。"
+      },
+      {
+        "pdf_index": 19,
+        "pdf_ordinal": 20,
+        "receipt": "turn270942view1",
+        "scope": "卷一自己占、占动物、占静物；含年月日时或声音/当时触物、动物初生/置买、屋宅树木器物初创/置成。"
+      },
+      {
+        "pdf_index": 91,
+        "pdf_ordinal": 92,
+        "receipt": "turn270942view2",
+        "scope": "卷二动静与向背：观察者静待群动、起念、向来/背去与将至/已过。"
+      },
+      {
+        "pdf_index": 92,
+        "pdf_ordinal": 93,
+        "receipt": "turn270942view3",
+        "scope": "卷二静占：静室无所闻见不论外卦。"
+      },
+      {
+        "pdf_index": 111,
+        "pdf_ordinal": 112,
+        "receipt": "turn690738view2",
+        "scope": "卷三占卜坐端之诀：以占者所坐为中心，八位列方；坐行立与应期迟速。"
+      },
+      {
+        "pdf_index": 112,
+        "pdf_ordinal": 113,
+        "receipt": "turn690738view3",
+        "scope": "卷三占卜克应之诀起段：克期应验、起造/始婚/方葬/新置及全卦数定期。"
+      },
+      {
+        "pdf_index": 113,
+        "pdf_ordinal": 114,
+        "receipt": "turn690738view4",
+        "scope": "卷三克应之诀续：器物材质耐久、远年近月近日、先天观梅与牡丹属旦夕事。"
+      },
+      {
+        "pdf_index": 114,
+        "pdf_ordinal": 115,
+        "receipt": "turn270942view4",
+        "scope": "卷三万物赋起段：未成卦以前求应、既成卦以后观刻应；闻见与已生/未来之机。"
+      },
+      {
+        "pdf_index": 115,
+        "pdf_ordinal": 116,
+        "receipt": "turn270942view5",
+        "scope": "卷三万物赋续：按卦象与事类解释观察到的征兆。"
+      },
+      {
+        "pdf_index": 128,
+        "pdf_ordinal": 129,
+        "receipt": "turn690738view7",
+        "scope": "卷三十应总目；原图明确列正应、互应、变应、方应、日应、刻应、外应、天时应、地理应、人事应。"
+      },
+      {
+        "pdf_index": 129,
+        "pdf_ordinal": 130,
+        "receipt": "turn308183view0",
+        "scope": "卷三方应、日应、刻应、外应；本日卦气与占卜之顷的闻见分列。"
+      },
+      {
+        "pdf_index": 130,
+        "pdf_ordinal": 131,
+        "receipt": "turn308183view1",
+        "scope": "卷三天时应、地理应、人事应；均以占卜之际/之时的环境与闻见为参照。"
+      }
+    ],
+    "transcription_locators": [
+      {
+        "source_id": "MH-S-0006",
+        "url": "https://zh.wikisource.org/zh-hans/梅花易数/卷一",
+        "locator": "L242-L265",
+        "scope": "取爻当以时加之；年月日时起例的离散数值与取卦公式。",
+        "receipt": "turn160547view0"
+      },
+      {
+        "source_id": "MH-S-0006",
+        "url": "https://zh.wikisource.org/zh-hans/梅花易数/卷一",
+        "locator": "L267-L278",
+        "scope": "物数、声音占及时间数配合。",
+        "receipt": "turn160547view0"
+      },
+      {
+        "source_id": "MH-S-0006",
+        "url": "https://zh.wikisource.org/zh-hans/梅花易数/卷一",
+        "locator": "L321-L358",
+        "scope": "为人占、自己占、动物初生/置买、静物初创/置成。",
+        "receipt": "turn160547view0"
+      },
+      {
+        "source_id": "MH-S-0006",
+        "url": "https://zh.wikisource.org/zh-hans/梅花易数/卷一",
+        "locator": "L394-L439",
+        "scope": "观梅、牡丹、夜扣门、今日动静、老人/少年占与姿态应期。",
+        "receipt": "turn160547view0"
+      },
+      {
+        "source_id": "MH-S-0006",
+        "url": "https://zh.wikisource.org/zh-hans/梅花易数/卷二",
+        "locator": "L203-L206",
+        "scope": "先天卦以卦气定事应期；后天卦数加时数并参行卧坐立迟速；历象选时的语义范围待限。",
+        "receipt": "turn204943view0"
+      },
+      {
+        "source_id": "MH-S-0006",
+        "url": "https://zh.wikisource.org/zh-hans/梅花易数/卷二",
+        "locator": "L584-L599",
+        "scope": "动静、起念、向背、静占。",
+        "receipt": "turn207841view0"
+      },
+      {
+        "source_id": "MH-S-0006",
+        "url": "https://zh.wikisource.org/zh-hans/梅花易数/卷三",
+        "locator": "L262-L272",
+        "scope": "占卜克应之诀与万物赋的阶段规则。",
+        "receipt": "turn990525view0"
+      },
+      {
+        "source_id": "MH-S-0006",
+        "url": "https://zh.wikisource.org/zh-hans/梅花易数/卷三",
+        "locator": "L407-L424",
+        "scope": "成卦未决之际观物克应、观物趣时、覆物辨识。",
+        "receipt": "turn510230view0"
+      },
+      {
+        "source_id": "MH-S-0006",
+        "url": "https://zh.wikisource.org/zh-hans/梅花易数/卷三",
+        "locator": "L434-L478",
+        "scope": "十应及方应、日应、刻应、外应、天时/地理/人事应。",
+        "receipt": "turn510230view2"
+      }
+    ],
+    "bibliographic_receipt": {
+      "receipt": "turn998357view0",
+      "locator": "L121-L160,L397-L418",
+      "finding": "馆目/文件说明标示文明书局发行者、五卷两册、1925年出版、NLC馆藏；本轮不将馆目年代误作文本创作年代。"
+    }
+  },
+  "transcription_discrepancies": [
+    {
+      "id": "D01",
+      "topic": "十应总目漏列方应",
+      "original_image": {
+        "source_id": "MH-S-0004",
+        "pdf_index": 128,
+        "receipt": "turn690738view7",
+        "reading": "原图总目在变应之后、日应之前可见“方应”。"
+      },
+      "modern_transcription": {
+        "source_id": "MH-S-0006",
+        "locator": "卷三L438",
+        "receipt": "turn510230view2",
+        "reading": "录文总目列正应、互应、变应、日应、刻应、外应、天时应、地理应、人事应，未列方应；其后L452-L454仍有方应标题与释义。"
+      },
+      "assessment": "判为现代录文总目漏列/转录遗漏的强候选；不判为古本异文，不增加新规则或独立谱系。"
+    }
+  ],
+  "temporal_roles": [
+    {
+      "id": "T_EVENT",
+      "label": "事象发生时间",
+      "definition": "被观察的声音、运动、物件变化或其他事件实际发生的时点/区间。",
+      "classical_status": "部分显式；原典常与闻见合叙，未系统分轴。"
+    },
+    {
+      "id": "T_OBSERVE",
+      "label": "首次观察/听见时间",
+      "definition": "占者实际看见、听到或察觉征兆的时点。",
+      "classical_status": "“初听”“末后所闻”“占卜之际/之顷”可见；与事件实际发生是否同刻未明。"
+    },
+    {
+      "id": "T_INTENT",
+      "label": "起念/提问时间",
+      "definition": "问题形成、来占或占者心念触发的时点。",
+      "classical_status": "动静篇称人来占卜、起念以应；未证明所有占法均以此时间数入卦。"
+    },
+    {
+      "id": "T_CAST_INPUT",
+      "label": "起卦所采用的时间输入",
+      "definition": "实际进入年月日时或加时数计算的时间标签。",
+      "classical_status": "算法明示年月日时/时数，但未说明何地钟面、何种太阳时或远程参照者。"
+    },
+    {
+      "id": "T_CHART",
+      "label": "成卦/定卦时间",
+      "definition": "取数完成、六爻卦盘形成或最终定卦的时点。",
+      "classical_status": "“未成卦”“成卦未决”“既定卦”显示阶段区别，未给钟表精度。"
+    },
+    {
+      "id": "T_RECORD",
+      "label": "记录/传送/接收时间",
+      "definition": "书写、记录、发送、接收、播放或转述的时间。",
+      "classical_status": "书写来意作为字占输入；未说明异步传递时应取写成、发送、接收或阅读时间。"
+    },
+    {
+      "id": "T_FREEZE",
+      "label": "断语冻结时间",
+      "definition": "研究者将解释、预测、主端点与时窗锁定的时点。",
+      "classical_status": "现代前瞻研究控制，不声称古籍已有哈希或预注册制度。"
+    },
+    {
+      "id": "T_TARGET",
+      "label": "目标事件发生时间",
+      "definition": "被问事项实际发生的时点/区间。",
+      "classical_status": "占例可叙未来事件或当前隐藏状态；需按每一占问单独定义。"
+    },
+    {
+      "id": "T_KNOWN",
+      "label": "目标结果首次知悉时间",
+      "definition": "占者或研究者首次获知目标结果的时点。",
+      "classical_status": "原典未形成统一字段；不得把知悉晚于占时误当目标晚于占时。"
+    },
+    {
+      "id": "T_ORIGIN",
+      "label": "对象起源/建立时间",
+      "definition": "动物初生/置买，屋宅初创、树木初置、器物置成等对象生命周期起点。",
+      "classical_status": "若干对象占法明示使用；是方法专属锚点，不等于占者当下时间。"
+    },
+    {
+      "id": "T_HORIZON",
+      "label": "克应期限/应期",
+      "definition": "依据卦气、卦数、事物时长或动静姿态推得的目标响应时间范围。",
+      "classical_status": "有多种方法，彼此不等同，也不等于起卦输入时间。"
+    }
+  ],
+  "method_matrix": [
+    {
+      "id": "M01",
+      "method": "年月日时起例",
+      "input": "年、月、日作为上卦；年月日加时数作下卦；年月日时总数取爻。",
+      "time_anchor_candidate": "起卦/问事当时的历日与时支标签",
+      "explicitness": "算法明确；参照地点、钟面制度、日界及历日来源未明。",
+      "not_infer": "不能据子时一数至亥时十二数，直接推定当地真太阳时、平太阳时或现代标准时。",
+      "evidence": [
+        "E-V1",
+        "E-V2",
+        "E-HIST"
+      ]
+    },
+    {
+      "id": "M02",
+      "method": "物数占",
+      "input": "可数物件数作上卦，时数配下卦，物数/卦数与时数按见证规则取爻。",
+      "time_anchor_candidate": "物数观察/起卦当时的时数",
+      "explicitness": "时数参与明确；物数、时数与动爻公式有版本差异。",
+      "not_infer": "不把物件形成时间自动代替观察/起卦时间；不跨版本合并公式。",
+      "evidence": [
+        "E-V2",
+        "E-V3"
+      ]
+    },
+    {
+      "id": "M03",
+      "method": "声音次数占",
+      "input": "听得声音次数作上卦，时数配下卦。",
+      "time_anchor_candidate": "声音被听见并起卦的当时",
+      "explicitness": "声音数与时数的计算角色明确；发生与听见时间未分。",
+      "not_infer": "远程录音不能默认以原始发声、播放或接收时间中的任一项替代。",
+      "evidence": [
+        "E-V1",
+        "E-V4"
+      ]
+    },
+    {
+      "id": "M04",
+      "method": "为人占语声/多语选择",
+      "input": "一句按字数分卦；两句按先后分上下卦；语多取初听一句或末后所闻一句。",
+      "time_anchor_candidate": "实际听见所选句子的顺序和观察窗口",
+      "explicitness": "句序/取用范围明示；“末后”所需闭窗及异步转述未定义。",
+      "not_infer": "不能把语音文件最后一个片段、发送者最后一句与占者末后所闻等同。",
+      "evidence": [
+        "E-V1",
+        "E-V4"
+      ]
+    },
+    {
+      "id": "M05",
+      "method": "触外物/服色/取身",
+      "input": "起卦之时见水火、观察服色、身动或手持物取象。",
+      "time_anchor_candidate": "直接观察时点，通常与起卦场景紧邻",
+      "explicitness": "“起卦之时见”有明确阶段；不证明事件起源与首次观察同刻。",
+      "not_infer": "不能把事后回忆、图片转发或延迟收到的外物当成同时观察。",
+      "evidence": [
+        "E-V1",
+        "E-V2"
+      ]
+    },
+    {
+      "id": "M06",
+      "method": "自己占",
+      "input": "年月日时、闻声音、观当时所触外物皆可起卦。",
+      "time_anchor_candidate": "依所选分支分别使用历日/时数或当前观察",
+      "explicitness": "多种替代输入明示；没有规定一律并用。",
+      "not_infer": "不能把三个分支合成统一时间公式。",
+      "evidence": [
+        "E-V2",
+        "E-V4"
+      ]
+    },
+    {
+      "id": "M07",
+      "method": "占单一运动物",
+      "input": "物为上卦、物来之方位为下卦，加时数取爻；群物之动不可起卦。",
+      "time_anchor_candidate": "单一物运动/来向被观察的场景时间",
+      "explicitness": "对象数量与方向输入明示；时数来源的地点未明。",
+      "not_infer": "不把绝对罗盘方位等同向背；不把群体运动泛化为有效单物输入。",
+      "evidence": [
+        "E-V2",
+        "E-V3"
+      ]
+    },
+    {
+      "id": "M08",
+      "method": "动物初生/置买",
+      "input": "动物初生年月日时占，或以初置买之时推之。",
+      "time_anchor_candidate": "出生时点或初次购置时点",
+      "explicitness": "对象起源时间锚点明示。",
+      "not_infer": "不以当前观察/问卦时间替换起源时间，也不认为出生与购置可混用。",
+      "evidence": [
+        "E-V2"
+      ]
+    },
+    {
+      "id": "M09",
+      "method": "静物占",
+      "input": "屋宅初创、树木初置、器物置成时可占；余则无故不占。",
+      "time_anchor_candidate": "建造、栽置、完成/置成时间",
+      "explicitness": "对象建立时间明示；不同对象具体取哪一个日期粒度仍未详。",
+      "not_infer": "不把任意当前静物视为无条件可占；不把静物占与静占混同。",
+      "evidence": [
+        "E-V2"
+      ]
+    },
+    {
+      "id": "M10",
+      "method": "观梅/牡丹/枯枝等触发例",
+      "input": "雀争枝坠地、客问牡丹、枝枯自坠后占。",
+      "time_anchor_candidate": "触发事件及观察时点；日时数在叙事中与当时占问相连",
+      "explicitness": "触发顺序可见；触发时刻与完成取数的间隔未计量。",
+      "not_infer": "触发事件不是预测目标本身；不能因起卦前触发就判目标必为过去。",
+      "evidence": [
+        "E-V4",
+        "E-V5"
+      ]
+    },
+    {
+      "id": "M11",
+      "method": "动静篇的起念与群动选择",
+      "input": "占者以一静待事物之动；近耳目、先见、群事分明或一念所在可发占。",
+      "time_anchor_candidate": "占者起念及被选择观察的事物动态",
+      "explicitness": "起念作为动的时点明示；它是否作为数值时输入未明。",
+      "not_infer": "不把“起念”自动等同于年月日时算法输入，也不把所有周遭物同时纳入。",
+      "evidence": [
+        "E-V6"
+      ]
+    },
+    {
+      "id": "M12",
+      "method": "向背",
+      "input": "相向而来主将至，相背而去主已过；器物/鸟的来去相对占者解释。",
+      "time_anchor_candidate": "相对观察者的运动方向与阶段",
+      "explicitness": "来/去与将至/已过的语义明示；参照点为占者/所问场景，不是固定地理北向。",
+      "not_infer": "不把绝对东南西北与向背互换；不把离开观察范围等同事件本体消失。",
+      "evidence": [
+        "E-V6"
+      ]
+    },
+    {
+      "id": "M13",
+      "method": "静占",
+      "input": "静室无所闻见则无外卦；仍以全卦年月日值五行衰旺之气及体用决之。",
+      "time_anchor_candidate": "仍保留卦盘年月日/季令背景，但不采外应",
+      "explicitness": "无外卦与仍看年月日衰旺同时明示。",
+      "not_infer": "静占不是没有时间输入，也不等于占者身体坐静；与静物占分开。",
+      "evidence": [
+        "E-V7"
+      ]
+    },
+    {
+      "id": "M14",
+      "method": "观物克应法/覆物辨识",
+      "input": "成卦未决之际见圆物、负土、刚健或柔腐之物，辅助判断隐藏物；另有覆物后开视的例子。",
+      "time_anchor_candidate": "卦已成但判断未决的中间观察阶段；目标对象已存在",
+      "explicitness": "阶段词“成卦未决之际”明示；属于辨识既有对象，不是未来对象生成。",
+      "not_infer": "不得把开视/揭晓时间误当目标物出现时间或未来预测。",
+      "evidence": [
+        "E-V8"
+      ]
+    },
+    {
+      "id": "M15",
+      "method": "万物赋",
+      "input": "未成卦以前虚心求应；既成卦以后复观刻应；将闻见与已生之事/未来之机联系。",
+      "time_anchor_candidate": "以成卦/定卦为阶段边界，观察相对于边界分类",
+      "explicitness": "阶段界线明示；“已生之事”究竟指征兆、其所指事件还是占者已知状态，语义未决。",
+      "not_infer": "不把此段泛化为所有前置触发只能断过去；观梅/牡丹等前置触发另有未来目标。",
+      "evidence": [
+        "E-V9",
+        "E-V10",
+        "E-V4",
+        "E-V5"
+      ]
+    },
+    {
+      "id": "M16",
+      "method": "十应",
+      "input": "正、互、变、方、日、刻、外、天时、地理、人事十类参照。",
+      "time_anchor_candidate": "方位/本日/占卜之顷/外物偶见/当时天时地理人事等不同轴",
+      "explicitness": "原图总目与各专节明确；不是十种同质时钟。",
+      "not_infer": "日应不等于目标日；刻应不自动等于一个十五分钟刻；方应不等于向背。",
+      "evidence": [
+        "E-V11",
+        "E-V12",
+        "E-V13",
+        "E-V14"
+      ]
+    },
+    {
+      "id": "M17",
+      "method": "克应之诀/应期",
+      "input": "先天卦依卦气；后天卦数加时数并参坐/行/立等迟速；用/互/变又有即/中/终应。",
+      "time_anchor_candidate": "响应期限/应期，而非原始起卦时刻",
+      "explicitness": "有明确应期方法，但并存多套尺度。",
+      "not_infer": "不把应期计算当起卦时基；不把刻应与克应混写。",
+      "evidence": [
+        "E-V15",
+        "E-V16"
+      ]
+    },
+    {
+      "id": "M18",
+      "method": "对象耐久与应期单位",
+      "input": "屋宅坟墓永久、婚姻、金石/草木器物、梅花牡丹旦夕之事采用不同远近尺度。",
+      "time_anchor_candidate": "目标事项持续性/对象材质与期限单位",
+      "explicitness": "按对象耐久/事项类型选择年、月、日的文本规则明示。",
+      "not_infer": "不设一个全局固定应期比例，不把物理耐久等同预测精度。",
+      "evidence": [
+        "E-V15",
+        "E-V16"
+      ]
+    },
+    {
+      "id": "M19",
+      "method": "坐端与姿态迟速",
+      "input": "以占者所坐为中心列八方；坐迟、行速、立半迟半速，走更速、卧更迟。",
+      "time_anchor_candidate": "观察者位置/身体姿态作为响应速度修饰",
+      "explicitness": "位置参照和迟速语义明示；不是钟面时间校准。",
+      "not_infer": "不把坐/行/立转换为固定分钟数，不把方位中心误作地球坐标。",
+      "evidence": [
+        "E-V17",
+        "E-V18"
+      ]
+    }
+  ],
+  "competing_time_reference_models": [
+    {
+      "id": "C1",
+      "model": "占者所在地的民用钟面/地方时",
+      "status": "可检验候选，未被原文唯一指定",
+      "support": "面对面占例使用具体年、月、日、时支标签；但没有给出钟表、地方坐标或时区。",
+      "limitation": "不能从酉时/申时等标签倒推出地方平太阳时或真太阳时。"
+    },
+    {
+      "id": "C2",
+      "model": "触发事件所在地或观察场景的当地时间",
+      "status": "直接占例的工作候选，未证为普遍规则",
+      "support": "观梅、牡丹、扣门、老人/少年等叙事把观察、问事与起卦置于同一场景。",
+      "limitation": "叙事紧邻不等于证明三者时间戳完全相同；远程情境无明文。"
+    },
+    {
+      "id": "C3",
+      "model": "占者首次观察/听见的时点",
+      "status": "观察类方法的候选",
+      "support": "初听、末后所闻、占卜之际/之顷等词强调感知顺序。",
+      "limitation": "未说明异步录音/文字时以原始发生、发送、接收还是播放为准。"
+    },
+    {
+      "id": "C4",
+      "model": "问事者起念或提出问题的时点",
+      "status": "可登记但不自动等于数值输入",
+      "support": "动静篇把起念列为一动，并称其可与所测之动相应。",
+      "limitation": "没有明文规定起念时刻必加进年月日时取数。"
+    },
+    {
+      "id": "C5",
+      "model": "对象起源时点",
+      "status": "若干对象分支有明确文本支持",
+      "support": "动物初生、初置买；屋宅初创、树木初置、器物置成。",
+      "limitation": "只适用于这些对象起源型方法，不可推广为所有占问时间。"
+    },
+    {
+      "id": "C6",
+      "model": "接收/记录/播放时点",
+      "status": "现代远程案例候选；古典规则未定",
+      "support": "书写来意可作为字占材料；B444已区分发送、接收、首次知悉。",
+      "limitation": "没有证据将收件/播放时刻定为古法统一起卦时间。"
+    },
+    {
+      "id": "C7",
+      "model": "目标人物/远程对象所在地时间",
+      "status": "未证",
+      "support": "无直接原典条文指定远程对象当地时钟。",
+      "limitation": "不得因占问对象在外地便自动使用目标所在地时间。"
+    },
+    {
+      "id": "C8",
+      "model": "地方平太阳时/地方真太阳时",
+      "status": "历史与天文候选，原典映射未证",
+      "support": "B952已分别研究测时、地方里差、日界与历史时制。",
+      "limitation": "本轮原页没有太阳时、经度或均时差计算说明。"
+    },
+    {
+      "id": "C9",
+      "model": "官颁历日标签与地方时刻混合使用",
+      "status": "待验证的混合候选",
+      "support": "文本同时使用年/月/日历数与十二时支数；B952证实历日、报时、地方时刻可在历史上分层。",
+      "limitation": "未证明梅花术者如何取历书、如何将当地钟面映射到时支。"
+    }
+  ],
+  "temporal_semantics": {
+    "wanwu_fu": {
+      "boundary": "未成卦以前 / 既成卦以后",
+      "reading_A": "观察阶段规则：卦未成时的闻见归入已生之事；卦已定后观察归入未来之机。",
+      "reading_B": "事件时序规则：征兆所指的事件在卦成前已发生或在卦成后发生。",
+      "reading_C": "知悉/知识边界规则：占者在不同阶段取得信息，但目标事件可能早于或晚于首次知悉。",
+      "cross_checks": [
+        {
+          "case": "观梅",
+          "fact": "雀争枝坠地先触发占问，断语指向明晚女子折花伤股；触发事件与预测目标不是同一事件。"
+        },
+        {
+          "case": "牡丹",
+          "fact": "客问花盛是否有数后起卦，断翌日午时马践花；问题形成与目标事件分开。"
+        },
+        {
+          "case": "观物克应",
+          "fact": "成卦未决之际的外物观察用于辨认已存在的遮覆物；不是物件在观察后才生成。"
+        }
+      ],
+      "assessment": "原文把观察阶段与已生/未来联系，但未分别定义事象发生、首次观察、目标事件及首次知悉。不能用该段建立覆盖所有占法的全局规则；其确切语义仍待更早见证及更多篇章对读。"
+    },
+    "ten_responses": {
+      "order": [
+        "正应",
+        "互应",
+        "变应",
+        "方应",
+        "日应",
+        "刻应",
+        "外应",
+        "天时应",
+        "地理应",
+        "人事应"
+      ],
+      "roles": {
+        "方应": "以体为主，观察来占者坐立之方位及其与体卦的生克比和；空间参照。",
+        "日应": "看本日所属卦气及体卦当日衰旺；日历/日气参照。",
+        "刻应": "占卜之顷随所闻所见的吉凶征兆；瞬时观察参照，不自动等于固定15分钟刻。",
+        "外应": "占卜之际偶见外物；外部物象观察参照。",
+        "天时应": "占卜之际晴雨风雷等天气状态。",
+        "地理应": "占卜之时所在环境/地理类别。",
+        "人事应": "占卜之际偶遇或听闻的人事征兆。"
+      },
+      "note": "十应总目原图包含方应；现代录文总目漏列方应，但后续方应专节仍存。"
+    },
+    "ke_ying_vs_ke_ying_characters": {
+      "刻应": "十应之一，定义为占卜之顷的闻见兆象。",
+      "克应": "克期应验的应期方法，按卦数/卦气/事项远近等推定目标响应期限。",
+      "assessment": "二者字形、定义和功能不同，不能把刻应理解为克应应期，也不能把一个古汉语刻字自动换算为十五分钟。"
+    }
+  },
+  "response_time_models": [
+    {
+      "id": "R1",
+      "name": "先天卦气应期",
+      "description": "先天卦以卦气定事应期，按卦象五行/地支类推日期。",
+      "not_casting_time": true
+    },
+    {
+      "id": "R2",
+      "name": "后天卦数加时应期",
+      "description": "后天以卦数加时数，再参行、卧、坐、立等迟速。",
+      "not_casting_time": true
+    },
+    {
+      "id": "R3",
+      "name": "用/互/变阶段应",
+      "description": "用为即应，互为中间应，变为终应；这是事件阶段，不等于统一日期。",
+      "not_casting_time": true
+    },
+    {
+      "id": "R4",
+      "name": "对象/事项尺度应期",
+      "description": "屋宅/坟墓、婚姻、金石/草木器物、旦夕之事按耐久性与事项远近选择年/月/日尺度。",
+      "not_casting_time": true
+    },
+    {
+      "id": "R5",
+      "name": "日应/刻应",
+      "description": "日应是本日卦气；刻应是占卜之顷的闻见。两者不是同一个应期算法。",
+      "not_casting_time": true
+    }
+  ],
+  "key_findings": [
+    "原典不存在一个能覆盖所有占法的单一时间锚点；同一项目中至少有起卦时数、观察时刻、起念、对象起源时点与响应应期。",
+    "年月日时的离散数值规则明示，但没有说明用占者、问者、目标人物或事件所在地的哪一种钟面。",
+    "动物初生/置买、屋宅初创、树木初置、器物置成是对象起源时间分支；不可拿当前问卦时间替换。",
+    "为人占/听声的初听、末后所闻是感知顺序；异步媒介的发生/发送/接收/播放时间没有古典统一答案。",
+    "静占不等于没有时间输入：无外卦，但仍用全卦年月日的五行衰旺。",
+    "静占不等于静物占；前者是无闻见的占卜情境，后者是对象类型及其创建/置成时间规则。",
+    "动静篇把外物运动、占者起念及坐行走卧的迟速分别描述；不能把三者折成同一个时钟。",
+    "向背是相对占者/观察者的来去方向及其将至/已过语义；方应则是来占者的坐立方位，二者不同。",
+    "刻应与克应是不同概念；十应中的日应/刻应/外应各有不同参照。",
+    "克应应期按卦气、卦数、对象耐久及事项远近多路确定，不等于起卦时基。",
+    "万物赋的卦前/卦后观察边界是局部文本规则；观梅、牡丹等前置触发可以另指未来目标，不能机械推广。",
+    "1925文明本十应总目原图有方应，现代维基文库总目漏列；这是录文问题，不是新古本异文。"
+  ],
+  "schema_gap": {
+    "b1034_current_state": "B1034/B1035记录结构已区分event_observed_at、first_observed_at、recorded_at、civil_datetime、chart_frozen_at与outcome，但civil_datetime尚未强制说明其时间锚点类型/参照角色。",
+    "proposed_minimum_fields": [
+      "time_anchor_type",
+      "time_reference_role",
+      "question_formed_at",
+      "casting_started_at",
+      "object_origin_at"
+    ],
+    "status": "仅提出字段增补建议；本轮不修改Schema，待B1037先做早期见证对校与适用范围裁定。"
+  },
+  "historical_time_boundary": {
+    "reused_prior_research": [
+      "B952时间平移与最小状态",
+      "B952时辰分辨率与连续信号辨识",
+      "苏颂百刻/十二辰分度与北宋历日交界",
+      "清代统一颁历/地方里差",
+      "日本改历与时制",
+      "朝鲜报时制度滞后与刻制分层",
+      "1904香港地方平时改标准时"
+    ],
+    "new_historical_sources": 0,
+    "conclusion": "本轮只核梅花文本中的时间角色，不重复历史制度研究。历史时制候选仍开放；古籍使用时支标签不足以判定具体钟源。"
+  },
+  "ledger": {
+    "source_ids": [
+      "MH-S-0004",
+      "MH-S-0006"
+    ],
+    "updated_sources": 2,
+    "new_sources": 0,
+    "new_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "newly_inspected_existing_pdf_pages": 12,
+    "new_question_ids": 0,
+    "updated_question_ids": [
+      "MH-Q-0032",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066",
+      "MH-Q-0071"
+    ],
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_predictive_validation": 0,
+    "production_software_changed": false,
+    "private_manuscript_read": false,
+    "personal_case_data_collected": false
+  },
+  "limits": [
+    "12页来自同一1925文明书局本；是既有来源新页覆盖，不是12个独立证据或新版本。",
+    "维基文库是现代转录；用来定位和对照，不替代1925原图或其他早期见证。",
+    "庆应室町后期写本、NDL 1643年刊记本及九州1680馆目本本轮没有新增图像；不把既有证据继承冒充本轮复核。",
+    "本轮没有取得任何能把时支标签唯一映射到地方平太阳时、真太阳时或标准钟面的原典条文。",
+    "万物赋的“已生之事/未来之机”所指对象仍有语义歧义；本轮只限制其适用范围，不裁唯一训释。",
+    "远程发送/接收/播放、时区、UTC偏移、DST等均是现代研究字段，不能声称古人使用这些概念。",
+    "没有真实案例、预测效验、自然信号测量或新历史时制来源。"
+  ],
+  "validation": {
+    "image_pages": 12,
+    "unique_image_page_indices": 12,
+    "methods": 19,
+    "temporal_roles": 11,
+    "clock_candidates": 9,
+    "transcription_discrepancies": 1,
+    "checks_expected": 24,
+    "workflow": ".github/workflows/meihua-temporal-reference-b1036.yml",
+    "exact_head_ci": "query after commit; no future pass assumed"
+  }
+}

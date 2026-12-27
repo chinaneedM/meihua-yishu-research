@@ -2373,9 +2373,13 @@
     "docs/PROSPECTIVE-RECORD-BOUNDARY-TESTS-B1035.json",
     "docs/batches/B1035-PROSPECTIVE-RECORD-BOUNDARY-TESTS.md",
     "scripts/audit-prospective-record-boundaries-b1035.py",
-    ".github/workflows/prospective-record-b1035.yml"
+    ".github/workflows/prospective-record-b1035.yml",
+    "docs/MEIHUA-TEMPORAL-REFERENCE-AND-INPUT-MAPPING-B1036.json",
+    "docs/batches/B1036-MEIHUA-TEMPORAL-REFERENCE-AND-INPUT-MAPPING.md",
+    "scripts/audit-meihua-temporal-reference-b1036.py",
+    ".github/workflows/meihua-temporal-reference-b1036.yml"
   ],
-  "next": "B1035完成前瞻记录协议的合成边界验收，并据反例修订B1034记录Schema与校验器：观察窗口明确起止包含性，民用时间增加IANA时区/DST fold与时区库版本记录，未决异读必须绑定具体锁定版本，前瞻准入要求明确同意，冻结哈希实际覆盖预测前六层数据，结果/评定/审计追加不改写原预测，审计事件采用哈希链。所有测试均为合成数据；无真实个案、无预测效验、无新古籍证据或排盘软件修改。 B1036回到梅花易数的底层时间参照：对为人占、听声、静占、动静、观物克应等原典语境，逐项区分事件发生、首次观察、起念/提问、起卦、报时/记录及远程参照者；建立文本语义、历史实践、时间表示与术数输入映射的候选矩阵。优先查证可持续原页和历史时制；不预设真太阳时是唯一规则，不开展预测效验，不解冻软件。",
+  "next": "B1036将原典中年月日时、声音、外物、对象出生/置买/建置、静占、动静向背、万物赋、观物克应、十应及克应应期拆为不同时间角色。实际目验既有1925年文明书局本12个PDF页；确认十应总目原图有“方应”，现代维基录文总目漏列，但后续方应专节仍在。原典未指定地方平太阳时、真太阳时、标准钟面、远程发送/接收或统一参照者；不选定唯一时基，不新增预测规则或效验。 B1037把B1036的分法用于一项有具体历史时间输入的占例与早期见证对校：优先核《观梅》《牡丹》《邻夜扣门》及动物初生/置买、静物初创/置成的时间锚点在庆应早期抄本与NDL/九州现有原图中的对应；区分叙事时间、起卦输入时间和应期语义。只重开有可用原图的既有页，不循环失败入口；再据对校结果提出B1034记录Schema的最小字段增补建议。继续把民用标准时、地方平太阳时、地方真太阳时、官历日期、远程参照者作为竞争候选，不预设答案；不做预测效验、不改排盘软件。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2461,29 +2465,23 @@
     }
   },
   "last_batch": {
-    "id": "B1035",
-    "kind": "prospective_record_six_layer_boundary_and_timezone_audit",
-    "public_audit": "docs/PROSPECTIVE-RECORD-BOUNDARY-TESTS-B1035.json",
+    "id": "B1036",
+    "kind": "meihua_temporal_reference_and_casting_input_mapping",
+    "public_audit": "docs/MEIHUA-TEMPORAL-REFERENCE-AND-INPUT-MAPPING-B1036.json",
     "new_sources": 0,
-    "updated_sources": 0,
+    "updated_sources": 2,
     "new_questions": 0,
-    "updated_questions": 4,
+    "updated_questions": 5,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 0,
+    "new_page_coverage": 12,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "synthetic_tests": 31,
-    "b1034_validator_regression_checks": 35,
-    "schema_amendments": [
-      "explicit_window_boundary_inclusion",
-      "dst_fold_and_tzdb_version",
-      "opt_in_gate",
-      "locked_variant_id",
-      "freeze_payload_recomputation",
-      "append_only_audit_event_hash_chain"
-    ],
+    "methods": 19,
+    "temporal_roles": 11,
+    "clock_candidates": 9,
+    "transcription_discrepancies": 1,
     "real_case_data_collected": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
@@ -4025,6 +4023,12 @@
         "audit": "docs/PROSPECTIVE-RECORD-BOUNDARY-TESTS-B1035.json",
         "active_sha256": "d6d86fa22023fefc0f089db277fd6d589a74873bfca76cd7d701cd8f0df439c8",
         "audit_sha256": "75d703eadb4339777e4a34c588afab07dd46ba0845030ae142cd2d570c6ba1f3"
+      },
+      {
+        "batch": "B1036",
+        "audit": "docs/MEIHUA-TEMPORAL-REFERENCE-AND-INPUT-MAPPING-B1036.json",
+        "active_sha256": "3674862f3bc196da8c51091dacd447eff494a23c98cd7baebb3f43f5ffc09afa",
+        "audit_sha256": "dd380ff8c7a6f1a97f9869d944f8e0e3a934d40b693659852f901c90a77545b9"
       }
     ]
   }
