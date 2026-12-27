@@ -1,0 +1,360 @@
+{
+  "schema": "meihua-prospective-record-boundary-audit-r1",
+  "batch": "B1035",
+  "date": "2026-12-27",
+  "summary": "B1035完成前瞻记录协议的合成边界验收，并据反例修订B1034记录Schema与校验器：观察窗口明确起止包含性，民用时间增加IANA时区/DST fold与时区库版本记录，未决异读必须绑定具体锁定版本，前瞻准入要求明确同意，冻结哈希实际覆盖预测前六层数据，结果/评定/审计追加不改写原预测，审计事件采用哈希链。所有测试均为合成数据；无真实个案、无预测效验、无新古籍证据或排盘软件修改。",
+  "next": "B1036回到梅花易数的底层时间参照：对为人占、听声、静占、动静、观物克应等原典语境，逐项区分事件发生、首次观察、起念/提问、起卦、报时/记录及远程参照者；建立文本语义、历史实践、时间表示与术数输入映射的候选矩阵。优先查证可持续原页和历史时制；不预设真太阳时是唯一规则，不开展预测效验，不解冻软件。",
+  "baseline": {
+    "head": "d079403bd3ec06d8dcdc1bddf0ef9ee50025b08f",
+    "tree": "a913284ec8bbd5804dfe80b5663a2899b1873517",
+    "batch": "B1034",
+    "source_count": 2656,
+    "question_count": 89,
+    "open_questions": 89,
+    "work_paths": 2366,
+    "history_chain": 86,
+    "p0": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ],
+    "exact_head_ci": [
+      "recovery",
+      "structure",
+      "browser",
+      "prospective-record"
+    ],
+    "all_previous_conclusions": "PASS"
+  },
+  "work_package": {
+    "goal": "以合成夹具检验并修订B1034六层匿名记录协议的时间、冻结、缺失、多主体、异读与审计边界。",
+    "deliverables": [
+      "docs/PROSPECTIVE-RECORD-BOUNDARY-TESTS-B1035.json",
+      "docs/batches/B1035-PROSPECTIVE-RECORD-BOUNDARY-TESTS.md",
+      "scripts/audit-prospective-record-boundaries-b1035.py",
+      ".github/workflows/prospective-record-b1035.yml"
+    ],
+    "modified_existing": [
+      "docs/PROSPECTIVE-CASE-RECORD-SCHEMA-B1034.json",
+      "docs/PROSPECTIVE-CASE-RECORD-TEMPLATE-B1034.json",
+      "scripts/audit-learning-name-endpoints-b1034.py"
+    ],
+    "dependencies": [
+      "B1034",
+      "B305",
+      "B071",
+      "B072",
+      "B074",
+      "B075",
+      "B077",
+      "B079",
+      "B123",
+      "B493",
+      "B656"
+    ],
+    "stop_condition": "B1034与B1035合成测试全部通过；修订Schema/模板/校验器及CI写入main；状态、问题与NEXT一致；精确HEAD所有适用CI通过。"
+  },
+  "schema_amendments": [
+    {
+      "field": "endpointWindow.start_inclusive/end_inclusive",
+      "reason": "原窗口未规定端点瞬间是否纳入，容易造成边界结果事后选择。",
+      "rule": "两个布尔值均必填；窗口判断按事前定义执行。"
+    },
+    {
+      "field": "calendar_representation.dst_fold",
+      "reason": "DST回拨时相同民用钟面时间可能对应两个不同瞬间。",
+      "rule": "重复时段须记录fold 0/1及相应UTC偏移；不存在的本地时刻拒绝进入有效前瞻记录。"
+    },
+    {
+      "field": "calendar_representation.timezone_database_version",
+      "reason": "时区规则数据库可能更新，影响历史/未来转换复算。",
+      "rule": "记录可用的时区库版本；未取得时保留null，不猜测。"
+    },
+    {
+      "field": "source_binding.reading_variant_id",
+      "reason": "只标记候选已锁定、却不记录具体候选ID，不能复核事前选择。",
+      "rule": "异读仍未解决但选择候选检验时，必须绑定具体reading_variant_id；否则弃权。"
+    },
+    {
+      "field": "consent_status",
+      "reason": "仅写同意状态但准入器未强制前瞻 opt-in。",
+      "rule": "合成/回顾性记录不能进入前瞻效验；前瞻有效记录要求opt_in。"
+    },
+    {
+      "field": "freeze.payload_sha256",
+      "reason": "先前只检查哈希格式，没有对冻结内容重新计算。",
+      "rule": "对记录中六层事前内容做规范化SHA-256；目标、观测、时间、输入、盘面或解释变更后哈希不匹配，必须另建记录或追加可审计更正，不能覆盖原预测。"
+    },
+    {
+      "field": "audit_trail",
+      "reason": "只有previous_hash不足以检验事件自身是否被篡改。",
+      "rule": "每个事件增加affected_paths、change_digest和event_hash；previous_hash串接前一事件。"
+    },
+    {
+      "field": "freeze_payload_scope",
+      "reason": "记录状态和结果反馈会在随访中变化，不应使原预测冻结失效。",
+      "rule": "冻结载荷包含任务/主体/基线/问题/观测/历法/起卦输入/卦盘/来源/预测/准入；排除record_state、freeze自身、outcome、evaluation、audit_trail。"
+    }
+  ],
+  "six_layer_contract": [
+    {
+      "layer": 1,
+      "name": "原始观测",
+      "fields": [
+        "event_observed_at",
+        "first_observed_at",
+        "recorded_at",
+        "observer_role",
+        "temporal_relation_to_casting"
+      ],
+      "invariant": "修正观测时间不得静默覆盖其他时间层；冻结后改动使原哈希失配。"
+    },
+    {
+      "layer": 2,
+      "name": "历法表示",
+      "fields": [
+        "civil_datetime",
+        "iana_timezone",
+        "utc_offset",
+        "dst_status",
+        "dst_fold",
+        "calendar_system",
+        "civil_date",
+        "lunar_date",
+        "day_boundary_policy",
+        "timezone_database_version"
+      ],
+      "invariant": "同一瞬间可有不同地方民用日期；不得把民用日期标签当作UTC瞬间或直接替换农历日期。"
+    },
+    {
+      "layer": 3,
+      "name": "起卦输入",
+      "fields": [
+        "method",
+        "method_version",
+        "time_input_policy",
+        "mapping_policy_id",
+        "raw_inputs"
+      ],
+      "invariant": "起卦输入独立保留；不得因事后观察时间变化自动重算或覆盖。"
+    },
+    {
+      "layer": 4,
+      "name": "卦盘结构",
+      "fields": [
+        "main_hexagram",
+        "body_trigram",
+        "use_trigram",
+        "moving_line",
+        "mutual_body_trigram",
+        "mutual_use_trigram",
+        "changed_hexagram",
+        "calculation_trace"
+      ],
+      "invariant": "盘面只由冻结的输入/版本生成；不把解释结果倒填到原始输入。"
+    },
+    {
+      "layer": 5,
+      "name": "解释冻结",
+      "fields": [
+        "source_binding",
+        "reading_variant_id",
+        "endpoints",
+        "expected_status",
+        "literal_modality",
+        "prediction_text",
+        "payload_sha256"
+      ],
+      "invariant": "一个主端点；主体/文本异读/观察窗事前锁定；改变预测对象必须新建记录或保留原记录并追加更正。"
+    },
+    {
+      "layer": 6,
+      "name": "结果反馈",
+      "fields": [
+        "observed_status",
+        "actual_value",
+        "evidence_level",
+        "followup_cutoff",
+        "evaluation"
+      ],
+      "invariant": "结果、评定、审计日志可追加，不改写冻结预测；未知/未观察/删失/部分不混成未发生或命中/失误。"
+    }
+  ],
+  "test_matrix": [
+    {
+      "id": "T01",
+      "test": "UTC偏移不同但表示同一瞬间",
+      "expected": "同一aware datetime瞬间相等，原始民用时间字符串分别保留。"
+    },
+    {
+      "id": "T02",
+      "test": "同一瞬间在不同经度的民用日期标签不同",
+      "expected": "本地civil_date分别保留，不被归一化成同一日期。"
+    },
+    {
+      "id": "T03",
+      "test": "IANA普通时刻",
+      "expected": "只有一个有效瞬间候选。"
+    },
+    {
+      "id": "T04",
+      "test": "DST春季跳时的不存在钟面时刻",
+      "expected": "0个有效候选，拒绝有效前瞻准入。"
+    },
+    {
+      "id": "T05",
+      "test": "DST秋季回拨重复钟面时刻",
+      "expected": "2个不同UTC瞬间；必须明确fold及UTC偏移。"
+    },
+    {
+      "id": "T06",
+      "test": "IANA时区与记录UTC偏移不一致",
+      "expected": "校验拒绝。"
+    },
+    {
+      "id": "T07",
+      "test": "观察窗口起止边界",
+      "expected": "start/end包含性按两个显式布尔字段判断。"
+    },
+    {
+      "id": "T08",
+      "test": "冻结后修改目标事件",
+      "expected": "冻结哈希失配。"
+    },
+    {
+      "id": "T09",
+      "test": "冻结后修改观测时间",
+      "expected": "冻结哈希失配。"
+    },
+    {
+      "id": "T10",
+      "test": "冻结后修改历法表示/起卦输入/盘面",
+      "expected": "冻结哈希失配。"
+    },
+    {
+      "id": "T11",
+      "test": "随访后追加结果",
+      "expected": "冻结哈希不变。"
+    },
+    {
+      "id": "T12",
+      "test": "评定后追加评定",
+      "expected": "冻结哈希不变。"
+    },
+    {
+      "id": "T13",
+      "test": "追加审计事件",
+      "expected": "冻结哈希不变；事件哈希链连续。"
+    },
+    {
+      "id": "T14",
+      "test": "篡改历史审计事件",
+      "expected": "事件哈希链失败。"
+    },
+    {
+      "id": "T15",
+      "test": "部分完成",
+      "expected": "记录partial，不允许二元hit/miss。"
+    },
+    {
+      "id": "T16",
+      "test": "失访/删失",
+      "expected": "censored不等于not_occurred，不允许直接评miss。"
+    },
+    {
+      "id": "T17",
+      "test": "未知与未发生",
+      "expected": "unknown、not_observed、censored、not_occurred保持不同状态。"
+    },
+    {
+      "id": "T18",
+      "test": "两个主体偏好相反",
+      "expected": "各自端点分别关联stakeholder_id，不汇总成总吉凶分数。"
+    },
+    {
+      "id": "T19",
+      "test": "异读候选锁定",
+      "expected": "必须保存具体reading_variant_id；无ID不能有效准入。"
+    },
+    {
+      "id": "T20",
+      "test": "前瞻同意",
+      "expected": "eligible要求consent_status=opt_in。"
+    },
+    {
+      "id": "T21",
+      "test": "弃权",
+      "expected": "原因明确，evaluation=abstained，不作为预测失败。"
+    },
+    {
+      "id": "T22",
+      "test": "六层字段隔离",
+      "expected": "观测/历法/输入/盘面/解释/结果各自独立，变化不会静默传播。"
+    }
+  ],
+  "pilot_protocol": {
+    "inclusion": [
+      "求名/入学/求谋范围内的低风险问题",
+      "明确且去标识化的目标主体和登记时基线",
+      "唯一主端点及可观察成功定义",
+      "固定观察窗及起止包含性",
+      "起卦方法、原始输入、版本和盘面可复算",
+      "原文见证与具体异读候选已绑定",
+      "前瞻opt_in同意",
+      "冻结载荷SHA-256通过"
+    ],
+    "exclusion": [
+      "回顾性故事冒充前瞻记录",
+      "合成数据计入真实样本",
+      "医疗、法律或个人财务高风险决策",
+      "目标/主体/基线无法定义",
+      "观察窗口或端点无法核验",
+      "异读未锁定或输入/方法版本缺失",
+      "拒绝同意或无法保障匿名"
+    ],
+    "reporting": [
+      "报告筛查、同意、纳入、弃权、不可测试、失访/删失和最终可评定数量",
+      "逐项报告主端点；次端点分列",
+      "报告时间表示、时区、DST/fold、历日来源、映射政策版本",
+      "报告部分结果、未知、未观察和删失，不用满意度替代事实结果",
+      "报告所有更正和审计链，不覆盖初始冻结记录",
+      "不把本试点当作已验证预测效力；先完成协议与伦理/隐私审查"
+    ]
+  },
+  "findings": [
+    "B1034原始Schema缺少观察窗口边界包含性，现已显式化。",
+    "仅记录UTC偏移不足以处理DST重复时刻；IANA zone、fold与偏移需共同保留。",
+    "冻结哈希必须实际重算；预测对象或任一前置层变更不能被当作普通结果更新。",
+    "结果、评定和审计日志追加不应改变原预测哈希。",
+    "多主体偏好冲突应逐主体登记，不做总体分数。",
+    "异读候选锁定必须绑定具体variant ID；同意状态必须进入准入门禁。"
+  ],
+  "limits": [
+    "全部测试为合成夹具，不包含真实个人案例或预测结果。",
+    "时区测试使用系统IANA tzdb；报告版本字段，未建立所有历史年代的完整时区数据集。",
+    "本批次不裁真太阳时、地方平太阳时、历日换日或梅花起卦时间参照的历史规则。",
+    "无新增古籍原页、来源、案例、断法或预测效验；软件仍冻结。"
+  ],
+  "ledger": {
+    "new_sources": 0,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 3,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_lineages": 0,
+    "new_predictive_validation": 0,
+    "synthetic_tests": 22,
+    "real_case_data_collected": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "validation": {
+    "b1034_validator_expected_checks": 35,
+    "b1035_boundary_checks": 31,
+    "workflow": ".github/workflows/prospective-record-b1035.yml",
+    "remote_exact_head_ci": "query after commit; no pass assumed"
+  }
+}

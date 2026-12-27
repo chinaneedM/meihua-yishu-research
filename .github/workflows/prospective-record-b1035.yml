@@ -1,0 +1,21 @@
+name: Prospective record boundary checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  prospective-record-boundaries:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate B1034 schema and endpoint protocol
+        run: python3 scripts/audit-learning-name-endpoints-b1034.py
+      - name: Run B1035 synthetic boundary fixtures
+        run: python3 scripts/audit-prospective-record-boundaries-b1035.py

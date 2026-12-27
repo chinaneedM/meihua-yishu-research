@@ -423,6 +423,26 @@
             "unknown",
             "not_recorded"
           ]
+        },
+        "dst_fold": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "enum": [
+                0,
+                1
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "timezone_database_version": {
+          "type": [
+            "string",
+            "null"
+          ]
         }
       }
     },
@@ -712,7 +732,9 @@
         "start",
         "end",
         "timezone",
-        "target_event"
+        "target_event",
+        "start_inclusive",
+        "end_inclusive"
       ],
       "properties": {
         "start": {
@@ -746,6 +768,12 @@
         "target_event": {
           "type": "string",
           "minLength": 1
+        },
+        "start_inclusive": {
+          "type": "boolean"
+        },
+        "end_inclusive": {
+          "type": "boolean"
         }
       }
     },
@@ -1083,7 +1111,10 @@
         "at",
         "action",
         "reason",
-        "previous_hash"
+        "previous_hash",
+        "affected_paths",
+        "change_digest",
+        "event_hash"
       ],
       "properties": {
         "at": {
@@ -1108,6 +1139,28 @@
             "string",
             "null"
           ]
+        },
+        "affected_paths": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "change_digest": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "event_hash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
         }
       }
     }

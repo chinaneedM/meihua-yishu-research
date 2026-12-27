@@ -2369,9 +2369,13 @@
     "docs/PROSPECTIVE-CASE-RECORD-SCHEMA-B1034.json",
     "docs/PROSPECTIVE-CASE-RECORD-TEMPLATE-B1034.json",
     "scripts/audit-learning-name-endpoints-b1034.py",
-    ".github/workflows/prospective-record-b1034.yml"
+    ".github/workflows/prospective-record-b1034.yml",
+    "docs/PROSPECTIVE-RECORD-BOUNDARY-TESTS-B1035.json",
+    "docs/batches/B1035-PROSPECTIVE-RECORD-BOUNDARY-TESTS.md",
+    "scripts/audit-prospective-record-boundaries-b1035.py",
+    ".github/workflows/prospective-record-b1035.yml"
   ],
-  "next": "B1034将求名、入学、求谋拆成任务、主体、登记时基线与可观察端点，并建立匿名、事前冻结、可弃权的前瞻记录格式。复用B947/B948三件既有实物与异文；庆应物理30–33沿用上一轮实际重看回执，NDL/九州原图为既有证据继承。本轮不新增历史页、实物、谱系、案例、断法或预测效验；不改排盘软件。 B1035以合成夹具验收六层记录隔离：原始观测、历法表示、起卦输入、卦盘结构、解释冻结、结果反馈；测试跨时区/历日边界、目标变更、部分达成、失访/删失、多主体利益冲突、异读锁定和弃权。形成匿名试点纳入/排除及报告规范；不采集真实个人案例、不开展预测效验、不解冻软件。",
+  "next": "B1035完成前瞻记录协议的合成边界验收，并据反例修订B1034记录Schema与校验器：观察窗口明确起止包含性，民用时间增加IANA时区/DST fold与时区库版本记录，未决异读必须绑定具体锁定版本，前瞻准入要求明确同意，冻结哈希实际覆盖预测前六层数据，结果/评定/审计追加不改写原预测，审计事件采用哈希链。所有测试均为合成数据；无真实个案、无预测效验、无新古籍证据或排盘软件修改。 B1036回到梅花易数的底层时间参照：对为人占、听声、静占、动静、观物克应等原典语境，逐项区分事件发生、首次观察、起念/提问、起卦、报时/记录及远程参照者；建立文本语义、历史实践、时间表示与术数输入映射的候选矩阵。优先查证可持续原页和历史时制；不预设真太阳时是唯一规则，不开展预测效验，不解冻软件。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2457,11 +2461,11 @@
     }
   },
   "last_batch": {
-    "id": "B1034",
-    "kind": "learning_name_pursuit_endpoint_and_prospective_record_protocol",
-    "public_audit": "docs/LEARNING-NAME-PURSUIT-ENDPOINT-MATRIX-B1034.json",
+    "id": "B1035",
+    "kind": "prospective_record_six_layer_boundary_and_timezone_audit",
+    "public_audit": "docs/PROSPECTIVE-RECORD-BOUNDARY-TESTS-B1035.json",
     "new_sources": 0,
-    "updated_sources": 4,
+    "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 4,
     "new_rules": 0,
@@ -2470,27 +2474,18 @@
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "rechecked_existing_keio_pages": [
-      30,
-      31,
-      32,
-      33
+    "synthetic_tests": 31,
+    "b1034_validator_regression_checks": 35,
+    "schema_amendments": [
+      "explicit_window_boundary_inclusion",
+      "dst_fold_and_tzdb_version",
+      "opt_in_gate",
+      "locked_variant_id",
+      "freeze_payload_recomputation",
+      "append_only_audit_event_hash_chain"
     ],
-    "inherited_ndl_canvases": [
-      39,
-      40,
-      41
-    ],
-    "inherited_kyushu_canvases": [
-      39,
-      40,
-      41
-    ],
-    "new_research_schema": true,
-    "new_blank_template": true,
-    "new_validation_checks": 24,
+    "real_case_data_collected": false,
     "private_manuscript_read": false,
-    "personal_case_data_collected": false,
     "production_software_changed": false,
     "ci": "query exact main commit actions; no future pass claim"
   },
@@ -4024,6 +4019,12 @@
         "audit": "docs/LEARNING-NAME-PURSUIT-ENDPOINT-MATRIX-B1034.json",
         "active_sha256": "19241aaa9ac93a994b9ba61ea02c4c0cb4634639e0ae759e79aa98effb69ed86",
         "audit_sha256": "025f96c338a30a71e646710e175bc582064e94fa9003bf4577db23d7bccb5c03"
+      },
+      {
+        "batch": "B1035",
+        "audit": "docs/PROSPECTIVE-RECORD-BOUNDARY-TESTS-B1035.json",
+        "active_sha256": "d6d86fa22023fefc0f089db277fd6d589a74873bfca76cd7d701cd8f0df439c8",
+        "audit_sha256": "75d703eadb4339777e4a34c588afab07dd46ba0845030ae142cd2d570c6ba1f3"
       }
     ]
   }

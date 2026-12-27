@@ -2,10 +2,12 @@
 """B1034 prospective-record boundary validator; no hexagram interpretation or prediction scoring."""
 from __future__ import annotations
 import copy
+import hashlib
 import json
 import re
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 ROOT = Path(__file__).resolve().parents[1]
 SCHEMA_PATH = ROOT / "docs" / "PROSPECTIVE-CASE-RECORD-SCHEMA-B1034.json"
@@ -26,6 +28,69 @@ def walk_keys(value):
     elif isinstance(value, list):
         for child in value:
             yield from walk_keys(child)
+
+def freeze_payload(record):
+    excluded = {"record_state", "freeze", "outcome", "evaluation", "audit_trail"}
+    return {key: value for key, value in record.items() if key not in excluded}
+
+def canonical_digest(value):
+    encoded = json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
+    return hashlib.sha256(encoded).hexdigest()
+
+def freeze_digest(record):
+    return canonical_digest(freeze_payload(record))
+
+def audit_event_digest(event):
+    payload = {key: value for key, value in event.items() if key != "event_hash"}
+    return canonical_digest(payload)
+
+def valid_audit_chain(events):
+    previous = None
+    for event in events:
+        if event.get("previous_hash") != previous:
+            return False
+        if event.get("event_hash") != audit_event_digest(event):
+            return False
+        previous = event["event_hash"]
+    return True
+
+def timezone_errors(calendar):
+    errors = []
+    value = calendar.get("civil_datetime")
+    zone_name = calendar.get("iana_timezone")
+    if not value or not zone_name:
+        return errors
+    try:
+        parsed = parse_dt(value)
+        zone = ZoneInfo(zone_name)
+        naive = parsed.replace(tzinfo=None)
+        candidates = []
+        for fold in (0, 1):
+            candidate = naive.replace(tzinfo=zone, fold=fold)
+            round_trip = candidate.astimezone(timezone.utc).astimezone(zone).replace(tzinfo=None)
+            if round_trip == naive:
+                instant = candidate.astimezone(timezone.utc)
+                if instant not in candidates:
+                    candidates.append(instant)
+        if not candidates:
+            errors.append("nonexistent_local_datetime")
+            return errors
+        fold = calendar.get("dst_fold")
+        if len(candidates) > 1 and fold not in (0, 1):
+            errors.append("ambiguous_local_datetime_requires_fold")
+            return errors
+        selected = naive.replace(tzinfo=zone, fold=fold if fold in (0, 1) else 0)
+        if selected.utcoffset() != parsed.utcoffset():
+            errors.append("timezone_offset_mismatch")
+        offset = selected.strftime("%z")
+        normalized = offset[:3] + ":" + offset[3:] if offset else None
+        if calendar.get("utc_offset") and normalized != calendar.get("utc_offset"):
+            errors.append("calendar_utc_offset_mismatch")
+    except ZoneInfoNotFoundError:
+        errors.append("unknown_iana_timezone")
+    except (TypeError, ValueError, OverflowError):
+        errors.append("invalid_calendar_datetime")
+    return errors
 
 def validate_record(record):
     errors = []
@@ -50,6 +115,8 @@ def validate_record(record):
     outcome = record["outcome"]
     evaluation = record["evaluation"].get("status")
 
+    if eligibility == "eligible" and record.get("consent_status") != "opt_in":
+        errors.append("prospective_requires_opt_in")
     if mode == "retrospective" and eligibility == "eligible":
         errors.append("retrospective_cannot_enter_prospective_validation")
     if mode == "synthetic":
@@ -92,6 +159,8 @@ def validate_record(record):
                 start, end = parse_dt(window.get("start")), parse_dt(window.get("end"))
                 if start >= end:
                     errors.append("observation_window_not_increasing")
+                if not isinstance(window.get("start_inclusive"), bool) or not isinstance(window.get("end_inclusive"), bool):
+                    errors.append("window_boundary_policy_required")
             except (TypeError, ValueError):
                 errors.append("fixed_observation_window_required")
                 break
@@ -102,16 +171,21 @@ def validate_record(record):
         calendar = record["calendar_representation"]
         if not calendar.get("civil_datetime") or not calendar.get("iana_timezone"):
             errors.append("eligible_requires_raw_datetime_and_timezone")
+        errors.extend(timezone_errors(calendar))
         casting = record["casting_input"]
         if casting.get("method") == "unknown" or not casting.get("method_version"):
             errors.append("eligible_requires_method_version")
+        if casting.get("method") == "date_time" and not casting.get("raw_inputs", {}).get("date_time_input"):
+            errors.append("eligible_requires_raw_casting_datetime")
         if not record["chart"].get("chart_frozen_at"):
             errors.append("eligible_requires_frozen_chart")
         freeze = record["freeze"]
         if not freeze.get("frozen_at") or not re.fullmatch(r"[a-f0-9]{64}", freeze.get("payload_sha256") or ""):
             errors.append("eligible_requires_freeze_timestamp_and_sha256")
+        elif freeze.get("payload_sha256") != freeze_digest(record):
+            errors.append("freeze_payload_hash_mismatch")
         source = record["source_binding"]
-        if source.get("evidence_status") == "unresolved" and source.get("candidate_variant_locked") is not True:
+        if source.get("evidence_status") == "unresolved" and (source.get("candidate_variant_locked") is not True or not source.get("reading_variant_id")):
             errors.append("unresolved_variant_must_be_locked_or_abstain")
         try:
             registered = parse_dt(freeze.get("registered_at"))
@@ -140,6 +214,8 @@ def validate_record(record):
         errors.append("partial_outcome_cannot_be_binary_scored")
     if state == "adjudicated" and evaluation == "pending":
         errors.append("adjudicated_state_requires_completed_review")
+    if record.get("audit_trail") and not valid_audit_chain(record["audit_trail"]):
+        errors.append("audit_trail_hash_chain_invalid")
     if "probability" in prediction or "overall_good_bad_score" in record:
         errors.append("no_probability_or_global_good_bad_score")
     return errors
@@ -164,16 +240,18 @@ def self_test(schema, template):
     })
     valid["question"].update({"anonymized_summary":"求问目标职位是否获得正式任命","target_event":"收到指定职位的正式任命通知","success_definition":"观察窗内收到正式书面任命"})
     valid["observation"].update({"source_type":"direct","observer_role":"querent","event_observed_at":"2026-12-27T19:50:00+08:00","first_observed_at":"2026-12-27T19:50:00+08:00","recorded_at":"2026-12-27T19:51:00+08:00","temporal_relation_to_casting":"before_question","event_category":"ordinary_event","redacted_description":"合成观察夹具"})
-    valid["calendar_representation"].update({"civil_datetime":"2026-12-27T20:00:00+08:00","iana_timezone":"Asia/Shanghai","utc_offset":"+08:00","dst_status":"no","calendar_system":"gregorian","civil_date":"2026-12-27","day_boundary_policy":"civil_midnight","reference_person":"querent"})
+    valid["calendar_representation"].update({"civil_datetime":"2026-12-27T20:00:00+08:00","iana_timezone":"Asia/Shanghai","utc_offset":"+08:00","dst_status":"no","calendar_system":"gregorian","civil_date":"2026-12-27","day_boundary_policy":"civil_midnight","reference_person":"querent","dst_fold":None,"timezone_database_version":"fixture-tzdb"})
     valid["casting_input"].update({"method":"date_time","method_version":"fixture-v1","time_input_policy":"civil_clock"})
+    valid["casting_input"]["raw_inputs"]["date_time_input"] = "2026-12-27T20:00:00+08:00"
     valid["chart"].update({"main_hexagram":"测试卦","body_trigram":"乾","use_trigram":"坤","moving_line":2,"chart_frozen_at":"2026-12-27T20:00:10+08:00"})
     valid["source_binding"].update({"source_id":"MH-S-0036","witness_id":"Keio","audit_id":"B1034-test","clause_id":"test","reading_variant_id":"locked-v1","evidence_status":"verified_original_page"})
     valid["prediction"].update({
-        "endpoints":[{"endpoint_id":"P1","primary":True,"stakeholder_id":"S1","phase":"after","endpoint_type":"occurrence","definition":"收到正式任命通知","unit":"binary","observation_rule":"以正式任命文件为准","preference_direction":"seek","observation_window":{"start":"2026-12-27T20:00:00+08:00","end":"2027-03-27T20:00:00+08:00","timezone":"Asia/Shanghai","target_event":"正式任命通知"}}],
+        "endpoints":[{"endpoint_id":"P1","primary":True,"stakeholder_id":"S1","phase":"after","endpoint_type":"occurrence","definition":"收到正式任命通知","unit":"binary","observation_rule":"以正式任命文件为准","preference_direction":"seek","observation_window":{"start":"2026-12-27T20:00:00+08:00","end":"2027-03-27T20:00:00+08:00","timezone":"Asia/Shanghai","target_event":"正式任命通知","start_inclusive":True,"end_inclusive":False}}],
         "expected_status":"occurs","literal_modality":"可成而迟","prediction_text":"在固定观察窗内收到正式任命通知"
     })
     valid["eligibility"].update({"status":"eligible","reason":"合成结构夹具"})
-    valid["freeze"].update({"registered_at":"2026-12-27T20:00:00+08:00","frozen_at":"2026-12-27T20:01:00+08:00","payload_sha256":"a"*64})
+    valid["freeze"].update({"registered_at":"2026-12-27T20:00:00+08:00","frozen_at":"2026-12-27T20:01:00+08:00","payload_sha256":None})
+    valid["freeze"]["payload_sha256"] = freeze_digest(valid)
     checks["valid_preregistered_fixture_passes"] = not validate_record(valid)
 
     retrospective = copy.deepcopy(valid); retrospective["study_mode"] = "retrospective"
@@ -193,6 +271,7 @@ def self_test(schema, template):
     unresolved = copy.deepcopy(valid); unresolved["source_binding"].update({"evidence_status":"unresolved","candidate_variant_locked":False})
     checks["unlocked_variant_rejected"] = "unresolved_variant_must_be_locked_or_abstain" in validate_record(unresolved)
     locked = copy.deepcopy(unresolved); locked["source_binding"]["candidate_variant_locked"] = True
+    locked["freeze"]["payload_sha256"] = freeze_digest(locked)
     checks["locked_variant_accepted"] = "unresolved_variant_must_be_locked_or_abstain" not in validate_record(locked)
     unknown_hit = copy.deepcopy(valid); unknown_hit["outcome"].update({"observed_status":"unknown","evidence_level":"none"}); unknown_hit["evaluation"]["status"] = "hit"
     checks["unknown_not_hit"] = "unknown_or_missing_outcome_cannot_be_hit_or_miss" in validate_record(unknown_hit)
@@ -210,8 +289,38 @@ def self_test(schema, template):
     checks["preference_does_not_rewrite_event_fact"] = preference["outcome"]["observed_status"] == "occurred" and preference["task_context"]["preference_direction"] == "avoid"
     second_party = copy.deepcopy(valid)
     second_party["task_context"]["stakeholders"].append({"stakeholder_id":"S2","role":"third_party","preference_direction":"avoid","baseline_status":"not_in_office","baseline_description":"第三方登记基线"})
-    second_party["prediction"]["endpoints"].append({"endpoint_id":"P2","primary":False,"stakeholder_id":"S2","phase":"after","endpoint_type":"loss","definition":"第三方未承担额外损失","unit":"binary","observation_rule":"按预先定义的损失事件核验","preference_direction":"avoid","observation_window":{"start":"2026-12-27T20:00:00+08:00","end":"2027-03-27T20:00:00+08:00","timezone":"Asia/Shanghai","target_event":"第三方损失"}})
+    second_party["prediction"]["endpoints"].append({"endpoint_id":"P2","primary":False,"stakeholder_id":"S2","phase":"after","endpoint_type":"loss","definition":"第三方未承担额外损失","unit":"binary","observation_rule":"按预先定义的损失事件核验","preference_direction":"avoid","observation_window":{"start":"2026-12-27T20:00:00+08:00","end":"2027-03-27T20:00:00+08:00","timezone":"Asia/Shanghai","target_event":"第三方损失","start_inclusive":True,"end_inclusive":False}})
+    second_party["freeze"]["payload_sha256"] = freeze_digest(second_party)
     checks["stakeholder_endpoints_remain_separate"] = not validate_record(second_party)
+
+
+    missing_consent = copy.deepcopy(valid); missing_consent["consent_status"] = "pending"
+    checks["consent_required_for_eligible"] = "prospective_requires_opt_in" in validate_record(missing_consent)
+    missing_variant_id = copy.deepcopy(valid); missing_variant_id["source_binding"].update({"evidence_status":"unresolved","candidate_variant_locked":True,"reading_variant_id":None})
+    checks["locked_variant_requires_variant_id"] = "unresolved_variant_must_be_locked_or_abstain" in validate_record(missing_variant_id)
+    no_boundary_policy = copy.deepcopy(valid); no_boundary_policy["prediction"]["endpoints"][0]["observation_window"].pop("start_inclusive")
+    checks["window_boundary_policy_required"] = "window_boundary_policy_required" in validate_record(no_boundary_policy)
+    dst_gap = copy.deepcopy(valid); dst_gap["calendar_representation"].update({"civil_datetime":"2026-03-08T02:30:00-05:00","iana_timezone":"America/New_York","utc_offset":"-05:00","dst_status":"yes","dst_fold":None})
+    dst_gap["freeze"]["payload_sha256"] = freeze_digest(dst_gap)
+    checks["nonexistent_dst_local_time_rejected"] = "nonexistent_local_datetime" in validate_record(dst_gap)
+    dst_ambiguous = copy.deepcopy(valid); dst_ambiguous["calendar_representation"].update({"civil_datetime":"2026-11-01T01:30:00-04:00","iana_timezone":"America/New_York","utc_offset":"-04:00","dst_status":"yes","dst_fold":None})
+    dst_ambiguous["freeze"]["payload_sha256"] = freeze_digest(dst_ambiguous)
+    checks["ambiguous_dst_time_requires_fold"] = "ambiguous_local_datetime_requires_fold" in validate_record(dst_ambiguous)
+    dst_fold = copy.deepcopy(dst_ambiguous); dst_fold["calendar_representation"]["dst_fold"] = 0
+    dst_fold["freeze"]["payload_sha256"] = freeze_digest(dst_fold)
+    checks["explicit_dst_fold_resolves_ambiguous_time"] = "ambiguous_local_datetime_requires_fold" not in validate_record(dst_fold)
+    changed_target = copy.deepcopy(valid); changed_target["question"]["target_event"] = "事后更换的目标事件"
+    checks["target_change_invalidates_freeze"] = "freeze_payload_hash_mismatch" in validate_record(changed_target)
+    outcome_update = copy.deepcopy(valid); outcome_update["outcome"].update({"observed_status":"occurred","observed_at":"2027-01-03T10:00:00+08:00","evidence_level":"documented"})
+    checks["outcome_update_does_not_change_freeze"] = "freeze_payload_hash_mismatch" not in validate_record(outcome_update)
+    event = {"at":"2026-12-27T20:02:00+08:00","action":"freeze","reason":"synthetic audit event","affected_paths":["prediction"],"change_digest":"b"*64,"previous_hash":None}
+    event["event_hash"] = audit_event_digest(event)
+    checks["single_audit_event_hash_valid"] = valid_audit_chain([event])
+    event2 = {"at":"2026-12-27T20:03:00+08:00","action":"outcome_update","reason":"synthetic outcome update","affected_paths":["outcome"],"change_digest":"c"*64,"previous_hash":event["event_hash"]}
+    event2["event_hash"] = audit_event_digest(event2)
+    checks["append_only_audit_chain_valid"] = valid_audit_chain([event,event2])
+    tampered = copy.deepcopy(event2); tampered["reason"] = "tampered"
+    checks["tampered_audit_event_rejected"] = not valid_audit_chain([event,tampered])
 
     return {"status":"PASS" if all(checks.values()) else "FAIL","passed":sum(checks.values()),"total":len(checks),"checks":checks}
 
