@@ -2188,9 +2188,12 @@
     "docs/batches/B967-PEONY-TIME-AND-PLACE-WITNESSES.md",
     "scripts/audit-peony-b967.py",
     "docs/SEASON-AND-HOUR-IN-JAPANESE-ANNOTATIONS-B968.json",
-    "docs/batches/B968-SEASON-AND-HOUR-IN-JAPANESE-ANNOTATIONS.md"
+    "docs/batches/B968-SEASON-AND-HOUR-IN-JAPANESE-ANNOTATIONS.md",
+    "docs/DOYO-ENTRY-AND-CALENDAR-CONTROLS-B969.json",
+    "docs/batches/B969-DOYO-ENTRY-AND-CALENDAR-CONTROLS.md",
+    "scripts/audit-doyo-b969.py"
   ],
-  "next": "B968 对校日注《生产占》五旺四衰、用卦决期与跨年临月，拆录评注八卦时序。观梅月十二，附录酉刻半未入时数。 B969 查日注土用可取哪些历书边界。核原历、季节算法与具体异日，不把历注移作卦规。随后回看纪年占例及时支。沿B967三月校读，四P0与B966及以前未决保留，软件冻结。",
+  "next": "B969 核《新法暦書》与1922、1923两历。1922四季土用日至四立日差17、18、19、18日，次年七月两算法差一日。历日未移入梅花。 B970 回核买香占。比酉年与明道二年两层文字，历日约束、互卦及月法判别力逐项分开。再查同本时支与叙时。沿B967三月校读，四P0与土用、时界等未决保留，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2276,16 +2279,16 @@
     }
   },
   "last_batch": {
-    "id": "B968",
-    "kind": "season_and_hour_in_japanese_annotations",
-    "public_audit": "docs/SEASON-AND-HOUR-IN-JAPANESE-ANNOTATIONS-B968.json",
-    "new_sources": 0,
+    "id": "B969",
+    "kind": "doyo_entry_and_calendar_controls",
+    "public_audit": "docs/DOYO-ENTRY-AND-CALENDAR-CONTROLS-B969.json",
+    "new_sources": 5,
     "updated_sources": 2,
     "new_questions": 0,
-    "updated_questions": 6,
+    "updated_questions": 5,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 38,
+    "new_page_coverage": 23,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "ndl_cumulative_unique_canvases": 47,
@@ -2303,7 +2306,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B968 对校日注《生产占》五旺四衰、用卦决期与跨年临月，拆录评注八卦时序。观梅月十二，附录酉刻半未入时数。",
+    "current_research_anchor": "B969 核《新法暦書》与1922、1923两历。1922四季土用日至四立日差17、18、19、18日，次年七月两算法差一日。历日未移入梅花。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -3428,6 +3431,12 @@
         "audit": "docs/SEASON-AND-HOUR-IN-JAPANESE-ANNOTATIONS-B968.json",
         "active_sha256": "839e3aafca06770633d1ed2f75b20815c16c7d40db59d131d4b2643bb1210703",
         "audit_sha256": "a139b54feeb11aedea4fdcc3ad297f5f9144487fca97042ab82ccbe0e5f1d887"
+      },
+      {
+        "batch": "B969",
+        "audit": "docs/DOYO-ENTRY-AND-CALENDAR-CONTROLS-B969.json",
+        "active_sha256": "da1701248f1e490e89f82396b2de1ea6b80f32418374b431b0c211954a564978",
+        "audit_sha256": "5be9b5579c5957c05f3aa0cf5cea3f2c0c0377ff6515fd60bb6c2ffb309d4a25"
       }
     ]
   }
