@@ -2293,9 +2293,12 @@
     "docs/batches/B1007-OKAYA-GENROKU-TEXT-AND-TWO-WELL-LABELS.md",
     "docs/GENROKU-MARCH-MAY-AND-TERM-DAYS-B1008.json",
     "docs/batches/B1008-GENROKU-MARCH-MAY-AND-TERM-DAYS.md",
-    "scripts/audit-genroku-two-tenths-b1008.py"
+    "scripts/audit-genroku-two-tenths-b1008.py",
+    "docs/JOKYO-ALGORITHM-AND-KOWA-MONTH-STARTS-B1009.json",
+    "docs/batches/B1009-JOKYO-ALGORITHM-AND-KOWA-MONTH-STARTS.md",
+    "scripts/audit-jokyo-month-starts-b1009.py"
   ],
-  "next": "B1008 三月初五清明、五月初六芒种与两道初十题对读。均用十。排除正月和入节日本身，另有79个日期可测月数。 B1009 以《貞享暦》气朔算法复算元禄九年节日干支，用同书异本核没日、節ヨリ節及井涣题。再查一代本卦是否另行按节改月。 保留B967三月、B970两互、B971异读、B974拟补及四P0和既往未决。软件冻结。",
+  "next": "B1009 用贞享历法求节日干支，用皇和通历辨月朔。三五月同逢辛酉，月朔差一位，故入节分别初五、初六。 B1010 对读伊势刊历实物与两题，核月朔、入节、当日干支及可见时刻。区分历书和作者用历的证据。另校没日、井涣及生年题。 保留B967三月、B970两互、B971异读、B974拟补及四P0和既往未决。软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2381,13 +2384,13 @@
     }
   },
   "last_batch": {
-    "id": "B1008",
-    "kind": "genroku_march_may_and_term_days",
-    "public_audit": "docs/GENROKU-MARCH-MAY-AND-TERM-DAYS-B1008.json",
-    "new_sources": 1,
-    "updated_sources": 3,
+    "id": "B1009",
+    "kind": "jokyo_algorithm_and_kowa_month_starts",
+    "public_audit": "docs/JOKYO-ALGORITHM-AND-KOWA-MONTH-STARTS-B1009.json",
+    "new_sources": 2,
+    "updated_sources": 2,
     "new_questions": 0,
-    "updated_questions": 4,
+    "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 6,
@@ -3773,6 +3776,12 @@
         "audit": "docs/GENROKU-MARCH-MAY-AND-TERM-DAYS-B1008.json",
         "active_sha256": "03981fd4cb454b681e92e04fce0e04d38f959ebaca17b3f8a459eee7070b8bbd",
         "audit_sha256": "890c89a1f5282208a3d43bcad59f0b1d549732d809ef236b5fc2c61653ea2fa6"
+      },
+      {
+        "batch": "B1009",
+        "audit": "docs/JOKYO-ALGORITHM-AND-KOWA-MONTH-STARTS-B1009.json",
+        "active_sha256": "9c6fe317bb237c042970417ba6e98bf5b73371ed9889b0a034fd5647112d3881",
+        "audit_sha256": "b3690ae42b2e7bcc35995fa4e477b42ae5efc09e50b48bbac1c384486e0ae685"
       }
     ]
   }
