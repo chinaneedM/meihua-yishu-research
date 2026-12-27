@@ -2296,9 +2296,11 @@
     "scripts/audit-genroku-two-tenths-b1008.py",
     "docs/JOKYO-ALGORITHM-AND-KOWA-MONTH-STARTS-B1009.json",
     "docs/batches/B1009-JOKYO-ALGORITHM-AND-KOWA-MONTH-STARTS.md",
-    "scripts/audit-jokyo-month-starts-b1009.py"
+    "scripts/audit-jokyo-month-starts-b1009.py",
+    "docs/ISE-ALMANAC-GENROKU-NINE-MARCH-AND-MAY-B1010.json",
+    "docs/batches/B1010-ISE-ALMANAC-GENROKU-NINE-MARCH-AND-MAY.md"
   ],
-  "next": "B1009 用贞享历法求节日干支，用皇和通历辨月朔。三五月同逢辛酉，月朔差一位，故入节分别初五、初六。 B1010 对读伊势刊历实物与两题，核月朔、入节、当日干支及可见时刻。区分历书和作者用历的证据。另校没日、井涣及生年题。 保留B967三月、B970两互、B971异读、B974拟补及四P0和既往未决。软件冻结。",
+  "next": "B1010 《古暦帖》第二册元禄九年伊势刊历实见三月初五、五月初六两节。两题取十。原题与实历可对读，尚不证明作者所用历本。 B1011 以卷五一代本卦的正月廿三题对查出生年与元禄九年，核实正月廿一入节和子五刻能否拆开验证。接查旧历算法、没日与异版井涣。 保留B967三月、B970两互、B971异读、B974拟补及四P0和既往未决。软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2384,16 +2386,16 @@
     }
   },
   "last_batch": {
-    "id": "B1009",
-    "kind": "jokyo_algorithm_and_kowa_month_starts",
-    "public_audit": "docs/JOKYO-ALGORITHM-AND-KOWA-MONTH-STARTS-B1009.json",
-    "new_sources": 2,
-    "updated_sources": 2,
+    "id": "B1010",
+    "kind": "ise_almanac_genroku_nine_march_and_may",
+    "public_audit": "docs/ISE-ALMANAC-GENROKU-NINE-MARCH-AND-MAY-B1010.json",
+    "new_sources": 1,
+    "updated_sources": 4,
     "new_questions": 0,
-    "updated_questions": 2,
+    "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 6,
+    "new_page_coverage": 3,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "ndl_cumulative_unique_canvases": 47,
@@ -3782,6 +3784,12 @@
         "audit": "docs/JOKYO-ALGORITHM-AND-KOWA-MONTH-STARTS-B1009.json",
         "active_sha256": "9c6fe317bb237c042970417ba6e98bf5b73371ed9889b0a034fd5647112d3881",
         "audit_sha256": "b3690ae42b2e7bcc35995fa4e477b42ae5efc09e50b48bbac1c384486e0ae685"
+      },
+      {
+        "batch": "B1010",
+        "audit": "docs/ISE-ALMANAC-GENROKU-NINE-MARCH-AND-MAY-B1010.json",
+        "active_sha256": "89af8d4a5c41631c70bee1da70e330a0847032b1b39aa8cfb25afa591c6400a7",
+        "audit_sha256": "dedf013b078b67488bf7c864e116e79f4fd28d1946ce8de43cdff23bc5b26a11"
       }
     ]
   }
