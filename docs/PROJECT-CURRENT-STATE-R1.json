@@ -2504,7 +2504,62 @@
     "real_case_data_collected": false,
     "personal_data_collected": false,
     "production_software_changed": false,
-    "ci": "query exact main commit actions; no future pass claim"
+    "ci": "PASS 7/7 exact-head workflows at 04b8e791ca1f9272798f0eab361fc8273480ff9a; B1034 35/35, B1035 31/31, B1038 46/46; R5 recovery and append-only transition PASS.",
+    "ci_exact_head": {
+      "head": "04b8e791ca1f9272798f0eab361fc8273480ff9a",
+      "workflows": {
+        "Exact-head context recovery": {
+          "run_id": 52122526365,
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/chinaneedM/meihua-yishu-research/actions/runs/52122526365"
+        },
+        "Structure reference checks": {
+          "run_id": 52122526371,
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/chinaneedM/meihua-yishu-research/actions/runs/52122526371"
+        },
+        "Meihua temporal-reference matrix": {
+          "run_id": 52122526457,
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/chinaneedM/meihua-yishu-research/actions/runs/52122526457"
+        },
+        "Prospective record schema checks": {
+          "run_id": 52122526423,
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/chinaneedM/meihua-yishu-research/actions/runs/52122526423"
+        },
+        "Prospective record boundary checks": {
+          "run_id": 52122526416,
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/chinaneedM/meihua-yishu-research/actions/runs/52122526416"
+        },
+        "Historical time-anchor case collation checks": {
+          "run_id": 52122526409,
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/chinaneedM/meihua-yishu-research/actions/runs/52122526409"
+        },
+        "Prospective time-anchor compatibility checks": {
+          "run_id": 52122526369,
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/chinaneedM/meihua-yishu-research/actions/runs/52122526369"
+        }
+      },
+      "passed": 7,
+      "total": 7
+    },
+    "test_receipts": {
+      "B1034": "35/35 PASS",
+      "B1035": "31/31 PASS",
+      "B1038": "46/46 PASS"
+    },
+    "audit_chain_transition": "PASS; B1038 appended as item 90; previous audit entries unchanged."
   },
   "execution_policy": {
     "version": "R1",
