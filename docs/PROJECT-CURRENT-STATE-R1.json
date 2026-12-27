@@ -2363,9 +2363,15 @@
     "scripts/audit-priority-scope-matrix-b1032.py",
     "docs/WITNESS-CLAUSE-COMPARISON-AND-TASK-REFERENCE-MATRIX-B1033.json",
     "docs/batches/B1033-WITNESS-CLAUSE-COMPARISON-AND-TASK-REFERENCE-MATRIX.md",
-    "scripts/audit-witness-clause-and-task-reference-b1033.py"
+    "scripts/audit-witness-clause-and-task-reference-b1033.py",
+    "docs/LEARNING-NAME-PURSUIT-ENDPOINT-MATRIX-B1034.json",
+    "docs/batches/B1034-LEARNING-NAME-PURSUIT-ENDPOINT-MATRIX.md",
+    "docs/PROSPECTIVE-CASE-RECORD-SCHEMA-B1034.json",
+    "docs/PROSPECTIVE-CASE-RECORD-TEMPLATE-B1034.json",
+    "scripts/audit-learning-name-endpoints-b1034.py",
+    ".github/workflows/prospective-record-b1034.yml"
   ],
-  "next": "B1033完成卷三四组规则的有界版本审查并按门禁转入分类占任务参照矩阵。文明书局本卷三印6–9的四组条文有既有原页证据（B359/B360/B655），本轮目标页截图部分失败，未新增覆盖；庆应抄本本轮重看PDF物理19/20/21/27/28/29/30七张旧页，确认相关论理、体用总诀、生克/衰旺/动静材料分布于不同段落，但不把未逐字校读的句子强判同文或缺载。韩藏K3-430的11–20页在B876已受阻，韩国第一册仅目录、1686谚解页132–139是牡丹案例而非四条总诀；均不据访问失败推断原本缺文。版本差异封存待证；完成求财、行人、失物的任务主体、参照和结果端点矩阵。无新增原页、来源、案例、规则或预测效验，软件冻结。 B1034以低风险分类占为入口，细化“求名/入学/求谋”的任务参照与结果端点：区分求名结果、在任状态、职位/方向、入学资格、学业成就、求谋过程及成迟；核三册已有原页和异文，继承B948、B947及旧分类审计，不重做372/384结构枚举，不把历史叙事当预测效验。建立事前可填写、可弃权的观察字段与前瞻记录方案；不涉及医疗、现实寻人或个人财务决策。若原页访问受阻，完成已有证据的任务分层，不重复失败入口；软件继续冻结。",
+  "next": "B1034将求名、入学、求谋拆成任务、主体、登记时基线与可观察端点，并建立匿名、事前冻结、可弃权的前瞻记录格式。复用B947/B948三件既有实物与异文；庆应物理30–33沿用上一轮实际重看回执，NDL/九州原图为既有证据继承。本轮不新增历史页、实物、谱系、案例、断法或预测效验；不改排盘软件。 B1035以合成夹具验收六层记录隔离：原始观测、历法表示、起卦输入、卦盘结构、解释冻结、结果反馈；测试跨时区/历日边界、目标变更、部分达成、失访/删失、多主体利益冲突、异读锁定和弃权。形成匿名试点纳入/排除及报告规范；不采集真实个人案例、不开展预测效验、不解冻软件。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2451,25 +2457,42 @@
     }
   },
   "last_batch": {
-    "id": "B1033",
-    "kind": "witness_clause_comparison_and_task_reference_matrix",
-    "public_audit": "docs/WITNESS-CLAUSE-COMPARISON-AND-TASK-REFERENCE-MATRIX-B1033.json",
+    "id": "B1034",
+    "kind": "learning_name_pursuit_endpoint_and_prospective_record_protocol",
+    "public_audit": "docs/LEARNING-NAME-PURSUIT-ENDPOINT-MATRIX-B1034.json",
     "new_sources": 0,
-    "updated_sources": 9,
+    "updated_sources": 4,
     "new_questions": 0,
-    "updated_questions": 3,
+    "updated_questions": 4,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "ndl_cumulative_unique_canvases": 47,
-    "kyushu_cumulative_unique_canvases": 46,
-    "full_annotation_transcription_completed": false,
-    "wenming_remaining_heading_gaps": 0,
-    "software_changed": false,
-    "ci": "query_exact_main_commit_actions_no_future_pass_claim"
+    "rechecked_existing_keio_pages": [
+      30,
+      31,
+      32,
+      33
+    ],
+    "inherited_ndl_canvases": [
+      39,
+      40,
+      41
+    ],
+    "inherited_kyushu_canvases": [
+      39,
+      40,
+      41
+    ],
+    "new_research_schema": true,
+    "new_blank_template": true,
+    "new_validation_checks": 24,
+    "private_manuscript_read": false,
+    "personal_case_data_collected": false,
+    "production_software_changed": false,
+    "ci": "query exact main commit actions; no future pass claim"
   },
   "execution_policy": {
     "version": "R1",
@@ -3995,6 +4018,12 @@
         "audit": "docs/WITNESS-CLAUSE-COMPARISON-AND-TASK-REFERENCE-MATRIX-B1033.json",
         "active_sha256": "4c04bc274f1b595d16b1c42e0eacd8434b938f387b88f651df0f2d48ed9859e5",
         "audit_sha256": "10213fbf521406dffce7903c43132d66eb7cb3cd87d62c4557c6d46b0e9e1386"
+      },
+      {
+        "batch": "B1034",
+        "audit": "docs/LEARNING-NAME-PURSUIT-ENDPOINT-MATRIX-B1034.json",
+        "active_sha256": "19241aaa9ac93a994b9ba61ea02c4c0cb4634639e0ae759e79aa98effb69ed86",
+        "audit_sha256": "025f96c338a30a71e646710e175bc582064e94fa9003bf4577db23d7bccb5c03"
       }
     ]
   }

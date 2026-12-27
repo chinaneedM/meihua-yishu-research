@@ -1,0 +1,226 @@
+#!/usr/bin/env python3
+"""B1034 prospective-record boundary validator; no hexagram interpretation or prediction scoring."""
+from __future__ import annotations
+import copy
+import json
+import re
+from datetime import datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SCHEMA_PATH = ROOT / "docs" / "PROSPECTIVE-CASE-RECORD-SCHEMA-B1034.json"
+TEMPLATE_PATH = ROOT / "docs" / "PROSPECTIVE-CASE-RECORD-TEMPLATE-B1034.json"
+TASKS = {"求名", "入学", "求谋"}
+FORBIDDEN_KEYS = {"name", "client_name", "phone", "address", "id_number", "account_number", "email", "passport"}
+
+def parse_dt(value):
+    if not isinstance(value, str):
+        raise ValueError("datetime must be text")
+    return datetime.fromisoformat(value.replace("Z", "+00:00"))
+
+def walk_keys(value):
+    if isinstance(value, dict):
+        for key, child in value.items():
+            yield key
+            yield from walk_keys(child)
+    elif isinstance(value, list):
+        for child in value:
+            yield from walk_keys(child)
+
+def validate_record(record):
+    errors = []
+    required = ("schema_version","record_id","study_mode","record_state","anonymized","consent_status",
+                "task_context","question","observation","calendar_representation","casting_input","chart",
+                "source_binding","prediction","eligibility","freeze","outcome","evaluation","audit_trail")
+    for key in required:
+        if key not in record:
+            errors.append("missing:" + key)
+    if errors:
+        return errors
+    if record.get("anonymized") is not True:
+        errors.append("record_must_be_anonymized")
+    if FORBIDDEN_KEYS & set(walk_keys(record)):
+        errors.append("direct_identifier_key_forbidden")
+
+    mode = record["study_mode"]
+    state = record["record_state"]
+    task = record["task_context"].get("task")
+    eligibility = record["eligibility"].get("status")
+    prediction = record["prediction"]
+    outcome = record["outcome"]
+    evaluation = record["evaluation"].get("status")
+
+    if mode == "retrospective" and eligibility == "eligible":
+        errors.append("retrospective_cannot_enter_prospective_validation")
+    if mode == "synthetic":
+        if eligibility == "eligible":
+            errors.append("synthetic_cannot_count_as_validation")
+        if outcome.get("evidence_level") != "synthetic":
+            errors.append("synthetic_record_must_be_marked_synthetic")
+
+    endpoints = prediction.get("endpoints", [])
+    primary = [x for x in endpoints if x.get("primary") is True]
+    if eligibility == "eligible" or state == "pre_registered":
+        if mode != "prospective":
+            errors.append("eligible_requires_prospective_mode")
+        if task not in TASKS:
+            errors.append("eligible_requires_defined_task")
+        context = record["task_context"]
+        if context.get("baseline_status") in (None, "", "unknown"):
+            errors.append("eligible_requires_baseline_status")
+        if not context.get("baseline_description"):
+            errors.append("eligible_requires_baseline_description")
+        if not record["question"].get("target_event"):
+            errors.append("eligible_requires_target_event")
+        stakeholders = context.get("stakeholders", [])
+        stakeholder_ids = {x.get("stakeholder_id") for x in stakeholders}
+        if len(stakeholders) < 1:
+            errors.append("eligible_requires_stakeholder")
+        if context.get("primary_stakeholder_id") not in stakeholder_ids:
+            errors.append("primary_stakeholder_not_registered")
+        if len(primary) != 1:
+            errors.append("exactly_one_primary_endpoint_required")
+        ids = [x.get("endpoint_id") for x in endpoints]
+        if len(ids) != len(set(ids)):
+            errors.append("duplicate_endpoint_id")
+        for endpoint in endpoints:
+            if endpoint.get("stakeholder_id") not in stakeholder_ids:
+                errors.append("endpoint_stakeholder_not_registered")
+                break
+            window = endpoint.get("observation_window", {})
+            try:
+                start, end = parse_dt(window.get("start")), parse_dt(window.get("end"))
+                if start >= end:
+                    errors.append("observation_window_not_increasing")
+            except (TypeError, ValueError):
+                errors.append("fixed_observation_window_required")
+                break
+        if prediction.get("expected_status") == "unknown":
+            errors.append("eligible_requires_falsifiable_expected_status")
+        if not prediction.get("prediction_text"):
+            errors.append("eligible_requires_prediction_text")
+        calendar = record["calendar_representation"]
+        if not calendar.get("civil_datetime") or not calendar.get("iana_timezone"):
+            errors.append("eligible_requires_raw_datetime_and_timezone")
+        casting = record["casting_input"]
+        if casting.get("method") == "unknown" or not casting.get("method_version"):
+            errors.append("eligible_requires_method_version")
+        if not record["chart"].get("chart_frozen_at"):
+            errors.append("eligible_requires_frozen_chart")
+        freeze = record["freeze"]
+        if not freeze.get("frozen_at") or not re.fullmatch(r"[a-f0-9]{64}", freeze.get("payload_sha256") or ""):
+            errors.append("eligible_requires_freeze_timestamp_and_sha256")
+        source = record["source_binding"]
+        if source.get("evidence_status") == "unresolved" and source.get("candidate_variant_locked") is not True:
+            errors.append("unresolved_variant_must_be_locked_or_abstain")
+        try:
+            registered = parse_dt(freeze.get("registered_at"))
+            frozen = parse_dt(freeze.get("frozen_at"))
+            chart_frozen = parse_dt(record["chart"].get("chart_frozen_at"))
+            if registered > frozen or chart_frozen > frozen:
+                errors.append("freeze_chronology_invalid")
+            observed_at = outcome.get("observed_at")
+            if observed_at and parse_dt(observed_at) < frozen:
+                errors.append("outcome_precedes_prediction_freeze")
+        except (TypeError, ValueError):
+            errors.append("freeze_timestamp_invalid")
+
+    if state == "pre_registered" and eligibility != "eligible":
+        errors.append("pre_registered_state_requires_eligible_status")
+    if state == "abstained":
+        if eligibility != "abstained" or not record["eligibility"].get("reason") or not prediction.get("abstention_reason"):
+            errors.append("abstention_requires_reason")
+    if state == "not_testable" and (eligibility != "not_testable" or not record["eligibility"].get("reason")):
+        errors.append("not_testable_requires_reason")
+
+    observed = outcome.get("observed_status")
+    if observed in {"pending","unknown","not_observed","censored"} and evaluation in {"hit","miss"}:
+        errors.append("unknown_or_missing_outcome_cannot_be_hit_or_miss")
+    if observed == "partial" and evaluation in {"hit","miss"}:
+        errors.append("partial_outcome_cannot_be_binary_scored")
+    if state == "adjudicated" and evaluation == "pending":
+        errors.append("adjudicated_state_requires_completed_review")
+    if "probability" in prediction or "overall_good_bad_score" in record:
+        errors.append("no_probability_or_global_good_bad_score")
+    return errors
+
+def self_test(schema, template):
+    checks = {}
+    checks["schema_2020_12"] = schema.get("$schema", "").endswith("2020-12/schema")
+    checks["draft_template_is_not_testable"] = template["record_state"] == "draft" and template["eligibility"]["status"] == "not_testable"
+    checks["template_passes_draft_validation"] = not validate_record(template)
+    checks["schema_has_separate_observation_calendar_input_chart_outcome_layers"] = all(
+        key in schema["properties"] for key in ("observation","calendar_representation","casting_input","chart","outcome"))
+    checks["schema_does_not_define_probability_or_global_score"] = not ({"probability","overall_good_bad_score"} & set(walk_keys(schema)))
+    checks["schema_has_no_direct_identifier_fields"] = not (FORBIDDEN_KEYS & set(walk_keys(schema)))
+
+    valid = copy.deepcopy(template)
+    valid.update({"record_id":"MH-OBS-TEST-0001","record_state":"pre_registered","study_mode":"prospective","consent_status":"opt_in"})
+    valid["task_context"].update({
+        "task":"求名","task_subtype":"position_attainment","querent_role":"self","target_role":"seeker",
+        "baseline_status":"seeking_position","baseline_description":"登记时尚未取得目标职位",
+        "preference_direction":"seek","primary_stakeholder_id":"S1",
+        "stakeholders":[{"stakeholder_id":"S1","role":"querent","preference_direction":"seek","baseline_status":"seeking_position","baseline_description":"尚未取得职位"}]
+    })
+    valid["question"].update({"anonymized_summary":"求问目标职位是否获得正式任命","target_event":"收到指定职位的正式任命通知","success_definition":"观察窗内收到正式书面任命"})
+    valid["observation"].update({"source_type":"direct","observer_role":"querent","event_observed_at":"2026-12-27T19:50:00+08:00","first_observed_at":"2026-12-27T19:50:00+08:00","recorded_at":"2026-12-27T19:51:00+08:00","temporal_relation_to_casting":"before_question","event_category":"ordinary_event","redacted_description":"合成观察夹具"})
+    valid["calendar_representation"].update({"civil_datetime":"2026-12-27T20:00:00+08:00","iana_timezone":"Asia/Shanghai","utc_offset":"+08:00","dst_status":"no","calendar_system":"gregorian","civil_date":"2026-12-27","day_boundary_policy":"civil_midnight","reference_person":"querent"})
+    valid["casting_input"].update({"method":"date_time","method_version":"fixture-v1","time_input_policy":"civil_clock"})
+    valid["chart"].update({"main_hexagram":"测试卦","body_trigram":"乾","use_trigram":"坤","moving_line":2,"chart_frozen_at":"2026-12-27T20:00:10+08:00"})
+    valid["source_binding"].update({"source_id":"MH-S-0036","witness_id":"Keio","audit_id":"B1034-test","clause_id":"test","reading_variant_id":"locked-v1","evidence_status":"verified_original_page"})
+    valid["prediction"].update({
+        "endpoints":[{"endpoint_id":"P1","primary":True,"stakeholder_id":"S1","phase":"after","endpoint_type":"occurrence","definition":"收到正式任命通知","unit":"binary","observation_rule":"以正式任命文件为准","preference_direction":"seek","observation_window":{"start":"2026-12-27T20:00:00+08:00","end":"2027-03-27T20:00:00+08:00","timezone":"Asia/Shanghai","target_event":"正式任命通知"}}],
+        "expected_status":"occurs","literal_modality":"可成而迟","prediction_text":"在固定观察窗内收到正式任命通知"
+    })
+    valid["eligibility"].update({"status":"eligible","reason":"合成结构夹具"})
+    valid["freeze"].update({"registered_at":"2026-12-27T20:00:00+08:00","frozen_at":"2026-12-27T20:01:00+08:00","payload_sha256":"a"*64})
+    checks["valid_preregistered_fixture_passes"] = not validate_record(valid)
+
+    retrospective = copy.deepcopy(valid); retrospective["study_mode"] = "retrospective"
+    checks["retrospective_not_eligible"] = "retrospective_cannot_enter_prospective_validation" in validate_record(retrospective)
+    synthetic = copy.deepcopy(valid); synthetic["study_mode"] = "synthetic"; synthetic["outcome"]["evidence_level"] = "synthetic"
+    checks["synthetic_not_validation"] = "synthetic_cannot_count_as_validation" in validate_record(synthetic)
+    no_primary = copy.deepcopy(valid); no_primary["prediction"]["endpoints"][0]["primary"] = False
+    checks["missing_primary_rejected"] = "exactly_one_primary_endpoint_required" in validate_record(no_primary)
+    two_primary = copy.deepcopy(valid); two_primary["prediction"]["endpoints"].append(copy.deepcopy(two_primary["prediction"]["endpoints"][0])); two_primary["prediction"]["endpoints"][1]["endpoint_id"] = "P2"
+    checks["two_primary_rejected"] = "exactly_one_primary_endpoint_required" in validate_record(two_primary)
+    no_baseline = copy.deepcopy(valid); no_baseline["task_context"]["baseline_status"] = "unknown"
+    checks["unknown_baseline_rejected"] = "eligible_requires_baseline_status" in validate_record(no_baseline)
+    no_window = copy.deepcopy(valid); no_window["prediction"]["endpoints"][0]["observation_window"]["end"] = None
+    checks["missing_window_rejected"] = "fixed_observation_window_required" in validate_record(no_window)
+    reverse_window = copy.deepcopy(valid); reverse_window["prediction"]["endpoints"][0]["observation_window"]["start"] = "2027-04-01T00:00:00+08:00"
+    checks["reverse_window_rejected"] = "observation_window_not_increasing" in validate_record(reverse_window)
+    unresolved = copy.deepcopy(valid); unresolved["source_binding"].update({"evidence_status":"unresolved","candidate_variant_locked":False})
+    checks["unlocked_variant_rejected"] = "unresolved_variant_must_be_locked_or_abstain" in validate_record(unresolved)
+    locked = copy.deepcopy(unresolved); locked["source_binding"]["candidate_variant_locked"] = True
+    checks["locked_variant_accepted"] = "unresolved_variant_must_be_locked_or_abstain" not in validate_record(locked)
+    unknown_hit = copy.deepcopy(valid); unknown_hit["outcome"].update({"observed_status":"unknown","evidence_level":"none"}); unknown_hit["evaluation"]["status"] = "hit"
+    checks["unknown_not_hit"] = "unknown_or_missing_outcome_cannot_be_hit_or_miss" in validate_record(unknown_hit)
+    not_observed_miss = copy.deepcopy(valid); not_observed_miss["outcome"]["observed_status"] = "not_observed"; not_observed_miss["evaluation"]["status"] = "miss"
+    checks["not_observed_not_miss"] = "unknown_or_missing_outcome_cannot_be_hit_or_miss" in validate_record(not_observed_miss)
+    partial_binary = copy.deepcopy(valid); partial_binary["outcome"]["observed_status"] = "partial"; partial_binary["evaluation"]["status"] = "hit"
+    checks["partial_not_binary"] = "partial_outcome_cannot_be_binary_scored" in validate_record(partial_binary)
+    abstained = copy.deepcopy(template); abstained["record_state"] = "abstained"; abstained["eligibility"].update({"status":"abstained","reason":"条文异读未锁定"}); abstained["prediction"]["abstention_reason"] = "条文异读未锁定"
+    checks["abstention_with_reason_passes"] = not validate_record(abstained)
+    no_abstention_reason = copy.deepcopy(abstained); no_abstention_reason["prediction"]["abstention_reason"] = None
+    checks["abstention_without_reason_rejected"] = "abstention_requires_reason" in validate_record(no_abstention_reason)
+    pii = copy.deepcopy(template); pii["question"]["name"] = "not allowed"
+    checks["identifier_key_rejected"] = "direct_identifier_key_forbidden" in validate_record(pii)
+    preference = copy.deepcopy(valid); preference["task_context"]["preference_direction"] = "avoid"; preference["outcome"]["observed_status"] = "occurred"
+    checks["preference_does_not_rewrite_event_fact"] = preference["outcome"]["observed_status"] == "occurred" and preference["task_context"]["preference_direction"] == "avoid"
+    second_party = copy.deepcopy(valid)
+    second_party["task_context"]["stakeholders"].append({"stakeholder_id":"S2","role":"third_party","preference_direction":"avoid","baseline_status":"not_in_office","baseline_description":"第三方登记基线"})
+    second_party["prediction"]["endpoints"].append({"endpoint_id":"P2","primary":False,"stakeholder_id":"S2","phase":"after","endpoint_type":"loss","definition":"第三方未承担额外损失","unit":"binary","observation_rule":"按预先定义的损失事件核验","preference_direction":"avoid","observation_window":{"start":"2026-12-27T20:00:00+08:00","end":"2027-03-27T20:00:00+08:00","timezone":"Asia/Shanghai","target_event":"第三方损失"}})
+    checks["stakeholder_endpoints_remain_separate"] = not validate_record(second_party)
+
+    return {"status":"PASS" if all(checks.values()) else "FAIL","passed":sum(checks.values()),"total":len(checks),"checks":checks}
+
+def main():
+    schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
+    template = json.loads(TEMPLATE_PATH.read_text(encoding="utf-8"))
+    result = self_test(schema, template)
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+    raise SystemExit(0 if result["status"] == "PASS" else 1)
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,1115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/chinaneedM/meihua-yishu-research/blob/main/docs/PROSPECTIVE-CASE-RECORD-SCHEMA-B1034.json",
+  "title": "梅花易数前瞻观察记录 B1034",
+  "description": "匿名、事前冻结、可弃权的研究记录格式；不定义起卦算法、断卦规则或预测效度。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "record_id",
+    "study_mode",
+    "record_state",
+    "anonymized",
+    "consent_status",
+    "task_context",
+    "question",
+    "observation",
+    "calendar_representation",
+    "casting_input",
+    "chart",
+    "source_binding",
+    "prediction",
+    "eligibility",
+    "freeze",
+    "outcome",
+    "evaluation",
+    "audit_trail"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "meihua-prospective-case-record-b1034"
+    },
+    "record_id": {
+      "type": "string",
+      "pattern": "^MH-OBS-[A-Z0-9-]{4,32}$"
+    },
+    "study_mode": {
+      "enum": [
+        "prospective",
+        "retrospective",
+        "synthetic"
+      ]
+    },
+    "record_state": {
+      "enum": [
+        "draft",
+        "pre_registered",
+        "abstained",
+        "not_testable",
+        "outcome_recorded",
+        "adjudicated"
+      ]
+    },
+    "anonymized": {
+      "const": true
+    },
+    "consent_status": {
+      "enum": [
+        "pending",
+        "opt_in",
+        "synthetic_only",
+        "not_applicable_retrospective"
+      ]
+    },
+    "task_context": {
+      "$ref": "#/$defs/taskContext"
+    },
+    "question": {
+      "$ref": "#/$defs/question"
+    },
+    "observation": {
+      "$ref": "#/$defs/observation"
+    },
+    "calendar_representation": {
+      "$ref": "#/$defs/calendarRepresentation"
+    },
+    "casting_input": {
+      "$ref": "#/$defs/castingInput"
+    },
+    "chart": {
+      "$ref": "#/$defs/chart"
+    },
+    "source_binding": {
+      "$ref": "#/$defs/sourceBinding"
+    },
+    "prediction": {
+      "$ref": "#/$defs/prediction"
+    },
+    "eligibility": {
+      "$ref": "#/$defs/eligibility"
+    },
+    "freeze": {
+      "$ref": "#/$defs/freeze"
+    },
+    "outcome": {
+      "$ref": "#/$defs/outcome"
+    },
+    "evaluation": {
+      "$ref": "#/$defs/evaluation"
+    },
+    "audit_trail": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/auditEvent"
+      }
+    }
+  },
+  "$defs": {
+    "stakeholder": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "stakeholder_id",
+        "role",
+        "preference_direction",
+        "baseline_status",
+        "baseline_description"
+      ],
+      "properties": {
+        "stakeholder_id": {
+          "type": "string",
+          "pattern": "^S[0-9]{1,3}$"
+        },
+        "role": {
+          "enum": [
+            "querent",
+            "target",
+            "third_party",
+            "institution",
+            "teacher",
+            "other",
+            "unknown"
+          ]
+        },
+        "preference_direction": {
+          "enum": [
+            "seek",
+            "avoid",
+            "neutral",
+            "unknown"
+          ]
+        },
+        "baseline_status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "baseline_description": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "taskContext": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "task",
+        "task_subtype",
+        "querent_role",
+        "target_role",
+        "baseline_status",
+        "baseline_description",
+        "preference_direction",
+        "stakeholders",
+        "primary_stakeholder_id",
+        "target_scope"
+      ],
+      "properties": {
+        "task": {
+          "enum": [
+            "求名",
+            "入学",
+            "求谋",
+            "unknown"
+          ]
+        },
+        "task_subtype": {
+          "type": "string"
+        },
+        "querent_role": {
+          "type": "string"
+        },
+        "target_role": {
+          "type": "string"
+        },
+        "baseline_status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "baseline_description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "preference_direction": {
+          "enum": [
+            "seek",
+            "avoid",
+            "neutral",
+            "unknown"
+          ]
+        },
+        "stakeholders": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/stakeholder"
+          }
+        },
+        "primary_stakeholder_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "target_scope": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "anonymized_summary",
+        "target_event",
+        "success_definition",
+        "notes"
+      ],
+      "properties": {
+        "anonymized_summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target_event": {
+          "type": "string",
+          "minLength": 1
+        },
+        "success_definition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_type",
+        "observer_role",
+        "event_observed_at",
+        "first_observed_at",
+        "recorded_at",
+        "temporal_relation_to_casting",
+        "event_category",
+        "redacted_description"
+      ],
+      "properties": {
+        "source_type": {
+          "enum": [
+            "direct",
+            "documented",
+            "reported",
+            "environmental",
+            "historical",
+            "synthetic",
+            "unknown"
+          ]
+        },
+        "observer_role": {
+          "type": "string"
+        },
+        "event_observed_at": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "first_observed_at": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "recorded_at": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "temporal_relation_to_casting": {
+          "enum": [
+            "before_question",
+            "after_question_before_cast",
+            "during_cast",
+            "after_cast",
+            "unknown"
+          ]
+        },
+        "event_category": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "redacted_description": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "calendarRepresentation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "civil_datetime",
+        "iana_timezone",
+        "utc_offset",
+        "dst_status",
+        "calendar_system",
+        "civil_date",
+        "lunar_date",
+        "calendar_source",
+        "day_boundary_policy",
+        "reference_person",
+        "location_precision"
+      ],
+      "properties": {
+        "civil_datetime": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "iana_timezone": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "utc_offset": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "dst_status": {
+          "enum": [
+            "yes",
+            "no",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "calendar_system": {
+          "enum": [
+            "gregorian",
+            "traditional_chinese",
+            "other",
+            "unknown"
+          ]
+        },
+        "civil_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "lunar_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "calendar_source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "day_boundary_policy": {
+          "enum": [
+            "civil_midnight",
+            "zi_hour",
+            "other",
+            "unknown"
+          ]
+        },
+        "reference_person": {
+          "type": "string"
+        },
+        "location_precision": {
+          "enum": [
+            "country_region",
+            "city",
+            "unknown",
+            "not_recorded"
+          ]
+        }
+      }
+    },
+    "castingInput": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "method",
+        "method_version",
+        "time_input_policy",
+        "mapping_policy_id",
+        "raw_inputs"
+      ],
+      "properties": {
+        "method": {
+          "enum": [
+            "date_time",
+            "number",
+            "object",
+            "sound",
+            "character",
+            "mixed",
+            "unknown"
+          ]
+        },
+        "method_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "time_input_policy": {
+          "enum": [
+            "civil_clock",
+            "local_mean_solar",
+            "apparent_solar",
+            "remote_target_clock",
+            "other",
+            "unknown"
+          ]
+        },
+        "mapping_policy_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "raw_inputs": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "date_time_input",
+            "number_inputs",
+            "character_input",
+            "sound_category",
+            "object_category"
+          ],
+          "properties": {
+            "date_time_input": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "number_inputs": {
+              "type": "array",
+              "items": {
+                "type": [
+                  "number",
+                  "string"
+                ]
+              }
+            },
+            "character_input": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "maxLength": 8
+            },
+            "sound_category": {
+              "enum": [
+                "human_voice",
+                "animal_call",
+                "environmental_sound",
+                "musical_sound",
+                "other",
+                "unknown",
+                null
+              ]
+            },
+            "object_category": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "maxLength": 80
+            }
+          }
+        }
+      }
+    },
+    "chart": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "main_hexagram",
+        "body_trigram",
+        "use_trigram",
+        "moving_line",
+        "mutual_body_trigram",
+        "mutual_use_trigram",
+        "changed_hexagram",
+        "calculation_trace",
+        "chart_frozen_at"
+      ],
+      "properties": {
+        "main_hexagram": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "body_trigram": {
+          "enum": [
+            "乾",
+            "兑",
+            "兌",
+            "离",
+            "離",
+            "震",
+            "巽",
+            "坎",
+            "艮",
+            "坤",
+            null
+          ]
+        },
+        "use_trigram": {
+          "enum": [
+            "乾",
+            "兑",
+            "兌",
+            "离",
+            "離",
+            "震",
+            "巽",
+            "坎",
+            "艮",
+            "坤",
+            null
+          ]
+        },
+        "moving_line": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 6
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mutual_body_trigram": {
+          "enum": [
+            "乾",
+            "兑",
+            "兌",
+            "离",
+            "離",
+            "震",
+            "巽",
+            "坎",
+            "艮",
+            "坤",
+            null
+          ]
+        },
+        "mutual_use_trigram": {
+          "enum": [
+            "乾",
+            "兑",
+            "兌",
+            "离",
+            "離",
+            "震",
+            "巽",
+            "坎",
+            "艮",
+            "坤",
+            null
+          ]
+        },
+        "changed_hexagram": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "calculation_trace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "chart_frozen_at": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "sourceBinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_id",
+        "witness_id",
+        "audit_id",
+        "clause_id",
+        "reading_variant_id",
+        "evidence_status",
+        "candidate_variant_locked"
+      ],
+      "properties": {
+        "source_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "witness_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "audit_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "clause_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reading_variant_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence_status": {
+          "enum": [
+            "verified_original_page",
+            "inherited_original_page",
+            "transcription_only",
+            "unresolved",
+            "user_defined"
+          ]
+        },
+        "candidate_variant_locked": {
+          "type": "boolean"
+        }
+      }
+    },
+    "endpointWindow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start",
+        "end",
+        "timezone",
+        "target_event"
+      ],
+      "properties": {
+        "start": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "end": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "timezone": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "target_event": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "endpoint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "endpoint_id",
+        "primary",
+        "stakeholder_id",
+        "phase",
+        "endpoint_type",
+        "definition",
+        "unit",
+        "observation_rule",
+        "preference_direction",
+        "observation_window"
+      ],
+      "properties": {
+        "endpoint_id": {
+          "type": "string",
+          "pattern": "^P[0-9]{1,2}$"
+        },
+        "primary": {
+          "type": "boolean"
+        },
+        "stakeholder_id": {
+          "type": "string",
+          "pattern": "^S[0-9]{1,3}$"
+        },
+        "phase": {
+          "enum": [
+            "before",
+            "during",
+            "after",
+            "whole",
+            "unknown"
+          ]
+        },
+        "endpoint_type": {
+          "enum": [
+            "occurrence",
+            "timing",
+            "quantity",
+            "quality",
+            "loss",
+            "effort",
+            "satisfaction",
+            "status",
+            "location",
+            "other"
+          ]
+        },
+        "definition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "observation_rule": {
+          "type": "string",
+          "minLength": 1
+        },
+        "preference_direction": {
+          "enum": [
+            "seek",
+            "avoid",
+            "neutral",
+            "unknown"
+          ]
+        },
+        "observation_window": {
+          "$ref": "#/$defs/endpointWindow"
+        }
+      }
+    },
+    "prediction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "endpoints",
+        "expected_status",
+        "literal_modality",
+        "prediction_text",
+        "abstention_reason"
+      ],
+      "properties": {
+        "endpoints": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/endpoint"
+          }
+        },
+        "expected_status": {
+          "enum": [
+            "occurs",
+            "not_occurs",
+            "partial",
+            "unknown"
+          ]
+        },
+        "literal_modality": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "prediction_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "abstention_reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "eligibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "reason"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "eligible",
+            "abstained",
+            "not_testable",
+            "retrospective_only"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "freeze": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "registered_at",
+        "frozen_at",
+        "payload_sha256",
+        "hash_algorithm",
+        "canonicalization"
+      ],
+      "properties": {
+        "registered_at": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "frozen_at": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "payload_sha256": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "hash_algorithm": {
+          "const": "SHA-256"
+        },
+        "canonicalization": {
+          "const": "UTF-8 JSON, sorted keys, compact separators; exclude outcome/evaluation/audit_trail"
+        }
+      }
+    },
+    "outcome": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "observed_status",
+        "observed_at",
+        "actual_value",
+        "unit",
+        "evidence_level",
+        "evidence_reference",
+        "followup_cutoff",
+        "missingness_reason"
+      ],
+      "properties": {
+        "observed_status": {
+          "enum": [
+            "pending",
+            "occurred",
+            "not_occurred",
+            "partial",
+            "unknown",
+            "not_observed",
+            "censored"
+          ]
+        },
+        "observed_at": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "actual_value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence_level": {
+          "enum": [
+            "self_report",
+            "documented",
+            "independently_verified",
+            "synthetic",
+            "none"
+          ]
+        },
+        "evidence_reference": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "followup_cutoff": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "missingness_reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "evaluation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "evaluated_at",
+        "reviewer_blinded_to_prediction",
+        "rationale"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "pending",
+            "hit",
+            "miss",
+            "partial",
+            "unknown",
+            "abstained",
+            "not_testable",
+            "not_scored"
+          ]
+        },
+        "evaluated_at": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reviewer_blinded_to_prediction": {
+          "oneOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rationale": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "auditEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "at",
+        "action",
+        "reason",
+        "previous_hash"
+      ],
+      "properties": {
+        "at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "action": {
+          "enum": [
+            "create",
+            "freeze",
+            "outcome_update",
+            "adjudication",
+            "correction"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "previous_hash": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}
