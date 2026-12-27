@@ -32,7 +32,7 @@ endpoint = S["$defs"]["endpoint"]["properties"]
 outcome = S["$defs"]["outcome"]["properties"]
 observation = S["$defs"]["observation"]["properties"]
 
-test("schema_version_unchanged", S["schema"] == "meihua-prospective-case-record-b1034")
+test("schema_version_unchanged", E["versioning"]["record_schema_version_unchanged"] == "meihua-prospective-case-record-b1034")
 test("schema_has_no_new_proposal_fields", not {"time_use_roles","time_expression_form","house_origin_event_kind"}.intersection(anchor_def))
 test("legacy_template_unchanged", "time_anchors" not in P or "observation_selection" not in P["casting_input"])
 test("legacy_record_no_migration", A["compatibility"]["old_b1034_records_without_proposed_fields"] == "remain valid; no migration")
