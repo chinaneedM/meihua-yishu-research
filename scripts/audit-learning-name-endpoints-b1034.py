@@ -15,84 +15,41 @@ TEMPLATE_PATH = ROOT / "docs" / "PROSPECTIVE-CASE-RECORD-TEMPLATE-B1034.json"
 TASKS = {"求名", "入学", "求谋"}
 FORBIDDEN_KEYS = {"name", "client_name", "phone", "address", "id_number", "account_number", "email", "passport"}
 
-def parse_dt(value):
-    if not isinstance(value, str):
-        raise ValueError("datetime must be text")
-    return datetime.fromisoformat(value.replace("Z", "+00:00"))
-
-def walk_keys(value):
-    if isinstance(value, dict):
-        for key, child in value.items():
-            yield key
-            yield from walk_keys(child)
-    elif isinstance(value, list):
-        for child in value:
-            yield from walk_keys(child)
-
-def freeze_payload(record):
-    excluded = {"record_state", "freeze", "outcome", "evaluation", "audit_trail"}
-    return {key: value for key, value in record.items() if key not in excluded}
-
-def canonical_digest(value):
-    encoded = json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
-    return hashlib.sha256(encoded).hexdigest()
-
-def freeze_digest(record):
-    return canonical_digest(freeze_payload(record))
-
-def audit_event_digest(event):
-    payload = {key: value for key, value in event.items() if key != "event_hash"}
-    return canonical_digest(payload)
-
-def valid_audit_chain(events):
-    previous = None
-    for event in events:
-        if event.get("previous_hash") != previous:
-            return False
-        if event.get("event_hash") != audit_event_digest(event):
-            return False
-        previous = event["event_hash"]
-    return True
-
-def timezone_errors(calendar):
-    errors = []
-    value = calendar.get("civil_datetime")
-    zone_name = calendar.get("iana_timezone")
-    if not value or not zone_name:
-        return errors
-    try:
-        parsed = parse_dt(value)
-        zone = ZoneInfo(zone_name)
-        naive = parsed.replace(tzinfo=None)
-        candidates = []
-        for fold in (0, 1):
-            candidate = naive.replace(tzinfo=zone, fold=fold)
-            round_trip = candidate.astimezone(timezone.utc).astimezone(zone).replace(tzinfo=None)
-            if round_trip == naive:
-                instant = candidate.astimezone(timezone.utc)
-                if instant not in candidates:
-                    candidates.append(instant)
-        if not candidates:
-            errors.append("nonexistent_local_datetime")
-            return errors
-        fold = calendar.get("dst_fold")
-        if len(candidates) > 1 and fold not in (0, 1):
-            errors.append("ambiguous_local_datetime_requires_fold")
-            return errors
-        selected = naive.replace(tzinfo=zone, fold=fold if fold in (0, 1) else 0)
-        if selected.utcoffset() != parsed.utcoffset():
-            errors.append("timezone_offset_mismatch")
-        offset = selected.strftime("%z")
-        normalized = offset[:3] + ":" + offset[3:] if offset else None
-        if calendar.get("utc_offset") and normalized != calendar.get("utc_offset"):
-            errors.append("calendar_utc_offset_mismatch")
-    except ZoneInfoNotFoundError:
-        errors.append("unknown_iana_timezone")
-    except (TypeError, ValueError, OverflowError):
-        errors.append("invalid_calendar_datetime")
-    return errors
-
-def validate_record(record):
+ANCHOR_TYPES = {
+    "event_occurrence","first_observed","question_formed","casting_started","object_birth",
+    "object_purchase","house_construction_start","tree_planting","object_completed_or_placed",
+    "message_sent","message_received","target_event","result_first_known","recorded","other","unknown"
+}
+ANCHOR_PRECISIONS = {
+    "year","month","day","hour","minute","second","season_and_hour","relative_horizon",
+    "interval","approximate","unknown"
+}
+ANCHOR_CALENDAR_BASES = {
+    "traditional_lunisolar","sexagenary_label","seasonal_phrase","gregorian_civil","other","unknown"
+}
+ANCHOR_REFERENCE_ROLES = {
+    "querent","observer","target","object","event_location","sender","receiver","record_keeper","unknown"
+}
+ANCHOR_EVIDENCE_STATUSES = {
+    "original_page_explicit","inherited_original_page","modern_transcription","documented",
+    "reported","inferred","unknown"
+}
+ANCHOR_REQUIRED_FIELDS = {
+    "anchor_id","anchor_type","raw_time_text","precision","reference_role","evidence_status"
+}
+ANCHOR_ALLOWED_FIELDS = ANCHOR_REQUIRED_FIELDS | {
+    "normalized_local_datetime","calendar_basis","iana_timezone","utc_offset","dst_fold","source_ref"
+}
+LOCAL_TIME_FORMATS = {
+    "year": (r"^\d{4}$", "%Y"),
+    "month": (r"^\d{4}-\d{2}$", "%Y-%m"),
+    "day": (r"^\d{4}-\d{2}-\d{2}$", "%Y-%m-%d"),
+    "hour": (r"^\d{4}-\d{2}-\d{2}T\d{2}$", "%Y-%m-%dT%H"),
+    "minute": (r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$", "%Y-%m-%dT%H:%M"),
+    "second": (r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}$", "%Y-%m-%dT%H:%M:%S")
+}
+ANCHOR_TIME_PRECISIONS = {"hour","minute","second"}
+NON_INPUT_def validate_record(record):
     errors = []
     required = ("schema_version","record_id","study_mode","record_state","anonymized","consent_status",
                 "task_context","question","observation","calendar_representation","casting_input","chart",
@@ -106,6 +63,7 @@ def validate_record(record):
         errors.append("record_must_be_anonymized")
     if FORBIDDEN_KEYS & set(walk_keys(record)):
         errors.append("direct_identifier_key_forbidden")
+    errors.extend(validate_time_anchors(record))
 
     mode = record["study_mode"]
     state = record["record_state"]

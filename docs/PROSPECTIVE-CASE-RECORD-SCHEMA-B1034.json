@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/chinaneedM/meihua-yishu-research/blob/main/docs/PROSPECTIVE-CASE-RECORD-SCHEMA-B1034.json",
   "title": "梅花易数前瞻观察记录 B1034",
-  "description": "匿名、事前冻结、可弃权的研究记录格式；不定义起卦算法、断卦规则或预测效度。",
+  "description": "匿名、事前冻结、可弃权的研究记录格式；不定义起卦算法、断卦规则或预测效度。B1038增加可选多时间锚点字段，旧记录无需迁移。",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -103,6 +103,14 @@
       "items": {
         "$ref": "#/$defs/auditEvent"
       }
+    },
+    "time_anchors": {
+      "type": "array",
+      "maxItems": 32,
+      "items": {
+        "$ref": "#/$defs/timeAnchor"
+      },
+      "description": "可选的多时间角色记录；仅用于区分事件、观察、起念、起卦、对象起源、目标与知悉等时间，不自动成为起卦输入。"
     }
   },
   "$defs": {
@@ -547,6 +555,16 @@
               "maxLength": 80
             }
           }
+        },
+        "selected_time_anchor_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "maxItems": 32,
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,31}$"
+          },
+          "description": "可选；仅列出实际进入起卦数值映射的time_anchors.anchor_id。非时间法可为空数组。"
         }
       }
     },
@@ -1163,6 +1181,181 @@
           "pattern": "^[a-f0-9]{64}$"
         }
       }
+    },
+    "timeAnchor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "anchor_id",
+        "anchor_type",
+        "raw_time_text",
+        "precision",
+        "reference_role",
+        "evidence_status"
+      ],
+      "properties": {
+        "anchor_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,31}$",
+          "description": "记录内唯一、稳定的锚点标识。"
+        },
+        "anchor_type": {
+          "enum": [
+            "event_occurrence",
+            "first_observed",
+            "question_formed",
+            "casting_started",
+            "object_birth",
+            "object_purchase",
+            "house_construction_start",
+            "tree_planting",
+            "object_completed_or_placed",
+            "message_sent",
+            "message_received",
+            "target_event",
+            "result_first_known",
+            "recorded",
+            "other",
+            "unknown"
+          ]
+        },
+        "raw_time_text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "description": "逐字保留原始时间表达；不补足缺失年月日时。"
+        },
+        "normalized_local_datetime": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 19,
+          "description": "可可靠标准化时使用项目定义的部分公历本地墙上时刻格式：YYYY、YYYY-MM、YYYY-MM-DD、YYYY-MM-DDTHH、YYYY-MM-DDTHH:MM或YYYY-MM-DDTHH:MM:SS；不带Z或UTC偏移，不是UTC瞬间。无法可靠换算时为null。"
+        },
+        "precision": {
+          "enum": [
+            "year",
+            "month",
+            "day",
+            "hour",
+            "minute",
+            "second",
+            "season_and_hour",
+            "relative_horizon",
+            "interval",
+            "approximate",
+            "unknown"
+          ]
+        },
+        "calendar_basis": {
+          "enum": [
+            "traditional_lunisolar",
+            "sexagenary_label",
+            "seasonal_phrase",
+            "gregorian_civil",
+            "other",
+            "unknown"
+          ],
+          "description": "raw_time_text所依据的历法/时间表达类别；不代表自动完成历法转换。"
+        },
+        "reference_role": {
+          "enum": [
+            "querent",
+            "observer",
+            "target",
+            "object",
+            "event_location",
+            "sender",
+            "receiver",
+            "record_keeper",
+            "unknown"
+          ]
+        },
+        "iana_timezone": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 80
+        },
+        "utc_offset": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^(Z|[+-](?:0[0-9]|1[0-4]):[0-5][0-9])$",
+          "description": "仅在精确时刻有依据时填写；需与IANA时区相容。"
+        },
+        "dst_fold": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "enum": [
+                0,
+                1
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "仅用于IANA时区重复的民用钟面时刻。"
+        },
+        "evidence_status": {
+          "enum": [
+            "original_page_explicit",
+            "inherited_original_page",
+            "modern_transcription",
+            "documented",
+            "reported",
+            "inferred",
+            "unknown"
+          ]
+        },
+        "source_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 160,
+          "description": "可复核的来源/页位引用；合成夹具明确标为synthetic。"
+        }
+      }
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "required": [
+          "time_anchors"
+        ]
+      },
+      "then": {
+        "properties": {
+          "casting_input": {
+            "required": [
+              "selected_time_anchor_ids"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "casting_input": {
+            "required": [
+              "selected_time_anchor_ids"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "time_anchors"
+        ]
+      }
+    }
+  ]
 }

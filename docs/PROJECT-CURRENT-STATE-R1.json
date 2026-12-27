@@ -2382,9 +2382,15 @@
     "docs/batches/B1037-TIME-ANCHOR-CASE-COLLATION.md",
     "docs/PROSPECTIVE-TIME-ANCHOR-FIELD-PROPOSAL-B1037.json",
     "scripts/audit-time-anchor-case-collation-b1037.py",
-    ".github/workflows/time-anchor-case-collation-b1037.yml"
+    ".github/workflows/time-anchor-case-collation-b1037.yml",
+    "docs/PROSPECTIVE-TIME-ANCHOR-EXTENSION-B1038.json",
+    "docs/PROSPECTIVE-TIME-ANCHOR-TESTS-B1038.json",
+    "docs/batches/B1038-PROSPECTIVE-TIME-ANCHOR-COMPATIBILITY-PROTOTYPE.md",
+    "scripts/audit-prospective-time-anchors-b1038.py",
+    ".github/workflows/prospective-time-anchors-b1038.yml",
+    "docs/PROSPECTIVE-TIME-ANCHOR-COMPATIBILITY-AUDIT-B1038.json"
   ],
-  "next": "B1037完成具体时间锚点的跨见证对校：观梅、牡丹、夜扣门及今日动静对照，连同动物初生/初次置买、屋宅初创、树木初植、器物置成规则。庆应写本物理10、12–16、18–19页在本轮重新目验；NDL N10–19与九州Q11–20沿用B958/B960既有原图及字节校验，不计新增覆盖。明确对象起源时点、事象/观察/问卦输入和应期不可互换；观梅完整日期不能补入庆应本，动物出生与置买的时间粒度不同。提出B1034可选time_anchors数组及selected_time_anchor_ids的向后兼容增补建议；不修改现行Schema、不做预测效验、不改排盘软件。 B1038把B1037提出的time_anchors最小扩展做向后兼容原型：定义原始时间文字、标准化时间、精度、历法标签、参照角色、证据等级和所选输入锚点；用合成夹具验证动物出生/置买、静物初创/置成、声音占、远程发送/接收、观梅/牡丹响应期限等多锚点记录。保留B1034旧记录零迁移也能读取；不选定民用标准时/地方平太阳时/地方真太阳时，不做真实预测效验，不解冻软件。",
+  "next": "B1038完成梅花易数多时间锚点的向后兼容记录原型：B1034新增可选time_anchors与selected_time_anchor_ids，保留旧模板和旧记录零迁移；46项合成断言覆盖对象起源、声音、远程消息、观梅/牡丹时间角色、精度、时区/DST、输入选择与冻结哈希。未指定唯一时基、未采真实个案、未做预测效验或修改排盘软件。 B1039将B1038原型逐项回接B1036/B1037的原典方法与占例，做方法级锚点映射审计：哪些时间只作叙事/观察/对象起源/应期，哪些在特定方法下真正进入取数；检查anchor_type是否有遗漏并保留不确定项。不裁定民用标准时/地方平太阳时/地方真太阳时，不新增预测规则，不做前瞻效验。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2470,62 +2476,35 @@
     }
   },
   "last_batch": {
-    "id": "B1037",
-    "kind": "historical_time_anchor_case_collation",
-    "public_audit": "docs/MEIHUA-TIME-ANCHOR-CASE-COLLATION-B1037.json",
+    "id": "B1038",
+    "kind": "prospective_time_anchor_compatibility_prototype",
+    "public_audit": "docs/PROSPECTIVE-TIME-ANCHOR-COMPATIBILITY-AUDIT-B1038.json",
+    "test_manifest": "docs/PROSPECTIVE-TIME-ANCHOR-TESTS-B1038.json",
     "new_sources": 0,
-    "updated_sources": 5,
+    "updated_sources": 0,
     "new_questions": 0,
-    "updated_questions": 5,
+    "updated_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "reopened_existing_keio_pages": [
-      10,
-      12,
-      13,
-      14,
-      15,
-      16,
-      18,
-      19
+    "synthetic_tests": 46,
+    "validation_checks": 46,
+    "schema_fields_added": [
+      "time_anchors",
+      "casting_input.selected_time_anchor_ids"
     ],
-    "inherited_ndl_pages": [
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19
-    ],
-    "inherited_kyushu_pages": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20
-    ],
-    "schema_field_proposal_only": true,
-    "existing_b1034_schema_modified": false,
-    "validation_checks": 26,
-    "real_case_data_collected": false,
+    "schema_version_unchanged": true,
+    "legacy_records_migrated": 0,
+    "legacy_template_unchanged": true,
+    "existing_b1034_schema_modified": true,
     "private_manuscript_read": false,
+    "real_case_data_collected": false,
     "personal_data_collected": false,
     "production_software_changed": false,
-    "ci": "query exact main commit actions; no future pass claim",
-    "validation_data_correction": "Corrected one truncated inherited Keio K18 image SHA-256 in audit manifest; underlying source image unchanged."
+    "ci": "query exact main commit actions; no future pass claim"
   },
   "execution_policy": {
     "version": "R1",
@@ -2536,7 +2515,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B993 掌中指南知之例题设水姓而实加木八，三本同见。卷五年月日时假例以三十一取谦初，断语另看世应。",
+    "current_research_anchor": "B1038多时间锚点记录原型已落地为可选扩展；旧记录零迁移，时基仍开放，下一步回接原典方法审计。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -4075,6 +4054,12 @@
         "audit": "docs/MEIHUA-TIME-ANCHOR-CASE-COLLATION-B1037.json",
         "active_sha256": "ffb3ec1f3c601863a85de02ab9e93dbbc0cd1514e0cf8009574457a4cd53e05e",
         "audit_sha256": "c1c82ed33c15ef3a2c4331be129b75e79ec1410138e01e7c359f903d4aa0619f"
+      },
+      {
+        "batch": "B1038",
+        "audit": "docs/PROSPECTIVE-TIME-ANCHOR-COMPATIBILITY-AUDIT-B1038.json",
+        "active_sha256": "0cf2e325c6b73a42b1eac5d180083c23603da0d4d07c030bfe04ee25551232b4",
+        "audit_sha256": "90aea6c33b5d726e7e105df75bb99a59053b0873cd065a1c83fa4415342fcff1"
       }
     ]
   }

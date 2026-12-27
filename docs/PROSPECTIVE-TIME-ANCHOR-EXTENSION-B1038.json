@@ -1,0 +1,316 @@
+{
+  "schema": "meihua-prospective-time-anchor-extension-r1",
+  "batch": "B1038",
+  "status": "implemented_optional_backward_compatible_extension",
+  "applies_to": "docs/PROSPECTIVE-CASE-RECORD-SCHEMA-B1034.json",
+  "versioning": {
+    "record_schema_version_unchanged": "meihua-prospective-case-record-b1034",
+    "reason": "B1038只增加可选字段；旧记录缺少两个字段仍符合原记录结构，无迁移。",
+    "legacy_template_unchanged": true
+  },
+  "schema_fragment": {
+    "top_level_time_anchors": {
+      "type": "array",
+      "maxItems": 32,
+      "items": {
+        "$ref": "#/$defs/timeAnchor"
+      },
+      "description": "可选的多时间角色记录；仅用于区分事件、观察、起念、起卦、对象起源、目标与知悉等时间，不自动成为起卦输入。"
+    },
+    "casting_input_selected_time_anchor_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "maxItems": 32,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,31}$"
+      },
+      "description": "可选；仅列出实际进入起卦数值映射的time_anchors.anchor_id。非时间法可为空数组。"
+    },
+    "time_anchor_definition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "anchor_id",
+        "anchor_type",
+        "raw_time_text",
+        "precision",
+        "reference_role",
+        "evidence_status"
+      ],
+      "properties": {
+        "anchor_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,31}$",
+          "description": "记录内唯一、稳定的锚点标识。"
+        },
+        "anchor_type": {
+          "enum": [
+            "event_occurrence",
+            "first_observed",
+            "question_formed",
+            "casting_started",
+            "object_birth",
+            "object_purchase",
+            "house_construction_start",
+            "tree_planting",
+            "object_completed_or_placed",
+            "message_sent",
+            "message_received",
+            "target_event",
+            "result_first_known",
+            "recorded",
+            "other",
+            "unknown"
+          ]
+        },
+        "raw_time_text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "description": "逐字保留原始时间表达；不补足缺失年月日时。"
+        },
+        "normalized_local_datetime": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 19,
+          "description": "可可靠标准化时使用项目定义的部分公历本地墙上时刻格式：YYYY、YYYY-MM、YYYY-MM-DD、YYYY-MM-DDTHH、YYYY-MM-DDTHH:MM或YYYY-MM-DDTHH:MM:SS；不带Z或UTC偏移，不是UTC瞬间。无法可靠换算时为null。"
+        },
+        "precision": {
+          "enum": [
+            "year",
+            "month",
+            "day",
+            "hour",
+            "minute",
+            "second",
+            "season_and_hour",
+            "relative_horizon",
+            "interval",
+            "approximate",
+            "unknown"
+          ]
+        },
+        "calendar_basis": {
+          "enum": [
+            "traditional_lunisolar",
+            "sexagenary_label",
+            "seasonal_phrase",
+            "gregorian_civil",
+            "other",
+            "unknown"
+          ],
+          "description": "raw_time_text所依据的历法/时间表达类别；不代表自动完成历法转换。"
+        },
+        "reference_role": {
+          "enum": [
+            "querent",
+            "observer",
+            "target",
+            "object",
+            "event_location",
+            "sender",
+            "receiver",
+            "record_keeper",
+            "unknown"
+          ]
+        },
+        "iana_timezone": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 80
+        },
+        "utc_offset": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^(Z|[+-](?:0[0-9]|1[0-4]):[0-5][0-9])$",
+          "description": "仅在精确时刻有依据时填写；需与IANA时区相容。"
+        },
+        "dst_fold": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "enum": [
+                0,
+                1
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "仅用于IANA时区重复的民用钟面时刻。"
+        },
+        "evidence_status": {
+          "enum": [
+            "original_page_explicit",
+            "inherited_original_page",
+            "modern_transcription",
+            "documented",
+            "reported",
+            "inferred",
+            "unknown"
+          ]
+        },
+        "source_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 160,
+          "description": "可复核的来源/页位引用；合成夹具明确标为synthetic。"
+        }
+      }
+    },
+    "cross_field_pairing": [
+      {
+        "if": {
+          "required": [
+            "time_anchors"
+          ]
+        },
+        "then": {
+          "properties": {
+            "casting_input": {
+              "required": [
+                "selected_time_anchor_ids"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "casting_input": {
+              "required": [
+                "selected_time_anchor_ids"
+              ]
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "time_anchors"
+          ]
+        }
+      }
+    ]
+  },
+  "semantics": {
+    "time_anchors": "记录一个案例中不同角色的时间锚点；记录存在不等于该时间进入起卦计算。",
+    "selected_time_anchor_ids": "只列出实际进入起卦数值映射的锚点；非时间法可为空数组。",
+    "raw_time_text": "原始文字不可覆盖或补齐。",
+    "normalized_local_datetime": "仅当可可靠换算时填写；项目自定义部分公历本地墙上时刻表示，不带Z或UTC偏移，不等同UTC瞬间。格式由precision约束。",
+    "calendar_basis": "说明原始时间文字的历法/表达类别；若完成标准化，仍保留原始历法类别。",
+    "iana_timezone_utc_offset_dst_fold": "均为可选证据字段；不因地点或现代默认值猜测时区、偏移或夏令时。"
+  },
+  "precision_formats": {
+    "year": "YYYY",
+    "month": "YYYY-MM",
+    "day": "YYYY-MM-DD",
+    "hour": "YYYY-MM-DDTHH",
+    "minute": "YYYY-MM-DDTHH:MM",
+    "second": "YYYY-MM-DDTHH:MM:SS",
+    "season_and_hour": "保留raw_time_text；normalized_local_datetime为null",
+    "relative_horizon": "保留相对期限原文；normalized_local_datetime为null",
+    "interval": "保留区间原文；normalized_local_datetime为null",
+    "approximate": "保留近似原文；normalized_local_datetime为null",
+    "unknown": "保留原文；normalized_local_datetime为null"
+  },
+  "anchor_types": [
+    "event_occurrence",
+    "first_observed",
+    "question_formed",
+    "casting_started",
+    "object_birth",
+    "object_purchase",
+    "house_construction_start",
+    "tree_planting",
+    "object_completed_or_placed",
+    "message_sent",
+    "message_received",
+    "target_event",
+    "result_first_known",
+    "recorded",
+    "other",
+    "unknown"
+  ],
+  "precision_values": [
+    "year",
+    "month",
+    "day",
+    "hour",
+    "minute",
+    "second",
+    "season_and_hour",
+    "relative_horizon",
+    "interval",
+    "approximate",
+    "unknown"
+  ],
+  "calendar_basis_values": [
+    "traditional_lunisolar",
+    "sexagenary_label",
+    "seasonal_phrase",
+    "gregorian_civil",
+    "other",
+    "unknown"
+  ],
+  "reference_role_values": [
+    "querent",
+    "observer",
+    "target",
+    "object",
+    "event_location",
+    "sender",
+    "receiver",
+    "record_keeper",
+    "unknown"
+  ],
+  "evidence_status_values": [
+    "original_page_explicit",
+    "inherited_original_page",
+    "modern_transcription",
+    "documented",
+    "reported",
+    "inferred",
+    "unknown"
+  ],
+  "validation_rules": [
+    "time_anchors与casting_input.selected_time_anchor_ids必须同时出现或同时缺省。",
+    "anchor_id在同一记录内唯一；selected_time_anchor_ids必须唯一且引用已存在锚点。",
+    "selected_time_anchor_ids非空时必须提供mapping_policy_id。",
+    "date_time方法在使用新扩展时必须至少选择一个时间锚点；非时间方法允许空选择。",
+    "target_event、result_first_known、recorded不得作为起卦输入锚点。",
+    "normalized_local_datetime必须与precision匹配并通过公历日期/时间有效性检查。",
+    "normalized_local_datetime非空时必须给出非unknown的calendar_basis；该字段描述原始时间文字依据。",
+    "utc_offset仅可用于hour/minute/second精度；IANA时区重复时刻必须明确dst_fold，跳时不存在的本地时刻拒绝。",
+    "time_anchors和selected_time_anchor_ids进入B1034冻结载荷；冻结后修改会导致哈希失配。"
+  ],
+  "compatibility": {
+    "old_record_without_both_fields": "PASS; no migration",
+    "old_template_without_both_fields": "PASS; unchanged",
+    "new_record_with_empty_arrays": "PASS for non-date_time methods",
+    "new_record_with_selected_anchors": "PASS when IDs, mapping policy and time representation validate",
+    "migrations_performed": 0
+  },
+  "design_boundaries": [
+    "不选择民用标准时、地方平太阳时或地方真太阳时为默认。",
+    "不裁定官颁历日、地方历日或独立重算历日的唯一优先级。",
+    "不把原文季节词、干支年或相对期限强行转换成完整公历时刻。",
+    "不将发送、接收、观察、起念、对象起源与目标事件自动合并。",
+    "本原型是研究记录层，不修改起卦算法、排盘软件或断法。"
+  ],
+  "external_design_reference": {
+    "json_schema": "https://json-schema.org/draft/2020-12/json-schema-validation#section-7.3.1",
+    "note": "JSON Schema date-time遵循RFC3339完整日期时间表示并要求时区偏移；本项目的部分本地时间字段因此不标注format=date-time。"
+  },
+  "audit_file": "docs/PROSPECTIVE-TIME-ANCHOR-COMPATIBILITY-AUDIT-B1038.json"
+}
