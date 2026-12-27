@@ -2181,9 +2181,11 @@
     "docs/batches/B964-KOREAN-CASTING-SEASON-AND-TIMING.md",
     "docs/LEAP-MONTH-AND-SEASON-COMMENTARIES-B965.json",
     "docs/batches/B965-LEAP-MONTH-AND-SEASON-COMMENTARIES.md",
-    "scripts/audit-leap-and-hour-controls-b965.py"
+    "scripts/audit-leap-and-hour-controls-b965.py",
+    "docs/CLOCK-BOUNDARY-AND-SOLAR-CALENDAR-EXAMPLES-B966.json",
+    "docs/batches/B966-CLOCK-BOUNDARY-AND-SOLAR-CALENDAR-EXAMPLES.md"
   ],
-  "next": "B965 东北大学贞享三年《諺解大全》闰从本月，年时用支、月日直数。两处四季之用，小注明释土用。《評註》也明本月、土用。分击鼓数、钟数和起卦时数，未定节界。 B966 复核1922《即座考》阳历起算、阴历月支及19时、10时例，把注家选择和日时边界区分开。随后用各本牡丹及笔记交叉核地点与午时回报。保留B965小月晦日、土用起止、B964疑字、B963及历次未决，四P0开放，软件冻结。",
+  "next": "B966 1922《即座考》明确可择历并固定。阳历三月十五19时仍取酉十，渐三，若取戌则观四且体用改变。另一10时巳六例同页六四/九四冲突。仅定示例点，19时后首个戌分仍有60个模型候选。 B967 对读牡丹卯时起数、午时推断和事后时词。核两日注与即座考、四库本嬾真子与山堂肆考、墨莊漫錄实物、司马光园记及邵雍唱和的地点边界，回到梅花时基并验收。保留B966时界、B965土用、B964至历次未决，四P0开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2269,16 +2271,16 @@
     }
   },
   "last_batch": {
-    "id": "B965",
-    "kind": "leap_month_and_season_commentaries",
-    "public_audit": "docs/LEAP-MONTH-AND-SEASON-COMMENTARIES-B965.json",
+    "id": "B966",
+    "kind": "clock_boundary_and_solar_calendar_examples",
+    "public_audit": "docs/CLOCK-BOUNDARY-AND-SOLAR-CALENDAR-EXAMPLES-B966.json",
     "new_sources": 0,
-    "updated_sources": 2,
+    "updated_sources": 1,
     "new_questions": 0,
-    "updated_questions": 6,
+    "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 17,
+    "new_page_coverage": 6,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "ndl_cumulative_unique_canvases": 47,
@@ -2286,7 +2288,7 @@
     "full_annotation_transcription_completed": false,
     "wenming_remaining_heading_gaps": 0,
     "ci": "query_exact_main_commit_actions_no_future_pass_claim",
-    "leap_models": 3
+    "printed_clock_examples": 2
   },
   "execution_policy": {
     "version": "R1",
@@ -2297,7 +2299,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "闰月取数有注本明文，同本土用未给节界。",
+    "current_research_anchor": "B966 1922《即座考》明确可择历并固定。阳历三月十五19时仍取酉十，渐三，若取戌则观四且体用改变。另一10时巳六例同页六四/九四冲突。仅定示例点，19时后首个戌分仍有60个模型候选。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -3404,6 +3406,12 @@
         "audit": "docs/LEAP-MONTH-AND-SEASON-COMMENTARIES-B965.json",
         "active_sha256": "e9088a82956728e567d14f100c8372a24a5bdaf409a3dc49190a8f6b179f8a2c",
         "audit_sha256": "e7a1556dacf8c4f0f899125a676bcd5323f0e19356f3c53ec0bc9e79765744d8"
+      },
+      {
+        "batch": "B966",
+        "audit": "docs/CLOCK-BOUNDARY-AND-SOLAR-CALENDAR-EXAMPLES-B966.json",
+        "active_sha256": "c07d0d1de500f3f445fa5f0d56e31cf4096b27d997cc35427dc430fd21206736",
+        "audit_sha256": "7e6fc8dfb972ae3719eb20e60b921551b53833112d6b92442f964b3c9ddc55ab"
       }
     ]
   }
