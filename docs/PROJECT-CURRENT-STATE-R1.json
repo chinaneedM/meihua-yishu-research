@@ -2165,9 +2165,12 @@
     "docs/EIGHT-TRIGRAM-TIMING-AND-NUMBER-COLUMNS-B958.json",
     "docs/batches/B958-EIGHT-TRIGRAM-TIMING-AND-NUMBER-COLUMNS.md",
     "docs/CASTING-SEASON-AND-RESPONSE-GLYPHS-B959.json",
-    "docs/batches/B959-CASTING-SEASON-AND-RESPONSE-GLYPHS.md"
+    "docs/batches/B959-CASTING-SEASON-AND-RESPONSE-GLYPHS.md",
+    "docs/CASTING-EXAMPLES-AND-BOUNDARY-EVIDENCE-B960.json",
+    "docs/batches/B960-CASTING-EXAMPLES-AND-BOUNDARY-EVIDENCE.md",
+    "scripts/audit-casting-examples-b960.py"
   ],
-  "next": "B959 国会九州总诀各两处四季之用，庆应盛句用、衰句圈点，旧概述追加校记。文明两见月。起数、体气、先后天应期及附记不可互代。 B960 四册核原占例。定位观梅、牡丹所有实出年月日时、总数与爻变；分开夜扣门、问句、牌额和后天五例。核牛二十与二十一及老人枯枝，同一卦象不据以填输入。N11–19、Q12–20、K12–19、W23–32。再做同标签历表反事实，查有无朔节分歧及可区分的对照。B959用/月与旁记、B958九州坎与接缝、庆应回指未决。B957疑位、B956逢進、B955正月、B954人年与附记、B953旁记、B952及历次疑槽、全训点、四P0及历史未决保留，软件冻结。",
+  "next": "B960 两刊、庆应、文明十例39可定位例首，11条复算。年月日时入式仅观梅、牡丹；庆应观梅日期不补。牛总数21，期限分20/21，购牛叙事20。 B961 按B960实见的辰年十二月十七申、巳年三月十六卯，用香港天文台可核历表全取同标签的普通月日期，闰月另列。交节同日用独立时刻核验，分开年、月、日、时及旺衰，给出可分辨对照并验收，不认定古案年代。B960牛限期及疑干、B959用/月、B958接缝与回指等未决。B957疑位、B956逢進、B955正月、B954人年与附记、B953旁记、B952及历次疑槽、全训点、四P0及历史未决保留，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2253,29 +2256,29 @@
     }
   },
   "last_batch": {
-    "id": "B959",
-    "kind": "casting_season_and_response_glyphs",
-    "public_audit": "docs/CASTING-SEASON-AND-RESPONSE-GLYPHS-B959.json",
+    "id": "B960",
+    "kind": "casting_examples_and_boundary_evidence",
+    "public_audit": "docs/CASTING-EXAMPLES-AND-BOUNDARY-EVIDENCE-B960.json",
     "new_sources": 0,
     "updated_sources": 4,
     "new_questions": 0,
     "updated_questions": 4,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 6,
+    "new_page_coverage": 19,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
-    "ndl_cumulative_unique_canvases": 37,
-    "kyushu_cumulative_unique_canvases": 37,
+    "ndl_cumulative_unique_canvases": 47,
+    "kyushu_cumulative_unique_canvases": 46,
     "full_annotation_transcription_completed": false,
     "wenming_remaining_heading_gaps": 0,
     "ci": "query_exact_main_commit_actions_no_future_pass_claim",
-    "old_physical_pages_rechecked": 26,
+    "old_physical_pages_rechecked": 18,
     "current_original_image_witnesses": 4,
-    "print_yong_positions": 4,
-    "keio_yong_positions": 1,
-    "keio_ambiguous_positions": 1,
-    "earlier_audits_qualified": 3
+    "located_example_heads": 39,
+    "traditional_examples": 10,
+    "arithmetic_paths": 11,
+    "calendar_examples": 2
   },
   "execution_policy": {
     "version": "R1",
@@ -2286,7 +2289,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B960 以原例检验四项输入和可辨边界",
+    "current_research_anchor": "B961 用同年月日时标签检验节界区分力",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -3357,6 +3360,12 @@
         "audit": "docs/CASTING-SEASON-AND-RESPONSE-GLYPHS-B959.json",
         "active_sha256": "c55b54d709e8d1be48f4c711fdb5d3668f0deca4352a1e5b21ef93d9e1b20422",
         "audit_sha256": "689055111221fa7ef70f39c77b5e27c30ff41ce99acd6adcc8b942f7fc9471a7"
+      },
+      {
+        "batch": "B960",
+        "audit": "docs/CASTING-EXAMPLES-AND-BOUNDARY-EVIDENCE-B960.json",
+        "active_sha256": "e967bc07e6dfdbdbd9c155c7ecc1b82cbd61edc18a6918aa7d52b4fa87e4b3c7",
+        "audit_sha256": "caa2b56a3cf82a6287f13a2cba1af95a41350743751dc06da1dcab80918073e1"
       }
     ]
   }
