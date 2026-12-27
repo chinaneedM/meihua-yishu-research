@@ -2191,9 +2191,12 @@
     "docs/batches/B968-SEASON-AND-HOUR-IN-JAPANESE-ANNOTATIONS.md",
     "docs/DOYO-ENTRY-AND-CALENDAR-CONTROLS-B969.json",
     "docs/batches/B969-DOYO-ENTRY-AND-CALENDAR-CONTROLS.md",
-    "scripts/audit-doyo-b969.py"
+    "scripts/audit-doyo-b969.py",
+    "docs/INCENSE-CHRONOLOGY-AND-MUTUALS-B970.json",
+    "docs/batches/B970-INCENSE-CHRONOLOGY-AND-MUTUALS.md",
+    "scripts/audit-incense-b970.py"
   ],
-  "next": "B969 核《新法暦書》与1922、1923两历。1922四季土用日至四立日差17、18、19、18日，次年七月两算法差一日。历日未移入梅花。 B970 回核买香占。比酉年与明道二年两层文字，历日约束、互卦及月法判别力逐项分开。再查同本时支与叙时。沿B967三月校读，四P0与土用、时界等未决保留，软件冻结。",
+  "next": "B970 买香占三本对读。1922本的本互既济、变互蹇可确分。明道二年条件历日两种月数同八，1957普通八月与闰八月给出同年分歧对照。 B971 续核《即座考》报时、用时和应期。重点看第十三章离的巳午字例与正文、夜借物和附录辰时三爻，区分输入、支象、应日及后验。跟进同本月卦表与换月限制，四P0及B969等未决保留，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2279,16 +2282,16 @@
     }
   },
   "last_batch": {
-    "id": "B969",
-    "kind": "doyo_entry_and_calendar_controls",
-    "public_audit": "docs/DOYO-ENTRY-AND-CALENDAR-CONTROLS-B969.json",
-    "new_sources": 5,
-    "updated_sources": 2,
+    "id": "B970",
+    "kind": "incense_chronology_and_mutuals",
+    "public_audit": "docs/INCENSE-CHRONOLOGY-AND-MUTUALS-B970.json",
+    "new_sources": 1,
+    "updated_sources": 5,
     "new_questions": 0,
-    "updated_questions": 5,
+    "updated_questions": 6,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 23,
+    "new_page_coverage": 3,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "ndl_cumulative_unique_canvases": 47,
@@ -2306,7 +2309,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B969 核《新法暦書》与1922、1923两历。1922四季土用日至四立日差17、18、19、18日，次年七月两算法差一日。历日未移入梅花。",
+    "current_research_anchor": "B970 买香占三本对读。1922本的本互既济、变互蹇可确分。明道二年条件历日两种月数同八，1957普通八月与闰八月给出同年分歧对照。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -3437,6 +3440,12 @@
         "audit": "docs/DOYO-ENTRY-AND-CALENDAR-CONTROLS-B969.json",
         "active_sha256": "da1701248f1e490e89f82396b2de1ea6b80f32418374b431b0c211954a564978",
         "audit_sha256": "5be9b5579c5957c05f3aa0cf5cea3f2c0c0377ff6515fd60bb6c2ffb309d4a25"
+      },
+      {
+        "batch": "B970",
+        "audit": "docs/INCENSE-CHRONOLOGY-AND-MUTUALS-B970.json",
+        "active_sha256": "5f8a1f6e1d7853ae0863bfab7ecd8b22ac850122356cbd293f68fcc8e93dbe9c",
+        "audit_sha256": "472a6e133f932b1f3c8bdd2a7455e4a3ff63ca78833aca9b61974bb8efe18ce3"
       }
     ]
   }
