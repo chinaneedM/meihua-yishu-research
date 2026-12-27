@@ -2178,9 +2178,12 @@
     "docs/HOUSEHOLD-MANUSCRIPT-AND-NUMERIC-CONFLICT-B963.json",
     "docs/batches/B963-HOUSEHOLD-MANUSCRIPT-AND-NUMERIC-CONFLICT.md",
     "docs/KOREAN-CASTING-SEASON-AND-TIMING-B964.json",
-    "docs/batches/B964-KOREAN-CASTING-SEASON-AND-TIMING.md"
+    "docs/batches/B964-KOREAN-CASTING-SEASON-AND-TIMING.md",
+    "docs/LEAP-MONTH-AND-SEASON-COMMENTARIES-B965.json",
+    "docs/batches/B965-LEAP-MONTH-AND-SEASON-COMMENTARIES.md",
+    "scripts/audit-leap-and-hour-controls-b965.py"
   ],
-  "next": "B964 韩藏三件，实核起数、气、定期及两花。K3-430总诀盛四季之月、衰四季之坎；华城与国图二册两见月。震春三/二、巽辰巳午未/辰巳。牡丹洛中与司马公家分录。 B965 核东北大学两注，分闰月计数、月名配支、土用解释、报时钟数和同时异占。回测B252三个候选。再接1922钟点和牡丹旁证。B964华城疑笔、时锚及此前未决保留，四P0开放，软件冻结。",
+  "next": "B965 东北大学贞享三年《諺解大全》闰从本月，年时用支、月日直数。两处四季之用，小注明释土用。《評註》也明本月、土用。分击鼓数、钟数和起卦时数，未定节界。 B966 复核1922《即座考》阳历起算、阴历月支及19时、10时例，把注家选择和日时边界区分开。随后用各本牡丹及笔记交叉核地点与午时回报。保留B965小月晦日、土用起止、B964疑字、B963及历次未决，四P0开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2266,16 +2269,16 @@
     }
   },
   "last_batch": {
-    "id": "B964",
-    "kind": "korean_casting_season_and_timing",
-    "public_audit": "docs/KOREAN-CASTING-SEASON-AND-TIMING-B964.json",
+    "id": "B965",
+    "kind": "leap_month_and_season_commentaries",
+    "public_audit": "docs/LEAP-MONTH-AND-SEASON-COMMENTARIES-B965.json",
     "new_sources": 0,
-    "updated_sources": 4,
+    "updated_sources": 2,
     "new_questions": 0,
-    "updated_questions": 5,
+    "updated_questions": 6,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 38,
+    "new_page_coverage": 17,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "ndl_cumulative_unique_canvases": 47,
@@ -2283,7 +2286,7 @@
     "full_annotation_transcription_completed": false,
     "wenming_remaining_heading_gaps": 0,
     "ci": "query_exact_main_commit_actions_no_future_pass_claim",
-    "korean_pdfs": 4
+    "leap_models": 3
   },
   "execution_policy": {
     "version": "R1",
@@ -2294,7 +2297,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B964 韩藏三件，实核起数、气、定期及两花。K3-430总诀盛四季之月、衰四季之坎；华城与国图二册两见月。震春三/二、巽辰巳午未/辰巳。牡丹洛中与司马公家分录。",
+    "current_research_anchor": "闰月取数有注本明文，同本土用未给节界。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -3395,6 +3398,12 @@
         "audit": "docs/KOREAN-CASTING-SEASON-AND-TIMING-B964.json",
         "active_sha256": "a54054948d9caabc2d1b240ad3a530a764e253fbcbef5cd08566451d2f6d61b8",
         "audit_sha256": "2e93bde86d7454f8c267b9f9c261a757a24b5d529494c10f302666ed881f3535"
+      },
+      {
+        "batch": "B965",
+        "audit": "docs/LEAP-MONTH-AND-SEASON-COMMENTARIES-B965.json",
+        "active_sha256": "e9088a82956728e567d14f100c8372a24a5bdaf409a3dc49190a8f6b179f8a2c",
+        "audit_sha256": "e7a1556dacf8c4f0f899125a676bcd5323f0e19356f3c53ec0bc9e79765744d8"
       }
     ]
   }
