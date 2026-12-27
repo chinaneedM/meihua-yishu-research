@@ -2199,9 +2199,12 @@
     "docs/batches/B971-HOUR-INPUT-DUE-DATE-AND-KETTLE.md",
     "docs/SEASONAL-BOXES-AND-DAILY-TERMS-B972.json",
     "docs/batches/B972-SEASONAL-BOXES-AND-DAILY-TERMS.md",
-    "scripts/audit-month-terms-b972.py"
+    "scripts/audit-month-terms-b972.py",
+    "docs/MONTH-BODY-AND-MISSING-XIAOGUO-B973.json",
+    "docs/batches/B973-MONTH-BODY-AND-MISSING-XIAOGUO.md",
+    "scripts/audit-month-body-b973.py"
   ],
-  "next": "B972 复核六十卦用事表76处。四正前邻逐一是颐晋井大畜，合《唐书》京氏短卦集合。两种配日法同年长而复始差73/80日。 B973 复核D71–72《评注》附表实列多少卦，盲抄、对月错卦、逐爻核验，查第二见证并与B972逐月交叉；若有缺项仅列拟补，完成本包验收。四P0、B971两处异读、B969土用、B967校读及此前未决保留，软件冻结。",
+  "next": "B973 两册《评注》月表各见63卦，独缺小过。按《卜筮全书》八宫世位及起月卦身诀逐项复得63/63，推小过入二月。与用事表同月仅15项。 B974 核上海藏《断易天机》卷二上月分法及二月栏，对两册缺项和他月残字作反向限制。用买香等题辨当日输入与表中月，完成B968起整包验收。四P0、B971异读、历日及B967校读保留，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2287,16 +2290,16 @@
     }
   },
   "last_batch": {
-    "id": "B972",
-    "kind": "seasonal_boxes_and_daily_terms",
-    "public_audit": "docs/SEASONAL-BOXES-AND-DAILY-TERMS-B972.json",
-    "new_sources": 1,
-    "updated_sources": 2,
+    "id": "B973",
+    "kind": "month_body_and_missing_xiaoguo",
+    "public_audit": "docs/MONTH-BODY-AND-MISSING-XIAOGUO-B973.json",
+    "new_sources": 2,
+    "updated_sources": 3,
     "new_questions": 0,
-    "updated_questions": 5,
+    "updated_questions": 6,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 8,
+    "new_page_coverage": 6,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "ndl_cumulative_unique_canvases": 47,
@@ -2314,7 +2317,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B972 复核六十卦用事表76处。四正前邻逐一是颐晋井大畜，合《唐书》京氏短卦集合。两种配日法同年长而复始差73/80日。",
+    "current_research_anchor": "B973 两册《评注》月表各见63卦，独缺小过。按《卜筮全书》八宫世位及起月卦身诀逐项复得63/63，推小过入二月。与用事表同月仅15项。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -3463,6 +3466,12 @@
         "audit": "docs/SEASONAL-BOXES-AND-DAILY-TERMS-B972.json",
         "active_sha256": "b7f21050e5f07ed7e9209bf1a1b2d442972cc936cd182c2ba46cb451f43e6607",
         "audit_sha256": "1e2c4a524692c25b43304fd92a0e0fcb427974bddbcfbd3a38af03fe99e4ec27"
+      },
+      {
+        "batch": "B973",
+        "audit": "docs/MONTH-BODY-AND-MISSING-XIAOGUO-B973.json",
+        "active_sha256": "7736b5e0c2a2ad2537cda25da045031fe97f4050681f393982c7891fb226f634",
+        "audit_sha256": "d001e93cf88cc58121fc016e5be3ba1de5779ec379932efb18c030df53a9ea3c"
       }
     ]
   }
