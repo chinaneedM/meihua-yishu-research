@@ -2300,9 +2300,12 @@
     "docs/ISE-ALMANAC-GENROKU-NINE-MARCH-AND-MAY-B1010.json",
     "docs/batches/B1010-ISE-ALMANAC-GENROKU-NINE-MARCH-AND-MAY.md",
     "docs/BIRTH-YEAR-SECOND-TERM-AND-HOUR-READING-B1011.json",
-    "docs/batches/B1011-BIRTH-YEAR-SECOND-TERM-AND-HOUR-READING.md"
+    "docs/batches/B1011-BIRTH-YEAR-SECOND-TERM-AND-HOUR-READING.md",
+    "docs/SENMYO-HALF-BRANCH-AND-THE-FIFTH-KE-B1012.json",
+    "docs/batches/B1012-SENMYO-HALF-BRANCH-AND-THE-FIFTH-KE.md",
+    "scripts/audit-senmyo-half-branch-b1012.py"
   ],
-  "next": "B1011 一代本卦取1673年正月廿三为二月。入节日与伊势历合，子五刻和刊历丑时有异。凡例明限用途。 B1012 据《長慶宣明暦算法》求常气、求次、求辰刻分，独立推正月廿一的时支。另核没日、節ヨリ節、异版与巳时。 保留B967三月、B970两互、B971异读、B974拟补及四P0和既往未决。软件冻结。",
+  "next": "B1012 宣明历从积年求廿一壬辰丑初，符合伊势历时支。子五刻不在同一范围，不能仅由舍秒解释。 B1013 把求没日术和贞享历废没日分开，逐字校《掌中指南》元禄、宽延、文化本的井、涣、闰月和節ヨリ節。续对明治增补本。 保留B967三月、B970两互、B971异读、B974拟补及四P0和既往未决。软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2388,16 +2391,16 @@
     }
   },
   "last_batch": {
-    "id": "B1011",
-    "kind": "birth_year_second_term_and_hour_reading",
-    "public_audit": "docs/BIRTH-YEAR-SECOND-TERM-AND-HOUR-READING-B1011.json",
-    "new_sources": 2,
-    "updated_sources": 3,
+    "id": "B1012",
+    "kind": "senmyo_half_branch_and_the_fifth_ke",
+    "public_audit": "docs/SENMYO-HALF-BRANCH-AND-THE-FIFTH-KE-B1012.json",
+    "new_sources": 1,
+    "updated_sources": 2,
     "new_questions": 0,
-    "updated_questions": 5,
+    "updated_questions": 4,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 6,
+    "new_page_coverage": 14,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "ndl_cumulative_unique_canvases": 47,
@@ -3798,6 +3801,12 @@
         "audit": "docs/BIRTH-YEAR-SECOND-TERM-AND-HOUR-READING-B1011.json",
         "active_sha256": "1b18b1822fb7b5694185d8cce21ee5711cbc51c3b3785cf20cb5f601aa69ec9b",
         "audit_sha256": "4400ac567d9f0b4c544c3b8238021a24a76b8f6e10ceaf736aef8f30022f0b90"
+      },
+      {
+        "batch": "B1012",
+        "audit": "docs/SENMYO-HALF-BRANCH-AND-THE-FIFTH-KE-B1012.json",
+        "active_sha256": "d559dbf83094422c3836b139b8355480f3a19487196350b536699888d71c5b60",
+        "audit_sha256": "f66586d10443112d2d8a95cabc8181841b3ccac829ecddf087a18858a06fad3f"
       }
     ]
   }
