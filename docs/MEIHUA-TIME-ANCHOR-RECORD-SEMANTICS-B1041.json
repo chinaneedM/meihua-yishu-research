@@ -1,0 +1,473 @@
+{
+  "schema": "meihua-time-anchor-record-semantics-b1041",
+  "batch": "B1041",
+  "date": "2026-12-27",
+  "title": "B1038时间锚点记录层最小语义修订提案与向后兼容夹具",
+  "parent_batch": "B1040",
+  "linked_questions": [
+    "MH-Q-0064",
+    "MH-Q-0065",
+    "MH-Q-0066",
+    "MH-Q-0071"
+  ],
+  "summary": "B1041形成时间锚点语义最小修订提案：区分末后所闻的序列选择与真正的末次观察；将time_use_roles细化为有端点关联的角色对象；提出中性house_origin及time_expression_form；并分离预测窗口、实际发生、结果知悉和随访截止。全部采用合成夹具，B1034生产Schema与排盘软件未改。",
+  "next": "B1042将B1041语义提案转为独立的候选Schema片段与向后兼容校验器：测试observation_selection、带endpoint_id的time_use_roles、house_origin及time_expression_form在旧B1034记录零迁移条件下的组合边界；仍不裁定唯一时基，不修改生产排盘软件或预测规则。",
+  "baseline": {
+    "head": "f5be23a2341930263d4bba1fe781c83e6df37d21",
+    "tree": "eb8d341f3af880f101f1325b1992e730fb971111",
+    "source_count": 2658,
+    "question_count": 89,
+    "open_questions": 89,
+    "post_archive_audits": 92,
+    "exact_head_ci": "9/9 PASS",
+    "r5_startup": "PASS at exact HEAD"
+  },
+  "scope": {
+    "goal": "为B1038多时间锚点记录原型提出最小语义修订方案，区分观察序列选择、历日解释用途、应期基准、对象起源及时间表达形式。",
+    "included": [
+      "last_observed与last_heard的语义区分",
+      "observation_selection候选对象",
+      "time_use_roles角色对象及endpoint关联",
+      "house_origin中性标签",
+      "relative_horizon与time_expression_form分层",
+      "预测窗口/实际发生/结果知悉/随访截止边界",
+      "旧记录零迁移与合成反例测试"
+    ],
+    "excluded": [
+      "不修改B1034生产Schema",
+      "不迁移旧记录",
+      "不修改排盘软件或算法",
+      "不新增断法或预测规则",
+      "不选择民用标准时/地方平太阳时/地方真太阳时",
+      "不开展真实个案或前瞻预测效验"
+    ],
+    "stop_condition": "40项语义与兼容断言通过；竞争设计和反例明确；B1034原Schema/模板保持不变；R5审计链只追加B1041一项；精确HEAD适用CI通过。"
+  },
+  "evidence": {
+    "text_witnesses": [
+      {
+        "id": "E01",
+        "work": "卷一·为人占",
+        "excerpt": "语多，则但用初听一句，或末后所闻一句。余句不用。",
+        "assessment": "末后所闻首先是有限话语序列中的位置选择，不足以证明它等同于某事件/对象的最后一次观测时间。",
+        "source_level": "online transcription used as locator, not an independent physical witness",
+        "url": "https://www.xuanzhiyouxuan.cn/library/read/B048/01?mode=original"
+      },
+      {
+        "id": "E02",
+        "work": "卷一·占静物",
+        "excerpt": "屋宅初创之时，树木初置之时，皆可起卦。",
+        "assessment": "现有文字未将屋宅初创拆分为施工开始、竣工、首次入住或法律设立；不得直接映射为construction_start。",
+        "source_level": "online transcription used as locator; prior B1036 page evidence is inherited, not recounted",
+        "url": "https://www.xuanzhiyouxuan.cn/library/read/B048/01?mode=original"
+      },
+      {
+        "id": "E03",
+        "work": "卷三·日应、刻应、十应",
+        "excerpt": "日应者，以体卦为主……本日衰旺；刻应者，即三要之诀也。占卜之顷，随所闻所见吉凶之兆。",
+        "assessment": "日应属于历日解释参照；刻应属于占卜之顷的观察应象。二者均不因此自动成为起卦数值输入。",
+        "source_level": "Wikisource transcription used as locator, not an independent physical witness",
+        "url": "https://zh.wikisource.org/zh-hans/梅花易數/卷三"
+      },
+      {
+        "id": "E04",
+        "work": "卷三·万物赋",
+        "excerpt": "未成卦以前，必虚心而求应；既成卦以后，复观刻应以为断。",
+        "assessment": "卦前/卦后是相对成卦阶段的边界，须与卦盘形成时刻、研究记录冻结时刻分开。",
+        "source_level": "online transcription used as locator; no new original-page inspection",
+        "url": "https://getziwei.com/library/meihua-yishu/65"
+      },
+      {
+        "id": "E05",
+        "work": "卷二·向背、静占",
+        "excerpt": "向者，为事物之应，相向而来。背者……相背而去。",
+        "assessment": "向背主要表达相对观察者的趋近/远离关系，不是绝对时间戳或时间测量精度。",
+        "source_level": "online transcription used as locator",
+        "url": "https://mingge.org/canon/meihua/5"
+      }
+    ],
+    "source_limit": "本批未新增独立实物、古本原页或独立文本谱系；网络录文只用于定位和语义核对，既有B1036/B1037原页回执不重复计数。"
+  },
+  "design_candidates": [
+    {
+      "id": "D1_MINIMAL_STRING_ROLE_ARRAY",
+      "design": "新增anchor_type=last_observed；time_use_roles为字符串数组；增加house_established_or_created；增加time_expression_form。",
+      "strengths": [
+        "字段改动直观",
+        "容易做旧记录可选扩展"
+      ],
+      "weaknesses": [
+        "last_observed会把最后一次观测与末后所闻混为一谈",
+        "字符串角色无法说明某个应期基准对应哪个预测端点",
+        "observation_selection不是时间用途",
+        "chronological_stage_boundary与chart/freeze现有字段重复",
+        "house_established_or_created仍把不同起源事件合并"
+      ],
+      "assessment": "不推荐直接采用。"
+    },
+    {
+      "id": "D2_TYPED_RELATIONSHIPS",
+      "design": "last_observed仅表示真实末次观察时点；话语首末选择另用casting_input.observation_selection；time_use_roles采用对象数组并为response_horizon_basis绑定endpoint_id；屋宅采用house_origin加可选事件子类；增加time_expression_form。",
+      "strengths": [
+        "观察时间与话语顺序分开",
+        "多端点的应期基准可明确绑定",
+        "解释性历日不混入数值输入",
+        "复用现有chart/freeze/endpoint字段",
+        "保留原文并避免把屋宅初创擅自解释为施工开工"
+      ],
+      "weaknesses": [
+        "比字符串数组略复杂",
+        "观察序列需要稳定引用，现有单一observation对象未完全表达多条语句",
+        "新增字段仍须独立候选Schema验证"
+      ],
+      "assessment": "推荐作为B1042候选Schema草案，不在B1041修改生产Schema。"
+    },
+    {
+      "id": "D3_NO_SCHEMA_CHANGE",
+      "design": "暂时仅用raw_time_text与现有字段记录，所有新语义写入研究批注。",
+      "strengths": [
+        "兼容风险最低",
+        "避免在案例不足时冻结字段设计"
+      ],
+      "weaknesses": [
+        "不能结构化区分首末语句选择和多端点应期基准",
+        "未来筛选/复算成本较高"
+      ],
+      "assessment": "作为当前生产状态的保守边界；不作为长期记录模型的最终方案。"
+    }
+  ],
+  "semantic_findings": [
+    {
+      "id": "F01_LAST_OBSERVED",
+      "candidate": "anchor_type=last_observed",
+      "decision": "conditional",
+      "definition": "同一被观察事件、对象或连续观察序列中，实际发生的最后一次观察时点；需有可辨认的观察对象/序列。",
+      "not_equivalent_to": "卷一语多时所说的末后所闻一句。后者是被选话语在序列中的位置，不必然对应一个可区分的最后观测时间戳。",
+      "counterexamples": [
+        "同一录音文件中的首句与末句可具有同一接收/播放时间戳，但语句顺序不同；仅凭last_observed时间戳无法识别末句。",
+        "一棵树在两个不同日期被观察，较晚日期是last_observed；这与选择某人最后一句话是不同问题。"
+      ],
+      "recommendation": "可在候选Schema中保留last_observed用于真正的末次观察；不得用它代替话语选择规则。"
+    },
+    {
+      "id": "F02_OBSERVATION_SELECTION",
+      "candidate": "casting_input.observation_selection",
+      "proposed_shape": {
+        "sequence_ref": "string|null",
+        "selection_rule": [
+          "single_item",
+          "first_heard",
+          "last_heard",
+          "explicitly_selected",
+          "unknown"
+        ],
+        "selected_item_ref": "string|null",
+        "selection_basis": [
+          "source_rule",
+          "observer_choice",
+          "other",
+          "unknown"
+        ]
+      },
+      "invariants": [
+        "first_heard、last_heard及explicitly_selected必须有selected_item_ref。",
+        "sequence_ref可在原始记录存在稳定序列标识时填写；无记录时为null，不制造语句ID。",
+        "该字段描述被选择的观察/话语项目，不表示时间戳进入起卦数值映射。",
+        "selected_time_anchor_ids仍只标记真正进入起卦数值映射的时间锚点。"
+      ],
+      "decision": "推荐作为独立对象；不将observation_selection塞入time_use_roles。"
+    },
+    {
+      "id": "F03_TIME_USE_ROLES",
+      "candidate": "time_anchors[].time_use_roles",
+      "proposed_shape": {
+        "type": "array<object>",
+        "role_values": [
+          "interpretive_calendar_context",
+          "response_horizon_basis"
+        ],
+        "object_examples": [
+          {
+            "role": "interpretive_calendar_context"
+          },
+          {
+            "role": "response_horizon_basis",
+            "endpoint_id": "P1"
+          }
+        ],
+        "constraints": [
+          "response_horizon_basis必须提供endpoint_id，且该ID必须对应prediction.endpoints中的一个端点。",
+          "interpretive_calendar_context不得伪装成selected_time_anchor_ids。",
+          "同一锚点可同时进入selected_time_anchor_ids并具有interpretive_calendar_context角色。",
+          "不纳入observation_selection；它是序列选择规则，不是时间锚点用途。",
+          "不纳入chronological_stage_boundary；chart.chart_frozen_at、freeze.registered_at和freeze.frozen_at已有明确承载位置。",
+          "不新增numeric_casting_input角色；该职责唯一由selected_time_anchor_ids表达。"
+        ]
+      },
+      "counterexamples": [
+        "同一占例的P1应期从起卦时起算，P2应期从另一目标基准起算；无endpoint_id的字符串数组无法分辨。",
+        "静占日期用于日应解释，但未进入成卦数值；若把解释用途直接塞入selected_time_anchor_ids会误报算法输入。"
+      ],
+      "decision": "保留time_use_roles方向，但采用端点可关联对象；只建议两种锚点局部用途，其他职责由专用字段表达。"
+    },
+    {
+      "id": "F04_HOUSE_ORIGIN",
+      "candidate": "house_established_or_created",
+      "decision": "reject_compound_label",
+      "reason": "established与created可指不同事件，且established还可能被理解为法律/行政设立；仍未消除初创语义不确定性。",
+      "preferred_candidate": {
+        "anchor_type": "house_origin",
+        "optional_subfield": "house_origin_event_kind",
+        "values": [
+          "unspecified_by_source",
+          "construction_started",
+          "construction_completed",
+          "first_occupied",
+          "formally_established",
+          "other",
+          "unknown"
+        ]
+      },
+      "invariant": "仅在来源明确时填写具体子类；原文仅作屋宅初创时，使用unspecified_by_source并逐字保留raw_time_text。",
+      "compatibility": "旧house_construction_start继续读取；不自动重写或迁移。"
+    },
+    {
+      "id": "F05_TIME_EXPRESSION_FORM",
+      "candidate": "time_expression_form",
+      "values": [
+        "absolute_calendar",
+        "seasonal_phrase",
+        "relative_day_part",
+        "relative_duration",
+        "interval",
+        "sequence_position",
+        "compound",
+        "approximate",
+        "unknown"
+      ],
+      "semantics": "表达形式与precision所表示的时间粒度/可恢复分辨率分开。",
+      "legacy_handling": [
+        "旧precision=relative_horizon继续接受并标记为legacy，不删除旧值。",
+        "旧precision=season_and_hour继续接受并标记为legacy。",
+        "新记录使用time_expression_form表达相对期限、季节词、时段或组合表达；precision只描述来源实际提供的时间粒度/分辨率。",
+        "无法唯一换算为本地钟面时刻时，normalized_local_datetime保持null；不得把明日午时、冬夕酉时或十日内填造成精确时间戳。"
+      ],
+      "examples": [
+        {
+          "raw_time_text": "明日午时",
+          "time_expression_form": "relative_day_part",
+          "precision": "unknown",
+          "normalized_local_datetime": null
+        },
+        {
+          "raw_time_text": "十日内",
+          "time_expression_form": "relative_duration",
+          "precision": "day",
+          "normalized_local_datetime": null
+        },
+        {
+          "raw_time_text": "冬夕酉时",
+          "time_expression_form": "compound",
+          "precision": "unknown",
+          "normalized_local_datetime": null
+        }
+      ]
+    },
+    {
+      "id": "F06_FORECAST_ACTUAL_OBSERVED",
+      "decision": "separate_paths",
+      "rules": [
+        "预测窗口放prediction.endpoints[].observation_window.start/end；不把明晚/明日午时写成time_anchors[].anchor_type=target_event。",
+        "question.target_event与endpointWindow.target_event是目标事件描述文字，不是时间戳。",
+        "实际目标事件发生时点可用observation.event_observed_at，或time_anchors[].anchor_type=event_occurrence且reference_role=target。",
+        "outcome.observed_at表示结果被观察/核实的时点，不应自动等同事件实际发生时点。",
+        "outcome.followup_cutoff表示研究随访截止，不等同预测窗口终点。"
+      ]
+    },
+    {
+      "id": "F07_CHART_AND_RECORD_FREEZE",
+      "decision": "reuse_existing_fields",
+      "rules": [
+        "chart.chart_frozen_at表示卦盘结构形成/固定的时点。",
+        "freeze.registered_at表示研究记录登记时点。",
+        "freeze.frozen_at表示事前预测/研究记录冻结时点。",
+        "三者不可合并，也不需新增chronological_stage_boundary时间锚点类型。"
+      ]
+    }
+  ],
+  "preferred_design": {
+    "status": "proposal_only_for_B1042",
+    "anchor_type_additions": {
+      "conditional": [
+        "last_observed",
+        "house_origin"
+      ],
+      "legacy_preserved": [
+        "house_construction_start",
+        "target_event"
+      ],
+      "note": "last_observed仅用于实际末次观察；house_origin仅在原文无法细分屋宅初创事件时使用。"
+    },
+    "observation_selection": {
+      "path": "casting_input.observation_selection",
+      "shape": {
+        "sequence_ref": "string|null",
+        "selection_rule": [
+          "single_item",
+          "first_heard",
+          "last_heard",
+          "explicitly_selected",
+          "unknown"
+        ],
+        "selected_item_ref": "string|null",
+        "selection_basis": [
+          "source_rule",
+          "observer_choice",
+          "other",
+          "unknown"
+        ]
+      }
+    },
+    "time_use_roles": {
+      "path": "time_anchors[].time_use_roles",
+      "shape": "array<object>",
+      "allowed_roles": [
+        "interpretive_calendar_context",
+        "response_horizon_basis"
+      ],
+      "response_horizon_basis_requires": "endpoint_id",
+      "excludes": [
+        "numeric_casting_input",
+        "observation_selection",
+        "chronological_stage_boundary"
+      ]
+    },
+    "house_origin": {
+      "anchor_type": "house_origin",
+      "optional_event_kind": "house_origin_event_kind",
+      "values": [
+        "unspecified_by_source",
+        "construction_started",
+        "construction_completed",
+        "first_occupied",
+        "formally_established",
+        "other",
+        "unknown"
+      ]
+    },
+    "time_expression_form": {
+      "values": [
+        "absolute_calendar",
+        "seasonal_phrase",
+        "relative_day_part",
+        "relative_duration",
+        "interval",
+        "sequence_position",
+        "compound",
+        "approximate",
+        "unknown"
+      ],
+      "precision_policy": "retain legacy precision enum; new records use precision for temporal granularity and time_expression_form for expression class"
+    },
+    "forecast_boundary": {
+      "forecast": "prediction.endpoints[].observation_window",
+      "actual_event_time": "observation.event_observed_at or event_occurrence anchor with reference_role=target",
+      "result_observation_time": "outcome.observed_at",
+      "followup_cutoff": "outcome.followup_cutoff"
+    }
+  },
+  "compatibility": {
+    "old_b1034_records_without_proposed_fields": "remain valid; no migration",
+    "old_b1034_template": "unchanged",
+    "old_precision_relative_horizon": "accepted as legacy",
+    "old_precision_season_and_hour": "accepted as legacy",
+    "old_anchor_type_house_construction_start": "accepted as legacy",
+    "old_anchor_type_target_event": "accepted as legacy but not used for new forecast windows",
+    "schema_version_bumped": false,
+    "production_schema_modified": false,
+    "production_software_modified": false
+  },
+  "counterexample_matrix": [
+    {
+      "id": "CE01",
+      "case": "同一录音中的首句与末句具有相同时间戳",
+      "failure_of": "last_observed作为末后所闻的替代",
+      "expected": "以sequence order/selection_rule区分，不以时间戳排序。"
+    },
+    {
+      "id": "CE02",
+      "case": "树木在两个日期被观察",
+      "failure_of": "把last_observed等同last_heard",
+      "expected": "last_observed仅表示较晚观察时点。"
+    },
+    {
+      "id": "CE03",
+      "case": "一个时间锚点同时用于数值起卦和日应解释",
+      "failure_of": "单一互斥use_role",
+      "expected": "selected_time_anchor_ids与interpretive_calendar_context可并存。"
+    },
+    {
+      "id": "CE04",
+      "case": "两个预测端点各有不同应期基准",
+      "failure_of": "无endpoint_id的time_use_roles字符串数组",
+      "expected": "response_horizon_basis显式绑定P1/P2。"
+    },
+    {
+      "id": "CE05",
+      "case": "屋宅初创但无施工/竣工/入住资料",
+      "failure_of": "house_construction_start或house_established_or_created",
+      "expected": "house_origin + unspecified_by_source。"
+    },
+    {
+      "id": "CE06",
+      "case": "明日午时与十日内",
+      "failure_of": "把relative_horizon作为precision或完整时间戳",
+      "expected": "time_expression_form分别为relative_day_part/relative_duration，标准化时间为null。"
+    },
+    {
+      "id": "CE07",
+      "case": "事件在预测窗内发生但隔日才得到可靠证明",
+      "failure_of": "outcome.observed_at等同event_occurrence",
+      "expected": "实际发生时点与结果核实/观察时点分开。"
+    },
+    {
+      "id": "CE08",
+      "case": "卦盘先固定、研究记录稍后冻结",
+      "failure_of": "chronological_stage_boundary单一锚点",
+      "expected": "chart.chart_frozen_at与freeze.frozen_at分开。"
+    }
+  ],
+  "limits": [
+    "所有新增数据均为合成夹具；不包含真实个案、个人数据或前瞻预测。",
+    "本批没有新增原页目验、独立古本或独立文本谱系。",
+    "在线录文只用于原文定位；不能据此裁定版本传承或作者。",
+    "屋宅初创、器物置成等古义仍需原页与版本语境继续核查。",
+    "字段方案是研究记录层提案，不证明任何时间基准或预测方法有效。"
+  ],
+  "ledger": {
+    "new_sources": 0,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 1,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "synthetic_tests": 40,
+    "validation_checks": 40,
+    "schema_modified": false,
+    "schema_version_unchanged": true,
+    "private_manuscript_read": false,
+    "real_case_data_collected": false,
+    "personal_data_collected": false,
+    "production_software_changed": false
+  },
+  "validation": {
+    "script": "scripts/audit-time-anchor-record-semantics-b1041.py",
+    "workflow": ".github/workflows/time-anchor-record-semantics-b1041.yml",
+    "expected_assertions": 40,
+    "exact_head_ci": "pending; state carries exact-head CI receipt after Actions"
+  }
+}

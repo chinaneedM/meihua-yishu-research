@@ -2398,9 +2398,14 @@
     "docs/MEIHUA-TIME-ANCHOR-METHOD-TESTS-B1040.json",
     "docs/batches/B1040-METHOD-LEVEL-TIME-ANCHOR-CROSSWALK.md",
     "scripts/audit-time-anchor-method-crosswalk-b1040.py",
-    ".github/workflows/time-anchor-method-crosswalk-b1040.yml"
+    ".github/workflows/time-anchor-method-crosswalk-b1040.yml",
+    "docs/MEIHUA-TIME-ANCHOR-RECORD-SEMANTICS-B1041.json",
+    "docs/MEIHUA-TIME-ANCHOR-RECORD-SEMANTICS-TESTS-B1041.json",
+    "docs/batches/B1041-TIME-ANCHOR-RECORD-SEMANTICS.md",
+    "scripts/audit-time-anchor-record-semantics-b1041.py",
+    ".github/workflows/time-anchor-record-semantics-b1041.yml"
   ],
-  "next": "B1040完成B1036的19类方法与B1037的12项案例/规则逐项回接B1038时间锚点原型。明确区分成卦数值输入、观察/选择、起念、对象起源、解释性历日参照、成卦阶段、预测应期与结果知悉。B1038 selected_time_anchor_ids只能表达进入起卦数值映射的锚点，无法标记静占/日应的解释性历日用途、后天应期的时间计算用途及初听/末后所闻的观察选择用途；anchor_type缺last_observed。另发现B1038把预测时间窗示例放入target_event存在语义混淆，relative_horizon也不是精度。B1034已有chart.chart_frozen_at、freeze.frozen_at及prediction.endpoint.observation_window可分别承接部分角色；本批不修改Schema、不裁定时基、不新增预测规则。 B1041形成B1038时间锚点记录层的最小语义修订提案与向后兼容夹具：评估last_observed、time_use_roles、house_established_or_created及relative_horizon表达层调整；明确selected_time_anchor_ids仅限起卦数值映射，预测窗口归prediction.endpoints，实际发生归outcome。先提出竞争字段设计、反例和兼容测试，不立即修改生产排盘软件或指定民用标准时/平太阳时/真太阳时。",
+  "next": "B1041形成时间锚点语义最小修订提案：区分末后所闻的序列选择与真正的末次观察；将time_use_roles细化为有端点关联的角色对象；提出中性house_origin及time_expression_form；并分离预测窗口、实际发生、结果知悉和随访截止。全部采用合成夹具，B1034生产Schema与排盘软件未改。 B1042将B1041语义提案转为独立的候选Schema片段与向后兼容校验器：测试observation_selection、带endpoint_id的time_use_roles、house_origin及time_expression_form在旧B1034记录零迁移条件下的组合边界；仍不裁定唯一时基，不修改生产排盘软件或预测规则。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2486,12 +2491,12 @@
     }
   },
   "last_batch": {
-    "id": "B1040",
-    "kind": "method_level_time_anchor_crosswalk",
-    "public_audit": "docs/MEIHUA-TIME-ANCHOR-METHOD-CROSSWALK-B1040.json",
-    "test_manifest": "docs/MEIHUA-TIME-ANCHOR-METHOD-TESTS-B1040.json",
+    "id": "B1041",
+    "kind": "time_anchor_record_semantics_proposal",
+    "public_audit": "docs/MEIHUA-TIME-ANCHOR-RECORD-SEMANTICS-B1041.json",
+    "test_manifest": "docs/MEIHUA-TIME-ANCHOR-RECORD-SEMANTICS-TESTS-B1041.json",
     "new_sources": 0,
-    "updated_sources": 1,
+    "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 1,
     "new_rules": 0,
@@ -2500,10 +2505,8 @@
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "methods_mapped": 19,
-    "cases_and_method_clauses_mapped": 12,
-    "synthetic_tests": 36,
-    "validation_checks": 36,
+    "synthetic_tests": 40,
+    "validation_checks": 40,
     "source_count_after": 2658,
     "open_questions_after": 89,
     "schema_modified": false,
@@ -2512,58 +2515,8 @@
     "real_case_data_collected": false,
     "personal_data_collected": false,
     "production_software_changed": false,
-    "ci": "PASS 9/9 exact-head workflows at 836289b24b22b0bc6bd0ee092b080c589328a205; B1034 35/35, B1035 31/31, B1038 46/46, B1039 28/28, B1040 36/36; R5 recovery and append-only transition PASS.",
-    "audit_chain_transition": "PASS; B1040 appended as item 92; previous 91 entries unchanged; audit SHA-256 and active NEXT verified; R5 exact-head transition PASS.",
-    "ci_exact_head": {
-      "head": "836289b24b22b0bc6bd0ee092b080c589328a205",
-      "workflows": {
-        "Exact-head context recovery": {
-          "run_id": 52130688796,
-          "conclusion": "success"
-        },
-        "Structure reference checks": {
-          "run_id": 52130688797,
-          "conclusion": "success"
-        },
-        "Meihua temporal-reference matrix": {
-          "run_id": 52130688838,
-          "conclusion": "success"
-        },
-        "Prospective record schema checks": {
-          "run_id": 52130688783,
-          "conclusion": "success"
-        },
-        "Prospective record boundary checks": {
-          "run_id": 52130688806,
-          "conclusion": "success"
-        },
-        "Historical time-anchor case collation checks": {
-          "run_id": 52130688813,
-          "conclusion": "success"
-        },
-        "Prospective time-anchor compatibility checks": {
-          "run_id": 52130688816,
-          "conclusion": "success"
-        },
-        "Eighth-order magic circle and 64-hexagram audit": {
-          "run_id": 52130688754,
-          "conclusion": "success"
-        },
-        "Meihua time-anchor method crosswalk": {
-          "run_id": 52130688792,
-          "conclusion": "success"
-        }
-      },
-      "passed": 9,
-      "total": 9
-    },
-    "test_receipts": {
-      "B1034": "35/35 PASS",
-      "B1035": "31/31 PASS",
-      "B1038": "46/46 PASS",
-      "B1039": "28/28 PASS",
-      "B1040": "36/36 PASS"
-    }
+    "ci": "pending exact-head Actions",
+    "audit_chain_transition": "B1041 appended as item 93; pending exact-head R5 transition verification."
   },
   "execution_policy": {
     "version": "R1",
@@ -2574,7 +2527,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B1040完成19类方法/12项案例的时间锚点回接，发现用途维度与末后所闻字段缺口；B1041先形成最小向后兼容字段修订提案与反例夹具，不先改生产Schema。",
+    "current_research_anchor": "B1041形成时间锚点记录层语义提案，区分观察序列选择、解释性历日、端点应期基准、屋宅起源与相对时间表达；B1042转候选Schema片段和兼容校验器，不改生产Schema/软件。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -4131,9 +4084,16 @@
         "audit": "docs/MEIHUA-TIME-ANCHOR-METHOD-CROSSWALK-B1040.json",
         "active_sha256": "485c306c530ea367fb0554be756acb0ccb59386b2b3bb84f5d436b22e2d1413e",
         "audit_sha256": "8d14bcf84e31168d1654a829817899a4fa535c9fd651983ca963c836fdd7ca34"
+      },
+      {
+        "batch": "B1041",
+        "audit": "docs/MEIHUA-TIME-ANCHOR-RECORD-SEMANTICS-B1041.json",
+        "active_sha256": "fc14cec39e950833489972a22dafaa290cff42a125d8de8a34ed6cd4135d91af",
+        "audit_sha256": "9e9ba54e1d3b3d89007242fac1cc85d3e81779ef2a1c3db310b218148cac5f48"
       }
     ]
   },
   "progress_B1039": "B1039完成八阶幻圆与九宫图式的有界数学审计：以阳1、阴0、初爻为最高位的0—63编码，复算12个圆周和4条直径共16组252等和；确认八瓣圆每组8卦、相邻圈共享一对错卦、四条直径各含4对错卦，中心16卦与四环关系明确。720种六爻位次置换仅24种保留全部16组等和，但这24种不构成置换群。杨辉《续古摘奇筭法》与胡煦《周易函书约存》提供1—64、260等和的历史先例，和现代0—63、252有精确减一算术对应；古图与现代12圆+4径拓扑的同一性尚未证明。第一套九宫图式仅作视觉记录，分配规则未恢复。未做预测效验或软件变更。 详docs/EIGHTH-ORDER-MAGIC-CIRCLE-AND-NINE-PALACE-AUDIT-B1039.json；28项合成检查待精确HEAD CI。",
-  "progress_B1040": "B1040完成B1036的19类方法与B1037的12项案例/规则逐项回接B1038时间锚点原型。明确区分成卦数值输入、观察/选择、起念、对象起源、解释性历日参照、成卦阶段、预测应期与结果知悉。B1038 selected_time_anchor_ids只能表达进入起卦数值映射的锚点，无法标记静占/日应的解释性历日用途、后天应期的时间计算用途及初听/末后所闻的观察选择用途；anchor_type缺last_observed。另发现B1038把预测时间窗示例放入target_event存在语义混淆，relative_horizon也不是精度。B1034已有chart.chart_frozen_at、freeze.frozen_at及prediction.endpoint.observation_window可分别承接部分角色；本批不修改Schema、不裁定时基、不新增预测规则。 详docs/MEIHUA-TIME-ANCHOR-METHOD-CROSSWALK-B1040.json；36项方法/案例语义断言待精确HEAD CI。"
+  "progress_B1040": "B1040完成B1036的19类方法与B1037的12项案例/规则逐项回接B1038时间锚点原型。明确区分成卦数值输入、观察/选择、起念、对象起源、解释性历日参照、成卦阶段、预测应期与结果知悉。B1038 selected_time_anchor_ids只能表达进入起卦数值映射的锚点，无法标记静占/日应的解释性历日用途、后天应期的时间计算用途及初听/末后所闻的观察选择用途；anchor_type缺last_observed。另发现B1038把预测时间窗示例放入target_event存在语义混淆，relative_horizon也不是精度。B1034已有chart.chart_frozen_at、freeze.frozen_at及prediction.endpoint.observation_window可分别承接部分角色；本批不修改Schema、不裁定时基、不新增预测规则。 详docs/MEIHUA-TIME-ANCHOR-METHOD-CROSSWALK-B1040.json；36项方法/案例语义断言待精确HEAD CI。",
+  "progress_B1041": "B1041形成B1038时间锚点记录层语义修订提案：末后所闻是序列选择，不等同真实末次观察；提出observation_selection独立对象、带endpoint_id的time_use_roles对象、house_origin中性标签及time_expression_form；预测窗口、实际发生、结果核实和随访截止分轴。40项合成检查待精确HEAD CI。未修改生产Schema/软件，未做真实案例或预测效验。"
 }
