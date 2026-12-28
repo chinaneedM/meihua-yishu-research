@@ -47,3 +47,5 @@ jobs:
         run: python3 scripts/audit-si-hour-jie-b1058.py
       - name: Check B1059 Engishiki passages, hour labels and products
         run: python3 scripts/audit-engishiki-hour-names-b1059.py
+      - name: Check B1060 hour-only lower trigrams and local hour names
+        run: python3 scripts/audit-hour-only-b1060.py

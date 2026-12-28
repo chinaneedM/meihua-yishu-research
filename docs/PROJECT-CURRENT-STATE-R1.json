@@ -2464,9 +2464,12 @@
     "scripts/audit-si-hour-jie-b1058.py",
     "docs/ENGISHIKI-AND-HOUR-NAMES-B1059.json",
     "docs/batches/B1059-ENGISHIKI-AND-HOUR-NAMES.md",
-    "scripts/audit-engishiki-hour-names-b1059.py"
+    "scripts/audit-engishiki-hour-names-b1059.py",
+    "docs/HOUR-ONLY-AND-HOUR-NAMES-B1060.json",
+    "docs/batches/B1060-HOUR-ONLY-AND-HOUR-NAMES.md",
+    "scripts/audit-hour-only-b1060.py"
   ],
-  "next": "B1059对校延喜式两刊本，门鼓等二度各十二下、诸时鼓九至四、钟依刻数分条。谚解另栏九倍数取个位恰合十二时鼓数，昼夜五十四不能按逐时击数求和。夹纸另谈河洛与纳音，未定抄年。和钟双标支持时名，仍不判占法。 B1060核东北与早稻田《梅花易評註》12、15–16、22的例、评、异说。区分只取时数作下、以时名代顺数、同刻多事取次支。固定节二与评注正例做交叉反查，勿把评者记录的秘传视为赞同或历史实测。",
+  "next": "B1060《評註》12时数独定下与15时名取数分读。二者叠用酉六仍得解，却是二动，印本解上明列总三十。套巳四独下反得屯二之节。只看卦名会混淆方法和本变方向。次支与加一只在按支序亥跨子且日期固定时有下卦差别，属条件测试。 B1061核《分類故事要語》正德刊本卷一辨击钟数和宫内厅夹纸的异同。只解决巳四的时名解释、河洛与纳音引文边界及是否明确入卦。若无新的取数句则收束此线，B1062回到梅花同刻三家，分开加姓画、加时数和换支。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2552,16 +2555,16 @@
     }
   },
   "last_batch": {
-    "id": "B1059",
-    "kind": "engishiki_hour_names",
-    "public_audit": "docs/ENGISHIKI-AND-HOUR-NAMES-B1059.json",
-    "new_sources": 5,
-    "updated_sources": 1,
+    "id": "B1060",
+    "kind": "hour_only_and_names",
+    "public_audit": "docs/HOUR-ONLY-AND-HOUR-NAMES-B1060.json",
+    "new_sources": 0,
+    "updated_sources": 2,
     "new_questions": 0,
-    "updated_questions": 2,
+    "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 5,
+    "new_page_coverage": 2,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
@@ -2570,8 +2573,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "new_contextual_facsimiles": 2,
-    "validation_checks": 119,
+    "validation_checks": 904,
     "ci": "GitHub Actions for this exact commit. See audit for local scope."
   },
   "execution_policy": {
@@ -2583,7 +2585,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B1059对校延喜式两刊本，门鼓等二度各十二下、诸时鼓九至四、钟依刻数分条。谚解另栏九倍数取个位恰合十二时鼓数，昼夜五十四不能按逐时击数求和。夹纸另谈河洛与纳音，未定抄年。和钟双标支持时名，仍不判占法。 B1060核东北与早稻田《梅花易評註》12、15–16、22的例、评、异说。区分只取时数作下、以时名代顺数、同刻多事取次支。固定节二与评注正例做交叉反查，勿把评者记录的秘传视为赞同或历史实测。",
+    "current_research_anchor": "B1060《評註》12时数独定下与15时名取数分读。二者叠用酉六仍得解，却是二动，印本解上明列总三十。套巳四独下反得屯二之节。只看卦名会混淆方法和本变方向。次支与加一只在按支序亥跨子且日期固定时有下卦差别，属条件测试。 B1061核《分類故事要語》正德刊本卷一辨击钟数和宫内厅夹纸的异同。只解决巳四的时名解释、河洛与纳音引文边界及是否明确入卦。若无新的取数句则收束此线，B1062回到梅花同刻三家，分开加姓画、加时数和换支。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -4254,6 +4256,12 @@
         "audit": "docs/ENGISHIKI-AND-HOUR-NAMES-B1059.json",
         "active_sha256": "dc599edc50747ae12533490a9e28870fab633a65ea60410696c097c7811f6618",
         "audit_sha256": "3bae00e523daacf40cdd9a1abada0dce48ae620853817fd19c154b58e6ae3281"
+      },
+      {
+        "batch": "B1060",
+        "audit": "docs/HOUR-ONLY-AND-HOUR-NAMES-B1060.json",
+        "active_sha256": "be349eb63c2c70f92782cacd70383914b48904beb9c8ae994b137de5694a10b9",
+        "audit_sha256": "8293db3c22de6a83136a4fc53aefa9bc6bdaa23495562762c48dd0d74d263bae"
       }
     ]
   },
@@ -4277,5 +4285,6 @@
   "progress_B1056": "B1056核上蔡语录上下篇、二程外书及三种伊洛渊源录。指屋条的起时是所知过去，坏期属另一端。谚解所增时字在坏期，不能反推起时输入。近事和加倍法在上蔡下篇另条，不作指屋算法，未证梅花作者。",
   "progress_B1057": "B1057对读六本椅枕。T、K、N置椅四项并不等于椅底也有时。S三处有时而无实值。Y67日下疑时。T20注明解重四为十四，T22另有节二复算提示，不能把枕破日径填为起制日或占银日。",
   "progress_B1058": "B1058东北T22左与韩国藏本R42的节二注相应。固定卯四、四月、十四日，用总数取爻，时数1至12仅四合。时差须余八为四，换年月日也救不了六。降为上下卦数取爻则十二也合。巳四可解释局部，七项有辨别力的旧算均取支序，不作通则。",
-  "progress_B1059": "B1059对校延喜式两刊本，门鼓等二度各十二下、诸时鼓九至四、钟依刻数分条。谚解另栏九倍数取个位恰合十二时鼓数，昼夜五十四不能按逐时击数求和。夹纸另谈河洛与纳音，未定抄年。和钟双标支持时名，仍不判占法。"
+  "progress_B1059": "B1059对校延喜式两刊本，门鼓等二度各十二下、诸时鼓九至四、钟依刻数分条。谚解另栏九倍数取个位恰合十二时鼓数，昼夜五十四不能按逐时击数求和。夹纸另谈河洛与纳音，未定抄年。和钟双标支持时名，仍不判占法。",
+  "progress_B1060": "B1060《評註》12时数独定下与15时名取数分读。二者叠用酉六仍得解，却是二动，印本解上明列总三十。套巳四独下反得屯二之节。只看卦名会混淆方法和本变方向。次支与加一只在按支序亥跨子且日期固定时有下卦差别，属条件测试。"
 }
