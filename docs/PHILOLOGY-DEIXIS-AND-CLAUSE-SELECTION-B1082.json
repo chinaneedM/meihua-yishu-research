@@ -1,0 +1,812 @@
+{
+  "schema": "MH-PHILOLOGY-DEIXIS-AND-CLAUSE-SELECTION-V1",
+  "batch": "B1082",
+  "date": "2026-12-29",
+  "parent_batch": "B1081",
+  "title": "方位指向、句序与对象动词的竞争释读",
+  "baseline": {
+    "head": "e4d5f0a9575a00de9485244d5fee1f3c239b6911",
+    "tree": "65d62622bedf60e8f44e5ad08e1d94b7693c5d7a",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52354540373,
+    "recovery_job": 161930467555,
+    "recovery": "R5 PASS; remote CI"
+  },
+  "summary": "B1082复读庆应K9/10/14–16、W29/30、H49/50九既有图，复用本轮B1081十页，增7个语义用例（共19）。承接B118、B124/125、B1054/55：老人从巽来/往巽同取巽不等于物理向量同；后一句不定第二/末，W或与H疑合不强合；K自客问、初置时成器之时及初植分别归档。五端法例、两相反合成轨迹和六句选取假设反例说明语义差异可进入算法；不裁祖本、语声通法或观测原点。4个辞书词条实读，4教材仍目录级。",
+  "next": "B1083从语义门禁转回取数运算的原文精读：复查卷一卦以八除、爻以六除、年月日時、丈尺/尺寸及语声明算，分辨数、零/餘、整、過、不滿、合、加、取的句法、量词与作用域。优先核W/H/K及B1001/1003/1005等既有证据，只对真正影响输入/余数的竞争释读做最小反例，既有重复测试不再扩量。术语索引追加；有合法教材正文则按具体章节学习，否则诚实登记缺口。H38疑合、K后一句具体位置、日注书影与四P0仍开放；不改生产软件、不越仓。",
+  "scope": "三见证定向语言考证；不重计已知B118/124/125/1054/1055差异为首次发现。",
+  "witnesses": {
+    "W": {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "edition": "文明书局本，1925",
+      "pdf_pages": 232
+    },
+    "H": {
+      "source": "MH-S-0038",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CNTS-00047981941_1_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D%28%E5%AE%8B%29_%E8%91%97.pdf",
+      "edition": "韩国国立中央图书馆藏第一文件，具体抄写及成书时代不由本批决定",
+      "pdf_pages": 78
+    },
+    "T": {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+      "receipt": "turn816575view0; turn816575view1; turn816575view2",
+      "scope": "现代录文，不独立见证"
+    },
+    "K": {
+      "source": "MH-S-0036",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "edition": "庆应义塾藏写本；馆目鉴定室町后期写，序纪景泰甲戌，不由此定本文起源",
+      "pdf_pages": 41
+    }
+  },
+  "views": [
+    {
+      "witness": "K",
+      "pdf_page": 9,
+      "zero_based": 8,
+      "receipt": "turn873662view0",
+      "scope": "多语初/后句、人物类型",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 10,
+      "zero_based": 9,
+      "receipt": "turn873662view1",
+      "scope": "动来方位、初植、器物两时连文、自客问",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 14,
+      "zero_based": 13,
+      "receipt": "turn873662view2",
+      "scope": "老人从巽方来、卯时与原算",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 15,
+      "zero_based": 14,
+      "receipt": "turn873662view3",
+      "scope": "少年从离来、牛哀于坎、鸡悲鸣于乾",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 16,
+      "zero_based": 15,
+      "receipt": "turn873662view4",
+      "scope": "枯枝坠于兑、风从何来",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 29,
+      "zero_based": 28,
+      "receipt": "turn336830view1",
+      "scope": "鸡鸣于乾、枯枝坠地于兑",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 30,
+      "zero_based": 29,
+      "receipt": "turn336830view2",
+      "scope": "风从南来、东来与家人益",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "H",
+      "pdf_page": 49,
+      "zero_based": 48,
+      "receipt": "turn336830view3",
+      "scope": "鸡鸣于乾",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "H",
+      "pdf_page": 50,
+      "zero_based": 49,
+      "receipt": "turn336830view4",
+      "scope": "枯枝坠地于兑、风觉开头",
+      "coverage": "re-read_existing"
+    }
+  ],
+  "reused_views": [
+    {
+      "witness": "W",
+      "pdf_page": 19,
+      "zero_based": 18,
+      "printed": 7,
+      "receipt": "turn693911view3",
+      "scope": "尺寸、为人占、或/人品/初末句",
+      "coverage": "same_turn_B1081_reuse",
+      "prior_audit": "docs/PHILOLOGY-AND-CASTING-ANCHORS-B1081.json"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 20,
+      "zero_based": 19,
+      "printed": 8,
+      "receipt": "turn693911view4",
+      "scope": "外物、自占、动物、静物初植",
+      "coverage": "same_turn_B1081_reuse",
+      "prior_audit": "docs/PHILOLOGY-AND-CASTING-ANCHORS-B1081.json"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 21,
+      "zero_based": 20,
+      "printed": 9,
+      "receipt": "turn941463view1",
+      "scope": "静物末段、无故不占、端法",
+      "coverage": "same_turn_B1081_reuse",
+      "prior_audit": "docs/PHILOLOGY-AND-CASTING-ANCHORS-B1081.json"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 27,
+      "zero_based": 26,
+      "printed": 15,
+      "receipt": "turn941463view2",
+      "scope": "老人、成卦后迟速",
+      "coverage": "same_turn_B1081_reuse",
+      "prior_audit": "docs/PHILOLOGY-AND-CASTING-ANCHORS-B1081.json"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 28,
+      "zero_based": 27,
+      "printed": 16,
+      "receipt": "turn941463view3",
+      "scope": "两花、少年、牛",
+      "coverage": "same_turn_B1081_reuse",
+      "prior_audit": "docs/PHILOLOGY-AND-CASTING-ANCHORS-B1081.json"
+    },
+    {
+      "witness": "H",
+      "pdf_page": 38,
+      "zero_based": 37,
+      "printed": 37,
+      "receipt": "turn661541view0",
+      "scope": "为人占语声、人品、来意",
+      "coverage": "same_turn_B1081_reuse",
+      "prior_audit": "docs/PHILOLOGY-AND-CASTING-ANCHORS-B1081.json"
+    },
+    {
+      "witness": "H",
+      "pdf_page": 39,
+      "zero_based": 38,
+      "printed": 38,
+      "receipt": "turn938551view0",
+      "scope": "自占、动物、静物初置",
+      "coverage": "same_turn_B1081_reuse",
+      "prior_audit": "docs/PHILOLOGY-AND-CASTING-ANCHORS-B1081.json"
+    },
+    {
+      "witness": "H",
+      "pdf_page": 40,
+      "zero_based": 39,
+      "printed": 39,
+      "receipt": "turn938551view1",
+      "scope": "静物末、小字排版、端法",
+      "coverage": "same_turn_B1081_reuse",
+      "prior_audit": "docs/PHILOLOGY-AND-CASTING-ANCHORS-B1081.json"
+    },
+    {
+      "witness": "H",
+      "pdf_page": 47,
+      "zero_based": 46,
+      "printed": 46,
+      "receipt": "turn661541view2",
+      "scope": "老人占、迟速",
+      "coverage": "same_turn_B1081_reuse",
+      "prior_audit": "docs/PHILOLOGY-AND-CASTING-ANCHORS-B1081.json"
+    },
+    {
+      "witness": "H",
+      "pdf_page": 48,
+      "zero_based": 47,
+      "printed": 47,
+      "receipt": "turn661541view3",
+      "scope": "两花、少年、牛",
+      "coverage": "same_turn_B1081_reuse",
+      "prior_audit": "docs/PHILOLOGY-AND-CASTING-ANCHORS-B1081.json"
+    }
+  ],
+  "sources": [
+    {
+      "id": "MH-S-2697",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=11559&la=1&powerMode=0",
+      "locator": "turn422531search3；往条"
+    },
+    {
+      "id": "MH-S-2698",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=9950",
+      "locator": "turn422531search5；從条"
+    },
+    {
+      "id": "MH-S-2699",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=4847&la=0&powerMode=0",
+      "locator": "turn422531search0；後条"
+    },
+    {
+      "id": "MH-S-2700",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=5052&la=1&powerMode=0",
+      "locator": "turn422531search1；或条"
+    }
+  ],
+  "entries": [
+    {
+      "id": "MH-LEX-0013",
+      "term": "往／從……來",
+      "system": "梅花易数",
+      "work": "卷一三传世见证",
+      "revision_of": "MH-LEX-0010",
+      "anchors": [
+        "K14",
+        "W27",
+        "H47"
+      ],
+      "context": "老人方向异文。",
+      "grammar": "往+目标方；从+来源方+来。",
+      "preferred": "庆应写本从巽来，文明/韩藏往巽；三本同取巽为下卦。",
+      "alternatives": [
+        "来向、去向、当前相对位置、实际运动方向是分立候选，不定统一原点。"
+      ],
+      "impact": "同一符号卦方不能反推出相同的物理方向。",
+      "status": "witness_variant",
+      "support": [
+        "MH-S-2697",
+        "MH-S-2698",
+        "MH-S-1416"
+      ],
+      "limit": "B118已记此异文，本轮重新精读；不是新发现。"
+    },
+    {
+      "id": "MH-LEX-0014",
+      "term": "於／東來／動來",
+      "system": "梅花易数",
+      "work": "卷一三传世见证",
+      "revision_of": "MH-LEX-0010",
+      "anchors": [
+        "K10",
+        "K15",
+        "K16",
+        "W28",
+        "W29",
+        "W30",
+        "H39",
+        "H48",
+        "H49",
+        "H50"
+      ],
+      "context": "动物条、牛鸡鸣、枯枝坠地、风觉。",
+      "grammar": "于+方给事件位置；从/来给来源，东来承接风从何方来的语境。",
+      "preferred": "按句中位置、来源、去向分档；K动物条动来，W/H物来。",
+      "alternatives": [
+        "东来作为向东运动的现代误读；物所在与动作来向混同。"
+      ],
+      "impact": "不以鸣声方向推面向、不以枝坠位置推运动来源；风源方另分。",
+      "status": "preferred_in_context",
+      "support": [
+        "MH-S-2697",
+        "MH-S-2698"
+      ],
+      "limit": "无原始坐标或测向工具，物来语义和原点未裁；不将风语义普遍移植。"
+    },
+    {
+      "id": "MH-LEX-0015",
+      "term": "初一句／後一句／末後所聞",
+      "system": "梅花易数",
+      "work": "卷一三传世见证",
+      "revision_of": "MH-LEX-0007",
+      "anchors": [
+        "K9",
+        "W19",
+        "H38"
+      ],
+      "context": "为人占多语条。",
+      "grammar": "初和后为次序修饰语；后不必为最后；末后须有观察窗终点。",
+      "preferred": "K初一句上、后一句下；W初听一句或末后所闻一句；H疑合另列。",
+      "alternatives": [
+        "K后=第二或最后；W单取初/末后；H两语结合具体方法未知。"
+      ],
+      "impact": "预先定义语句边界、输入选择、冻结时点；不据反馈回选。",
+      "status": "open_variant",
+      "support": [
+        "MH-S-2699",
+        "MH-S-2700"
+      ],
+      "limit": "B124/125已录三见证区别；本轮无三句以上原始实算支持最终选法。"
+    },
+    {
+      "id": "MH-LEX-0016",
+      "term": "合／或",
+      "system": "梅花易数",
+      "work": "卷一三传世见证",
+      "revision_of": "MH-LEX-0007",
+      "anchors": [
+        "K9",
+        "W19",
+        "H38"
+      ],
+      "context": "多语条, H38疑字与小字。",
+      "grammar": "合和或对联合/选择有不同影响；W有明确或。",
+      "preferred": "H38本轮仍较像合，单人目验，未裁；小字余句不用不补成明确上下卦分配。",
+      "alternatives": [
+        "或字抄讹；合两句分别取卦；合字数后再分；其他未明。"
+      ],
+      "impact": "保留候选，不为H擅写新算法。",
+      "status": "open_variant",
+      "support": [
+        "MH-S-2700"
+      ],
+      "limit": "需要独立高分辨率/传本与实际算例，暂不重复目验同图。"
+    },
+    {
+      "id": "MH-LEX-0017",
+      "term": "自客問／自有問",
+      "system": "梅花易数",
+      "work": "卷一三传世见证",
+      "revision_of": "MH-LEX-0012",
+      "anchors": [
+        "K10",
+        "W21",
+        "H40"
+      ],
+      "context": "静物条牡丹简述；B1081详例。",
+      "grammar": "自的来源/反身/承接需结合客、有问。",
+      "preferred": "K10读自客问，W21自有问，H40小字仍暂读自有问；客问是可能触发者。",
+      "alternatives": [
+        "自=自己；自=由；据异文改写其他版本。"
+      ],
+      "impact": "明确问者与占者身份，不由自字选精确问时。",
+      "status": "witness_variant",
+      "support": [],
+      "limit": "K一人复读；H小字保留暂读，未裁原文祖本。"
+    },
+    {
+      "id": "MH-LEX-0018",
+      "term": "初置時／成器之時／置成之時",
+      "system": "梅花易数",
+      "work": "卷一三传世见证",
+      "revision_of": "MH-LEX-0006",
+      "anchors": [
+        "K10",
+        "W20",
+        "W21",
+        "H39"
+      ],
+      "context": "器物起时。",
+      "grammar": "K两时语连文并有皆；W/H置成之时较简。",
+      "preferred": "初置与成器可分别设候选；W/H置成仍有合成动作语义。",
+      "alternatives": [
+        "购入、首次安置、制作完成、启用可能重合或不同。"
+      ],
+      "impact": "不补具体粒度，不把多个事件锚点自动等同。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-2692"
+      ],
+      "limit": "B1054/1055已纠正并分列，本批接入术语库，不重新申报。"
+    },
+    {
+      "id": "MH-LEX-0019",
+      "term": "初植／初置（增庆应）",
+      "system": "梅花易数",
+      "work": "卷一三传世见证",
+      "revision_of": "MH-LEX-0005",
+      "anchors": [
+        "K10",
+        "W20",
+        "H39"
+      ],
+      "context": "树木起时；三见证不同字形。",
+      "grammar": "初+动词+之时。",
+      "preferred": "K10/W20植，H39置；沿B1054四本的初植记录，同时增加H见证的初置保留。",
+      "alternatives": [
+        "置含设置或栽种等，不必然是买入或移植。"
+      ],
+      "impact": "原始事件精度未知时保留候选，不填造年月日时。",
+      "status": "witness_variant",
+      "support": [
+        "MH-S-2692",
+        "MH-S-2693"
+      ],
+      "limit": "不据见证数量裁祖本；B1054四本范围与本次三本范围不同。"
+    }
+  ],
+  "labels": [
+    {
+      "case": "老人",
+      "readings": {
+        "K": "從巽方來",
+        "W": "往巽方",
+        "H": "往巽方"
+      },
+      "roles": {
+        "K": "source",
+        "W": "destination",
+        "H": "destination"
+      },
+      "symbol": "巽",
+      "upper": 1,
+      "lower": 5,
+      "hour": 4,
+      "views": [
+        "K14",
+        "W27",
+        "H47"
+      ],
+      "total": 10,
+      "moving": 4,
+      "observer_coordinates": "not_recorded",
+      "heading": "not_independently_recorded"
+    },
+    {
+      "case": "少年",
+      "readings": {
+        "K": "從離方來",
+        "W": "從離方來",
+        "H": "從離方來"
+      },
+      "roles": {
+        "K": "source",
+        "W": "source",
+        "H": "source"
+      },
+      "symbol": "離",
+      "upper": 7,
+      "lower": 3,
+      "hour": 7,
+      "views": [
+        "K15",
+        "W28",
+        "H48"
+      ],
+      "total": 17,
+      "moving": 5,
+      "observer_coordinates": "not_recorded",
+      "heading": "not_independently_recorded"
+    },
+    {
+      "case": "牛",
+      "readings": {
+        "K": "牛哀於坎方",
+        "W": "牛鳴於坎方",
+        "H": "牛鳴於坎方"
+      },
+      "roles": {
+        "K": "event_location",
+        "W": "event_location",
+        "H": "event_location"
+      },
+      "symbol": "坎",
+      "upper": 8,
+      "lower": 6,
+      "hour": 7,
+      "views": [
+        "K15",
+        "W28",
+        "H48"
+      ],
+      "total": 21,
+      "moving": 3,
+      "observer_coordinates": "not_recorded",
+      "heading": "not_independently_recorded"
+    },
+    {
+      "case": "鸡",
+      "readings": {
+        "K": "悲鳴於乾方",
+        "W": "鳴於乾方",
+        "H": "鳴於乾方"
+      },
+      "roles": {
+        "K": "event_location",
+        "W": "event_location",
+        "H": "event_location"
+      },
+      "symbol": "乾",
+      "upper": 5,
+      "lower": 1,
+      "hour": 4,
+      "views": [
+        "K15",
+        "W29",
+        "H49"
+      ],
+      "total": 10,
+      "moving": 4,
+      "observer_coordinates": "not_recorded",
+      "heading": "not_independently_recorded"
+    },
+    {
+      "case": "枯枝",
+      "readings": {
+        "K": "墜地於兌方",
+        "W": "墜地於兌方",
+        "H": "墜地於兌方"
+      },
+      "roles": {
+        "K": "event_location",
+        "W": "event_location",
+        "H": "event_location"
+      },
+      "symbol": "兌",
+      "upper": 3,
+      "lower": 2,
+      "hour": 5,
+      "views": [
+        "K16",
+        "W29",
+        "H50"
+      ],
+      "total": 10,
+      "moving": 4,
+      "observer_coordinates": "not_recorded",
+      "heading": "not_independently_recorded"
+    }
+  ],
+  "vector_fixture": {
+    "scope": "两个虚构直线轨迹，东为+x、北为+y，经过同一观察原点；原文没有坐标与速度数据。仅作反例而非真实轨迹重建。",
+    "rows": [
+      {
+        "id": "A_K_source",
+        "from": [
+          1,
+          -1
+        ],
+        "to": [
+          -1,
+          1
+        ],
+        "observer": [
+          0,
+          0
+        ],
+        "heading": "乾",
+        "source": "巽",
+        "destination": "乾",
+        "literal_role": "source",
+        "literal_trigram": "巽",
+        "chart": [
+          1,
+          5,
+          4
+        ],
+        "wrong_uniform_heading": [
+          1,
+          1,
+          6
+        ]
+      },
+      {
+        "id": "B_W_destination",
+        "from": [
+          -1,
+          1
+        ],
+        "to": [
+          1,
+          -1
+        ],
+        "observer": [
+          0,
+          0
+        ],
+        "heading": "巽",
+        "source": "乾",
+        "destination": "巽",
+        "literal_role": "destination",
+        "literal_trigram": "巽",
+        "chart": [
+          1,
+          5,
+          4
+        ],
+        "wrong_uniform_source": [
+          1,
+          1,
+          6
+        ]
+      }
+    ],
+    "conclusion": "literal source vs destination selects same symbolic label on opposite paths; uniform heading or uniform source can change chart. Positions coincide at the observer in the hypothetical path; bearing at coincidence undefined."
+  },
+  "speech_fixture": {
+    "scope": "synthetic 3 clauses of 2,4,6 character counts; conditional equal split for one or combined clause, direct count pairing, no extra hour for this fixture only. NOT historical sound mapping or adoption of new rule.",
+    "counts": [
+      2,
+      4,
+      6
+    ],
+    "rows": [
+      {
+        "id": "W_first",
+        "selected": [
+          1
+        ],
+        "parts": [
+          1,
+          1
+        ],
+        "basis": "single phrase of 2 characters evenly split; W candidate",
+        "result": [
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "W_last",
+        "selected": [
+          3
+        ],
+        "parts": [
+          3,
+          3
+        ],
+        "basis": "single phrase of 6 characters evenly split; W candidate",
+        "result": [
+          3,
+          3,
+          6
+        ]
+      },
+      {
+        "id": "K_first_second",
+        "selected": [
+          1,
+          2
+        ],
+        "parts": [
+          2,
+          4
+        ],
+        "basis": "後=next; K candidate",
+        "result": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "id": "K_first_last",
+        "selected": [
+          1,
+          3
+        ],
+        "parts": [
+          2,
+          6
+        ],
+        "basis": "後=last; K candidate",
+        "result": [
+          2,
+          6,
+          2
+        ]
+      },
+      {
+        "id": "H_join_then_split",
+        "selected": [
+          1,
+          3
+        ],
+        "parts": [
+          4,
+          4
+        ],
+        "basis": "hypothetical 合 as concatenation and equal split, not attested rule",
+        "result": [
+          4,
+          4,
+          2
+        ]
+      },
+      {
+        "id": "H_pair",
+        "selected": [
+          1,
+          3
+        ],
+        "parts": [
+          2,
+          6
+        ],
+        "basis": "hypothetical 合 as direct pairing, not attested rule",
+        "result": [
+          2,
+          6,
+          2
+        ]
+      }
+    ],
+    "conclusion": "Different candidate grammar gives distinct (upper, lower, moving) outputs; H_pair equals K_first_last conditionally, not proof of same wording. Last clause requires a bounded observation window."
+  },
+  "learning": {
+    "catalogue_only": [
+      "MH-S-2685",
+      "MH-S-2686",
+      "MH-S-2687",
+      "MH-S-2688"
+    ],
+    "entries_read": [
+      "MH-S-2697",
+      "MH-S-2698",
+      "MH-S-2699",
+      "MH-S-2700"
+    ],
+    "parallel_read": {
+      "id": "MH-S-1416",
+      "receipt": "turn145001search0",
+      "scope": "日月、寒暑往来用作循环/时序对照，不移植为方位编码"
+    },
+    "tasks": [
+      {
+        "topic": "虚词与语法",
+        "status": "applied_via_dictionary_and_original_clauses",
+        "focus": "从、往、或、后及前后语义"
+      },
+      {
+        "topic": "词义与文献异文",
+        "status": "applied_to_three_witnesses",
+        "focus": "初植/初置；自客问/自有问；合/或"
+      },
+      {
+        "topic": "王力教材",
+        "status": "catalogue_only",
+        "focus": "第一册通论古今词义、词类活用、指代；无正文研读回执"
+      }
+    ]
+  },
+  "prior_work": [
+    "B118 direction witness variants",
+    "B124 and B125 multi-speech variants",
+    "B261 direction roles",
+    "B1054 and B1055 object times",
+    "B1081 initial index"
+  ],
+  "verification": {
+    "script": "scripts/audit-philology-deixis-b1082.py",
+    "scope": "five historical arithmetic readbacks, two synthetic trajectory counterexamples, six clause-selection counterfactuals, append-only index and provenance guards"
+  },
+  "question_updates": {
+    "MH-Q-0001": "B1082九既有书影复读与B1081同轮十页复用，K/W/H方向与初末句异文沿B118/124/125，K初植与两器物时语接B1054/1055。H38疑合及H40小字仍存，未裁独立谱系。",
+    "MH-Q-0009": "K9初一句上后一句下、W19初或末单句、H38疑合与小字余句不用不统一。仅以3个合成语句长度2/4/6，在假设不加时的同一数值框架构造不同结果；非新古法。",
+    "MH-Q-0013": "多语选句语义和字符/声调赋值、加时/取爻各分层；B1082合成计数例不改变B1076今日动静明算。",
+    "MH-Q-0064": "K10自客问/W21自有问仍不规定问时取数；K器物初置时与成器时、K/W初植和H初置保留对象事件候选，不擅补时间精度。",
+    "MH-Q-0070": "K14从巽与W27/H47往巽仍同取巽；五端法的来源、去向、事件位置分列；两合成相反轨迹在各字面规则下同得姤四，不能逆推出相同运动或统一物理向量。",
+    "MH-Q-0071": "K后一句未明第二/末；W末后必须有定义的语句观察窗，H疑合不定分配。不把选句窗口结束、观察时、起卦取时、成卦冻结等自动视为一刻。"
+  },
+  "ledger": {
+    "new_sources": 4,
+    "updated_sources": 4,
+    "new_questions": 0,
+    "updated_questions": 6,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2700,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "limits": [
+    "9 newly displayed pages previously covered; 10 inherited pages not counted twice. K/H difficult glyphs remain individual readings.",
+    "Direction source/destination/event location not a confirmed geometry convention. No independent physical coordinates, time, case outcomes or divination validation.",
+    "H38 合 remains tentative; K 後 not necessarily last. Prior records already identify these variants.",
+    "Modern dictionaries and premodern parallel use do not prove specialized meaning. Four recommended books are still catalogue-only.",
+    "Only Meihua repo updated; no production change, no private manuscript exposure."
+  ]
+}
