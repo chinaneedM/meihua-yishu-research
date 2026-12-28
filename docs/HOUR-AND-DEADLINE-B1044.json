@@ -1,0 +1,262 @@
+{
+  "schema": "meihua-hour-and-deadline-b1044",
+  "batch": "B1044",
+  "date": "2026-12-28",
+  "parent_batch": "B1043",
+  "title": "动爻与所断日数能否反推时数及迟速倍率",
+  "baseline": {
+    "head": "7622cb1e4fb25fc18f0ef62d67a5544e62e033bf",
+    "tree": "ca7d5934958c4f772c66865c970dd18071962da7",
+    "push_checks": "12/12",
+    "r5": "PASS",
+    "prior_audits": 95
+  },
+  "linked_questions": [
+    "MH-Q-0046",
+    "MH-Q-0064"
+  ],
+  "summary": "B1044固定物、方两卦，枚举十二时数及半、全、倍。五例180种组合中有两组同爻同日数仍双解；五例所用刊本断数本身在模型内各有一解。庆应牛二十日与三爻无联合解，不能靠改午为巳消除。途中行走不足以自动折半。",
+  "next": "B1045以《梅花心易即座考》定向复核老人、少年、牛、鸡、枯枝。逐条比较同书算例与后文复述、四见证所断与叙事，查日内、至期、第几日、日目等词是否使后文更具体或转换目标。重点比对印208、209、211，不以日文重述回改汉文。把能区分历日与时长的证据和不能区分者列明，并复核传承依赖。",
+  "fixed_inputs": {
+    "old": {
+      "name": "老人",
+      "parts": [
+        1,
+        5,
+        4
+      ],
+      "line": 4,
+      "forecast_numeral": 5,
+      "ratio": "1/2",
+      "trigger_motion": "walking"
+    },
+    "boy": {
+      "name": "少年",
+      "parts": [
+        7,
+        3,
+        7
+      ],
+      "line": 5,
+      "forecast_numeral": 17,
+      "ratio": "1",
+      "trigger_motion": "unreported"
+    },
+    "ox": {
+      "name": "牛",
+      "parts": [
+        8,
+        6,
+        7
+      ],
+      "line": 3,
+      "forecast_numeral": 21,
+      "ratio": "1",
+      "trigger_motion": "unreported"
+    },
+    "chicken": {
+      "name": "鸡",
+      "parts": [
+        5,
+        1,
+        4
+      ],
+      "line": 4,
+      "forecast_numeral": 10,
+      "ratio": "1",
+      "trigger_motion": "unreported"
+    },
+    "branch": {
+      "name": "枯枝",
+      "parts": [
+        3,
+        2,
+        5
+      ],
+      "line": 4,
+      "forecast_numeral": 10,
+      "ratio": "1",
+      "trigger_motion": "walking"
+    }
+  },
+  "text_and_scope": [
+    "N/Q为五题行款主对照，K/W作异读。触发时运动主体是占者。来者的运动不自动转给占者。老人明记折半，另四题的1只是数字比值，未推定身体姿态。",
+    "N14、Q15右端法后天题下至左8，K14右9至左10，W27c4至W28c2。两刊与庆应作从巽方来，文明作往巽方；庆应老人九四引句包有魚，两刊包無魚。N/Q见二花，K写二皆。非B1044首次发现异文。",
+    "少年见N14/Q15左9至次图右5、K15右1–7、W28c3–8。定亲非结婚。至期没有另列第几天。牛、鸡、枯枝断语、版别及位置沿B1043.readings。",
+    "同爻两时数已见B971。方案仅对取数文本作内部约束，不假定运动、日数和倍率有自然因果，也不据结果改盘。"
+  ],
+  "receipts": {
+    "iiif": {
+      "n14": {
+        "canvas": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/14",
+        "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000014/full/full/0/default.jpg",
+        "sha256": "d31af6de38948bee625c0cbb3923f683c9158936d17a03ea3ba132c90f4300b3",
+        "bytes": 2655631,
+        "wh": [
+          7321,
+          5381
+        ]
+      },
+      "q15": {
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p15",
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330420.tiff/full/full/0/default.jpg",
+        "sha256": "c32737254be7e24ffe0d2b820b2a645aff5f22be788a58b382e6143f645ee111",
+        "bytes": 6061514,
+        "wh": [
+          6592,
+          4672
+        ],
+        "manifest_url_before_size_selection": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330420.tiff/full/max/0/default.jpg"
+      },
+      "k14": {
+        "canvas": "https://dcollections.lib.keio.ac.jp/sites/default/files/iiif/KAN/132X-32_4-1/page14",
+        "url": "https://iiif.lib.keio.ac.jp/iipsrv/KAN/132X-32_4-1/tif/015.tif/full/full/0/default.jpg",
+        "sha256": "927b8d67d194edceefc1bace701eac56f414dc324e4fffc6e1bb178188d0945c",
+        "bytes": 3898596,
+        "wh": [
+          4481,
+          3252
+        ]
+      }
+    },
+    "other": "B1043同轮已核N15/16、Q16/17、K15/16、W27–30原图。K14前批只核花例，此次另核老人文字。同页不另计新增覆盖。"
+  },
+  "models": {
+    "prefix": "物数+方位数固定，时数按子1至亥12。取合数除6余数，0为6。",
+    "multipliers": [
+      "1/2",
+      "1",
+      "2"
+    ],
+    "day_label": "只读所断数字。期限与第几日的含义分别保留，不把叙验用作输入。",
+    "rounding": "分数原值为主比较。下取整与上取整仅作敏感性对照。",
+    "conditioning": "以题或有序卦对为分组条件。爻与期限都由合数派生，不能当成两份独立实证。"
+  },
+  "five_case_counts": {
+    "line": {
+      "inputs": 180,
+      "groups": 30,
+      "multiplicities": {
+        "6": 30
+      }
+    },
+    "days": {
+      "inputs": 180,
+      "groups": 160,
+      "multiplicities": {
+        "1": 140,
+        "2": 20
+      }
+    },
+    "exact": {
+      "inputs": 180,
+      "groups": 178,
+      "multiplicities": {
+        "1": 176,
+        "2": 2
+      }
+    },
+    "floor": {
+      "inputs": 180,
+      "groups": 178,
+      "multiplicities": {
+        "1": 176,
+        "2": 2
+      }
+    },
+    "ceil": {
+      "inputs": 180,
+      "groups": 175,
+      "multiplicities": {
+        "1": 170,
+        "2": 5
+      }
+    }
+  },
+  "exact_collisions": [
+    {
+      "case": "branch",
+      "moving": 6,
+      "days": "6",
+      "inputs": [
+        [
+          1,
+          "1"
+        ],
+        [
+          7,
+          "1/2"
+        ]
+      ]
+    },
+    {
+      "case": "branch",
+      "moving": 6,
+      "days": "12",
+      "inputs": [
+        [
+          1,
+          "2"
+        ],
+        [
+          7,
+          "1"
+        ]
+      ]
+    }
+  ],
+  "ordered_pair_counts": {
+    "exact": {
+      "inputs": 2304,
+      "groups": 2284,
+      "multiplicities": {
+        "1": 2264,
+        "2": 20
+      }
+    },
+    "floor": {
+      "inputs": 2304,
+      "groups": 2278,
+      "multiplicities": {
+        "1": 2252,
+        "2": 26
+      }
+    },
+    "ceil": {
+      "inputs": 2304,
+      "groups": 2269,
+      "multiplicities": {
+        "1": 2234,
+        "2": 35
+      }
+    }
+  },
+  "conditional_result": "全域同爻的两合数为T、T+6。精确数同值只余T=6，物方之和≤5，共10对，每对两组歧义。若舍去尾数或进一，额外小合数分别为5或7。不能据此反识别时区、日界或太阳时。",
+  "question_updates": {
+    "MH-Q-0046": "B1044核五端法所断日数与动爻。固定物方后有双解，老人、枯枝触发同在途中且同为十数四爻，所断却为五与十，触发姿态不是通用倍率。庆应牛二十日内与三爻在半/全/倍域无联合解。",
+    "MH-Q-0064": "B1044形式检查分离了时数、时支标签和自然时基。相邻时数必换动爻，亥至子总数差负十一，不能顺加一。给定支序后的局部可识别性不能裁定历史钟表或真太阳时。"
+  },
+  "verification": {
+    "checks": 56,
+    "script": "scripts/audit-hour-deadline-b1044.py",
+    "report": "docs/batches/B1044-HOUR-AND-DEADLINE.md",
+    "ci": "GitHub Actions by resulting commit"
+  },
+  "ledger": {
+    "new_sources": 0,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 2,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2658,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  }
+}

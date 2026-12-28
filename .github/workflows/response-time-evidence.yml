@@ -17,3 +17,5 @@ jobs:
           persist-credentials: false
       - name: Validate witness distinctions and duration counterexamples
         run: python3 scripts/audit-response-windows-b1043.py
+      - name: Check B1044 moving lines, hour numbers and deadline multipliers
+        run: python3 scripts/audit-hour-deadline-b1044.py

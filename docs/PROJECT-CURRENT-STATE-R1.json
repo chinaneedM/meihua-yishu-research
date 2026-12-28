@@ -2416,9 +2416,12 @@
     "docs/RESPONSE-WINDOWS-B1043.json",
     "docs/batches/B1043-RESPONSE-WINDOWS.md",
     "scripts/audit-response-windows-b1043.py",
-    ".github/workflows/response-time-evidence.yml"
+    ".github/workflows/response-time-evidence.yml",
+    "docs/HOUR-AND-DEADLINE-B1044.json",
+    "docs/batches/B1044-HOUR-AND-DEADLINE.md",
+    "scripts/audit-hour-deadline-b1044.py"
   ],
-  "next": "B1043复核五例四见证。观梅伤股所在语段、鸡占期限词和枯枝欲伐与实伐有别。庆应牛例同页总数21而断20日内。以日界、起点、含首日和足时长分开检验，后验缺真实发生日仍不可判。 B1044在B971已知同爻两时支的基础上，核老人、少年、牛、鸡、枯枝的动爻与断语日数能否联合辨别时支及半、全、倍。复核适用条件，独立枚举精确分数及取整反例，核庆应牛例20与三爻、行途中不必行半及亥子跨界。不得据反馈改时，不把条件内唯一性当作自然时基或预测效验。",
+  "next": "B1044固定物、方两卦，枚举十二时数及半、全、倍。五例180种组合中有两组同爻同日数仍双解；五例所用刊本断数本身在模型内各有一解。庆应牛二十日与三爻无联合解，不能靠改午为巳消除。途中行走不足以自动折半。 B1045以《梅花心易即座考》定向复核老人、少年、牛、鸡、枯枝。逐条比较同书算例与后文复述、四见证所断与叙事，查日内、至期、第几日、日目等词是否使后文更具体或转换目标。重点比对印208、209、211，不以日文重述回改汉文。把能区分历日与时长的证据和不能区分者列明，并复核传承依赖。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2504,9 +2507,9 @@
     }
   },
   "last_batch": {
-    "id": "B1043",
-    "kind": "response_window_text_and_boundary_audit",
-    "public_audit": "docs/RESPONSE-WINDOWS-B1043.json",
+    "id": "B1044",
+    "kind": "hour_and_deadline_joint_constraints",
+    "public_audit": "docs/HOUR-AND-DEADLINE-B1044.json",
     "new_sources": 0,
     "updated_sources": 0,
     "new_questions": 0,
@@ -2522,7 +2525,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 32,
+    "validation_checks": 56,
     "ci": "GitHub Actions for this exact commit. See audit for local scope."
   },
   "execution_policy": {
@@ -2534,7 +2537,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B1043复核五例四见证。观梅伤股所在语段、鸡占期限词和枯枝欲伐与实伐有别。庆应牛例同页总数21而断20日内。以日界、起点、含首日和足时长分开检验，后验缺真实发生日仍不可判。 B1044在B971已知同爻两时支的基础上，核老人、少年、牛、鸡、枯枝的动爻与断语日数能否联合辨别时支及半、全、倍。复核适用条件，独立枚举精确分数及取整反例，核庆应牛例20与三爻、行途中不必行半及亥子跨界。不得据反馈改时，不把条件内唯一性当作自然时基或预测效验。",
+    "current_research_anchor": "B1044固定物、方两卦，枚举十二时数及半、全、倍。五例180种组合中有两组同爻同日数仍双解；五例所用刊本断数本身在模型内各有一解。庆应牛二十日与三爻无联合解，不能靠改午为巳消除。途中行走不足以自动折半。 B1045以《梅花心易即座考》定向复核老人、少年、牛、鸡、枯枝。逐条比较同书算例与后文复述、四见证所断与叙事，查日内、至期、第几日、日目等词是否使后文更具体或转换目标。重点比对印208、209、211，不以日文重述回改汉文。把能区分历日与时长的证据和不能区分者列明，并复核传承依赖。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -4109,6 +4112,12 @@
         "audit": "docs/RESPONSE-WINDOWS-B1043.json",
         "active_sha256": "fda2193c6a834b7dc629a27c922240f0d4db7d029765b59d100111e19bd8aabf",
         "audit_sha256": "e62bd4403df80fd4d24c1cfac7d2224bd67f1b142f0373f888c484f2a2d449b3"
+      },
+      {
+        "batch": "B1044",
+        "audit": "docs/HOUR-AND-DEADLINE-B1044.json",
+        "active_sha256": "93070935e491aa4af645feeb9262444db7ff5e9e198ace92951026df55c6da10",
+        "audit_sha256": "41b90123b1abfeb529b1d1f77ce8221d067aee05df2b74bc46bab326d6fcd952"
       }
     ]
   },
@@ -4116,5 +4125,6 @@
   "progress_B1040": "B1040完成B1036的19类方法与B1037的12项案例/规则逐项回接B1038时间锚点原型。明确区分成卦数值输入、观察/选择、起念、对象起源、解释性历日参照、成卦阶段、预测应期与结果知悉。B1038 selected_time_anchor_ids只能表达进入起卦数值映射的锚点，无法标记静占/日应的解释性历日用途、后天应期的时间计算用途及初听/末后所闻的观察选择用途；anchor_type缺last_observed。另发现B1038把预测时间窗示例放入target_event存在语义混淆，relative_horizon也不是精度。B1034已有chart.chart_frozen_at、freeze.frozen_at及prediction.endpoint.observation_window可分别承接部分角色；本批不修改Schema、不裁定时基、不新增预测规则。 详docs/MEIHUA-TIME-ANCHOR-METHOD-CROSSWALK-B1040.json；36项方法/案例语义断言待精确HEAD CI。",
   "progress_B1041": "B1041完成B1038时间锚点记录层语义提案。末后所闻是话语序列选择，不等同真实末次观察；提出独立observation_selection、带endpoint_id的time_use_roles对象、中性house_origin与time_expression_form；预测窗口、实际发生、结果核实、随访截止分轴。40/40语义与兼容检查通过；精确HEAD十项工作流10/10通过，R5恢复与审计链迁移PASS。B1034生产Schema和排盘软件未改，未做真实案例或预测效验。",
   "progress_B1042": "B1042独立候选校验器已区分语句选择、末次观察、历日解释、数值输入和各端点应期起点。78条旧夹具逐条同判，12条既有叙例及方法投影不造历日。购牛日不能代宰杀日，冻结后实际发生时间不能倒填事前观察。生产Schema和软件未改。 19个单元测试方法通过。完整启动语按约恢复，未推断触限轮数。",
-  "progress_B1043": "B1043复核五例四见证。观梅伤股所在语段、鸡占期限词和枯枝欲伐与实伐有别。庆应牛例同页总数21而断20日内。以日界、起点、含首日和足时长分开检验，后验缺真实发生日仍不可判。"
+  "progress_B1043": "B1043复核五例四见证。观梅伤股所在语段、鸡占期限词和枯枝欲伐与实伐有别。庆应牛例同页总数21而断20日内。以日界、起点、含首日和足时长分开检验，后验缺真实发生日仍不可判。",
+  "progress_B1044": "B1044固定物、方两卦，枚举十二时数及半、全、倍。五例180种组合中有两组同爻同日数仍双解；五例所用刊本断数本身在模型内各有一解。庆应牛二十日与三爻无联合解，不能靠改午为巳消除。途中行走不足以自动折半。"
 }
