@@ -1,0 +1,30 @@
+name: Meihua time-anchor candidate compatibility
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install the research validator in an isolated environment
+        run: |
+          python3 -m venv .b1042
+          .b1042/bin/python -m pip install jsonschema==4.26.0
+      - name: Compare legacy records and test candidate combinations
+        run: PYTHONPATH=scripts .b1042/bin/python -m unittest discover -v -s tests -p 'test_time_anchor_*b1042.py'
+      - name: Check inherited input projections and dry-run the candidate CLI
+        shell: bash
+        run: |
+          set -eo pipefail
+          .b1042/bin/python scripts/audit-time-anchor-candidate-b1042.py
+          .b1042/bin/python scripts/audit-time-anchor-candidate-b1042.py --case C02_PEONY |
+            .b1042/bin/python scripts/time_anchor_candidate_b1042.py -

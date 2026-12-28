@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:meihua:prospective:time-anchor-fragment:b1042",
+  "title": "B1042 时间角色候选片段（研究用）",
+  "$comment": "仅描述增量。完整记录须通过与 B1034 合成的封闭结构及跨字段校验。单独通过片段不能视为完整记录有效。",
+  "type": "object",
+  "properties": {
+    "casting_input": {
+      "type": "object",
+      "properties": {
+        "observation_selection": { "$ref": "#/$defs/observationSelection" }
+      }
+    },
+    "time_anchors": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/anchorExtension" }
+    }
+  },
+  "$defs": {
+    "addedAnchorType": { "enum": ["last_observed", "house_origin"] },
+    "itemRef": { "type": "string", "pattern": "\\S" },
+    "observationSelection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sequence_ref", "selection_rule", "selected_item_ref", "selection_basis"],
+      "properties": {
+        "sequence_ref": { "anyOf": [{ "$ref": "#/$defs/itemRef" }, { "type": "null" }] },
+        "selection_rule": {
+          "enum": ["single_item", "first_heard", "last_heard", "explicitly_selected", "unknown"]
+        },
+        "selected_item_ref": { "anyOf": [{ "$ref": "#/$defs/itemRef" }, { "type": "null" }] },
+        "selection_basis": { "enum": ["source_rule", "observer_choice", "other", "unknown"] }
+      },
+      "if": {
+        "properties": { "selection_rule": { "enum": ["first_heard", "last_heard", "explicitly_selected"] } }
+      },
+      "then": { "properties": { "selected_item_ref": { "$ref": "#/$defs/itemRef" } } }
+    },
+    "timeUseRole": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["role"],
+          "properties": { "role": { "const": "interpretive_calendar_context" } }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["role", "endpoint_id"],
+          "properties": {
+            "role": { "const": "response_horizon_basis" },
+            "endpoint_id": { "type": "string", "pattern": "^P[0-9]{1,2}$" }
+          }
+        }
+      ]
+    },
+    "anchorExtension": {
+      "type": "object",
+      "properties": {
+        "time_use_roles": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/timeUseRole" }
+        },
+        "house_origin_event_kind": {
+          "enum": [
+            "unspecified_by_source", "construction_started", "construction_completed",
+            "first_occupied", "formally_established", "other", "unknown"
+          ]
+        },
+        "time_expression_form": {
+          "enum": [
+            "absolute_calendar", "seasonal_phrase", "relative_day_part", "relative_duration",
+            "interval", "sequence_position", "compound", "approximate", "unknown"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": { "required": ["house_origin_event_kind"] },
+          "then": {
+            "required": ["anchor_type"],
+            "properties": { "anchor_type": { "const": "house_origin" } }
+          }
+        },
+        {
+          "if": {
+            "required": ["house_origin_event_kind"],
+            "properties": { "house_origin_event_kind": { "not": { "enum": ["unspecified_by_source", "unknown"] } } }
+          },
+          "then": {
+            "required": ["source_ref", "evidence_status"],
+            "properties": {
+              "source_ref": { "$ref": "#/$defs/itemRef" },
+              "evidence_status": { "not": { "enum": ["inferred", "unknown"] } }
+            }
+          }
+        },
+        {
+          "if": {
+            "required": ["anchor_type"],
+            "properties": { "anchor_type": { "const": "last_observed" } }
+          },
+          "then": {
+            "required": ["source_ref"],
+            "properties": { "source_ref": { "$ref": "#/$defs/itemRef" } }
+          }
+        },
+        {
+          "if": { "required": ["time_expression_form"] },
+          "then": {
+            "required": ["precision"],
+            "properties": { "precision": { "enum": ["year", "month", "day", "hour", "minute", "second", "unknown"] } }
+          }
+        },
+        {
+          "if": {
+            "required": ["time_expression_form"],
+            "properties": { "time_expression_form": { "not": { "const": "absolute_calendar" } } }
+          },
+          "then": {
+            "required": ["normalized_local_datetime"],
+            "properties": { "normalized_local_datetime": { "type": "null" } }
+          }
+        }
+      ]
+    }
+  }
+}

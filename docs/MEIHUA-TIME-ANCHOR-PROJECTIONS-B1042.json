@@ -1,0 +1,75 @@
+{
+  "batch": "B1042",
+  "basis": "按 ID 核 B1040.case_crosswalk 与 B1037.case_matrix，五条应期另以 B960.paths 的 key 回查。input 沿用 B1040 整理读法。forecast 按见证保留期限摘要，narrative_note 不送入预测。均非本轮逐字图验。",
+  "witness_key": "N 为 NDL 刊本，Q 为九州刊本，K 为庆应写本，W 为文明本，定位沿用 B960。斜线表示同组摘要，不推定见证独立。",
+  "limits": "7 条叙例、5 条方法条款，经合成记录检验。非时间输入不在本表复算。没有唯一公历日期，全部标准化值留空。时支不换算成一个公历钟点。应期摘要只在对照表及不可评分的文字层保留。",
+  "rows": [
+    {
+      "id": "C01_PLUM", "method": "date_time", "input": "辰年十二月十七日申时",
+      "anchor_type": "casting_started", "form": "compound", "precision": "unknown",
+      "b960_key": "plum", "forecast": {"N/Q": "明日晚", "W": "明晚"},
+      "narrative_note": "N/Q 次日晚为叙验，W 未另叙次日果验。", "note": "雀坠为触发。庆应尾文与回述不能补作同样完整的历日见证。"
+    },
+    {
+      "id": "C02_PEONY", "method": "date_time", "input": "巳年三月十六日卯时",
+      "anchor_type": "casting_started", "form": "compound", "precision": "unknown",
+      "b960_key": "peony", "forecast": {"B960整理": "明日午时"},
+      "narrative_note": "次日午时属叙验。", "note": "主读沿 B1040，另保留 B1037 庆应己巳字形待校。午时解释及次日叙验均不得替代卯时。"
+    },
+    {
+      "id": "C03_NIGHT_KNOCK", "method": "sound", "input": "冬夕酉时",
+      "anchor_type": "casting_started", "form": "compound", "precision": "unknown",
+      "forecast": null, "note": "一声、五声另记。冬夕不是可唯一恢复的月份。"
+    },
+    {
+      "id": "C04_TODAY_MOTION", "method": "sound", "input": null,
+      "anchor_type": null, "form": null, "precision": null,
+      "forecast": null, "note": "今日动静如何按六字声调分组。今日不另加日数。"
+    },
+    {
+      "id": "C05_ANIMAL_BIRTH", "method": "object", "input": "初生年月日时",
+      "anchor_type": "object_birth", "form": "unknown", "precision": "unknown",
+      "forecast": null, "note": "原条明列取至时，未给实例钟点。时支粒度保留在 input。"
+    },
+    {
+      "id": "C06_ANIMAL_PURCHASE", "method": "object", "input": "初置买年月日",
+      "anchor_type": "object_purchase", "form": "unknown", "precision": "day",
+      "forecast": null, "note": "条款列至日，未补时。"
+    },
+    {
+      "id": "C07_HOUSE", "b1037_id": "C07_HOUSE_CONSTRUCTION", "method": "object",
+      "input": "屋宅初创之时", "anchor_type": "house_origin",
+      "house_origin_event_kind": "unspecified_by_source", "form": "unknown", "precision": "unknown",
+      "forecast": null, "note": "将 B1040 的临时占位 house_construction_start_or_other 映射为候选中性标签，旧记录不动。"
+    },
+    {
+      "id": "C08_TREE", "b1037_id": "C08_TREE_PLANTING", "method": "object", "input": "树木初置之时",
+      "anchor_type": "tree_planting", "form": "unknown", "precision": "unknown",
+      "forecast": null, "note": "沿 B1040 整理，B1037 另见初植。标签仅作对接，不能消除置与植的差别。"
+    },
+    {
+      "id": "C09_UTENSIL", "b1037_id": "C09_UTENSIL_COMPLETION", "method": "object", "input": "置成器物之时",
+      "anchor_type": "object_completed_or_placed", "form": "unknown", "precision": "unknown",
+      "forecast": null, "note": "置办、安置或完成待校。"
+    },
+    {
+      "id": "C10_OX_CALL", "method": "mixed", "input": "癸卯日午时",
+      "anchor_type": "casting_started", "form": "compound", "precision": "unknown",
+      "b960_key": "ox", "forecast": {"N/Q/W": "二十一日内", "K": "二十日内"},
+      "narrative_note": "二十日购牛。宰杀发生日未独立记明，不以交易日期替代。",
+      "note": "补足 B1040 省略的庆应期限异读。购牛不回填为起卦输入。"
+    },
+    {
+      "id": "C11_CHICKEN_CALL", "method": "mixed", "input": "甲申日卯时",
+      "anchor_type": "casting_started", "form": "compound", "precision": "unknown",
+      "b960_key": "chicken", "forecast": {"N/Q/K": "十日内", "W": "十日当烹"},
+      "narrative_note": "书内叙十日，不能倒选期限读法。", "note": "保留当与内的差别，不预定起算、包含关系或整日区间。"
+    },
+    {
+      "id": "C12_DEAD_BRANCH", "method": "mixed", "input": "戊子日辰时",
+      "anchor_type": "casting_started", "form": "compound", "precision": "unknown",
+      "b960_key": "branch", "forecast": {"B1040整理": "十日当伐"},
+      "narrative_note": "B960 定位 W30c1 有十日伐，尚不能据此判各本所断和叙验同文。", "note": "坠枝与后续伐树分离。叙验不能决定应期起点。"
+    }
+  ]
+}

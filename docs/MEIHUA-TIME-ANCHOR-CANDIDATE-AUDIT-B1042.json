@@ -1,0 +1,74 @@
+{
+  "schema": "meihua-time-anchor-candidate-audit-b1042",
+  "batch": "B1042",
+  "date": "2026-12-28",
+  "parent_batch": "B1041",
+  "title": "时间锚点候选片段、旧记录差分与十二条取时对照",
+  "linked_questions": ["MH-Q-0071", "MH-Q-0064", "MH-Q-0065", "MH-Q-0066"],
+  "summary": "B1042独立候选校验器已区分语句选择、末次观察、历日解释、数值输入和各端点应期起点。78条旧夹具逐条同判，12条既有叙例及方法投影不造历日。购牛日不能代宰杀日，冻结后实际发生时间不能倒填事前观察。生产Schema和软件未改。",
+  "next": "B1043回到观梅、牡丹、牛鸣、鸡鸣和枯枝五条应期。按B960、B1037定位逐见证复核所断与叙验，优先核庆应二十日内及鸡占十日内与十日当烹。比较起算事件、当日计入与否、历日窗口和经过时长，用临近日界的反例检验分歧。分开目标发生、购入、知悉与截止，缺发生日保留不可判。形成异读表和可复算边界对照，不据叙验反选时基或改生产记录。",
+  "baseline": {
+    "head": "c246022cde319b8352abb5b4c0ebb67bf734eea4",
+    "tree": "1fe170cf651ee02e3bb6bce2b6a15f06a485aab7",
+    "state_blob": "ed5a98662dacad8c84b69e99ffff62f85453bc9a",
+    "r5_result": "PASS",
+    "prior_audits": 93,
+    "exact_push_workflows": {"passed": 10, "total": 10},
+    "open_prs": 0
+  },
+  "deliverables": {
+    "report": "docs/batches/B1042-TIME-ANCHOR-CANDIDATE.md",
+    "candidate_fragment": "docs/PROSPECTIVE-TIME-ANCHOR-CANDIDATE-B1042.json",
+    "projections": "docs/MEIHUA-TIME-ANCHOR-PROJECTIONS-B1042.json",
+    "validator": "scripts/time_anchor_candidate_b1042.py",
+    "projection_check": "scripts/audit-time-anchor-candidate-b1042.py",
+    "test_suites": ["tests/test_time_anchor_candidate_b1042.py", "tests/test_time_anchor_legacy_b1042.py"],
+    "ci": ".github/workflows/time-anchor-candidate-b1042.yml"
+  },
+  "evidence": [
+    {"batch": "B960", "path": "docs/CASTING-EXAMPLES-AND-BOUNDARY-EVIDENCE-B960.json", "selection": "paths by key plum, peony, ox, chicken, branch. Inherited witness locators and qualifications only."},
+    {"batch": "B1037", "path": "docs/MEIHUA-TIME-ANCHOR-CASE-COLLATION-B1037.json", "selection": "case_matrix C01–C12. Detailed horizon and variant comparison for C01, C02, C10–C12."},
+    {"batch": "B1040", "path": "docs/MEIHUA-TIME-ANCHOR-METHOD-CROSSWALK-B1040.json", "selection": "case_crosswalk and selected method findings, especially M04, M09, M13, M16–M18."},
+    {"batch": "B1041", "path": "docs/MEIHUA-TIME-ANCHOR-RECORD-SEMANTICS-B1041.json", "selection": "D1–D3 and F01–F07. D2 candidate only, D3 remains the production boundary."}
+  ],
+  "decisions": [
+    {"issue": "observation_selection", "result": "无独立顺序时仅保存声明。可用外部项目序列查首末、单项及成员，时间标签不能补出原序。末次观察单独需来源。"},
+    {"issue": "time_use_roles", "result": "解释用途与数值选择独立。同一锚点可服务多个目标，每个已声明的基准只指一个唯一存在的端点。未建模复合起算公式，暂拒同一端点多基准。"},
+    {"issue": "house_origin", "result": "按F04采用中性上位类。允许有明确来源的细分。校验器不能证明所给证据真的支持该细分。"},
+    {"issue": "time_expression_form", "result": "分开表达与分辨率，非绝对形式没有已验证的换算链，暂只接收显式空标准化值。旧锚逐项标记，不据其他锚点新字段改写。"},
+    {"issue": "freeze", "result": "原载荷核验能发现冻结后对调两个端点的起算点。外部顺序索引不在载荷内，摘要也不提供外部登记时间证明。"}
+  ],
+  "addenda": [
+    {"prior": "B1040 C01", "finding": "明日晚所断与次日晚叙验分列，不立两个候选预测窗。"},
+    {"prior": "B1040 C10", "finding": "N/Q/W二十一日内与K二十日内并存。二十日购牛不等于二十日宰杀，后者日期未单列。"},
+    {"prior": "B1040 C11", "finding": "N/Q/K十日内与W十日当烹分列，不能以十日叙验倒选文本。"},
+    {"prior": "B1041 F06", "finding": "事后实际发生时间不能回填已冻结的observation或time_anchors。对event_occurrence加target的事前可知性保留复核提示。"}
+  ],
+  "verification": {
+    "scope": "Local at preparation. Remote checks are identified by the resulting commit SHA in GitHub Actions.",
+    "test_methods_passed": 19,
+    "legacy_replay": {
+      "source_batches": ["B1034", "B1035", "B1038"],
+      "deduplication": "sorted JSON of the entire record at the original validation call",
+      "distinct_records": 78,
+      "legacy_accept_candidate_accept": 28,
+      "legacy_reject_candidate_reject": 50,
+      "verdict_changes": 0,
+      "mutated_records": 0,
+      "negative_records_accepted_by_default_legacy_schema_alone": 42,
+      "negative_records_rejected_by_default_legacy_schema_alone": 8
+    },
+    "projections": {"total": 12, "inherited_narratives": 7, "method_clauses": 5, "selected_time_inputs": 11, "forecast_text_only": 5, "eligible": 0},
+    "legacy_suite_checks_passed": {"B1034": 35, "B1035": 31, "B1036": 26, "B1037": 26, "B1038": 46, "B1039": 28, "B1040": 36, "B1041": 40},
+    "limits": "旧夹具一致性不等于所有可能数据的等价性。候选完整日期检查限Python可表示范围，非闰秒。未复原古代钟面，未比较真实预测。"
+  },
+  "ledger": {
+    "new_sources": 0, "updated_sources": 0, "new_questions": 0, "updated_questions": 1,
+    "new_rules": 0, "new_cases": 0, "new_page_coverage": 0,
+    "new_independent_physical_items": 0, "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0, "source_count_after": 2658, "open_questions_after": 89,
+    "schema_modified": false, "schema_version_unchanged": true, "migrations_performed": 0,
+    "private_manuscript_read": false, "real_case_data_collected": false,
+    "personal_data_collected": false, "production_software_changed": false
+  }
+}
