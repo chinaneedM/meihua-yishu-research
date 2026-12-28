@@ -61,3 +61,5 @@ jobs:
         run: python3 scripts/audit-subjects-letter-b1065.py
       - name: Check B1066 traveller reference and trigram multiplicity
         run: python3 scripts/audit-waiting-counts-b1066.py
+      - name: Check B1067 written requests, tone arithmetic and time roles
+        run: python3 scripts/audit-written-request-b1067.py
