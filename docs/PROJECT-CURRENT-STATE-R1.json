@@ -2437,9 +2437,12 @@
     "scripts/audit-hour-labels-b1049.py",
     "docs/SONG-WATER-CLOCK-B1050.json",
     "docs/batches/B1050-SONG-WATER-CLOCK.md",
-    "scripts/audit-song-water-clock-b1050.py"
+    "scripts/audit-song-water-clock-b1050.py",
+    "docs/SONG-TERM-TABLE-B1051.json",
+    "docs/batches/B1051-SONG-TERM-TABLE.md",
+    "scripts/audit-song-term-table-b1051.py"
   ],
-  "next": "B1050复核后晋司天台奏议、马重绩传、《玉海》及《宋史》两卷。重取四库本，对读明刊修本。分清批复、装置安放、进牌、击鼓、时初与时正。皇祐条分母有六与一形之别，按百刻及冬至表辨读，不改原图。未据制度改梅花时数。 B1051对两部《宋史》卷七十六的皇祐漏刻表逐气查核。自冬至至大雪，读昼夜分刻、日出入支名与初正、后列日数或改箭小注。以昼夜合百、对称及日长差独立复算，遇差保留图读与候选。检验以时正或时初为落点是否能分辨，勿将表值等同实测或地方梅花实践。",
+  "next": "B1051对读卷七十六两本二十四气表，分开昼夜合百、日出入之差与午正对称。四库本48个正后时刻中22个越过下一个时初。明刊修本清明日入刻数缺笔，保留9个假设，另核两本各36条日后昼刻附记。未改原例时支。 B1052考查皇祐表日后昼刻与四十一箭的关系。按增减两程分别核附记、整数目标、顺序和日数。比对同卷二十一箭与四十一箭，分清日出入、昏旦与改箭三层。用邻气昼长检验几种简化换箭假说，另本能回页才作字形旁证，不能据规律改原表。落到梅花时支的可辨界限。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2525,16 +2528,16 @@
     }
   },
   "last_batch": {
-    "id": "B1050",
-    "kind": "historical_timekeeping",
-    "public_audit": "docs/SONG-WATER-CLOCK-B1050.json",
-    "new_sources": 4,
-    "updated_sources": 4,
+    "id": "B1051",
+    "kind": "song_term_table",
+    "public_audit": "docs/SONG-TERM-TABLE-B1051.json",
+    "new_sources": 0,
+    "updated_sources": 2,
     "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 10,
+    "new_page_coverage": 8,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
@@ -2543,8 +2546,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "new_contextual_facsimiles": 2,
-    "validation_checks": 38,
+    "validation_checks": 395,
     "ci": "GitHub Actions for this exact commit. See audit for local scope."
   },
   "execution_policy": {
@@ -2556,7 +2558,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B1050复核后晋司天台奏议、马重绩传、《玉海》及《宋史》两卷。重取四库本，对读明刊修本。分清批复、装置安放、进牌、击鼓、时初与时正。皇祐条分母有六与一形之别，按百刻及冬至表辨读，不改原图。未据制度改梅花时数。 B1051对两部《宋史》卷七十六的皇祐漏刻表逐气查核。自冬至至大雪，读昼夜分刻、日出入支名与初正、后列日数或改箭小注。以昼夜合百、对称及日长差独立复算，遇差保留图读与候选。检验以时正或时初为落点是否能分辨，勿将表值等同实测或地方梅花实践。",
+    "current_research_anchor": "B1051对读卷七十六两本二十四气表，分开昼夜合百、日出入之差与午正对称。四库本48个正后时刻中22个越过下一个时初。明刊修本清明日入刻数缺笔，保留9个假设，另核两本各36条日后昼刻附记。未改原例时支。 B1052考查皇祐表日后昼刻与四十一箭的关系。按增减两程分别核附记、整数目标、顺序和日数。比对同卷二十一箭与四十一箭，分清日出入、昏旦与改箭三层。用邻气昼长检验几种简化换箭假说，另本能回页才作字形旁证，不能据规律改原表。落到梅花时支的可辨界限。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -4173,6 +4175,12 @@
         "audit": "docs/SONG-WATER-CLOCK-B1050.json",
         "active_sha256": "d821e18dc6fb0749e6e4c0f761fa18f7a6eae7e5dde472d6cff4eaaa4498e52d",
         "audit_sha256": "b19888cd9b381c5c54f8107990963d8723cfba96fb41ec8ddd97edd7d7789b1d"
+      },
+      {
+        "batch": "B1051",
+        "audit": "docs/SONG-TERM-TABLE-B1051.json",
+        "active_sha256": "cffcf5a5d578be10ad0809a51e65b8adb241e6be82b5d255ca3f9b262ceffaaf",
+        "audit_sha256": "586291cd75ee5cccea7fa802c45bbfaa2bbabefe6b130d89f0f3ba86b320d53c"
       }
     ]
   },
@@ -4187,5 +4195,6 @@
   "progress_B1047": "B1047以东经115度入闰前夜作合成测试。标准时和仅取经差的地方平时，若取日与取支用同一钟，四套规则最少两张盘可分。若允许分别选钟，八套规则最少三张盘。另核时间误差和跨午夜丢失日期的反例。",
   "progress_B1048": "B1048以日本国立天文台七月均时差和IERS B451最终资料校对时标。入闰前夜三钟同取的六套规则最少三点，分取的十八套最少五点。给定压力范围，整分钟方案容许的共同时间误差半径最大179秒，改整秒可到194秒。仅为规则识别。",
   "progress_B1049": "B1049核内阁记录局1891年汇编印50–51时刻表及《即座考》6图。酉半刻与十九点取酉相合。等分模型只凭书内点值，60个整分支界尚可能，B1048五时点只在其中14个能区分三种支钟。即使逐分钟全看，分界相位与钟差仍可相抵。",
-  "progress_B1050": "B1050复核后晋司天台奏议、马重绩传、《玉海》及《宋史》两卷。重取四库本，对读明刊修本。分清批复、装置安放、进牌、击鼓、时初与时正。皇祐条分母有六与一形之别，按百刻及冬至表辨读，不改原图。未据制度改梅花时数。"
+  "progress_B1050": "B1050复核后晋司天台奏议、马重绩传、《玉海》及《宋史》两卷。重取四库本，对读明刊修本。分清批复、装置安放、进牌、击鼓、时初与时正。皇祐条分母有六与一形之别，按百刻及冬至表辨读，不改原图。未据制度改梅花时数。",
+  "progress_B1051": "B1051对读卷七十六两本二十四气表，分开昼夜合百、日出入之差与午正对称。四库本48个正后时刻中22个越过下一个时初。明刊修本清明日入刻数缺笔，保留9个假设，另核两本各36条日后昼刻附记。未改原例时支。"
 }

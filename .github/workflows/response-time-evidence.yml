@@ -31,3 +31,5 @@ jobs:
         run: python3 scripts/audit-hour-labels-b1049.py
       - name: Check B1050 water-clock units, variants and the winter example
         run: python3 scripts/audit-song-water-clock-b1050.py
+      - name: Check B1051 solar terms and offsets from branch centers
+        run: python3 scripts/audit-song-term-table-b1051.py
