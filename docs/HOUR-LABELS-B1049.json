@@ -1,0 +1,249 @@
+{
+  "schema": "meihua-hour-labels-b1049",
+  "batch": "B1049",
+  "date": "2026-12-28",
+  "parent_batch": "B1048",
+  "title": "十九点酉半刻与二十三点亥半刻，整点表能否定出整段时支",
+  "baseline": {
+    "head": "0865a2e8bb0304cad947bd55e01606220776d12b",
+    "tree": "8af95cb4a0f10b4e079d332fd43054e7caf8e7a3",
+    "push_checks": "12/12",
+    "r5": "PASS",
+    "prior_audits": 100
+  },
+  "linked_questions": [
+    "MH-Q-0064",
+    "MH-Q-0027"
+  ],
+  "summary": "B1049核内阁记录局1891年汇编印50–51时刻表及《即座考》6图。酉半刻与十九点取酉相合。等分模型只凭书内点值，60个整分支界尚可能，B1048五时点只在其中14个能区分三种支钟。即使逐分钟全看，分界相位与钟差仍可相抵。",
+  "next": "B1050回到MH-Q-0065，定向核五代时正、时初与宋皇祐漏刻改正。复查《宋史》原文图版及平行文献，分别标注主张者、上言与是否施行。比较时名平移、刻数调整、报时执行，给出可影响梅花时支取数的条件，避免从后世制度反填宋人或梅花传本。",
+  "book": {
+    "id": "MH-S-0309",
+    "manifest": "https://dl.ndl.go.jp/api/iiif/911921/manifest.json",
+    "manifest_sha256": "6e2e0d537fc7c8b9806d0b56cda1cf01f70e7905914d4034c10eac3d89f98fff",
+    "receipts": [
+      [
+        20,
+        966,
+        "17b290aeb8159e2e56fbb5e71c8b7003f25c05c8fcde2bfbbb116f91aac93fd2"
+      ],
+      [
+        21,
+        966,
+        "9c2e53f869272376249b1dc4b7de792abc5f20716ce45c7d34babdabe82eac8b"
+      ],
+      [
+        46,
+        966,
+        "0b6e6d7dd1d7338c0d3dfed010b3059a4b3a6c198c8d651fa9f89ec22ce8745a"
+      ],
+      [
+        47,
+        966,
+        "b19a49356a7537e62fc4454bde22cc99e1a628bd464dd6ef51af9aa0028352cd"
+      ],
+      [
+        48,
+        966,
+        "2ae7fccd5e2cdeb76a49b50bf6189ae8b3cfd00cbcdf8fdb54f4d956c9a8b313"
+      ],
+      [
+        52,
+        971,
+        "770a4c5552ae07ce87cac0e43275e02e67aea7dc4f670832969d47ed7b34d8b7"
+      ]
+    ],
+    "locators": [
+      "图20左印25末三栏及图21右印26首栏。昼夜十二等分、夜半十二时子、午前二时丑，至午后十时亥。",
+      "图46右左印76–77取历与三月十五日，印77末回引第六章。图47右印78前四栏，酉半刻仍看作酉。",
+      "图48右印80十时以巳六，图52左印89看见时为午後二時，未八仅加在爻数上。"
+    ],
+    "examples": [
+      [
+        "calendar",
+        "19:00",
+        [
+          11,
+          3,
+          15
+        ],
+        10,
+        39,
+        [
+          5,
+          7,
+          3
+        ]
+      ],
+      [
+        "calendar",
+        "10:00",
+        [
+          3,
+          2,
+          11
+        ],
+        6,
+        22,
+        [
+          8,
+          6,
+          4
+        ]
+      ],
+      [
+        "birds",
+        "14:00",
+        [
+          6,
+          3
+        ],
+        8,
+        17,
+        [
+          6,
+          3,
+          5
+        ]
+      ]
+    ]
+  },
+  "table": {
+    "id": "MH-S-2660",
+    "catalog": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001203618",
+    "doi": "10.11501/994174",
+    "year": "明治24",
+    "manifest": "https://dl.ndl.go.jp/api/iiif/994174/manifest.json",
+    "manifest_sha256": "5958da06fc5a7869d46657a28881f884eb0b48cb943c716e2830f0ce00825c33",
+    "frames": 290,
+    "frame": 130,
+    "canvas": "https://dl.ndl.go.jp/api/iiif/994174/canvas/130",
+    "image": "https://dl.ndl.go.jp/api/iiif/994174/R0000130/full/full/0/default.jpg",
+    "wh": [
+      4533,
+      3262
+    ],
+    "sha256": "dbeebbe54485eee86796a19c2d8c717da1563875803d7acfc1b5185408c32ba7",
+    "bytes": 2420323,
+    "slots": "子子丑丑寅寅卯卯辰辰巳巳午午未未申申酉酉戌戌亥亥子",
+    "hours": [
+      0,
+      24
+    ],
+    "odd_suffix": "半刻",
+    "even_suffix": "刻",
+    "context": "制度对时表，偶点名刻、奇点名半刻。只取整点的支名作对照。与既有MH-S-2594同文，不能证明《即座考》直接抄自本汇编。"
+  },
+  "model": {
+    "grid": "integer minutes, 24 hours, ordered 12 equal consecutive bins, left closed and right open",
+    "p": "相对奇数整点延后多少整分钟才取下一支。p=0在奇数点即换，p=1只把整分钟格上的该点留给前支，p=60到下一偶点才换。",
+    "book_only": [
+      1,
+      60
+    ],
+    "even_points_only": [
+      -59,
+      60
+    ],
+    "unequal_first_zi": [
+      "22:01",
+      "00:00"
+    ],
+    "midpoint_semantics": "若把半刻另定义为自该支起算一小时且到整支点切换，则p=60。只拿作时点名称时不添加此约束。",
+    "examples": [
+      "19:30 若p=1则戌，若p=60则酉。",
+      "23:00在全日等分模型取亥，23:30未定。历日换日另问。"
+    ]
+  },
+  "cross_check": {
+    "scope": "仅沿用B1048名义经度与两日插算，候选支界对三钟一同平移。日界独立固定取23时或午夜，禁把本试验地点回填日文例。",
+    "probes": [
+      10,
+      23,
+      40,
+      70,
+      83
+    ],
+    "by_distinct_hour_histories": {
+      "1": 3,
+      "2": 43,
+      "3": 14
+    },
+    "all_three_phases": [
+      1,
+      2,
+      3,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      57,
+      58,
+      59,
+      60
+    ],
+    "minute_grid_offsets": [
+      0,
+      20,
+      27
+    ],
+    "phase_clock_pairs": 180,
+    "distinct_first_zi_minutes": 87,
+    "multiplicities": {
+      "1": 27,
+      "2": 27,
+      "3": 33
+    },
+    "same_date_basis_example": [
+      [
+        "C",
+        40
+      ],
+      [
+        "M",
+        20
+      ],
+      [
+        "V",
+        13
+      ]
+    ],
+    "shared_effective_minute": 40
+  },
+  "scope": [
+    "重读本书6图，新增制度汇编图1幅，印50–51。不计两个不同实物的梅花见证，不增独立传承谱系。",
+    "时点名称、整段切换规则、钟差、日历标签分别核对。等分有文本支持，整数分钟、连续分段、同一相位为模型化。时名史料不能直接还原测时。",
+    "日文实例用数与制度表整点相合，未证采用哪种钟、秒级端点及中国古例制度。"
+  ],
+  "question_updates": {
+    "MH-Q-0064": "B1049实核明治改历后出汇编时刻表，酉半刻与《即座考》十九时取酉相容。等长连续段仍须另定切点。若切点可移，换钟与移界可同盘。",
+    "MH-Q-0027": "B1049制度表23时亥半刻、24时子刻。书内含等分、19时酉而无23时算式。即使另定入子之分也不等于历日同时切换。"
+  },
+  "verification": {
+    "checks": 387,
+    "script": "scripts/audit-hour-labels-b1049.py",
+    "report": "docs/batches/B1049-HOUR-LABELS.md",
+    "ci": "GitHub Actions by resulting commit"
+  },
+  "ledger": {
+    "new_sources": 1,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 2,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 1,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2660,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false,
+    "new_contextual_facsimiles": 1
+  }
+}
