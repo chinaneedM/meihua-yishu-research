@@ -53,3 +53,5 @@ jobs:
         run: python3 scripts/audit-bunrui-insert-b1061.py
       - name: Check B1062 three house times and the limits of surname assignment
         run: python3 scripts/audit-three-houses-b1062.py
+      - name: Check B1063 two requesters and a fixed litigation chart
+        run: python3 scripts/audit-same-suit-b1063.py
