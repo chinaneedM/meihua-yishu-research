@@ -1,0 +1,306 @@
+{
+  "schema": "meihua-calendar-clock-sampling-b1047",
+  "batch": "B1047",
+  "date": "2026-12-28",
+  "parent_batch": "B1046",
+  "title": "同一夜要看几张盘才能分出钟和日界",
+  "baseline": {
+    "head": "9ca7e6075933feeb883796c648aa112d281150ed",
+    "tree": "22606e8d1b860ac125218ec9fbf66667db188885",
+    "push_checks": "12/12",
+    "r5": "PASS",
+    "prior_audits": 98
+  },
+  "linked_questions": [
+    "MH-Q-0027",
+    "MH-Q-0064"
+  ],
+  "summary": "B1047以东经115度入闰前夜作合成测试。标准时和仅取经差的地方平时，若取日与取支用同一钟，四套规则最少两张盘可分。若允许分别选钟，八套规则最少三张盘。另核时间误差和跨午夜丢失日期的反例。",
+  "next": "B1048加入地方视太阳时。核日本国立天文台2025年7月均时差原表、IERS Bulletin B最终值和时标，区别日点、插算与安全试验区间。复算同夜三钟、两日界，找三钟同取和分取时所需最少时点及不能用的近界样本，检查日期与时支条件对梅花盘的影响。",
+  "probe": {
+    "kind": "synthetic_policy_comparison",
+    "origin": "2025-07-24T23:00:00+08:00",
+    "longitude_east": 115,
+    "clock_offsets_seconds": {
+      "C": 0,
+      "M": -1200
+    },
+    "minute_range_inclusive": [
+      -10,
+      89
+    ],
+    "minutes": [
+      10,
+      40,
+      70
+    ],
+    "labels": [
+      "2025-07-24 23:10",
+      "2025-07-24 23:40",
+      "2025-07-25 00:10"
+    ],
+    "branch_start_hour": 23,
+    "day_boundary_hours": [
+      23,
+      0
+    ],
+    "tie": "new",
+    "shared_rule_across_observations": true
+  },
+  "positions": [
+    "old_hai",
+    "old_zi",
+    "new_hai",
+    "new_zi"
+  ],
+  "charts": [
+    [
+      2,
+      6,
+      6
+    ],
+    [
+      2,
+      3,
+      1
+    ],
+    [
+      5,
+      1,
+      1
+    ],
+    [
+      5,
+      6,
+      2
+    ]
+  ],
+  "policies": [
+    {
+      "branch_clock": "C",
+      "date_clock": "C",
+      "day_boundary": 23,
+      "same_clock": true,
+      "positions": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "branch_clock": "C",
+      "date_clock": "M",
+      "day_boundary": 23,
+      "same_clock": false,
+      "positions": [
+        1,
+        3,
+        3
+      ]
+    },
+    {
+      "branch_clock": "C",
+      "date_clock": "C",
+      "day_boundary": 0,
+      "same_clock": true,
+      "positions": [
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "branch_clock": "C",
+      "date_clock": "M",
+      "day_boundary": 0,
+      "same_clock": false,
+      "positions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "branch_clock": "M",
+      "date_clock": "C",
+      "day_boundary": 23,
+      "same_clock": false,
+      "positions": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "branch_clock": "M",
+      "date_clock": "M",
+      "day_boundary": 23,
+      "same_clock": true,
+      "positions": [
+        0,
+        3,
+        3
+      ]
+    },
+    {
+      "branch_clock": "M",
+      "date_clock": "C",
+      "day_boundary": 0,
+      "same_clock": false,
+      "positions": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "branch_clock": "M",
+      "date_clock": "M",
+      "day_boundary": 0,
+      "same_clock": true,
+      "positions": [
+        0,
+        1,
+        1
+      ]
+    }
+  ],
+  "windows": [
+    {
+      "name": "A",
+      "half_open_minutes": [
+        0,
+        20
+      ],
+      "stable_integer_minutes_inclusive": [
+        2,
+        17
+      ]
+    },
+    {
+      "name": "B",
+      "half_open_minutes": [
+        20,
+        60
+      ],
+      "stable_integer_minutes_inclusive": [
+        23,
+        57
+      ]
+    },
+    {
+      "name": "C",
+      "half_open_minutes": [
+        60,
+        80
+      ],
+      "stable_integer_minutes_inclusive": [
+        62,
+        77
+      ]
+    }
+  ],
+  "uncertainty": {
+    "observation_seconds": [
+      -120,
+      120
+    ],
+    "extra_M_seconds": [
+      -1,
+      1
+    ],
+    "all_outputs_required_constant": true,
+    "meaning": "本批主动施加的闭区间压力测试，不是测量置信区间或逐秒时差。"
+  },
+  "designs": [
+    {
+      "clocks": "same",
+      "policies": 4,
+      "minimum": 2,
+      "minimal_windows": [
+        "AB",
+        "AC"
+      ],
+      "minute_designs": 1200,
+      "stable_designs": 816,
+      "max_groups_by_size": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "clocks": "independent",
+      "policies": 8,
+      "minimum": 3,
+      "minimal_windows": [
+        "ABC"
+      ],
+      "minute_designs": 16000,
+      "stable_designs": 8960,
+      "max_groups_by_size": [
+        1,
+        4,
+        6,
+        8
+      ]
+    }
+  ],
+  "missing_date": {
+    "indices": [
+      0,
+      2
+    ],
+    "indistinguishable_policy_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "note": "只留首尾两点，同支钟下平时23与标准时午夜同序列。另作丢掉日期的反例。",
+    "lost_day_example": {
+      "recorded": "2025-07-25 00:10",
+      "incorrect": "2025-07-24 00:10",
+      "clock": "C",
+      "cut": 0,
+      "correct_position": 3,
+      "incorrect_position": 1
+    }
+  },
+  "bounds": [
+    "只在7月24日22:50至25日00:29的整分钟网格统计组合，时间段左闭右开。最少次数下界也适用于同夜、同候选的一次跳变连续区间。",
+    "每次是同一固定规则处理一个新的观测时刻。跨午夜保留原始日期、偏移和时间顺序。只观察上卦与动爻已足够，若只给本卦或结果描述不能默认同样可辨。",
+    "稳定要求所有候选在完整容差内各自不改盘。不能通过不代表输入必错。钟差较大、日界另设、锚点不同或跨夜须重算。"
+  ],
+  "question_updates": {
+    "MH-Q-0027": "B1047分开日期钟、时支钟与日界。若分别选钟，两个时点可分四套同钟规则，却可能混同地方平时子初与标准时午夜。保留跨夜原日期。",
+    "MH-Q-0064": "B1047合成比较标准时和经差平时，取日与取支同钟最少两点、分别选钟最少三点。日期候选全为一次跳变，未裁钟制。"
+  },
+  "verification": {
+    "checks": 30,
+    "script": "scripts/audit-clock-sampling-b1047.py",
+    "report": "docs/batches/B1047-CLOCK-SAMPLING.md",
+    "ci": "GitHub Actions by resulting commit"
+  },
+  "ledger": {
+    "new_sources": 0,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 2,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2658,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  }
+}

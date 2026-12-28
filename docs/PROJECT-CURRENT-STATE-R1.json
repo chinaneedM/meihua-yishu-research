@@ -2425,9 +2425,12 @@
     "scripts/audit-deadline-ordinal-b1045.py",
     "docs/DATE-AND-BRANCH-B1046.json",
     "docs/batches/B1046-DATE-AND-BRANCH.md",
-    "scripts/audit-date-branch-grid-b1046.py"
+    "scripts/audit-date-branch-grid-b1046.py",
+    "docs/CLOCK-SAMPLING-B1047.json",
+    "docs/batches/B1047-CLOCK-SAMPLING.md",
+    "scripts/audit-clock-sampling-b1047.py"
   ],
-  "next": "B1046复核香港天文台2025历表，逐日比较364对相邻日期与亥、子两支。入闰时两项同换可保留下卦，分换可同动爻。在限定的九种年月日和差下，上卦加动爻或下卦加动爻均可辨四格。辨清输入仍不能倒定钟制。 B1047在同一夜比较固定时钟政策，以2025年入闰前夜为例。先验标准时、地方平时与23时、午夜两日界，分别检查同钟与分别选钟取日期、时支所需最少观测，随后B1048以有原表支持的均时差和误差区间加入视太阳时，检验哪些时段真能分辨。只论可观察的排盘差异，不以叙验择钟。",
+  "next": "B1047以东经115度入闰前夜作合成测试。标准时和仅取经差的地方平时，若取日与取支用同一钟，四套规则最少两张盘可分。若允许分别选钟，八套规则最少三张盘。另核时间误差和跨午夜丢失日期的反例。 B1048加入地方视太阳时。核日本国立天文台2025年7月均时差原表、IERS Bulletin B最终值和时标，区别日点、插算与安全试验区间。复算同夜三钟、两日界，找三钟同取和分取时所需最少时点及不能用的近界样本，检查日期与时支条件对梅花盘的影响。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2513,9 +2516,9 @@
     }
   },
   "last_batch": {
-    "id": "B1046",
-    "kind": "date_and_hour_transition",
-    "public_audit": "docs/DATE-AND-BRANCH-B1046.json",
+    "id": "B1047",
+    "kind": "clock_policy_sampling",
+    "public_audit": "docs/CLOCK-SAMPLING-B1047.json",
     "new_sources": 0,
     "updated_sources": 0,
     "new_questions": 0,
@@ -2531,7 +2534,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 1693,
+    "validation_checks": 30,
     "ci": "GitHub Actions for this exact commit. See audit for local scope."
   },
   "execution_policy": {
@@ -2543,7 +2546,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B1046复核香港天文台2025历表，逐日比较364对相邻日期与亥、子两支。入闰时两项同换可保留下卦，分换可同动爻。在限定的九种年月日和差下，上卦加动爻或下卦加动爻均可辨四格。辨清输入仍不能倒定钟制。 B1047在同一夜比较固定时钟政策，以2025年入闰前夜为例。先验标准时、地方平时与23时、午夜两日界，分别检查同钟与分别选钟取日期、时支所需最少观测，随后B1048以有原表支持的均时差和误差区间加入视太阳时，检验哪些时段真能分辨。只论可观察的排盘差异，不以叙验择钟。",
+    "current_research_anchor": "B1047以东经115度入闰前夜作合成测试。标准时和仅取经差的地方平时，若取日与取支用同一钟，四套规则最少两张盘可分。若允许分别选钟，八套规则最少三张盘。另核时间误差和跨午夜丢失日期的反例。 B1048加入地方视太阳时。核日本国立天文台2025年7月均时差原表、IERS Bulletin B最终值和时标，区别日点、插算与安全试验区间。复算同夜三钟、两日界，找三钟同取和分取时所需最少时点及不能用的近界样本，检查日期与时支条件对梅花盘的影响。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -4136,6 +4139,12 @@
         "audit": "docs/DATE-AND-BRANCH-B1046.json",
         "active_sha256": "3df00c15b9dbaf330ce46219c40b7621355be560ec922d7cb93f73a4e8560976",
         "audit_sha256": "6ba381ddc91b726990f815c7511356b04526814ad67f1bb8e5dd125d21af2f0a"
+      },
+      {
+        "batch": "B1047",
+        "audit": "docs/CLOCK-SAMPLING-B1047.json",
+        "active_sha256": "3105670a936374e8c894486514ef4ec0b9ba338717bfb15aa57531156b80d897",
+        "audit_sha256": "4cd2215cb4c4ce590eb45436bf3109efe98d95bfa62dcbd147b95b5ff704a826"
       }
     ]
   },
@@ -4146,5 +4155,6 @@
   "progress_B1043": "B1043复核五例四见证。观梅伤股所在语段、鸡占期限词和枯枝欲伐与实伐有别。庆应牛例同页总数21而断20日内。以日界、起点、含首日和足时长分开检验，后验缺真实发生日仍不可判。",
   "progress_B1044": "B1044固定物、方两卦，枚举十二时数及半、全、倍。五例180种组合中有两组同爻同日数仍双解；五例所用刊本断数本身在模型内各有一解。庆应牛二十日与三爻无联合解，不能靠改午为巳消除。途中行走不足以自动折半。",
   "progress_B1045": "B1045复核《即座考》序、卷中互见及五例。所断五处有期限，后叙四处有序日，少年只笼统叙应。牛的第二十一日先系购牛。枯枝的限期与第十日可共存，仍不能裁首日、整日时长或换日点。",
-  "progress_B1046": "B1046复核香港天文台2025历表，逐日比较364对相邻日期与亥、子两支。入闰时两项同换可保留下卦，分换可同动爻。在限定的九种年月日和差下，上卦加动爻或下卦加动爻均可辨四格。辨清输入仍不能倒定钟制。"
+  "progress_B1046": "B1046复核香港天文台2025历表，逐日比较364对相邻日期与亥、子两支。入闰时两项同换可保留下卦，分换可同动爻。在限定的九种年月日和差下，上卦加动爻或下卦加动爻均可辨四格。辨清输入仍不能倒定钟制。",
+  "progress_B1047": "B1047以东经115度入闰前夜作合成测试。标准时和仅取经差的地方平时，若取日与取支用同一钟，四套规则最少两张盘可分。若允许分别选钟，八套规则最少三张盘。另核时间误差和跨午夜丢失日期的反例。"
 }

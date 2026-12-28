@@ -23,3 +23,5 @@ jobs:
         run: python3 scripts/audit-deadline-ordinal-b1045.py
       - name: Check B1046 date changes and hour branches separately
         run: python3 scripts/audit-date-branch-grid-b1046.py
+      - name: Check B1047 minimal samples for clock and date conventions
+        run: python3 scripts/audit-clock-sampling-b1047.py
