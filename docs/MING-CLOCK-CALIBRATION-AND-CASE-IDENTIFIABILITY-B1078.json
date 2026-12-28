@@ -1,0 +1,411 @@
+{
+  "schema": "MH-MING-CLOCK-CALIBRATION-AND-CASE-IDENTIFIABILITY-V1",
+  "batch": "B1078",
+  "date": "2026-12-29",
+  "parent_batch": "B1077",
+  "title": "晚明测时校勘与梅花历史时间证据的判别门槛",
+  "baseline": {
+    "head": "7cb039372c466f2a94d41ab9235d8ae63f7564ad",
+    "tree": "c6b5650f761c1fd904f5a2a2a2a32bc26eef8dbd",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52340824117,
+    "recovery_job": 161883420784,
+    "recovery_mode": "exact-head CI logs; no local git checkout",
+    "recovery": "R5 PASS; four P0 open; no open PR"
+  },
+  "summary": "B1078查得崇祯三年十一月二十四日定时回奏两电子录文：台官测时互异、三次校勘、太阳/星晷校准与漏壶守时分层；偏针使冬夏午正误差不同。按理想球面几何作两角度单位候选、两种仪器读法及经差对照，不能以近似匹配裁古代刻分。八组事件证据准入表显示古占例缺独立物理时刻，日历标签、钟读与入数仍不可合并。",
+  "next": "B1079以B1078八组证据准入为边界，建立历史记录的区间可识别性：将绝对日期候选、地点范围、独立事件时刻、历日标签、时支和仪器误差分开；用B1048已有现代时差作非历史合成验证，覆盖独立校准、共用误差、分界相位及日期/时支分取。保留四P0及日注书影缺口，软件冻结；不按卦象事后择时。",
+  "source_records": [
+    {
+      "id": "MH-S-2678",
+      "url": "https://www.shidianguji.com/zh/book/SK1525/chapter/1lasu1xyun8dl",
+      "locator": "本轮 turn601781view0 L217，卷一末奏疏",
+      "image_verified": false
+    },
+    {
+      "id": "MH-S-2679",
+      "url": "https://zh.wikisource.org/zh-hans/新法算書_(四庫全書本)/卷001",
+      "locator": "本轮 turn520481search0；卷末同题回奏",
+      "image_verified": false
+    }
+  ],
+  "rechecks": [
+    {
+      "id": "MH-S-2527",
+      "url": "https://zh.wikisource.org/zh-hans/明史/卷25",
+      "locator": "turn319388view0 L149–168; L183; turn520481view2 L119",
+      "scope": "明史删节同类定时回奏，另载李天经仪式及96刻制；非独立观测"
+    },
+    {
+      "id": "MH-S-0073",
+      "url": "https://aa.usno.navy.mil/faq/eqtime",
+      "locator": "turn969677search0",
+      "scope": "现代地方时经差、均时差及UT1定义"
+    }
+  ],
+  "prior_research": {
+    "id": "MH-S-1752",
+    "receipt": "turn360902search2",
+    "scope": "期刊摘要及注释说明奏疏的百刻/九十六刻和刻下分数问题；全文未取，不解决本奏疏单位"
+  },
+  "catalogue": {
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06054889_新法算書·卷一~卷二.djvu",
+    "receipt": "turn862806view1 L106,L122–131,L189–205",
+    "identifier": "CADAL06054889",
+    "pages": 152,
+    "sha1_from_catalogue": "f72a91f94eeddd64fce8312ccb1dd5112d509bcb",
+    "status": "catalogue_only_no_original_page",
+    "blocked": [
+      "ctext catalogue open error turn862806view0",
+      "Commons target-page URL error turn625335view0",
+      "local Wikimedia DNS connection failed"
+    ],
+    "limit": "无目标原页目验，不据页数推定奏疏页位"
+  },
+  "historical": {
+    "memorial_date": "崇祯三年十一月二十四日",
+    "response_date": "十一月二十八日",
+    "prior_event": "十月十七日登台测候月食",
+    "stage": "仪器测时有异；具题时器物尚有未完工",
+    "rechecks_reported": 3,
+    "systems": [
+      {
+        "instrument": "日晷/表臬/仪",
+        "role": "昼测太阳及本地真子午校准"
+      },
+      {
+        "instrument": "星晷",
+        "role": "按节气与近极星定夜时"
+      },
+      {
+        "instrument": "壶漏",
+        "role": "补连续守时及阴雨昏晨；校准后仍可能漂移"
+      },
+      {
+        "instrument": "罗经",
+        "role": "方位测量，磁偏需校正"
+      }
+    ],
+    "reported_numbers": {
+      "compass": "京师偏东五度四十分",
+      "winter": "一刻四十四分有奇",
+      "summer": "五十一分有奇",
+      "existing_plan": "正方案偏东二度",
+      "existing_dial": "赤道日晷先天半刻"
+    },
+    "relationship": "明史与两卷一电子录文同具关键数，不能视为三次独立观测。旧方案偏二度与旧赤道晷半刻来自相邻句，装置关系及季节未充分明示，不把二度代入同一模型强配半刻。",
+    "caveat": "季节偏差是文中对凭偏针造晷的估计，不是两次带日期的独立实测。半刻为当事方校勘报告。不能从官方技术规范推出民间术者实际测时。"
+  },
+  "geometry": {
+    "latitude_deg": 40,
+    "declinations_deg": [
+      -23.5,
+      0,
+      23.5
+    ],
+    "source_of_assumptions": "纬度40取《明史》卷25记京师北极出地近似值；赤纬±23.5与角分解释是理想化比较，不作1630精确历算。忽略折射、日体大小、日赤纬变化、结构变形及设备具体构造。",
+    "angle_interpretations": [
+      [
+        "sexagesimal",
+        5.666666666666667
+      ],
+      [
+        "centesimal",
+        5.4
+      ],
+      [
+        "two_degree_control",
+        2
+      ],
+      [
+        "true_meridian",
+        0
+      ]
+    ],
+    "formula": "令phi纬度、d太阳赤纬、a假子午面与真子午面之夹角，H为从真午正起的时角。sinH=tan(a)*(sin(phi)*cosH-cos(phi)*tan(d))；取近午解。H读作4分钟/度。另以极轴相同仰角、整体绕竖轴转a的赤道晷模型，于真午正取太阳矢量在假赤道坐标系中的时角绝对值。二者不是同一个读数时刻。",
+    "rows": [
+      {
+        "angle_label": "sexagesimal",
+        "angle_deg": 5.666666666666667,
+        "declination_deg": -23.5,
+        "vertical_plane_crossing_minutes": 22.158436,
+        "tilted_equatorial_dial_at_true_noon_minutes": 22.083056,
+        "longitude_shift_control_minutes": 22.666667
+      },
+      {
+        "angle_label": "sexagesimal",
+        "angle_deg": 5.666666666666667,
+        "declination_deg": 0,
+        "vertical_plane_crossing_minutes": 14.597771,
+        "tilted_equatorial_dial_at_true_noon_minutes": 14.555937,
+        "longitude_shift_control_minutes": 22.666667
+      },
+      {
+        "angle_label": "sexagesimal",
+        "angle_deg": 5.666666666666667,
+        "declination_deg": 23.5,
+        "vertical_plane_crossing_minutes": 7.037106,
+        "tilted_equatorial_dial_at_true_noon_minutes": 7.013108,
+        "longitude_shift_control_minutes": 22.666667
+      },
+      {
+        "angle_label": "centesimal",
+        "angle_deg": 5.4,
+        "declination_deg": -23.5,
+        "vertical_plane_crossing_minutes": 21.112299,
+        "tilted_equatorial_dial_at_true_noon_minutes": 21.047059,
+        "longitude_shift_control_minutes": 21.6
+      },
+      {
+        "angle_label": "centesimal",
+        "angle_deg": 5.4,
+        "declination_deg": 0,
+        "vertical_plane_crossing_minutes": 13.908369,
+        "tilted_equatorial_dial_at_true_noon_minutes": 13.872169,
+        "longitude_shift_control_minutes": 21.6
+      },
+      {
+        "angle_label": "centesimal",
+        "angle_deg": 5.4,
+        "declination_deg": 23.5,
+        "vertical_plane_crossing_minutes": 6.704439,
+        "tilted_equatorial_dial_at_true_noon_minutes": 6.683675,
+        "longitude_shift_control_minutes": 21.6
+      },
+      {
+        "angle_label": "two_degree_control",
+        "angle_deg": 2,
+        "declination_deg": -23.5,
+        "vertical_plane_crossing_minutes": 7.808683,
+        "tilted_equatorial_dial_at_true_noon_minutes": 7.805365,
+        "longitude_shift_control_minutes": 8
+      },
+      {
+        "angle_label": "two_degree_control",
+        "angle_deg": 2,
+        "declination_deg": 0,
+        "vertical_plane_crossing_minutes": 5.143527,
+        "tilted_equatorial_dial_at_true_noon_minutes": 5.141688,
+        "longitude_shift_control_minutes": 8
+      },
+      {
+        "angle_label": "two_degree_control",
+        "angle_deg": 2,
+        "declination_deg": 23.5,
+        "vertical_plane_crossing_minutes": 2.47837,
+        "tilted_equatorial_dial_at_true_noon_minutes": 2.477317,
+        "longitude_shift_control_minutes": 8
+      },
+      {
+        "angle_label": "true_meridian",
+        "angle_deg": 0,
+        "declination_deg": -23.5,
+        "vertical_plane_crossing_minutes": 0,
+        "tilted_equatorial_dial_at_true_noon_minutes": 0,
+        "longitude_shift_control_minutes": 0
+      },
+      {
+        "angle_label": "true_meridian",
+        "angle_deg": 0,
+        "declination_deg": 0,
+        "vertical_plane_crossing_minutes": 0,
+        "tilted_equatorial_dial_at_true_noon_minutes": 0,
+        "longitude_shift_control_minutes": 0
+      },
+      {
+        "angle_label": "true_meridian",
+        "angle_deg": 0,
+        "declination_deg": 23.5,
+        "vertical_plane_crossing_minutes": 0,
+        "tilted_equatorial_dial_at_true_noon_minutes": 0,
+        "longitude_shift_control_minutes": 0
+      }
+    ],
+    "unit_candidates": [
+      {
+        "ke_per_day": 100,
+        "fen_per_ke": 100,
+        "winter_minutes": 20.736,
+        "summer_minutes": 7.344,
+        "half_ke_minutes": 7.2
+      },
+      {
+        "ke_per_day": 96,
+        "fen_per_ke": 100,
+        "winter_minutes": 21.6,
+        "summer_minutes": 7.65,
+        "half_ke_minutes": 7.5
+      }
+    ],
+    "longitude_control": "固定经度差角乘4分钟，不随季节；不是磁偏角转换的一般公式。",
+    "findings": [
+      "对两角分解释，两仪器模型均给冬大夏小，与奏疏次序相容，但不能决定原计时单位。",
+      "5°40'按60分角度读、近午错误竖直面穿越：冬22.158436分、春秋14.597771分、夏7.037106分。",
+      "若把古数试按每刻百分、日百刻/96刻换算，则冬20.736/21.6、夏7.344/7.65分钟；仅条件换算，未证明其分母。",
+      "5°40'若误当经差，固定22.666667分钟，无法解释季节差。",
+      "正方案2度与赤道晷半刻不强配；器具类型、实际朝向、季节和报告定义未足。"
+    ]
+  },
+  "case_admission": [
+    {
+      "id": "plum",
+      "source": "B1037 C01/B960",
+      "raw": "辰年十二月十七日申时（以B1037加数与原页定位为限）",
+      "place": "本批未取得可绑定精确地点的新证据",
+      "date_resolution": "年支、月、日；年次未独立定",
+      "time_resolution": "申时",
+      "role": "事件/观察与年月日时法",
+      "missing": [
+        "可独立确定的年次与地点",
+        "同事件的独立钟读或天象相位",
+        "观察、问、成卦分离时标"
+      ],
+      "status": "not_discriminating"
+    },
+    {
+      "id": "peony",
+      "source": "B1037 C02/B967/B1076",
+      "raw": "巳年三月十六日卯时；庆应年字有异读",
+      "place": "洛中，具体园地及故事身份未定",
+      "date_resolution": "年支/月/日；后出纪年未独立证实",
+      "time_resolution": "卯时",
+      "role": "观花及问触发；日时入数",
+      "missing": [
+        "独立纪年",
+        "当时钟具与具体观察时刻",
+        "同事件独立太阳相位"
+      ],
+      "status": "not_discriminating"
+    },
+    {
+      "id": "knock",
+      "source": "B1053/B1076",
+      "raw": "冬夕酉时",
+      "place": "未记",
+      "date_resolution": "冬季",
+      "time_resolution": "酉时与晚景",
+      "role": "声次入卦，时支入爻",
+      "missing": [
+        "冬日",
+        "地点",
+        "敲门实际相位"
+      ],
+      "status": "weak_scene_constraint_only"
+    },
+    {
+      "id": "elder",
+      "source": "B1076",
+      "raw": "己丑日卯时",
+      "place": "途中；未定地点",
+      "date_resolution": "日干支，未定日期",
+      "time_resolution": "卯时",
+      "role": "人物方位入卦，时支入爻",
+      "missing": [
+        "绝对日期",
+        "地点",
+        "独立观测及报时"
+      ],
+      "status": "not_discriminating"
+    },
+    {
+      "id": "youth",
+      "source": "B1076",
+      "raw": "壬申日午时",
+      "place": "未定地点",
+      "date_resolution": "日干支，未定日期",
+      "time_resolution": "午时",
+      "role": "人物方位入卦，时支入爻",
+      "missing": [
+        "绝对日期",
+        "地点",
+        "独立观测及报时"
+      ],
+      "status": "not_discriminating"
+    },
+    {
+      "id": "today",
+      "source": "B1037 C04/B1076",
+      "raw": "今日动静问语，算式8+5",
+      "place": "未记",
+      "date_resolution": "相对日目标",
+      "time_resolution": "无时支加数",
+      "role": "问语入数",
+      "missing": [
+        "非时钟识别样本"
+      ],
+      "status": "negative_control"
+    },
+    {
+      "id": "seated_example",
+      "source": "B966/B1049",
+      "raw": "1922本教学示例，阳历三月十五19时取酉",
+      "place": "教学例未明实测地点",
+      "date_resolution": "明示历种、月、日；按原书定位",
+      "time_resolution": "整数钟点及支标签",
+      "role": "教学映射而非观测",
+      "missing": [
+        "独立实测及钟具",
+        "全部分界",
+        "具体地理参照"
+      ],
+      "status": "point_mapping_only"
+    },
+    {
+      "id": "ming_memorial",
+      "source": "MH-S-2678/2679/2527",
+      "raw": "崇祯三年十一月二十四日具题，十月十七日测月食后校勘",
+      "place": "京师观象台",
+      "date_resolution": "奏疏具题日及先前事件日明确；不等于各次校勘的时刻",
+      "time_resolution": "冬夏至预测偏差及旧仪校勘量；缺逐次时刻",
+      "role": "天文测量、仪器校准",
+      "missing": [
+        "原始观测簿",
+        "设备几何和读数单位确证",
+        "梅花术者直接采用的证据"
+      ],
+      "status": "historical_calibration_not_casting_policy"
+    }
+  ],
+  "decision": [
+    "历日标签与自然时点是两层；报告时间、事件时刻、观察时刻和起卦时刻另分。",
+    "现有占例能验证输入结构及原文数值；没有同时提供独立绝对事件时标、地点和原法时标的完整记录。",
+    "具名京师仪器报告是历史计时技术证据，不是梅花起卦时基裁决。",
+    "后续通过区间约束筛样，不从卦盘匹配反选钟法。"
+  ],
+  "question_updates": {
+    "MH-Q-0064": "B1078定时回奏首次纳入本项目的卷一两录文：历官测时互异与天文校准、漏壶守时分层。仅能支持晚明技术方法；八组记录准入未发现独立物理时刻与梅花原输入的完整绑定，不能选择统一真太阳时。",
+    "MH-Q-0065": "回奏报告三次校勘，另记偏针导致冬夏不同日晷误差、既有赤道晷半刻偏差；分别比较360度60分、百进角分及百刻/96刻百分条件。季节效应与固定经差有别；未定原单位或装置细节，不把拟合当史实。",
+    "MH-Q-0066": "具题日期、月食日、校勘过程、太阳/星时与历书颁行属于不同记录。不能以明确的历法日期把当天自然日界或时支边界当已知；古占例绝对日期或地点尚缺，待区间判别。",
+    "MH-Q-0067": "牡丹卯与断午、今日的相对日目标、老人/少年时数只入爻、冬夕酉及现代教学钟点的证据等级不同，不以应期或卦形选择时钟。"
+  },
+  "verification": {
+    "script": "scripts/audit-ming-clock-calibration-b1078.py",
+    "report": "docs/batches/B1078-MING-CLOCK-CALIBRATION-AND-CASE-IDENTIFIABILITY.md",
+    "scope": "Python独立计算近午角度模型数值已执行（本地简式），新增正式脚本及精确HEAD CI待验收；12行两模型与4组刻分换算、证据门禁及历史数值关系",
+    "checks": "12 geometry rows; 2 unit candidates; 8 evidence records"
+  },
+  "ledger": {
+    "new_sources": 2,
+    "updated_sources": 2,
+    "new_questions": 0,
+    "updated_questions": 4,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2679,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "limits": [
+    "仅电子录文及目录重新查证，目标古籍书影0页；不计历史实物或独立谱系增加。",
+    "五度四十分及刻分制未裁；不把模型吻合当真实器件复原。",
+    "自然时基理论与占卜预测效验分开；无预测样本。",
+    "本轮R5使用CI日志，未本地checkout；冻结生产软件。"
+  ]
+}

@@ -2517,9 +2517,12 @@
     "docs/batches/B1076-QUESTION-TRIGGER-AND-TIME-INPUT.md",
     "scripts/audit-question-trigger-b1076.py",
     "docs/QUESTION-OBSERVER-AND-RULE-BRANCHES-B1077.json",
-    "docs/batches/B1077-QUESTION-OBSERVER-AND-RULE-BRANCHES.md"
+    "docs/batches/B1077-QUESTION-OBSERVER-AND-RULE-BRANCHES.md",
+    "docs/MING-CLOCK-CALIBRATION-AND-CASE-IDENTIFIABILITY-B1078.json",
+    "docs/batches/B1078-MING-CLOCK-CALIBRATION-AND-CASE-IDENTIFIABILITY.md",
+    "scripts/audit-ming-clock-calibration-b1078.py"
   ],
-  "next": "B1077日注访问仍受阻，按备选复读文明15–21、韩藏37–40共11既有原页。为人占列不同输入支路；外物见于起卦之时、自占观当时触物，动物初生/初置买及静物形成各有参照。声音次数配时、语音按声调或字数、端法加时取爻不混算。首句/末句选择、远程接收时标及真实钟法仍未唯一规定。与B1076五例闭合为中文规则分支参照矩阵，不作新规则或效验验收。 B1078沿B1076–1077输入参照矩阵，专项核日期/时支双层的历史自然时间候选：回查B1036–1037及既有历法/观测证据，先提取可判别的原文事件、地方和时刻精度，区分民用日历日期、平/真太阳时、观测时与成卦时，不从卦形倒选钟法。日注T/D/R/E原页访问缺口保留，后续可取时补核，不循环重试。四P0开放，软件冻结。",
+  "next": "B1078查得崇祯三年十一月二十四日定时回奏两电子录文：台官测时互异、三次校勘、太阳/星晷校准与漏壶守时分层；偏针使冬夏午正误差不同。按理想球面几何作两角度单位候选、两种仪器读法及经差对照，不能以近似匹配裁古代刻分。八组事件证据准入表显示古占例缺独立物理时刻，日历标签、钟读与入数仍不可合并。 B1079以B1078八组证据准入为边界，建立历史记录的区间可识别性：将绝对日期候选、地点范围、独立事件时刻、历日标签、时支和仪器误差分开；用B1048已有现代时差作非历史合成验证，覆盖独立校准、共用误差、分界相位及日期/时支分取。保留四P0及日注书影缺口，软件冻结；不按卦象事后择时。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2605,26 +2608,26 @@
     }
   },
   "last_batch": {
-    "id": "B1077",
-    "kind": "question_observer_and_rule_branches",
-    "public_audit": "docs/QUESTION-OBSERVER-AND-RULE-BRANCHES-B1077.json",
-    "new_sources": 0,
+    "id": "B1078",
+    "kind": "ming_clock_calibration_and_case_identifiability",
+    "public_audit": "docs/MING-CLOCK-CALIBRATION-AND-CASE-IDENTIFIABILITY-B1078.json",
+    "new_sources": 2,
     "updated_sources": 2,
     "new_questions": 0,
-    "updated_questions": 5,
+    "updated_questions": 4,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2677,
+    "source_count_after": 2679,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 0,
-    "ci": "GitHub Actions for exact commit; textual recheck only, B1076 calculation checks retained."
+    "validation_checks": 12,
+    "ci": "GitHub Actions for exact commit; 12 geometry rows plus unit and evidence gates."
   },
   "execution_policy": {
     "version": "R1",
@@ -4414,6 +4417,12 @@
         "audit": "docs/QUESTION-OBSERVER-AND-RULE-BRANCHES-B1077.json",
         "active_sha256": "adb62903f1d0e0f2cab6313c071af808f2cf456fff7a8661cfec9161a8735157",
         "audit_sha256": "f62edbc73ea0b368a834be6e05923dd3f69ea92bb715d7645850527063d0165e"
+      },
+      {
+        "batch": "B1078",
+        "audit": "docs/MING-CLOCK-CALIBRATION-AND-CASE-IDENTIFIABILITY-B1078.json",
+        "active_sha256": "c658a23c57256a6f4de0d7c4add53b392d42993ce7d922d97a3b8d15e9100844",
+        "audit_sha256": "9ba50b2f479c1df1c7f4c543441c07f41946a83fc86c99d9e39922a3c20e9566"
       }
     ]
   },
@@ -4455,5 +4464,6 @@
   "progress_B1074": "B1074 韩藏第二文件51实作全卦月日，文明本93作全卦年月日。B857–858无年读法首获本链原页对证，识典与韩藏底本关系未证。M13按本分记，月日为共同明文，未授权年干、年支、纳音或加时。",
   "progress_B1075": "B1075 文明王宅明作二十二年，韩藏二十〔七？〕仍留疑。王家起卦总数27，六卦合22。固定丰卦遍历六动位，合数均非27。田家两式同29，明说六卦成数。起造同时不保证三家同时来问。",
   "progress_B1076": "B1076两中文本四例同见：牡丹客问而年月日时入数；今日动静取声调8、5，不加时；老人、少年由占者主动问，人物方位成卦、卯四/午七入爻。夜扣门另为声数加时。反算12时支显示同动爻可有两时，不能从问字或卦象定唯一取时点。日注原页本轮受阻。",
-  "progress_B1077": "B1077日注访问仍受阻，按备选复读文明15–21、韩藏37–40共11既有原页。为人占列不同输入支路；外物见于起卦之时、自占观当时触物，动物初生/初置买及静物形成各有参照。声音次数配时、语音按声调或字数、端法加时取爻不混算。首句/末句选择、远程接收时标及真实钟法仍未唯一规定。与B1076五例闭合为中文规则分支参照矩阵，不作新规则或效验验收。"
+  "progress_B1077": "B1077日注访问仍受阻，按备选复读文明15–21、韩藏37–40共11既有原页。为人占列不同输入支路；外物见于起卦之时、自占观当时触物，动物初生/初置买及静物形成各有参照。声音次数配时、语音按声调或字数、端法加时取爻不混算。首句/末句选择、远程接收时标及真实钟法仍未唯一规定。与B1076五例闭合为中文规则分支参照矩阵，不作新规则或效验验收。",
+  "progress_B1078": "B1078查得崇祯三年十一月二十四日定时回奏两电子录文：台官测时互异、三次校勘、太阳/星晷校准与漏壶守时分层；偏针使冬夏午正误差不同。按理想球面几何作两角度单位候选、两种仪器读法及经差对照，不能以近似匹配裁古代刻分。八组事件证据准入表显示古占例缺独立物理时刻，日历标签、钟读与入数仍不可合并。"
 }
