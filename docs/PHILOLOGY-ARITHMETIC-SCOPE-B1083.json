@@ -1,0 +1,634 @@
+{
+  "schema": "MH-PHILOLOGY-DEIXIS-AND-CLAUSE-SELECTION-V1",
+  "batch": "B1083",
+  "date": "2026-12-29",
+  "parent_batch": "B1082",
+  "title": "古汉语运算词、取数变量与局部加时辖域",
+  "baseline": {
+    "head": "4cb1c7e3cd93f42f98d8d2d24cb42e1bfc1f31d2",
+    "tree": "b0d3f79261b36e381ffa745f0f21fce629239e1e",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52356348453,
+    "recovery_job": 161936690714,
+    "recovery": "R5 PASS; remote CI"
+  },
+  "summary": "B1083三見證20既有頁運算定向復讀，補5既有方向頁及李本固現錄文；零/整/除盡、運算賓語與數源、尺寸加時、聲音配數分層；三既有例原數/歸約有2可辨1同爻，尺寸1人工分支、2正整除對照；7條語義索引增至26，3來源(辭書、九章錄文、王力第二冊目錄)。B1082並發已完成後重置基線，保留其成果。H缺圖及K局部省略未裁，4P0、軟件凍結。",
+  "next": "B1084依古漢語語義門禁推進取爻之後的互卦、變卦、體用及生克句法：聚焦卷一體用總訣、卷二占例，辨動靜、體/用、主/賓、克體/體克與生體/體生的主客及作用域，優先實取W/H/K既有對應圖與原有互卦算法審計；僅做可區分的最小反例，避免重複B1083算例或擴大無證規則。王力有合法正文才記實讀；H疑合、尺寸局部加時、四P0保持未決，生產軟件凍結，不越倉。",
+  "scope": "按B1081语言门禁定向取证，非首次算例发现或新古法。",
+  "witnesses": {
+    "W": {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "edition": "文明书局本，1925",
+      "pdf_pages": 232
+    },
+    "H": {
+      "source": "MH-S-0038",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CNTS-00047981941_1_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D%28%E5%AE%8B%29_%E8%91%97.pdf",
+      "edition": "韩国国立中央图书馆藏第一文件，具体抄写及成书时代不由本批决定",
+      "pdf_pages": 78
+    },
+    "T": {
+      "source": "MH-S-0006",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+      "receipt": "turn816575view0; turn816575view1; turn816575view2",
+      "scope": "现代录文，不独立见证"
+    },
+    "K": {
+      "source": "MH-S-0036",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "edition": "庆应义塾藏写本；馆目鉴定室町后期写，序纪景泰甲戌，不由此定本文起源",
+      "pdf_pages": 41
+    }
+  },
+  "views": [
+    {
+      "witness": "W",
+      "pdf_page": 14,
+      "zero_based": 13,
+      "receipt": "turn681323view0",
+      "scope": "八整、零數、不滿六",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 15,
+      "zero_based": 14,
+      "receipt": "turn681323view1",
+      "scope": "過六、除盡、加時、年月日總數",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 16,
+      "zero_based": 15,
+      "receipt": "turn681323view2",
+      "scope": "物數、聲音、時數配卦",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 17,
+      "zero_based": 16,
+      "receipt": "turn681323view3",
+      "scope": "四聲賦數",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 18,
+      "zero_based": 17,
+      "receipt": "turn681323view4",
+      "scope": "十一字以上、丈尺與寸",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 19,
+      "zero_based": 18,
+      "receipt": "turn693911view0",
+      "scope": "尺寸加時取爻、分數不用",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 21,
+      "zero_based": 20,
+      "receipt": "turn693911view2",
+      "scope": "端法卦序加時",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 23,
+      "zero_based": 22,
+      "receipt": "turn941463view1",
+      "scope": "觀梅34及43",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 24,
+      "zero_based": 23,
+      "receipt": "turn565658view0",
+      "scope": "牡丹25及29",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 25,
+      "zero_based": 24,
+      "receipt": "turn565658view1",
+      "scope": "叩門與今日動靜",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 26,
+      "zero_based": 25,
+      "receipt": "turn565658view2",
+      "scope": "西林七八畫、改額",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 27,
+      "zero_based": 26,
+      "receipt": "turn693911view3",
+      "scope": "改額損變中孚、老人往巽",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "H",
+      "pdf_page": 36,
+      "zero_based": 35,
+      "receipt": "turn681323view7",
+      "scope": "四聲條",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "H",
+      "pdf_page": 37,
+      "zero_based": 36,
+      "receipt": "turn681323view8",
+      "scope": "丈尺與尺寸小字加時",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 7,
+      "zero_based": 6,
+      "receipt": "turn693445view0",
+      "scope": "八整、零、不滿六及年月日時、物數",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 8,
+      "zero_based": 7,
+      "receipt": "turn693445view1",
+      "scope": "聲音加時配卦及總數除六",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 9,
+      "zero_based": 8,
+      "receipt": "turn693445view2",
+      "scope": "丈尺、尺寸、分數不係",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 10,
+      "zero_based": 9,
+      "receipt": "turn693445view3",
+      "scope": "動物、靜物起卦上下文",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 12,
+      "zero_based": 11,
+      "receipt": "turn565658view3",
+      "scope": "牡丹、叩門明算",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 13,
+      "zero_based": 12,
+      "receipt": "turn565658view4",
+      "scope": "今日動靜及西林原額",
+      "coverage": "re-read_existing"
+    }
+  ],
+  "reused_views": [],
+  "supplement": {
+    "direction_views": [
+      {
+        "witness": "W",
+        "pdf_page": 112,
+        "zero_based": 111,
+        "receipt": "turn258721view1",
+        "scope": "坐端我之所坐為中，東方震宮"
+      },
+      {
+        "witness": "W",
+        "pdf_page": 130,
+        "zero_based": 129,
+        "receipt": "turn311045view3",
+        "scope": "所坐立之方卦"
+      },
+      {
+        "witness": "W",
+        "pdf_page": 85,
+        "zero_based": 84,
+        "receipt": "turn311045view1",
+        "scope": "方卦之應"
+      },
+      {
+        "witness": "W",
+        "pdf_page": 30,
+        "zero_based": 29,
+        "receipt": "turn938551view1",
+        "scope": "南來家人、東來益"
+      },
+      {
+        "witness": "H",
+        "pdf_page": 51,
+        "zero_based": 50,
+        "receipt": "turn938551view3",
+        "scope": "風覺對照"
+      }
+    ],
+    "li": {
+      "source": "MH-S-1512",
+      "receipt": "turn258721view0",
+      "locator": "卷17 L234/L236",
+      "reading": "從巽方來／從離方來",
+      "limit": "現錄文非原頁；B607舊讀保留。"
+    },
+    "failed": [
+      {
+        "witness": "H",
+        "pdf_pages": [
+          34,
+          35,
+          47,
+          48
+        ],
+        "receipts": [
+          "turn681323view5",
+          "turn681323view6",
+          "turn693911view8",
+          "turn693911view9",
+          "turn649458view0",
+          "turn649458view1"
+        ]
+      }
+    ],
+    "concurrency": "本輪最初固定e4d5f0a，提交前發現4cb1c7e已完成B1082；原寫入未發生，重新讀CI/R5與索引後按新基線完成B1083，未覆寫。"
+  },
+  "sources": [
+    {
+      "id": "MH-S-2701",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=3612&la=0&powerMode=0",
+      "locator": "turn995951search7；零條líng義項"
+    },
+    {
+      "id": "MH-S-2702",
+      "url": "https://zh.wikisource.org/zh-hant/%E4%B9%9D%E7%AB%A0%E7%AE%97%E8%A1%93",
+      "locator": "turn995951search0；實、法、不滿法等術語"
+    },
+    {
+      "id": "MH-S-2703",
+      "url": "https://caixuan.aijiaocai.com/textbook/details?textbook_id=362847",
+      "locator": "turn258721search2；ISBN 9787101000832"
+    }
+  ],
+  "entries": [
+    {
+      "id": "MH-LEX-0020",
+      "term": "零數／零／餘",
+      "system": "梅花易数",
+      "work": "卷一三传世见证；指定例外另标",
+      "anchors": [
+        "W14–15",
+        "K7"
+      ],
+      "context": "除八、除六後取卦爻。",
+      "grammar": "以零作卦／爻：零承接除法結果，不是未觀測或原始輸入。",
+      "preferred": "非整除時零數可理解為餘數；整除另看整、除盡和明算。",
+      "alternatives": [
+        "原始零、未知、無法辨數均不由餘零映射推出。"
+      ],
+      "impact": "原始0與模運算餘0必須分層。",
+      "status": "scope_limited",
+      "support": [
+        "MH-S-2701"
+      ],
+      "limit": "不把現代詞典義項直接定為祖本唯一意思。"
+    },
+    {
+      "id": "MH-LEX-0021",
+      "term": "整／除盡／過／不滿",
+      "system": "梅花易数",
+      "work": "卷一三传世见证；指定例外另标",
+      "anchors": [
+        "W14–15",
+        "K7",
+        "B1001"
+      ],
+      "context": "八整即坤；過六除之，不滿六用此數。",
+      "grammar": "整與除盡描述整除；過、不滿分別描述嚴格大於、小於的條件。",
+      "preferred": "W/K八整有坤明文；六整邊界須別核B1001日本刊本第六爻明文。",
+      "alternatives": [
+        "單以過六、不滿六二句不能補齊等於六；不依現代餘0擅補祖本。"
+      ],
+      "impact": "限定正數的r8/r6映射用於對照；歷史適用域按見證。",
+      "status": "witness_limited",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0036"
+      ],
+      "limit": "不重計B1001的日本刊本為本輪原圖；不關閉整除問題。"
+    },
+    {
+      "id": "MH-LEX-0022",
+      "term": "除／取／以",
+      "system": "梅花易数",
+      "work": "卷一三传世见证；指定例外另标",
+      "anchors": [
+        "W14–16",
+        "K7–8"
+      ],
+      "context": "除六取爻，除八作卦；以總數、以時數等。",
+      "grammar": "以引運算材料；除指出除法或反覆除；取指向供後續編碼的結果。",
+      "preferred": "保存運算輸入、除數、餘數、輸出四層。",
+      "alternatives": [
+        "以某數取卦不表示其原數即被永久替換為卦序。"
+      ],
+      "impact": "防止把取卦步驟的歸約自動傳至取爻步驟。",
+      "status": "context_supported",
+      "support": [
+        "MH-S-2702"
+      ],
+      "limit": "九章是句法平行，不證梅花源自該書。"
+    },
+    {
+      "id": "MH-LEX-0023",
+      "term": "卦數／重卦總數／合",
+      "system": "梅花易数",
+      "work": "卷一三传世见证；指定例外另标",
+      "revision_of": "MH-LEX-0004",
+      "anchors": [
+        "W15",
+        "W16",
+        "W21",
+        "W23–27",
+        "K12–13"
+      ],
+      "context": "年月日、物數、端法、字占。",
+      "grammar": "總數的先行詞依各條而定；合的賓語須先定位。",
+      "preferred": "觀梅及西林改額分辨原數/歸約；端法明言物卦與方位卦數；物數條仍按見證。",
+      "alternatives": [
+        "物之數回指原數或所得卦序須分辨；牡丹結果相同不能單獨識別。"
+      ],
+      "impact": "同形的數不是跨方法同一變量；先按文本指定來源，再計算。",
+      "status": "method_limited",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0036"
+      ],
+      "limit": "B047/130/1003/1005已考，非首次發現；不普定單一規則。"
+    },
+    {
+      "id": "MH-LEX-0024",
+      "term": "並／加／時數",
+      "system": "梅花易数",
+      "work": "卷一三传世见证；指定例外另标",
+      "anchors": [
+        "W15–16",
+        "W19",
+        "W21",
+        "W25",
+        "K8–9",
+        "H37"
+      ],
+      "context": "一般加時、尺寸、聲音及語聲實算。",
+      "grammar": "加時為局部操作；並的合計範圍與明算對讀。",
+      "preferred": "時數入上下卦、入動爻、只作配數三項分列；今日動靜13未加時。",
+      "alternatives": [
+        "一般加時條是否支配未寫加時的局部條文，須另證。"
+      ],
+      "impact": "不由一處加時建立所有方法的強制加時。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0036",
+        "MH-S-0038"
+      ],
+      "limit": "保留局部省略與版本不同兩解；不改通法。"
+    },
+    {
+      "id": "MH-LEX-0025",
+      "term": "丈尺／尺寸／分數不用",
+      "system": "梅花易数",
+      "work": "卷一三传世见证；指定例外另标",
+      "anchors": [
+        "W18–19",
+        "H37",
+        "K9",
+        "B1003"
+      ],
+      "context": "丈尺與尺寸兩種計量起卦。",
+      "grammar": "尺寸是計量單位序列；分數不用是取數範圍限制，非數學分數通禁。",
+      "preferred": "W丈尺合丈尺數取爻，尺寸明加時；H尺寸小字加時；K尺寸局部合尺寸數取爻未明加時。",
+      "alternatives": [
+        "K局部不加時，或一般加時條仍支配該條；先保存候選。"
+      ],
+      "impact": "2尺3寸、卯4的人工對照在兩候選下分別五爻、三爻。",
+      "status": "witness_variant",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0036",
+        "MH-S-0038"
+      ],
+      "limit": "不是古籍實占；字形與條文省略均不能證明祖本；日本九寸五分另例不能反推全書。"
+    },
+    {
+      "id": "MH-LEX-0026",
+      "term": "聲音／配數／取爻",
+      "system": "梅花易数",
+      "work": "卷一三传世见证；指定例外另标",
+      "revision_of": "MH-LEX-0015",
+      "anchors": [
+        "W16",
+        "W25",
+        "K8",
+        "K12–13",
+        "B1005"
+      ],
+      "context": "物數、一般聲音、叩門與今日動靜。",
+      "grammar": "聲音為現象輸入，配數另指時數參與定卦；總數的來源不宜默補。",
+      "preferred": "W聲音小節未明示動爻算式；K總數除六有局部文證；今日動靜8+5明算13，叩門另有時數。",
+      "alternatives": [
+        "時數作下卦／原數與時相加作下卦分支；原數／卦序數取爻另分。"
+      ],
+      "impact": "同一聲音或字聲原數不自動決定其取爻算法。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0036"
+      ],
+      "limit": "後一句與或/疑合、四聲歷史音系、一般聲音原數仍未裁。"
+    }
+  ],
+  "historical": [
+    {
+      "name": "觀梅",
+      "anchors": [
+        "W23"
+      ],
+      "raw": [
+        34,
+        9
+      ],
+      "reduced": [
+        2,
+        9
+      ],
+      "attested_line": 1,
+      "evidence": "原書34與43明算",
+      "raw_line": 1,
+      "reduced_line": 5,
+      "discriminating": true
+    },
+    {
+      "name": "牡丹",
+      "anchors": [
+        "W24",
+        "K12"
+      ],
+      "raw": [
+        25,
+        4
+      ],
+      "reduced": [
+        1,
+        4
+      ],
+      "attested_line": 5,
+      "evidence": "29明算；兩候選同爻不具判別力",
+      "raw_line": 5,
+      "reduced_line": 5,
+      "discriminating": false
+    },
+    {
+      "name": "西林改額",
+      "anchors": [
+        "W26",
+        "W27"
+      ],
+      "raw": [
+        7,
+        10
+      ],
+      "reduced": [
+        7,
+        2
+      ],
+      "attested_line": 5,
+      "evidence": "添兩鉤十，損變中孚僅五爻；原額實物未得",
+      "raw_line": 5,
+      "reduced_line": 3,
+      "discriminating": true
+    }
+  ],
+  "synth": {
+    "dimension": {
+      "parts": [
+        2,
+        3
+      ],
+      "hour": 4,
+      "no_hour_line": 5,
+      "with_hour_line": 3,
+      "limit": "人工固定正數比較K局部無加時與W/H明加時候選；不是古例或通法。"
+    },
+    "exact_division": [
+      {
+        "n": 8,
+        "d": 8,
+        "ordinary_remainder": 0,
+        "candidate": 8
+      },
+      {
+        "n": 6,
+        "d": 6,
+        "ordinary_remainder": 0,
+        "candidate": 6
+      }
+    ],
+    "limit": "僅正整數；原始0、未知不允許代入。"
+  },
+  "learning": {
+    "catalogue_only": [
+      "MH-S-2685",
+      "MH-S-2686",
+      "MH-S-2687",
+      "MH-S-2688",
+      "MH-S-2703"
+    ],
+    "entries_read": [
+      "MH-S-2701"
+    ],
+    "parallel_read": {
+      "id": "MH-S-2702",
+      "receipt": "turn995951search0",
+      "scope": "實、法與不滿法運算句法；不證源流"
+    },
+    "tasks": [
+      {
+        "topic": "詞義與虛詞賓語",
+        "status": "applied_via_dictionary_and_original_clauses",
+        "focus": "零、整、以、合、並、加與取數回指"
+      },
+      {
+        "topic": "王力第二冊",
+        "status": "catalogue_only",
+        "focus": "連詞介詞、語氣詞章節定位；未讀正文"
+      }
+    ]
+  },
+  "prior_work": [
+    "B047",
+    "B130",
+    "B131",
+    "B1001",
+    "B1003",
+    "B1005",
+    "B1030",
+    "B1076",
+    "B1081",
+    "B1082"
+  ],
+  "verification": {
+    "script": "scripts/audit-philology-arithmetic-scope-b1083.py",
+    "scope": "3歷史算例數值復核，1人工尺寸分支，2正整除控制，共6數值組；索引與證據門禁檢查。"
+  },
+  "question_updates": {
+    "MH-Q-0001": "B1083三見證20個既有頁定向復讀；H34/35及47/48未取圖。尺寸加時/局部未明加時分存；李本固卷17 L234現錄文從巽方來仍非原頁，不提升祖本裁決。",
+    "MH-Q-0007": "B1083把零、整、過、不滿、除盡按句法分層；八整坤有明文，六整等號邊界不僅由過六/不滿六推出，B1001後世刊本證另存；正整數測試不關閉問題。",
+    "MH-Q-0009": "W16聲音小節動爻算式未明，K8總數除六另存；W25今日動靜13及叩門16的取數域不能互推；不定一般聲音通法。",
+    "MH-Q-0012": "W23、24、26–27定向復核三既有例，兩例分辨原始數/歸約、牡丹同爻不能分辨；B1003、1005另見局部先歸約，不重計既有研究。",
+    "MH-Q-0013": "W19/H37尺寸明加時，K9局部未明加時，省略或不同分支未裁；丈尺與尺寸不可自動合併；人工2尺3寸卯4五/三爻對照。",
+    "MH-Q-0070": "補W27/李本固卷17 L234現錄文：往巽與從巽來仍同姤四；B1082慶應亦從巽。W112我所坐為中與W130來人坐立之方為局部坐標條，不能證全篇同一運動向量。",
+    "MH-Q-0072": "B1083零數承接除法，與原始0、缺測分層；兩個正整除對照不建立原始0規則。"
+  },
+  "ledger": {
+    "new_sources": 3,
+    "updated_sources": 4,
+    "new_questions": 0,
+    "updated_questions": 7,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2703,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "limits": [
+    "20運算頁及5補充頁全屬既有覆蓋；不報新頁、獨立古本或新實占。",
+    "李本固未核原頁；H缺圖不假稱已閱；字義與局部句法不推祖本。",
+    "K尺寸未明寫加時不等於必不加時；整除控制非原始零輸入規則。",
+    "無獨立預測效驗；不改生產軟件或跨倉。"
+  ]
+}
