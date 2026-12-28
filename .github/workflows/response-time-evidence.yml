@@ -25,3 +25,5 @@ jobs:
         run: python3 scripts/audit-date-branch-grid-b1046.py
       - name: Check B1047 minimal samples for clock and date conventions
         run: python3 scripts/audit-clock-sampling-b1047.py
+      - name: Check B1048 apparent time and uncertainty at the leap transition
+        run: python3 scripts/audit-apparent-clock-b1048.py

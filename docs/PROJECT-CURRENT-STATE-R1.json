@@ -2428,9 +2428,12 @@
     "scripts/audit-date-branch-grid-b1046.py",
     "docs/CLOCK-SAMPLING-B1047.json",
     "docs/batches/B1047-CLOCK-SAMPLING.md",
-    "scripts/audit-clock-sampling-b1047.py"
+    "scripts/audit-clock-sampling-b1047.py",
+    "docs/APPARENT-CLOCK-B1048.json",
+    "docs/batches/B1048-APPARENT-CLOCK.md",
+    "scripts/audit-apparent-clock-b1048.py"
   ],
-  "next": "B1047以东经115度入闰前夜作合成测试。标准时和仅取经差的地方平时，若取日与取支用同一钟，四套规则最少两张盘可分。若允许分别选钟，八套规则最少三张盘。另核时间误差和跨午夜丢失日期的反例。 B1048加入地方视太阳时。核日本国立天文台2025年7月均时差原表、IERS Bulletin B最终值和时标，区别日点、插算与安全试验区间。复算同夜三钟、两日界，找三钟同取和分取时所需最少时点及不能用的近界样本，检查日期与时支条件对梅花盘的影响。",
+  "next": "B1048以日本国立天文台七月均时差和IERS B451最终资料校对时标。入闰前夜三钟同取的六套规则最少三点，分取的十八套最少五点。给定压力范围，整分钟方案容许的共同时间误差半径最大179秒，改整秒可到194秒。仅为规则识别。 B1049把三钟对照返回《即座考》19时酉的原页。重读本书钟点表、半刻、相关例题及其他可定位用例，核哪些时支映射真有文字支持。比较整点归前、居中分界、整段后一时辰等竞争读法，列出能排除的假设和下一项可观测差异，避免把分支规则误当作钟差。优先处理有算式或明确时刻的证据。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2516,11 +2519,11 @@
     }
   },
   "last_batch": {
-    "id": "B1047",
-    "kind": "clock_policy_sampling",
-    "public_audit": "docs/CLOCK-SAMPLING-B1047.json",
-    "new_sources": 0,
-    "updated_sources": 0,
+    "id": "B1048",
+    "kind": "apparent_clock_sampling",
+    "public_audit": "docs/APPARENT-CLOCK-B1048.json",
+    "new_sources": 1,
+    "updated_sources": 1,
     "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
@@ -2529,12 +2532,13 @@
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2658,
+    "source_count_after": 2659,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 30,
+    "modern_monthly_pages_newly_checked": 1,
+    "validation_checks": 257,
     "ci": "GitHub Actions for this exact commit. See audit for local scope."
   },
   "execution_policy": {
@@ -2546,7 +2550,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B1047以东经115度入闰前夜作合成测试。标准时和仅取经差的地方平时，若取日与取支用同一钟，四套规则最少两张盘可分。若允许分别选钟，八套规则最少三张盘。另核时间误差和跨午夜丢失日期的反例。 B1048加入地方视太阳时。核日本国立天文台2025年7月均时差原表、IERS Bulletin B最终值和时标，区别日点、插算与安全试验区间。复算同夜三钟、两日界，找三钟同取和分取时所需最少时点及不能用的近界样本，检查日期与时支条件对梅花盘的影响。",
+    "current_research_anchor": "B1048以日本国立天文台七月均时差和IERS B451最终资料校对时标。入闰前夜三钟同取的六套规则最少三点，分取的十八套最少五点。给定压力范围，整分钟方案容许的共同时间误差半径最大179秒，改整秒可到194秒。仅为规则识别。 B1049把三钟对照返回《即座考》19时酉的原页。重读本书钟点表、半刻、相关例题及其他可定位用例，核哪些时支映射真有文字支持。比较整点归前、居中分界、整段后一时辰等竞争读法，列出能排除的假设和下一项可观测差异，避免把分支规则误当作钟差。优先处理有算式或明确时刻的证据。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -4145,6 +4149,12 @@
         "audit": "docs/CLOCK-SAMPLING-B1047.json",
         "active_sha256": "3105670a936374e8c894486514ef4ec0b9ba338717bfb15aa57531156b80d897",
         "audit_sha256": "4cd2215cb4c4ce590eb45436bf3109efe98d95bfa62dcbd147b95b5ff704a826"
+      },
+      {
+        "batch": "B1048",
+        "audit": "docs/APPARENT-CLOCK-B1048.json",
+        "active_sha256": "0829ea902777e4c4055bfd362e0531714a33f28dbe607f74d94ce6c75ff3baae",
+        "audit_sha256": "9905c8deacc2c7703a20b324b6ae6e47b5c43b2f36f7fa7e8b3c8b7fdf11f458"
       }
     ]
   },
@@ -4156,5 +4166,6 @@
   "progress_B1044": "B1044固定物、方两卦，枚举十二时数及半、全、倍。五例180种组合中有两组同爻同日数仍双解；五例所用刊本断数本身在模型内各有一解。庆应牛二十日与三爻无联合解，不能靠改午为巳消除。途中行走不足以自动折半。",
   "progress_B1045": "B1045复核《即座考》序、卷中互见及五例。所断五处有期限，后叙四处有序日，少年只笼统叙应。牛的第二十一日先系购牛。枯枝的限期与第十日可共存，仍不能裁首日、整日时长或换日点。",
   "progress_B1046": "B1046复核香港天文台2025历表，逐日比较364对相邻日期与亥、子两支。入闰时两项同换可保留下卦，分换可同动爻。在限定的九种年月日和差下，上卦加动爻或下卦加动爻均可辨四格。辨清输入仍不能倒定钟制。",
-  "progress_B1047": "B1047以东经115度入闰前夜作合成测试。标准时和仅取经差的地方平时，若取日与取支用同一钟，四套规则最少两张盘可分。若允许分别选钟，八套规则最少三张盘。另核时间误差和跨午夜丢失日期的反例。"
+  "progress_B1047": "B1047以东经115度入闰前夜作合成测试。标准时和仅取经差的地方平时，若取日与取支用同一钟，四套规则最少两张盘可分。若允许分别选钟，八套规则最少三张盘。另核时间误差和跨午夜丢失日期的反例。",
+  "progress_B1048": "B1048以日本国立天文台七月均时差和IERS B451最终资料校对时标。入闰前夜三钟同取的六套规则最少三点，分取的十八套最少五点。给定压力范围，整分钟方案容许的共同时间误差半径最大179秒，改整秒可到194秒。仅为规则识别。"
 }

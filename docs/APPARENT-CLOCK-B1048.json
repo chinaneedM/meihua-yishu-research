@@ -1,0 +1,469 @@
+{
+  "schema": "meihua-apparent-time-sampling-b1048",
+  "batch": "B1048",
+  "date": "2026-12-28",
+  "parent_batch": "B1047",
+  "title": "把视太阳时加入同一夜的取时对照",
+  "baseline": {
+    "head": "0dc510b790c4f0e518c96e1c3ad4f5e8b66e2eeb",
+    "tree": "7f3ff08879f82d877c13442d348d0e0262f35fee",
+    "push_checks": "12/12",
+    "r5": "PASS",
+    "prior_audits": 99
+  },
+  "linked_questions": [
+    "MH-Q-0027",
+    "MH-Q-0064"
+  ],
+  "summary": "B1048以日本国立天文台七月均时差和IERS B451最终资料校对时标。入闰前夜三钟同取的六套规则最少三点，分取的十八套最少五点。给定压力范围，整分钟方案容许的共同时间误差半径最大179秒，改整秒可到194秒。仅为规则识别。",
+  "next": "B1049把三钟对照返回《即座考》19时酉的原页。重读本书钟点表、半刻、相关例题及其他可定位用例，核哪些时支映射真有文字支持。比较整点归前、居中分界、整段后一时辰等竞争读法，列出能排除的假设和下一项可观测差异，避免把分支规则误当作钟差。优先处理有算式或明确时刻的证据。",
+  "observations": {
+    "naoj": {
+      "id": "MH-S-0087",
+      "url": "https://eco.mtk.nao.ac.jp/koyomi/cande/pdf/cande2025.pdf",
+      "bytes": 2862450,
+      "sha256": "5964a04f85353e49a04ca2f335530c4ffbec27c6ef7b472c9d311ccf27afc819",
+      "physical_pages": [
+        2,
+        18
+      ],
+      "scope": "印2凡例，印18七月上表右侧均时差。印18为本轮重取历书中新核的一张现代月表，不计古籍覆盖。",
+      "at": "UT1 00:00",
+      "unit": "apparent minus mean, seconds",
+      "dates": [
+        "2025-07-24",
+        "2025-07-25"
+      ],
+      "seconds": [
+        -392.6,
+        -393.6
+      ],
+      "almanac_assumptions": "凡例按ΔUT1=0、ΔT=69秒编历。本次叠加另查的UT1−UTC为独立试算，不改原刊。"
+    },
+    "iers": {
+      "id": "MH-S-2659",
+      "url": "https://datacenter.iers.org/data/207/bulletinb-451.txt",
+      "bytes": 18381,
+      "sha256": "1cf5bb7acd082b1aab858fafd4a91023c19673681c615b1c5eef1a22184ca788",
+      "section": "1 Final values",
+      "at": "UTC 00:00",
+      "columns": [
+        "date",
+        "MJD",
+        "UT1_minus_UTC_ms",
+        "formal_error_ms"
+      ],
+      "rows": [
+        [
+          "2025-07-24",
+          60880,
+          60.0546,
+          0.0262
+        ],
+        [
+          "2025-07-25",
+          60881,
+          60.6568,
+          0.0298
+        ]
+      ]
+    }
+  },
+  "scenario": {
+    "origin": "2025-07-24T23:00:00+08:00",
+    "longitude_east": 115,
+    "minute_range_inclusive": [
+      -10,
+      89
+    ],
+    "branch_start": 23,
+    "nominal": "UTC日分数一次插算UT1减UTC，换到UT1日分数后一次插算均时差。只为试算。标准时C、地方平时M、地方视时V。",
+    "offsets_seconds": [
+      "0",
+      "-1200 + d",
+      "-1200 + d + E"
+    ],
+    "clock_order": [
+      "C",
+      "M",
+      "V"
+    ],
+    "d_interval": [
+      -1,
+      1
+    ],
+    "e_interval": [
+      -395,
+      -391
+    ],
+    "observation_interval": [
+      -120,
+      120
+    ],
+    "intervals_closed": true,
+    "stability": "同一次误差对三钟共同施加，两个太阳时共用d。每个政策的盘都须在全部允许值内保持其名义值。压力区间为假设，不能从两日点或形式误差外推。"
+  },
+  "positions": [
+    "old_hai",
+    "old_zi",
+    "new_hai",
+    "new_zi"
+  ],
+  "charts": [
+    [
+      2,
+      6,
+      6
+    ],
+    [
+      2,
+      3,
+      1
+    ],
+    [
+      5,
+      1,
+      1
+    ],
+    [
+      5,
+      6,
+      2
+    ]
+  ],
+  "probe_minutes": [
+    10,
+    23,
+    40,
+    70,
+    83
+  ],
+  "policy_columns": [
+    "branch_clock",
+    "date_clock",
+    "day_boundary",
+    "positions_at_five_probes"
+  ],
+  "policies": [
+    [
+      "C",
+      "C",
+      23,
+      [
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    ],
+    [
+      "C",
+      "M",
+      23,
+      [
+        1,
+        3,
+        3,
+        3,
+        3
+      ]
+    ],
+    [
+      "C",
+      "V",
+      23,
+      [
+        1,
+        1,
+        3,
+        3,
+        3
+      ]
+    ],
+    [
+      "C",
+      "C",
+      0,
+      [
+        1,
+        1,
+        1,
+        3,
+        3
+      ]
+    ],
+    [
+      "C",
+      "M",
+      0,
+      [
+        1,
+        1,
+        1,
+        1,
+        3
+      ]
+    ],
+    [
+      "C",
+      "V",
+      0,
+      [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    [
+      "M",
+      "C",
+      23,
+      [
+        2,
+        3,
+        3,
+        3,
+        3
+      ]
+    ],
+    [
+      "M",
+      "M",
+      23,
+      [
+        0,
+        3,
+        3,
+        3,
+        3
+      ]
+    ],
+    [
+      "M",
+      "V",
+      23,
+      [
+        0,
+        1,
+        3,
+        3,
+        3
+      ]
+    ],
+    [
+      "M",
+      "C",
+      0,
+      [
+        0,
+        1,
+        1,
+        3,
+        3
+      ]
+    ],
+    [
+      "M",
+      "M",
+      0,
+      [
+        0,
+        1,
+        1,
+        1,
+        3
+      ]
+    ],
+    [
+      "M",
+      "V",
+      0,
+      [
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    [
+      "V",
+      "C",
+      23,
+      [
+        2,
+        2,
+        3,
+        3,
+        3
+      ]
+    ],
+    [
+      "V",
+      "M",
+      23,
+      [
+        0,
+        2,
+        3,
+        3,
+        3
+      ]
+    ],
+    [
+      "V",
+      "V",
+      23,
+      [
+        0,
+        0,
+        3,
+        3,
+        3
+      ]
+    ],
+    [
+      "V",
+      "C",
+      0,
+      [
+        0,
+        0,
+        1,
+        3,
+        3
+      ]
+    ],
+    [
+      "V",
+      "M",
+      0,
+      [
+        0,
+        0,
+        1,
+        1,
+        3
+      ]
+    ],
+    [
+      "V",
+      "V",
+      0,
+      [
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ]
+  ],
+  "zones": [
+    [
+      "I",
+      0,
+      19,
+      2,
+      17
+    ],
+    [
+      "II",
+      20,
+      26,
+      23,
+      24
+    ],
+    [
+      "III",
+      27,
+      59,
+      29,
+      57
+    ],
+    [
+      "IV",
+      60,
+      79,
+      62,
+      77
+    ],
+    [
+      "V",
+      80,
+      86,
+      83,
+      84
+    ]
+  ],
+  "zone_columns": [
+    "zone",
+    "nominal_first_minute",
+    "nominal_last_minute",
+    "stable_first_minute",
+    "stable_last_minute"
+  ],
+  "counts": [
+    {
+      "mode": "same",
+      "policies": 6,
+      "minimum": 3,
+      "designs": 8400,
+      "distinguishable": 1792,
+      "stable": 1504
+    },
+    {
+      "mode": "independent",
+      "policies": 18,
+      "minimum": 5,
+      "designs": 646800,
+      "distinguishable": 29696,
+      "stable": 29696
+    }
+  ],
+  "precision": {
+    "max_integer_radius_s_at_minute": 179,
+    "max_integer_radius_s_at_second": 194,
+    "example_critical_seconds": [
+      1395,
+      4995
+    ],
+    "critical_condition": "在II中有1201+r ≤ t < 1590−r，V区同加3600秒。时刻按距标准时23时的秒数表示。"
+  },
+  "limitations": [
+    "按B1046条件旧日/新日及亥/子可由上卦、动爻观察。只识别固定规则；不把观测时间、更正、年界或时支起点当作已知史实。",
+    "2025-07-24至25民用跨夜仍在同一UTC日。d并非广播DUT1，形式误差不是区间。均时差按一位小数刊载。",
+    "以上为现代可复核盘面对照。未改变程序、古籍释读、预测规则与效验等级。"
+  ],
+  "question_updates": {
+    "MH-Q-0027": "B1048固定三种钟及两个日界，检出混用历日与时支时需补两个观测。六个日界按同一标准时顺序切换，不给地方另立朔日。",
+    "MH-Q-0064": "B1048核七月均时差与IERS B451时标，以分离的日点、插算及假设区间比较三钟。整分钟最大稳定半径179秒仅限本夜模型，缺支界约定时不能反推钟制。"
+  },
+  "verification": {
+    "checks": 257,
+    "script": "scripts/audit-apparent-clock-b1048.py",
+    "report": "docs/batches/B1048-APPARENT-CLOCK.md",
+    "ci": "GitHub Actions by resulting commit"
+  },
+  "ledger": {
+    "new_sources": 1,
+    "updated_sources": 1,
+    "new_questions": 0,
+    "updated_questions": 2,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2659,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false,
+    "modern_monthly_pages_newly_checked": 1
+  }
+}
