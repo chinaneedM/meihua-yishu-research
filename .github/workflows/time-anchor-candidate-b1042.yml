@@ -28,3 +28,10 @@ jobs:
           .b1042/bin/python scripts/audit-time-anchor-candidate-b1042.py
           .b1042/bin/python scripts/audit-time-anchor-candidate-b1042.py --case C02_PEONY |
             .b1042/bin/python scripts/time_anchor_candidate_b1042.py -
+      - name: Check B1054 corrections and replay the Keio purchase reading
+        shell: bash
+        run: |
+          set -eo pipefail
+          .b1042/bin/python scripts/audit-object-time-corrigenda-b1054.py
+          .b1042/bin/python scripts/audit-object-time-corrigenda-b1054.py --case C06_ANIMAL_PURCHASE --witness K |
+            .b1042/bin/python scripts/time_anchor_candidate_b1042.py -
