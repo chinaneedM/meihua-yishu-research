@@ -2470,9 +2470,12 @@
     "scripts/audit-hour-only-b1060.py",
     "docs/BUNRUI-AND-THE-INSERT-B1061.json",
     "docs/batches/B1061-BUNRUI-AND-THE-INSERT.md",
-    "scripts/audit-bunrui-insert-b1061.py"
+    "scripts/audit-bunrui-insert-b1061.py",
+    "docs/THREE-HOUSES-AND-TWO-SURNAMES-B1062.json",
+    "docs/batches/B1062-THREE-HOUSES-AND-TWO-SURNAMES.md",
+    "scripts/audit-three-houses-b1062.py"
   ],
-  "next": "B1061正德四年金泽藏本图28–29与庆安本夹纸从鼻图、钟鼓问答到十二支图同序。卷一列河洛一说及纳音等解释。九倍个位与位次补十等价，仍只支持时名，未载巳四入卦。报时引文线到此收束。 B1062回梅花同刻三宅。接B963，补读韩藏H54末–55前三宅加姓规则及文明W95–96，复核王田韩取数能否用单改时或下卦替代。区分冠葬一姓、婚二姓与体用两家，不擅填画数或上下。续以谚解两造同问对验。",
+  "next": "B1062韩藏54末至55及文明95–96明确从起屋加姓推及冠葬一姓、婚姻二姓。三家上下各差一，按加时法分别反推均仅午七。不加姓只改时，上卦一律坤。婚姻两家角色不等于两姓分上下，韩藏16断带保留。 B1063对读《谚解》T48–49同时两造同问、T74–75今日动静六字实算、T207–208官讼主客，和B952诸本及韩藏同段。区分同刻、同语、同问、同盘与同答。构造对称反例，明确原例未问官讼。不凭转化二字发明换时法。再对照婚姻两家。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2558,16 +2561,16 @@
     }
   },
   "last_batch": {
-    "id": "B1061",
-    "kind": "bunrui_clock_names",
-    "public_audit": "docs/BUNRUI-AND-THE-INSERT-B1061.json",
-    "new_sources": 1,
+    "id": "B1062",
+    "kind": "three_houses_surname_scope",
+    "public_audit": "docs/THREE-HOUSES-AND-TWO-SURNAMES-B1062.json",
+    "new_sources": 0,
     "updated_sources": 2,
     "new_questions": 0,
     "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 4,
+    "new_page_coverage": 0,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
@@ -2576,8 +2579,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "new_contextual_facsimiles": 1,
-    "validation_checks": 70,
+    "validation_checks": 231,
     "ci": "GitHub Actions for this exact commit. See audit for local scope."
   },
   "execution_policy": {
@@ -2589,7 +2591,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B1061正德四年金泽藏本图28–29与庆安本夹纸从鼻图、钟鼓问答到十二支图同序。卷一列河洛一说及纳音等解释。九倍个位与位次补十等价，仍只支持时名，未载巳四入卦。报时引文线到此收束。 B1062回梅花同刻三宅。接B963，补读韩藏H54末–55前三宅加姓规则及文明W95–96，复核王田韩取数能否用单改时或下卦替代。区分冠葬一姓、婚二姓与体用两家，不擅填画数或上下。续以谚解两造同问对验。",
+    "current_research_anchor": "B1062韩藏54末至55及文明95–96明确从起屋加姓推及冠葬一姓、婚姻二姓。三家上下各差一，按加时法分别反推均仅午七。不加姓只改时，上卦一律坤。婚姻两家角色不等于两姓分上下，韩藏16断带保留。 B1063对读《谚解》T48–49同时两造同问、T74–75今日动静六字实算、T207–208官讼主客，和B952诸本及韩藏同段。区分同刻、同语、同问、同盘与同答。构造对称反例，明确原例未问官讼。不凭转化二字发明换时法。再对照婚姻两家。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -4272,6 +4274,12 @@
         "audit": "docs/BUNRUI-AND-THE-INSERT-B1061.json",
         "active_sha256": "8ba8198a9389ca0085e14647319f5eb52f7063f4153ffa94e845ca93cabb558e",
         "audit_sha256": "535a638224275e5f389581e8388ec2f63dcdba342bf78f6ea7bab5f3a8d80065"
+      },
+      {
+        "batch": "B1062",
+        "audit": "docs/THREE-HOUSES-AND-TWO-SURNAMES-B1062.json",
+        "active_sha256": "80f63337940a5db9f4c200f785803ac5a1219f69768fef0ec8365dc886ce7a34",
+        "audit_sha256": "6611545e55ed5992740c066b7305ba1fcd914258ad12e68cf78c6b47ed2549b9"
       }
     ]
   },
@@ -4297,5 +4305,6 @@
   "progress_B1058": "B1058东北T22左与韩国藏本R42的节二注相应。固定卯四、四月、十四日，用总数取爻，时数1至12仅四合。时差须余八为四，换年月日也救不了六。降为上下卦数取爻则十二也合。巳四可解释局部，七项有辨别力的旧算均取支序，不作通则。",
   "progress_B1059": "B1059对校延喜式两刊本，门鼓等二度各十二下、诸时鼓九至四、钟依刻数分条。谚解另栏九倍数取个位恰合十二时鼓数，昼夜五十四不能按逐时击数求和。夹纸另谈河洛与纳音，未定抄年。和钟双标支持时名，仍不判占法。",
   "progress_B1060": "B1060《評註》12时数独定下与15时名取数分读。二者叠用酉六仍得解，却是二动，印本解上明列总三十。套巳四独下反得屯二之节。只看卦名会混淆方法和本变方向。次支与加一只在按支序亥跨子且日期固定时有下卦差别，属条件测试。",
-  "progress_B1061": "B1061正德四年金泽藏本图28–29与庆安本夹纸从鼻图、钟鼓问答到十二支图同序。卷一列河洛一说及纳音等解释。九倍个位与位次补十等价，仍只支持时名，未载巳四入卦。报时引文线到此收束。"
+  "progress_B1061": "B1061正德四年金泽藏本图28–29与庆安本夹纸从鼻图、钟鼓问答到十二支图同序。卷一列河洛一说及纳音等解释。九倍个位与位次补十等价，仍只支持时名，未载巳四入卦。报时引文线到此收束。",
+  "progress_B1062": "B1062韩藏54末至55及文明95–96明确从起屋加姓推及冠葬一姓、婚姻二姓。三家上下各差一，按加时法分别反推均仅午七。不加姓只改时，上卦一律坤。婚姻两家角色不等于两姓分上下，韩藏16断带保留。"
 }

@@ -51,3 +51,5 @@ jobs:
         run: python3 scripts/audit-hour-only-b1060.py
       - name: Check B1061 Japanese clock-name source and inserted note
         run: python3 scripts/audit-bunrui-insert-b1061.py
+      - name: Check B1062 three house times and the limits of surname assignment
+        run: python3 scripts/audit-three-houses-b1062.py
