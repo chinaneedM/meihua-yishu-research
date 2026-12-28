@@ -73,3 +73,5 @@ jobs:
         run: python3 scripts/audit-return-converse-b1071.py
       - name: Check B1072 news roles and hour reversals
         run: python3 scripts/audit-news-waiting-b1072.py
+      - name: Check B1073 request hour and departure examples
+        run: python3 scripts/audit-request-hour-b1073.py
