@@ -79,3 +79,5 @@ jobs:
         run: python3 scripts/audit-static-year-variant-b1074.py
       - name: Check B1075 house duration and inquiry roles
         run: python3 scripts/audit-wang-house-inquiry-b1075.py
+      - name: Check B1076 inquiry triggers and hour aliases
+        run: python3 scripts/audit-question-trigger-b1076.py

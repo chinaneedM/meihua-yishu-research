@@ -1,6 +1,6 @@
 {
   "schema": "meihua-project-state-r1",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "phase": "foundation",
   "status": "topic_led_research_with_private_residual_review",
   "current_work_files": [
@@ -2512,9 +2512,12 @@
     "scripts/audit-static-year-variant-b1074.py",
     "docs/WANG-HOUSE-YEARS-AND-INQUIRY-B1075.json",
     "docs/batches/B1075-WANG-HOUSE-YEARS-AND-INQUIRY.md",
-    "scripts/audit-wang-house-inquiry-b1075.py"
+    "scripts/audit-wang-house-inquiry-b1075.py",
+    "docs/QUESTION-TRIGGER-AND-TIME-INPUT-B1076.json",
+    "docs/batches/B1076-QUESTION-TRIGGER-AND-TIME-INPUT.md",
+    "scripts/audit-question-trigger-b1076.py"
   ],
-  "next": "B1075 文明王宅明作二十二年，韩藏二十〔七？〕仍留疑。王家起卦总数27，六卦合22。固定丰卦遍历六动位，合数均非27。田家两式同29，明说六卦成数。起造同时不保证三家同时来问。 B1076回卷一。以两部中文原页对照牡丹、今日动静与问老人、少年。比较谁先发问、事件时辰如何入数、问语如何入数及何时只起触发作用。核日注的增语后再判断能否从问字选取问时。",
+  "next": "B1076两中文本四例同见：牡丹客问而年月日时入数；今日动静取声调8、5，不加时；老人、少年由占者主动问，人物方位成卦、卯四/午七入爻。夜扣门另为声数加时。反算12时支显示同动爻可有两时，不能从问字或卦象定唯一取时点。日注原页本轮受阻。 B1077续核日注在牡丹、今日动静、老人及少年段的增语与时点角色。优先定向取B967 T67–68、D38及B1000 R132–139、E38–39，按邻题定位今日与老人少年；书影持续受阻则保留缺口并转卷一为人占、自占及声音通则，比较问者与观察者参照。四P0开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2600,13 +2603,13 @@
     }
   },
   "last_batch": {
-    "id": "B1075",
-    "kind": "wang_house_years_and_inquiry",
-    "public_audit": "docs/WANG-HOUSE-YEARS-AND-INQUIRY-B1075.json",
+    "id": "B1076",
+    "kind": "question_trigger_and_time_input",
+    "public_audit": "docs/QUESTION-TRIGGER-AND-TIME-INPUT-B1076.json",
     "new_sources": 0,
     "updated_sources": 2,
     "new_questions": 0,
-    "updated_questions": 4,
+    "updated_questions": 6,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
@@ -2618,8 +2621,8 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 75,
-    "ci": "GitHub Actions for this exact commit. See audit for local scope."
+    "validation_checks": 60,
+    "ci": "GitHub Actions for this exact commit; 60 hour counterfactuals, see audit."
   },
   "execution_policy": {
     "version": "R1",
@@ -4397,6 +4400,12 @@
         "audit": "docs/WANG-HOUSE-YEARS-AND-INQUIRY-B1075.json",
         "active_sha256": "e0c0811d2c78541c1fb3cc35bc04e44c137c2fa8bc0a16a9fa665d7e5f0766ab",
         "audit_sha256": "d82d3fd6d184b8e06eb7365173c53ccd5b3784c4871104fc8a20a32dc3f36582"
+      },
+      {
+        "batch": "B1076",
+        "audit": "docs/QUESTION-TRIGGER-AND-TIME-INPUT-B1076.json",
+        "active_sha256": "dfbba3f608e5ff49bc872bb3cbf0b33bef5c34804be076e8cbf34d12be8ea35d",
+        "audit_sha256": "eb4c64fcb88a7cd8f5b73ef0487c6dd290aee6fffe5406c187a8f388a5e4d284"
       }
     ]
   },
@@ -4436,5 +4445,6 @@
   "progress_B1072": "B1072 宽延系音信题同刻長，明治下作艮。发意、在途与到达分属条件。消息体用与上下动位在384种单动结构中有192种给出相反的有无。固定年月日和24，巳午同时换法可完全反向，不能用未固定的方法反推时支。",
   "progress_B1073": "B1073 《掌中指南》来问一代例五处同见午时人来、加午七及此爻生人。出行例三处同见申九，未交代启程时。已知和数时泰卦不辨子与申，原文九才定申。年月日数未知时，192个可达卦爻中96个对应两个时支。",
   "progress_B1074": "B1074 韩藏第二文件51实作全卦月日，文明本93作全卦年月日。B857–858无年读法首获本链原页对证，识典与韩藏底本关系未证。M13按本分记，月日为共同明文，未授权年干、年支、纳音或加时。",
-  "progress_B1075": "B1075 文明王宅明作二十二年，韩藏二十〔七？〕仍留疑。王家起卦总数27，六卦合22。固定丰卦遍历六动位，合数均非27。田家两式同29，明说六卦成数。起造同时不保证三家同时来问。"
+  "progress_B1075": "B1075 文明王宅明作二十二年，韩藏二十〔七？〕仍留疑。王家起卦总数27，六卦合22。固定丰卦遍历六动位，合数均非27。田家两式同29，明说六卦成数。起造同时不保证三家同时来问。",
+  "progress_B1076": "B1076两中文本四例同见：牡丹客问而年月日时入数；今日动静取声调8、5，不加时；老人、少年由占者主动问，人物方位成卦、卯四/午七入爻。夜扣门另为声数加时。反算12时支显示同动爻可有两时，不能从问字或卦象定唯一取时点。日注原页本轮受阻。"
 }

@@ -1,0 +1,389 @@
+{
+  "schema": "MH-QUESTION-TRIGGER-AND-TIME-INPUT-V1",
+  "batch": "B1076",
+  "date": "2026-12-29",
+  "parent_batch": "B1075",
+  "title": "问语、事件和时数不可混为一层",
+  "baseline": {
+    "head": "c97c35ff7f5fd0dbb1007b94ae9525e2dfb78b14",
+    "tree": "17d7441417898f5f19f5b13a6e7e00dcd5f34e74",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52278335748,
+    "recovery_job": 161672082952,
+    "recovery_mode": "exact-head CI log, no local git checkout",
+    "recovery": "R5 PASS; four P0 open; no open PR"
+  },
+  "summary": "B1076两中文本四例同见：牡丹客问而年月日时入数；今日动静取声调8、5，不加时；老人、少年由占者主动问，人物方位成卦、卯四/午七入爻。夜扣门另为声数加时。反算12时支显示同动爻可有两时，不能从问字或卦象定唯一取时点。日注原页本轮受阻。",
+  "next": "B1077续核日注在牡丹、今日动静、老人及少年段的增语与时点角色。优先定向取B967 T67–68、D38及B1000 R132–139、E38–39，按邻题定位今日与老人少年；书影持续受阻则保留缺口并转卷一为人占、自占及声音通则，比较问者与观察者参照。四P0开放，软件冻结。",
+  "witnesses": {
+    "W": {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "pages": 232
+    },
+    "H": {
+      "source": "MH-S-0038",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CNTS-00047981941_1_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D%28%E5%AE%8B%29_%E8%91%97.pdf",
+      "pages": 78
+    }
+  },
+  "views": [
+    {
+      "witness": "W",
+      "pdf_page": 24,
+      "printed": 12,
+      "zero_based": 23,
+      "receipt": "turn191224view1",
+      "scope": "牡丹全段与夜扣门开头",
+      "status": "reopened_existing_page"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 25,
+      "printed": 13,
+      "zero_based": 24,
+      "receipt": "turn191224view2",
+      "scope": "夜扣门续段与今日动静起数",
+      "status": "reopened_existing_page"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 26,
+      "printed": 14,
+      "zero_based": 25,
+      "receipt": "turn171121view3",
+      "scope": "今日动静续断与西林寺",
+      "status": "reopened_existing_page"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 27,
+      "printed": 15,
+      "zero_based": 26,
+      "receipt": "turn575423view4",
+      "scope": "老人及应期通则",
+      "status": "reopened_existing_page"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 28,
+      "printed": 16,
+      "zero_based": 27,
+      "receipt": "turn191224view5",
+      "scope": "两花总结、少年及牛",
+      "status": "reopened_existing_page"
+    },
+    {
+      "witness": "H",
+      "pdf_page": 43,
+      "printed": 42,
+      "zero_based": 42,
+      "receipt": "turn171121view2",
+      "scope": "牡丹叙事与算式",
+      "status": "reopened_existing_page"
+    },
+    {
+      "witness": "H",
+      "pdf_page": 44,
+      "printed": 43,
+      "zero_based": 43,
+      "receipt": "turn227334view0",
+      "scope": "牡丹续断、夜扣门",
+      "status": "reopened_existing_page"
+    },
+    {
+      "witness": "H",
+      "pdf_page": 45,
+      "printed": 44,
+      "zero_based": 44,
+      "receipt": "turn575423view1",
+      "scope": "夜扣门续段、今日动静",
+      "status": "reopened_existing_page"
+    },
+    {
+      "witness": "H",
+      "pdf_page": 47,
+      "printed": 46,
+      "zero_based": 46,
+      "receipt": "turn575423view2",
+      "scope": "老人及应期通则",
+      "status": "reopened_existing_page"
+    },
+    {
+      "witness": "H",
+      "pdf_page": 48,
+      "printed": 47,
+      "zero_based": 47,
+      "receipt": "turn575423view3",
+      "scope": "两花总结、少年及牛",
+      "status": "reopened_existing_page"
+    }
+  ],
+  "cases": [
+    {
+      "id": "peony",
+      "name": "牡丹",
+      "mode": "date",
+      "locations": [
+        "W24",
+        "H43–44"
+      ],
+      "initiator": "客问花盛亦有数乎；先生承接",
+      "reported_time": "巳年三月十六日卯時",
+      "trigger": "观花盛及客问；且因问而可占矣",
+      "input": [
+        6,
+        3,
+        16,
+        4
+      ],
+      "expected": [
+        1,
+        5,
+        5,
+        3,
+        5,
+        29
+      ],
+      "hour_line_matches": [
+        4,
+        10
+      ],
+      "hour_full_chart_matches": [
+        4
+      ],
+      "time_role": "叙事现场历日和时支皆入数；并未分别记录看见、发问和起卦的时刻",
+      "question_role": "触发，不将问句声调入数",
+      "response": "明日午时为断语，次日午时为书中追叙；离明释午在解释层"
+    },
+    {
+      "id": "today",
+      "name": "今日動靜",
+      "mode": "speech",
+      "locations": [
+        "W25–26",
+        "H45"
+      ],
+      "initiator": "客主动发问",
+      "reported_time": null,
+      "trigger": "今日動靜如何",
+      "input": [
+        8,
+        5
+      ],
+      "tone_parts": [
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ],
+      "expected": [
+        8,
+        5,
+        1,
+        8,
+        1,
+        13
+      ],
+      "artificial_hour_chart_matches": [
+        6,
+        12
+      ],
+      "time_role": "今日是目标时间语词；例无另列年月日或时支加数",
+      "question_role": "两段语音声调数直接入上下卦及动爻",
+      "response": "当日邀约、客少、酒食不丰；叙及当晚"
+    },
+    {
+      "id": "elder",
+      "name": "老人有憂色",
+      "mode": "image",
+      "locations": [
+        "W27",
+        "H47"
+      ],
+      "initiator": "先生途中见忧色，主动问其何以有忧，答无",
+      "reported_time": "己丑日卯時",
+      "trigger": "观察老人及巽方，询问后怪而占",
+      "input": [
+        1,
+        5,
+        4
+      ],
+      "expected": [
+        1,
+        5,
+        4,
+        5,
+        5,
+        10
+      ],
+      "hour_line_matches": [
+        4,
+        10
+      ],
+      "hour_full_chart_matches": [
+        4,
+        10
+      ],
+      "time_role": "卯四只参加取爻总数；己丑日叙事标签未入该算式",
+      "question_role": "问答触发，不取问句声调或字数",
+      "response": "途中行，取十之半五日；书中追叙五日。不得用应验叙事选钟法"
+    },
+    {
+      "id": "youth",
+      "name": "少年有喜色",
+      "mode": "image",
+      "locations": [
+        "W28",
+        "H48"
+      ],
+      "initiator": "占者问有何喜，答无",
+      "reported_time": "壬申日午時",
+      "trigger": "见少年自离方来、喜色，问后占",
+      "input": [
+        7,
+        3,
+        7
+      ],
+      "expected": [
+        7,
+        3,
+        5,
+        5,
+        3,
+        17
+      ],
+      "hour_line_matches": [
+        1,
+        7
+      ],
+      "hour_full_chart_matches": [
+        1,
+        7
+      ],
+      "time_role": "午七只参加取爻总数；壬申日叙事标签未入该算式",
+      "question_role": "问答触发；用人物艮、方向离",
+      "response": "断十七日内有聘喜；书中至期定亲。不可将未明具体应日写成独立时间观测"
+    },
+    {
+      "id": "knock",
+      "name": "夜扣門借物",
+      "mode": "sound",
+      "locations": [
+        "W24–25",
+        "H44–45"
+      ],
+      "initiator": "来者扣门两组声音并言借物；先生令其子占",
+      "reported_time": "冬夕酉時",
+      "trigger": "两次敲门，一声、五声；借物言语",
+      "input": [
+        1,
+        5,
+        10
+      ],
+      "expected": [
+        1,
+        5,
+        4,
+        5,
+        5,
+        16
+      ],
+      "hour_line_matches": [
+        4,
+        10
+      ],
+      "hour_full_chart_matches": [
+        4,
+        10
+      ],
+      "time_role": "酉十只参加取爻总数；季节叙述用于理断，不转年月日数",
+      "question_role": "借物语义给目标，不将其字音再入数；敲击次数入卦",
+      "response": "由理断斧非锄；非问时预测效验"
+    }
+  ],
+  "findings": [
+    "谁发问与哪个输入入数相互独立。客问既可触发年月日时法，也可直接构成声调法；占者也可先见异状而问。",
+    "至少分离事件/观察、发问、起念、成卦、目标及书中追叙；古书记一时支不能据此把它们认作同一精确时刻。",
+    "四例按当时公式复算成立，不把历日标签一律入数。形象法和声音加时法仅用时数取爻；相隔6的时数不可由卦形反辨。",
+    "今日强加时数6/12可巧合保持升初变泰；原文13的明算才区分。牡丹在固定年/月/日且使用原算法条件下完整卦爻唯一匹配4，不能由此确证卯时的测量方法或问时优先。",
+    "老人半总数、少年十七与原算同源，不能充当独立钟表观测。两花皆朝夕为应期通则的变通，不把两花误录为固定两日。"
+  ],
+  "japanese": {
+    "status": "blocked_new_image_review",
+    "attempted": [
+      {
+        "source": "MH-S-0280",
+        "location": "T67",
+        "receipt": "turn171121view0",
+        "result": "access error"
+      },
+      {
+        "source": "MH-S-0281",
+        "location": "D38",
+        "receipt": "turn171121view1",
+        "result": "access error"
+      },
+      {
+        "source": "MH-S-2638",
+        "location": "R PDF",
+        "receipt": "turn708172view0",
+        "result": "access error"
+      },
+      {
+        "source": "MH-S-0234",
+        "location": "E PDF",
+        "receipt": "turn708172view1",
+        "result": "access error"
+      }
+    ],
+    "inherited": [
+      "B967 两日注牡丹叙事前后均为午时；D图侧离正南释午。",
+      "B1000 R132–139: 卯四、明日午时、次日午时、离释午；E38–39释午。"
+    ],
+    "limit": "上述为既有图验定位，不代表本轮复读，更不能补写日注关于问时的增语。待B1077。"
+  },
+  "verification": {
+    "scope": "四主例及一声音控制、五算式及各12时数反事实；本地独立Python复算通过；新增脚本待精确HEAD CI",
+    "script": "scripts/audit-question-trigger-b1076.py",
+    "report": "docs/batches/B1076-QUESTION-TRIGGER-AND-TIME-INPUT.md"
+  },
+  "limits": [
+    "Web截图首次若干页报错后补取上述十页；本地容器不能解析Wikimedia域名。只计复读既有页，不计新见证。",
+    "日注T/D图片与R/E PDF访问失败，不以旧回执替代。",
+    "R5精确CI恢复通过，本轮未在本地git运行启动脚本。工具回显误输出状态键及历史链，发生截断；其后只取精确字段，不把截断当平台单轮触限。",
+    "不定真太阳时/民用钟法，不确认历史故事真实性，不做真实预测效验。"
+  ],
+  "question_updates": {
+    "MH-Q-0001": "韩藏第一文件43、44、45、47、48与文明24–28重读，两本牡丹、今日、老人、少年取数基本一致；两日注本轮未取新图，旧对校不作新原页验收。",
+    "MH-Q-0009": "同一卷今日动静取问语两段声调8、5，13取初爻，无加时；夜扣门1、5声成卦，加酉10取四爻。强加时6或12仍可保今日卦爻，卦形相同不是加时有据。",
+    "MH-Q-0014": "今日动静两中文本均给今平1、日入4、动去3；静去3、如平1、何平1，不按现代普通话重新分配四声。",
+    "MH-Q-0064": "牡丹客问触发，现场年月日时入数；老人/少年占者问，卯/午仅入爻。没有事件观察、发问与成卦的分离时间戳；端法完整卦爻仍有相隔6支的时数候选，不能从问字或卦形选取自然钟法。",
+    "MH-Q-0067": "牡丹卯时输入与次日午时应期分开；老人取10半为5日，少年总17断17日内。今日目标为当日而日历日不入数；勿据目标尺度反推输入。",
+    "MH-Q-0071": "客主动问与占者先见后问并存；原文叙事先后可读但分钟间隔、起念、成卦冻结的独立时标欠缺。无权把其中任一时点倒填为普遍选定锚点。"
+  },
+  "ledger": {
+    "new_sources": 0,
+    "updated_sources": 2,
+    "new_questions": 0,
+    "updated_questions": 6,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2677,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  }
+}
