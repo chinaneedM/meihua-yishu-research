@@ -65,3 +65,5 @@ jobs:
         run: python3 scripts/audit-written-request-b1067.py
       - name: Check B1068 guest chronology and separate consultation dates
         run: python3 scripts/audit-returning-guest-b1068.py
+      - name: Check B1069 Tianxuan parallels and return day candidates
+        run: python3 scripts/audit-return-days-b1069.py
