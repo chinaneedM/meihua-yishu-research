@@ -2412,9 +2412,13 @@
     "scripts/audit-time-anchor-candidate-b1042.py",
     "tests/test_time_anchor_candidate_b1042.py",
     "tests/test_time_anchor_legacy_b1042.py",
-    ".github/workflows/time-anchor-candidate-b1042.yml"
+    ".github/workflows/time-anchor-candidate-b1042.yml",
+    "docs/RESPONSE-WINDOWS-B1043.json",
+    "docs/batches/B1043-RESPONSE-WINDOWS.md",
+    "scripts/audit-response-windows-b1043.py",
+    ".github/workflows/response-time-evidence.yml"
   ],
-  "next": "B1042独立候选校验器已区分语句选择、末次观察、历日解释、数值输入和各端点应期起点。78条旧夹具逐条同判，12条既有叙例及方法投影不造历日。购牛日不能代宰杀日，冻结后实际发生时间不能倒填事前观察。生产Schema和软件未改。 B1043回到观梅、牡丹、牛鸣、鸡鸣和枯枝五条应期。按B960、B1037定位逐见证复核所断与叙验，优先核庆应二十日内及鸡占十日内与十日当烹。比较起算事件、当日计入与否、历日窗口和经过时长，用临近日界的反例检验分歧。分开目标发生、购入、知悉与截止，缺发生日保留不可判。形成异读表和可复算边界对照，不据叙验反选时基或改生产记录。",
+  "next": "B1043复核五例四见证。观梅伤股所在语段、鸡占期限词和枯枝欲伐与实伐有别。庆应牛例同页总数21而断20日内。以日界、起点、含首日和足时长分开检验，后验缺真实发生日仍不可判。 B1044在B971已知同爻两时支的基础上，核老人、少年、牛、鸡、枯枝的动爻与断语日数能否联合辨别时支及半、全、倍。复核适用条件，独立枚举精确分数及取整反例，核庆应牛例20与三爻、行途中不必行半及亥子跨界。不得据反馈改时，不把条件内唯一性当作自然时基或预测效验。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2500,17 +2504,13 @@
     }
   },
   "last_batch": {
-    "id": "B1042",
-    "kind": "time_anchor_candidate_compatibility",
-    "public_audit": "docs/MEIHUA-TIME-ANCHOR-CANDIDATE-AUDIT-B1042.json",
-    "test_suites": [
-      "tests/test_time_anchor_candidate_b1042.py",
-      "tests/test_time_anchor_legacy_b1042.py"
-    ],
+    "id": "B1043",
+    "kind": "response_window_text_and_boundary_audit",
+    "public_audit": "docs/RESPONSE-WINDOWS-B1043.json",
     "new_sources": 0,
     "updated_sources": 0,
     "new_questions": 0,
-    "updated_questions": 1,
+    "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
@@ -2520,16 +2520,10 @@
     "source_count_after": 2658,
     "open_questions_after": 89,
     "schema_modified": false,
-    "schema_version_unchanged": true,
-    "migrations_performed": 0,
     "private_manuscript_read": false,
-    "real_case_data_collected": false,
-    "personal_data_collected": false,
     "production_software_changed": false,
-    "validation_checks": 19,
-    "legacy_records_replayed": 78,
-    "inherited_projections": 12,
-    "ci": "See GitHub Actions for the exact commit. The audit records local checks separately."
+    "validation_checks": 32,
+    "ci": "GitHub Actions for this exact commit. See audit for local scope."
   },
   "execution_policy": {
     "version": "R1",
@@ -2540,7 +2534,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B1042独立候选校验器已区分语句选择、末次观察、历日解释、数值输入和各端点应期起点。78条旧夹具逐条同判，12条既有叙例及方法投影不造历日。购牛日不能代宰杀日，冻结后实际发生时间不能倒填事前观察。生产Schema和软件未改。 B1043回到观梅、牡丹、牛鸣、鸡鸣和枯枝五条应期。按B960、B1037定位逐见证复核所断与叙验，优先核庆应二十日内及鸡占十日内与十日当烹。比较起算事件、当日计入与否、历日窗口和经过时长，用临近日界的反例检验分歧。分开目标发生、购入、知悉与截止，缺发生日保留不可判。形成异读表和可复算边界对照，不据叙验反选时基或改生产记录。",
+    "current_research_anchor": "B1043复核五例四见证。观梅伤股所在语段、鸡占期限词和枯枝欲伐与实伐有别。庆应牛例同页总数21而断20日内。以日界、起点、含首日和足时长分开检验，后验缺真实发生日仍不可判。 B1044在B971已知同爻两时支的基础上，核老人、少年、牛、鸡、枯枝的动爻与断语日数能否联合辨别时支及半、全、倍。复核适用条件，独立枚举精确分数及取整反例，核庆应牛例20与三爻、行途中不必行半及亥子跨界。不得据反馈改时，不把条件内唯一性当作自然时基或预测效验。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -4109,11 +4103,18 @@
         "audit": "docs/MEIHUA-TIME-ANCHOR-CANDIDATE-AUDIT-B1042.json",
         "active_sha256": "8303bc9183e933a42217d2f8e8a357b1d4ceba8c224d6c0f992ab7573074c2c0",
         "audit_sha256": "8ec20004df8a6fe2de917cef19d934fca3eb4d067ad6135ec861a4cdc89457f0"
+      },
+      {
+        "batch": "B1043",
+        "audit": "docs/RESPONSE-WINDOWS-B1043.json",
+        "active_sha256": "fda2193c6a834b7dc629a27c922240f0d4db7d029765b59d100111e19bd8aabf",
+        "audit_sha256": "e62bd4403df80fd4d24c1cfac7d2224bd67f1b142f0373f888c484f2a2d449b3"
       }
     ]
   },
   "progress_B1039": "B1039完成八阶幻圆与九宫图式的有界数学审计：以阳1、阴0、初爻为最高位的0—63编码，复算12个圆周和4条直径共16组252等和；确认八瓣圆每组8卦、相邻圈共享一对错卦、四条直径各含4对错卦，中心16卦与四环关系明确。720种六爻位次置换仅24种保留全部16组等和，但这24种不构成置换群。杨辉《续古摘奇筭法》与胡煦《周易函书约存》提供1—64、260等和的历史先例，和现代0—63、252有精确减一算术对应；古图与现代12圆+4径拓扑的同一性尚未证明。第一套九宫图式仅作视觉记录，分配规则未恢复。未做预测效验或软件变更。 详docs/EIGHTH-ORDER-MAGIC-CIRCLE-AND-NINE-PALACE-AUDIT-B1039.json；28项合成检查待精确HEAD CI。",
   "progress_B1040": "B1040完成B1036的19类方法与B1037的12项案例/规则逐项回接B1038时间锚点原型。明确区分成卦数值输入、观察/选择、起念、对象起源、解释性历日参照、成卦阶段、预测应期与结果知悉。B1038 selected_time_anchor_ids只能表达进入起卦数值映射的锚点，无法标记静占/日应的解释性历日用途、后天应期的时间计算用途及初听/末后所闻的观察选择用途；anchor_type缺last_observed。另发现B1038把预测时间窗示例放入target_event存在语义混淆，relative_horizon也不是精度。B1034已有chart.chart_frozen_at、freeze.frozen_at及prediction.endpoint.observation_window可分别承接部分角色；本批不修改Schema、不裁定时基、不新增预测规则。 详docs/MEIHUA-TIME-ANCHOR-METHOD-CROSSWALK-B1040.json；36项方法/案例语义断言待精确HEAD CI。",
   "progress_B1041": "B1041完成B1038时间锚点记录层语义提案。末后所闻是话语序列选择，不等同真实末次观察；提出独立observation_selection、带endpoint_id的time_use_roles对象、中性house_origin与time_expression_form；预测窗口、实际发生、结果核实、随访截止分轴。40/40语义与兼容检查通过；精确HEAD十项工作流10/10通过，R5恢复与审计链迁移PASS。B1034生产Schema和排盘软件未改，未做真实案例或预测效验。",
-  "progress_B1042": "B1042独立候选校验器已区分语句选择、末次观察、历日解释、数值输入和各端点应期起点。78条旧夹具逐条同判，12条既有叙例及方法投影不造历日。购牛日不能代宰杀日，冻结后实际发生时间不能倒填事前观察。生产Schema和软件未改。 19个单元测试方法通过。完整启动语按约恢复，未推断触限轮数。"
+  "progress_B1042": "B1042独立候选校验器已区分语句选择、末次观察、历日解释、数值输入和各端点应期起点。78条旧夹具逐条同判，12条既有叙例及方法投影不造历日。购牛日不能代宰杀日，冻结后实际发生时间不能倒填事前观察。生产Schema和软件未改。 19个单元测试方法通过。完整启动语按约恢复，未推断触限轮数。",
+  "progress_B1043": "B1043复核五例四见证。观梅伤股所在语段、鸡占期限词和枯枝欲伐与实伐有别。庆应牛例同页总数21而断20日内。以日界、起点、含首日和足时长分开检验，后验缺真实发生日仍不可判。"
 }
