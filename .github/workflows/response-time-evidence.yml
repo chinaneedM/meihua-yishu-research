@@ -19,3 +19,5 @@ jobs:
         run: python3 scripts/audit-response-windows-b1043.py
       - name: Check B1044 moving lines, hour numbers and deadline multipliers
         run: python3 scripts/audit-hour-deadline-b1044.py
+      - name: Check B1045 Japanese text alignment and ordinal-day hypotheses
+        run: python3 scripts/audit-deadline-ordinal-b1045.py

@@ -2419,9 +2419,12 @@
     ".github/workflows/response-time-evidence.yml",
     "docs/HOUR-AND-DEADLINE-B1044.json",
     "docs/batches/B1044-HOUR-AND-DEADLINE.md",
-    "scripts/audit-hour-deadline-b1044.py"
+    "scripts/audit-hour-deadline-b1044.py",
+    "docs/DEADLINE-AND-ORDINAL-B1045.json",
+    "docs/batches/B1045-DEADLINE-AND-ORDINAL.md",
+    "scripts/audit-deadline-ordinal-b1045.py"
   ],
-  "next": "B1044固定物、方两卦，枚举十二时数及半、全、倍。五例180种组合中有两组同爻同日数仍双解；五例所用刊本断数本身在模型内各有一解。庆应牛二十日与三爻无联合解，不能靠改午为巳消除。途中行走不足以自动折半。 B1045以《梅花心易即座考》定向复核老人、少年、牛、鸡、枯枝。逐条比较同书算例与后文复述、四见证所断与叙事，查日内、至期、第几日、日目等词是否使后文更具体或转换目标。重点比对印208、209、211，不以日文重述回改汉文。把能区分历日与时长的证据和不能区分者列明，并复核传承依赖。",
+  "next": "B1045复核《即座考》序、卷中互见及五例。所断五处有期限，后叙四处有序日，少年只笼统叙应。牛的第二十一日先系购牛。枯枝的限期与第十日可共存，仍不能裁首日、整日时长或换日点。 B1046回到年月日时起卦。同一瞬间遇亥子及换日时，分拆日期与时支贡献。以核实的2025入闰日为实历锚，比较普通日、大小月、入出闰及跨年，分别验上卦、下卦、动爻与完整盘能否区分。标出同钟可达和异钟反事实，勿把时钟试算回填古例。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2507,9 +2510,9 @@
     }
   },
   "last_batch": {
-    "id": "B1044",
-    "kind": "hour_and_deadline_joint_constraints",
-    "public_audit": "docs/HOUR-AND-DEADLINE-B1044.json",
+    "id": "B1045",
+    "kind": "deadline_and_ordinal",
+    "public_audit": "docs/DEADLINE-AND-ORDINAL-B1045.json",
     "new_sources": 0,
     "updated_sources": 0,
     "new_questions": 0,
@@ -2525,7 +2528,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 56,
+    "validation_checks": 53,
     "ci": "GitHub Actions for this exact commit. See audit for local scope."
   },
   "execution_policy": {
@@ -2537,7 +2540,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B1044固定物、方两卦，枚举十二时数及半、全、倍。五例180种组合中有两组同爻同日数仍双解；五例所用刊本断数本身在模型内各有一解。庆应牛二十日与三爻无联合解，不能靠改午为巳消除。途中行走不足以自动折半。 B1045以《梅花心易即座考》定向复核老人、少年、牛、鸡、枯枝。逐条比较同书算例与后文复述、四见证所断与叙事，查日内、至期、第几日、日目等词是否使后文更具体或转换目标。重点比对印208、209、211，不以日文重述回改汉文。把能区分历日与时长的证据和不能区分者列明，并复核传承依赖。",
+    "current_research_anchor": "B1045复核《即座考》序、卷中互见及五例。所断五处有期限，后叙四处有序日，少年只笼统叙应。牛的第二十一日先系购牛。枯枝的限期与第十日可共存，仍不能裁首日、整日时长或换日点。 B1046回到年月日时起卦。同一瞬间遇亥子及换日时，分拆日期与时支贡献。以核实的2025入闰日为实历锚，比较普通日、大小月、入出闰及跨年，分别验上卦、下卦、动爻与完整盘能否区分。标出同钟可达和异钟反事实，勿把时钟试算回填古例。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -4118,6 +4121,12 @@
         "audit": "docs/HOUR-AND-DEADLINE-B1044.json",
         "active_sha256": "93070935e491aa4af645feeb9262444db7ff5e9e198ace92951026df55c6da10",
         "audit_sha256": "41b90123b1abfeb529b1d1f77ce8221d067aee05df2b74bc46bab326d6fcd952"
+      },
+      {
+        "batch": "B1045",
+        "audit": "docs/DEADLINE-AND-ORDINAL-B1045.json",
+        "active_sha256": "01cba1dfde99ffa8d84948407d004250199803e667d771a6dee3f41e50051695",
+        "audit_sha256": "96a9b326d96b33cfde353b766d81cf6d8a7904c2696248eb026ba10fa9814098"
       }
     ]
   },
@@ -4126,5 +4135,6 @@
   "progress_B1041": "B1041完成B1038时间锚点记录层语义提案。末后所闻是话语序列选择，不等同真实末次观察；提出独立observation_selection、带endpoint_id的time_use_roles对象、中性house_origin与time_expression_form；预测窗口、实际发生、结果核实、随访截止分轴。40/40语义与兼容检查通过；精确HEAD十项工作流10/10通过，R5恢复与审计链迁移PASS。B1034生产Schema和排盘软件未改，未做真实案例或预测效验。",
   "progress_B1042": "B1042独立候选校验器已区分语句选择、末次观察、历日解释、数值输入和各端点应期起点。78条旧夹具逐条同判，12条既有叙例及方法投影不造历日。购牛日不能代宰杀日，冻结后实际发生时间不能倒填事前观察。生产Schema和软件未改。 19个单元测试方法通过。完整启动语按约恢复，未推断触限轮数。",
   "progress_B1043": "B1043复核五例四见证。观梅伤股所在语段、鸡占期限词和枯枝欲伐与实伐有别。庆应牛例同页总数21而断20日内。以日界、起点、含首日和足时长分开检验，后验缺真实发生日仍不可判。",
-  "progress_B1044": "B1044固定物、方两卦，枚举十二时数及半、全、倍。五例180种组合中有两组同爻同日数仍双解；五例所用刊本断数本身在模型内各有一解。庆应牛二十日与三爻无联合解，不能靠改午为巳消除。途中行走不足以自动折半。"
+  "progress_B1044": "B1044固定物、方两卦，枚举十二时数及半、全、倍。五例180种组合中有两组同爻同日数仍双解；五例所用刊本断数本身在模型内各有一解。庆应牛二十日与三爻无联合解，不能靠改午为巳消除。途中行走不足以自动折半。",
+  "progress_B1045": "B1045复核《即座考》序、卷中互见及五例。所断五处有期限，后叙四处有序日，少年只笼统叙应。牛的第二十一日先系购牛。枯枝的限期与第十日可共存，仍不能裁首日、整日时长或换日点。"
 }
