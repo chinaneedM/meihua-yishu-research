@@ -2497,9 +2497,12 @@
     "scripts/audit-return-days-b1069.py",
     "docs/MOVING-RESPONSE-LINE-AND-RETURN-B1070.json",
     "docs/batches/B1070-MOVING-RESPONSE-LINE-AND-RETURN.md",
-    "scripts/audit-moving-response-b1070.py"
+    "scripts/audit-moving-response-b1070.py",
+    "docs/RETURN-CONVERSE-PAIR-B1071.json",
+    "docs/batches/B1071-RETURN-CONVERSE-PAIR.md",
+    "scripts/audit-return-converse-b1071.py"
   ],
-  "next": "B1070 CADAL本卷六仍作应动克世即来，动金候日仅一字。日书又一法和天玄赋题后两句可落在同一结构。按单动本爻的六十四卦有16例，除去兼世官鬼者仍12。巽三的应酉克世卯提供不依赖特殊卦身取法的反例。 B1071核《掌中指南》早期刊本和明治本待人、消息平行段。查世应、动爻候日及归来用语是否在较早梅花书已同段出现。再回实占与起算点，不将后人扩列倒填。",
+  "next": "B1071 对读《掌中指南》宽延两藏与明治本。三处均存动克对句和全部五组归日，方向与中文即来相合。《即座考》改见应动克世不归，未见单列世动克应句。连续漏读可以模拟，成因未定。 B1072续核《掌中指南》四卷补音信、走者与《即座考》消息、失踪者。分别定位发意、起行、在途、到达及发问时点。随后回到同书申时出行、午时来问的实际取数。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2585,16 +2588,16 @@
     }
   },
   "last_batch": {
-    "id": "B1070",
-    "kind": "response_line_and_return",
-    "public_audit": "docs/MOVING-RESPONSE-LINE-AND-RETURN-B1070.json",
-    "new_sources": 1,
-    "updated_sources": 1,
+    "id": "B1071",
+    "kind": "return_converse_pair",
+    "public_audit": "docs/RETURN-CONVERSE-PAIR-B1071.json",
+    "new_sources": 0,
+    "updated_sources": 4,
     "new_questions": 0,
     "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 5,
+    "new_page_coverage": 3,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
@@ -2603,8 +2606,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "new_contextual_facsimiles": 1,
-    "validation_checks": 109,
+    "validation_checks": 64,
     "ci": "GitHub Actions for this exact commit. See audit for local scope."
   },
   "execution_policy": {
@@ -2616,7 +2618,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B1070 CADAL本卷六仍作应动克世即来，动金候日仅一字。日书又一法和天玄赋题后两句可落在同一结构。按单动本爻的六十四卦有16例，除去兼世官鬼者仍12。巽三的应酉克世卯提供不依赖特殊卦身取法的反例。 B1071核《掌中指南》早期刊本和明治本待人、消息平行段。查世应、动爻候日及归来用语是否在较早梅花书已同段出现。再回实占与起算点，不将后人扩列倒填。",
+    "current_research_anchor": "B1071 对读《掌中指南》宽延两藏与明治本。三处均存动克对句和全部五组归日，方向与中文即来相合。《即座考》改见应动克世不归，未见单列世动克应句。连续漏读可以模拟，成因未定。 B1072续核《掌中指南》四卷补音信、走者与《即座考》消息、失踪者。分别定位发意、起行、在途、到达及发问时点。随后回到同书申时出行、午时来问的实际取数。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -4353,6 +4355,12 @@
         "audit": "docs/MOVING-RESPONSE-LINE-AND-RETURN-B1070.json",
         "active_sha256": "f3297f6c4e859ffe21f962b1684d3c7ffe6bec66257f0400b872a324515b698e",
         "audit_sha256": "3a8fd6ffa0e63368d03c898bcf1eb70129dac610d007dedda65a5c7b1205c3b2"
+      },
+      {
+        "batch": "B1071",
+        "audit": "docs/RETURN-CONVERSE-PAIR-B1071.json",
+        "active_sha256": "8144679e15c05d88d2436914446af4e77ce7e1343d868c2a8b2238527cd4ea3b",
+        "audit_sha256": "7127c16dc4a596813918f9f71d4c01a24fb4290924cf884d92ab43f96a1f4bb9"
       }
     ]
   },
@@ -4387,5 +4395,6 @@
   "progress_B1067": "B1067《諺解》书札和《評註》口上书指向文字。T44与T52两次援今日动静如何，六字分三三后四声合八五，纯计三三不能复盘。写、寄、收、读时支均未指定。韩藏合、文明或与来章来意分列。",
   "progress_B1068": "B1068《評註》两册五月五日明系出观，问在过时未归之后。断语未预告夜归，归后由断者述卦。强设同总法可锁时数八，年数十一依赖同日假设。《即座考》待归、来访、消息分题，干支表为归来候日。",
   "progress_B1069": "B1069《即座考》归期五列可概括为干生爻、支同爻。明刊《天玄赋》、集成《天元赋》所核章末仅见动金一例，注无戊己并列。应动克世小注即来，日书不来。六十日轮内兼取仍有二至四日。",
-  "progress_B1070": "B1070 CADAL本卷六仍作应动克世即来，动金候日仅一字。日书又一法和天玄赋题后两句可落在同一结构。按单动本爻的六十四卦有16例，除去兼世官鬼者仍12。巽三的应酉克世卯提供不依赖特殊卦身取法的反例。"
+  "progress_B1070": "B1070 CADAL本卷六仍作应动克世即来，动金候日仅一字。日书又一法和天玄赋题后两句可落在同一结构。按单动本爻的六十四卦有16例，除去兼世官鬼者仍12。巽三的应酉克世卯提供不依赖特殊卦身取法的反例。",
+  "progress_B1071": "B1071 对读《掌中指南》宽延两藏与明治本。三处均存动克对句和全部五组归日，方向与中文即来相合。《即座考》改见应动克世不归，未见单列世动克应句。连续漏读可以模拟，成因未定。"
 }
