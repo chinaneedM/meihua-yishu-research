@@ -1,0 +1,259 @@
+{
+  "schema": "MH-QUESTION-TRIGGER-AND-TIME-INPUT-V1",
+  "batch": "B1077",
+  "date": "2026-12-29",
+  "parent_batch": "B1076",
+  "title": "发问者、观察者与不同起卦规则的时间参照",
+  "baseline": {
+    "head": "3fa3369603a9cb158daa7fb09e9b1d68100f59b1",
+    "tree": "ccb9c57d95810024569428034c573ce2b6ca8324",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52339678896,
+    "recovery_job": 161879498528,
+    "recovery_mode": "exact-head CI log, no local git checkout",
+    "recovery": "R5 PASS; four P0 open"
+  },
+  "summary": "B1077日注访问仍受阻，按备选复读文明15–21、韩藏37–40共11既有原页。为人占列不同输入支路；外物见于起卦之时、自占观当时触物，动物初生/初置买及静物形成各有参照。声音次数配时、语音按声调或字数、端法加时取爻不混算。首句/末句选择、远程接收时标及真实钟法仍未唯一规定。与B1076五例闭合为中文规则分支参照矩阵，不作新规则或效验验收。",
+  "next": "B1078沿B1076–1077输入参照矩阵，专项核日期/时支双层的历史自然时间候选：回查B1036–1037及既有历法/观测证据，先提取可判别的原文事件、地方和时刻精度，区分民用日历日期、平/真太阳时、观测时与成卦时，不从卦形倒选钟法。日注T/D/R/E原页访问缺口保留，后续可取时补核，不循环重试。四P0开放，软件冻结。",
+  "witnesses": {
+    "W": {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "pages": 232
+    },
+    "H": {
+      "source": "MH-S-0038",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CNTS-00047981941_1_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D%28%E5%AE%8B%29_%E8%91%97.pdf",
+      "pages": 78
+    }
+  },
+  "views": [
+    {
+      "witness": "W",
+      "page": 15,
+      "printed": 3,
+      "receipt": "turn169255view0",
+      "status": "re-read existing"
+    },
+    {
+      "witness": "W",
+      "page": 16,
+      "printed": 4,
+      "receipt": "turn169255view1",
+      "status": "re-read existing"
+    },
+    {
+      "witness": "W",
+      "page": 17,
+      "printed": 5,
+      "receipt": "turn746607view0",
+      "status": "re-read existing"
+    },
+    {
+      "witness": "W",
+      "page": 18,
+      "printed": 6,
+      "receipt": "turn746607view1",
+      "status": "re-read existing"
+    },
+    {
+      "witness": "W",
+      "page": 19,
+      "printed": 7,
+      "receipt": "turn445799view0",
+      "status": "re-read existing"
+    },
+    {
+      "witness": "W",
+      "page": 20,
+      "printed": 8,
+      "receipt": "turn746607view2",
+      "status": "re-read existing"
+    },
+    {
+      "witness": "W",
+      "page": 21,
+      "printed": 9,
+      "receipt": "turn445799view2",
+      "status": "re-read existing"
+    },
+    {
+      "witness": "H",
+      "page": 37,
+      "printed": 36,
+      "receipt": "turn169255view2",
+      "status": "re-read existing"
+    },
+    {
+      "witness": "H",
+      "page": 38,
+      "printed": 37,
+      "receipt": "turn746607view4",
+      "status": "re-read existing"
+    },
+    {
+      "witness": "H",
+      "page": 39,
+      "printed": 38,
+      "receipt": "turn746607view5",
+      "status": "re-read existing"
+    },
+    {
+      "witness": "H",
+      "page": 40,
+      "printed": 39,
+      "receipt": "turn169255view3",
+      "status": "re-read existing"
+    }
+  ],
+  "matrix": [
+    {
+      "id": "date",
+      "loc": "W15、19–20；H37–39；B1076牡丹",
+      "input": "年月日时",
+      "time_role": "日历日期及加时数；时间是输入",
+      "limit": "未指定历日转换、自然钟法、问者/观察者地理位置"
+    },
+    {
+      "id": "person_and_direction",
+      "loc": "W19、21；H37–38、40；B1076老人少年",
+      "input": "人物及方位",
+      "time_role": "端法物为上、方位为下，加时数取爻",
+      "limit": "故事时支不是独立的问时、观测、成卦三时间戳"
+    },
+    {
+      "id": "voice_count",
+      "loc": "W16；B1076夜扣门",
+      "input": "声音次数",
+      "time_role": "单一声次数条配下卦时数；夜扣门分段声数成卦再加时",
+      "limit": "不能跨分支默认加数及上下卦一致"
+    },
+    {
+      "id": "speech",
+      "loc": "W17–19；H38；B1076今日动静",
+      "input": "语句、四声或字数",
+      "time_role": "依语句分支；今日动静实算不加时",
+      "limit": "多语初末候选及古今四声须分开；无唯一选句/时间戳"
+    },
+    {
+      "id": "external_observation",
+      "loc": "W19–20；H38–39",
+      "input": "起卦时所见水火等、当时所触外物",
+      "time_role": "关联观察发生",
+      "limit": "不等于客观事件发生、发送、接收或成卦时刻必定相同"
+    },
+    {
+      "id": "written_intent",
+      "loc": "W19–20；H38–39",
+      "input": "来意文字",
+      "time_role": "无普遍明示的远程时间取点",
+      "limit": "不能把现代消息发送/阅读时间倒填为原典规定"
+    },
+    {
+      "id": "animal_origin",
+      "loc": "W20；H39",
+      "input": "初生年月日时或初置买时",
+      "time_role": "对象出生/取得时点",
+      "limit": "依具体对象与起卦理由，不是统一当前问时"
+    },
+    {
+      "id": "static_origin",
+      "loc": "W20–21；H39–40",
+      "input": "屋宅初创、树木形成/初植、器物置成等",
+      "time_role": "对象形成相关时点；特殊触发另论",
+      "limit": "不把所有静物按首次观察时间计算；H树木相关具体字形保留待校"
+    }
+  ],
+  "findings": [
+    {
+      "scope": "W15–16",
+      "reading": "一般取爻加时条与物数、声次数配时条分读。",
+      "interpretation": "不能以一般条跨方法覆盖B1076今日动静明算。"
+    },
+    {
+      "scope": "W17–19",
+      "reading": "四声数与长句字数支路；多语可取初听或末后所闻一句。",
+      "interpretation": "有可选路径但未形成唯一冻结协议。"
+    },
+    {
+      "scope": "W19–21/H37–40",
+      "reading": "为人占、自占、外物当时、对象初生初置买、静物初创等分条；端法物、方位与时数三项角色区分。",
+      "interpretation": "起卦输入必须先辨认规则、参照对象和时间角色。"
+    },
+    {
+      "scope": "H38/H39",
+      "reading": "H38多语末句附近小字与一字形、H39树木相关字形尚须精校。",
+      "interpretation": "不据文明本自动填补韩藏，不升格为已确认异文。"
+    }
+  ],
+  "japanese": {
+    "status": "blocked; no new verified page",
+    "attempts": [
+      {
+        "targets": "B967 T67/D38",
+        "receipts": [
+          "turn171121view0",
+          "turn171121view1"
+        ],
+        "result": "image access failure"
+      },
+      {
+        "targets": "B1000 R/E PDF",
+        "receipts": [
+          "turn708172view0",
+          "turn708172view1"
+        ],
+        "result": "PDF access failure"
+      },
+      {
+        "targets": "alternative Waseda PDF / Korean file description",
+        "receipts": [
+          "turn620224view0",
+          "turn620224view1"
+        ],
+        "result": "access failure"
+      }
+    ],
+    "catalogue_only": [
+      "turn976157search0",
+      "turn976157search1"
+    ],
+    "decision": "Stop repeated requests; execute B1076 approved Chinese fallback. Preserve Japanese annotations as open gap, not negative textual evidence."
+  },
+  "verification": {
+    "scope": "11 page rechecks, eight-method comparative matrix, existing B1076 60 counterfactuals linked; no new numerical or predictive tests",
+    "report": "docs/batches/B1077-QUESTION-OBSERVER-AND-RULE-BRANCHES.md",
+    "prior_audit": "docs/QUESTION-TRIGGER-AND-TIME-INPUT-B1076.json"
+  },
+  "limits": [
+    "This is a comparative re-reading, not a new text lineage, source or rule.",
+    "No unique modern clock, remote inquiry timestamp or physical divination mechanism established.",
+    "No new independent predictive validation; production software frozen.",
+    "R5 recovered via exact-head CI rather than local checkout. Overlong state-key output occurred again; subsequent results restricted to exact fields."
+  ],
+  "question_updates": {
+    "MH-Q-0001": "文明卷一15–21与韩藏第一文件37–40共11既有原页复读；日注馆方及镜像此次未取得目标图，不扩充版本覆盖。",
+    "MH-Q-0009": "文明16声次数配下卦时数；文明17–18字句平分、四声数及长句字数与声次法区分。通则不能覆盖B1076今日动静不加时的明算；声音配时的具体算式仍按原条与原例分开。",
+    "MH-Q-0014": "文明17–18复核四声1、2、3、4及长句不用平仄声调而取字数；按具体条文保留边界，不转换为现代普通话四调。",
+    "MH-Q-0064": "为人占/自占有多个输入支路；外物条明言起卦之时所见、自占当时所触，动物初生或初置买及静物形成另有时间参照。只建立方法与参照角色映射，不等于指定统一问时、观测者钟法或远程位置。",
+    "MH-Q-0071": "文明19多语可用初听一句或末后所闻一句，不能从此认定唯一截取点；韩藏38相应位置字迹及小字需再校。自占和外物明示当时，但没有独立起念/观察/成卦冻结时间戳。未来记录须预定选择协议，不据结果回选。"
+  },
+  "ledger": {
+    "new_sources": 0,
+    "updated_sources": 2,
+    "new_questions": 0,
+    "updated_questions": 5,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2677,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  }
+}
