@@ -2509,9 +2509,12 @@
     "scripts/audit-request-hour-b1073.py",
     "docs/STATIC-YEAR-IMAGE-COLLATION-B1074.json",
     "docs/batches/B1074-STATIC-YEAR-IMAGE-COLLATION.md",
-    "scripts/audit-static-year-variant-b1074.py"
+    "scripts/audit-static-year-variant-b1074.py",
+    "docs/WANG-HOUSE-YEARS-AND-INQUIRY-B1075.json",
+    "docs/batches/B1075-WANG-HOUSE-YEARS-AND-INQUIRY.md",
+    "scripts/audit-wang-house-inquiry-b1075.py"
   ],
-  "next": "B1074 韩藏第二文件51实作全卦月日，文明本93作全卦年月日。B857–858无年读法首获本链原页对证，识典与韩藏底本关系未证。M13按本分记，月日为共同明文，未授权年干、年支、纳音或加时。 B1075续核B857–858第二处王宅二十七或二十二。联读韩藏54至57和文明95至98，校以此年月日時的此、起屋时与来问时，检验年数是否由卦数明算。再回中文客问与反向发问的时数角色。",
+  "next": "B1075 文明王宅明作二十二年，韩藏二十〔七？〕仍留疑。王家起卦总数27，六卦合22。固定丰卦遍历六动位，合数均非27。田家两式同29，明说六卦成数。起造同时不保证三家同时来问。 B1076回卷一。以两部中文原页对照牡丹、今日动静与问老人、少年。比较谁先发问、事件时辰如何入数、问语如何入数及何时只起触发作用。核日注的增语后再判断能否从问字选取问时。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2597,16 +2600,16 @@
     }
   },
   "last_batch": {
-    "id": "B1074",
-    "kind": "static_year_image_collation",
-    "public_audit": "docs/STATIC-YEAR-IMAGE-COLLATION-B1074.json",
+    "id": "B1075",
+    "kind": "wang_house_years_and_inquiry",
+    "public_audit": "docs/WANG-HOUSE-YEARS-AND-INQUIRY-B1075.json",
     "new_sources": 0,
-    "updated_sources": 5,
+    "updated_sources": 2,
     "new_questions": 0,
-    "updated_questions": 3,
+    "updated_questions": 4,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 3,
+    "new_page_coverage": 0,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
@@ -2615,7 +2618,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 53,
+    "validation_checks": 75,
     "ci": "GitHub Actions for this exact commit. See audit for local scope."
   },
   "execution_policy": {
@@ -2627,7 +2630,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B1074 韩藏第二文件51实作全卦月日，文明本93作全卦年月日。B857–858无年读法首获本链原页对证，识典与韩藏底本关系未证。M13按本分记，月日为共同明文，未授权年干、年支、纳音或加时。 B1075续核B857–858第二处王宅二十七或二十二。联读韩藏54至57和文明95至98，校以此年月日時的此、起屋时与来问时，检验年数是否由卦数明算。再回中文客问与反向发问的时数角色。",
+    "current_research_anchor": "B1075 文明王宅明作二十二年，韩藏二十〔七？〕仍留疑。王家起卦总数27，六卦合22。固定丰卦遍历六动位，合数均非27。田家两式同29，明说六卦成数。起造同时不保证三家同时来问。 B1076回卷一。以两部中文原页对照牡丹、今日动静与问老人、少年。比较谁先发问、事件时辰如何入数、问语如何入数及何时只起触发作用。核日注的增语后再判断能否从问字选取问时。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -4388,6 +4391,12 @@
         "audit": "docs/STATIC-YEAR-IMAGE-COLLATION-B1074.json",
         "active_sha256": "8f0ca47b028443974b0454331038be71e68e10e8cfb4904ff6518b2ffc1cba15",
         "audit_sha256": "168477d1bfad34c55ebb3ad5eb88180f0c58040e4ac96f190835bf673ac9a6b0"
+      },
+      {
+        "batch": "B1075",
+        "audit": "docs/WANG-HOUSE-YEARS-AND-INQUIRY-B1075.json",
+        "active_sha256": "e0c0811d2c78541c1fb3cc35bc04e44c137c2fa8bc0a16a9fa665d7e5f0766ab",
+        "audit_sha256": "d82d3fd6d184b8e06eb7365173c53ccd5b3784c4871104fc8a20a32dc3f36582"
       }
     ]
   },
@@ -4426,5 +4435,6 @@
   "progress_B1071": "B1071 对读《掌中指南》宽延两藏与明治本。三处均存动克对句和全部五组归日，方向与中文即来相合。《即座考》改见应动克世不归，未见单列世动克应句。连续漏读可以模拟，成因未定。",
   "progress_B1072": "B1072 宽延系音信题同刻長，明治下作艮。发意、在途与到达分属条件。消息体用与上下动位在384种单动结构中有192种给出相反的有无。固定年月日和24，巳午同时换法可完全反向，不能用未固定的方法反推时支。",
   "progress_B1073": "B1073 《掌中指南》来问一代例五处同见午时人来、加午七及此爻生人。出行例三处同见申九，未交代启程时。已知和数时泰卦不辨子与申，原文九才定申。年月日数未知时，192个可达卦爻中96个对应两个时支。",
-  "progress_B1074": "B1074 韩藏第二文件51实作全卦月日，文明本93作全卦年月日。B857–858无年读法首获本链原页对证，识典与韩藏底本关系未证。M13按本分记，月日为共同明文，未授权年干、年支、纳音或加时。"
+  "progress_B1074": "B1074 韩藏第二文件51实作全卦月日，文明本93作全卦年月日。B857–858无年读法首获本链原页对证，识典与韩藏底本关系未证。M13按本分记，月日为共同明文，未授权年干、年支、纳音或加时。",
+  "progress_B1075": "B1075 文明王宅明作二十二年，韩藏二十〔七？〕仍留疑。王家起卦总数27，六卦合22。固定丰卦遍历六动位，合数均非27。田家两式同29，明说六卦成数。起造同时不保证三家同时来问。"
 }
