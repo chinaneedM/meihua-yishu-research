@@ -83,3 +83,5 @@ jobs:
         run: python3 scripts/audit-question-trigger-b1076.py
       - name: Check B1078 Ming clock calibration and historical admission
         run: python3 scripts/audit-ming-clock-calibration-b1078.py
+      - name: Check B1079 inverse time intervals and shared error controls
+        run: python3 scripts/audit-time-interval-identifiability-b1079.py

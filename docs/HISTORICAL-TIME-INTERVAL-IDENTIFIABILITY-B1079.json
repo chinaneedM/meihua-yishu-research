@@ -1,0 +1,890 @@
+{
+  "schema": "MH-HISTORICAL-TIME-INTERVAL-IDENTIFIABILITY-V1",
+  "batch": "B1079",
+  "date": "2026-12-29",
+  "parent_batch": "B1078",
+  "title": "逆像区间、正标签识别与共用校准误差",
+  "baseline": {
+    "head": "78448cf51bc07b83b8ad72e4b0a87f287ad7b8a1",
+    "tree": "d20522dd5ebe76892bde245fd33be5d33b310b2d",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52343990484,
+    "recovery_job": 161894256714,
+    "recovery_mode": "exact-head CI logs",
+    "recovery": "R5 PASS; four P0 open"
+  },
+  "summary": "B1079建立历史标签逆像与独立时标的区间判别模型。合成C/M/A固定差，日期、支钟分取9格；D0子时均有两段共7200秒，九格共同交集两段各2007秒。只用正标签和独立时标±120秒，最少2至4条可分各格；全9格最高整秒误差半径196秒。共享误差与支界相位必须联合约束，跨季节合成对照可打破单日混淆。不是历史样本或预测效验。",
+  "next": "B1080转回实际历史可判别资料：从B1078崇祯三年十月十七日月食奏疏及B688已列原始记录，寻找明确观测地点、独立校准读数与单位/时界条文，并区分预报、实测、校勘、历日。若独立记录不足，登记不可判别并回梅花古占例的精确时刻来源，不继续扩展纯数学合成题。日注书影缺口及四P0开放，软件冻结。",
+  "dependencies": [
+    "docs/MING-CLOCK-CALIBRATION-AND-CASE-IDENTIFIABILITY-B1078.json",
+    "docs/APPARENT-CLOCK-B1048.json",
+    "docs/HOUR-LABELS-B1049.json",
+    "docs/MEIHUA-TIME-ANCHOR-RECORD-SEMANTICS-B1041.json"
+  ],
+  "scope": "Synthetic inverse-label identification, not divination, no additional historical observation or primary images. No changes to existing schema; field list is research requirements.",
+  "record_fields": [
+    [
+      "original_calendar_label",
+      "原文原字、纪年种类、历法版本、闰月及日期候选集；不由太阳相位倒填"
+    ],
+    [
+      "site_and_observer",
+      "地点范围、事件地点、观察者/占者地点、地理精度及异地传播"
+    ],
+    [
+      "physical_event_interval",
+      "以独立记录绑定事件时刻；来源、参考时标、上下界、端点闭开、记录精度"
+    ],
+    [
+      "time_role",
+      "事件、观察、问、起念、成卦、目标、结果各自身份；不自动等时"
+    ],
+    [
+      "historical_clock_reading",
+      "原钟读、时支、刻分单位、测时/守时/报时、边界政策"
+    ],
+    [
+      "clock_model",
+      "C/M/A候选及经度、均时差、仪器/方位误差、有效期；历史UTC只作现代重建坐标"
+    ],
+    [
+      "dependence",
+      "同一设备/历法/转录/计算的共用偏差和独立误差，保留关联组"
+    ],
+    [
+      "selection_and_result",
+      "预先固定取数及事件选择；原文标签用于约束，不以卦象或反馈挑参照"
+    ]
+  ],
+  "model": {
+    "unit": "integer seconds, half-open intervals [s,e), observed center±u inclusive represented [t-u,t+u+1)",
+    "offsets_s": {
+      "C": 0,
+      "M": -1200,
+      "A": -1593
+    },
+    "provenance": "Approximate constant offsets inspired by B1048 2025-07-24/25 115° E UTC+8: C=0, M=−1200, A=−1593 after rounding near −393s equation of time and omitting subsecond UT1 correction. Deliberately frozen, not exact ephemeris and not historical data.",
+    "date": "D=0 if 0 <= t+offset(date) < 86400. This is only a synthetic day index, not conversion of a historical lunar calendar.",
+    "branch": "Zi if t+offset(branch) lies in any [86400*n−3600,86400*n+3600). Fixed equal branch boundaries centered midnight; calendar day and hour clock selected independently.",
+    "policies": {
+      "CC": [
+        [
+          0,
+          3600
+        ],
+        [
+          82800,
+          86400
+        ]
+      ],
+      "CM": [
+        [
+          0,
+          4800
+        ],
+        [
+          84000,
+          86400
+        ]
+      ],
+      "CA": [
+        [
+          0,
+          5193
+        ],
+        [
+          84393,
+          86400
+        ]
+      ],
+      "MC": [
+        [
+          1200,
+          3600
+        ],
+        [
+          82800,
+          87600
+        ]
+      ],
+      "MM": [
+        [
+          1200,
+          4800
+        ],
+        [
+          84000,
+          87600
+        ]
+      ],
+      "MA": [
+        [
+          1200,
+          5193
+        ],
+        [
+          84393,
+          87600
+        ]
+      ],
+      "AC": [
+        [
+          1593,
+          3600
+        ],
+        [
+          82800,
+          87993
+        ]
+      ],
+      "AM": [
+        [
+          1593,
+          4800
+        ],
+        [
+          84000,
+          87993
+        ]
+      ],
+      "AA": [
+        [
+          1593,
+          5193
+        ],
+        [
+          84393,
+          87993
+        ]
+      ]
+    },
+    "common_intersection": [
+      [
+        1593,
+        3600
+      ],
+      [
+        84393,
+        86400
+      ]
+    ],
+    "total_common_s": 4014,
+    "total_each_s": 7200,
+    "observations": [
+      {
+        "center_s": 600,
+        "radius_s": 120,
+        "possible": [
+          "CC",
+          "CM",
+          "CA"
+        ],
+        "stable": [
+          "CC",
+          "CM",
+          "CA"
+        ]
+      },
+      {
+        "center_s": 1380,
+        "radius_s": 120,
+        "possible": [
+          "CC",
+          "CM",
+          "CA",
+          "MC",
+          "MM",
+          "MA"
+        ],
+        "stable": [
+          "CC",
+          "CM",
+          "CA",
+          "MC",
+          "MM",
+          "MA"
+        ]
+      },
+      {
+        "center_s": 3900,
+        "radius_s": 120,
+        "possible": [
+          "CM",
+          "CA",
+          "MM",
+          "MA",
+          "AM",
+          "AA"
+        ],
+        "stable": [
+          "CM",
+          "CA",
+          "MM",
+          "MA",
+          "AM",
+          "AA"
+        ]
+      },
+      {
+        "center_s": 4980,
+        "radius_s": 120,
+        "possible": [
+          "CA",
+          "MA",
+          "AA"
+        ],
+        "stable": [
+          "CA",
+          "MA",
+          "AA"
+        ]
+      },
+      {
+        "center_s": 83100,
+        "radius_s": 120,
+        "possible": [
+          "CC",
+          "MC",
+          "AC"
+        ],
+        "stable": [
+          "CC",
+          "MC",
+          "AC"
+        ]
+      },
+      {
+        "center_s": 84120,
+        "radius_s": 120,
+        "possible": [
+          "CC",
+          "CM",
+          "MC",
+          "MM",
+          "AC",
+          "AM"
+        ],
+        "stable": [
+          "CC",
+          "CM",
+          "MC",
+          "MM",
+          "AC",
+          "AM"
+        ]
+      },
+      {
+        "center_s": 85800,
+        "radius_s": 120,
+        "possible": [
+          "CC",
+          "CM",
+          "CA",
+          "MC",
+          "MM",
+          "MA",
+          "AC",
+          "AM",
+          "AA"
+        ],
+        "stable": [
+          "CC",
+          "CM",
+          "CA",
+          "MC",
+          "MM",
+          "MA",
+          "AC",
+          "AM",
+          "AA"
+        ]
+      },
+      {
+        "center_s": 86700,
+        "radius_s": 120,
+        "possible": [
+          "MC",
+          "MM",
+          "MA",
+          "AC",
+          "AM",
+          "AA"
+        ],
+        "stable": [
+          "MC",
+          "MM",
+          "MA",
+          "AC",
+          "AM",
+          "AA"
+        ]
+      }
+    ],
+    "positive_only_designs": [
+      {
+        "radius_s": 0,
+        "policies": {
+          "CC": {
+            "minimum": 2,
+            "centers_s": [
+              0,
+              82800
+            ]
+          },
+          "CM": {
+            "minimum": 3,
+            "centers_s": [
+              0,
+              3600,
+              84000
+            ]
+          },
+          "CA": {
+            "minimum": 2,
+            "centers_s": [
+              0,
+              4800
+            ]
+          },
+          "MC": {
+            "minimum": 3,
+            "centers_s": [
+              1200,
+              82800,
+              86400
+            ]
+          },
+          "MM": {
+            "minimum": 4,
+            "centers_s": [
+              1200,
+              3600,
+              84000,
+              86400
+            ]
+          },
+          "MA": {
+            "minimum": 3,
+            "centers_s": [
+              1200,
+              4800,
+              86400
+            ]
+          },
+          "AC": {
+            "minimum": 2,
+            "centers_s": [
+              82800,
+              87600
+            ]
+          },
+          "AM": {
+            "minimum": 3,
+            "centers_s": [
+              3600,
+              84000,
+              87600
+            ]
+          },
+          "AA": {
+            "minimum": 2,
+            "centers_s": [
+              4800,
+              87600
+            ]
+          }
+        }
+      },
+      {
+        "radius_s": 120,
+        "policies": {
+          "CC": {
+            "minimum": 2,
+            "centers_s": [
+              120,
+              82920
+            ]
+          },
+          "CM": {
+            "minimum": 3,
+            "centers_s": [
+              120,
+              3720,
+              84120
+            ]
+          },
+          "CA": {
+            "minimum": 2,
+            "centers_s": [
+              120,
+              4920
+            ]
+          },
+          "MC": {
+            "minimum": 3,
+            "centers_s": [
+              1320,
+              82920,
+              86520
+            ]
+          },
+          "MM": {
+            "minimum": 4,
+            "centers_s": [
+              1320,
+              3720,
+              84120,
+              86520
+            ]
+          },
+          "MA": {
+            "minimum": 3,
+            "centers_s": [
+              1320,
+              4920,
+              86520
+            ]
+          },
+          "AC": {
+            "minimum": 2,
+            "centers_s": [
+              82920,
+              87720
+            ]
+          },
+          "AM": {
+            "minimum": 3,
+            "centers_s": [
+              3720,
+              84120,
+              87720
+            ]
+          },
+          "AA": {
+            "minimum": 2,
+            "centers_s": [
+              4920,
+              87720
+            ]
+          }
+        }
+      },
+      {
+        "radius_s": 196,
+        "policies": {
+          "CC": {
+            "minimum": 2,
+            "centers_s": [
+              196,
+              82996
+            ]
+          },
+          "CM": {
+            "minimum": 3,
+            "centers_s": [
+              196,
+              3796,
+              84196
+            ]
+          },
+          "CA": {
+            "minimum": 2,
+            "centers_s": [
+              196,
+              4996
+            ]
+          },
+          "MC": {
+            "minimum": 3,
+            "centers_s": [
+              1396,
+              82996,
+              86596
+            ]
+          },
+          "MM": {
+            "minimum": 4,
+            "centers_s": [
+              1396,
+              3796,
+              84196,
+              86596
+            ]
+          },
+          "MA": {
+            "minimum": 3,
+            "centers_s": [
+              1396,
+              4996,
+              86596
+            ]
+          },
+          "AC": {
+            "minimum": 2,
+            "centers_s": [
+              82996,
+              87796
+            ]
+          },
+          "AM": {
+            "minimum": 3,
+            "centers_s": [
+              3796,
+              84196,
+              87796
+            ]
+          },
+          "AA": {
+            "minimum": 2,
+            "centers_s": [
+              4996,
+              87796
+            ]
+          }
+        }
+      },
+      {
+        "radius_s": 197,
+        "policies": {
+          "CC": {
+            "minimum": 2,
+            "centers_s": [
+              197,
+              82997
+            ]
+          },
+          "CM": null,
+          "CA": null,
+          "MC": null,
+          "MM": null,
+          "MA": null,
+          "AC": null,
+          "AM": null,
+          "AA": null
+        }
+      },
+      {
+        "radius_s": 599,
+        "policies": {
+          "CC": {
+            "minimum": 2,
+            "centers_s": [
+              599,
+              83399
+            ]
+          },
+          "CM": null,
+          "CA": null,
+          "MC": null,
+          "MM": null,
+          "MA": null,
+          "AC": null,
+          "AM": null,
+          "AA": null
+        }
+      },
+      {
+        "radius_s": 600,
+        "policies": {
+          "CC": null,
+          "CM": null,
+          "CA": null,
+          "MC": null,
+          "MM": null,
+          "MA": null,
+          "AC": null,
+          "AM": null,
+          "AA": null
+        }
+      }
+    ],
+    "design_proof": "For each true policy, a candidate observed center must be stable over its whole integer uncertainty interval. A rival excluded only if no feasible time in that interval. Masks of excluded rivals are constant between all start/end shifted by ±u; enumerate left endpoints and exact minimum set cover by bitmask DP. A sample is only a hypothetical positive original label (D0,Zi); do not infer negatives from missing historical records. Minimum assumes all candidate offsets and boundaries known, independent timestamp intervals, no shared uncertainty or omitted candidates."
+  },
+  "shared_bias": {
+    "domain": "same branch clock C and fixed boundary 3600, exact independent t; common additive integer clock correction e∈[-30,30]; two adjacent labels",
+    "records": [
+      {
+        "t": 3590,
+        "label": "丑",
+        "allowed_e": [
+          10,
+          30
+        ]
+      },
+      {
+        "t": 3610,
+        "label": "子",
+        "allowed_e": [
+          -30,
+          -11
+        ]
+      }
+    ],
+    "common_e": null,
+    "meaning": "each record individually satisfiable; one shared bias impossible. This is a counterexample to picking one calibration per record; does not assume historical data ordered this way."
+  },
+  "phase": {
+    "formula": "branch argument t + delta + e - beta; at single date only delta+e-beta identifiable without independent calibration. For two dates assume fixed beta, e=0, and seasonal apparent offsets as below. Changing e/beta together leaves branch unchanged (date model not automatically changed).",
+    "seasonal_stress": {
+      "offsets_s": {
+        "C": [
+          0,
+          0
+        ],
+        "M": [
+          -1200,
+          -1200
+        ],
+        "A": [
+          -600,
+          -1800
+        ]
+      },
+      "edge_centers_s": [
+        600,
+        1800
+      ],
+      "bracket_halfwidth_s": 30,
+      "description": "Invented seasonal ±600s E relative to mean; not B1048 measurements. True boundaries under A with beta=0 at +600,+1800 relative to nominal cutoff. At each date hypothetical observed before/after labels bracket boundary; each observation has independent integer uncertainty ±u. For positive possible label consistency, integer phase must lie [edge−30−u+offset+1, edge+30+u+offset] (closed). Intersect both dates, not choose separate phase.",
+      "rows": [
+        {
+          "radius_s": 0,
+          "policies": {
+            "C": {
+              "integer_closed_phase_ranges": [
+                [
+                  571,
+                  630
+                ],
+                [
+                  1771,
+                  1830
+                ]
+              ],
+              "intersection": null
+            },
+            "M": {
+              "integer_closed_phase_ranges": [
+                [
+                  -629,
+                  -570
+                ],
+                [
+                  571,
+                  630
+                ]
+              ],
+              "intersection": null
+            },
+            "A": {
+              "integer_closed_phase_ranges": [
+                [
+                  -29,
+                  30
+                ],
+                [
+                  -29,
+                  30
+                ]
+              ],
+              "intersection": [
+                -29,
+                30
+              ]
+            }
+          }
+        },
+        {
+          "radius_s": 120,
+          "policies": {
+            "C": {
+              "integer_closed_phase_ranges": [
+                [
+                  451,
+                  750
+                ],
+                [
+                  1651,
+                  1950
+                ]
+              ],
+              "intersection": null
+            },
+            "M": {
+              "integer_closed_phase_ranges": [
+                [
+                  -749,
+                  -450
+                ],
+                [
+                  451,
+                  750
+                ]
+              ],
+              "intersection": null
+            },
+            "A": {
+              "integer_closed_phase_ranges": [
+                [
+                  -149,
+                  150
+                ],
+                [
+                  -149,
+                  150
+                ]
+              ],
+              "intersection": [
+                -149,
+                150
+              ]
+            }
+          }
+        },
+        {
+          "radius_s": 570,
+          "policies": {
+            "C": {
+              "integer_closed_phase_ranges": [
+                [
+                  1,
+                  1200
+                ],
+                [
+                  1201,
+                  2400
+                ]
+              ],
+              "intersection": null
+            },
+            "M": {
+              "integer_closed_phase_ranges": [
+                [
+                  -1199,
+                  0
+                ],
+                [
+                  1,
+                  1200
+                ]
+              ],
+              "intersection": null
+            },
+            "A": {
+              "integer_closed_phase_ranges": [
+                [
+                  -599,
+                  600
+                ],
+                [
+                  -599,
+                  600
+                ]
+              ],
+              "intersection": [
+                -599,
+                600
+              ]
+            }
+          }
+        },
+        {
+          "radius_s": 571,
+          "policies": {
+            "C": {
+              "integer_closed_phase_ranges": [
+                [
+                  0,
+                  1201
+                ],
+                [
+                  1200,
+                  2401
+                ]
+              ],
+              "intersection": [
+                1200,
+                1201
+              ]
+            },
+            "M": {
+              "integer_closed_phase_ranges": [
+                [
+                  -1200,
+                  1
+                ],
+                [
+                  0,
+                  1201
+                ]
+              ],
+              "intersection": [
+                0,
+                1
+              ]
+            },
+            "A": {
+              "integer_closed_phase_ranges": [
+                [
+                  -600,
+                  601
+                ],
+                [
+                  -600,
+                  601
+                ]
+              ],
+              "intersection": [
+                -600,
+                601
+              ]
+            }
+          }
+        }
+      ],
+      "maximum_integer_uncertainty_separating_A_from_C_M": 570,
+      "first_ambiguous_radius_s": 571
+    }
+  },
+  "case_gate": {
+    "prior": "B1078 eight evidence admission records",
+    "status": "No historical record upgraded to clock-discriminating status",
+    "required": "independent time and uncertainty, date policy and location, explicit original label, role linkage, model dependence; if any missing preserve open candidates, do not turn absence into disproof."
+  },
+  "verification": {
+    "script": "scripts/audit-time-interval-identifiability-b1079.py",
+    "report": "docs/batches/B1079-HISTORICAL-TIME-INTERVAL-IDENTIFIABILITY.md",
+    "scope": "Local Python independent interval table and exact combination search ran before commit; JS generated data via dynamic programming. CI repeats using Python; 9 policies × 6 radii, 8 positive label probes, 4 seasonal uncertainty cases and common bias counterexample."
+  },
+  "question_updates": {
+    "MH-Q-0064": "B1079逆像模型区分日期参照与时支参照。B1048近似固定偏差下，D0子时九格共同可行；只凭标签不能择时，需独立时刻误差边界及地点。固定模型正标签测试仅验证可识别性，不是历史证据。",
+    "MH-Q-0065": "支界相位与同一钟差在单日期可完全混淆；合成跨季节边界括号对照可限制共用相位。两条倒序标签各可单独匹配但共享±30秒偏差无解；不能为每条另选偏差。",
+    "MH-Q-0066": "日期日序与时支各用候选偏移，子时逆像有日初/日末两段，不能合并或只取一段；真实历日还需独立历书、朔闰和地点政策。合成D0不等于古代农历日期。",
+    "MH-Q-0071": "时间角色与测量误差关联组须保留。独立事件时间与起卦、问语及成卦时刻不得同值替代；正例样本缺负标签也不能默认未观察的标签不发生。"
+  },
+  "ledger": {
+    "new_sources": 0,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 4,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2679,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "limits": [
+    "No new historical sources, case outcome or primary page. Mathematical counterfactuals only.",
+    "196 and 570 seconds are different conditional design limits under different hypotheses; not historical device precision or prediction accuracy.",
+    "The three modern offsets, assumed Zi boundary, and seasonal ±600s are explicit test settings; no claim all historical clocks are these three.",
+    "Day labels are synthetic ordinals; real calendar mapping may have multiple calendar/epoch candidates and variable day policies.",
+    "Preserve common parameters across records and never select clock by outcome. Software remains frozen."
+  ]
+}

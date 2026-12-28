@@ -2520,9 +2520,12 @@
     "docs/batches/B1077-QUESTION-OBSERVER-AND-RULE-BRANCHES.md",
     "docs/MING-CLOCK-CALIBRATION-AND-CASE-IDENTIFIABILITY-B1078.json",
     "docs/batches/B1078-MING-CLOCK-CALIBRATION-AND-CASE-IDENTIFIABILITY.md",
-    "scripts/audit-ming-clock-calibration-b1078.py"
+    "scripts/audit-ming-clock-calibration-b1078.py",
+    "docs/HISTORICAL-TIME-INTERVAL-IDENTIFIABILITY-B1079.json",
+    "docs/batches/B1079-HISTORICAL-TIME-INTERVAL-IDENTIFIABILITY.md",
+    "scripts/audit-time-interval-identifiability-b1079.py"
   ],
-  "next": "B1078查得崇祯三年十一月二十四日定时回奏两电子录文：台官测时互异、三次校勘、太阳/星晷校准与漏壶守时分层；偏针使冬夏午正误差不同。按理想球面几何作两角度单位候选、两种仪器读法及经差对照，不能以近似匹配裁古代刻分。八组事件证据准入表显示古占例缺独立物理时刻，日历标签、钟读与入数仍不可合并。 B1079以B1078八组证据准入为边界，建立历史记录的区间可识别性：将绝对日期候选、地点范围、独立事件时刻、历日标签、时支和仪器误差分开；用B1048已有现代时差作非历史合成验证，覆盖独立校准、共用误差、分界相位及日期/时支分取。保留四P0及日注书影缺口，软件冻结；不按卦象事后择时。",
+  "next": "B1079建立历史标签逆像与独立时标的区间判别模型。合成C/M/A固定差，日期、支钟分取9格；D0子时均有两段共7200秒，九格共同交集两段各2007秒。只用正标签和独立时标±120秒，最少2至4条可分各格；全9格最高整秒误差半径196秒。共享误差与支界相位必须联合约束，跨季节合成对照可打破单日混淆。不是历史样本或预测效验。 B1080转回实际历史可判别资料：从B1078崇祯三年十月十七日月食奏疏及B688已列原始记录，寻找明确观测地点、独立校准读数与单位/时界条文，并区分预报、实测、校勘、历日。若独立记录不足，登记不可判别并回梅花古占例的精确时刻来源，不继续扩展纯数学合成题。日注书影缺口及四P0开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2608,11 +2611,11 @@
     }
   },
   "last_batch": {
-    "id": "B1078",
-    "kind": "ming_clock_calibration_and_case_identifiability",
-    "public_audit": "docs/MING-CLOCK-CALIBRATION-AND-CASE-IDENTIFIABILITY-B1078.json",
-    "new_sources": 2,
-    "updated_sources": 2,
+    "id": "B1079",
+    "kind": "historical_time_interval_identifiability",
+    "public_audit": "docs/HISTORICAL-TIME-INTERVAL-IDENTIFIABILITY-B1079.json",
+    "new_sources": 0,
+    "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 4,
     "new_rules": 0,
@@ -2626,8 +2629,8 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 12,
-    "ci": "GitHub Actions for exact commit; 12 geometry rows plus unit and evidence gates."
+    "validation_checks": 54,
+    "ci": "GitHub Actions for exact commit; 54 minimum-cover comparisons plus interval and phase controls."
   },
   "execution_policy": {
     "version": "R1",
@@ -4423,6 +4426,12 @@
         "audit": "docs/MING-CLOCK-CALIBRATION-AND-CASE-IDENTIFIABILITY-B1078.json",
         "active_sha256": "c658a23c57256a6f4de0d7c4add53b392d42993ce7d922d97a3b8d15e9100844",
         "audit_sha256": "9ba50b2f479c1df1c7f4c543441c07f41946a83fc86c99d9e39922a3c20e9566"
+      },
+      {
+        "batch": "B1079",
+        "audit": "docs/HISTORICAL-TIME-INTERVAL-IDENTIFIABILITY-B1079.json",
+        "active_sha256": "c1387b654408a0e9e63b67c4e0c3435bd8b6edffe187d52d5746c7e05630c3e8",
+        "audit_sha256": "e9148bd3574016bbc0997281c74939fc2380a7ff7ada61d8663a040b19d152a5"
       }
     ]
   },
@@ -4465,5 +4474,6 @@
   "progress_B1075": "B1075 文明王宅明作二十二年，韩藏二十〔七？〕仍留疑。王家起卦总数27，六卦合22。固定丰卦遍历六动位，合数均非27。田家两式同29，明说六卦成数。起造同时不保证三家同时来问。",
   "progress_B1076": "B1076两中文本四例同见：牡丹客问而年月日时入数；今日动静取声调8、5，不加时；老人、少年由占者主动问，人物方位成卦、卯四/午七入爻。夜扣门另为声数加时。反算12时支显示同动爻可有两时，不能从问字或卦象定唯一取时点。日注原页本轮受阻。",
   "progress_B1077": "B1077日注访问仍受阻，按备选复读文明15–21、韩藏37–40共11既有原页。为人占列不同输入支路；外物见于起卦之时、自占观当时触物，动物初生/初置买及静物形成各有参照。声音次数配时、语音按声调或字数、端法加时取爻不混算。首句/末句选择、远程接收时标及真实钟法仍未唯一规定。与B1076五例闭合为中文规则分支参照矩阵，不作新规则或效验验收。",
-  "progress_B1078": "B1078查得崇祯三年十一月二十四日定时回奏两电子录文：台官测时互异、三次校勘、太阳/星晷校准与漏壶守时分层；偏针使冬夏午正误差不同。按理想球面几何作两角度单位候选、两种仪器读法及经差对照，不能以近似匹配裁古代刻分。八组事件证据准入表显示古占例缺独立物理时刻，日历标签、钟读与入数仍不可合并。"
+  "progress_B1078": "B1078查得崇祯三年十一月二十四日定时回奏两电子录文：台官测时互异、三次校勘、太阳/星晷校准与漏壶守时分层；偏针使冬夏午正误差不同。按理想球面几何作两角度单位候选、两种仪器读法及经差对照，不能以近似匹配裁古代刻分。八组事件证据准入表显示古占例缺独立物理时刻，日历标签、钟读与入数仍不可合并。",
+  "progress_B1079": "B1079建立历史标签逆像与独立时标的区间判别模型。合成C/M/A固定差，日期、支钟分取9格；D0子时均有两段共7200秒，九格共同交集两段各2007秒。只用正标签和独立时标±120秒，最少2至4条可分各格；全9格最高整秒误差半径196秒。共享误差与支界相位必须联合约束，跨季节合成对照可打破单日混淆。不是历史样本或预测效验。"
 }
