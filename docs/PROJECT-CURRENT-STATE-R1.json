@@ -2458,9 +2458,12 @@
     "scripts/audit-pointing-house-b1056.py",
     "docs/CHAIR-AND-PILLOW-B1057.json",
     "docs/batches/B1057-CHAIR-AND-PILLOW.md",
-    "scripts/audit-chair-pillow-b1057.py"
+    "scripts/audit-chair-pillow-b1057.py",
+    "docs/SI-HOUR-AND-JIE-B1058.json",
+    "docs/batches/B1058-SI-HOUR-AND-JIE.md",
+    "scripts/audit-si-hour-jie-b1058.py"
   ],
-  "next": "B1057对读六本椅枕。T、K、N置椅四项并不等于椅底也有时。S三处有时而无实值。Y67日下疑时。T20注明解重四为十四，T22另有节二复算提示，不能把枕破日径填为起制日或占银日。 B1058核韩国藏本与东北本枕文、藏银后评节二、同书余二爻法及巳时表。预先固定卯四、四月、十四日，比较支序、鼓数和钟数。再反查能否单靠改日解释，保留无全式与所问未定。回测B1004九项，区分本卦变卦。",
+  "next": "B1058东北T22左与韩国藏本R42的节二注相应。固定卯四、四月、十四日，用总数取爻，时数1至12仅四合。时差须余八为四，换年月日也救不了六。降为上下卦数取爻则十二也合。巳四可解释局部，七项有辨别力的旧算均取支序，不作通则。 B1059核T38所引《延喜式》卷十六阴阳寮原条，分诸时击鼓、门鼓与钟依刻数。与江户馆藏时计双重标记对照。核T38钟数连续值与昼夜五十四的条件，回到巳四能支持何种时数，禁止把报时直接当起卦法。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2546,11 +2549,11 @@
     }
   },
   "last_batch": {
-    "id": "B1057",
-    "kind": "chair_pillow_time_roles",
-    "public_audit": "docs/CHAIR-AND-PILLOW-B1057.json",
+    "id": "B1058",
+    "kind": "si_hour_jie_inverse",
+    "public_audit": "docs/SI-HOUR-AND-JIE-B1058.json",
     "new_sources": 0,
-    "updated_sources": 6,
+    "updated_sources": 2,
     "new_questions": 0,
     "updated_questions": 3,
     "new_rules": 0,
@@ -2564,7 +2567,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 93,
+    "validation_checks": 954,
     "ci": "GitHub Actions for this exact commit. See audit for local scope."
   },
   "execution_policy": {
@@ -2576,7 +2579,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B1057对读六本椅枕。T、K、N置椅四项并不等于椅底也有时。S三处有时而无实值。Y67日下疑时。T20注明解重四为十四，T22另有节二复算提示，不能把枕破日径填为起制日或占银日。 B1058核韩国藏本与东北本枕文、藏银后评节二、同书余二爻法及巳时表。预先固定卯四、四月、十四日，比较支序、鼓数和钟数。再反查能否单靠改日解释，保留无全式与所问未定。回测B1004九项，区分本卦变卦。",
+    "current_research_anchor": "B1058东北T22左与韩国藏本R42的节二注相应。固定卯四、四月、十四日，用总数取爻，时数1至12仅四合。时差须余八为四，换年月日也救不了六。降为上下卦数取爻则十二也合。巳四可解释局部，七项有辨别力的旧算均取支序，不作通则。 B1059核T38所引《延喜式》卷十六阴阳寮原条，分诸时击鼓、门鼓与钟依刻数。与江户馆藏时计双重标记对照。核T38钟数连续值与昼夜五十四的条件，回到巳四能支持何种时数，禁止把报时直接当起卦法。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -4235,6 +4238,12 @@
         "audit": "docs/CHAIR-AND-PILLOW-B1057.json",
         "active_sha256": "2cab617a5055b05660261221c3726ef3e693048b09c8ac434b0f381a443cc7a9",
         "audit_sha256": "b1f6259565c73f1849889a16c83058d7f0ad17ac2e8060be0a369f049a730ef6"
+      },
+      {
+        "batch": "B1058",
+        "audit": "docs/SI-HOUR-AND-JIE-B1058.json",
+        "active_sha256": "fbfe54fb1ca09e78d3a92d9631fc31950658fd9db2071ba7ce11875fdfa7cc20",
+        "audit_sha256": "c7e043b59a8265b7fd01ab74fb31f7c835157a976a73a52c846368591c43f014"
       }
     ]
   },
@@ -4256,5 +4265,6 @@
   "progress_B1054": "B1054勘误B1037、B1040、B1042。庆应初置买的省写同本可读〔時〕，国会与九州明列年月日時，文明为之時。四本皆初植。器物两种文句并存。重建四本五项输入对照，时数未知不填零。旧审计只作当时快照，涉及C05至C09的取时与页位用本批分本校正。",
   "progress_B1055": "B1055核《谚解》《评注》《即座考》图文。《谚解》小注分器物初来、作成，例解分无故与不动。《即座考》按地所、他购房、自建房、器具、树木分取。以B851同盘条件验证三事件异时仍可同盘。T55上注须追《伊洛渊源录》。",
   "progress_B1056": "B1056核上蔡语录上下篇、二程外书及三种伊洛渊源录。指屋条的起时是所知过去，坏期属另一端。谚解所增时字在坏期，不能反推起时输入。近事和加倍法在上蔡下篇另条，不作指屋算法，未证梅花作者。",
-  "progress_B1057": "B1057对读六本椅枕。T、K、N置椅四项并不等于椅底也有时。S三处有时而无实值。Y67日下疑时。T20注明解重四为十四，T22另有节二复算提示，不能把枕破日径填为起制日或占银日。"
+  "progress_B1057": "B1057对读六本椅枕。T、K、N置椅四项并不等于椅底也有时。S三处有时而无实值。Y67日下疑时。T20注明解重四为十四，T22另有节二复算提示，不能把枕破日径填为起制日或占银日。",
+  "progress_B1058": "B1058东北T22左与韩国藏本R42的节二注相应。固定卯四、四月、十四日，用总数取爻，时数1至12仅四合。时差须余八为四，换年月日也救不了六。降为上下卦数取爻则十二也合。巳四可解释局部，七项有辨别力的旧算均取支序，不作通则。"
 }
