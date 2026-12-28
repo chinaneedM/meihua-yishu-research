@@ -33,3 +33,5 @@ jobs:
         run: python3 scripts/audit-song-water-clock-b1050.py
       - name: Check B1051 solar terms and offsets from branch centers
         run: python3 scripts/audit-song-term-table-b1051.py
+      - name: Check B1052 arrow annotations, integer thresholds and twilight
+        run: python3 scripts/audit-song-arrows-b1052.py
