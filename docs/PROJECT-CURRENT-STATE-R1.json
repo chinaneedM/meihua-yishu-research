@@ -2422,9 +2422,12 @@
     "scripts/audit-hour-deadline-b1044.py",
     "docs/DEADLINE-AND-ORDINAL-B1045.json",
     "docs/batches/B1045-DEADLINE-AND-ORDINAL.md",
-    "scripts/audit-deadline-ordinal-b1045.py"
+    "scripts/audit-deadline-ordinal-b1045.py",
+    "docs/DATE-AND-BRANCH-B1046.json",
+    "docs/batches/B1046-DATE-AND-BRANCH.md",
+    "scripts/audit-date-branch-grid-b1046.py"
   ],
-  "next": "B1045复核《即座考》序、卷中互见及五例。所断五处有期限，后叙四处有序日，少年只笼统叙应。牛的第二十一日先系购牛。枯枝的限期与第十日可共存，仍不能裁首日、整日时长或换日点。 B1046回到年月日时起卦。同一瞬间遇亥子及换日时，分拆日期与时支贡献。以核实的2025入闰日为实历锚，比较普通日、大小月、入出闰及跨年，分别验上卦、下卦、动爻与完整盘能否区分。标出同钟可达和异钟反事实，勿把时钟试算回填古例。",
+  "next": "B1046复核香港天文台2025历表，逐日比较364对相邻日期与亥、子两支。入闰时两项同换可保留下卦，分换可同动爻。在限定的九种年月日和差下，上卦加动爻或下卦加动爻均可辨四格。辨清输入仍不能倒定钟制。 B1047在同一夜比较固定时钟政策，以2025年入闰前夜为例。先验标准时、地方平时与23时、午夜两日界，分别检查同钟与分别选钟取日期、时支所需最少观测，随后B1048以有原表支持的均时差和误差区间加入视太阳时，检验哪些时段真能分辨。只论可观察的排盘差异，不以叙验择钟。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2510,9 +2513,9 @@
     }
   },
   "last_batch": {
-    "id": "B1045",
-    "kind": "deadline_and_ordinal",
-    "public_audit": "docs/DEADLINE-AND-ORDINAL-B1045.json",
+    "id": "B1046",
+    "kind": "date_and_hour_transition",
+    "public_audit": "docs/DATE-AND-BRANCH-B1046.json",
     "new_sources": 0,
     "updated_sources": 0,
     "new_questions": 0,
@@ -2528,7 +2531,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 53,
+    "validation_checks": 1693,
     "ci": "GitHub Actions for this exact commit. See audit for local scope."
   },
   "execution_policy": {
@@ -2540,7 +2543,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B1045复核《即座考》序、卷中互见及五例。所断五处有期限，后叙四处有序日，少年只笼统叙应。牛的第二十一日先系购牛。枯枝的限期与第十日可共存，仍不能裁首日、整日时长或换日点。 B1046回到年月日时起卦。同一瞬间遇亥子及换日时，分拆日期与时支贡献。以核实的2025入闰日为实历锚，比较普通日、大小月、入出闰及跨年，分别验上卦、下卦、动爻与完整盘能否区分。标出同钟可达和异钟反事实，勿把时钟试算回填古例。",
+    "current_research_anchor": "B1046复核香港天文台2025历表，逐日比较364对相邻日期与亥、子两支。入闰时两项同换可保留下卦，分换可同动爻。在限定的九种年月日和差下，上卦加动爻或下卦加动爻均可辨四格。辨清输入仍不能倒定钟制。 B1047在同一夜比较固定时钟政策，以2025年入闰前夜为例。先验标准时、地方平时与23时、午夜两日界，分别检查同钟与分别选钟取日期、时支所需最少观测，随后B1048以有原表支持的均时差和误差区间加入视太阳时，检验哪些时段真能分辨。只论可观察的排盘差异，不以叙验择钟。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -4127,6 +4130,12 @@
         "audit": "docs/DEADLINE-AND-ORDINAL-B1045.json",
         "active_sha256": "01cba1dfde99ffa8d84948407d004250199803e667d771a6dee3f41e50051695",
         "audit_sha256": "96a9b326d96b33cfde353b766d81cf6d8a7904c2696248eb026ba10fa9814098"
+      },
+      {
+        "batch": "B1046",
+        "audit": "docs/DATE-AND-BRANCH-B1046.json",
+        "active_sha256": "3df00c15b9dbaf330ce46219c40b7621355be560ec922d7cb93f73a4e8560976",
+        "audit_sha256": "6ba381ddc91b726990f815c7511356b04526814ad67f1bb8e5dd125d21af2f0a"
       }
     ]
   },
@@ -4136,5 +4145,6 @@
   "progress_B1042": "B1042独立候选校验器已区分语句选择、末次观察、历日解释、数值输入和各端点应期起点。78条旧夹具逐条同判，12条既有叙例及方法投影不造历日。购牛日不能代宰杀日，冻结后实际发生时间不能倒填事前观察。生产Schema和软件未改。 19个单元测试方法通过。完整启动语按约恢复，未推断触限轮数。",
   "progress_B1043": "B1043复核五例四见证。观梅伤股所在语段、鸡占期限词和枯枝欲伐与实伐有别。庆应牛例同页总数21而断20日内。以日界、起点、含首日和足时长分开检验，后验缺真实发生日仍不可判。",
   "progress_B1044": "B1044固定物、方两卦，枚举十二时数及半、全、倍。五例180种组合中有两组同爻同日数仍双解；五例所用刊本断数本身在模型内各有一解。庆应牛二十日与三爻无联合解，不能靠改午为巳消除。途中行走不足以自动折半。",
-  "progress_B1045": "B1045复核《即座考》序、卷中互见及五例。所断五处有期限，后叙四处有序日，少年只笼统叙应。牛的第二十一日先系购牛。枯枝的限期与第十日可共存，仍不能裁首日、整日时长或换日点。"
+  "progress_B1045": "B1045复核《即座考》序、卷中互见及五例。所断五处有期限，后叙四处有序日，少年只笼统叙应。牛的第二十一日先系购牛。枯枝的限期与第十日可共存，仍不能裁首日、整日时长或换日点。",
+  "progress_B1046": "B1046复核香港天文台2025历表，逐日比较364对相邻日期与亥、子两支。入闰时两项同换可保留下卦，分换可同动爻。在限定的九种年月日和差下，上卦加动爻或下卦加动爻均可辨四格。辨清输入仍不能倒定钟制。"
 }
