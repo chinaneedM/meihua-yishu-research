@@ -1,0 +1,264 @@
+{
+  "schema": "MEIHUA-HISTORICAL-ECLIPSE-TIME-AUDIT-R1",
+  "batch": "B1080",
+  "date": "2026-12-29",
+  "parent_batch": "B1079",
+  "title": "崇祯三年月食预报、实测、历法记数及现代物理时标",
+  "baseline": {
+    "head": "b27ca47d2e27a6d2a6768d6ff9e4c1355ad21e02",
+    "tree": "b9bd80e859e37e3fc4fad1dd9ab2041bb40e9628",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52345014200,
+    "recovery_job": 161897769168,
+    "recovery": "R5 PASS; four P0 open"
+  },
+  "summary": "B1080把崇祯三年十月月食的预报、新星晷实测、后续校勘及现代回算分层。算外1.8925刻等于算内第二刻0.8925刻，距下一刻起点0.1075刻；不等于两刻误差。百刻/96刻条件模型实测初亏至食甚间隔6163.2/6120秒，对比现代UT1 5440.3秒；常量校时不能同时消去两点残差，食甚难定及小刻位置尚不明，不择钟。卷066明确均时修正与地方经差分开。新增5个入口，无新增原页、独立古观测或梅花效验。",
+  "next": "B1081回归梅花主线，以B1078–1080史证准入框架复查古占例原文：优先从现有已核版本及B1060–1077的观梅、牡丹、邻夜扣门、今日动静等记录选取明确事件角色及地点日期时支者，区分叙述中的物理发生时、观察/发问时、起卦取数时与应期，不用应验倒推钟制。若精确时标与独立校准缺失，登记不可识别，推进具体起卦规则证据与版本定位，而非继续发散天文史。日注书影缺口及四P0仍开放，生产软件冻结。",
+  "dependencies": [
+    "B688",
+    "B1078",
+    "B1079"
+  ],
+  "scope": "Historical evidence admission; no divination rule selection; no production change.",
+  "sources": [
+    {
+      "id": "MH-S-2680",
+      "url": "https://daizhige.org/%E5%AD%90%E8%97%8F/%E7%AE%97%E6%B3%95/%E5%B4%87%E7%A5%AF%E5%8E%86%E4%B9%A6/%E5%8D%B7002.html",
+      "locator": "turn930144view0 L424–479；预报三历及算外释例"
+    },
+    {
+      "id": "MH-S-2681",
+      "url": "https://daizhige.org/%E5%AD%90%E8%97%8F/%E7%AE%97%E6%B3%95/%E5%B4%87%E7%A5%AF%E5%8E%86%E4%B9%A6/%E5%8D%B7003.html",
+      "locator": "turn930144view1 L11–68；turn522239view0 L198–224、255–272"
+    },
+    {
+      "id": "MH-S-2682",
+      "url": "https://zh.wikisource.org/wiki/新法算書_(四庫全書本)/卷066",
+      "locator": "turn930144view2 L113–130；turn522239view1 L131–139"
+    },
+    {
+      "id": "MH-S-2683",
+      "url": "https://eclipse.gsfc.nasa.gov/LEcat5/LE1601-1700.html",
+      "locator": "turn465224view1 L207；08741"
+    },
+    {
+      "id": "MH-S-2684",
+      "url": "https://www.eclipsewise.com/lunar/LEprime/1601-1700/LE1630Nov19Pprime.html",
+      "locator": "turn522239view2 L13–19；turn930144view3 L54–69及U4行；DE406、ΔT77.6s"
+    }
+  ],
+  "record_roles": {
+    "forecast": {
+      "source": "MH-S-2680",
+      "issue": "崇祯三年九月二十日题、二十三日奉旨",
+      "note": "月食十月十六日辛酉夜望；大统和回回时刻另列；西法值不是观察值"
+    },
+    "observation": {
+      "source": "MH-S-2681",
+      "issue": "十月十七日具题",
+      "instrument": "新造候时星晷",
+      "place": "京师观象台上下文，非已实测经纬",
+      "first": "寅正一刻九十分算外",
+      "greatest": "卯正初刻七十分算外",
+      "limits": [
+        "食甚难定秒微、持续较久",
+        "阴云及月入地平，复圆未观察",
+        "两器壶漏不同，缺逐点独立值"
+      ]
+    },
+    "calibration": {
+      "source": "MH-S-2681",
+      "issue": "十一月二十四日",
+      "note": "事后校勘三次；子午线及仪器，不能当作同期精确校时"
+    },
+    "convention": {
+      "source": "MH-S-2681",
+      "issue": "十二月初三日",
+      "forecast_completed": 1.8925,
+      "inside_ordinal": 2,
+      "inside_fraction": 0.8925,
+      "bureau_reference_completed": 2,
+      "gap_big_ke": 0.1075,
+      "note": "将监方寅正三刻按奏疏比较语境解为第三刻起点；不把监方预报作实测。后次月食总时长核15大刻=1500分、3小刻=50分及余53.65分，共1603.65分；仅约束该处记数，不推定其他时代刻制或小刻所在。"
+    },
+    "text_method": {
+      "source": "MH-S-2682",
+      "distinction": [
+        "均时加减表解决随日变化",
+        "里差解决本地子午线差，东加西减每度4时分"
+      ],
+      "note": "另见15分一刻及各地经差为舆图估计；1627与1631跨地同食及测星高度作为下一步可用线索，不冒作本轮独立历史观察。"
+    }
+  },
+  "date_binding": {
+    "original_night": "崇祯三年十月十六日辛酉夜望",
+    "report_day": "十月十七日",
+    "modern_event_ut1_date": "1630-11-19 (proleptic Gregorian)",
+    "candidate_local_day": "1630-11-20",
+    "external_conversion_lead": {
+      "url": "https://ctext.org/date.pl?entityid=964437&if=en&month=10&remap=gb&year=g7",
+      "status": "search lead only; direct retrieval failed; no page coverage or verified civil calendar conversion"
+    },
+    "jdn_1630_11_19": 2316728,
+    "sexagenary_zero_based": 57,
+    "limit": "辛酉日期相容、同次月食识别有依据；不能由夜称推通用日界。"
+  },
+  "modern": {
+    "sources": [
+      "MH-S-2683",
+      "MH-S-2684"
+    ],
+    "dependent_catalogues": true,
+    "delta_t_s": 77.6,
+    "longitude_deg_east": 116.4,
+    "longitude_status": "approximate modelling assumption, not historical surveyed longitude",
+    "day_s": 86400,
+    "ephemeris": "EclipseWise DE406 contacts; Swiss Ephemeris 2.10.03 time_equ for equation of time (days × 86400), UT1 Julian days; no claim of independent contact recomputation",
+    "reproduce": "s.julday(1630,11,19,ut1_s/3600,s.GREG_CAL); s.time_equ(jd)*86400; (ut1_s+longitude*240)%86400; LAST=LMT+E",
+    "events": [
+      {
+        "event": "U1",
+        "base_s": 14400,
+        "forecast_completed_ke": 1.8925,
+        "observed_completed_ke": 1.9,
+        "ut1_s": 74937.2,
+        "eot_s": 836.1588073449548,
+        "jd_ut1": 2316728.367328704,
+        "lmt_s": 16473.199999999997,
+        "last_s": 17309.35880734495
+      },
+      {
+        "event": "greatest",
+        "base_s": 21600,
+        "forecast_completed_ke": 0.6794,
+        "observed_completed_ke": 0.7,
+        "ut1_s": 80377.5,
+        "eot_s": 835.2398625831302,
+        "jd_ut1": 2316728.430295139,
+        "lmt_s": 21913.5,
+        "last_s": 22748.73986258313
+      },
+      {
+        "event": "U4",
+        "base_s": 25200,
+        "forecast_completed_ke": 3.5162,
+        "observed_completed_ke": null,
+        "ut1_s": 85823.1,
+        "eot_s": 834.3168019483802,
+        "jd_ut1": 2316728.493322917,
+        "lmt_s": 27359.100000000006,
+        "last_s": 28193.416801948388
+      }
+    ],
+    "ut1_elapsed_s": 5440.3,
+    "apparent_elapsed_s": 5439.381055,
+    "full_partial_duration_s": 10885.9
+  },
+  "conditional_models": {
+    "assumed_branch_centres": "寅正04:00,卯正06:00,辰初07:00; hypothetical equal-hour phase, not universal historical observation",
+    "models": [
+      {
+        "ke_per_day": 100,
+        "big_ke_s": 864,
+        "observation_s": [
+          16041.6,
+          22204.8
+        ],
+        "forecast_to_observation_s": [
+          6.48,
+          17.7984
+        ],
+        "historical_elapsed_s": 6163.2,
+        "residual_vs_ut1_s": 722.9,
+        "residual_vs_apparent_s": 723.818945,
+        "bureau_predicted_gap_s": 92.88,
+        "small_ke_position_sensitivity": {
+          "small_ke_s": 144,
+          "residual_range_if_each_label_has_0_or_1_prior_small_ke_s": [
+            578.9,
+            866.9
+          ],
+          "status": "conditional bound only, placement not resolved"
+        }
+      },
+      {
+        "ke_per_day": 96,
+        "big_ke_s": 900,
+        "observation_s": [
+          16110,
+          22230
+        ],
+        "forecast_to_observation_s": [
+          6.75,
+          18.54
+        ],
+        "historical_elapsed_s": 6120,
+        "residual_vs_ut1_s": 679.7,
+        "residual_vs_apparent_s": 680.618945,
+        "bureau_predicted_gap_s": 96.75,
+        "small_ke_position_sensitivity": null
+      }
+    ],
+    "constant_bias_control": "Shared additive offset cancels in event interval. Neither conditional interval matches modelled physical interval exactly. No error bound on historical phase identification, so not a falsification of true or mean time. For fixed modelled apparent clock, minimum max absolute residual after a free common offset is half absolute relative residual.",
+    "best_constant_bias_max_residual_s": [
+      {
+        "ke_per_day": 100,
+        "vs_ut1_s": 361.45,
+        "vs_apparent_s": 361.909473
+      },
+      {
+        "ke_per_day": 96,
+        "vs_ut1_s": 339.85,
+        "vs_apparent_s": 340.309473
+      }
+    ],
+    "explicit_no_u4_observation": true
+  },
+  "case_gate": {
+    "status": "NOT_IDENTIFIABLE_FOR_MEIHUA",
+    "admitted_as": "historical technical measurement/convention evidence, not independent validation of a casting clock",
+    "missing": [
+      "original printed folio and witness collation",
+      "original official calendar conversion",
+      "independent contemporaneous instrument readings and error bounds",
+      "matched geometric contact vs visual detection uncertainties",
+      "explicit connection between calendar/astronomy and MeiHua casting time"
+    ],
+    "anti_leakage": "Do not choose unit, clock or phase by closeness to a claimed divination outcome."
+  },
+  "question_updates": {
+    "MH-Q-0064": "崇祯三年月食奏疏明确星晷实测与壶漏不一，卷066分别进行加减时表与里差修正；可证历算技术区分，不等于梅花用时规则。两点时间跨度不容常量偏移同时配准，实际误差未知，不择平/真/标准时。",
+    "MH-Q-0065": "算内外同值换算先统一，1.8925刻与第二刻内0.8925同值，距监方下一刻起点0.1075刻；百刻及96刻两条件仍留残差，小刻位置未定。未取得当时双壶漏完整读数。",
+    "MH-Q-0066": "十月十六夜望与次日奏报分列，现代回算UT1为1630-11-19，按假设北京经度转地方日为11-20凌晨；历日夜称与物理地方日不等同。日期换算书影未核，不能据此锁定换日政策。"
+  },
+  "verification": {
+    "script": "scripts/audit-ming-eclipse-time-b1080.py",
+    "checks": 29,
+    "scope": "arithmetic and provenance guards, not independent ephemeris model or historical measurement accuracy"
+  },
+  "ledger": {
+    "new_sources": 5,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 3,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2684,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "limits": [
+    "殆知阁及维基录文，未取得书影；清刊本缺条仅属电子校记",
+    "现代Ctext日期页打开失败，只登记线索",
+    "采用经度116.4°及等时辰中心作为明示条件；100大刻与96刻模型非历史定案",
+    "Swiss Ephemeris仅计算均时差，现代月食物理时标依目录；两目录不可作为独立历史测量",
+    "不新增占例或效验；不改生产软件。"
+  ]
+}

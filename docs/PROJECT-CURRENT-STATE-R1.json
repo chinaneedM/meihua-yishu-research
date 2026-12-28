@@ -2523,9 +2523,12 @@
     "scripts/audit-ming-clock-calibration-b1078.py",
     "docs/HISTORICAL-TIME-INTERVAL-IDENTIFIABILITY-B1079.json",
     "docs/batches/B1079-HISTORICAL-TIME-INTERVAL-IDENTIFIABILITY.md",
-    "scripts/audit-time-interval-identifiability-b1079.py"
+    "scripts/audit-time-interval-identifiability-b1079.py",
+    "docs/MING-LUNAR-ECLIPSE-OBSERVATION-TIME-AUDIT-B1080.json",
+    "docs/batches/B1080-MING-LUNAR-ECLIPSE-OBSERVATION-TIME-AUDIT.md",
+    "scripts/audit-ming-eclipse-time-b1080.py"
   ],
-  "next": "B1079建立历史标签逆像与独立时标的区间判别模型。合成C/M/A固定差，日期、支钟分取9格；D0子时均有两段共7200秒，九格共同交集两段各2007秒。只用正标签和独立时标±120秒，最少2至4条可分各格；全9格最高整秒误差半径196秒。共享误差与支界相位必须联合约束，跨季节合成对照可打破单日混淆。不是历史样本或预测效验。 B1080转回实际历史可判别资料：从B1078崇祯三年十月十七日月食奏疏及B688已列原始记录，寻找明确观测地点、独立校准读数与单位/时界条文，并区分预报、实测、校勘、历日。若独立记录不足，登记不可判别并回梅花古占例的精确时刻来源，不继续扩展纯数学合成题。日注书影缺口及四P0开放，软件冻结。",
+  "next": "B1080把崇祯三年十月月食的预报、新星晷实测、后续校勘及现代回算分层。算外1.8925刻等于算内第二刻0.8925刻，距下一刻起点0.1075刻；不等于两刻误差。百刻/96刻条件模型实测初亏至食甚间隔6163.2/6120秒，对比现代UT1 5440.3秒；常量校时不能同时消去两点残差，食甚难定及小刻位置尚不明，不择钟。卷066明确均时修正与地方经差分开。新增5个入口，无新增原页、独立古观测或梅花效验。 B1081回归梅花主线，以B1078–1080史证准入框架复查古占例原文：优先从现有已核版本及B1060–1077的观梅、牡丹、邻夜扣门、今日动静等记录选取明确事件角色及地点日期时支者，区分叙述中的物理发生时、观察/发问时、起卦取数时与应期，不用应验倒推钟制。若精确时标与独立校准缺失，登记不可识别，推进具体起卦规则证据与版本定位，而非继续发散天文史。日注书影缺口及四P0仍开放，生产软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2611,26 +2614,26 @@
     }
   },
   "last_batch": {
-    "id": "B1079",
-    "kind": "historical_time_interval_identifiability",
-    "public_audit": "docs/HISTORICAL-TIME-INTERVAL-IDENTIFIABILITY-B1079.json",
-    "new_sources": 0,
+    "id": "B1080",
+    "kind": "historical_eclipse_observation_time_audit",
+    "public_audit": "docs/MING-LUNAR-ECLIPSE-OBSERVATION-TIME-AUDIT-B1080.json",
+    "new_sources": 5,
     "updated_sources": 0,
     "new_questions": 0,
-    "updated_questions": 4,
+    "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2679,
+    "source_count_after": 2684,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 54,
-    "ci": "GitHub Actions for exact commit; 54 minimum-cover comparisons plus interval and phase controls."
+    "validation_checks": 29,
+    "ci": "GitHub Actions for exact commit; 29 arithmetic/provenance checks plus registry guard."
   },
   "execution_policy": {
     "version": "R1",
@@ -4432,6 +4435,12 @@
         "audit": "docs/HISTORICAL-TIME-INTERVAL-IDENTIFIABILITY-B1079.json",
         "active_sha256": "c1387b654408a0e9e63b67c4e0c3435bd8b6edffe187d52d5746c7e05630c3e8",
         "audit_sha256": "e9148bd3574016bbc0997281c74939fc2380a7ff7ada61d8663a040b19d152a5"
+      },
+      {
+        "batch": "B1080",
+        "audit": "docs/MING-LUNAR-ECLIPSE-OBSERVATION-TIME-AUDIT-B1080.json",
+        "active_sha256": "1ae1e434c160b574c6610e41b948f2736f0dc5cbba2b384c29a5080fbf2a17fb",
+        "audit_sha256": "ea2ac7f862886dbd9a9862d277212b5404b1d6cf040b0c56f12ef47f3793dbc6"
       }
     ]
   },
@@ -4475,5 +4484,6 @@
   "progress_B1076": "B1076两中文本四例同见：牡丹客问而年月日时入数；今日动静取声调8、5，不加时；老人、少年由占者主动问，人物方位成卦、卯四/午七入爻。夜扣门另为声数加时。反算12时支显示同动爻可有两时，不能从问字或卦象定唯一取时点。日注原页本轮受阻。",
   "progress_B1077": "B1077日注访问仍受阻，按备选复读文明15–21、韩藏37–40共11既有原页。为人占列不同输入支路；外物见于起卦之时、自占观当时触物，动物初生/初置买及静物形成各有参照。声音次数配时、语音按声调或字数、端法加时取爻不混算。首句/末句选择、远程接收时标及真实钟法仍未唯一规定。与B1076五例闭合为中文规则分支参照矩阵，不作新规则或效验验收。",
   "progress_B1078": "B1078查得崇祯三年十一月二十四日定时回奏两电子录文：台官测时互异、三次校勘、太阳/星晷校准与漏壶守时分层；偏针使冬夏午正误差不同。按理想球面几何作两角度单位候选、两种仪器读法及经差对照，不能以近似匹配裁古代刻分。八组事件证据准入表显示古占例缺独立物理时刻，日历标签、钟读与入数仍不可合并。",
-  "progress_B1079": "B1079建立历史标签逆像与独立时标的区间判别模型。合成C/M/A固定差，日期、支钟分取9格；D0子时均有两段共7200秒，九格共同交集两段各2007秒。只用正标签和独立时标±120秒，最少2至4条可分各格；全9格最高整秒误差半径196秒。共享误差与支界相位必须联合约束，跨季节合成对照可打破单日混淆。不是历史样本或预测效验。"
+  "progress_B1079": "B1079建立历史标签逆像与独立时标的区间判别模型。合成C/M/A固定差，日期、支钟分取9格；D0子时均有两段共7200秒，九格共同交集两段各2007秒。只用正标签和独立时标±120秒，最少2至4条可分各格；全9格最高整秒误差半径196秒。共享误差与支界相位必须联合约束，跨季节合成对照可打破单日混淆。不是历史样本或预测效验。",
+  "progress_B1080": "B1080把崇祯三年十月月食的预报、新星晷实测、后续校勘及现代回算分层。算外1.8925刻等于算内第二刻0.8925刻，距下一刻起点0.1075刻；不等于两刻误差。百刻/96刻条件模型实测初亏至食甚间隔6163.2/6120秒，对比现代UT1 5440.3秒；常量校时不能同时消去两点残差，食甚难定及小刻位置尚不明，不择钟。卷066明确均时修正与地方经差分开。新增5个入口，无新增原页、独立古观测或梅花效验。"
 }

@@ -85,3 +85,5 @@ jobs:
         run: python3 scripts/audit-ming-clock-calibration-b1078.py
       - name: Check B1079 inverse time intervals and shared error controls
         run: python3 scripts/audit-time-interval-identifiability-b1079.py
+      - name: Check B1080 historical eclipse observation and time notation
+        run: python3 scripts/audit-ming-eclipse-time-b1080.py
