@@ -63,3 +63,5 @@ jobs:
         run: python3 scripts/audit-waiting-counts-b1066.py
       - name: Check B1067 written requests, tone arithmetic and time roles
         run: python3 scripts/audit-written-request-b1067.py
+      - name: Check B1068 guest chronology and separate consultation dates
+        run: python3 scripts/audit-returning-guest-b1068.py
