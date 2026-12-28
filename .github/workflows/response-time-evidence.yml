@@ -49,3 +49,5 @@ jobs:
         run: python3 scripts/audit-engishiki-hour-names-b1059.py
       - name: Check B1060 hour-only lower trigrams and local hour names
         run: python3 scripts/audit-hour-only-b1060.py
+      - name: Check B1061 Japanese clock-name source and inserted note
+        run: python3 scripts/audit-bunrui-insert-b1061.py

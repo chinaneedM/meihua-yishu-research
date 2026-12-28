@@ -2467,9 +2467,12 @@
     "scripts/audit-engishiki-hour-names-b1059.py",
     "docs/HOUR-ONLY-AND-HOUR-NAMES-B1060.json",
     "docs/batches/B1060-HOUR-ONLY-AND-HOUR-NAMES.md",
-    "scripts/audit-hour-only-b1060.py"
+    "scripts/audit-hour-only-b1060.py",
+    "docs/BUNRUI-AND-THE-INSERT-B1061.json",
+    "docs/batches/B1061-BUNRUI-AND-THE-INSERT.md",
+    "scripts/audit-bunrui-insert-b1061.py"
   ],
-  "next": "B1060《評註》12时数独定下与15时名取数分读。二者叠用酉六仍得解，却是二动，印本解上明列总三十。套巳四独下反得屯二之节。只看卦名会混淆方法和本变方向。次支与加一只在按支序亥跨子且日期固定时有下卦差别，属条件测试。 B1061核《分類故事要語》正德刊本卷一辨击钟数和宫内厅夹纸的异同。只解决巳四的时名解释、河洛与纳音引文边界及是否明确入卦。若无新的取数句则收束此线，B1062回到梅花同刻三家，分开加姓画、加时数和换支。",
+  "next": "B1061正德四年金泽藏本图28–29与庆安本夹纸从鼻图、钟鼓问答到十二支图同序。卷一列河洛一说及纳音等解释。九倍个位与位次补十等价，仍只支持时名，未载巳四入卦。报时引文线到此收束。 B1062回梅花同刻三宅。接B963，补读韩藏H54末–55前三宅加姓规则及文明W95–96，复核王田韩取数能否用单改时或下卦替代。区分冠葬一姓、婚二姓与体用两家，不擅填画数或上下。续以谚解两造同问对验。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2555,25 +2558,26 @@
     }
   },
   "last_batch": {
-    "id": "B1060",
-    "kind": "hour_only_and_names",
-    "public_audit": "docs/HOUR-ONLY-AND-HOUR-NAMES-B1060.json",
-    "new_sources": 0,
+    "id": "B1061",
+    "kind": "bunrui_clock_names",
+    "public_audit": "docs/BUNRUI-AND-THE-INSERT-B1061.json",
+    "new_sources": 1,
     "updated_sources": 2,
     "new_questions": 0,
     "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 2,
+    "new_page_coverage": 4,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2674,
+    "source_count_after": 2675,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 904,
+    "new_contextual_facsimiles": 1,
+    "validation_checks": 70,
     "ci": "GitHub Actions for this exact commit. See audit for local scope."
   },
   "execution_policy": {
@@ -2585,7 +2589,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B1060《評註》12时数独定下与15时名取数分读。二者叠用酉六仍得解，却是二动，印本解上明列总三十。套巳四独下反得屯二之节。只看卦名会混淆方法和本变方向。次支与加一只在按支序亥跨子且日期固定时有下卦差别，属条件测试。 B1061核《分類故事要語》正德刊本卷一辨击钟数和宫内厅夹纸的异同。只解决巳四的时名解释、河洛与纳音引文边界及是否明确入卦。若无新的取数句则收束此线，B1062回到梅花同刻三家，分开加姓画、加时数和换支。",
+    "current_research_anchor": "B1061正德四年金泽藏本图28–29与庆安本夹纸从鼻图、钟鼓问答到十二支图同序。卷一列河洛一说及纳音等解释。九倍个位与位次补十等价，仍只支持时名，未载巳四入卦。报时引文线到此收束。 B1062回梅花同刻三宅。接B963，补读韩藏H54末–55前三宅加姓规则及文明W95–96，复核王田韩取数能否用单改时或下卦替代。区分冠葬一姓、婚二姓与体用两家，不擅填画数或上下。续以谚解两造同问对验。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -4262,6 +4266,12 @@
         "audit": "docs/HOUR-ONLY-AND-HOUR-NAMES-B1060.json",
         "active_sha256": "be349eb63c2c70f92782cacd70383914b48904beb9c8ae994b137de5694a10b9",
         "audit_sha256": "8293db3c22de6a83136a4fc53aefa9bc6bdaa23495562762c48dd0d74d263bae"
+      },
+      {
+        "batch": "B1061",
+        "audit": "docs/BUNRUI-AND-THE-INSERT-B1061.json",
+        "active_sha256": "8ba8198a9389ca0085e14647319f5eb52f7063f4153ffa94e845ca93cabb558e",
+        "audit_sha256": "535a638224275e5f389581e8388ec2f63dcdba342bf78f6ea7bab5f3a8d80065"
       }
     ]
   },
@@ -4286,5 +4296,6 @@
   "progress_B1057": "B1057对读六本椅枕。T、K、N置椅四项并不等于椅底也有时。S三处有时而无实值。Y67日下疑时。T20注明解重四为十四，T22另有节二复算提示，不能把枕破日径填为起制日或占银日。",
   "progress_B1058": "B1058东北T22左与韩国藏本R42的节二注相应。固定卯四、四月、十四日，用总数取爻，时数1至12仅四合。时差须余八为四，换年月日也救不了六。降为上下卦数取爻则十二也合。巳四可解释局部，七项有辨别力的旧算均取支序，不作通则。",
   "progress_B1059": "B1059对校延喜式两刊本，门鼓等二度各十二下、诸时鼓九至四、钟依刻数分条。谚解另栏九倍数取个位恰合十二时鼓数，昼夜五十四不能按逐时击数求和。夹纸另谈河洛与纳音，未定抄年。和钟双标支持时名，仍不判占法。",
-  "progress_B1060": "B1060《評註》12时数独定下与15时名取数分读。二者叠用酉六仍得解，却是二动，印本解上明列总三十。套巳四独下反得屯二之节。只看卦名会混淆方法和本变方向。次支与加一只在按支序亥跨子且日期固定时有下卦差别，属条件测试。"
+  "progress_B1060": "B1060《評註》12时数独定下与15时名取数分读。二者叠用酉六仍得解，却是二动，印本解上明列总三十。套巳四独下反得屯二之节。只看卦名会混淆方法和本变方向。次支与加一只在按支序亥跨子且日期固定时有下卦差别，属条件测试。",
+  "progress_B1061": "B1061正德四年金泽藏本图28–29与庆安本夹纸从鼻图、钟鼓问答到十二支图同序。卷一列河洛一说及纳音等解释。九倍个位与位次补十等价，仍只支持时名，未载巳四入卦。报时引文线到此收束。"
 }
