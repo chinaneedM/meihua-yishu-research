@@ -2506,9 +2506,12 @@
     "scripts/audit-news-waiting-b1072.py",
     "docs/REQUEST-HOUR-AND-DEPARTURE-B1073.json",
     "docs/batches/B1073-REQUEST-HOUR-AND-DEPARTURE.md",
-    "scripts/audit-request-hour-b1073.py"
+    "scripts/audit-request-hour-b1073.py",
+    "docs/STATIC-YEAR-IMAGE-COLLATION-B1074.json",
+    "docs/batches/B1074-STATIC-YEAR-IMAGE-COLLATION.md",
+    "scripts/audit-static-year-variant-b1074.py"
   ],
-  "next": "B1073 《掌中指南》来问一代例五处同见午时人来、加午七及此爻生人。出行例三处同见申九，未交代启程时。已知和数时泰卦不辨子与申，原文九才定申。年月日数未知时，192个可达卦爻中96个对应两个时支。 B1074回中文静占。核韩藏第二册图51、文明本93的全卦后年字及上下文，另核日文注本；区分静占旺衰年月日、发问时间和排卦加时。再以同册起屋三姓例检验所问时间与来问时间可否等同。",
+  "next": "B1074 韩藏第二文件51实作全卦月日，文明本93作全卦年月日。B857–858无年读法首获本链原页对证，识典与韩藏底本关系未证。M13按本分记，月日为共同明文，未授权年干、年支、纳音或加时。 B1075续核B857–858第二处王宅二十七或二十二。联读韩藏54至57和文明95至98，校以此年月日時的此、起屋时与来问时，检验年数是否由卦数明算。再回中文客问与反向发问的时数角色。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2594,16 +2597,16 @@
     }
   },
   "last_batch": {
-    "id": "B1073",
-    "kind": "request_hour_and_departure",
-    "public_audit": "docs/REQUEST-HOUR-AND-DEPARTURE-B1073.json",
+    "id": "B1074",
+    "kind": "static_year_image_collation",
+    "public_audit": "docs/STATIC-YEAR-IMAGE-COLLATION-B1074.json",
     "new_sources": 0,
-    "updated_sources": 6,
+    "updated_sources": 5,
     "new_questions": 0,
     "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 0,
+    "new_page_coverage": 3,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
@@ -2612,7 +2615,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 82,
+    "validation_checks": 53,
     "ci": "GitHub Actions for this exact commit. See audit for local scope."
   },
   "execution_policy": {
@@ -2624,7 +2627,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B1073 《掌中指南》来问一代例五处同见午时人来、加午七及此爻生人。出行例三处同见申九，未交代启程时。已知和数时泰卦不辨子与申，原文九才定申。年月日数未知时，192个可达卦爻中96个对应两个时支。 B1074回中文静占。核韩藏第二册图51、文明本93的全卦后年字及上下文，另核日文注本；区分静占旺衰年月日、发问时间和排卦加时。再以同册起屋三姓例检验所问时间与来问时间可否等同。",
+    "current_research_anchor": "B1074 韩藏第二文件51实作全卦月日，文明本93作全卦年月日。B857–858无年读法首获本链原页对证，识典与韩藏底本关系未证。M13按本分记，月日为共同明文，未授权年干、年支、纳音或加时。 B1075续核B857–858第二处王宅二十七或二十二。联读韩藏54至57和文明95至98，校以此年月日時的此、起屋时与来问时，检验年数是否由卦数明算。再回中文客问与反向发问的时数角色。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -4379,6 +4382,12 @@
         "audit": "docs/REQUEST-HOUR-AND-DEPARTURE-B1073.json",
         "active_sha256": "632a637361744262f7e68362af4340f66d474f6874684589e709593516101efd",
         "audit_sha256": "79f15b5bacac17bc81476c72375edebfb655aebe86e965e3e7f4c0109ddaa620"
+      },
+      {
+        "batch": "B1074",
+        "audit": "docs/STATIC-YEAR-IMAGE-COLLATION-B1074.json",
+        "active_sha256": "8f0ca47b028443974b0454331038be71e68e10e8cfb4904ff6518b2ffc1cba15",
+        "audit_sha256": "168477d1bfad34c55ebb3ad5eb88180f0c58040e4ac96f190835bf673ac9a6b0"
       }
     ]
   },
@@ -4416,5 +4425,6 @@
   "progress_B1070": "B1070 CADAL本卷六仍作应动克世即来，动金候日仅一字。日书又一法和天玄赋题后两句可落在同一结构。按单动本爻的六十四卦有16例，除去兼世官鬼者仍12。巽三的应酉克世卯提供不依赖特殊卦身取法的反例。",
   "progress_B1071": "B1071 对读《掌中指南》宽延两藏与明治本。三处均存动克对句和全部五组归日，方向与中文即来相合。《即座考》改见应动克世不归，未见单列世动克应句。连续漏读可以模拟，成因未定。",
   "progress_B1072": "B1072 宽延系音信题同刻長，明治下作艮。发意、在途与到达分属条件。消息体用与上下动位在384种单动结构中有192种给出相反的有无。固定年月日和24，巳午同时换法可完全反向，不能用未固定的方法反推时支。",
-  "progress_B1073": "B1073 《掌中指南》来问一代例五处同见午时人来、加午七及此爻生人。出行例三处同见申九，未交代启程时。已知和数时泰卦不辨子与申，原文九才定申。年月日数未知时，192个可达卦爻中96个对应两个时支。"
+  "progress_B1073": "B1073 《掌中指南》来问一代例五处同见午时人来、加午七及此爻生人。出行例三处同见申九，未交代启程时。已知和数时泰卦不辨子与申，原文九才定申。年月日数未知时，192个可达卦爻中96个对应两个时支。",
+  "progress_B1074": "B1074 韩藏第二文件51实作全卦月日，文明本93作全卦年月日。B857–858无年读法首获本链原页对证，识典与韩藏底本关系未证。M13按本分记，月日为共同明文，未授权年干、年支、纳音或加时。"
 }
