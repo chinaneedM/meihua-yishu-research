@@ -2461,9 +2461,12 @@
     "scripts/audit-chair-pillow-b1057.py",
     "docs/SI-HOUR-AND-JIE-B1058.json",
     "docs/batches/B1058-SI-HOUR-AND-JIE.md",
-    "scripts/audit-si-hour-jie-b1058.py"
+    "scripts/audit-si-hour-jie-b1058.py",
+    "docs/ENGISHIKI-AND-HOUR-NAMES-B1059.json",
+    "docs/batches/B1059-ENGISHIKI-AND-HOUR-NAMES.md",
+    "scripts/audit-engishiki-hour-names-b1059.py"
   ],
-  "next": "B1058东北T22左与韩国藏本R42的节二注相应。固定卯四、四月、十四日，用总数取爻，时数1至12仅四合。时差须余八为四，换年月日也救不了六。降为上下卦数取爻则十二也合。巳四可解释局部，七项有辨别力的旧算均取支序，不作通则。 B1059核T38所引《延喜式》卷十六阴阳寮原条，分诸时击鼓、门鼓与钟依刻数。与江户馆藏时计双重标记对照。核T38钟数连续值与昼夜五十四的条件，回到巳四能支持何种时数，禁止把报时直接当起卦法。",
+  "next": "B1059对校延喜式两刊本，门鼓等二度各十二下、诸时鼓九至四、钟依刻数分条。谚解另栏九倍数取个位恰合十二时鼓数，昼夜五十四不能按逐时击数求和。夹纸另谈河洛与纳音，未定抄年。和钟双标支持时名，仍不判占法。 B1060核东北与早稻田《梅花易評註》12、15–16、22的例、评、异说。区分只取时数作下、以时名代顺数、同刻多事取次支。固定节二与评注正例做交叉反查，勿把评者记录的秘传视为赞同或历史实测。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2549,25 +2552,26 @@
     }
   },
   "last_batch": {
-    "id": "B1058",
-    "kind": "si_hour_jie_inverse",
-    "public_audit": "docs/SI-HOUR-AND-JIE-B1058.json",
-    "new_sources": 0,
-    "updated_sources": 2,
+    "id": "B1059",
+    "kind": "engishiki_hour_names",
+    "public_audit": "docs/ENGISHIKI-AND-HOUR-NAMES-B1059.json",
+    "new_sources": 5,
+    "updated_sources": 1,
     "new_questions": 0,
-    "updated_questions": 3,
+    "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 9,
+    "new_page_coverage": 5,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2669,
+    "source_count_after": 2674,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 954,
+    "new_contextual_facsimiles": 2,
+    "validation_checks": 119,
     "ci": "GitHub Actions for this exact commit. See audit for local scope."
   },
   "execution_policy": {
@@ -2579,7 +2583,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B1058东北T22左与韩国藏本R42的节二注相应。固定卯四、四月、十四日，用总数取爻，时数1至12仅四合。时差须余八为四，换年月日也救不了六。降为上下卦数取爻则十二也合。巳四可解释局部，七项有辨别力的旧算均取支序，不作通则。 B1059核T38所引《延喜式》卷十六阴阳寮原条，分诸时击鼓、门鼓与钟依刻数。与江户馆藏时计双重标记对照。核T38钟数连续值与昼夜五十四的条件，回到巳四能支持何种时数，禁止把报时直接当起卦法。",
+    "current_research_anchor": "B1059对校延喜式两刊本，门鼓等二度各十二下、诸时鼓九至四、钟依刻数分条。谚解另栏九倍数取个位恰合十二时鼓数，昼夜五十四不能按逐时击数求和。夹纸另谈河洛与纳音，未定抄年。和钟双标支持时名，仍不判占法。 B1060核东北与早稻田《梅花易評註》12、15–16、22的例、评、异说。区分只取时数作下、以时名代顺数、同刻多事取次支。固定节二与评注正例做交叉反查，勿把评者记录的秘传视为赞同或历史实测。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -4244,6 +4248,12 @@
         "audit": "docs/SI-HOUR-AND-JIE-B1058.json",
         "active_sha256": "fbfe54fb1ca09e78d3a92d9631fc31950658fd9db2071ba7ce11875fdfa7cc20",
         "audit_sha256": "c7e043b59a8265b7fd01ab74fb31f7c835157a976a73a52c846368591c43f014"
+      },
+      {
+        "batch": "B1059",
+        "audit": "docs/ENGISHIKI-AND-HOUR-NAMES-B1059.json",
+        "active_sha256": "dc599edc50747ae12533490a9e28870fab633a65ea60410696c097c7811f6618",
+        "audit_sha256": "3bae00e523daacf40cdd9a1abada0dce48ae620853817fd19c154b58e6ae3281"
       }
     ]
   },
@@ -4266,5 +4276,6 @@
   "progress_B1055": "B1055核《谚解》《评注》《即座考》图文。《谚解》小注分器物初来、作成，例解分无故与不动。《即座考》按地所、他购房、自建房、器具、树木分取。以B851同盘条件验证三事件异时仍可同盘。T55上注须追《伊洛渊源录》。",
   "progress_B1056": "B1056核上蔡语录上下篇、二程外书及三种伊洛渊源录。指屋条的起时是所知过去，坏期属另一端。谚解所增时字在坏期，不能反推起时输入。近事和加倍法在上蔡下篇另条，不作指屋算法，未证梅花作者。",
   "progress_B1057": "B1057对读六本椅枕。T、K、N置椅四项并不等于椅底也有时。S三处有时而无实值。Y67日下疑时。T20注明解重四为十四，T22另有节二复算提示，不能把枕破日径填为起制日或占银日。",
-  "progress_B1058": "B1058东北T22左与韩国藏本R42的节二注相应。固定卯四、四月、十四日，用总数取爻，时数1至12仅四合。时差须余八为四，换年月日也救不了六。降为上下卦数取爻则十二也合。巳四可解释局部，七项有辨别力的旧算均取支序，不作通则。"
+  "progress_B1058": "B1058东北T22左与韩国藏本R42的节二注相应。固定卯四、四月、十四日，用总数取爻，时数1至12仅四合。时差须余八为四，换年月日也救不了六。降为上下卦数取爻则十二也合。巳四可解释局部，七项有辨别力的旧算均取支序，不作通则。",
+  "progress_B1059": "B1059对校延喜式两刊本，门鼓等二度各十二下、诸时鼓九至四、钟依刻数分条。谚解另栏九倍数取个位恰合十二时鼓数，昼夜五十四不能按逐时击数求和。夹纸另谈河洛与纳音，未定抄年。和钟双标支持时名，仍不判占法。"
 }
