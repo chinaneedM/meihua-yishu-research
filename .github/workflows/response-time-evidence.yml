@@ -29,3 +29,5 @@ jobs:
         run: python3 scripts/audit-apparent-clock-b1048.py
       - name: Check B1049 historical hour labels and competing cutoffs
         run: python3 scripts/audit-hour-labels-b1049.py
+      - name: Check B1050 water-clock units, variants and the winter example
+        run: python3 scripts/audit-song-water-clock-b1050.py

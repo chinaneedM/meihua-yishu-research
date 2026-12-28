@@ -2434,9 +2434,12 @@
     "scripts/audit-apparent-clock-b1048.py",
     "docs/HOUR-LABELS-B1049.json",
     "docs/batches/B1049-HOUR-LABELS.md",
-    "scripts/audit-hour-labels-b1049.py"
+    "scripts/audit-hour-labels-b1049.py",
+    "docs/SONG-WATER-CLOCK-B1050.json",
+    "docs/batches/B1050-SONG-WATER-CLOCK.md",
+    "scripts/audit-song-water-clock-b1050.py"
   ],
-  "next": "B1049核内阁记录局1891年汇编印50–51时刻表及《即座考》6图。酉半刻与十九点取酉相合。等分模型只凭书内点值，60个整分支界尚可能，B1048五时点只在其中14个能区分三种支钟。即使逐分钟全看，分界相位与钟差仍可相抵。 B1050回到MH-Q-0065，定向核五代时正、时初与宋皇祐漏刻改正。复查《宋史》原文图版及平行文献，分别标注主张者、上言与是否施行。比较时名平移、刻数调整、报时执行，给出可影响梅花时支取数的条件，避免从后世制度反填宋人或梅花传本。",
+  "next": "B1050复核后晋司天台奏议、马重绩传、《玉海》及《宋史》两卷。重取四库本，对读明刊修本。分清批复、装置安放、进牌、击鼓、时初与时正。皇祐条分母有六与一形之别，按百刻及冬至表辨读，不改原图。未据制度改梅花时数。 B1051对两部《宋史》卷七十六的皇祐漏刻表逐气查核。自冬至至大雪，读昼夜分刻、日出入支名与初正、后列日数或改箭小注。以昼夜合百、对称及日长差独立复算，遇差保留图读与候选。检验以时正或时初为落点是否能分辨，勿将表值等同实测或地方梅花实践。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2522,26 +2525,26 @@
     }
   },
   "last_batch": {
-    "id": "B1049",
-    "kind": "hour_names_and_cutoffs",
-    "public_audit": "docs/HOUR-LABELS-B1049.json",
-    "new_sources": 1,
-    "updated_sources": 0,
+    "id": "B1050",
+    "kind": "historical_timekeeping",
+    "public_audit": "docs/SONG-WATER-CLOCK-B1050.json",
+    "new_sources": 4,
+    "updated_sources": 4,
     "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 1,
+    "new_page_coverage": 10,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2660,
+    "source_count_after": 2664,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "new_contextual_facsimiles": 1,
-    "validation_checks": 387,
+    "new_contextual_facsimiles": 2,
+    "validation_checks": 38,
     "ci": "GitHub Actions for this exact commit. See audit for local scope."
   },
   "execution_policy": {
@@ -2553,7 +2556,7 @@
     "checkpoint_minutes_are_turn_deadlines": false,
     "sample_count_is_execution_gate": false,
     "current_research_task_source": "last_batch.public_audit.next",
-    "current_research_anchor": "B1049核内阁记录局1891年汇编印50–51时刻表及《即座考》6图。酉半刻与十九点取酉相合。等分模型只凭书内点值，60个整分支界尚可能，B1048五时点只在其中14个能区分三种支钟。即使逐分钟全看，分界相位与钟差仍可相抵。 B1050回到MH-Q-0065，定向核五代时正、时初与宋皇祐漏刻改正。复查《宋史》原文图版及平行文献，分别标注主张者、上言与是否施行。比较时名平移、刻数调整、报时执行，给出可影响梅花时支取数的条件，避免从后世制度反填宋人或梅花传本。",
+    "current_research_anchor": "B1050复核后晋司天台奏议、马重绩传、《玉海》及《宋史》两卷。重取四库本，对读明刊修本。分清批复、装置安放、进牌、击鼓、时初与时正。皇祐条分母有六与一形之别，按百刻及冬至表辨读，不改原图。未据制度改梅花时数。 B1051对两部《宋史》卷七十六的皇祐漏刻表逐气查核。自冬至至大雪，读昼夜分刻、日出入支名与初正、后列日数或改箭小注。以昼夜合百、对称及日长差独立复算，遇差保留图读与候选。检验以时正或时初为落点是否能分辨，勿将表值等同实测或地方梅花实践。",
     "preserve_historical_next": true,
     "delivery_scope": "research_work_package_no_software_or_predictive_acceptance"
   },
@@ -4164,6 +4167,12 @@
         "audit": "docs/HOUR-LABELS-B1049.json",
         "active_sha256": "d8d4f11f8fa4e93e4a33e95e1a1c0d3b669898031d4d1ef0eb003b1714291275",
         "audit_sha256": "787c946a947d90feada289c4da680e9e9a23b0f57b3c07732952a30faf1c4230"
+      },
+      {
+        "batch": "B1050",
+        "audit": "docs/SONG-WATER-CLOCK-B1050.json",
+        "active_sha256": "d821e18dc6fb0749e6e4c0f761fa18f7a6eae7e5dde472d6cff4eaaa4498e52d",
+        "audit_sha256": "b19888cd9b381c5c54f8107990963d8723cfba96fb41ec8ddd97edd7d7789b1d"
       }
     ]
   },
@@ -4177,5 +4186,6 @@
   "progress_B1046": "B1046复核香港天文台2025历表，逐日比较364对相邻日期与亥、子两支。入闰时两项同换可保留下卦，分换可同动爻。在限定的九种年月日和差下，上卦加动爻或下卦加动爻均可辨四格。辨清输入仍不能倒定钟制。",
   "progress_B1047": "B1047以东经115度入闰前夜作合成测试。标准时和仅取经差的地方平时，若取日与取支用同一钟，四套规则最少两张盘可分。若允许分别选钟，八套规则最少三张盘。另核时间误差和跨午夜丢失日期的反例。",
   "progress_B1048": "B1048以日本国立天文台七月均时差和IERS B451最终资料校对时标。入闰前夜三钟同取的六套规则最少三点，分取的十八套最少五点。给定压力范围，整分钟方案容许的共同时间误差半径最大179秒，改整秒可到194秒。仅为规则识别。",
-  "progress_B1049": "B1049核内阁记录局1891年汇编印50–51时刻表及《即座考》6图。酉半刻与十九点取酉相合。等分模型只凭书内点值，60个整分支界尚可能，B1048五时点只在其中14个能区分三种支钟。即使逐分钟全看，分界相位与钟差仍可相抵。"
+  "progress_B1049": "B1049核内阁记录局1891年汇编印50–51时刻表及《即座考》6图。酉半刻与十九点取酉相合。等分模型只凭书内点值，60个整分支界尚可能，B1048五时点只在其中14个能区分三种支钟。即使逐分钟全看，分界相位与钟差仍可相抵。",
+  "progress_B1050": "B1050复核后晋司天台奏议、马重绩传、《玉海》及《宋史》两卷。重取四库本，对读明刊修本。分清批复、装置安放、进牌、击鼓、时初与时正。皇祐条分母有六与一形之别，按百刻及冬至表辨读，不改原图。未据制度改梅花时数。"
 }
