@@ -1,0 +1,312 @@
+{
+  "schema": "MH-SONG-LOCAL-TIME-SIGNALS-AND-DIVINATION-DATE-B1132-V1",
+  "batch": "B1132",
+  "date": "2026-12-29",
+  "parent_batch": "B1131",
+  "title": "地方漏刻、公共报时与历史筮例的时间角色",
+  "baseline": {
+    "head": "f2c0c068877852982135937db982a83a53eb6ac5",
+    "tree": "39bbd78f4649f4d493b1db7c6d0601aa2719fdda",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52493876345,
+    "recovery_job": 162398578599,
+    "recovery": "同HEAD R5 startup及transition PASS；本地Git DNS不可达；启动回执P0与当前任务已读"
+  },
+  "summary": "B1132 地方漏刻、公共信号与占例时间角色：欧阳修《归田录》州郡使用旁证；《姑苏志》页399与正德录文对照，宋平江绍兴十九年（1149）始作刻漏，日晡、申、黄昏、四更和三点信号分层，元大德重建设备另期；旧《吴郡志》该条只明建楼题额，未列刻漏。《永乐大典》引莆阳、瑞州、岳州1171重建1172署记、广德谯楼记，地方器用与制度非一；桂林尹穑记黎新解之姤及立春甲子复门建议，清《临桂县志》同文，三爻差分，建议日期非占时，不归梅花单动爻例。新增6来源，Q0064/0065开放；历史目标原页0，不裁时基、精度、效验或软件。",
+  "next": "B1133 转入P0可定位历史占例时间角色：优先从桂林尹穑《复谯门记》同文其他可靠传本、地方金石目录追原碑并核绍兴五/六年、立春甲子是择日还是实际复门日期，寻找独立日序证据；解之姤只作易占比较，不归梅花。同步筛查梅花传统例中年月日、时支、事件日期、叙事署日、应期角色及版本原页可达性，若无起卦独立绝对时刻则保留候选，不以推算结果作史证；维持软件冻结。",
+  "prior": [
+    "docs/SONG-WATER-CLOCK-NOON-AND-LOCAL-PRACTICE-B1131.json",
+    "docs/SONG-WATER-CLOCK-B1050.json",
+    "MH-S-0973",
+    "MH-S-0075",
+    "MH-S-0901"
+  ],
+  "evidence": {
+    "new_sources": [
+      {
+        "id": "MH-S-2844",
+        "locator": "turn235212search2；turn873871view1，欧阳修卷下燕龙图条"
+      },
+      {
+        "id": "MH-S-2845",
+        "locator": "turn508220view0 L103–120；索引页399；图像点击 turn873871view2 失败"
+      },
+      {
+        "id": "MH-S-2846",
+        "locator": "turn508220view1 L13–15"
+      },
+      {
+        "id": "MH-S-2847",
+        "locator": "turn873871view0 L130–138；turn385129view0 L208–260；turn683212view0目录27页，PDF turn385129view1不可达"
+      },
+      {
+        "id": "MH-S-2848",
+        "locator": "turn527894search4；turn517413view1 L122以下；两PDF提取层 turn702581view0/1，截图 turn865396view0/1 失败"
+      },
+      {
+        "id": "MH-S-2849",
+        "locator": "turn517413view0/2 L45，turn527894search0"
+      }
+    ],
+    "old_source_recheck": [
+      {
+        "id": "MH-S-0973",
+        "locator": "turn203206search8/6"
+      },
+      {
+        "id": "MH-S-0075",
+        "locator": "turn592777search7"
+      }
+    ],
+    "unavailable": [
+      {
+        "target": "姑苏志399影像",
+        "ref": "turn873871view2"
+      },
+      {
+        "target": "永乐大典3525 PDF",
+        "ref": "turn385129view1"
+      },
+      {
+        "target": "周必大集第9册PDF零基110",
+        "ref": "turn865396view0"
+      },
+      {
+        "target": "周必大集第12册PDF零基3",
+        "ref": "turn865396view1"
+      }
+    ],
+    "governance_note": "本轮一次精确问题提取误保留progress_B历史键导致工具输出截断，随即停止宽回显，按ID只取必要字段并核R5回执；不声称用户自报单轮触限、平台稳定或逐历史语义重审。"
+  },
+  "findings": [
+    "重核旧MH-S-0973《吴郡志》卷六，绍兴二、三年建楼、二十年题额与明《姑苏志》相合；旧书该条未述十九年刻漏，不能把缺文当反证，也不将后出方志内容提前到宋代原文。旧宋史卷76皇祐纠偏研究见B1050–1053，另参旧MH-S-0075/0901；本轮重获点校录文但不重计其既有图验。皇祐改进官方水势与时辰初正传报，非燕肃地方日影校准同一工程，不能证明所有地区同步。",
+    "姑苏志所载日晡小引、申时换牌、黄昏鼓角、四更奏角、三点再发至五更；名义时段、自然时称、信号序列、号角与鼓分工并存。四更三点语序暂依录文，不将其映射到现代时钟；元大德重建设备列表另期，未核真实服务范围。无普通占者实际听报的日志。",
+    "岳州王枢记乾道六年来守、次年夏旱后重建谯门并置新莲花漏，乾道八年正月庚辰署记，落成报道的精确性评价不是计时误差观测。莆阳绍兴六年重建配置更漏鼓角、瑞州谯门铜壶玉漏与鼓角及多次兵毁，分别为后出汇编转引地方志，不据此定均已连续使用或共同数制。未找到燕肃刻石原碑。",
+    "桂林尹穑记绍兴五年来帅、六年正月一日署记，黎新筮得解之姤，立春甲子日为复门建议，天气应验为同一叙述者的后验记载而非独立验证；临桂县志同文传录。占时、起卦地点精确坐标、输入取数和方法均未明，不能用建议日期倒推起卦。以通常自初爻至上爻二进制卦象，解010100、姤011111，差三、五、上爻，不符合单一动爻直接变卦；不是对全部易占法的排除，也不据此为梅花正例。",
+    "本轮未获得青箱杂记、事林广记、四明志目标原页；青箱/事林重搜无新目标原页入口，四明志保留B1130–B1131已记录的访问限制，未重复失败PDF。另获永乐大典27页目录，原PDF点击不可达；姑苏志图像、周必大两PDF指定页截图不可达，仅保留录文。"
+  ],
+  "synthetic": {
+    "year_labels": {
+      "shaoxing_2": 1132,
+      "shaoxing_3": 1133,
+      "shaoxing_19": 1149,
+      "shaoxing_20": 1150,
+      "qiandao_6": 1170,
+      "qiandao_7": 1171,
+      "qiandao_8": 1172,
+      "dade_5": 1301
+    },
+    "scope": "公元年份仅为年号年序对应，不是公历日或实测时间。卦象底到顶编码，阴0阳1；异或为形式核验。",
+    "hexagram": {
+      "jie": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "gou": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "changed_lines": [
+        3,
+        5,
+        6
+      ],
+      "one_moving_line_compatible": false
+    },
+    "time_roles": {
+      "cast_date": null,
+      "cast_hour": null,
+      "recommended_action_date": "立春甲子日",
+      "narrative_signature": "绍兴六年正月一日",
+      "method": null,
+      "independent_outcome": false
+    },
+    "layers": [
+      "制度",
+      "设备",
+      "校准",
+      "传报",
+      "接收",
+      "起卦"
+    ]
+  },
+  "entries": [
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/SONG-LOCAL-TIME-SIGNALS-AND-DIVINATION-DATE-B1132.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2844",
+      "title": "归田录四库本卷下·燕龙图条",
+      "url": "https://zh.wikisource.org/zh-hans/歸田錄_(四庫全書本)/卷下",
+      "locator": "turn235212search2；turn873871view1，欧阳修卷下燕龙图条",
+      "assessment": "宋人记燕肃漏刻法州郡往往有之；一般性传播旁证，不是州郡普及率、校准日志或具体占者输入；未见原页。"
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/SONG-LOCAL-TIME-SIGNALS-AND-DIVINATION-DATE-B1132.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2845",
+      "title": "《姑苏志》四库本卷22·谯楼（页399录文）",
+      "url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0493冊.djvu/399",
+      "locator": "turn508220view0 L103–120；索引页399；图像点击 turn873871view2 失败",
+      "assessment": "明确绍兴二、三年建楼、十九年始作刻漏、二十年题额、咸淳九年大修及更鼓程序；元大德五年重建之后列器具，不能倒归南宋。未校对页面，图未目验；王㬇暂录。"
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/SONG-LOCAL-TIME-SIGNALS-AND-DIVINATION-DATE-B1132.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2846",
+      "title": "《正德》姑苏志卷22·官署中",
+      "url": "https://www.shidianguji.com/book/HY4666/chapter/1ksi761uyidq8",
+      "locator": "turn508220view1 L13–15",
+      "assessment": "同作品正德刊本数字录文，校对更鼓语义及年代层；王名、壶等由嵌字图或OCR缺失，不以文字入口代替刊本图验；不计独立目击。"
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/SONG-LOCAL-TIME-SIGNALS-AND-DIVINATION-DATE-B1132.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2847",
+      "title": "《永乐大典》卷3525·谯门",
+      "url": "https://zh.wikisource.org/zh-hans/永樂大典/卷03525",
+      "locator": "turn873871view0 L130–138；turn385129view0 L208–260；turn683212view0目录27页，PDF turn385129view1不可达",
+      "assessment": "转引莆阳志、瑞州府志、桂林郡志尹穑记、岳阳志王枢记及广德重修记。1136前后、1171建及1172署记是叙事历标；桂林立春甲子是择定复门日期，不是已知起卦日。原碑及扫描目标页未目验。"
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/SONG-LOCAL-TIME-SIGNALS-AND-DIVINATION-DATE-B1132.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2848",
+      "title": "周必大《文忠集》四库本卷58·广德军重修谯门记",
+      "url": "https://zh.wikisource.org/zh-hans/文忠集_(周必大,_四庫全書本)/卷058",
+      "locator": "turn527894search4；turn517413view1 L122以下；两PDF提取层 turn702581view0/1，截图 turn865396view0/1 失败",
+      "assessment": "与大典转引同作品。节镇十二、列郡十为鼓角制度叙述，不换算分钟；漏刻警昏昕与地方毁修并存，具体开闭时间无日志；不将两传本视为独立目击。"
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/SONG-LOCAL-TIME-SIGNALS-AND-DIVINATION-DATE-B1132.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2849",
+      "title": "清《临桂县志》卷17·尹穑复谯门记",
+      "url": "https://www.shidianguji.com/book/NLG312001082730/chapter/1lif085o660w0",
+      "locator": "turn517413view0/2 L45，turn527894search0",
+      "assessment": "与大典所引桂林郡志同一文献事件，解之姤及立春甲子复门建议一致，辞句有物章/物遂等异读，OCR疑字待核；不计独立占验或梅花归属。"
+    }
+  ],
+  "question_updates": [
+    {
+      "id": "MH-Q-0064",
+      "progress": "B1132 地方谯楼建造、设置漏刻、公共信号、个人接收与实际起卦分层；桂林解之姤记立春甲子为复门建议而非起卦时刻，未载梅花采用的时基；开放。"
+    },
+    {
+      "id": "MH-Q-0065",
+      "progress": "B1132 《姑苏志》平江绍兴十九年漏刻与换牌鼓角，元大德器用另期；岳州乾道年间莲花漏重建及广德警昏昕，与皇祐官测区分。无实际钟差、传报延迟、时辰边界实测；开放。"
+    }
+  ],
+  "ledger": {
+    "new_sources": 6,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 2,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2849,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    {
+      "id": "T01",
+      "name": "sha256_known_vector",
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "name": "previous_audit_bytes",
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "name": "previous_active_text",
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "name": "source_ids_new",
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "name": "source_urls_new",
+      "pass": true
+    },
+    {
+      "id": "T06",
+      "name": "changed_lines",
+      "pass": true
+    },
+    {
+      "id": "T07",
+      "name": "year_sequence",
+      "pass": true
+    },
+    {
+      "id": "T08",
+      "name": "date_role_not_casting",
+      "pass": true
+    },
+    {
+      "id": "T09",
+      "name": "questions_remain_open",
+      "pass": true
+    },
+    {
+      "id": "T10",
+      "name": "no_image_claim",
+      "pass": true
+    },
+    {
+      "id": "T11",
+      "name": "new_paths",
+      "pass": true
+    },
+    {
+      "id": "T12",
+      "name": "no_predictive_claim",
+      "pass": true
+    }
+  ],
+  "verification": "12项实际JS检查；历史目标原页0；新HEAD CI待验。"
+}
