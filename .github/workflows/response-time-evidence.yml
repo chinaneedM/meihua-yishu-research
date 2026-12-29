@@ -115,3 +115,5 @@ jobs:
         run: python3 scripts/audit-month-day-b1093.py
       - name: Check B1094 tiger year civil and solar month controls
         run: python3 scripts/audit-tiger-calendar-b1094.py
+      - name: Check B1095 conjunction dates and three-house controls
+        run: python3 scripts/audit-conjunction-house-inputs-b1095.py

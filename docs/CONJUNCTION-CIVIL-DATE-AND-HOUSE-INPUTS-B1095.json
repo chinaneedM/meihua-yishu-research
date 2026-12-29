@@ -1,0 +1,430 @@
+{
+  "schema": "MH-CONJUNCTION-CIVIL-DATE-AND-HOUSE-INPUTS-V1",
+  "batch": "B1095",
+  "date": "2026-12-29",
+  "parent_batch": "B1094",
+  "title": "初一在朔时以前吗？两次寅年冬月末的日序与三宅输入",
+  "baseline": {
+    "head": "6eae88f849bedc317fff3bfd12ff8b8a475d4921",
+    "tree": "4b81f39ede453f0b4cde88658b54bbb80bfba4f4",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52449714083,
+    "recovery_job": 162252551097,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1095 香港2011-01-04、2022-12-23均为十二月初一，朔在17:03、18:17。午时按历表用十二月一，按朔瞬换月的两种假设都落十一月第三十格，若从朔后次日零时起算则十一月廿九。逐分对照并核香港夏令时和另一机构日干支。",
+  "next": "B1096 以2013年五月朔的香港23:56和东九区次日为跨日试验，核前后两朔、当地历书明载、节令与日界。分离历书来源、同一瞬间与同名钟点，再用固定时支回算年月日卦。旧历推算差与时区投影分列。保留四P0及软件冻结。",
+  "prior": [
+    "docs/PHILOLOGY-THREE-HOUSES-AND-CHANGED-HEXAGRAMS-B1090.json",
+    "docs/PHILOLOGY-MONTH-DAY-AND-DIRECTION-B1093.json",
+    "docs/TIGER-YEAR-TWELFTH-MONTH-AND-THREE-HOUSES-B1094.json",
+    "docs/research/Q0064-Q0066-Q0083-LUNAR-PHASE-CIVIL-DAY-AND-CASTING-20261227-CHECK.json"
+  ],
+  "work_package": "用前后两朔约束月日变化，区分民用朔日、瞬间换月后连续计日、瞬间换月后零时计日及顺延到次日日界。四者都先定义前一月的起点。",
+  "evidence": "HKJan原图新核，四页对照表沿用B1094。香港2022年历和台湾年历均只读抽取文本。日本国立天文台表按中央標準時记录。以分钟为解析度，不把整分钟当原始秒值。",
+  "text_sources": [
+    [
+      "MH-S-2723",
+      "turn466012103view0 L5、11–12、15"
+    ],
+    [
+      "MH-S-2724",
+      "turn745414992view0 L9、23、27–29"
+    ],
+    [
+      "MH-S-2725",
+      "turn102842002view0 L10"
+    ],
+    [
+      "MH-S-2726",
+      "turn471803070view0 L52、81"
+    ],
+    [
+      "MH-S-2727",
+      "turn471803070view1 L18、22"
+    ],
+    [
+      "MH-S-2728",
+      "turn612292339view0 L52、78、83"
+    ],
+    [
+      "MH-S-2729",
+      "turn482282560view1 L0–6，turn482282560view0 印页83 L3594–3615"
+    ]
+  ],
+  "rows": [
+    {
+      "previous": "2010-12-06T01:36",
+      "current": "2011-01-04T17:03",
+      "jst": [
+        "2010-12-06T02:36",
+        "2011-01-04T18:03"
+      ],
+      "naoj": [
+        2726,
+        2727
+      ],
+      "hong_kong": [
+        null,
+        2722
+      ],
+      "minor_cold": "2011-01-06",
+      "previous_last": "2011-01-03",
+      "day": "己未",
+      "blocks": [
+        96,
+        927,
+        417
+      ],
+      "hours_from_previous_to_noon": "29日10时24分"
+    },
+    {
+      "previous": "2022-11-24T06:57",
+      "current": "2022-12-23T18:17",
+      "jst": [
+        "2022-11-24T07:57",
+        "2022-12-23T19:17"
+      ],
+      "naoj": [
+        2728,
+        2728
+      ],
+      "hong_kong": [
+        2719,
+        2719
+      ],
+      "minor_cold": "2023-01-05",
+      "previous_last": "2022-12-22",
+      "day": "庚戌",
+      "blocks": [
+        417,
+        680,
+        343
+      ],
+      "hours_from_previous_to_noon": "29日5时03分"
+    }
+  ],
+  "fields": "previous/current均香港UTC+8。hong_kong空位表示前朔仅按日方换算。blocks为当日B与C同、B异于A及C、B与A同的分钟数。",
+  "taiwan_anchor": [
+    [
+      "2022-12-22",
+      "己酉",
+      11,
+      29
+    ],
+    [
+      "2022-12-23",
+      "庚戌",
+      12,
+      1
+    ],
+    [
+      "2022-12-24",
+      "辛亥",
+      12,
+      2
+    ]
+  ],
+  "dst_hk": {
+    "1962": [
+      "1962-03-18",
+      "1962-11-04"
+    ],
+    "1975": [
+      "1975-04-20",
+      "1975-10-19"
+    ],
+    "none_since": 1980
+  },
+  "variants": {
+    "A": "香港现行历日。含朔日零时起，零时递日。",
+    "B": "假设。朔瞬间起，再每满24小时递日。第30格可能不足一天。",
+    "C": "假设。朔后首个零时起，零时递日。",
+    "D": "假设。朔瞬间起，下个零时递日，此后每天零时递日。初一不足一天。",
+    "E": "只把月份改成11，保留初一。仅作B1094节月替数对照，无独立日历。"
+  },
+  "house_inputs": [
+    {
+      "m": 12,
+      "d": 1,
+      "noon": [
+        [
+          4,
+          3,
+          3
+        ],
+        [
+          6,
+          5,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "rooster": [
+        [
+          4,
+          6,
+          6
+        ],
+        [
+          6,
+          8,
+          2
+        ],
+        [
+          5,
+          7,
+          5
+        ]
+      ]
+    },
+    {
+      "m": 11,
+      "d": 30,
+      "noon": [
+        [
+          8,
+          7,
+          1
+        ],
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          1,
+          8,
+          6
+        ]
+      ],
+      "rooster": [
+        [
+          8,
+          2,
+          4
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "m": 11,
+      "d": 29,
+      "noon": [
+        [
+          7,
+          6,
+          6
+        ],
+        [
+          1,
+          8,
+          2
+        ],
+        [
+          8,
+          7,
+          5
+        ]
+      ],
+      "rooster": [
+        [
+          7,
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          8,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "m": 11,
+      "d": 1,
+      "noon": [
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          5,
+          4,
+          4
+        ],
+        [
+          4,
+          3,
+          1
+        ]
+      ],
+      "rooster": [
+        [
+          3,
+          5,
+          5
+        ],
+        [
+          5,
+          7,
+          1
+        ],
+        [
+          4,
+          6,
+          4
+        ]
+      ]
+    }
+  ],
+  "house_order": "固定三、王四田六韩二十一。午七、酉十。上卦、下卦、动爻用正余数。",
+  "limits": "全年节令时刻未推算。两日及各次日均在大雪后小寒前。历表干支日独立按民用日期查，B至E均不擅改。只问已给名义寅年与时支的输入差异，跨年定法、原案与预测仍无裁决。",
+  "witnesses": {
+    "HK2010": {
+      "source": "MH-S-2715",
+      "edition": "香港天文台《2010年公曆與農曆日期對照表》",
+      "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/2010.pdf",
+      "pdf_pages": 1
+    },
+    "HK2011": {
+      "source": "MH-S-2716",
+      "edition": "香港天文台《2011年公曆與農曆日期對照表》",
+      "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/2011.pdf",
+      "pdf_pages": 1
+    },
+    "HK2022": {
+      "source": "MH-S-2717",
+      "edition": "香港天文台《2022年公曆與農曆日期對照表》",
+      "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/2022.pdf",
+      "pdf_pages": 1
+    },
+    "HK2023": {
+      "source": "MH-S-2718",
+      "edition": "香港天文台《2023年公曆與農曆日期對照表》",
+      "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/2023.pdf",
+      "pdf_pages": 1
+    },
+    "HKJan": {
+      "source": "MH-S-2722",
+      "edition": "香港天文台《2011年年曆》一月",
+      "url": "https://www.hko.gov.hk/tc/gts/astron2011/files/01_2011.pdf",
+      "pdf_pages": 1
+    }
+  },
+  "views": [
+    {
+      "witness": "HK2010",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn819577892view1",
+      "scope": "沿用同次核读的年表，确定两朔所属历日或相邻小寒。庚寅，12月6日十一月初一。12月7日大雪。",
+      "coverage": "reuse_B1094",
+      "text_receipt": "turn586961350view2",
+      "verification": "主读抽取文字及协同核原表图",
+      "prior": "B1094"
+    },
+    {
+      "witness": "HK2011",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn819577892view2",
+      "scope": "沿用同次核读的年表，确定两朔所属历日或相邻小寒。1月4日十二月初一，1月6日小寒，2月4日立春。",
+      "coverage": "reuse_B1094",
+      "text_receipt": "turn504173259view0",
+      "verification": "主读抽取文字及协同核原表图",
+      "prior": "B1094"
+    },
+    {
+      "witness": "HK2022",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn375131878view2",
+      "scope": "沿用同次核读的年表，确定两朔所属历日或相邻小寒。壬寅，12月23日十二月初一。12月7日大雪。",
+      "coverage": "reuse_B1094",
+      "text_receipt": "turn504173259view1",
+      "verification": "主读抽取文字及协同核原表图",
+      "prior": "B1094"
+    },
+    {
+      "witness": "HK2023",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn537459418view0",
+      "scope": "沿用同次核读的年表，确定两朔所属历日或相邻小寒。1月5日十四、小寒，2月4日立春。",
+      "coverage": "reuse_B1094",
+      "text_receipt": "turn504173259view2",
+      "verification": "主读抽取文字及协同核原表图",
+      "prior": "B1094"
+    },
+    {
+      "witness": "HKJan",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn863616360view0",
+      "scope": "1月3日廿九、4日十二月初一，右栏朔17:03、小寒6日。月题十一月小戊子、十二月大己丑。",
+      "coverage": "new_page"
+    }
+  ],
+  "entries": [],
+  "question_updates": {
+    "MH-Q-0066": "B1095 两个现代初一的午时早于朔时。若以朔瞬间切换，仍须说明日号何时递增。",
+    "MH-Q-0064": "B1095 同一酉时内，按朔瞬间换月可换盘。历日取数则不变。香港夏令时逐例核对。",
+    "MH-Q-0027": "B1095 改朔日口径与按交节替换月数的日序输入不同。前一民用月为29天，模型中的第三十格另列。",
+    "MH-Q-0045": "B1095 两例以三宅加数作条件复算。四种月日边界方案在午时给出三套结果，仍有等盘。"
+  },
+  "source_updates": {
+    "MH-S-2715": "沿用B1094，2010年12月6日十一月初一。",
+    "MH-S-2716": "沿用B1094，2011年1月4日十二月初一，6日小寒。",
+    "MH-S-2717": "沿用B1094，2022年11月24日、12月23日两朔日。",
+    "MH-S-2718": "沿用B1094，次年1月5日小寒。",
+    "MH-S-2719": "抽取层turn346834331view1 L2035–37十一月朔06:57及turn236086479view0 L2097–99、2131–34十二月朔18:17，未计图验。",
+    "MH-S-2721": "turn438328111view2 L23–38，午、酉时段作现代钟表对照。"
+  },
+  "ledger": {
+    "new_sources": 8,
+    "updated_sources": 6,
+    "new_questions": 0,
+    "updated_questions": 4,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 1,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2729,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "证据逐条绑定",
+    "异地时标换算与前朔间距",
+    "台湾刊表的干支及前后日",
+    "六例香港夏令时",
+    "两日各48小时逐分钟比较月日和三宅",
+    "午、酉及次日对照",
+    "小寒与只替月数的负对照"
+  ]
+}

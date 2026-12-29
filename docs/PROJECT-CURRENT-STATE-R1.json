@@ -2570,9 +2570,12 @@
     "scripts/audit-month-day-b1093.py",
     "docs/TIGER-YEAR-TWELFTH-MONTH-AND-THREE-HOUSES-B1094.json",
     "docs/batches/B1094-TIGER-YEAR-TWELFTH-MONTH-AND-THREE-HOUSES.md",
-    "scripts/audit-tiger-calendar-b1094.py"
+    "scripts/audit-tiger-calendar-b1094.py",
+    "docs/CONJUNCTION-CIVIL-DATE-AND-HOUSE-INPUTS-B1095.json",
+    "docs/batches/B1095-CONJUNCTION-CIVIL-DATE-AND-HOUSE-INPUTS.md",
+    "scripts/audit-conjunction-house-inputs-b1095.py"
   ],
-  "next": "B1094 六次寅年腊月初一连续抽取，按香港天文台12张年表及年历干支日对照，4次在小寒前、2次后。保留起卦月数12则三宅盘恒同，独立改用节令参照能使坎的标签变动。1962与2022同名壬寅也不同日支。增15个官方资源定位及1词至70。现代对照不定历史案年。 B1095 沿2011-01-04及2022-12-23午时再查香港天文台月相时刻及官方历法说明。厘清含朔日为初一、朔瞬间换月、当地日界与延至次日日界的可检验差别。重点区分上一月末日、是否连带日序更换及小寒换支，回算三宅，不作古法裁决。兼核干支日独立锚点与夏令时范围，四P0继续、软件冻结。",
+  "next": "B1095 香港2011-01-04、2022-12-23均为十二月初一，朔在17:03、18:17。午时按历表用十二月一，按朔瞬换月的两种假设都落十一月第三十格，若从朔后次日零时起算则十一月廿九。逐分对照并核香港夏令时和另一机构日干支。 B1096 以2013年五月朔的香港23:56和东九区次日为跨日试验，核前后两朔、当地历书明载、节令与日界。分离历书来源、同一瞬间与同名钟点，再用固定时支回算年月日卦。旧历推算差与时区投影分列。保留四P0及软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2658,26 +2661,26 @@
     }
   },
   "last_batch": {
-    "id": "B1094",
-    "kind": "tiger_year_twelfth_month_and_three_houses",
-    "public_audit": "docs/TIGER-YEAR-TWELFTH-MONTH-AND-THREE-HOUSES-B1094.json",
-    "new_sources": 15,
-    "updated_sources": 2,
+    "id": "B1095",
+    "kind": "conjunction_civil_date_and_house_inputs",
+    "public_audit": "docs/CONJUNCTION-CIVIL-DATE-AND-HOUSE-INPUTS-B1095.json",
+    "new_sources": 8,
+    "updated_sources": 6,
     "new_questions": 0,
-    "updated_questions": 5,
+    "updated_questions": 4,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 12,
+    "new_page_coverage": 1,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2721,
+    "source_count_after": 2729,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 9,
-    "ci": "Exact push, 12 annual tables, dates and conditional casting."
+    "validation_checks": 7,
+    "ci": "Exact push, paired almanacs, two 48-hour minute sweeps, day and DST controls."
   },
   "execution_policy": {
     "version": "R1",
@@ -4569,6 +4572,12 @@
         "audit": "docs/TIGER-YEAR-TWELFTH-MONTH-AND-THREE-HOUSES-B1094.json",
         "active_sha256": "46256226016635a94840e2b32c9a1073bde2848600becfdd62158935d1e22e60",
         "audit_sha256": "7250a0998d57e6dc8331c25fbd061b972bec04f16457f5d3a9d4815abc692599"
+      },
+      {
+        "batch": "B1095",
+        "audit": "docs/CONJUNCTION-CIVIL-DATE-AND-HOUSE-INPUTS-B1095.json",
+        "active_sha256": "25347d85944d5d193d94289eb20b89ed782f6681823c686a5b5490d106f16806",
+        "audit_sha256": "52599e89dd477a3195ddef5a119b2ec0931bf3f3c56e8522ebd1af885301254d"
       }
     ]
   },
@@ -4627,5 +4636,6 @@
   "progress_B1091": "B1091 复读四组五文件20页位，德聚堂第1页新入。枕破、授书、置椅取时及椅底期限分开。克应诀起卦加数与卦成后审全卦分步。加数示意四路，经6912组与三种缺字段反查，同盘不证加数出处。增4词至61，未发现器物原例数值或独立占验。",
   "progress_B1092": "B1092 四本27页位，德聚堂卷一7页新增。震时序D与韩一春三月，文明春二月。按名义月将整季与土月优先分开，96格中22格标签有别，只有三月艮坤、十二月坎直接旺衰反转。两花无对应反转卦，田宅有坎却只明生体。增4词至65，未裁月界与土用。",
   "progress_B1093": "B1093 三篇分校，15页位含德聚堂新增3页。文明总诀书影夏艮兑、末坎，检索层夏坎兑、末坎艮。时令篇在已知支属下明确土旺水衰。月、日分别取支的144组合中56组有旺衰相反的经卦，方位另题。增4词至69，未授权单一权重。",
-  "progress_B1094": "B1094 六次寅年腊月初一连续抽取，按香港天文台12张年表及年历干支日对照，4次在小寒前、2次后。保留起卦月数12则三宅盘恒同，独立改用节令参照能使坎的标签变动。1962与2022同名壬寅也不同日支。增15个官方资源定位及1词至70。现代对照不定历史案年。"
+  "progress_B1094": "B1094 六次寅年腊月初一连续抽取，按香港天文台12张年表及年历干支日对照，4次在小寒前、2次后。保留起卦月数12则三宅盘恒同，独立改用节令参照能使坎的标签变动。1962与2022同名壬寅也不同日支。增15个官方资源定位及1词至70。现代对照不定历史案年。",
+  "progress_B1095": "B1095 香港2011-01-04、2022-12-23均为十二月初一，朔在17:03、18:17。午时按历表用十二月一，按朔瞬换月的两种假设都落十一月第三十格，若从朔后次日零时起算则十一月廿九。逐分对照并核香港夏令时和另一机构日干支。"
 }
