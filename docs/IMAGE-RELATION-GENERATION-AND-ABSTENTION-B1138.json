@@ -1,0 +1,2288 @@
+{
+  "schema": "MH-IMAGE-RELATION-GENERATION-AND-ABSTENTION-B1138-V1",
+  "batch": "B1138",
+  "date": "2026-12-29",
+  "parent_batch": "B1137",
+  "title": "八卦名训与取象关系生成：竞争模型、信息不足及拒判",
+  "baseline": {
+    "head": "8a64b156f3febebb14ee20d1de7301e23f1bab7d",
+    "tree": "38589515e7535ec04f97c3c3fa8d22b0af188551",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52529891779,
+    "recovery_job": 162520328086,
+    "recovery": "远端精确HEAD R5 PASS回执实际读取；前批CI12/12。"
+  },
+  "summary": "B1138核说卦七至九及十一孔疏，8卦名训/自然/动物/身体/方位分域：取象理由含行动、功能、结构、方位、时令、社会关系等，健/顺并非互斥充分条件。阳爻数仅4类、内外无序签名仅6类，不能单独识别8卦；坎010离101仅条件结构类比。用有限12形物、5验色、5端法条及参考/释象分级，提出三值候选与拒判原型；21合成夹具、216信息细化对照，未知不等否定，单候选不等正确，无事后择卦。追加B1137乾龙重卦类型说明；新增3电子来源、2词至115、更新3问题，原页0、真实效验0、新规则0、软件冻结。",
+  "next": "B1139：取象语义与候选生成阶段收敛，不扩充无证权重与全域类象辞典。转向一个可测量的空间输入问题：定向回查端法物来方位、老人少年牛鸡枯枝及动静向背等已有原页/校勘与方向专题，区分来处、当前相对位置、运动朝向、观察者中心、后天八方和向背解释；核原句介词/动词、案例可确定的方向与不可补出的方向，形成最小空间参照反例和原始记录条件。先审旧成果避免重复，如缺独立新证据或区分力即封存，进入下一有收益底层主线。不改生产算法与软件。",
+  "evidence": [
+    {
+      "source": "MH-S-0014",
+      "locator": "turn516961view7 L159–168,189–245",
+      "status": "本轮已读同源录文"
+    },
+    {
+      "source": "MH-S-0449",
+      "locator": "turn900911view3 L113–137",
+      "status": "唐疏录文实际重核"
+    },
+    {
+      "source": "MH-S-2867",
+      "locator": "turn599818view0 L113–114",
+      "status": "新增录文来源；原叶未得"
+    },
+    {
+      "source": "MH-S-2868",
+      "locator": "turn690082view1 L113–114",
+      "status": "新增录文来源；原叶未得"
+    },
+    {
+      "source": "MH-S-2869",
+      "locator": "turn599818view1 L113–114",
+      "status": "新增录文来源；原叶未得"
+    },
+    {
+      "source": "MH-S-0004",
+      "locator": "B1137 W7–10,W20–22及卷二W2原页目验，沿用非本批新增原图",
+      "status": "既有同轮书影复用"
+    }
+  ],
+  "prior_scope": {
+    "B221": "形占刚兑、端法刚乾等原例已核，不作新发现",
+    "B323": "等权/形状优先/颜色优先敏感性与重复特征去重已核，不重跑权重",
+    "B644": "输入/输出冻结与枯枝方向时支枚举已核，不重跑",
+    "B1137": "语义多角色与圆刚反例，现增加缺失、冲突、方法未定、候选集合边界和信息细化测试"
+  },
+  "correction": {
+    "prior": "B1137 typed_relations 中龍乾爻辞记录字段trigram='乾'便于旧反例比较；此处明确其实际符号类型是重卦乾䷀（乾下乾上），非经卦乾☰；以后采用symbol_kind字段分层，不改历史audit。",
+    "symbol_kind": "hexagram_line_text→hexagram；animal_catalog→trigram",
+    "limit": "经卦/重卦同名不等同引用关系。"
+  },
+  "eight_domain_matrix": [
+    {
+      "trigram": "乾",
+      "n": 1,
+      "bits_bottom_to_top": "111",
+      "quality": "健",
+      "nature": "天",
+      "animal": "馬",
+      "body": "首",
+      "direction": "西北",
+      "direction_status": "说卦第五章或文明后天方位图",
+      "quality_gloss": "天运转不息",
+      "animal_gloss": "天行健",
+      "body_gloss": "尊而在上",
+      "extended_gloss": "圆取天动运转；玉金取刚清明；寒冰取西北；良马行健",
+      "relation_families": [
+        "motion",
+        "position",
+        "material",
+        "direction"
+      ],
+      "evidence": {
+        "direct": "MH-S-0014 L159–168,189–245; B1137 W10方位图",
+        "quality_commentary": "MH-S-2867 L113–114",
+        "animal_commentary": "MH-S-2868 L113–114",
+        "body_commentary": "MH-S-2869 L113–114",
+        "extended_commentary": "MH-S-0449 turn900911view3 L113–137"
+      }
+    },
+    {
+      "trigram": "兌",
+      "n": 2,
+      "bits_bottom_to_top": "110",
+      "quality": "說",
+      "nature": "澤",
+      "animal": "羊",
+      "body": "口",
+      "direction": "西",
+      "direction_status": "说卦第五章或文明后天方位图",
+      "quality_gloss": "泽润万物",
+      "animal_gloss": "王廙谓羊性顺",
+      "body_gloss": "西方主言语",
+      "extended_gloss": "泽类地卑；毁折取秋物成熟；刚鹵取水泽停蓄",
+      "relation_families": [
+        "ecology",
+        "direction",
+        "season",
+        "function"
+      ],
+      "evidence": {
+        "direct": "MH-S-0014 L159–168,189–245; B1137 W10方位图",
+        "quality_commentary": "MH-S-2867 L113–114",
+        "animal_commentary": "MH-S-2868 L113–114",
+        "body_commentary": "MH-S-2869 L113–114",
+        "extended_commentary": "MH-S-0449 turn900911view3 L113–137"
+      }
+    },
+    {
+      "trigram": "離",
+      "n": 3,
+      "bits_bottom_to_top": "101",
+      "quality": "麗",
+      "nature": "火",
+      "animal": "雉",
+      "body": "目",
+      "direction": "南",
+      "direction_status": "说卦第五章或文明后天方位图",
+      "quality_gloss": "火附着于物",
+      "animal_gloss": "文明、雉有文采",
+      "body_gloss": "南方主视",
+      "extended_gloss": "甲胄、甲壳类取刚在外；火取南方；日所烜之乾（干燥）",
+      "relation_families": [
+        "attachment",
+        "appearance",
+        "structure",
+        "direction"
+      ],
+      "evidence": {
+        "direct": "MH-S-0014 L159–168,189–245; B1137 W10方位图",
+        "quality_commentary": "MH-S-2867 L113–114",
+        "animal_commentary": "MH-S-2868 L113–114",
+        "body_commentary": "MH-S-2869 L113–114",
+        "extended_commentary": "MH-S-0449 turn900911view3 L113–137"
+      }
+    },
+    {
+      "trigram": "震",
+      "n": 4,
+      "bits_bottom_to_top": "100",
+      "quality": "動",
+      "nature": "雷",
+      "animal": "龍",
+      "body": "足",
+      "direction": "東",
+      "direction_status": "说卦第五章或文明后天方位图",
+      "quality_gloss": "雷奋动万物",
+      "animal_gloss": "龙为动物（孔疏所述，不作现代动物学事实）",
+      "body_gloss": "足能动用",
+      "extended_gloss": "马善鸣取雷声；竹取春生；足动行健；其究为健",
+      "relation_families": [
+        "motion",
+        "sound",
+        "season"
+      ],
+      "evidence": {
+        "direct": "MH-S-0014 L159–168,189–245; B1137 W10方位图",
+        "quality_commentary": "MH-S-2867 L113–114",
+        "animal_commentary": "MH-S-2868 L113–114",
+        "body_commentary": "MH-S-2869 L113–114",
+        "extended_commentary": "MH-S-0449 turn900911view3 L113–137"
+      }
+    },
+    {
+      "trigram": "巽",
+      "n": 5,
+      "bits_bottom_to_top": "011",
+      "quality": "入",
+      "nature": "風",
+      "animal": "雞",
+      "body": "股",
+      "direction": "東南",
+      "direction_status": "说卦第五章或文明后天方位图",
+      "quality_gloss": "风行无所不入",
+      "animal_gloss": "主号令、鸡知时",
+      "body_gloss": "股随足，取巽顺",
+      "extended_gloss": "长取风行远；白取风去尘；工取绳直；木取可輮曲直",
+      "relation_families": [
+        "penetration",
+        "social time",
+        "process",
+        "shape"
+      ],
+      "evidence": {
+        "direct": "MH-S-0014 L159–168,189–245; B1137 W10方位图",
+        "quality_commentary": "MH-S-2867 L113–114",
+        "animal_commentary": "MH-S-2868 L113–114",
+        "body_commentary": "MH-S-2869 L113–114",
+        "extended_commentary": "MH-S-0449 turn900911view3 L113–137"
+      }
+    },
+    {
+      "trigram": "坎",
+      "n": 6,
+      "bits_bottom_to_top": "010",
+      "quality": "陷",
+      "nature": "水",
+      "animal": "豕",
+      "body": "耳",
+      "direction": "北",
+      "direction_status": "说卦第五章或文明后天方位图",
+      "quality_gloss": "水处险陷",
+      "animal_gloss": "水瀆、豕处汙湿",
+      "body_gloss": "北方主听",
+      "extended_gloss": "美脊取阳在中；下首取水下流；水取北方；盗取潜行",
+      "relation_families": [
+        "environment",
+        "structure",
+        "movement",
+        "direction"
+      ],
+      "evidence": {
+        "direct": "MH-S-0014 L159–168,189–245; B1137 W10方位图",
+        "quality_commentary": "MH-S-2867 L113–114",
+        "animal_commentary": "MH-S-2868 L113–114",
+        "body_commentary": "MH-S-2869 L113–114",
+        "extended_commentary": "MH-S-0449 turn900911view3 L113–137"
+      }
+    },
+    {
+      "trigram": "艮",
+      "n": 7,
+      "bits_bottom_to_top": "001",
+      "quality": "止",
+      "nature": "山",
+      "animal": "狗",
+      "body": "手",
+      "direction": "東北",
+      "direction_status": "说卦第五章或文明后天方位图",
+      "quality_gloss": "山静止",
+      "animal_gloss": "狗守、禁止外人",
+      "body_gloss": "手止持其物",
+      "extended_gloss": "山取阴下阳上高；门阙取径路与崇高；黔喙取山居；指取执止",
+      "relation_families": [
+        "location",
+        "structure",
+        "function"
+      ],
+      "evidence": {
+        "direct": "MH-S-0014 L159–168,189–245; B1137 W10方位图",
+        "quality_commentary": "MH-S-2867 L113–114",
+        "animal_commentary": "MH-S-2868 L113–114",
+        "body_commentary": "MH-S-2869 L113–114",
+        "extended_commentary": "MH-S-0449 turn900911view3 L113–137"
+      }
+    },
+    {
+      "trigram": "坤",
+      "n": 8,
+      "bits_bottom_to_top": "000",
+      "quality": "順",
+      "nature": "地",
+      "animal": "牛",
+      "body": "腹",
+      "direction": "西南",
+      "direction_status": "后天八方图补明确西南；说卦第五章列致役乎坤/坤地，不逐字写西南",
+      "quality_gloss": "地顺承天",
+      "animal_gloss": "地任重而顺",
+      "body_gloss": "包藏含容",
+      "extended_gloss": "大舆取地承载；文取色杂；母取生育；黑取极阴",
+      "relation_families": [
+        "support",
+        "container",
+        "social role",
+        "cosmology"
+      ],
+      "evidence": {
+        "direct": "MH-S-0014 L159–168,189–245; B1137 W10方位图",
+        "quality_commentary": "MH-S-2867 L113–114",
+        "animal_commentary": "MH-S-2868 L113–114",
+        "body_commentary": "MH-S-2869 L113–114",
+        "extended_commentary": "MH-S-0449 turn900911view3 L113–137"
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "H0",
+      "claim": "物名全局唯一经卦词典",
+      "result": "严格全局唯一被同马多状态、同刚不同法否定；局部直接列表仍保留",
+      "limit": "不能从《说卦》经文跨方法自动成卦"
+    },
+    {
+      "id": "H1",
+      "claim": "每一卦性词可作充分必要的唯一归卦判据",
+      "result": "经文震其究为健，唐疏乾健、兌羊顺、坤牛顺、巽股顺；同词涉及多卦，严格互斥模型不成立",
+      "limit": "有条件的卦性类比仍可候选，不能用本反例否定一切更复杂机制"
+    },
+    {
+      "id": "H2",
+      "claim": "只用阳爻数量、或中爻加无序外爻计数唯一生成卦",
+      "result": "分别只有4、6种签名；完整8卦不可辨识，坎离的内外模式只提供两条局部条件类比",
+      "limit": "不排除更丰富的单一连续或离散变量；不从计数证明自然空间维数"
+    },
+    {
+      "id": "H3",
+      "claim": "篇章、任务、对象角色和具体特征限定的多对多关系",
+      "result": "与本组文献及局部反例相容；可生成有限候选集合或拒判，尚无独立效验或普遍优先级",
+      "limit": "关系类型为现代分析分类；不是历史原作者完整理论，不选择权重"
+    }
+  ],
+  "structure": {
+    "line_order": "初→中→上，1阳0阴；八数沿梅花既有先天数",
+    "count_classes": [
+      [
+        "count_3",
+        [
+          "乾"
+        ]
+      ],
+      [
+        "count_2",
+        [
+          "兌",
+          "離",
+          "巽"
+        ]
+      ],
+      [
+        "count_1",
+        [
+          "震",
+          "坎",
+          "艮"
+        ]
+      ],
+      [
+        "count_0",
+        [
+          "坤"
+        ]
+      ]
+    ],
+    "unordered_outer_middle_classes": [
+      [
+        "middle_outer_count_1:2",
+        [
+          "乾"
+        ]
+      ],
+      [
+        "middle_outer_count_1:1",
+        [
+          "兌",
+          "巽"
+        ]
+      ],
+      [
+        "middle_outer_count_0:2",
+        [
+          "離"
+        ]
+      ],
+      [
+        "middle_outer_count_0:1",
+        [
+          "艮",
+          "震"
+        ]
+      ],
+      [
+        "middle_outer_count_1:0",
+        [
+          "坎"
+        ]
+      ],
+      [
+        "middle_outer_count_0:0",
+        [
+          "坤"
+        ]
+      ]
+    ],
+    "inside_outside": "按内=中、外=两端的明确类比假设，坎010及离101符合形物两条件；该假设未证实际空间、物体几何或古人生成八卦全过程。无序外端会丢失上下位（兑/巽、震/艮）信息。"
+  },
+  "candidate_prototype": {
+    "scope": "仅用于有限关系研究的夹具。形物12条、验色5条、端法简表5条；并未抄完全部万物表。'有障礙之勢'等句读未纳入，非宣布无效。端法马鸣对象/声响解释仍待证。固定来方/时支不在本原型中；输出为上卦候选或拒判而非完整卦。",
+    "rules": [
+      {
+        "id": "SH01",
+        "method": "shape",
+        "predicates": [
+          "round"
+        ],
+        "trigram": "乾",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W20 圓者"
+      },
+      {
+        "id": "SH02",
+        "method": "shape",
+        "predicates": [
+          "hard"
+        ],
+        "trigram": "兌",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W20 剛者"
+      },
+      {
+        "id": "SH03",
+        "method": "shape",
+        "predicates": [
+          "square"
+        ],
+        "trigram": "坤",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W20 方者"
+      },
+      {
+        "id": "SH04",
+        "method": "shape",
+        "predicates": [
+          "soft"
+        ],
+        "trigram": "巽",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W20 柔者"
+      },
+      {
+        "id": "SH05",
+        "method": "shape",
+        "predicates": [
+          "upturned"
+        ],
+        "trigram": "震",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W20 仰者"
+      },
+      {
+        "id": "SH06",
+        "method": "shape",
+        "predicates": [
+          "overturned"
+        ],
+        "trigram": "艮",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W20 覆者"
+      },
+      {
+        "id": "SH07",
+        "method": "shape",
+        "predicates": [
+          "long"
+        ],
+        "trigram": "巽",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W20 長者"
+      },
+      {
+        "id": "SH08",
+        "method": "shape",
+        "predicates": [
+          "inner_hard",
+          "outer_soft"
+        ],
+        "trigram": "坎",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W20 中剛外柔"
+      },
+      {
+        "id": "SH09",
+        "method": "shape",
+        "predicates": [
+          "inner_soft",
+          "outer_hard"
+        ],
+        "trigram": "離",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W20 內柔外剛"
+      },
+      {
+        "id": "SH10",
+        "method": "shape",
+        "predicates": [
+          "dry_withered"
+        ],
+        "trigram": "離",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W20 乾燥枯槁"
+      },
+      {
+        "id": "SH11",
+        "method": "shape",
+        "predicates": [
+          "patterned"
+        ],
+        "trigram": "離",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W20 文彩"
+      },
+      {
+        "id": "SH12",
+        "method": "shape",
+        "predicates": [
+          "broken"
+        ],
+        "trigram": "兌",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W20 破者；前接有障碍之势未纳入本试验，断句待证"
+      },
+      {
+        "id": "CL01",
+        "method": "color",
+        "predicates": [
+          "bluegreen"
+        ],
+        "trigram": "震",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W20 驗色"
+      },
+      {
+        "id": "CL02",
+        "method": "color",
+        "predicates": [
+          "redpurple"
+        ],
+        "trigram": "離",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W20 驗色"
+      },
+      {
+        "id": "CL03",
+        "method": "color",
+        "predicates": [
+          "yellow"
+        ],
+        "trigram": "坤",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W20 驗色"
+      },
+      {
+        "id": "CL04",
+        "method": "color",
+        "predicates": [
+          "white"
+        ],
+        "trigram": "兌",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W20 驗色"
+      },
+      {
+        "id": "CL05",
+        "method": "color",
+        "predicates": [
+          "black"
+        ],
+        "trigram": "坎",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W20 驗色"
+      },
+      {
+        "id": "CAT01",
+        "method": "object_catalog",
+        "predicates": [
+          "hard"
+        ],
+        "trigram": "乾",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W9 端法上卦"
+      },
+      {
+        "id": "CAT02",
+        "method": "object_catalog",
+        "predicates": [
+          "horse"
+        ],
+        "trigram": "乾",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W9 端法上卦"
+      },
+      {
+        "id": "CAT03",
+        "method": "object_catalog",
+        "predicates": [
+          "horse_neigh"
+        ],
+        "trigram": "震",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W9 馬鳴，保留对象/声音角色待定"
+      },
+      {
+        "id": "CAT04",
+        "method": "object_catalog",
+        "predicates": [
+          "round"
+        ],
+        "trigram": "乾",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W9 端法上卦"
+      },
+      {
+        "id": "CAT05",
+        "method": "object_catalog",
+        "predicates": [
+          "square"
+        ],
+        "trigram": "坤",
+        "level": "direct_casting_rule",
+        "locator": "B1137 W9 端法上卦"
+      },
+      {
+        "id": "REF01",
+        "method": "classical_reference",
+        "predicates": [
+          "white"
+        ],
+        "trigram": "巽",
+        "level": "classical_catalog_not_cast_rule",
+        "locator": "说卦十一 白"
+      },
+      {
+        "id": "REF02",
+        "method": "classical_reference",
+        "predicates": [
+          "horse"
+        ],
+        "trigram": "乾",
+        "level": "classical_catalog_not_cast_rule",
+        "locator": "说卦八 馬"
+      },
+      {
+        "id": "REF03",
+        "method": "classical_reference",
+        "predicates": [
+          "horse_neigh"
+        ],
+        "trigram": "震",
+        "level": "classical_catalog_not_cast_rule",
+        "locator": "说卦十一 善鳴"
+      },
+      {
+        "id": "REF04",
+        "method": "classical_reference",
+        "predicates": [
+          "horse_head_down"
+        ],
+        "trigram": "坎",
+        "level": "classical_catalog_not_cast_rule",
+        "locator": "说卦十一 下首"
+      },
+      {
+        "id": "COM01",
+        "method": "commentary",
+        "predicates": [
+          "direction_north",
+          "listening"
+        ],
+        "trigram": "坎",
+        "level": "historical_reason_not_cast_rule",
+        "locator": "孔疏九之九 北方主聽"
+      },
+      {
+        "id": "COM02",
+        "method": "commentary",
+        "predicates": [
+          "wind_dust_removal"
+        ],
+        "trigram": "巽",
+        "level": "historical_reason_not_cast_rule",
+        "locator": "孔疏九之十一 白取风去尘"
+      },
+      {
+        "id": "OUT01",
+        "method": "interpretation",
+        "predicates": [
+          "question_food",
+          "given_zhen"
+        ],
+        "trigram": "震",
+        "level": "output_interpretation_not_cast_rule",
+        "locator": "卷二印2，震象鲤鱼候选，卦已固定"
+      }
+    ],
+    "truth_model": "真=同一指定对象/部位/时段观察满足，假=明确检验为不满足，未知=缺资料或精度不足。未知不会变成假。每条规则的谓词必须全部真才为匹配，未发现明确假为可能匹配；两个集合去重按卦，但保留规则证据链。仅在封闭夹具中填明确假以构造对照，不允许真实记录自动将未观察填假。",
+    "preconditions": "起卦前冻结方法、对象及部位、观察阶段；同一谓词出现矛盾值拒判。只读取直接起卦条，古典参考、注家理由、断后释象没有独立证据不得转写为新规则。",
+    "statuses": {
+      "method_unresolved": "方法未冻结或不属选定有限直接起卦方法",
+      "object_part_unresolved": "对象及部位未定",
+      "observation_phase_unresolved": "观察阶段未定",
+      "observation_conflict": "同谓词事实冲突",
+      "ambiguous_matched": "至少两个经卦已有匹配",
+      "insufficient_observation": "仍有其他可能或没有明确匹配",
+      "singleton_in_bounded_rules": "仅已登记的局部规则产生一个已匹配且唯一可能候选，不等全域正确、实际选择或预测有效",
+      "no_match_in_bounded_rules": "已登记局部规则无可能候选，不等全世界无对应卦"
+    },
+    "fixtures": [
+      {
+        "id": "F01",
+        "method": "shape",
+        "observations": [
+          [
+            "round",
+            true
+          ],
+          [
+            "hard",
+            true
+          ],
+          [
+            "square",
+            false
+          ],
+          [
+            "soft",
+            false
+          ],
+          [
+            "upturned",
+            false
+          ],
+          [
+            "overturned",
+            false
+          ],
+          [
+            "long",
+            false
+          ],
+          [
+            "inner_hard",
+            false
+          ],
+          [
+            "outer_soft",
+            false
+          ],
+          [
+            "inner_soft",
+            false
+          ],
+          [
+            "outer_hard",
+            false
+          ],
+          [
+            "dry_withered",
+            false
+          ],
+          [
+            "patterned",
+            false
+          ],
+          [
+            "broken",
+            false
+          ]
+        ],
+        "options": {},
+        "expected_status": "ambiguous_matched",
+        "actual": {
+          "status": "ambiguous_matched",
+          "matched": [
+            "乾",
+            "兌"
+          ],
+          "possible": [
+            "乾",
+            "兌"
+          ],
+          "matched_rules": [
+            "SH01",
+            "SH02"
+          ],
+          "possible_rules": [
+            "SH01",
+            "SH02"
+          ]
+        }
+      },
+      {
+        "id": "F02",
+        "method": "shape",
+        "observations": [
+          [
+            "round",
+            true
+          ],
+          [
+            "hard",
+            null
+          ],
+          [
+            "square",
+            false
+          ],
+          [
+            "soft",
+            false
+          ],
+          [
+            "upturned",
+            false
+          ],
+          [
+            "overturned",
+            false
+          ],
+          [
+            "long",
+            false
+          ],
+          [
+            "inner_hard",
+            false
+          ],
+          [
+            "outer_soft",
+            false
+          ],
+          [
+            "inner_soft",
+            false
+          ],
+          [
+            "outer_hard",
+            false
+          ],
+          [
+            "dry_withered",
+            false
+          ],
+          [
+            "patterned",
+            false
+          ],
+          [
+            "broken",
+            false
+          ]
+        ],
+        "options": {},
+        "expected_status": "insufficient_observation",
+        "actual": {
+          "status": "insufficient_observation",
+          "matched": [
+            "乾"
+          ],
+          "possible": [
+            "乾",
+            "兌"
+          ],
+          "matched_rules": [
+            "SH01"
+          ],
+          "possible_rules": [
+            "SH01",
+            "SH02"
+          ]
+        }
+      },
+      {
+        "id": "F03",
+        "method": "shape",
+        "observations": [
+          [
+            "round",
+            true
+          ],
+          [
+            "hard",
+            false
+          ],
+          [
+            "square",
+            false
+          ],
+          [
+            "soft",
+            false
+          ],
+          [
+            "upturned",
+            false
+          ],
+          [
+            "overturned",
+            false
+          ],
+          [
+            "long",
+            false
+          ],
+          [
+            "inner_hard",
+            false
+          ],
+          [
+            "outer_soft",
+            false
+          ],
+          [
+            "inner_soft",
+            false
+          ],
+          [
+            "outer_hard",
+            false
+          ],
+          [
+            "dry_withered",
+            false
+          ],
+          [
+            "patterned",
+            false
+          ],
+          [
+            "broken",
+            false
+          ]
+        ],
+        "options": {},
+        "expected_status": "singleton_in_bounded_rules",
+        "actual": {
+          "status": "singleton_in_bounded_rules",
+          "matched": [
+            "乾"
+          ],
+          "possible": [
+            "乾"
+          ],
+          "matched_rules": [
+            "SH01"
+          ],
+          "possible_rules": [
+            "SH01"
+          ]
+        }
+      },
+      {
+        "id": "F04",
+        "method": "shape",
+        "observations": [
+          [
+            "round",
+            true
+          ],
+          [
+            "hard",
+            false
+          ],
+          [
+            "square",
+            false
+          ],
+          [
+            "soft",
+            false
+          ],
+          [
+            "upturned",
+            false
+          ],
+          [
+            "overturned",
+            false
+          ],
+          [
+            "long",
+            false
+          ],
+          [
+            "inner_hard",
+            false
+          ],
+          [
+            "outer_soft",
+            false
+          ],
+          [
+            "inner_soft",
+            false
+          ],
+          [
+            "outer_hard",
+            false
+          ],
+          [
+            "dry_withered",
+            false
+          ],
+          [
+            "patterned",
+            false
+          ],
+          [
+            "broken",
+            false
+          ],
+          [
+            "round",
+            true
+          ],
+          [
+            "round",
+            null
+          ]
+        ],
+        "options": {},
+        "expected_status": "singleton_in_bounded_rules",
+        "actual": {
+          "status": "singleton_in_bounded_rules",
+          "matched": [
+            "乾"
+          ],
+          "possible": [
+            "乾"
+          ],
+          "matched_rules": [
+            "SH01"
+          ],
+          "possible_rules": [
+            "SH01"
+          ]
+        }
+      },
+      {
+        "id": "F05",
+        "method": "shape",
+        "observations": [
+          [
+            "round",
+            false
+          ],
+          [
+            "hard",
+            false
+          ],
+          [
+            "square",
+            false
+          ],
+          [
+            "soft",
+            false
+          ],
+          [
+            "upturned",
+            false
+          ],
+          [
+            "overturned",
+            false
+          ],
+          [
+            "long",
+            false
+          ],
+          [
+            "inner_hard",
+            false
+          ],
+          [
+            "outer_soft",
+            false
+          ],
+          [
+            "inner_soft",
+            false
+          ],
+          [
+            "outer_hard",
+            false
+          ],
+          [
+            "dry_withered",
+            false
+          ],
+          [
+            "patterned",
+            false
+          ],
+          [
+            "broken",
+            false
+          ]
+        ],
+        "options": {},
+        "expected_status": "no_match_in_bounded_rules",
+        "actual": {
+          "status": "no_match_in_bounded_rules",
+          "matched": [],
+          "possible": [],
+          "matched_rules": [],
+          "possible_rules": []
+        }
+      },
+      {
+        "id": "F06",
+        "method": "shape",
+        "observations": [
+          [
+            "round",
+            false
+          ],
+          [
+            "hard",
+            false
+          ],
+          [
+            "square",
+            false
+          ],
+          [
+            "soft",
+            false
+          ],
+          [
+            "upturned",
+            false
+          ],
+          [
+            "overturned",
+            false
+          ],
+          [
+            "long",
+            false
+          ],
+          [
+            "inner_hard",
+            true
+          ],
+          [
+            "outer_soft",
+            true
+          ],
+          [
+            "inner_soft",
+            false
+          ],
+          [
+            "outer_hard",
+            false
+          ],
+          [
+            "dry_withered",
+            false
+          ],
+          [
+            "patterned",
+            false
+          ],
+          [
+            "broken",
+            false
+          ]
+        ],
+        "options": {},
+        "expected_status": "singleton_in_bounded_rules",
+        "actual": {
+          "status": "singleton_in_bounded_rules",
+          "matched": [
+            "坎"
+          ],
+          "possible": [
+            "坎"
+          ],
+          "matched_rules": [
+            "SH08"
+          ],
+          "possible_rules": [
+            "SH08"
+          ]
+        }
+      },
+      {
+        "id": "F07",
+        "method": "shape",
+        "observations": [
+          [
+            "round",
+            false
+          ],
+          [
+            "hard",
+            false
+          ],
+          [
+            "square",
+            false
+          ],
+          [
+            "soft",
+            false
+          ],
+          [
+            "upturned",
+            false
+          ],
+          [
+            "overturned",
+            false
+          ],
+          [
+            "long",
+            false
+          ],
+          [
+            "inner_hard",
+            true
+          ],
+          [
+            "outer_soft",
+            null
+          ],
+          [
+            "inner_soft",
+            false
+          ],
+          [
+            "outer_hard",
+            false
+          ],
+          [
+            "dry_withered",
+            false
+          ],
+          [
+            "patterned",
+            false
+          ],
+          [
+            "broken",
+            false
+          ]
+        ],
+        "options": {},
+        "expected_status": "insufficient_observation",
+        "actual": {
+          "status": "insufficient_observation",
+          "matched": [],
+          "possible": [
+            "坎"
+          ],
+          "matched_rules": [],
+          "possible_rules": [
+            "SH08"
+          ]
+        }
+      },
+      {
+        "id": "F08",
+        "method": "shape",
+        "observations": [
+          [
+            "round",
+            false
+          ],
+          [
+            "hard",
+            false
+          ],
+          [
+            "square",
+            false
+          ],
+          [
+            "soft",
+            false
+          ],
+          [
+            "upturned",
+            false
+          ],
+          [
+            "overturned",
+            false
+          ],
+          [
+            "long",
+            false
+          ],
+          [
+            "inner_hard",
+            false
+          ],
+          [
+            "outer_soft",
+            false
+          ],
+          [
+            "inner_soft",
+            true
+          ],
+          [
+            "outer_hard",
+            true
+          ],
+          [
+            "dry_withered",
+            false
+          ],
+          [
+            "patterned",
+            false
+          ],
+          [
+            "broken",
+            false
+          ]
+        ],
+        "options": {},
+        "expected_status": "singleton_in_bounded_rules",
+        "actual": {
+          "status": "singleton_in_bounded_rules",
+          "matched": [
+            "離"
+          ],
+          "possible": [
+            "離"
+          ],
+          "matched_rules": [
+            "SH09"
+          ],
+          "possible_rules": [
+            "SH09"
+          ]
+        }
+      },
+      {
+        "id": "F09",
+        "method": "shape",
+        "observations": [
+          [
+            "round",
+            true
+          ],
+          [
+            "hard",
+            false
+          ],
+          [
+            "square",
+            false
+          ],
+          [
+            "soft",
+            false
+          ],
+          [
+            "upturned",
+            false
+          ],
+          [
+            "overturned",
+            false
+          ],
+          [
+            "long",
+            false
+          ],
+          [
+            "inner_hard",
+            false
+          ],
+          [
+            "outer_soft",
+            false
+          ],
+          [
+            "inner_soft",
+            false
+          ],
+          [
+            "outer_hard",
+            false
+          ],
+          [
+            "dry_withered",
+            false
+          ],
+          [
+            "patterned",
+            false
+          ],
+          [
+            "broken",
+            false
+          ],
+          [
+            "round",
+            false
+          ]
+        ],
+        "options": {},
+        "expected_status": "observation_conflict",
+        "actual": {
+          "status": "observation_conflict",
+          "matched": [],
+          "possible": []
+        }
+      },
+      {
+        "id": "F10",
+        "method": "color",
+        "observations": [
+          [
+            "bluegreen",
+            false
+          ],
+          [
+            "redpurple",
+            false
+          ],
+          [
+            "yellow",
+            false
+          ],
+          [
+            "white",
+            true
+          ],
+          [
+            "black",
+            false
+          ]
+        ],
+        "options": {},
+        "expected_status": "singleton_in_bounded_rules",
+        "actual": {
+          "status": "singleton_in_bounded_rules",
+          "matched": [
+            "兌"
+          ],
+          "possible": [
+            "兌"
+          ],
+          "matched_rules": [
+            "CL04"
+          ],
+          "possible_rules": [
+            "CL04"
+          ]
+        }
+      },
+      {
+        "id": "F11",
+        "method": "classical_reference",
+        "observations": [
+          [
+            "white",
+            true
+          ]
+        ],
+        "options": {},
+        "expected_status": "method_unresolved",
+        "actual": {
+          "status": "method_unresolved",
+          "matched": [],
+          "possible": []
+        }
+      },
+      {
+        "id": "F12",
+        "method": "commentary",
+        "observations": [
+          [
+            "direction_north",
+            true
+          ],
+          [
+            "listening",
+            true
+          ]
+        ],
+        "options": {},
+        "expected_status": "method_unresolved",
+        "actual": {
+          "status": "method_unresolved",
+          "matched": [],
+          "possible": []
+        }
+      },
+      {
+        "id": "F13",
+        "method": "shape",
+        "observations": [
+          [
+            "round",
+            true
+          ],
+          [
+            "hard",
+            false
+          ],
+          [
+            "square",
+            false
+          ],
+          [
+            "soft",
+            false
+          ],
+          [
+            "upturned",
+            false
+          ],
+          [
+            "overturned",
+            false
+          ],
+          [
+            "long",
+            false
+          ],
+          [
+            "inner_hard",
+            false
+          ],
+          [
+            "outer_soft",
+            false
+          ],
+          [
+            "inner_soft",
+            false
+          ],
+          [
+            "outer_hard",
+            false
+          ],
+          [
+            "dry_withered",
+            false
+          ],
+          [
+            "patterned",
+            false
+          ],
+          [
+            "broken",
+            false
+          ]
+        ],
+        "options": {
+          "methodFrozen": false
+        },
+        "expected_status": "method_unresolved",
+        "actual": {
+          "status": "method_unresolved",
+          "matched": [],
+          "possible": []
+        }
+      },
+      {
+        "id": "F14",
+        "method": "shape",
+        "observations": [
+          [
+            "round",
+            true
+          ],
+          [
+            "hard",
+            false
+          ],
+          [
+            "square",
+            false
+          ],
+          [
+            "soft",
+            false
+          ],
+          [
+            "upturned",
+            false
+          ],
+          [
+            "overturned",
+            false
+          ],
+          [
+            "long",
+            false
+          ],
+          [
+            "inner_hard",
+            false
+          ],
+          [
+            "outer_soft",
+            false
+          ],
+          [
+            "inner_soft",
+            false
+          ],
+          [
+            "outer_hard",
+            false
+          ],
+          [
+            "dry_withered",
+            false
+          ],
+          [
+            "patterned",
+            false
+          ],
+          [
+            "broken",
+            false
+          ]
+        ],
+        "options": {
+          "partFrozen": false
+        },
+        "expected_status": "object_part_unresolved",
+        "actual": {
+          "status": "object_part_unresolved",
+          "matched": [],
+          "possible": []
+        }
+      },
+      {
+        "id": "F15",
+        "method": "shape",
+        "observations": [
+          [
+            "round",
+            true
+          ],
+          [
+            "hard",
+            false
+          ],
+          [
+            "square",
+            false
+          ],
+          [
+            "soft",
+            false
+          ],
+          [
+            "upturned",
+            false
+          ],
+          [
+            "overturned",
+            false
+          ],
+          [
+            "long",
+            false
+          ],
+          [
+            "inner_hard",
+            false
+          ],
+          [
+            "outer_soft",
+            false
+          ],
+          [
+            "inner_soft",
+            false
+          ],
+          [
+            "outer_hard",
+            false
+          ],
+          [
+            "dry_withered",
+            false
+          ],
+          [
+            "patterned",
+            false
+          ],
+          [
+            "broken",
+            false
+          ]
+        ],
+        "options": {
+          "timeFrozen": false
+        },
+        "expected_status": "observation_phase_unresolved",
+        "actual": {
+          "status": "observation_phase_unresolved",
+          "matched": [],
+          "possible": []
+        }
+      },
+      {
+        "id": "F16",
+        "method": "object_catalog",
+        "observations": [
+          [
+            "hard",
+            true
+          ],
+          [
+            "horse",
+            false
+          ],
+          [
+            "horse_neigh",
+            false
+          ],
+          [
+            "round",
+            false
+          ],
+          [
+            "square",
+            false
+          ]
+        ],
+        "options": {},
+        "expected_status": "singleton_in_bounded_rules",
+        "actual": {
+          "status": "singleton_in_bounded_rules",
+          "matched": [
+            "乾"
+          ],
+          "possible": [
+            "乾"
+          ],
+          "matched_rules": [
+            "CAT01"
+          ],
+          "possible_rules": [
+            "CAT01"
+          ]
+        }
+      },
+      {
+        "id": "F17",
+        "method": "object_catalog",
+        "observations": [
+          [
+            "hard",
+            false
+          ],
+          [
+            "horse",
+            true
+          ],
+          [
+            "horse_neigh",
+            true
+          ],
+          [
+            "round",
+            false
+          ],
+          [
+            "square",
+            false
+          ]
+        ],
+        "options": {},
+        "expected_status": "ambiguous_matched",
+        "actual": {
+          "status": "ambiguous_matched",
+          "matched": [
+            "乾",
+            "震"
+          ],
+          "possible": [
+            "乾",
+            "震"
+          ],
+          "matched_rules": [
+            "CAT02",
+            "CAT03"
+          ],
+          "possible_rules": [
+            "CAT02",
+            "CAT03"
+          ]
+        }
+      },
+      {
+        "id": "F18",
+        "method": "shape",
+        "observations": [
+          [
+            "round",
+            false
+          ],
+          [
+            "hard",
+            true
+          ],
+          [
+            "square",
+            false
+          ],
+          [
+            "soft",
+            false
+          ],
+          [
+            "upturned",
+            false
+          ],
+          [
+            "overturned",
+            false
+          ],
+          [
+            "long",
+            false
+          ],
+          [
+            "inner_hard",
+            false
+          ],
+          [
+            "outer_soft",
+            false
+          ],
+          [
+            "inner_soft",
+            false
+          ],
+          [
+            "outer_hard",
+            false
+          ],
+          [
+            "dry_withered",
+            false
+          ],
+          [
+            "patterned",
+            false
+          ],
+          [
+            "broken",
+            false
+          ]
+        ],
+        "options": {},
+        "expected_status": "singleton_in_bounded_rules",
+        "actual": {
+          "status": "singleton_in_bounded_rules",
+          "matched": [
+            "兌"
+          ],
+          "possible": [
+            "兌"
+          ],
+          "matched_rules": [
+            "SH02"
+          ],
+          "possible_rules": [
+            "SH02"
+          ]
+        }
+      },
+      {
+        "id": "F19",
+        "method": "shape",
+        "observations": [],
+        "options": {},
+        "expected_status": "insufficient_observation",
+        "actual": {
+          "status": "insufficient_observation",
+          "matched": [],
+          "possible": [
+            "乾",
+            "兌",
+            "坎",
+            "坤",
+            "巽",
+            "艮",
+            "離",
+            "震"
+          ],
+          "matched_rules": [],
+          "possible_rules": [
+            "SH01",
+            "SH02",
+            "SH03",
+            "SH04",
+            "SH05",
+            "SH06",
+            "SH07",
+            "SH08",
+            "SH09",
+            "SH10",
+            "SH11",
+            "SH12"
+          ]
+        }
+      },
+      {
+        "id": "F20",
+        "method": "interpretation",
+        "observations": [
+          [
+            "question_food",
+            true
+          ],
+          [
+            "given_zhen",
+            true
+          ]
+        ],
+        "options": {},
+        "expected_status": "method_unresolved",
+        "actual": {
+          "status": "method_unresolved",
+          "matched": [],
+          "possible": []
+        }
+      },
+      {
+        "id": "F21",
+        "method": "shape",
+        "observations": [
+          [
+            "round",
+            false
+          ],
+          [
+            "hard",
+            null
+          ],
+          [
+            "square",
+            false
+          ],
+          [
+            "soft",
+            false
+          ],
+          [
+            "upturned",
+            false
+          ],
+          [
+            "overturned",
+            false
+          ],
+          [
+            "long",
+            false
+          ],
+          [
+            "inner_hard",
+            true
+          ],
+          [
+            "outer_soft",
+            null
+          ],
+          [
+            "inner_soft",
+            false
+          ],
+          [
+            "outer_hard",
+            false
+          ],
+          [
+            "dry_withered",
+            false
+          ],
+          [
+            "patterned",
+            false
+          ],
+          [
+            "broken",
+            false
+          ]
+        ],
+        "options": {},
+        "expected_status": "insufficient_observation",
+        "actual": {
+          "status": "insufficient_observation",
+          "matched": [],
+          "possible": [
+            "兌",
+            "坎"
+          ],
+          "matched_rules": [],
+          "possible_rules": [
+            "SH02",
+            "SH08"
+          ]
+        }
+      }
+    ],
+    "information_refinement": {
+      "states": 81,
+      "refinements": 216,
+      "statement": "四个谓词各真/假/未知，遍历81种状态；逐个将未知改真或假，共216细化对照；明确匹配不减少，可能集合不扩大。仅逻辑原型，非样本或统计效验。"
+    },
+    "no_ranking": "不设置统一优先级、加权、跨任务合票；多个特征可能相关；不可依据结果选择输入或删掉候选。"
+  },
+  "entries": [
+    {
+      "id": "MH-LEX-0114",
+      "term": "健／順／動／入／陷／麗／止／說",
+      "system": "梅花易数及易学语义参照",
+      "work": "《易传·说卦》七及《周易正义》卷九之七–九、十一",
+      "anchors": [
+        "说卦L189–200",
+        "turn599818view0 L113–114",
+        "turn690082view1 L113–114",
+        "turn599818view1 L113–114"
+      ],
+      "context": "八卦名训（孔疏）和各类配象分章。麗于孔疏为附著；說为泽润万物之悦；坎陷与水处险陷相连。",
+      "grammar": "乾，健也等判断名训，非排他充要条件；震其究为健，羊性顺，股随足取巽顺，说明理由并非八个互斥词。",
+      "preferred": "作局部解释线索；独立记录经文直接配象、注家理由和现代可检验谓词。",
+      "alternatives": [
+        "八个互斥的唯一卦性生成所有对象",
+        "不同解释任务采用多种关系；目前资料支持后者作为开放研究框架，不证明唯一机制。"
+      ],
+      "impact": "不能用一项顺/健等谓词在没有限定时强选唯一卦；卦性词不是已证算法。",
+      "support": [
+        "MH-S-0014",
+        "MH-S-2867",
+        "MH-S-2868",
+        "MH-S-2869",
+        "MH-S-0449"
+      ],
+      "status": "conditional_scope",
+      "limit": "未逐字目验早期注疏原叶；注家之说非现代事实，也未证明梅花直接承继。"
+    },
+    {
+      "id": "MH-LEX-0115",
+      "term": "中剛外柔／內柔外剛",
+      "system": "梅花易数",
+      "work": "《梅花易數》卷一形物占",
+      "anchors": [
+        "B1137 W20 PDF31 turn644033view3",
+        "说卦十一孔疏 L127,130"
+      ],
+      "context": "形物占明确两种内外相反物性；孔疏坎阳在中、离刚在外作不同物象理由。",
+      "grammar": "中/外、内/外为位置状语；刚柔为性质判断；两个条件并列，不能仅由内刚推定外柔。",
+      "preferred": "同时观察或保留未知两个空间属性；可将010/101作为有条件结构类比，不能自动映射所有器物或确定几何空间维度。",
+      "alternatives": [
+        "把物体总体刚硬等同于内刚外柔",
+        "把实际物体内外物性映射成阴阳爻位（待检验的现代编码）"
+      ],
+      "impact": "三值记录中内刚真、外柔未知只生成可能候选；内外条件不能跨对象部位或跨方法拼接。",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0449"
+      ],
+      "status": "witness_limited",
+      "limit": "沿用B1137书影，不算新目验；对称内外两模式不足以构造全八卦映射。"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0029": "B1138形式区分阳爻数、内外无序签名、完整三爻位；前两者碰撞，不从类比推出完整模型。内外映射仅为条件假设。",
+    "MH-Q-0033": "B1138完整核说卦七–九、十一注疏：名训、动物、身体、自然象、后天方位分域。动静、功能、卦爻结构、位置、时令及礼俗多路径并存，羊/牛等有同一顺义，不裁古代唯一生成法。",
+    "MH-Q-0048": "B1138以固定方法/对象部位/观察阶段的三值候选规则测试完整证据、未知、多候选、冲突和无匹配；文献参考及断后解释不自动进入起卦规则，单候选仅限已登记局部规则。未授权断法或生产实现。"
+  },
+  "ledger": {
+    "new_sources": 3,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 3,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2869,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    {
+      "id": "T01",
+      "name": "sha256_known_vector",
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "name": "pinned_predecessor",
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "name": "all_eight_trigrams",
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "name": "yang_count_not_unique",
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "name": "unordered_outer_and_middle_not_unique",
+      "pass": true
+    },
+    {
+      "id": "T06",
+      "name": "inner_outer_shape_pair",
+      "pass": true
+    },
+    {
+      "id": "T07",
+      "name": "rule_identifiers_unique",
+      "pass": true
+    },
+    {
+      "id": "T08",
+      "name": "fixture_F01",
+      "pass": true
+    },
+    {
+      "id": "T09",
+      "name": "fixture_F02",
+      "pass": true
+    },
+    {
+      "id": "T10",
+      "name": "fixture_F03",
+      "pass": true
+    },
+    {
+      "id": "T11",
+      "name": "fixture_F04",
+      "pass": true
+    },
+    {
+      "id": "T12",
+      "name": "fixture_F05",
+      "pass": true
+    },
+    {
+      "id": "T13",
+      "name": "fixture_F06",
+      "pass": true
+    },
+    {
+      "id": "T14",
+      "name": "fixture_F07",
+      "pass": true
+    },
+    {
+      "id": "T15",
+      "name": "fixture_F08",
+      "pass": true
+    },
+    {
+      "id": "T16",
+      "name": "fixture_F09",
+      "pass": true
+    },
+    {
+      "id": "T17",
+      "name": "fixture_F10",
+      "pass": true
+    },
+    {
+      "id": "T18",
+      "name": "fixture_F11",
+      "pass": true
+    },
+    {
+      "id": "T19",
+      "name": "fixture_F12",
+      "pass": true
+    },
+    {
+      "id": "T20",
+      "name": "fixture_F13",
+      "pass": true
+    },
+    {
+      "id": "T21",
+      "name": "fixture_F14",
+      "pass": true
+    },
+    {
+      "id": "T22",
+      "name": "fixture_F15",
+      "pass": true
+    },
+    {
+      "id": "T23",
+      "name": "fixture_F16",
+      "pass": true
+    },
+    {
+      "id": "T24",
+      "name": "fixture_F17",
+      "pass": true
+    },
+    {
+      "id": "T25",
+      "name": "fixture_F18",
+      "pass": true
+    },
+    {
+      "id": "T26",
+      "name": "fixture_F19",
+      "pass": true
+    },
+    {
+      "id": "T27",
+      "name": "fixture_F20",
+      "pass": true
+    },
+    {
+      "id": "T28",
+      "name": "fixture_F21",
+      "pass": true
+    },
+    {
+      "id": "T29",
+      "name": "unknown_hard_distinct_from_false",
+      "pass": true
+    },
+    {
+      "id": "T30",
+      "name": "duplicate_invariant",
+      "pass": true
+    },
+    {
+      "id": "T31",
+      "name": "conjunction_possible_not_matched",
+      "pass": true
+    },
+    {
+      "id": "T32",
+      "name": "same_name_diff_method",
+      "pass": true
+    },
+    {
+      "id": "T33",
+      "name": "three_valued_information_refinement",
+      "pass": true
+    },
+    {
+      "id": "T34",
+      "name": "source_ids_urls_append",
+      "pass": true
+    },
+    {
+      "id": "T35",
+      "name": "index_append",
+      "pass": true
+    },
+    {
+      "id": "T36",
+      "name": "open_MH-Q-0029",
+      "pass": true
+    },
+    {
+      "id": "T37",
+      "name": "open_MH-Q-0033",
+      "pass": true
+    },
+    {
+      "id": "T38",
+      "name": "open_MH-Q-0048",
+      "pass": true
+    },
+    {
+      "id": "T39",
+      "name": "new_paths",
+      "pass": true
+    },
+    {
+      "id": "T40",
+      "name": "frozen_no_prediction",
+      "pass": true
+    }
+  ],
+  "verification": "实际40项JS断言；21条件夹具和81状态/216信息细化对照；本批新电子录文3，原页0，真实效验0。新HEAD CI待验。"
+}
