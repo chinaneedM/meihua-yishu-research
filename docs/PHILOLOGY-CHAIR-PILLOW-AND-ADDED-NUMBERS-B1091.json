@@ -1,0 +1,492 @@
+{
+  "schema": "MH-PHILOLOGY-CHAIR-PILLOW-AND-ADDED-NUMBERS-V1",
+  "batch": "B1091",
+  "date": "2026-12-29",
+  "parent_batch": "B1090",
+  "title": "所置、破期与加事物之数，四种算式何时可辨",
+  "baseline": {
+    "head": "41651e841fca8cfcdcf9b46a0be484956277428e",
+    "tree": "7e8f449dccea7bb3825f54ed45166c685686b5ed",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52447211147,
+    "recovery_job": 162244270655,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1091 复读四组五文件20页位，德聚堂第1页新入。枕破、授书、置椅取时及椅底期限分开。克应诀起卦加数与卦成后审全卦分步。加数示意四路，经6912组与三种缺字段反查，同盘不证加数出处。增4词至61，未发现器物原例数值或独立占验。",
+  "next": "B1092转德聚堂D6卦气旺衰及D7年月日时与物数，校韩一、文明、庆应对应页。核辰戌丑未的月字范围和春夏秋冬旺衰，参D45衰旺与期法。区分当时强弱、未来时段、起卦月数。优先找能否在同一书影判定节令换月或历月的证据，保留未定，不复制B206/652/996。四P0继续，生产软件冻结。",
+  "prior": [
+    "docs/DATE-HOUR-CAST-DAY-RESPONSE-COLLISION-B851.json",
+    "docs/SECOND-PREFACE-NARRATIVE-AND-CASTING-ORDER-B887.json",
+    "docs/OBJECT-TIME-CORRIGENDA-B1054.json",
+    "docs/OBJECT-COMMENTARIES-B1055.json",
+    "docs/CHAIR-AND-PILLOW-B1057.json",
+    "docs/SI-HOUR-AND-JIE-B1058.json",
+    "docs/PHILOLOGY-DAY-COUNT-AND-EVENT-SCOPE-B1086.json",
+    "docs/PHILOLOGY-STATIC-OBJECTS-AND-TRIGGER-HOURS-B1089.json",
+    "docs/PHILOLOGY-THREE-HOUSES-AND-CHANGED-HEXAGRAMS-B1090.json"
+  ],
+  "work_package": "补入德聚堂与韩藏序文，对照B1057，追所置与新置，单独检验加数位置、遗漏年月日和或时支所造成的不可辨。",
+  "access": "主读D、H1、H2、W。K5、6、10按协同逐页复核。D1由Commons目录页直接点960图。前批直接复用四页标记在views。H1与H2为同馆条目分册。证据范围只到这些序文及相应篇章。",
+  "stories": {
+    "D": {
+      "chair_input": null,
+      "chair_action": "置一椅以數推之",
+      "chair_inscribed": "某年月日",
+      "chair_recount": "至期果有道者來訪",
+      "pillow": "某年月日某時，指击鼠破枕。",
+      "actual_input": null,
+      "additional_number": null,
+      "independent_result": false
+    },
+    "H1": {
+      "chair_input": null,
+      "chair_action": "置一椅以數推",
+      "chair_inscribed": "某年月日",
+      "chair_recount": "至期果有道者來訪",
+      "pillow": "某年月日某時，指击鼠破枕。",
+      "actual_input": null,
+      "additional_number": null,
+      "independent_result": false
+    },
+    "K": {
+      "chair_input": "所置年月日時",
+      "chair_action": "置一椅，就以所置年月日時推卜",
+      "chair_inscribed": "某年月日",
+      "chair_recount": "至期果有道者來訪",
+      "pillow": "卯年四月重四日〔巳形〕時，破期。重四与时数的日注另见B1057–58。",
+      "actual_input": null,
+      "additional_number": null,
+      "independent_result": false
+    },
+    "W": {
+      "chair_input": null,
+      "chair_action": "置一椅以數推之",
+      "chair_inscribed": "某年月日",
+      "chair_recount": "果有道者來訪",
+      "pillow": "某年月日某時，指击鼠破枕。",
+      "actual_input": null,
+      "additional_number": null,
+      "independent_result": false
+    }
+  },
+  "scope": "未列项均指本处未写或不能认定。陶家遗言与椅底题记分存，授书与破期不合并。D1、H1:15的某年月日某时属于破枕，陶家授书另见某年某月某时。H1共用一个序文见证组，不推独立传承。",
+  "probe": {
+    "definition": "s=原始年月日和，h=时序1至12，k=人为给定额外正整数，t=s+h。四路依次为0不加(s,t,t)，1上卦前加(s+k,t+k,t+k)，2定上后加(s,t+k,t+k)，3只入爻(s,t,t+k)。括号列上、下、爻的未归约数。0作对照，与加字不完全相容，3也只作诊断。",
+    "example": [
+      [
+        8,
+        7,
+        5
+      ],
+      [
+        1,
+        8,
+        6
+      ],
+      [
+        8,
+        8,
+        6
+      ],
+      [
+        8,
+        7,
+        6
+      ]
+    ],
+    "input": [
+      16,
+      7,
+      1
+    ],
+    "method_sets": {
+      "hour_missing": {
+        "0": 1,
+        "1": 12,
+        "2": 1,
+        "3": 12,
+        "02": 11
+      },
+      "date_sum_missing": {
+        "2": 24,
+        "3": 24,
+        "01": 24
+      },
+      "both_missing": {
+        "3": 192,
+        "012": 192
+      }
+    },
+    "inverse": "反查固定k=1，键为可行路径编号合集。每个不同的上、下、爻三元组只计一次。缺年月日和时遍历1到24的同余类。",
+    "limit": "只比较是否能由数字辨别四路。k取一是示意，未定为器物数量。既无旧例全套输入也无新的前瞻验证。"
+  },
+  "witnesses": {
+    "W": {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "edition": "文明书局本，1925",
+      "pdf_pages": 232
+    },
+    "H1": {
+      "source": "MH-S-0038",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CNTS-00047981941_1_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D%28%E5%AE%8B%29_%E8%91%97.pdf",
+      "edition": "韩国国立中央图书馆藏第一文件，具体抄写及成书时代不由本批决定",
+      "pdf_pages": 78
+    },
+    "K": {
+      "source": "MH-S-0036",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "edition": "庆应义塾藏写本；馆目鉴定室町后期写，序纪景泰甲戌，不由此定本文起源",
+      "pdf_pages": 41
+    },
+    "D": {
+      "source": "MH-S-2706",
+      "edition": "《故宮珍本叢刊》415册首书德聚堂本（馆藏影印线索）；清刊依目录，不定刊年或版次。",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GGZBCK415_梅花易數_増補詳注六爻一撮金易數_官板大六壬神課金口訣_邵子易數_大六壬課經集.pdf",
+      "pdf_pages": 502,
+      "catalog": "https://commons.wikimedia.org/wiki/File:GGZBCK415_梅花易數_増補詳注六爻一撮金易數_官板大六壬神課金口訣_邵子易數_大六壬課經集.pdf"
+    },
+    "H2": {
+      "source": "MH-S-0127",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/CNTS-00047981941_2_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D(%E5%AE%8B)_%E8%91%97.pdf",
+      "pdf_pages": 107,
+      "edition": "韩国国立中央图书馆藏 CNTS-00047981941 第二文件，与H1同馆藏分册。抄年未裁。"
+    }
+  },
+  "views": [
+    {
+      "witness": "D",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn592678734view0",
+      "scope": "序上枕中题字、序下传书。",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "D",
+      "pdf_page": 2,
+      "zero_based": 1,
+      "receipt": "turn354757733view0",
+      "scope": "置椅、椅底、至期及序末。",
+      "coverage": "re-read_existing",
+      "preview_width": 960
+    },
+    {
+      "witness": "D",
+      "pdf_page": 40,
+      "zero_based": 39,
+      "receipt": "turn289749374view0",
+      "scope": "下·器物、成毁与期长单位。",
+      "coverage": "reuse_B1090",
+      "preview_width": 960,
+      "prior": "B1090"
+    },
+    {
+      "witness": "D",
+      "pdf_page": 45,
+      "zero_based": 44,
+      "receipt": "turn956673031view0",
+      "scope": "上·克应诀，此年月日時、事物之数、卦成及约期。",
+      "coverage": "re-read_existing",
+      "preview_width": 960
+    },
+    {
+      "witness": "W",
+      "pdf_page": 3,
+      "zero_based": 2,
+      "receipt": "turn788091661view0",
+      "scope": "枕和陶家授书。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 4,
+      "zero_based": 3,
+      "receipt": "turn788091661view1",
+      "scope": "置椅和椅底题。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 97,
+      "zero_based": 96,
+      "receipt": "turn198413491view0",
+      "scope": "器物耐用。",
+      "coverage": "reuse_B1090",
+      "prior": "B1090"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 98,
+      "zero_based": 97,
+      "receipt": "turn395317802view3",
+      "scope": "器物年、月、日数。",
+      "coverage": "reuse_B1090",
+      "preview_width": 500,
+      "prior": "B1090"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 113,
+      "zero_based": 112,
+      "receipt": "turn288219713view0",
+      "scope": "克应诀无此字，起卦和约期。",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 114,
+      "zero_based": 113,
+      "receipt": "turn209494317view0",
+      "scope": "继谈器物远近，笔墨。",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H1",
+      "pdf_page": 15,
+      "zero_based": 14,
+      "receipt": "turn792501343view0",
+      "scope": "枕破的年月日时。",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H1",
+      "pdf_page": 16,
+      "zero_based": 15,
+      "receipt": "turn745742864view0",
+      "scope": "置一椅、椅底某年月日。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "H1",
+      "pdf_page": 17,
+      "zero_based": 16,
+      "receipt": "turn745742864view1",
+      "scope": "坐破至期、叙事坐破。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 57,
+      "zero_based": 56,
+      "receipt": "turn863258391view0",
+      "scope": "器物篇。",
+      "coverage": "reuse_B1090",
+      "preview_width": 500,
+      "prior": "B1090"
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 58,
+      "zero_based": 57,
+      "receipt": "turn118010725view0",
+      "scope": "年、月、日数。",
+      "coverage": "reuse_B1090",
+      "preview_width": 500,
+      "prior": "B1090"
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 71,
+      "zero_based": 70,
+      "receipt": "turn463795066view0",
+      "scope": "器物新置、事物之数及全卦之数。",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 72,
+      "zero_based": 71,
+      "receipt": "turn966637012view0",
+      "scope": "笔墨与日计。",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "K",
+      "pdf_page": 5,
+      "zero_based": 4,
+      "receipt": "turn364343089view0",
+      "scope": "枕中题记与授书分开。协同复核。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 6,
+      "zero_based": 5,
+      "receipt": "turn830532699view0",
+      "scope": "所置年月日時和底题年月日。协同复核。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 10,
+      "zero_based": 9,
+      "receipt": "turn719949909view0",
+      "scope": "器物初置、成器及椅枕。协同复核。",
+      "coverage": "re-read_existing"
+    }
+  ],
+  "entries": [
+    {
+      "id": "MH-LEX-0058",
+      "term": "所置年月日時／某年月日",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "K6、10",
+        "D2上",
+        "H1:16–17",
+        "W4"
+      ],
+      "context": "置椅后推卜与椅底所书分叙。",
+      "grammar": "K所置修饰年月日時，推卜的时间参数取自置的事件。底题某年月日预说坐折。H1写以数推，D、W以数推之，均未在此逐列四项。",
+      "preferred": "K列出输入字段，四本所核椅底文字均只列年月日。",
+      "alternatives": [
+        "置可能指置办、设置等，未见椅的具体履历。"
+      ],
+      "impact": "分开记录取数事件与题记期限的精度，不能以某代入数值。",
+      "status": "context_supported",
+      "support": [
+        "MH-S-0036",
+        "MH-S-2706",
+        "MH-S-0038",
+        "MH-S-0004"
+      ],
+      "limit": "序中未明置椅为初置，亦无额外加数或实际年月日时可复原。"
+    },
+    {
+      "id": "MH-LEX-0059",
+      "term": "所枕／枕破／至期",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "K5–6",
+        "D1–2",
+        "H1:15–17",
+        "W3–4"
+      ],
+      "context": "以枕击鼠后看到枕中文字，另叙陶家授书，之后有折椅。",
+      "grammar": "所枕瓦枕前枕为动词，瓦枕为物名。枕破是题记所指的事件，至期在椅事中回指预记的坐破时段。",
+      "preferred": "枕中记破时，椅底记预期坐折。分开题字内容、何时看到题字和事后讲述。",
+      "alternatives": [
+        "瓦枕制成或购置时间均可能另有记录，本段未给。"
+      ],
+      "impact": "不能把破时当成器物制成时，不能把授书之约移给枕。",
+      "status": "context_supported",
+      "support": [
+        "MH-S-0036",
+        "MH-S-2706",
+        "MH-S-0038",
+        "MH-S-0004"
+      ],
+      "limit": "文明椅事用果有道者来访，无须添至期。叙事先后不能证明预先封存。"
+    },
+    {
+      "id": "MH-LEX-0060",
+      "term": "器物之新置／俱以此",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "D45上",
+        "H2:71",
+        "W113",
+        "K10"
+      ],
+      "context": "克应条并列初创、始婚、方葬、新置。",
+      "grammar": "D与韩藏有此字，接历时项，韩藏日下墨浅；W俱以年月日時。俱统摄所列的事，此就各自起始事件回指。",
+      "preferred": "新置在此是器物一项的时间参照，不能以问占时间或后来损坏时间直接取代。",
+      "alternatives": [
+        "新购、新置妥都可能，用例未判。"
+      ],
+      "impact": "把动作与实际时刻分开。即使明列四项，也未说明用什么时制。",
+      "status": "context_supported",
+      "support": [
+        "MH-S-2706",
+        "MH-S-0127",
+        "MH-S-0004",
+        "MH-S-0036"
+      ],
+      "limit": "不拿新置抹去卷一成器的可能。彼此相近的书序并非独立占例。",
+      "revision_of": "MH-LEX-0051"
+    },
+    {
+      "id": "MH-LEX-0061",
+      "term": "加事物之數／卦成則",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "D45上",
+        "H2:71–72",
+        "W113–114",
+        "D40下",
+        "W97–98",
+        "H2:57–58"
+      ],
+      "context": "克应诀由叙列事件过渡至推卦及定期。",
+      "grammar": "加的宾语为事物之数，而起卦在后。卦成则引出体用互变、全卦之数及期长。",
+      "preferred": "所加的数与成卦后审视的数属于不同步骤。",
+      "alternatives": [
+        "器物数可能按数量、类序或别法取值，未见本例指名。",
+        "加在哪一步仍须有可辨算例。"
+      ],
+      "impact": "先记加数的来源、原值与进入位置，再看卦后用何数及何单位定期。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-2706",
+        "MH-S-0127",
+        "MH-S-0004"
+      ],
+      "limit": "无证据将一椅之一定作加一，或将三宅加姓套用到器物。",
+      "revision_of": "MH-LEX-0042"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0064": "B1091 序文置椅、破枕、陶家授书分列。器物新置的时间与题记所指日期不互填。加一示例删时支后出现11种同盘歧义。",
+    "MH-Q-0071": "B1091 枕中见字在破后，椅底书期与揭示分离。未获独立封存或实际反馈。",
+    "MH-Q-0045": "B1091 加事物之数在起卦句内，全卦数在卦成后。以四种加数位置为诊断，未证一椅应加一。",
+    "MH-Q-0002": "B1091 德聚堂与韩藏第一册序同有置椅推数、月日底题及至期。庆应明列所置年月日時。所见序文未能核定叙事作者或实例真实性。",
+    "MH-Q-0013": "B1091 仅在上下卦及爻取原数的假设下，后置加数与改时会同盘。对照时数和事物数的加入位置。"
+  },
+  "source_updates": {
+    "MH-S-2706": "序1新入，序2复核置椅与题记，卷二末器物，卷三克应诀此年月日時。",
+    "MH-S-0038": "韩藏第一文件15–17，枕破、授书、置椅推数与事后开示题记。",
+    "MH-S-0127": "韩藏二57–58及71–72，期长单位和加数、卦成阶段。",
+    "MH-S-0004": "序3–4，器物97–98，克应113–114无此字。",
+    "MH-S-0036": "5–6枕椅两事及10初置、成器。协同取图核字。"
+  },
+  "ledger": {
+    "new_sources": 0,
+    "updated_sources": 5,
+    "new_questions": 0,
+    "updated_questions": 5,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 1,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2706,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "四组序文椅与枕",
+    "输入、底题、事后知文分层",
+    "此及卦成的语法位置",
+    "器物期长单位",
+    "四位置6912组",
+    "只缺日和",
+    "只缺时",
+    "日和与时俱缺",
+    "术语索引"
+  ]
+}
