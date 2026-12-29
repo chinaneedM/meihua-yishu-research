@@ -2588,9 +2588,12 @@
     "scripts/audit-fixed-calendar-choice-b1099.py",
     "docs/MEIJI-SHANGHAI-DATES-AND-THE-FOURTH-LINE-B1100.json",
     "docs/batches/B1100-MEIJI-SHANGHAI-DATES-AND-THE-FOURTH-LINE.md",
-    "scripts/audit-meiji-shanghai-b1100.py"
+    "scripts/audit-meiji-shanghai-b1100.py",
+    "docs/PRINCIPAL-TERMS-AND-TWO-LEAP-MONTH-LABELS-B1101.json",
+    "docs/batches/B1101-PRINCIPAL-TERMS-AND-TWO-LEAP-MONTH-LABELS.md",
+    "scripts/audit-principal-terms-b1101.py"
   ],
-  "next": "B1100 日本民历、官历与上海报头对举。公历1890-02-11、上海旧历二月十一对应03-01、日本旧历二月十一对应03-31，按同一分项皆师四。卦图与经文定本爻六四，印80后文九四保留，不臆补指解。 B1101 追查1890月序分歧为何持续。并排查1月至4月朔、中气、上海报面二月初一和闰二月及日本两历。只做同一时刻变换经线的反事实，隔离朔日与中气日，量化雨水临界余量。确认哪些日期能区分闰月计数，回到师例。四P0与软件冻结保留。",
+  "next": "B1101 1890年两历四次朔日起点相同。日本历印雨水、春分为同朔日凌晨，向西投影可落前日。两表分别列闰十二月、闰二月。若只重复月数且年数固定，88天窗内最后29天虽月名不同仍全同盘。 B1102 回读附《新增萬年書》的夜子二刻、夜子一刻。核本书凡例、前后实格与清代时宪书夜子初／子正的语法和计刻。比较整刻截尾、就近及整点表记能区分的范围，不能由节气刻反定梅花日界。回到极靠近日界的真实例证，保留四P0及软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2676,26 +2679,26 @@
     }
   },
   "last_batch": {
-    "id": "B1100",
-    "kind": "meiji_shanghai_dates_and_the_fourth_line",
-    "public_audit": "docs/MEIJI-SHANGHAI-DATES-AND-THE-FOURTH-LINE-B1100.json",
-    "new_sources": 8,
-    "updated_sources": 4,
+    "id": "B1101",
+    "kind": "principal_terms_and_two_leap_month_labels",
+    "public_audit": "docs/PRINCIPAL-TERMS-AND-TWO-LEAP-MONTH-LABELS-B1101.json",
+    "new_sources": 12,
+    "updated_sources": 8,
     "new_questions": 0,
     "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 11,
+    "new_page_coverage": 7,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2765,
+    "source_count_after": 2777,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
     "validation_checks": 7,
-    "ci": "Exact push, Meiji and Shanghai calendars, duplicate addends, trigram and line scope."
+    "ci": "Exact push, four paired moons, two principal terms, three midnight regimes and 1056 casts."
   },
   "execution_policy": {
     "version": "R1",
@@ -4623,6 +4626,12 @@
         "audit": "docs/MEIJI-SHANGHAI-DATES-AND-THE-FOURTH-LINE-B1100.json",
         "active_sha256": "68f113144e36c235a8ca71107a3c11f202465df1992bb46e77a87d2cf823ac93",
         "audit_sha256": "63cc0bfec3fba936fc657a3bb49bc07e5300365f1a5e94314c0c1237f1e71974"
+      },
+      {
+        "batch": "B1101",
+        "audit": "docs/PRINCIPAL-TERMS-AND-TWO-LEAP-MONTH-LABELS-B1101.json",
+        "active_sha256": "7a58ef0213695b3fde9197b029d0483c5005ea567df029065564f95832e602f2",
+        "audit_sha256": "6cf0a39bc7b2b19c52473d1e7a1aee749c98d934e10773949d4f1fa363013fa0"
       }
     ]
   },
@@ -4687,5 +4696,6 @@
   "progress_B1097": "B1097 1916年中央观象台刊文按北京平时2月3日23:51定丙辰正月朔，上海报头旁证。香港当时已用格林尼治平时加八，换算跨至4日。区分编历、查历、地方钟面。2月4日初二配立春前卯四与重排初一配辰五同盘。新增三个词例。",
   "progress_B1098": "B1098 1912至1928年全部210次朔，两经线含朔日异者三次。序中1914、1920年11月朔指公历11月内旧历十月朔。两组连续《申报》报头和合历相合。两年各自十月初二与十一月初一所有同名时支同盘。",
   "progress_B1099": "B1099 复读B966日本教材，阳历3月15日与同日复原旧历二月十七，酉十得渐三与比四。只改时支为戌得观四，同下卦同动爻不等同盘。固定年数十一去日期有26组公历日时支同渐三。1916鸿文题署只登记线索。",
-  "progress_B1100": "B1100 日本民历、官历与上海报头对举。公历1890-02-11、上海旧历二月十一对应03-01、日本旧历二月十一对应03-31，按同一分项皆师四。卦图与经文定本爻六四，印80后文九四保留，不臆补指解。"
+  "progress_B1100": "B1100 日本民历、官历与上海报头对举。公历1890-02-11、上海旧历二月十一对应03-01、日本旧历二月十一对应03-31，按同一分项皆师四。卦图与经文定本爻六四，印80后文九四保留，不臆补指解。",
+  "progress_B1101": "B1101 1890年两历四次朔日起点相同。日本历印雨水、春分为同朔日凌晨，向西投影可落前日。两表分别列闰十二月、闰二月。若只重复月数且年数固定，88天窗内最后29天虽月名不同仍全同盘。"
 }

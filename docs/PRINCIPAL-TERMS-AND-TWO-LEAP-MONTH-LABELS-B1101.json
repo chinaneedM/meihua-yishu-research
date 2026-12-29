@@ -1,0 +1,394 @@
+{
+  "schema": "MH-PRINCIPAL-TERMS-AND-TWO-LEAP-MONTH-LABELS-V1",
+  "batch": "B1101",
+  "date": "2026-12-29",
+  "parent_batch": "B1100",
+  "title": "1890年的雨水与春分，同朔日为何有两个闰月位置",
+  "baseline": {
+    "head": "d26cce95adf956febc6319f90039964c7171cbfe",
+    "tree": "a561fdb729a2adeef97605057fcb381990177395",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52454022101,
+    "recovery_job": 162266748272,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1101 1890年两历四次朔日起点相同。日本历印雨水、春分为同朔日凌晨，向西投影可落前日。两表分别列闰十二月、闰二月。若只重复月数且年数固定，88天窗内最后29天虽月名不同仍全同盘。",
+  "next": "B1102 回读附《新增萬年書》的夜子二刻、夜子一刻。核本书凡例、前后实格与清代时宪书夜子初／子正的语法和计刻。比较整刻截尾、就近及整点表记能区分的范围，不能由节气刻反定梅花日界。回到极靠近日界的真实例证，保留四P0及软件冻结。",
+  "prior": [
+    "docs/TWO-ALMANACS-AND-INTERCALARY-DECEMBER-B999.json",
+    "docs/MEIJI-TWO-DATES-ONE-SET-OF-ADDENDS-B1017.json",
+    "docs/BEIJING-MEAN-TIME-AND-THE-1916-NEW-YEAR-B1097.json",
+    "docs/MEIJI-SHANGHAI-DATES-AND-THE-FOURTH-LINE-B1100.json"
+  ],
+  "work_package": "四个连续月首内追踪空中气月。两端的月名按历表独立读取。检验朔的日期完全相同而中气的日期变化是否已足够，不从报历回猜精确观测。",
+  "source_scope": "M23:3、4、20 采用近代历书分值。4月谷雨分十位较淡，12:35暂读，判断只用4月20日中午附近。JF:14补刊记。中国原颁时宪书条码81408未数字化。ZYF:244为后来附历，非原颁日表。清实录三卷为电子录文。",
+  "moons_japan": [
+    "1890-01-21T08:49",
+    "1890-02-19T19:28",
+    "1890-03-21T06:01",
+    "1890-04-19T17:06"
+  ],
+  "solar_japan": [
+    "1890-01-20T10:28",
+    "1890-02-19T00:59",
+    "1890-03-21T00:41",
+    "1890-04-20T12:35"
+  ],
+  "solar_names": [
+    "大寒",
+    "雨水",
+    "春分",
+    "谷雨"
+  ],
+  "comparison": {
+    "ut_moons": [
+      "1890-01-20T23:49",
+      "1890-02-19T10:28",
+      "1890-03-20T21:02",
+      "1890-04-19T08:06"
+    ],
+    "difference_minutes": [
+      0,
+      0,
+      -1,
+      0
+    ],
+    "equinox_ut": "1890-03-20T15:41:06",
+    "notes": "旧印朔时减去UT表加9小时的结果。春分表独立核到分，雨水不藉此升为秒值。"
+  },
+  "lunar_labels": {
+    "starts": [
+      "1890-01-21",
+      "1890-02-19",
+      "1890-03-21",
+      "1890-04-19"
+    ],
+    "sizes": [
+      29,
+      30,
+      29
+    ],
+    "japan": [
+      "閏十二月",
+      "正月",
+      "二月",
+      "三月"
+    ],
+    "shanghai": [
+      "正月",
+      "二月",
+      "閏二月",
+      "三月"
+    ],
+    "first_basis": "上海1月21日为正月廿二向前推21日，另以《实录》正月朔壬寅校核。其余三期报头直接标初一。日本四月朔日取官历，三月题另以民历四月页为准。"
+  },
+  "chronicle": [
+    [
+      "1890-01-21",
+      "壬寅",
+      "正月朔"
+    ],
+    [
+      "1890-02-18",
+      "庚午",
+      "回溯附表雨水"
+    ],
+    [
+      "1890-02-19",
+      "辛未",
+      "二月朔"
+    ],
+    [
+      "1890-03-20",
+      "庚子",
+      "春分朝日及回溯附表春分"
+    ],
+    [
+      "1890-03-21",
+      "辛丑",
+      "闰二月朔"
+    ]
+  ],
+  "scenario": {
+    "reference": "以M23印分为控制，自东经135°减去相应经差。并非在推定上海各报社或朝廷实测设备。用含朔日开始，不以合朔瞬间划月。",
+    "shift_seconds": [
+      0,
+      3600,
+      4468
+    ],
+    "labels": [
+      "135°E",
+      "120°E",
+      "116°23′E"
+    ],
+    "minute_sweep": [
+      [
+        0,
+        41,
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      [
+        42,
+        59,
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      [
+        60,
+        75,
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "end_note": "换算按时刻落日后再分配。中间区间仅判中气个数，不能依一条空中气规则推月。",
+    "weaker_margin": "120°雨水名义23:59，若印数后移足1分钟即达次日；116°23′投影约23:44:32。后者不称实测秒值。"
+  },
+  "casts": {
+    "start": "1890-01-21",
+    "end": "1890-04-19",
+    "year": 3,
+    "hours": 12,
+    "japan": [
+      12,
+      1,
+      2
+    ],
+    "shanghai_repeat": [
+      1,
+      2,
+      2
+    ],
+    "shanghai_advance": [
+      1,
+      2,
+      3
+    ],
+    "days": 88,
+    "total": 1056,
+    "matching_repeat": 348,
+    "matching_advance": 0,
+    "change_interval": "1890-03-21至04-18，若上海闰二取二，与日本二月全同；顺推三则全异。"
+  },
+  "limits": "此处给定四个朔日及三个期间的中气数，只解释本窗。没有重新编排整年。官历表、民间历、报章、实录、后出附表和现代计算互校，不互代原件。未说明术者是否采用任一种历书。",
+  "modern": {
+    "commit": "2900a9782910b15532440c293e748c7ba10e21cb",
+    "blobs": {
+      "src/sunMoonData.js": "27a176a1658758a3e71f974435870f7ad1556bed",
+      "src/sunMoon.js": "9d36a70ec53c7f0b2b64f8777bba9f2441edace5",
+      "src/decompressSunMoonData.js": "e626e029e5905aeb9811d7e072865b27c569a00d"
+    },
+    "term_row": 5391,
+    "ut1_plus8": [
+      [
+        2,
+        29388,
+        "1890-01-20T09:28"
+      ],
+      [
+        4,
+        72048,
+        "1890-02-18T23:59"
+      ],
+      [
+        6,
+        115260,
+        "1890-03-20T23:41"
+      ],
+      [
+        8,
+        159205,
+        "1890-04-20T11:35"
+      ]
+    ],
+    "interpretation": "取1890减表首年−3501。核对太阳项与公开数值，年份序号基点为前一年12月31日，每日码距1441，普通分值是日内分数。未引入外部执行依赖。"
+  },
+  "witnesses": {
+    "JF": {
+      "source": "MH-S-2759",
+      "edition": "寺田清助 [明治廿三年日曜表] 京都，NDL2535467",
+      "url": "https://commons.wikimedia.org/wiki/File:NDL2535467_(明治廿三年日曜表).pdf",
+      "pdf_pages": 14,
+      "doi": "10.11501/2535467"
+    },
+    "M23": {
+      "source": "MH-S-2758",
+      "edition": "帝國大學《明治廿三年暦》神宮司廳颁行，NDL1085220",
+      "url": "https://commons.wikimedia.org/wiki/File:NDL1085220_明治廿三年暦_-_神武天皇即位紀元二千五百五十年.pdf",
+      "pdf_pages": 30,
+      "catalog": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009279877",
+      "doi": "10.11501/1085220"
+    },
+    "SB0219": {
+      "source": "MH-S-2766",
+      "edition": "《申報》1890-02-19 第6044号",
+      "url": "https://commons.wikimedia.org/wiki/File:Shenbao_1890-02-19.pdf",
+      "pdf_pages": 10
+    },
+    "SB0321": {
+      "source": "MH-S-2767",
+      "edition": "《申報》1890-03-21 第6074号",
+      "url": "https://commons.wikimedia.org/wiki/File:Shenbao_1890-03-21.pdf",
+      "pdf_pages": 10
+    },
+    "SB0419": {
+      "source": "MH-S-2768",
+      "edition": "《申報》1890-04-19 第6103号",
+      "url": "https://commons.wikimedia.org/wiki/File:Shenbao_1890-04-19.pdf",
+      "pdf_pages": 12
+    },
+    "ZYF": {
+      "source": "MH-S-2769",
+      "edition": "《子平真詮》合刊附《新增萬年書》，NLC416-11jh010455-35296",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/NLC416-11jh010455-35296_子平真詮.pdf",
+      "pdf_pages": 287
+    }
+  },
+  "views": [
+    {
+      "witness": "SB0219",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn126894020view0",
+      "scope": "首版光绪十六年二月初一，西历1890-02-19。",
+      "coverage": "new_page",
+      "verification": "协同核图，主读据页位及回执分列"
+    },
+    {
+      "witness": "SB0321",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn977817869view0",
+      "scope": "首版光绪十六年閏二月初一，西历1890-03-21。",
+      "coverage": "new_page",
+      "verification": "协同核图，主读据页位及回执分列"
+    },
+    {
+      "witness": "SB0419",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn318860467view0",
+      "scope": "首版光绪十六年三月初一，西历1890-04-19。",
+      "coverage": "new_page",
+      "verification": "协同核图，主读据页位及回执分列"
+    },
+    {
+      "witness": "ZYF",
+      "pdf_page": 244,
+      "zero_based": 243,
+      "receipt": "turn738785931view0",
+      "scope": "附表印八十五，正月小廿九庚午夜子二刻雨水，二月大三十庚子夜子一刻春分，闰二月小。",
+      "coverage": "new_page",
+      "verification": "主读原页，协同复核"
+    },
+    {
+      "witness": "M23",
+      "pdf_page": 2,
+      "zero_based": 1,
+      "receipt": "turn240868609view0",
+      "scope": "题页、绪言，过夜半为一日、135°。",
+      "coverage": "reuse_B1100",
+      "verification": "主读与协同",
+      "prior": "B1100"
+    },
+    {
+      "witness": "M23",
+      "pdf_page": 3,
+      "zero_based": 2,
+      "receipt": "turn139658883view1",
+      "scope": "一月廿一日朔，时刻栏。",
+      "coverage": "reuse_B1100",
+      "verification": "协同核图，主读据页位及回执分列",
+      "prior": "B1100"
+    },
+    {
+      "witness": "M23",
+      "pdf_page": 4,
+      "zero_based": 3,
+      "receipt": "turn118860906view0",
+      "scope": "二月、三月朔和雨水、春分，两组在同日。",
+      "coverage": "reuse_B1100",
+      "verification": "主读与协同，不据此回填梅花历名",
+      "prior": "B1100"
+    },
+    {
+      "witness": "M23",
+      "pdf_page": 20,
+      "zero_based": 19,
+      "receipt": "turn520849962view0",
+      "scope": "4月19日朔、20日谷雨。",
+      "coverage": "new_page",
+      "verification": "协同读原图"
+    },
+    {
+      "witness": "JF",
+      "pdf_page": 14,
+      "zero_based": 13,
+      "receipt": "turn484451642view0",
+      "scope": "刊记明治廿二年十一月，日数空，寺田清助。",
+      "coverage": "new_page",
+      "verification": "协同读原图"
+    },
+    {
+      "witness": "JF",
+      "pdf_page": 5,
+      "zero_based": 4,
+      "receipt": "turn314242418view0",
+      "scope": "4月19日三月初一，20日谷雨。",
+      "coverage": "new_page",
+      "verification": "主读原图"
+    }
+  ],
+  "entries": [],
+  "question_updates": {
+    "MH-Q-0066": "B1101 以日本官历所刊时刻作经线投影，四次朔日均不变，两中气改日足以复现前三个朔望月中气分配。上海报头独立核标签，未认定历算源相同。",
+    "MH-Q-0064": "B1101 从日本钟面减42至59分的整数分试验在中间月出现两中气。保留日界敏感性，未把当地真太阳时当编历标准。",
+    "MH-Q-0027": "B1101 比较1890年三段共88个民用日期和十二时支。普通二月与闰二月同数会遮蔽29日的月名差异。"
+  },
+  "source_updates": {
+    "MH-S-0114": "turn353866520view2 L132–138同目录81408，清钦天监光绪十六年七政经纬躔度时宪书，标尚未数字化。仅查目。",
+    "MH-S-1458": "turn807440861view1 L1549–50，turn412455629view0 L1625–29。1890年1至4月朔的UT分钟。",
+    "MH-S-2753": "turn324176971view2 L68，同日朔和中气的一般归属及个别例外。",
+    "MH-S-2758": "原历第3–4帧取四朔四中气。第20帧核4月19日朔、20日谷雨。",
+    "MH-S-2759": "4月对照表及末帧刊记，刊日空栏不补。",
+    "MH-S-2760": "沿用B1100上海正月廿二，1月21日起点按日差回推，未冒充当日报头。",
+    "MH-S-2764": "上海二月十一与日本正月十一同日。",
+    "MH-S-2765": "上海闰二月十一与日本二月十一同日。"
+  },
+  "ledger": {
+    "new_sources": 12,
+    "updated_sources": 8,
+    "new_questions": 0,
+    "updated_questions": 3,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 7,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2777,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "四朔四中气原表",
+    "旁核春分和朔时",
+    "上海报头、日历与中方回溯表分列",
+    "含朔日和整瞬间次序对照",
+    "钟面平移逐分及边界",
+    "分配不唯一反例",
+    "逐日十二时支与闰月政策"
+  ]
+}
