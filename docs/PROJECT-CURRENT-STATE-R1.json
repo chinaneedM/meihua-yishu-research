@@ -2546,9 +2546,12 @@
     "scripts/audit-philology-parallels-b1085.py",
     "docs/PHILOLOGY-DAY-COUNT-AND-EVENT-SCOPE-B1086.json",
     "docs/batches/B1086-PHILOLOGY-DAY-COUNT-AND-EVENT-SCOPE.md",
-    "scripts/audit-day-count-b1086.py"
+    "scripts/audit-day-count-b1086.py",
+    "docs/PHILOLOGY-LENGTH-HOUR-AND-DEJUTANG-B1087.json",
+    "docs/batches/B1087-PHILOLOGY-LENGTH-HOUR-AND-DEJUTANG.md",
+    "scripts/audit-length-hour-b1087.py"
   ],
-  "next": "B1086两本18个页位，韩藏二册新增68–74共7页。H2:72笔墨小者以日計之，文明114原图为日卦之，检索文字却作日計之，电子录文另有數。W前句有乎，笔墨按岁非无条件。区分物之至速与我行则速，月期与日数区别承省。新增5条共42，辞书1，6组合成对照。‘日卦’仍无确定算法，四P0、软件冻结。 B1087回到起卦输入，核丈尺、尺寸分段及取爻。对读W18–19、韩一37、K8–11及先后天总论，实核《故宫珍本丛刊》415册德聚堂本书影与同册取数例，顺查其卷三笔墨与恒例。辨加时的宾语、回指与注文字级；找出原占需要记什么方能识别两读，不重复B491/583/1003/1083的单位变换或单个人工例。接续语声选句与分段输入，四P0保留，不解冻。",
+  "next": "B1087 实核22页，德聚堂影印9页首次纳入，与原目录分开。D8–9和韩一37相邻条均有小字，尺寸明加时，丈尺未明。庆应K9两条均未明。D45小笔墨以日计之，D43观梅恒。四种取爻读法全辨条件经18余数组及6912组合复核，非效验。增4词条至46。共同署名不定谱系。 B1088沿D8–9、W16/19、韩一38及K8–9，比较声音配下卦、听语的选句和分卦。重点对D9话多的连接字、大小字及末句界，核同书扣门、今日动静、西林。用能区分句、字、声源和记录缺失的少量反例，不重复B1082六句假设。若新德聚堂实图可得，再核静物初置/初植与同一见证用字。四P0和生产软件冻结保留。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2634,26 +2637,26 @@
     }
   },
   "last_batch": {
-    "id": "B1086",
-    "kind": "philology_day_count_and_event_scope",
-    "public_audit": "docs/PHILOLOGY-DAY-COUNT-AND-EVENT-SCOPE-B1086.json",
+    "id": "B1087",
+    "kind": "philology_length_hour_and_dejutang",
+    "public_audit": "docs/PHILOLOGY-LENGTH-HOUR-AND-DEJUTANG-B1087.json",
     "new_sources": 1,
-    "updated_sources": 3,
+    "updated_sources": 4,
     "new_questions": 0,
-    "updated_questions": 4,
+    "updated_questions": 5,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 7,
+    "new_page_coverage": 9,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2705,
+    "source_count_after": 2706,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 7,
-    "ci": "Exact push, witness layer separation, scope probes and reference checks."
+    "validation_checks": 8,
+    "ci": "Exact push, new facsimile bindings and independent recomputation of the four cases."
   },
   "execution_policy": {
     "version": "R1",
@@ -4497,6 +4500,12 @@
         "audit": "docs/PHILOLOGY-DAY-COUNT-AND-EVENT-SCOPE-B1086.json",
         "active_sha256": "1c8e382a477a29b7727b858d28b6c3cb76fcdce69ab43e5775c1f5eb8e9633c1",
         "audit_sha256": "c9a5d3d5a8c030e137364c73fb8685b3824e9ae1d93a376d87561dbd402e031f"
+      },
+      {
+        "batch": "B1087",
+        "audit": "docs/PHILOLOGY-LENGTH-HOUR-AND-DEJUTANG-B1087.json",
+        "active_sha256": "d7fe6e00c42db7bffa5eb466ee7fba7f940191817989ea7999b80ca0d36471dc",
+        "audit_sha256": "8c84eb2ce4fd271fb7a2a7a7231835ddce4ee47811959a25254411c1e9ff74dc"
       }
     ]
   },
@@ -4547,5 +4556,6 @@
   "progress_B1083": "B1083三見證20既有頁運算定向復讀，補5既有方向頁及李本固現錄文；零/整/除盡、運算賓語與數源、尺寸加時、聲音配數分層；三既有例原數/歸約有2可辨1同爻，尺寸1人工分支、2正整除對照；7條語義索引增至26，3來源(辭書、九章錄文、王力第二冊目錄)。B1082並發已完成後重置基線，保留其成果。H缺圖及K局部省略未裁，4P0、軟件凍結。",
   "progress_B1084": "B1084文明卷二/三9既有頁初核體用主賓、有向五關係、即/中間/終應、體互用互與黨多盛衰、外應輕重；5形式對照+2時序控制，6索引含2追加勘誤、4新義項，累計32。修正B1083兩處錯用revision_of（0023不修訂人品；0026與0015僅相關），保留原批及歷史鏈。卷二體用總訣頁位勘正；W56應用事體及W109觀梅疑文不改。H/K體用對讀未做，非三見證驗收，4P0、軟件凍結。",
   "progress_B1085": "B1085三见证40页定向对读，韩藏第二册新增定位58–67共10页含1低清。H2:65同见观梅恒、互兑乾，取兑前但/俱及圈读分层。K19与W56分读，K22末字倾向賁。少年牛用互皆震、变用皆巽，两例不能唯一支持取用互。复算否定与俱的作用域，新增5词条共37，辞书1。四P0及生产软件冻结保留。",
-  "progress_B1086": "B1086两本18个页位，韩藏二册新增68–74共7页。H2:72笔墨小者以日計之，文明114原图为日卦之，检索文字却作日計之，电子录文另有數。W前句有乎，笔墨按岁非无条件。区分物之至速与我行则速，月期与日数区别承省。新增5条共42，辞书1，6组合成对照。‘日卦’仍无确定算法，四P0、软件冻结。"
+  "progress_B1086": "B1086两本18个页位，韩藏二册新增68–74共7页。H2:72笔墨小者以日計之，文明114原图为日卦之，检索文字却作日計之，电子录文另有數。W前句有乎，笔墨按岁非无条件。区分物之至速与我行则速，月期与日数区别承省。新增5条共42，辞书1，6组合成对照。‘日卦’仍无确定算法，四P0、软件冻结。",
+  "progress_B1087": "B1087 实核22页，德聚堂影印9页首次纳入，与原目录分开。D8–9和韩一37相邻条均有小字，尺寸明加时，丈尺未明。庆应K9两条均未明。D45小笔墨以日计之，D43观梅恒。四种取爻读法全辨条件经18余数组及6912组合复核，非效验。增4词条至46。共同署名不定谱系。"
 }

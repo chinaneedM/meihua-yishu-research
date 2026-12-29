@@ -1,0 +1,532 @@
+{
+  "schema": "MH-PHILOLOGY-LENGTH-HOUR-AND-DEJUTANG-V1",
+  "batch": "B1087",
+  "date": "2026-12-29",
+  "parent_batch": "B1086",
+  "title": "德聚堂本图证、尺寸取爻的两项选择与可辨条件",
+  "baseline": {
+    "head": "cc5d7cd1b432d23b71f47504956791f292a8c58f",
+    "tree": "1a58f12b87d84902a2e0a1e6cd1931950eb2ce1f",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52444543566,
+    "recovery_job": 162235524088,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1087 实核22页，德聚堂影印9页首次纳入，与原目录分开。D8–9和韩一37相邻条均有小字，尺寸明加时，丈尺未明。庆应K9两条均未明。D45小笔墨以日计之，D43观梅恒。四种取爻读法全辨条件经18余数组及6912组合复核，非效验。增4词条至46。共同署名不定谱系。",
+  "next": "B1088沿D8–9、W16/19、韩一38及K8–9，比较声音配下卦、听语的选句和分卦。重点对D9话多的连接字、大小字及末句界，核同书扣门、今日动静、西林。用能区分句、字、声源和记录缺失的少量反例，不重复B1082六句假设。若新德聚堂实图可得，再核静物初置/初植与同一见证用字。四P0和生产软件冻结保留。",
+  "prior": [
+    "docs/KOREAN-FIRST-VOLUME-INDEX-AND-MUTUAL-COUNTEREXAMPLES-B102.json",
+    "docs/DEJUTANG-ZHUJI-CATALOGUE-AND-EDITION-IDENTITY-B349.json",
+    "docs/LENGTH-CASTING-METROLOGY-AND-UNIT-BOUNDARY-B491.json",
+    "docs/LENGTH-CASTING-UNIT-REPRESENTATION-AND-TIME-B583.json",
+    "docs/COUNT-CAST-PARTIAL-RECORD-IDENTIFIABILITY-B865.json",
+    "docs/LENGTHS-AND-REDUCED-TRIGRAM-SUM-B1003.json",
+    "docs/PHILOLOGY-ARITHMETIC-SCOPE-B1083.json",
+    "docs/PHILOLOGY-BODY-USE-PARALLEL-READINGS-B1085.json",
+    "docs/PHILOLOGY-DAY-COUNT-AND-EVENT-SCOPE-B1086.json"
+  ],
+  "work_package": "用新取D影印检验尺寸加时及前两批疑文。比较四套见证的显文位置和假设规则的可辨性。无本条指名操作例时不裁庆应省略。",
+  "access": {
+    "D": "Commons目录点下一页到目标页再取960px。https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/{filename}/page{pdf_page}-960px-{filename}.jpg。文件名为D.url末段。导航中间页不计，整册502页含别书。",
+    "other": "W及H1采用PDF或Commons页图，K由协同复读回执及K9主读。NDL、九州目标原页另路本批未重获，不将B959导航当成本批图证。",
+    "independence": "D2及H1:17序末近同号。只记影印入口与图像覆盖，不能判定共同底本、复刻、年代或传承方向。D43夹注小字与大字分层。"
+  },
+  "explicit_hour": {
+    "D": [
+      null,
+      true
+    ],
+    "H1": [
+      null,
+      true
+    ],
+    "K": [
+      null,
+      null
+    ],
+    "W": [
+      null,
+      true
+    ]
+  },
+  "convention": "顺序为丈尺、尺寸。true仅表示局部写加时，null是此条未见。K9不係、W19不用、D9不用、韩一37不用的低位限制与时数独立。",
+  "day_count": {
+    "D45": "以日計之",
+    "H2_72": "以日計之",
+    "W114": "以日卦之",
+    "source": "H2与W取B1086旧回执，D45新图。只对短语，不补句首或尾字。"
+  },
+  "identification": {
+    "setting": "正整数a和b按事先给定的两级量保留。h为已知1至12时序数。归约r(n)取1至8，整除取8。取爻l(n)取1至6，整除取6。四式共享上下卦，变动的只有取爻。",
+    "order": [
+      "原量合",
+      "原量合加时",
+      "化八数合",
+      "化八数合加时"
+    ],
+    "proof": "q=⌊(a−1)/8⌋+⌊(b−1)/8⌋，原量和减化八和为8q。平移掉化八和，四个爻位的余数是2q、2q+h、0、h（模6）。全异等价于2q非0，h避开0与正负2q。非0的2q只有2或4，故q不为3的倍数且h奇。",
+    "class_table": [
+      [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      [
+        2,
+        4,
+        3,
+        4,
+        3,
+        4
+      ]
+    ],
+    "labels": "行q模3为0、1、2，列h模6为0至5，格中为不同动爻数。类别计数不作频率。",
+    "examples": [
+      {
+        "input": [
+          9,
+          4,
+          1
+        ],
+        "lines": [
+          1,
+          2,
+          5,
+          6
+        ],
+        "distinct": 4
+      },
+      {
+        "input": [
+          9,
+          4,
+          2
+        ],
+        "lines": [
+          1,
+          3,
+          5,
+          1
+        ],
+        "distinct": 3
+      },
+      {
+        "input": [
+          9,
+          4,
+          6
+        ],
+        "lines": [
+          1,
+          1,
+          5,
+          5
+        ],
+        "distinct": 2
+      },
+      {
+        "input": [
+          9,
+          4,
+          7
+        ],
+        "lines": [
+          1,
+          2,
+          5,
+          6
+        ],
+        "distinct": 4
+      }
+    ],
+    "limits": "例为构造九尺四寸，非B1003九寸五分的实际文本。1–24各一周期作纯数对照，不宣称24寸为常规混合记量。未知原量、取时、整除、分段或未记动爻时不得套用唯一性。正整数范围外未证。两组时数相差6给同一结果。"
+  },
+  "witnesses": {
+    "W": {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "edition": "文明书局本，1925",
+      "pdf_pages": 232
+    },
+    "H1": {
+      "source": "MH-S-0038",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CNTS-00047981941_1_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D%28%E5%AE%8B%29_%E8%91%97.pdf",
+      "edition": "韩国国立中央图书馆藏第一文件，具体抄写及成书时代不由本批决定",
+      "pdf_pages": 78
+    },
+    "K": {
+      "source": "MH-S-0036",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "edition": "庆应义塾藏写本；馆目鉴定室町后期写，序纪景泰甲戌，不由此定本文起源",
+      "pdf_pages": 41
+    },
+    "D": {
+      "source": "MH-S-2706",
+      "edition": "《故宮珍本叢刊》415册首书德聚堂本（馆藏影印线索）；清刊依目录，不定刊年或版次。",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GGZBCK415_梅花易數_増補詳注六爻一撮金易數_官板大六壬神課金口訣_邵子易數_大六壬課經集.pdf",
+      "pdf_pages": 502,
+      "catalog": "https://commons.wikimedia.org/wiki/File:GGZBCK415_梅花易數_増補詳注六爻一撮金易數_官板大六壬神課金口訣_邵子易數_大六壬課經集.pdf"
+    }
+  },
+  "views": [
+    {
+      "witness": "D",
+      "pdf_page": 2,
+      "zero_based": 1,
+      "receipt": "turn147956117view0",
+      "scope": "上半序末署名，下半目录",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "D",
+      "pdf_page": 8,
+      "zero_based": 7,
+      "receipt": "turn720958004view0",
+      "scope": "上半卷一四声音，下半卷一五丈尺",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "D",
+      "pdf_page": 9,
+      "zero_based": 8,
+      "receipt": "turn371690088view0",
+      "scope": "卷一六尺寸与为人占，七后天端法",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "D",
+      "pdf_page": 10,
+      "zero_based": 9,
+      "receipt": "turn214018251view0",
+      "scope": "下半卷一九观梅革",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "D",
+      "pdf_page": 40,
+      "zero_based": 39,
+      "receipt": "turn408863381view0",
+      "scope": "下半卷二三十六器物成毁",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "D",
+      "pdf_page": 41,
+      "zero_based": 40,
+      "receipt": "turn381166496view0",
+      "scope": "卷三方位、序、革变图",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "D",
+      "pdf_page": 43,
+      "zero_based": 42,
+      "receipt": "turn725292667view0",
+      "scope": "上半卷三五恒与体互夹注",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "D",
+      "pdf_page": 44,
+      "zero_based": 43,
+      "receipt": "turn192328207view0",
+      "scope": "卷三七、八动静及克应起",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "D",
+      "pdf_page": 45,
+      "zero_based": 44,
+      "receipt": "turn738398210view0",
+      "scope": "上半卷三九小笔墨与日计",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "W",
+      "pdf_page": 16,
+      "zero_based": 15,
+      "receipt": "turn443077210view0",
+      "scope": "物数、声音配下卦",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 18,
+      "zero_based": 17,
+      "receipt": "turn620697685view0",
+      "scope": "卷一六丈尺末栏",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 19,
+      "zero_based": 18,
+      "receipt": "turn443077210view1",
+      "scope": "尺寸与为人占",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 57,
+      "zero_based": 56,
+      "receipt": "turn443077210view3",
+      "scope": "先後天論",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H1",
+      "pdf_page": 17,
+      "zero_based": 16,
+      "receipt": "turn282374209view0",
+      "scope": "序末署名",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H1",
+      "pdf_page": 37,
+      "zero_based": 36,
+      "receipt": "turn282374209view1",
+      "scope": "丈尺、尺寸及双行小字",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "K",
+      "pdf_page": 8,
+      "zero_based": 7,
+      "receipt": "turn682826182view1",
+      "scope": "声音、字占",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 9,
+      "zero_based": 8,
+      "receipt": "turn739530143view0",
+      "scope": "十一字占、丈尺、尺寸、为人占",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 10,
+      "zero_based": 9,
+      "receipt": "turn822268288view2",
+      "scope": "动物与端法题起",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 11,
+      "zero_based": 10,
+      "receipt": "turn822268288view1",
+      "scope": "右合物方加时",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 12,
+      "zero_based": 11,
+      "receipt": "turn173284018view1",
+      "scope": "牡丹、扣门",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 13,
+      "zero_based": 12,
+      "receipt": "turn173284018view0",
+      "scope": "今日动静、西林",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 21,
+      "zero_based": 20,
+      "receipt": "turn736478742view0",
+      "scope": "先後天論",
+      "coverage": "re-read_existing"
+    }
+  ],
+  "entries": [
+    {
+      "id": "MH-LEX-0043",
+      "term": "合丈尺之數／寸數不係",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "D8下·一五",
+        "H1:37",
+        "K9",
+        "W18"
+      ],
+      "context": "丈尺占在十一字占之后另列。",
+      "grammar": "D下左，卦位后双行小字，合的宾语为丈尺之数，取爻后限制更低一位。H1小字分列近似，K两条皆主行。W18末近‘取爻數寸不係’，存次序。",
+      "preferred": "只按本段提取丈、尺两个字段，寸不在本段明确取数内。",
+      "alternatives": [
+        "不係可释不计，未排除别篇另用寸。",
+        "总诀省文是否补时另议。"
+      ],
+      "impact": "不得把十一字占合二卦的宾语接到丈尺。",
+      "status": "context_supported",
+      "support": [
+        "MH-S-2706",
+        "MH-S-0038",
+        "MH-S-0036",
+        "MH-S-0004"
+      ],
+      "limit": "字级不能推定作者年代或权威。计量单位的时代与实物长度未在此确定。"
+    },
+    {
+      "id": "MH-LEX-0044",
+      "term": "尺寸物占／加時取爻／分數不用",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "D9上·一六",
+        "H1:37",
+        "W19",
+        "K9",
+        "B1083/MH-LEX-0025"
+      ],
+      "context": "尺寸占在丈尺后重新分题。",
+      "grammar": "D、H1先定尺上寸下，主行写合尺寸之数，双行小字有加時取爻。W单行。K主行写合尺寸之数取爻，未明加时。",
+      "preferred": "加时修饰取爻步骤，分指寸下一级。按D、H1、W显文时不改上下卦。",
+      "alternatives": [
+        "K依字面只合两量，或另承通例加时。",
+        "‘之数’是否已化八待有完整操作的本条实例。"
+      ],
+      "impact": "原量是否归约、是否加时是两个可同时识别的输入问题。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-2706",
+        "MH-S-0038",
+        "MH-S-0004",
+        "MH-S-0036"
+      ],
+      "limit": "局部不书不等于禁止。与B1003评注九寸五分的单位层级分开。"
+    },
+    {
+      "id": "MH-LEX-0045",
+      "term": "配作下卦／右合／後天必加時",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "D8上·一四",
+        "D9下·一七",
+        "K8",
+        "K10–13",
+        "K21",
+        "W16",
+        "W57"
+      ],
+      "context": "声音、动物、后天端法及分卦后的动爻。",
+      "grammar": "配作下卦给出时的角色，右合回指上文物与方。后天起卦在先后天论中有明确限域。",
+      "preferred": "区分以时配下卦与两卦已定后时入取爻。K12扣门分两声后加酉十，K13另见合数未另列时。",
+      "alternatives": [
+        "若据后天必加时回补K9，需另证K把该量数归入这一类。"
+      ],
+      "impact": "不可从必字越过前置条件，亦不可从先得数一概推出不加时。",
+      "status": "method_limited",
+      "support": [
+        "MH-S-2706",
+        "MH-S-0036",
+        "MH-S-0004"
+      ],
+      "limit": "不把声音、端法或字占另例计作尺寸的直接算例。"
+    },
+    {
+      "id": "MH-LEX-0046",
+      "term": "德聚堂本小字与日計之",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "D2",
+        "D10",
+        "D40–41",
+        "D43–45",
+        "H1:17",
+        "H2:65、72（据B1085–86）"
+      ],
+      "context": "新取得的刊本影印与前两批疑文。",
+      "grammar": "D43体互后的恒例为小字，D45日后字有言旁，同栏计字可比。H1序末也近秣陵德聚堂。",
+      "preferred": "D45支持以日计之，D10、41革系并见D43恒例。形近的图文组合提高了核传承的必要性。",
+      "alternatives": [
+        "共本、辗转传抄、某一版翻刻等均待证。"
+      ],
+      "impact": "保留文明本日卦之，不以两份相关材料投两票。",
+      "status": "parallel_not_independent",
+      "support": [
+        "MH-S-2706",
+        "MH-S-0038",
+        "MH-S-0127",
+        "MH-S-0004"
+      ],
+      "limit": "D未证明是H抄写底本，书名或同号不足以定谱系。"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0001": "B1087 实取德聚堂影印9页，与MH-S-0702目录分开。D2、韩一17近同署名，未定底本。",
+    "MH-Q-0013": "B1087 D8、9小字分属丈尺与尺寸，后天端法的时另系物方。K12–13见不同数源。",
+    "MH-Q-0058": "B1087 德聚堂尺寸条有加时取爻，K9本段未书。正整数下原数/化八与加时/不加时四候选全辨当且仅当总归约次数非3倍且时数为奇。",
+    "MH-Q-0045": "B1087 D45上小笔墨以日計之，与韩二72同读，W114日卦之保留。",
+    "MH-Q-0036": "B1087 D43体互后小字亦见观梅恒、兑乾。与D10及41革系并存，不以后段替换卷一。"
+  },
+  "source_updates": {
+    "MH-S-0004": "分单位、配下卦与取爻、后天范围，保留丈尺末字次序。",
+    "MH-S-0038": "序末与第37页丈尺、尺寸的主行及双行小字，未定底本关系。",
+    "MH-S-0036": "丈尺与尺寸、后天取时限域和同册实算对照。",
+    "MH-S-0702": "B349所据目录保持原等级，另见MH-S-2706影印。"
+  },
+  "ledger": {
+    "new_sources": 1,
+    "updated_sources": 4,
+    "new_questions": 0,
+    "updated_questions": 5,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 9,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2706,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "德聚堂图位与目录分层",
+    "各本主行、双行小字及局部未书",
+    "新页与谱系不等同",
+    "日计异文回查",
+    "术语绑定",
+    "18余数组",
+    "6912有序输入与周期检查",
+    "四例复算"
+  ]
+}
