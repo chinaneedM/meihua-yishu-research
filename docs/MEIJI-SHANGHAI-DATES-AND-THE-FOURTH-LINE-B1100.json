@@ -1,0 +1,471 @@
+{
+  "schema": "MH-MEIJI-SHANGHAI-DATES-AND-THE-FOURTH-LINE-V1",
+  "batch": "B1100",
+  "date": "2026-12-29",
+  "parent_batch": "B1099",
+  "title": "明治二十三年二月十一，上海、日本的月名与师卦第四爻",
+  "baseline": {
+    "head": "bf9edf3eac50315f57001fdfb8392d16c0e646b9",
+    "tree": "3754269f37fe4067e1d8f3ced3c14a7bd55ac731",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52453271029,
+    "recovery_job": 162264256038,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1100 日本民历、官历与上海报头对举。公历1890-02-11、上海旧历二月十一对应03-01、日本旧历二月十一对应03-31，按同一分项皆师四。卦图与经文定本爻六四，印80后文九四保留，不臆补指解。",
+  "next": "B1101 追查1890月序分歧为何持续。并排查1月至4月朔、中气、上海报面二月初一和闰二月及日本两历。只做同一时刻变换经线的反事实，隔离朔日与中气日，量化雨水临界余量。确认哪些日期能区分闰月计数，回到师例。四P0与软件冻结保留。",
+  "prior": [
+    "docs/CLOCK-BOUNDARY-AND-SOLAR-CALENDAR-EXAMPLES-B966.json",
+    "docs/TWO-ALMANACS-AND-INTERCALARY-DECEMBER-B999.json",
+    "docs/MEIJI-TWO-DATES-ONE-SET-OF-ADDENDS-B1017.json",
+    "docs/FIXED-CALENDAR-CHOICE-AND-THE-GRADUAL-HEXAGRAM-B1099.json"
+  ],
+  "work_package": "B999已核日本官历闰十二月，B1017已识公历与旧历同名异日。补日本同期民历、上海同期报头、同日换历与闰标控制、师卦爻性分读。",
+  "sources_note": "官历与民历的题名、年款、书号分列。M23和B999的M按同种历书，不新增独立版本谱系。J1印80沿用本次实读，另核正文之卦例及卦图。其余见各页回执。经文为公开录文。",
+  "parallel": [
+    [
+      "1890-02-11",
+      "二月十一",
+      "閏十二月廿二",
+      "正月廿二"
+    ],
+    [
+      "1890-03-01",
+      "三月一",
+      "正月十一",
+      "二月十一"
+    ],
+    [
+      "1890-03-31",
+      "三月三十一",
+      "二月十一",
+      "閏二月十一"
+    ]
+  ],
+  "fields": "顺序为公历、按公历的月日、日本民历旧栏、上海报头。不能把异地对照认作作者使用的历书。",
+  "calendar_choices": [
+    {
+      "name": "题面",
+      "ymd": [
+        3,
+        2,
+        11
+      ],
+      "computed": [
+        8,
+        6,
+        4
+      ]
+    },
+    {
+      "name": "日本旧栏月名重复，年仍寅",
+      "ymd": [
+        3,
+        12,
+        22
+      ],
+      "computed": [
+        5,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "日本旧栏月名重复，正月前取丑",
+      "ymd": [
+        2,
+        12,
+        22
+      ],
+      "computed": [
+        4,
+        2,
+        6
+      ]
+    },
+    {
+      "name": "若闰月取第十三序，年仍寅",
+      "ymd": [
+        3,
+        13,
+        22
+      ],
+      "computed": [
+        6,
+        4,
+        2
+      ]
+    },
+    {
+      "name": "若闰月取第十三序，年取丑",
+      "ymd": [
+        2,
+        13,
+        22
+      ],
+      "computed": [
+        5,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "上海正月廿二",
+      "ymd": [
+        3,
+        1,
+        22
+      ],
+      "computed": [
+        2,
+        8,
+        2
+      ]
+    },
+    {
+      "name": "上海闰二月顺推至三",
+      "ymd": [
+        3,
+        3,
+        11
+      ],
+      "computed": [
+        1,
+        7,
+        5
+      ]
+    }
+  ],
+  "meaning": "前五项只取题面或同一公历2月11日的条件替换，第六项上海同日。第七项另取3月31日闰二月，试顺推。所有闰取数只是对照。",
+  "same_addends": [
+    "1890-02-11",
+    "1890-03-01",
+    "1890-03-31"
+  ],
+  "printed": {
+    "input": [
+      3,
+      2,
+      11,
+      6
+    ],
+    "transcribed": [
+      "六四",
+      "九四"
+    ],
+    "before_bottom_up": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "after_bottom_up": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "before_name": "地水師",
+    "after_name": "雷水解",
+    "upper_role": "用",
+    "lower_role": "體"
+  },
+  "scope": "日本题面的普通二月与上海后一次闰二月不能互抄。年固定与随正月进年两组分别检验，未采纳闰月算法。六／九记录原文之异，非新发现的排印错误。",
+  "witnesses": {
+    "J1": {
+      "source": "MH-S-0309",
+      "edition": "羽化仙人《梅花心易即座考》神誠館1922，NDL911921分件一",
+      "url": "https://commons.wikimedia.org/wiki/File:NDL911921_梅花心易即座考_part1.pdf",
+      "pdf_pages": 100
+    },
+    "M23": {
+      "source": "MH-S-2758",
+      "edition": "帝國大學《明治廿三年暦》神宮司廳颁行，NDL1085220",
+      "url": "https://commons.wikimedia.org/wiki/File:NDL1085220_明治廿三年暦_-_神武天皇即位紀元二千五百五十年.pdf",
+      "pdf_pages": 30,
+      "catalog": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009279877",
+      "doi": "10.11501/1085220"
+    },
+    "JF": {
+      "source": "MH-S-2759",
+      "edition": "寺田清助 [明治廿三年日曜表] 京都，NDL2535467",
+      "url": "https://commons.wikimedia.org/wiki/File:NDL2535467_(明治廿三年日曜表).pdf",
+      "pdf_pages": 14,
+      "doi": "10.11501/2535467"
+    },
+    "SB0211": {
+      "source": "MH-S-2760",
+      "edition": "《申報》1890年2月11日第6036号",
+      "url": "https://commons.wikimedia.org/wiki/File:Shenbao_1890-02-11.pdf",
+      "pdf_pages": 9
+    },
+    "SB0301": {
+      "source": "MH-S-2764",
+      "edition": "《申報》1890-03-01 第6054号",
+      "url": "https://commons.wikimedia.org/wiki/File:Shenbao_1890-03-01.pdf",
+      "pdf_pages": 10
+    },
+    "SB0331": {
+      "source": "MH-S-2765",
+      "edition": "《申報》1890-03-31 第6084号",
+      "url": "https://commons.wikimedia.org/wiki/File:Shenbao_1890-03-31.pdf",
+      "pdf_pages": 12
+    }
+  },
+  "views": [
+    {
+      "witness": "M23",
+      "pdf_page": 2,
+      "zero_based": 1,
+      "receipt": "turn240868609view0",
+      "scope": "题页、绪言，过夜半为一日、135°。",
+      "coverage": "new_page",
+      "verification": "主读与协同"
+    },
+    {
+      "witness": "M23",
+      "pdf_page": 3,
+      "zero_based": 2,
+      "receipt": "turn139658883view1",
+      "scope": "一月廿一日朔，时刻栏。",
+      "coverage": "new_page",
+      "verification": "协同核图，主读据页位及回执分列"
+    },
+    {
+      "witness": "M23",
+      "pdf_page": 4,
+      "zero_based": 3,
+      "receipt": "turn118860906view0",
+      "scope": "二月、三月朔和雨水、春分，两组在同日。",
+      "coverage": "new_page",
+      "verification": "主读与协同，不据此回填梅花历名"
+    },
+    {
+      "witness": "M23",
+      "pdf_page": 17,
+      "zero_based": 16,
+      "receipt": "turn887173055view0",
+      "scope": "东京天文台测算，1月21日朔。",
+      "coverage": "new_page",
+      "verification": "主读与协同"
+    },
+    {
+      "witness": "M23",
+      "pdf_page": 18,
+      "zero_based": 17,
+      "receipt": "turn593208026view0",
+      "scope": "纪元节2月11日，日序廿二。2月19日雨水及朔。",
+      "coverage": "new_page",
+      "verification": "主读与协同，细小月注另据民历与旧核本"
+    },
+    {
+      "witness": "JF",
+      "pdf_page": 2,
+      "zero_based": 1,
+      "receipt": "turn349732796view0",
+      "scope": "1月21日闰十二月小初一。",
+      "coverage": "new_page",
+      "verification": "主读与协同"
+    },
+    {
+      "witness": "JF",
+      "pdf_page": 3,
+      "zero_based": 2,
+      "receipt": "turn764803577view0",
+      "scope": "2月11日火，廿二，19日正月大初一。",
+      "coverage": "new_page",
+      "verification": "主读与协同"
+    },
+    {
+      "witness": "JF",
+      "pdf_page": 4,
+      "zero_based": 3,
+      "receipt": "turn385631100view0",
+      "scope": "3月1日十一，21日二月小初一，31日十一。",
+      "coverage": "new_page",
+      "verification": "主读图"
+    },
+    {
+      "witness": "SB0211",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn307100649view0",
+      "scope": "首版大清光绪十六年正月廿二与西历二月十一。",
+      "coverage": "new_page",
+      "verification": "主读版头"
+    },
+    {
+      "witness": "J1",
+      "pdf_page": 14,
+      "zero_based": 13,
+      "receipt": "turn562498069view0",
+      "scope": "印12–13，爻位及师卦图。",
+      "coverage": "re-read_existing",
+      "verification": "本轮协同读图，保守按复读"
+    },
+    {
+      "witness": "J1",
+      "pdf_page": 15,
+      "zero_based": 14,
+      "receipt": "turn813335963view2",
+      "scope": "印14，解卦图。",
+      "coverage": "re-read_existing",
+      "verification": "本轮协同读图，保守按复读"
+    },
+    {
+      "witness": "J1",
+      "pdf_page": 16,
+      "zero_based": 15,
+      "receipt": "turn813335963view3",
+      "scope": "印17，变化释义。",
+      "coverage": "re-read_existing",
+      "verification": "本轮协同读图，保守按复读"
+    },
+    {
+      "witness": "J1",
+      "pdf_page": 47,
+      "zero_based": 46,
+      "receipt": "turn938591042view0",
+      "scope": "印78–79，渐九三。",
+      "coverage": "re-read_existing",
+      "verification": "沿用B1099主读图，另协同复核"
+    },
+    {
+      "witness": "J1",
+      "pdf_page": 48,
+      "zero_based": 47,
+      "receipt": "turn125973776view0",
+      "scope": "印80，先师六四，再写九四，未明写解。",
+      "coverage": "re-read_existing",
+      "verification": "沿用B1099主读图，另协同复核"
+    },
+    {
+      "witness": "J1",
+      "pdf_page": 49,
+      "zero_based": 48,
+      "receipt": "turn706068874view0",
+      "scope": "印82，之卦节用变前爻名。",
+      "coverage": "re-read_existing",
+      "verification": "本轮协同读图，保守按复读"
+    },
+    {
+      "witness": "SB0301",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn126894020view1",
+      "scope": "光緒十六年二月十一日，与西历1890-03-01同版头。",
+      "coverage": "new_page",
+      "verification": "协同核图，主读据页位及回执分列"
+    },
+    {
+      "witness": "SB0331",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn977817869view1",
+      "scope": "光緒十六年閏二月十一日，与西历1890-03-31同版头。",
+      "coverage": "new_page",
+      "verification": "协同核图，主读据页位及回执分列"
+    }
+  ],
+  "entries": [
+    {
+      "id": "MH-LEX-0077",
+      "term": "二月十一日（历名省略）",
+      "system": "梅花易数",
+      "work": "羽化仙人《梅花心易即座考》印80及其平行材料",
+      "anchors": [
+        "J1:48 印80",
+        "JF:3–4",
+        "SB0301:1",
+        "SB0331:1"
+      ],
+      "context": "上题明确阳历，第二题再举明治二十三年二月十一日，没有在此重说历法。",
+      "grammar": "二和十一在算式中分别回指月、日。另一历书同样可能有这两项数字。",
+      "preferred": "篇内固定用历及上例明注使阳历顺读有据。算式本身只能确认数字，不能排除另题另设历制。",
+      "alternatives": [
+        "日本旧历二月十一",
+        "将同年上海报历的同名日期混给作者",
+        "以日本公历二月十一的月盈虚栏直接起数"
+      ],
+      "impact": "按日本旧历另题比公历迟48日，上海同名例只作异地对照。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-0309",
+        "MH-S-2637",
+        "MH-S-2758",
+        "MH-S-2759",
+        "MH-S-2764",
+        "MH-S-2765"
+      ],
+      "limit": "纪元节同日只是相合，不据此断作者选题动机。"
+    },
+    {
+      "id": "MH-LEX-0078",
+      "term": "六四／九四（師例）",
+      "system": "梅花易数",
+      "work": "羽化仙人《梅花心易即座考》印80及其平行材料",
+      "anchors": [
+        "J1:14–16",
+        "J1:47–49"
+      ],
+      "context": "先定师六四，随后用九四称动爻，再分上下体用。",
+      "grammar": "此例回指师卦。若九四转指之卦需另有语义凭据，不能由卦形对应自动补出宾语。",
+      "preferred": "运算按本卦师六四，后文九四原样留校。",
+      "alternatives": [
+        "同页误书或排字",
+        "转指解卦第四爻"
+      ],
+      "impact": "第四爻位置不变，核爻辞必须区分本与之。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-0309",
+        "MH-S-0310",
+        "MH-S-2762",
+        "MH-S-2763"
+      ],
+      "limit": "没有作者勘误或独立版本异文，不能判定致误环节。"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0066": "B1100 同一公历1890年2月11日，日本民历闰十二月廿二，上海报头正月廿二。三处印二月十一，所指公历日可各异。",
+    "MH-Q-0027": "B1100 分开闰月取数、年支、历名。两年界与两种闰月数形成抵消，保留条件。",
+    "MH-Q-0064": "B1100 官历日界与日本教本午前十时巳六分开，未以颁历经线给起卦者定位。"
+  },
+  "source_updates": {
+    "MH-S-0309": "印12–17、78–82，同书卦图与之卦例互证，不改印80。",
+    "MH-S-0310": "复刻版馆目turn160497119view2 L149确认据大正十一年本，不定异文。",
+    "MH-S-2637": "B999、B1017既核日序与3月31日，此批用NDL及民历对照，旧图不重复计。",
+    "MH-S-2755": "turn195419537view0 L54，民历原封缺，题名用书目。"
+  },
+  "ledger": {
+    "new_sources": 8,
+    "updated_sources": 4,
+    "new_questions": 0,
+    "updated_questions": 3,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 11,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2765,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "两个日本历本、上海报头分列",
+    "同历名与同一日两组对照",
+    "三日期三条取数路径",
+    "岁界、闰月序数及重复月名分列",
+    "十二时支重算",
+    "乾坤震坎与师解卦形",
+    "两爻称及同书用例"
+  ]
+}

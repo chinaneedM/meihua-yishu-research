@@ -125,3 +125,5 @@ jobs:
         run: python3 scripts/audit-november-new-moons-b1098.py
       - name: Check B1099 fixed calendar readings and inverse date counts
         run: python3 scripts/audit-fixed-calendar-choice-b1099.py
+      - name: Check B1100 1890 monthly dates and polarity of the fourth line
+        run: python3 scripts/audit-meiji-shanghai-b1100.py
