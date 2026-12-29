@@ -1,0 +1,356 @@
+{
+  "schema": "MH-READING-KUN-ALONE-WITHOUT-THE-CASTING-LABELS-V1",
+  "batch": "B1115",
+  "date": "2026-12-29",
+  "parent_batch": "B1114",
+  "title": "遮住卦名再读「坤土独立」｜六字占能反推到哪一步",
+  "baseline": {
+    "head": "37a683e5522851f84fd529160bcaaf60afe20f6e",
+    "tree": "fb91400e8ee89972e61a9e16c8384d364b1f5bf7",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52465124889,
+    "recovery_job": 162303141290,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1115 今日六字不靠卦名，互震兑、有坤无坎仍余蛊上和升初。两盘各一坤，蛊上另有艮且正好变升。以五位无别土才区分，未能由卦反推唯一声值。庆应与季本末句只落品味。",
+  "next": "B1116 用同件卷二生产、饮食、求名及新井白蛾评语核相生方向和末句对象。继而按B379回到卷三乾体见离无坤艮，验证各条件可否同时实现，另验兑体及限取位置。保留四P0，软件冻结。",
+  "prior": [
+    "docs/HISTORICAL-TONE-CLASS-AND-CASTING-IDENTIFIABILITY-B878.json",
+    "docs/MING-RHYME-READING-CONDITIONS-AND-STAGE-REVIEW-B879.json",
+    "docs/ABSENCE-OF-GENERATION-AND-ITS-DIRECTION-B1114.json",
+    "docs/OBJECT-QUANTITY-NUMBER-SYSTEMS-B108.json",
+    "docs/SPEECH-TONE-AND-WITNESS-PROFILES-B125.json",
+    "docs/PHONETIC-MING-WITNESS-B166.json",
+    "docs/JI-BEN-TEN-CASES-FIRST-FIVE-B1023.json"
+  ],
+  "work_package": "复用既有四声与计数研究，新增由断语回查卦名的条件检验，继而核同段在庆应及季本的收束。",
+  "protocol": "研究者已知原题，遮字为逻辑检验。暂去升、泰、升阶、逐字声类、分组和数、动爻及图。保留三三分组、四个权值、普通两互、动侧为用、正余数、无加时。无须用卦无相生作筛选。",
+  "witness": {
+    "order": "今日動靜如何",
+    "tones": "平入去去平平",
+    "weights": [
+      1,
+      4,
+      3,
+      3,
+      1,
+      1
+    ],
+    "versions": [
+      "W25–26起例互見震卦，断中互震兌。",
+      "K13起例互見震兌。又卦无相生之義故知品味不至豐也。",
+      "Ji4 170–171起例互見震兌。又卦无相生之義故知品味不至豐也。"
+    ],
+    "boundary": "两件仅末句没有再论酒。此前都用无坎释不醉。只断此处，不推谁先谁后。"
+  },
+  "schema_rows": [
+    "前和",
+    "后和",
+    "动爻",
+    "体、本用、上互、下互、变用",
+    "形式赋值数",
+    "本卦",
+    "变卦"
+  ],
+  "mutual_rows": [
+    [
+      7,
+      5,
+      6,
+      "巽艮震兌坤",
+      72,
+      "蠱",
+      "升"
+    ],
+    [
+      7,
+      9,
+      4,
+      "乾艮震兌離",
+      120,
+      "大畜",
+      "大有"
+    ],
+    [
+      8,
+      5,
+      1,
+      "坤巽震兌乾",
+      72,
+      "升",
+      "泰"
+    ],
+    [
+      8,
+      9,
+      5,
+      "乾坤震兌坎",
+      120,
+      "泰",
+      "需"
+    ]
+  ],
+  "steps": [
+    "起始",
+    "两互有震、兑",
+    "见坤",
+    "无坎",
+    "只一坤",
+    "没有别土"
+  ],
+  "sets": [
+    [
+      "全六字各1至4",
+      4096,
+      384,
+      264,
+      144,
+      144,
+      72
+    ],
+    [
+      "今如何皆1",
+      64,
+      5,
+      5,
+      5,
+      5,
+      2
+    ],
+    [
+      "另日4，动静各2或3",
+      4,
+      2,
+      2,
+      2,
+      2,
+      1
+    ]
+  ],
+  "weak_steps": [
+    "起始",
+    "任一互为震",
+    "见兑",
+    "见坤",
+    "无坎",
+    "只一坤",
+    "没有别土"
+  ],
+  "weak": [
+    4096,
+    1408,
+    744,
+    528,
+    288,
+    216,
+    72
+  ],
+  "sensitivity_header": [
+    "计位",
+    "互震兑且见坤无坎",
+    "再限坤一次",
+    "再排艮",
+    "最后所留本卦"
+  ],
+  "sensitivity": [
+    [
+      "五位",
+      144,
+      144,
+      72,
+      [
+        "升"
+      ]
+    ],
+    [
+      "双列固定体",
+      144,
+      72,
+      0,
+      []
+    ],
+    [
+      "略去变用",
+      192,
+      192,
+      192,
+      [
+        "升",
+        "泰"
+      ]
+    ],
+    [
+      "略去本用",
+      144,
+      144,
+      144,
+      [
+        "蠱",
+        "升"
+      ]
+    ]
+  ],
+  "open": [
+    "独立是否必须逐位计数",
+    "其他题能否采用同一范围",
+    "作者口音与定年"
+  ],
+  "predictive": false,
+  "witnesses": {
+    "W": {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "edition": "文明书局本，1925",
+      "pdf_pages": 232,
+      "sha256": "af608094ab11ae209eae91a9365565e7c9cff604aac3da5e753e04d1cc4598c0",
+      "bytes": 5621631
+    },
+    "K": {
+      "source": "MH-S-0036",
+      "edition": "庆应义塾大学藏《家傳邵康節先生心易卦數》",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "sha256": "76b699a5f647f2ef28c19e92e34082cccfba2c8b893678c10cf940ad6e4df1ab",
+      "pdf_pages": 41,
+      "bytes": 9785627
+    },
+    "Ji4": {
+      "source": "MH-S-0526",
+      "edition": "季本《易學四同別錄》第四册",
+      "url": "https://archive.org/download/02071917.cn/02071917.cn.pdf",
+      "sha256": "94968625417da573816e9be330dd453cee6ff2cca681f1c8ec421c1b91c61881",
+      "pdf_pages": 195,
+      "bytes": 4902861
+    }
+  },
+  "views": [
+    {
+      "witness": "K",
+      "pdf_page": 13,
+      "zero_based": 12,
+      "receipt": "turn788367344view1",
+      "scope": "两叶，今日动静及西林起首",
+      "coverage": "re-read_existing",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "6ff79bce076dd30478b075445951a5fe1947825ab2169ccf3f5446cd91ebbefb",
+      "render": "pdftoppm -f 13 -l 13 -scale-to 1240 -x 65 -y 60 -W 1120 -H 765 -singlefile -png",
+      "verification": "同页回执及另取机构PDF核哈希，主读、协同分核。"
+    },
+    {
+      "witness": "Ji4",
+      "pdf_page": 170,
+      "zero_based": 169,
+      "receipt": "turn512905789view0",
+      "scope": "六字与坤土",
+      "coverage": "re-read_existing",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "b56fc9d34e99c968462f02410f4ebeacf9de74afeefcb264cec16687038ab51f",
+      "render": "pdftoppm -f 170 -l 170 -scale-to 1310 -x 87 -y 125 -W 694 -H 1088 -singlefile -png",
+      "verification": "回执仅定位CADAL编号与题名。另取Archive原件核哈希，逐页渲染对读。"
+    },
+    {
+      "witness": "Ji4",
+      "pdf_page": 171,
+      "zero_based": 170,
+      "receipt": "turn512905789view0",
+      "scope": "独立至品味",
+      "coverage": "re-read_existing",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "6df7c049b92bc00ebd75f11c1129def89e525b5fc19ab578e53cd02540ff3822",
+      "render": "pdftoppm -f 171 -l 171 -scale-to 1310 -x 87 -y 125 -W 694 -H 1088 -singlefile -png",
+      "verification": "回执仅定位CADAL编号与题名。另取Archive原件核哈希，逐页渲染对读。"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 25,
+      "zero_based": 24,
+      "receipt": "turn703789407view1",
+      "scope": "六字声值、互见震卦",
+      "coverage": "re-read_existing",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "6136df7abe41df0eb57624d170b2f00359d8fe3692ee203e1471c53a3027dfcf",
+      "render": "pdftoppm -f 25 -l 25 -scale-to 900 -x 41 -y 43 -W 520 -H 762 -singlefile -png",
+      "verification": "同轮B1114原图沿用，非独立新增页。"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 26,
+      "zero_based": 25,
+      "receipt": "turn703789407view2",
+      "scope": "互震兑、酒不多及西林",
+      "coverage": "re-read_existing",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "9a0d08478a3f4a80facc86ef01107f287704a364f5553cd4faf6217ce3962f94",
+      "render": "pdftoppm -f 26 -l 26 -scale-to 900 -x 41 -y 43 -W 520 -H 762 -singlefile -png",
+      "verification": "同轮B1114原图沿用，非独立新增页。"
+    }
+  ],
+  "entries": [
+    {
+      "id": "MH-LEX-0093",
+      "term": "坤土獨立／無同類之卦氣",
+      "system": "梅花易数",
+      "work": "《梅花易数》今日动静及季本所录因人问动静占",
+      "anchors": [
+        "W25–26",
+        "K13左",
+        "Ji4 170–171",
+        "B108",
+        "B1114"
+      ],
+      "context": "客少之解，接下文酒、味。以坤为腹也在同一段。",
+      "grammar": "坤与土并举。同类可以回指同卦或同属土；独立也可能指少助。",
+      "preferred": "以同属土为一待验读法。固定体仅计一次，蛊上爻有艮土，升初爻无别土。",
+      "alternatives": [
+        "仅指没有第二个坤，两盘同合。",
+        "指坤为本体而独，须把所指位置另立为前提。",
+        "若指势孤而不点数，当前试算不能排除。"
+      ],
+      "impact": "分开所指对象、同类范围及固定体是否重复。不得将全卦出现坤默认为本卦以坤为体。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0036",
+        "MH-S-0526"
+      ],
+      "limit": "可区分不表示作者必取该义。没有从候选数推出历史发音。"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0011": "B1115 起例只留互震、另取兑口坤腹等断语，仍可在指定范围下仅剩升初。互震兑本身不能定本卦或动爻。",
+    "MH-Q-0014": "B1115 临时遮住卦名数值，六字各1至4，五位置同属土读法由4096条降至72条，均升初。固定今如何仍余2组，原文六字明值才定所录读法。",
+    "MH-Q-0017": "B1115 蛊上变升与升初变泰，各有一坤。分同卦与同五行、固定体计一与计二、包含及不含变用，显示结论所在前提。"
+  },
+  "source_updates": {
+    "MH-S-0004": "25–26复审声值、起例与断语分层，沿用B1114本次所核原图，不重复计覆盖。",
+    "MH-S-0036": "13两叶声数、互见震兑、坤土独立及品味不至丰。",
+    "MH-S-0526": "170–171复读六字及跨页坤土独立，核末句品味。"
+  },
+  "ledger": {
+    "new_sources": 0,
+    "updated_sources": 3,
+    "new_questions": 0,
+    "updated_questions": 3,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2809,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "原件与既有页回执",
+    "四声权值4096种",
+    "完整互及仅见震两种条件",
+    "五位与六位等四类计数",
+    "互卦反序不可达",
+    "蛊上变升至泰",
+    "旧64组和四组合回归",
+    "逐字明文恢复"
+  ]
+}
