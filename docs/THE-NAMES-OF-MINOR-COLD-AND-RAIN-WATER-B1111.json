@@ -1,0 +1,584 @@
+{
+  "schema": "MH-THE-NAMES-OF-MINOR-COLD-AND-RAIN-WATER-V1",
+  "batch": "B1111",
+  "date": "2026-12-29",
+  "parent_batch": "B1110",
+  "title": "校《新增萬年書》寒雪、庚子、穀雨，辨日名和刻次",
+  "baseline": {
+    "head": "8a6d85c84496f01b047d2ad48475d0eb331f92d3",
+    "tree": "f32f87d2f5dc7b455cb77edfc6914be79a15f673",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52461560910,
+    "recovery_job": 162291449495,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1111 壬寅‘寒雪’校小寒，初刻另有旁证。延用嘉庆年号表下页立春比附历晚一日，距立春34、35并列。民国十六年初四庚子校庚午，十八穀雨校雨水。两组分歧均未改变小寒前后判别。",
+  "next": "B1112 回《梅花易數》三宅，逐本核田宅坎、生体、用、近春的字序和句读。检验‘近春’能否推出坎当令或先取月建。与卷二体用程式及另外两宅对证，逐条标明直接与推读。保留四P0，软件冻结。",
+  "prior": [
+    "docs/TIGER-YEAR-TWELFTH-MONTH-AND-THREE-HOUSES-B1094.json",
+    "docs/ONE-FIRE-TWO-POSITIONS-AND-SPRING-PROXIMITY-B1108.json",
+    "docs/TEN-TIGER-YEARS-AND-MINOR-COLD-ON-DAY-ONE-B1109.json",
+    "docs/THE-NEW-MOON-DAY-AND-THE-INSTANT-OF-CONJUNCTION-B1110.json"
+  ],
+  "work_package": "把B1109余下的两行疑问分成节名、干支、日序、时支和刻序。到足以查清三宅日期对照即停，不扩为全历勘误。",
+  "cold": {
+    "raw": "初六庚辰卯正夏刻寒雪",
+    "slot": "冬至后、大寒前",
+    "reading": "小寒",
+    "quarter": null,
+    "first": "乙亥",
+    "last": "廿九癸卯",
+    "day_name": "庚辰",
+    "china_evidence": "清实录录文只据朔及庚辰纪日。",
+    "korean": [
+      [
+        6,
+        "庚辰",
+        "小寒",
+        "卯正三刻四分",
+        409
+      ],
+      [
+        21,
+        "乙未",
+        "大寒",
+        "子正初刻五分",
+        5
+      ]
+    ],
+    "modern": [
+      [
+        "1843-01-06T06:01",
+        "小寒"
+      ],
+      [
+        "1843-01-20T23:31",
+        "大寒"
+      ]
+    ],
+    "simulation": {
+      "subtract": 42,
+      "shifted": [
+        [
+          6,
+          367
+        ],
+        [
+          20,
+          1403
+        ]
+      ],
+      "source_blocks": [
+        [
+          6,
+          360,
+          420
+        ],
+        [
+          20,
+          1395,
+          1410
+        ]
+      ],
+      "note": "假设只为比较。朝鲜时刻减42分，得卯正初刻七分和上日夜子一刻八分。两者分别落入原表可读的小时与刻区间，不拿算术补‘夏’为‘初’。"
+    },
+    "title": "建癸丑",
+    "daily": [
+      "乙亥閉",
+      "丙子建",
+      "丁丑除",
+      "戊寅滿",
+      "己卯平",
+      "庚辰平"
+    ],
+    "branches": [
+      "子",
+      "子",
+      "子",
+      "子",
+      "子",
+      "丑"
+    ],
+    "quarter_candidate": "初有旁证，原字夏仍未释"
+  },
+  "spring": {
+    "first": "丁卯",
+    "raw": [
+      "初四庚子寅初一刻立春",
+      "十八甲申夜子初刻穀雨",
+      "三月二十乙酉巳正一刻穀雨"
+    ],
+    "corrected": [
+      [
+        1,
+        4,
+        "庚午",
+        "立春"
+      ],
+      [
+        1,
+        18,
+        "甲申",
+        "雨水"
+      ],
+      [
+        3,
+        20,
+        "乙酉",
+        "穀雨"
+      ]
+    ],
+    "calendar": [
+      [
+        "1927-02-02",
+        "丁卯"
+      ],
+      [
+        "1927-02-05",
+        "庚午"
+      ],
+      [
+        "1927-02-19",
+        "甲申"
+      ],
+      [
+        "1927-04-21",
+        "乙酉"
+      ]
+    ],
+    "times_modern": [
+      "03:30",
+      "23:34",
+      "10:32"
+    ],
+    "other_almanac": [
+      [
+        4,
+        "庚午",
+        "寅初",
+        "立春"
+      ],
+      [
+        18,
+        "甲申",
+        "子初",
+        "雨水"
+      ]
+    ],
+    "contemporary_notice": "本埠新闻登上海县来函，旧历正月初四立春，未据该句补干支、分秒。",
+    "third_month_first": "丙寅",
+    "change": "日支校午。正月节名校雨水。第三月穀雨不动。未把另一表的子初搬过来改写夜子初刻。"
+  },
+  "impact": [
+    [
+      1842,
+      5,
+      34
+    ],
+    [
+      1926,
+      2,
+      32
+    ],
+    [
+      1842,
+      5,
+      35
+    ]
+  ],
+  "limits": [
+    "两年相隔甚远，仅按各本具体栏位复核，不据此断整部历书的来源。",
+    "刻下分、题记层及实际观测分列。两次历日对照不能充当两次古占反馈。"
+  ],
+  "parallel": {
+    "year_heads": [
+      [
+        26,
+        47,
+        1842,
+        "壬寅"
+      ],
+      [
+        27,
+        48,
+        1843,
+        "癸卯"
+      ],
+      [
+        38,
+        71,
+        1866,
+        "丙寅"
+      ]
+    ],
+    "reading_1842": {
+      "cold": "初六日庚辰卯正初刻〔十？〕分小寒",
+      "minute_candidates": [
+        10,
+        7
+      ],
+      "priority": "十形近。同页大雪七字下笔有折，疑字中竖较直。保存七异读。初刻获得旁证。独立复读认为斜横近七。",
+      "major": "二十日甲午夜子初一刻八分大寒",
+      "spring": [
+        "正月初七庚戌",
+        "正月初六己酉"
+      ],
+      "delta_days": [
+        35,
+        34
+      ],
+      "warning": "两表都可与甲辰朔内部顺数相合。立春错一日的问题不能单靠干支连续来解决。"
+    },
+    "reading_1866": {
+      "columns": [
+        "节名",
+        "刻下分照读",
+        "该月初一零点起算分钟",
+        "朝鲜逐月页所记刻起点"
+      ],
+      "values": [
+        [
+          "立冬",
+          "夜子初二刻八分",
+          1418,
+          1455
+        ],
+        [
+          "大雪",
+          "申初二刻一分",
+          931,
+          960
+        ],
+        [
+          "小寒",
+          "丑正初刻三分",
+          123,
+          165
+        ]
+      ],
+      "interval": [
+        42,
+        43
+      ],
+      "observed_with_42": [
+        1460,
+        973,
+        165
+      ],
+      "scope": "将小字分数按当前读法、另一表按截刻试算。相合范围不等于两本共享同一算法。"
+    }
+  },
+  "witnesses": {
+    "ZYF": {
+      "source": "MH-S-2769",
+      "edition": "《子平真詮》合刊附《新增萬年書》，NLC416-11jh010455-35296",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/NLC416-11jh010455-35296_子平真詮.pdf",
+      "pdf_pages": 287,
+      "sha256": "71402a780b0351b54edf121a51bc4a4a4ce5896496c35b954563ee06f1a6f620",
+      "bytes": 7126096
+    },
+    "PMO": {
+      "source": "MH-S-2800",
+      "edition": "中国科学院紫金山天文台《1821—2026年日历》",
+      "url": "https://pmo.cas.cn/xwdt2019/kpdt2019/202203/P020261214739793493358.pdf",
+      "pdf_pages": 620,
+      "sha256": "c3d8b73cb55bbdd8199da38264d3d7a7ccbe3da5768f17b21cfb1da06cbcab53",
+      "bytes": 5745563,
+      "catalog": "https://pmo.cas.cn/xwdt2019/kpdt2019/202203/t20220309_6386774.html"
+    },
+    "AKS": {
+      "source": "MH-S-2802",
+      "edition": "韩国学中央研究院藏书阁 K3-399 第52册，朝鲜觀象監《時憲書》，道光二十二年壬寅",
+      "url": "https://jsg.aks.ac.kr/data/serviceFiles/pdf/K3-399_052.pdf",
+      "pdf_pages": 32,
+      "sha256": "34e4eb148a227c6cf7e973a1644298a823fa9506146dda40510b0c22d98ee6fd",
+      "bytes": 3759438,
+      "catalog": "MH-S-1149，turn664328124view2 L32–33"
+    },
+    "KB": {
+      "source": "MH-S-2804",
+      "edition": "《近百年國曆快覽》NLC416-08jh010883-9773，闽南书店，封面民国十七年十一月第廿三版校正",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/NLC416-08jh010883-9773_近百年國曆快覽.pdf",
+      "pdf_pages": 187
+    },
+    "SB27": {
+      "source": "MH-S-2805",
+      "edition": "《申報》1927年2月5日《徐知事今日迎春》",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Shenbao_1927-02-05.pdf",
+      "pdf_pages": 23,
+      "parallel_text": "https://zh.wikisource.org/zh-hant/申報/1927/02/05",
+      "locator": "turn142889198view2 L963–967 录文与原图对照。"
+    },
+    "JQ": {
+      "source": "MH-S-2806",
+      "edition": "《歷代三元甲子編年附萬年曆》第二册，NCPSSD-71022034",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/NCPSSD-71022034_歷代三元甲子編年附萬年曆_第二册.pdf",
+      "pdf_pages": 105,
+      "sha256": "73af9b49bfba2267497cf49bd22b0b23e86ed9ba516cfdadedb93657d1b36f6a",
+      "bytes": 20155459
+    },
+    "AKS53": {
+      "source": "MH-S-2807",
+      "edition": "韩国学中央研究院藏书阁 K3-399 第53册，朝鲜觀象監《時憲書》，道光二十三年",
+      "url": "https://jsg.aks.ac.kr/data/serviceFiles/pdf/K3-399_053.pdf",
+      "pdf_pages": 34,
+      "sha256": "ac7c53f46ab9688625ba4f21974984ffe47be956613a6e8b46dae9c4df2ea26d",
+      "bytes": 4072843
+    }
+  },
+  "views": [
+    {
+      "witness": "ZYF",
+      "pdf_page": 196,
+      "zero_based": 195,
+      "receipt": "turn544209847view0",
+      "scope": "壬寅年，冬至至大寒之间，寒雪前见夏刻。",
+      "coverage": "re-read_existing",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "a8530483fc7e881ce7d8361e1f332772ac13843c010b41401783f0972b9a3af2",
+      "render": "pdftoppm -f 196 -l 196 -scale-to 1500 -x 106 -y 260 -W 650 -H 980 -singlefile -png",
+      "verification": "回执指原件。核文件哈希、本地渲染实读，局部再与同页原图对照。"
+    },
+    {
+      "witness": "ZYF",
+      "pdf_page": 281,
+      "zero_based": 280,
+      "receipt": "turn544209847view0",
+      "scope": "丁卯年，正月和三月两见穀雨。",
+      "coverage": "re-read_existing",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "a1b8f6b4cb3496a2ec3b23c1d93c1df25418bde85232e8a8d89609d2ba36db57",
+      "render": "pdftoppm -f 281 -l 281 -scale-to 1500 -x 106 -y 260 -W 650 -H 980 -singlefile -png",
+      "verification": "回执指原件。核文件哈希、本地渲染实读，局部再与同页原图对照。"
+    },
+    {
+      "witness": "PMO",
+      "pdf_page": 69,
+      "zero_based": 68,
+      "receipt": "turn630099682view0",
+      "scope": "1843年一、二月日期、干支、节气。",
+      "coverage": "new_page",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "f60d93d63adefd90e6c74c8992fc576d98fa040706b5757b4ac809b686776d4f",
+      "render": "pdftoppm -f 69 -l 69 -scale-to 960 -x 0 -y 34 -W 380 -H 898 -singlefile -png",
+      "verification": "回执指机构附件目录。另取固定哈希原件，逐页本地渲染，主读协同分核。"
+    },
+    {
+      "witness": "PMO",
+      "pdf_page": 321,
+      "zero_based": 320,
+      "receipt": "turn630099682view0",
+      "scope": "1927年一至四月，雨水、穀雨分列。",
+      "coverage": "new_page",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "4ac7c9eeee0f2fabdf7856e2232c53c6e63392cab0af0b2f109297ddfda1f78f",
+      "render": "pdftoppm -f 321 -l 321 -scale-to 1050 -x 27 -y 0 -W 710 -H 948 -singlefile -png",
+      "verification": "回执指机构附件目录。另取固定哈希原件，逐页本地渲染，主读协同分核。"
+    },
+    {
+      "witness": "AKS",
+      "pdf_page": 3,
+      "zero_based": 2,
+      "receipt": "turn664328124view3",
+      "scope": "年题。",
+      "coverage": "new_page",
+      "verification": "回执指原件。核文件哈希、本地渲染实读，局部再与同页原图对照。",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "f44de904912318df3d274d94a7ef7e2df9c11b35a603ec2ed4c535fbd04056ab",
+      "render": "pdftoppm -f 3 -l 3 -scale-to 680 -singlefile -png"
+    },
+    {
+      "witness": "AKS",
+      "pdf_page": 4,
+      "zero_based": 3,
+      "receipt": "turn664328124view3",
+      "scope": "十二月总表，小寒、大寒时分。",
+      "coverage": "new_page",
+      "verification": "回执指原件。核文件哈希、本地渲染实读，局部再与同页原图对照。",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "a505ad299bf372e154145305f24bb452c1a70bd59551b67762b464d39767c3f3",
+      "render": "pdftoppm -f 4 -l 4 -scale-to 1760 -x 352 -y 303 -W 218 -H 1186 -singlefile -png"
+    },
+    {
+      "witness": "AKS",
+      "pdf_page": 29,
+      "zero_based": 28,
+      "receipt": "turn664328124view3",
+      "scope": "建癸丑、初一至初六建除、初六小寒。",
+      "coverage": "new_page",
+      "verification": "回执指原件。核文件哈希、本地渲染实读，局部再与同页原图对照。",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "2a758c8f61106319fdc6e9a4da5315897baaa75d752a68385cfed2db6cbc5044",
+      "render": "pdftoppm -f 29 -l 29 -scale-to 1900 -x 538 -y 407 -W 535 -H 485 -singlefile -png"
+    },
+    {
+      "witness": "AKS",
+      "pdf_page": 30,
+      "zero_based": 29,
+      "receipt": "turn664328124view3",
+      "scope": "二十甲午、二十一乙未，大寒。",
+      "coverage": "new_page",
+      "verification": "回执指原件。核文件哈希、本地渲染实读，局部再与同页原图对照。",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "8ba3d3346bb45b54deafec0cf5b9956af4a29d9f1750750d0579f331f64b1080",
+      "render": "pdftoppm -f 30 -l 30 -scale-to 1900 -x 582 -y 445 -W 380 -H 465 -singlefile -png"
+    },
+    {
+      "witness": "AKS",
+      "pdf_page": 32,
+      "zero_based": 31,
+      "receipt": "turn664328124view3",
+      "scope": "卷末署衔位置，归属另依目录。",
+      "coverage": "new_page",
+      "verification": "回执指原件。核文件哈希、本地渲染实读，局部再与同页原图对照。",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "bd34a4668b46d8e9b499766ff81a8a76578d99608e6d75125e2f5122ef1f678f",
+      "render": "pdftoppm -f 32 -l 32 -scale-to 680 -singlefile -png"
+    },
+    {
+      "witness": "KB",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn142889198view3",
+      "scope": "封面版本题记。",
+      "coverage": "new_page",
+      "verification": "回执指同件或同页。主读按所附预览URL和哈希逐页核字，协同另读。",
+      "receipt_type": "catalog_or_page_plus_original_preview",
+      "preview_width": 960,
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/NLC416-08jh010883-9773_近百年國曆快覽.pdf/page1-960px-NLC416-08jh010883-9773_近百年國曆快覽.pdf.jpg",
+      "preview_sha256": "f445c478e85f4bea81aad93664a1081303c805c477237c2258f16618d2101fe8"
+    },
+    {
+      "witness": "KB",
+      "pdf_page": 39,
+      "zero_based": 38,
+      "receipt": "turn142889198view3",
+      "scope": "版心二百年陰陽合璧三十一，民国十六年，立春及雨水。",
+      "coverage": "new_page",
+      "verification": "回执指同件或同页。主读按所附预览URL和哈希逐页核字，协同另读。",
+      "receipt_type": "catalog_or_page_plus_original_preview",
+      "preview_width": 1920,
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/NLC416-08jh010883-9773_近百年國曆快覽.pdf/page39-1920px-NLC416-08jh010883-9773_近百年國曆快覽.pdf.jpg",
+      "preview_sha256": "afc7168428d8ce09d4a01e1c77932c972eabe5f38298627f2fa83b1670299f87"
+    },
+    {
+      "witness": "SB27",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn443248727view1",
+      "scope": "报头西历年月日和星期。",
+      "coverage": "new_page",
+      "verification": "回执指同件或同页。主读按所附预览URL和哈希逐页核字，协同另读。",
+      "receipt_type": "catalog_or_page_plus_original_preview",
+      "preview_width": 960,
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Shenbao_1927-02-05.pdf/page1-960px-Shenbao_1927-02-05.pdf.jpg",
+      "preview_sha256": "4d0c6e97d1c44b50b3bd4bb525654b49fe2d228c9e1e0f849b32b943886aecc2"
+    },
+    {
+      "witness": "SB27",
+      "pdf_page": 13,
+      "zero_based": 12,
+      "receipt": "turn952798437view3",
+      "scope": "第四张第十三版，本埠新闻第二层，上海县公函。",
+      "coverage": "new_page",
+      "verification": "回执指同件或同页。主读按所附预览URL和哈希逐页核字，协同另读。",
+      "receipt_type": "catalog_or_page_plus_original_preview",
+      "preview_width": 3840,
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Shenbao_1927-02-05.pdf/page13-3840px-Shenbao_1927-02-05.pdf.jpg",
+      "preview_sha256": "c73f6d67de224b18a7643afc929ffecf704f611daa4ac23238d49dcbe655ee4b"
+    },
+    {
+      "witness": "JQ",
+      "pdf_page": 26,
+      "zero_based": 25,
+      "receipt": "turn850805241view0",
+      "scope": "左页嘉庆四十七年壬寅十二月，卯正初刻，分字待校。",
+      "coverage": "new_page",
+      "verification": "回执为原件目录。固定哈希PDF全页合层渲染实读，另核局部。",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "0e19fc727719ab927ec3a865fe0cb135d9a6ae8a7981acfe7aad576a2c576cd5",
+      "render": "pdftoppm -f 26 -l 26 -scale-to 3700 -x 390 -y 1800 -W 659 -H 1142 -singlefile -png",
+      "detail_sha256": "a05d999128952b98b9ec2ecf106dd0e4259551765e14879980d761fe54fc79ee",
+      "detail_render": "pdftoppm -f 26 -l 26 -scale-to 5660 -x 688 -y 3520 -W 541 -H 973 -singlefile -png"
+    },
+    {
+      "witness": "JQ",
+      "pdf_page": 27,
+      "zero_based": 26,
+      "receipt": "turn850805241view0",
+      "scope": "右页嘉庆四十八年癸卯正月，初七庚戌立春，与别本差一日。",
+      "coverage": "new_page",
+      "verification": "回执为原件目录。固定哈希PDF全页合层渲染实读，另核局部。",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "4a7c8b655667e6a4afa3fe14eaf6b5806138c18f63d9a6752db2341f1a9b000e",
+      "render": "pdftoppm -f 27 -l 27 -scale-to 3700 -x 2886 -y 581 -W 457 -H 1152 -singlefile -png"
+    },
+    {
+      "witness": "JQ",
+      "pdf_page": 38,
+      "zero_based": 37,
+      "receipt": "turn850805241view0",
+      "scope": "左页嘉庆七十一年丙寅，十至十二月数表。",
+      "coverage": "new_page",
+      "verification": "回执为原件目录。固定哈希PDF全页合层渲染实读，另核局部。",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "7b4a1cdd6d16e2bca6a3d8e801c1814b5bbbb78ff4ce0cf53cdeb2c4bb1bb7cc",
+      "render": "pdftoppm -f 38 -l 38 -scale-to 3700 -x 390 -y 1800 -W 659 -H 1142 -singlefile -png",
+      "detail_sha256": "761bda63ef6edd512bd678cfa9f787bf4a571ea4e92ae7076fbc7660e54fc81d",
+      "detail_render": "pdftoppm -f 38 -l 38 -scale-to 5380 -x 715 -y 3380 -W 850 -H 850 -singlefile -png"
+    },
+    {
+      "witness": "AKS53",
+      "pdf_page": 3,
+      "zero_based": 2,
+      "receipt": "turn866174056view0",
+      "scope": "年题和正月甲辰朔，初六己酉立春。",
+      "coverage": "new_page",
+      "verification": "原件入口及PDF固定哈希，本地合层渲染实读。",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "a188577d349055107625c614256a8330da70f49f0092299b92e02207bde5c6af",
+      "render": "pdftoppm -f 3 -l 3 -scale-to 2240 -x 871 -y 321 -W 389 -H 886 -singlefile -png"
+    }
+  ],
+  "entries": [],
+  "question_updates": {
+    "MH-Q-0064": "B1111 1843年朝鲜历小寒初六卯正可校节名，刻次不可径移。大寒见二十夜子和廿一子正两个记录，先各保留原日。",
+    "MH-Q-0027": "B1111 壬寅十二月初一早于小寒。延用嘉庆年号表的初七庚戌立春使距春多一天，另保留35与原34。1927年正月立春、雨水的日序不动。阈值复核不越旧结论。",
+    "MH-Q-0066": "B1111 观象监本十二月建癸丑，前五日按子建、初六按丑建可复现逐日栏，统题直接套每一日会错。只证该历书写法。"
+  },
+  "source_updates": {
+    "MH-S-2769": "重读196、281全表及局部。原印寒雪、初四庚子及正月穀雨，后者与本页三月穀雨并见。",
+    "MH-S-1149": "turn664328124view2 L32，K3-399第52册与观象监著录。",
+    "MH-S-2800": "69与321帧，核1843年1月、1927年正月至三月。严分日历和现代节气。",
+    "MH-S-2801": "沿用B1110。1843按42分试减只验能否兼容，不据此反补原字。"
+  },
+  "ledger": {
+    "new_sources": 6,
+    "updated_sources": 4,
+    "new_questions": 0,
+    "updated_questions": 3,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 15,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2807,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "附历原字与同页复见",
+    "道光清实录月朔与朝鲜历日",
+    "建除两种起算",
+    "42分反事实跨日",
+    "正月两向干支回算",
+    "同年公函与后出表层次",
+    "十寅年日差不变",
+    "预推年题对读与一日差",
+    "刻下分对前批共同偏移的检验"
+  ]
+}
