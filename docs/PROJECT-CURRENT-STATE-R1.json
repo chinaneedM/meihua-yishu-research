@@ -2667,9 +2667,11 @@
     "docs/KOREAN-BACKUP-1642-MANUSCRIPT-PREFACE-B1127.json",
     "docs/batches/B1127-KOREAN-BACKUP-1642-MANUSCRIPT-PREFACE.md",
     "docs/KOREAN-BACKUP-CASTING-INPUT-AND-PHILOLOGY-B1128.json",
-    "docs/batches/B1128-KOREAN-BACKUP-CASTING-INPUT-AND-PHILOLOGY.md"
+    "docs/batches/B1128-KOREAN-BACKUP-CASTING-INPUT-AND-PHILOLOGY.md",
+    "docs/KOREAN-BACKUP-CASTING-CROSSWITNESS-B1129.json",
+    "docs/batches/B1129-KOREAN-BACKUP-CASTING-CROSSWITNESS.md"
   ],
-  "next": "B1128 同一写本MH-S-2835续获物理7–11五幅文字原页（图内页6–10），第二序结尾接正文；卦数、除八／除六、互卦、年月日时、物数及声音占可见。正月一数、初一一数、子时一数及亥时十二数支持序数输入，不确定历法选择与时辰物理边界。新增3术语用例，Q0001、Q0064更新；不增独立实物、谱系、规则或效验。末页跳转失败，1642仍仅目录。 B1129 以MH-S-2835物理9–11为锚与B1083、B1092及三本原页逐条比对年月日时、除八六及声音配数，核未定字与夹注；尝试不同馆藏入口取得末页抄记，限时无果保留目录级年代，回P0时辰初正与历史时间锚。未检页面不作缺页，软件冻结。",
+  "next": "B1129 重获N11、W14–16、H33–34、K7–8共8幅既有文字原页；N/K声音占段见仍以总数除六，W/H同段无该明文；物数的卦数并时数及声音总数辖域分开。年月日时序数仍不定物理时界。288人工数对中下卦先归约与原数同值，动爻却可不同（原数与先归约192组不同）；无真实效验。N9–10及末页未重获，1642保留目录级；更新Q0001/Q0064，不增新覆盖、独立谱系、术语条、规则或案例。软件冻结。 B1130 回P0时辰初正与历史时间锚：沿B1050–1053、B1123及B1124–1126已核记录，区分制度时正、实际守时报时、接受时与起卦输入，优先寻找原页级或可精确定位的历史纠偏/校时实例及独立时间对照；定向核旧证，按原时标与候选模型复算，不从时支序数或历书颁行裁定太阳时。MH-S-2835物理9–10、95–96重读与抄记留待可达入口；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2755,16 +2757,16 @@
     }
   },
   "last_batch": {
-    "id": "B1128",
-    "kind": "korean_backup_casting_input_and_philology",
-    "public_audit": "docs/KOREAN-BACKUP-CASTING-INPUT-AND-PHILOLOGY-B1128.json",
+    "id": "B1129",
+    "kind": "korean_backup_casting_crosswitness",
+    "public_audit": "docs/KOREAN-BACKUP-CASTING-CROSSWITNESS-B1129.json",
     "new_sources": 0,
-    "updated_sources": 1,
+    "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 5,
+    "new_page_coverage": 0,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
@@ -2773,8 +2775,8 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 13,
-    "ci": "Pending exact push; 13 JS structure/hash/boundary checks, 5 actual preview images."
+    "validation_checks": 12,
+    "ci": "Pending exact push; 12 JS checks; 8 actual re-read images, no new coverage."
   },
   "execution_policy": {
     "version": "R1",
@@ -4870,6 +4872,12 @@
         "audit": "docs/KOREAN-BACKUP-CASTING-INPUT-AND-PHILOLOGY-B1128.json",
         "active_sha256": "03701a107d1abc0dc8882efd5b6d0c5915c87326b0772adef46ba4b4d4811ad6",
         "audit_sha256": "28e28d2bff3a3eccb82802763c7ae1016aab4fa40da1c2d55763f371feb4e465"
+      },
+      {
+        "batch": "B1129",
+        "audit": "docs/KOREAN-BACKUP-CASTING-CROSSWITNESS-B1129.json",
+        "active_sha256": "8a681d0cca28211e2def6c4f5d2a14b1025eab36a7a6a992da66ad264090463a",
+        "audit_sha256": "88f363c22430fce5757b07c368c54e528b1c18d48ad296ad397e73d711621ae8"
       }
     ]
   },
@@ -4962,5 +4970,6 @@
   "progress_B1125": "B1125 乾隆九年俞在中案具口供删各省节气时刻表、刑部查干支节气无误但官衔旧；莊二另一来源本字画有舛漏而干支节气同官本。乾隆五年涂饰印信翻刻例与十六年删例分记。刘大亨案主体与官板查对相同，夹印及早售另议；嘉庆二十四年标题仅据同案检索，原录文二十年十月查获及上年上谕分层。四来源两案及例文不重复计独立观测。增术语0102；3个合成比较门禁反例只证未知、相等、差异不混。未获官私原页，不裁朔日或时基。",
   "progress_B1126": "B1126 查同年度官私历配对：故宫017433及目录五条丁未时宪历未取得可辨月序原叶，不作官私数据对勘。格拉斯哥Bayer目录p197–199实看HC1/6题记转录1727-01-22至1728-01-09/384日不合（实际353、差31），前后年起日和清实录戊子/壬子支持384日及1728-02-09候选末日；未见原题记，不订正。实录闰三月21日丁丑逆推丁巳，与检索朔条一致；故宫王澍题款图实际目验闰三月朔旦，非历书、非占例。新增7源、复核2旧源；8年条件算术及约束，13月384日与前3月89日仍留756序列。无新主本或同期历书原叶，四P0保持开放。",
   "progress_B1127": "B1127 新检出韩国国立中央图书馆数字资源备份 CNTS-00047693311《心易梅花數》（目录标1642日本写本、一册、23×15.5cm、96扫描页）。按CNTS、EOL、UCI、master_bib_no在2834条旧来源中查重为零。PDF识别但截图失败，经Commons逐页预览实际看1–6六图，首幅黑封面，2–6五幅文字：第一序题及跨页明景泰甲戌、三百七十八年、仲冬日；第二序题及枕破、遗书、观梅叙事。具日本训点状小字，未定其手、年代或语义；1642仅目录纪年，未获末页抄记，原馆正式记录未取，文件独立标识不等独立实物或谱系。新增1源、5文字原页覆盖；不增占例或预测效验，四P0开放。",
-  "progress_B1128": "B1128 同一写本MH-S-2835续获物理7–11五幅文字原页（图内页6–10），第二序结尾接正文；卦数、除八／除六、互卦、年月日时、物数及声音占可见。正月一数、初一一数、子时一数及亥时十二数支持序数输入，不确定历法选择与时辰物理边界。新增3术语用例，Q0001、Q0064更新；不增独立实物、谱系、规则或效验。末页跳转失败，1642仍仅目录。"
+  "progress_B1128": "B1128 同一写本MH-S-2835续获物理7–11五幅文字原页（图内页6–10），第二序结尾接正文；卦数、除八／除六、互卦、年月日时、物数及声音占可见。正月一数、初一一数、子时一数及亥时十二数支持序数输入，不确定历法选择与时辰物理边界。新增3术语用例，Q0001、Q0064更新；不增独立实物、谱系、规则或效验。末页跳转失败，1642仍仅目录。",
+  "progress_B1129": "B1129 重获N11、W14–16、H33–34、K7–8共8幅既有文字原页；N/K声音占段见仍以总数除六，W/H同段无该明文；物数的卦数并时数及声音总数辖域分开。年月日时序数仍不定物理时界。288人工数对中下卦先归约与原数同值，动爻却可不同（原数与先归约192组不同）；无真实效验。N9–10及末页未重获，1642保留目录级；更新Q0001/Q0064，不增新覆盖、独立谱系、术语条、规则或案例。软件冻结。"
 }
