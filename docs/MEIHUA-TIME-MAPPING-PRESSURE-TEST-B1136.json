@@ -1,0 +1,2965 @@
+{
+  "schema": "MH-TIME-MAPPING-PRESSURE-TEST-B1136-V1",
+  "batch": "B1136",
+  "date": "2026-12-29",
+  "parent_batch": "B1135",
+  "title": "同一UTC时间候选压力测试、历日政策分离与差分样本门槛",
+  "summary": "B1136实际运行Swiss Ephemeris 2.10.03及系统tzdb 2025b，19组UTC/经度/时区合成测试、27项Python断言；JS回核钟面、时支、太阳时差、B1135反例及B084既有香港2027历表。纽约重复01:30含两个UTC，1988上海夏令时01:59→03:00但平/真太阳时支不变；同UTC同经度更换钟面标签不改太阳时，异经度可改。香港年/月/日边界5事件×10政策，区分官历查表、地方日期重索引、23时换日、正月/立春年界，非地方重算朔望历。±60秒离散精度反例；提出差分样本门槛并收敛底层时间包。原页0、真实效验0、新规则0、软件冻结。",
+  "next": "B1137：历史时间锚与候选时间映射阶段性收敛，P0时间参照问题因无独立前瞻记录及历史原件仍开放，不无收益扩测。回到梅花核心取象的原典语义主线：先核2026-12-29古汉语与语义考证协议、术语索引及既存梅花取象专题，选取B1036 M05/M07等具体规则和已有原页定位中与‘象、类、物、方、数’有关的最小证据集，区分‘观象’、物类归象、方位定卦、数值成卦及断后解释；保留原字、版本、语法、竞争义项、反例和可回流底层编码问题。先识别已有成果避免重复，未重新目验的影像不得计新覆盖；不扩为泛语言学，不解冻软件。",
+  "baseline": {
+    "head": "f32917fb1d6b7ccdc32d4e590d4d1ce24a09b796",
+    "tree": "82426ce911aced0733a3ba75dbf7051b37944705",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52526513155,
+    "recovery_job": 162508858743,
+    "recovery": "精确HEAD R5 PASS回执读回；12/12工作流成功。"
+  },
+  "evidence": [
+    {
+      "path": "docs/MEIHUA-TEMPORAL-INPUT-IDENTIFIABILITY-B1135.json",
+      "locator": "math, trials, preregistration"
+    },
+    {
+      "path": "docs/CALENDAR-2027-OFFICIAL-FIXTURES-B084.json",
+      "locator": "lunarMonthStarts MH-S-0118; terms HKO/JST published minute; existing receipt, no new page review"
+    },
+    {
+      "path": "docs/CALENDAR-INPUT-BOUNDARY-AUDIT-B050.json",
+      "locator": "Y25,Y26,D25,M25,N25; prior rule alternatives"
+    },
+    {
+      "path": "docs/APPARENT-CLOCK-B1048.json",
+      "locator": "prior IERS and Japanese almanac evidence, precision controls; not newly read original tables"
+    },
+    {
+      "path": "docs/CLOCK-BOUNDARY-AND-SOLAR-CALENDAR-EXAMPLES-B966.json",
+      "locator": "prior fixed calendar choice and boundary point cases"
+    },
+    {
+      "path": "docs/SONG-LICHUN-PINGQI-AND-MODERN-LONGITUDE-B1134.json",
+      "locator": "historic/modern distinct date labels"
+    }
+  ],
+  "model": {
+    "C": "datetime.astimezone(ZoneInfo(zone)); UTC instant→civil clock with UTC offset and fold",
+    "M": "UTC clock + library(UT1-UTC) + east longitude×240 seconds (mean solar time model)",
+    "A": "M + swe.time_equ(UT1)×86400 seconds, apparent minus mean; not true observed local solar time",
+    "h": "floor((local seconds since midnight +3600)/7200) mod12+1; 子[23:00,01:00), as candidate, not universal historical rule",
+    "versions": {
+      "python": "3.13.5",
+      "swisseph": "2.10.03",
+      "system_zoneinfo": "2025b",
+      "tzdata_package_present": "2026.2, system path used; not mixed"
+    },
+    "precision": "UTC fixture timestamps are exact synthetic inputs, longitude illustrative, outputs rounded to milliseconds or seconds for reproducibility, not actual observational accuracy. UT1 values from Swiss Ephemeris model/conversion, not new observed IERS values. 2027 calculations prospective. Longitude is sufficient for chosen local solar time projection; latitude not needed for this selected solar-hour-angle model but required by other physical methods. E12 and E13 deliberately artificial timezone-longitude combinations; not real Singapore or Europe site claims."
+  },
+  "rows": [
+    {
+      "id": "E01",
+      "utc": "2024-02-11T01:07:00Z",
+      "zone": "Etc/UTC",
+      "lon": 0,
+      "ut1_minus_utc_s": 0.095,
+      "eot_s": -851.337,
+      "C": {
+        "clock": "2024-02-11T01:07:00.000+00:00",
+        "h": 2,
+        "fold": 0
+      },
+      "M": {
+        "clock": "2024-02-11T01:07:00.094",
+        "h": 2
+      },
+      "A": {
+        "clock": "2024-02-11T00:52:48.757",
+        "h": 1
+      },
+      "fixed_date_probes": {
+        "assumption": "仅令S=34，非实际历日；两声/方位示例固定1,5；声调8,5",
+        "calendar": [
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            3,
+            5
+          ]
+        ],
+        "two_trigram_hour": [
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            1
+          ]
+        ],
+        "paired_tones": [
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ]
+        ]
+      },
+      "classification": {
+        "hour_numeric": "structurally_distinguishable_some_pairs",
+        "paired_tones": "same_numeric_structure",
+        "date": "same_clock_date_labels",
+        "season_interpretation": "separately_specify_not_infer_from_clock_label"
+      }
+    },
+    {
+      "id": "E02",
+      "utc": "2024-11-03T00:50:00Z",
+      "zone": "Etc/UTC",
+      "lon": 0,
+      "ut1_minus_utc_s": 0.167,
+      "eot_s": 987.213,
+      "C": {
+        "clock": "2024-11-03T00:50:00.000+00:00",
+        "h": 1,
+        "fold": 0
+      },
+      "M": {
+        "clock": "2024-11-03T00:50:00.167",
+        "h": 1
+      },
+      "A": {
+        "clock": "2024-11-03T01:06:27.380",
+        "h": 2
+      },
+      "fixed_date_probes": {
+        "assumption": "仅令S=34，非实际历日；两声/方位示例固定1,5；声调8,5",
+        "calendar": [
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            4,
+            6
+          ]
+        ],
+        "two_trigram_hour": [
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            5,
+            2
+          ]
+        ],
+        "paired_tones": [
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ]
+        ]
+      },
+      "classification": {
+        "hour_numeric": "structurally_distinguishable_some_pairs",
+        "paired_tones": "same_numeric_structure",
+        "date": "same_clock_date_labels",
+        "season_interpretation": "separately_specify_not_infer_from_clock_label"
+      }
+    },
+    {
+      "id": "E03",
+      "utc": "2024-02-11T00:05:00Z",
+      "zone": "Etc/UTC",
+      "lon": 0,
+      "ut1_minus_utc_s": 0.095,
+      "eot_s": -851.305,
+      "C": {
+        "clock": "2024-02-11T00:05:00.000+00:00",
+        "h": 1,
+        "fold": 0
+      },
+      "M": {
+        "clock": "2024-02-11T00:05:00.094",
+        "h": 1
+      },
+      "A": {
+        "clock": "2024-02-10T23:50:48.789",
+        "h": 1
+      },
+      "fixed_date_probes": {
+        "assumption": "仅令S=34，非实际历日；两声/方位示例固定1,5；声调8,5",
+        "calendar": [
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ]
+        ],
+        "two_trigram_hour": [
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ]
+        ],
+        "paired_tones": [
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ]
+        ]
+      },
+      "classification": {
+        "hour_numeric": "same_structure_if_other_inputs_fixed",
+        "paired_tones": "same_numeric_structure",
+        "date": "clock_dates_differ_calendar_policy_required",
+        "season_interpretation": "separately_specify_not_infer_from_clock_label"
+      }
+    },
+    {
+      "id": "E04",
+      "utc": "2024-02-09T16:30:00Z",
+      "zone": "Asia/Singapore",
+      "lon": 103.8198,
+      "ut1_minus_utc_s": 0.094,
+      "eot_s": -849.613,
+      "C": {
+        "clock": "2024-02-10T00:30:00.000+08:00",
+        "h": 1,
+        "fold": 0
+      },
+      "M": {
+        "clock": "2024-02-09T23:25:16.846",
+        "h": 1
+      },
+      "A": {
+        "clock": "2024-02-09T23:11:07.233",
+        "h": 1
+      },
+      "fixed_date_probes": {
+        "assumption": "仅令S=34，非实际历日；两声/方位示例固定1,5；声调8,5",
+        "calendar": [
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ]
+        ],
+        "two_trigram_hour": [
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ]
+        ],
+        "paired_tones": [
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ]
+        ]
+      },
+      "classification": {
+        "hour_numeric": "same_structure_if_other_inputs_fixed",
+        "paired_tones": "same_numeric_structure",
+        "date": "clock_dates_differ_calendar_policy_required",
+        "season_interpretation": "separately_specify_not_infer_from_clock_label"
+      }
+    },
+    {
+      "id": "E05",
+      "utc": "2024-11-03T05:30:00Z",
+      "zone": "America/New_York",
+      "lon": -74,
+      "ut1_minus_utc_s": 0.167,
+      "eot_s": 987.154,
+      "C": {
+        "clock": "2024-11-03T01:30:00.000-04:00",
+        "h": 2,
+        "fold": 0
+      },
+      "M": {
+        "clock": "2024-11-03T00:34:00.167",
+        "h": 1
+      },
+      "A": {
+        "clock": "2024-11-03T00:50:27.321",
+        "h": 1
+      },
+      "fixed_date_probes": {
+        "assumption": "仅令S=34，非实际历日；两声/方位示例固定1,5；声调8,5",
+        "calendar": [
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ]
+        ],
+        "two_trigram_hour": [
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ]
+        ],
+        "paired_tones": [
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ]
+        ]
+      },
+      "classification": {
+        "hour_numeric": "structurally_distinguishable_some_pairs",
+        "paired_tones": "same_numeric_structure",
+        "date": "same_clock_date_labels",
+        "season_interpretation": "separately_specify_not_infer_from_clock_label"
+      }
+    },
+    {
+      "id": "E06",
+      "utc": "2024-11-03T06:30:00Z",
+      "zone": "America/New_York",
+      "lon": -74,
+      "ut1_minus_utc_s": 0.167,
+      "eot_s": 987.138,
+      "C": {
+        "clock": "2024-11-03T01:30:00.000-05:00",
+        "h": 2,
+        "fold": 1
+      },
+      "M": {
+        "clock": "2024-11-03T01:34:00.167",
+        "h": 2
+      },
+      "A": {
+        "clock": "2024-11-03T01:50:27.305",
+        "h": 2
+      },
+      "fixed_date_probes": {
+        "assumption": "仅令S=34，非实际历日；两声/方位示例固定1,5；声调8,5",
+        "calendar": [
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ]
+        ],
+        "two_trigram_hour": [
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            2
+          ]
+        ],
+        "paired_tones": [
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ]
+        ]
+      },
+      "classification": {
+        "hour_numeric": "same_structure_if_other_inputs_fixed",
+        "paired_tones": "same_numeric_structure",
+        "date": "same_clock_date_labels",
+        "season_interpretation": "separately_specify_not_infer_from_clock_label"
+      }
+    },
+    {
+      "id": "E07",
+      "utc": "2024-03-10T06:59:00Z",
+      "zone": "America/New_York",
+      "lon": -74,
+      "ut1_minus_utc_s": 0.102,
+      "eot_s": -610.268,
+      "C": {
+        "clock": "2024-03-10T01:59:00.000-05:00",
+        "h": 2,
+        "fold": 0
+      },
+      "M": {
+        "clock": "2024-03-10T02:03:00.101",
+        "h": 2
+      },
+      "A": {
+        "clock": "2024-03-10T01:52:49.834",
+        "h": 2
+      },
+      "fixed_date_probes": {
+        "assumption": "仅令S=34，非实际历日；两声/方位示例固定1,5；声调8,5",
+        "calendar": [
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ]
+        ],
+        "two_trigram_hour": [
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            2
+          ]
+        ],
+        "paired_tones": [
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ]
+        ]
+      },
+      "classification": {
+        "hour_numeric": "same_structure_if_other_inputs_fixed",
+        "paired_tones": "same_numeric_structure",
+        "date": "same_clock_date_labels",
+        "season_interpretation": "separately_specify_not_infer_from_clock_label"
+      }
+    },
+    {
+      "id": "E08",
+      "utc": "2024-03-10T07:00:00Z",
+      "zone": "America/New_York",
+      "lon": -74,
+      "ut1_minus_utc_s": 0.102,
+      "eot_s": -610.257,
+      "C": {
+        "clock": "2024-03-10T03:00:00.000-04:00",
+        "h": 3,
+        "fold": 0
+      },
+      "M": {
+        "clock": "2024-03-10T02:04:00.101",
+        "h": 2
+      },
+      "A": {
+        "clock": "2024-03-10T01:53:49.845",
+        "h": 2
+      },
+      "fixed_date_probes": {
+        "assumption": "仅令S=34，非实际历日；两声/方位示例固定1,5；声调8,5",
+        "calendar": [
+          [
+            2,
+            5,
+            1
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ]
+        ],
+        "two_trigram_hour": [
+          [
+            1,
+            5,
+            3
+          ],
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            2
+          ]
+        ],
+        "paired_tones": [
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ]
+        ]
+      },
+      "classification": {
+        "hour_numeric": "structurally_distinguishable_some_pairs",
+        "paired_tones": "same_numeric_structure",
+        "date": "same_clock_date_labels",
+        "season_interpretation": "separately_specify_not_infer_from_clock_label"
+      }
+    },
+    {
+      "id": "E09",
+      "utc": "1988-04-16T17:59:00Z",
+      "zone": "Asia/Shanghai",
+      "lon": 121.4737,
+      "ut1_minus_utc_s": 0.225,
+      "eot_s": 19.527,
+      "C": {
+        "clock": "1988-04-17T01:59:00.000+08:00",
+        "h": 2,
+        "fold": 0
+      },
+      "M": {
+        "clock": "1988-04-17T02:04:53.912",
+        "h": 2
+      },
+      "A": {
+        "clock": "1988-04-17T02:05:13.439",
+        "h": 2
+      },
+      "fixed_date_probes": {
+        "assumption": "仅令S=34，非实际历日；两声/方位示例固定1,5；声调8,5",
+        "calendar": [
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ]
+        ],
+        "two_trigram_hour": [
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            2
+          ]
+        ],
+        "paired_tones": [
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ]
+        ]
+      },
+      "classification": {
+        "hour_numeric": "same_structure_if_other_inputs_fixed",
+        "paired_tones": "same_numeric_structure",
+        "date": "same_clock_date_labels",
+        "season_interpretation": "separately_specify_not_infer_from_clock_label"
+      }
+    },
+    {
+      "id": "E10",
+      "utc": "1988-04-16T18:00:00Z",
+      "zone": "Asia/Shanghai",
+      "lon": 121.4737,
+      "ut1_minus_utc_s": 0.225,
+      "eot_s": 19.536,
+      "C": {
+        "clock": "1988-04-17T03:00:00.000+09:00",
+        "h": 3,
+        "fold": 0
+      },
+      "M": {
+        "clock": "1988-04-17T02:05:53.912",
+        "h": 2
+      },
+      "A": {
+        "clock": "1988-04-17T02:06:13.449",
+        "h": 2
+      },
+      "fixed_date_probes": {
+        "assumption": "仅令S=34，非实际历日；两声/方位示例固定1,5；声调8,5",
+        "calendar": [
+          [
+            2,
+            5,
+            1
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ]
+        ],
+        "two_trigram_hour": [
+          [
+            1,
+            5,
+            3
+          ],
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            2
+          ]
+        ],
+        "paired_tones": [
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ]
+        ]
+      },
+      "classification": {
+        "hour_numeric": "structurally_distinguishable_some_pairs",
+        "paired_tones": "same_numeric_structure",
+        "date": "same_clock_date_labels",
+        "season_interpretation": "separately_specify_not_infer_from_clock_label"
+      }
+    },
+    {
+      "id": "E11",
+      "utc": "2024-02-11T01:00:00Z",
+      "zone": "Etc/UTC",
+      "lon": 0,
+      "ut1_minus_utc_s": 0.095,
+      "eot_s": -851.334,
+      "C": {
+        "clock": "2024-02-11T01:00:00.000+00:00",
+        "h": 2,
+        "fold": 0
+      },
+      "M": {
+        "clock": "2024-02-11T01:00:00.094",
+        "h": 2
+      },
+      "A": {
+        "clock": "2024-02-11T00:45:48.760",
+        "h": 1
+      },
+      "fixed_date_probes": {
+        "assumption": "仅令S=34，非实际历日；两声/方位示例固定1,5；声调8,5",
+        "calendar": [
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            3,
+            5
+          ]
+        ],
+        "two_trigram_hour": [
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            1
+          ]
+        ],
+        "paired_tones": [
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ]
+        ]
+      },
+      "classification": {
+        "hour_numeric": "structurally_distinguishable_some_pairs",
+        "paired_tones": "same_numeric_structure",
+        "date": "same_clock_date_labels",
+        "season_interpretation": "separately_specify_not_infer_from_clock_label"
+      }
+    },
+    {
+      "id": "E12",
+      "utc": "2024-02-11T01:07:00Z",
+      "zone": "Asia/Singapore",
+      "lon": 0,
+      "ut1_minus_utc_s": 0.095,
+      "eot_s": -851.337,
+      "C": {
+        "clock": "2024-02-11T09:07:00.000+08:00",
+        "h": 6,
+        "fold": 0
+      },
+      "M": {
+        "clock": "2024-02-11T01:07:00.094",
+        "h": 2
+      },
+      "A": {
+        "clock": "2024-02-11T00:52:48.757",
+        "h": 1
+      },
+      "fixed_date_probes": {
+        "assumption": "仅令S=34，非实际历日；两声/方位示例固定1,5；声调8,5",
+        "calendar": [
+          [
+            2,
+            8,
+            4
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            3,
+            5
+          ]
+        ],
+        "two_trigram_hour": [
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            1
+          ]
+        ],
+        "paired_tones": [
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ]
+        ]
+      },
+      "classification": {
+        "hour_numeric": "structurally_distinguishable_some_pairs",
+        "paired_tones": "same_numeric_structure",
+        "date": "same_clock_date_labels",
+        "season_interpretation": "separately_specify_not_infer_from_clock_label"
+      }
+    },
+    {
+      "id": "E13",
+      "utc": "2024-02-11T01:07:00Z",
+      "zone": "Etc/UTC",
+      "lon": 15,
+      "ut1_minus_utc_s": 0.095,
+      "eot_s": -851.337,
+      "C": {
+        "clock": "2024-02-11T01:07:00.000+00:00",
+        "h": 2,
+        "fold": 0
+      },
+      "M": {
+        "clock": "2024-02-11T02:07:00.094",
+        "h": 2
+      },
+      "A": {
+        "clock": "2024-02-11T01:52:48.757",
+        "h": 2
+      },
+      "fixed_date_probes": {
+        "assumption": "仅令S=34，非实际历日；两声/方位示例固定1,5；声调8,5",
+        "calendar": [
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ]
+        ],
+        "two_trigram_hour": [
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            2
+          ]
+        ],
+        "paired_tones": [
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ]
+        ]
+      },
+      "classification": {
+        "hour_numeric": "same_structure_if_other_inputs_fixed",
+        "paired_tones": "same_numeric_structure",
+        "date": "same_clock_date_labels",
+        "season_interpretation": "separately_specify_not_infer_from_clock_label"
+      }
+    },
+    {
+      "id": "E14",
+      "utc": "2024-02-11T12:00:00Z",
+      "zone": "Etc/UTC",
+      "lon": 0,
+      "ut1_minus_utc_s": 0.095,
+      "eot_s": -851.592,
+      "C": {
+        "clock": "2024-02-11T12:00:00.000+00:00",
+        "h": 7,
+        "fold": 0
+      },
+      "M": {
+        "clock": "2024-02-11T12:00:00.094",
+        "h": 7
+      },
+      "A": {
+        "clock": "2024-02-11T11:45:48.502",
+        "h": 7
+      },
+      "fixed_date_probes": {
+        "assumption": "仅令S=34，非实际历日；两声/方位示例固定1,5；声调8,5",
+        "calendar": [
+          [
+            2,
+            1,
+            5
+          ],
+          [
+            2,
+            1,
+            5
+          ],
+          [
+            2,
+            1,
+            5
+          ]
+        ],
+        "two_trigram_hour": [
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ]
+        ],
+        "paired_tones": [
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ]
+        ]
+      },
+      "classification": {
+        "hour_numeric": "same_structure_if_other_inputs_fixed",
+        "paired_tones": "same_numeric_structure",
+        "date": "same_clock_date_labels",
+        "season_interpretation": "separately_specify_not_infer_from_clock_label"
+      }
+    },
+    {
+      "id": "E15",
+      "utc": "2027-02-05T16:10:00Z",
+      "zone": "Asia/Hong_Kong",
+      "lon": 114.1694,
+      "ut1_minus_utc_s": 0.384,
+      "eot_s": -837.584,
+      "C": {
+        "clock": "2027-02-06T00:10:00.000+08:00",
+        "h": 1,
+        "fold": 0
+      },
+      "M": {
+        "clock": "2027-02-05T23:46:41.040",
+        "h": 1
+      },
+      "A": {
+        "clock": "2027-02-05T23:32:43.456",
+        "h": 1
+      },
+      "fixed_date_probes": {
+        "assumption": "仅令S=34，非实际历日；两声/方位示例固定1,5；声调8,5",
+        "calendar": [
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ]
+        ],
+        "two_trigram_hour": [
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ]
+        ],
+        "paired_tones": [
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ]
+        ]
+      },
+      "classification": {
+        "hour_numeric": "same_structure_if_other_inputs_fixed",
+        "paired_tones": "same_numeric_structure",
+        "date": "clock_dates_differ_calendar_policy_required",
+        "season_interpretation": "separately_specify_not_infer_from_clock_label"
+      }
+    },
+    {
+      "id": "E16",
+      "utc": "2027-02-04T01:40:00Z",
+      "zone": "Asia/Hong_Kong",
+      "lon": 114.1694,
+      "ut1_minus_utc_s": 0.384,
+      "eot_s": -828.895,
+      "C": {
+        "clock": "2027-02-04T09:40:00.000+08:00",
+        "h": 6,
+        "fold": 0
+      },
+      "M": {
+        "clock": "2027-02-04T09:16:41.040",
+        "h": 6
+      },
+      "A": {
+        "clock": "2027-02-04T09:02:52.144",
+        "h": 6
+      },
+      "fixed_date_probes": {
+        "assumption": "仅令S=34，非实际历日；两声/方位示例固定1,5；声调8,5",
+        "calendar": [
+          [
+            2,
+            8,
+            4
+          ],
+          [
+            2,
+            8,
+            4
+          ],
+          [
+            2,
+            8,
+            4
+          ]
+        ],
+        "two_trigram_hour": [
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            1,
+            5,
+            6
+          ]
+        ],
+        "paired_tones": [
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ]
+        ]
+      },
+      "classification": {
+        "hour_numeric": "same_structure_if_other_inputs_fixed",
+        "paired_tones": "same_numeric_structure",
+        "date": "same_clock_date_labels",
+        "season_interpretation": "separately_specify_not_infer_from_clock_label"
+      }
+    },
+    {
+      "id": "E17",
+      "utc": "2027-02-04T01:50:00Z",
+      "zone": "Asia/Hong_Kong",
+      "lon": 114.1694,
+      "ut1_minus_utc_s": 0.384,
+      "eot_s": -828.937,
+      "C": {
+        "clock": "2027-02-04T09:50:00.000+08:00",
+        "h": 6,
+        "fold": 0
+      },
+      "M": {
+        "clock": "2027-02-04T09:26:41.040",
+        "h": 6
+      },
+      "A": {
+        "clock": "2027-02-04T09:12:52.102",
+        "h": 6
+      },
+      "fixed_date_probes": {
+        "assumption": "仅令S=34，非实际历日；两声/方位示例固定1,5；声调8,5",
+        "calendar": [
+          [
+            2,
+            8,
+            4
+          ],
+          [
+            2,
+            8,
+            4
+          ],
+          [
+            2,
+            8,
+            4
+          ]
+        ],
+        "two_trigram_hour": [
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            1,
+            5,
+            6
+          ]
+        ],
+        "paired_tones": [
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ]
+        ]
+      },
+      "classification": {
+        "hour_numeric": "same_structure_if_other_inputs_fixed",
+        "paired_tones": "same_numeric_structure",
+        "date": "same_clock_date_labels",
+        "season_interpretation": "separately_specify_not_infer_from_clock_label"
+      }
+    },
+    {
+      "id": "E18",
+      "utc": "2027-03-07T16:10:00Z",
+      "zone": "Asia/Hong_Kong",
+      "lon": 114.1694,
+      "ut1_minus_utc_s": 0.384,
+      "eot_s": -660.586,
+      "C": {
+        "clock": "2027-03-08T00:10:00.000+08:00",
+        "h": 1,
+        "fold": 0
+      },
+      "M": {
+        "clock": "2027-03-07T23:46:41.040",
+        "h": 1
+      },
+      "A": {
+        "clock": "2027-03-07T23:35:40.454",
+        "h": 1
+      },
+      "fixed_date_probes": {
+        "assumption": "仅令S=34，非实际历日；两声/方位示例固定1,5；声调8,5",
+        "calendar": [
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ]
+        ],
+        "two_trigram_hour": [
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ]
+        ],
+        "paired_tones": [
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ]
+        ]
+      },
+      "classification": {
+        "hour_numeric": "same_structure_if_other_inputs_fixed",
+        "paired_tones": "same_numeric_structure",
+        "date": "clock_dates_differ_calendar_policy_required",
+        "season_interpretation": "separately_specify_not_infer_from_clock_label"
+      }
+    },
+    {
+      "id": "E19",
+      "utc": "2027-02-07T16:10:00Z",
+      "zone": "Asia/Hong_Kong",
+      "lon": 114.1694,
+      "ut1_minus_utc_s": 0.384,
+      "eot_s": -845.523,
+      "C": {
+        "clock": "2027-02-08T00:10:00.000+08:00",
+        "h": 1,
+        "fold": 0
+      },
+      "M": {
+        "clock": "2027-02-07T23:46:41.040",
+        "h": 1
+      },
+      "A": {
+        "clock": "2027-02-07T23:32:35.517",
+        "h": 1
+      },
+      "fixed_date_probes": {
+        "assumption": "仅令S=34，非实际历日；两声/方位示例固定1,5；声调8,5",
+        "calendar": [
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ]
+        ],
+        "two_trigram_hour": [
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ]
+        ],
+        "paired_tones": [
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ]
+        ]
+      },
+      "classification": {
+        "hour_numeric": "same_structure_if_other_inputs_fixed",
+        "paired_tones": "same_numeric_structure",
+        "date": "clock_dates_differ_calendar_policy_required",
+        "season_interpretation": "separately_specify_not_infer_from_clock_label"
+      }
+    }
+  ],
+  "local_python": {
+    "actual_assertions": 27,
+    "assertions": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E09",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "fold_and_gap",
+      "E03_date_only",
+      "same_lon_same_UTC",
+      "different_lon_same_UTC",
+      "civil_fold",
+      "spring_gaps",
+      "three_HKO_midnights",
+      "E11_discrete_uncertainty"
+    ],
+    "discrete_uncertainty": {
+      "case": "E11",
+      "seconds_offsets": "integer -60..60 inclusive (121 samples)",
+      "C": [
+        1,
+        2
+      ],
+      "M": [
+        1,
+        2
+      ],
+      "A": [
+        1
+      ],
+      "qualification": "离散模拟不是连续区间数学证明或现场时钟误差证据；边界样本按预设精度保留集合，不能选中点。"
+    },
+    "inverse_roundtrip": [
+      {
+        "zone": "America/New_York",
+        "wall": "2024-11-03T01:30:00",
+        "utc": [
+          "2024-11-03T05:30:00Z",
+          "2024-11-03T06:30:00Z"
+        ]
+      },
+      {
+        "zone": "America/New_York",
+        "wall": "2024-03-10T02:30:00",
+        "utc": []
+      },
+      {
+        "zone": "Asia/Shanghai",
+        "wall": "1988-04-17T02:30:00",
+        "utc": []
+      },
+      {
+        "zone": "Etc/UTC",
+        "wall": "2024-02-11T12:00:00",
+        "utc": [
+          "2024-02-11T12:00:00Z"
+        ]
+      }
+    ],
+    "reproduce": "Python with swisseph and zoneinfo: u=datetime.fromisoformat(row['utc']); _,ut1=swe.utc_to_jd(u.year,u.month,u.day,u.hour,u.minute,u.second); jd0=swe.julday(u.year,u.month,u.day,u.hour+u.minute/60+u.second/3600); dut=(ut1-jd0)*86400; e=swe.time_equ(ut1)*86400; C=u.astimezone(ZoneInfo(row['zone'])); M=(u+timedelta(seconds=dut+240*row['lon'])).replace(tzinfo=None); A=M+timedelta(seconds=e). Compare h=(floor((hour*3600+minute*60+second+microsecond/1e6+3600)/7200)%12)+1. For inverse, try fold=0/1 then round-trip to the same local naive time, deduplicate UTC. For E11 run offsets -60..60 s and collect h sets. Model/tzdb version changes require new provenance."
+  },
+  "calendar_crosswalk": {
+    "basis": "B084 prior HKO published dates re-used, 2027 lunar month starts 01-08=2026/12/1,02-06=2027/1/1,03-08=2027/2/1; 立春02-04 09:46+08 minute-level; no new official page inspected.",
+    "policies": "C_midnight uses official HKO civil date, M/A_midnight reindex same official date table with corresponding local solar date, M/A_23 advances date at 23:00 on chosen solar clock. This is a conditional mapping, not an independent local conjunction-based lunar calendar. In each policy test either year branch from lunar year or 立春 year, same lunar month/day. Year mapping (Gregorian year-4) mod12+1. E16/E17 lie outside uncertainty of published minute; use term label only for year-policy comparison, not to move the UTC event.",
+    "rows": [
+      {
+        "id": "E15",
+        "season_boundary_from_prior": "after_Lichun_published_minute",
+        "candidates": [
+          {
+            "date_policy": "C_midnight",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-02-06",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 1,
+              "lunarDay": 1,
+              "leap": false
+            },
+            "input": [
+              8,
+              1,
+              1,
+              1
+            ],
+            "tuple": [
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "date_policy": "C_midnight",
+            "year_policy": "lichun",
+            "day_key": "2027-02-06",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 1,
+              "lunarDay": 1,
+              "leap": false
+            },
+            "input": [
+              8,
+              1,
+              1,
+              1
+            ],
+            "tuple": [
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "date_policy": "M_midnight",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-02-05",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 29,
+              "leap": false
+            },
+            "input": [
+              7,
+              12,
+              29,
+              1
+            ],
+            "tuple": [
+              8,
+              1,
+              1
+            ]
+          },
+          {
+            "date_policy": "M_midnight",
+            "year_policy": "lichun",
+            "day_key": "2027-02-05",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 29,
+              "leap": false
+            },
+            "input": [
+              8,
+              12,
+              29,
+              1
+            ],
+            "tuple": [
+              1,
+              2,
+              2
+            ]
+          },
+          {
+            "date_policy": "A_midnight",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-02-05",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 29,
+              "leap": false
+            },
+            "input": [
+              7,
+              12,
+              29,
+              1
+            ],
+            "tuple": [
+              8,
+              1,
+              1
+            ]
+          },
+          {
+            "date_policy": "A_midnight",
+            "year_policy": "lichun",
+            "day_key": "2027-02-05",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 29,
+              "leap": false
+            },
+            "input": [
+              8,
+              12,
+              29,
+              1
+            ],
+            "tuple": [
+              1,
+              2,
+              2
+            ]
+          },
+          {
+            "date_policy": "M_23",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-02-06",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 1,
+              "lunarDay": 1,
+              "leap": false
+            },
+            "input": [
+              8,
+              1,
+              1,
+              1
+            ],
+            "tuple": [
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "date_policy": "M_23",
+            "year_policy": "lichun",
+            "day_key": "2027-02-06",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 1,
+              "lunarDay": 1,
+              "leap": false
+            },
+            "input": [
+              8,
+              1,
+              1,
+              1
+            ],
+            "tuple": [
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "date_policy": "A_23",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-02-06",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 1,
+              "lunarDay": 1,
+              "leap": false
+            },
+            "input": [
+              8,
+              1,
+              1,
+              1
+            ],
+            "tuple": [
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "date_policy": "A_23",
+            "year_policy": "lichun",
+            "day_key": "2027-02-06",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 1,
+              "lunarDay": 1,
+              "leap": false
+            },
+            "input": [
+              8,
+              1,
+              1,
+              1
+            ],
+            "tuple": [
+              2,
+              3,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "id": "E16",
+        "season_boundary_from_prior": "before_Lichun_published_minute",
+        "candidates": [
+          {
+            "date_policy": "C_midnight",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-02-04",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 28,
+              "leap": false
+            },
+            "input": [
+              7,
+              12,
+              28,
+              6
+            ],
+            "tuple": [
+              7,
+              5,
+              5
+            ]
+          },
+          {
+            "date_policy": "C_midnight",
+            "year_policy": "lichun",
+            "day_key": "2027-02-04",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 28,
+              "leap": false
+            },
+            "input": [
+              7,
+              12,
+              28,
+              6
+            ],
+            "tuple": [
+              7,
+              5,
+              5
+            ]
+          },
+          {
+            "date_policy": "M_midnight",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-02-04",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 28,
+              "leap": false
+            },
+            "input": [
+              7,
+              12,
+              28,
+              6
+            ],
+            "tuple": [
+              7,
+              5,
+              5
+            ]
+          },
+          {
+            "date_policy": "M_midnight",
+            "year_policy": "lichun",
+            "day_key": "2027-02-04",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 28,
+              "leap": false
+            },
+            "input": [
+              7,
+              12,
+              28,
+              6
+            ],
+            "tuple": [
+              7,
+              5,
+              5
+            ]
+          },
+          {
+            "date_policy": "A_midnight",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-02-04",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 28,
+              "leap": false
+            },
+            "input": [
+              7,
+              12,
+              28,
+              6
+            ],
+            "tuple": [
+              7,
+              5,
+              5
+            ]
+          },
+          {
+            "date_policy": "A_midnight",
+            "year_policy": "lichun",
+            "day_key": "2027-02-04",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 28,
+              "leap": false
+            },
+            "input": [
+              7,
+              12,
+              28,
+              6
+            ],
+            "tuple": [
+              7,
+              5,
+              5
+            ]
+          },
+          {
+            "date_policy": "M_23",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-02-04",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 28,
+              "leap": false
+            },
+            "input": [
+              7,
+              12,
+              28,
+              6
+            ],
+            "tuple": [
+              7,
+              5,
+              5
+            ]
+          },
+          {
+            "date_policy": "M_23",
+            "year_policy": "lichun",
+            "day_key": "2027-02-04",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 28,
+              "leap": false
+            },
+            "input": [
+              7,
+              12,
+              28,
+              6
+            ],
+            "tuple": [
+              7,
+              5,
+              5
+            ]
+          },
+          {
+            "date_policy": "A_23",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-02-04",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 28,
+              "leap": false
+            },
+            "input": [
+              7,
+              12,
+              28,
+              6
+            ],
+            "tuple": [
+              7,
+              5,
+              5
+            ]
+          },
+          {
+            "date_policy": "A_23",
+            "year_policy": "lichun",
+            "day_key": "2027-02-04",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 28,
+              "leap": false
+            },
+            "input": [
+              7,
+              12,
+              28,
+              6
+            ],
+            "tuple": [
+              7,
+              5,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "id": "E17",
+        "season_boundary_from_prior": "after_Lichun_published_minute",
+        "candidates": [
+          {
+            "date_policy": "C_midnight",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-02-04",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 28,
+              "leap": false
+            },
+            "input": [
+              7,
+              12,
+              28,
+              6
+            ],
+            "tuple": [
+              7,
+              5,
+              5
+            ]
+          },
+          {
+            "date_policy": "C_midnight",
+            "year_policy": "lichun",
+            "day_key": "2027-02-04",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 28,
+              "leap": false
+            },
+            "input": [
+              8,
+              12,
+              28,
+              6
+            ],
+            "tuple": [
+              8,
+              6,
+              6
+            ]
+          },
+          {
+            "date_policy": "M_midnight",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-02-04",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 28,
+              "leap": false
+            },
+            "input": [
+              7,
+              12,
+              28,
+              6
+            ],
+            "tuple": [
+              7,
+              5,
+              5
+            ]
+          },
+          {
+            "date_policy": "M_midnight",
+            "year_policy": "lichun",
+            "day_key": "2027-02-04",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 28,
+              "leap": false
+            },
+            "input": [
+              8,
+              12,
+              28,
+              6
+            ],
+            "tuple": [
+              8,
+              6,
+              6
+            ]
+          },
+          {
+            "date_policy": "A_midnight",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-02-04",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 28,
+              "leap": false
+            },
+            "input": [
+              7,
+              12,
+              28,
+              6
+            ],
+            "tuple": [
+              7,
+              5,
+              5
+            ]
+          },
+          {
+            "date_policy": "A_midnight",
+            "year_policy": "lichun",
+            "day_key": "2027-02-04",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 28,
+              "leap": false
+            },
+            "input": [
+              8,
+              12,
+              28,
+              6
+            ],
+            "tuple": [
+              8,
+              6,
+              6
+            ]
+          },
+          {
+            "date_policy": "M_23",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-02-04",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 28,
+              "leap": false
+            },
+            "input": [
+              7,
+              12,
+              28,
+              6
+            ],
+            "tuple": [
+              7,
+              5,
+              5
+            ]
+          },
+          {
+            "date_policy": "M_23",
+            "year_policy": "lichun",
+            "day_key": "2027-02-04",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 28,
+              "leap": false
+            },
+            "input": [
+              8,
+              12,
+              28,
+              6
+            ],
+            "tuple": [
+              8,
+              6,
+              6
+            ]
+          },
+          {
+            "date_policy": "A_23",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-02-04",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 28,
+              "leap": false
+            },
+            "input": [
+              7,
+              12,
+              28,
+              6
+            ],
+            "tuple": [
+              7,
+              5,
+              5
+            ]
+          },
+          {
+            "date_policy": "A_23",
+            "year_policy": "lichun",
+            "day_key": "2027-02-04",
+            "calendar_label": {
+              "lunarYear": 2026,
+              "lunarMonth": 12,
+              "lunarDay": 28,
+              "leap": false
+            },
+            "input": [
+              8,
+              12,
+              28,
+              6
+            ],
+            "tuple": [
+              8,
+              6,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "id": "E18",
+        "season_boundary_from_prior": "after_Lichun_published_minute",
+        "candidates": [
+          {
+            "date_policy": "C_midnight",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-03-08",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 2,
+              "lunarDay": 1,
+              "leap": false
+            },
+            "input": [
+              8,
+              2,
+              1,
+              1
+            ],
+            "tuple": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "date_policy": "C_midnight",
+            "year_policy": "lichun",
+            "day_key": "2027-03-08",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 2,
+              "lunarDay": 1,
+              "leap": false
+            },
+            "input": [
+              8,
+              2,
+              1,
+              1
+            ],
+            "tuple": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "date_policy": "M_midnight",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-03-07",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 1,
+              "lunarDay": 30,
+              "leap": false
+            },
+            "input": [
+              8,
+              1,
+              30,
+              1
+            ],
+            "tuple": [
+              7,
+              8,
+              4
+            ]
+          },
+          {
+            "date_policy": "M_midnight",
+            "year_policy": "lichun",
+            "day_key": "2027-03-07",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 1,
+              "lunarDay": 30,
+              "leap": false
+            },
+            "input": [
+              8,
+              1,
+              30,
+              1
+            ],
+            "tuple": [
+              7,
+              8,
+              4
+            ]
+          },
+          {
+            "date_policy": "A_midnight",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-03-07",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 1,
+              "lunarDay": 30,
+              "leap": false
+            },
+            "input": [
+              8,
+              1,
+              30,
+              1
+            ],
+            "tuple": [
+              7,
+              8,
+              4
+            ]
+          },
+          {
+            "date_policy": "A_midnight",
+            "year_policy": "lichun",
+            "day_key": "2027-03-07",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 1,
+              "lunarDay": 30,
+              "leap": false
+            },
+            "input": [
+              8,
+              1,
+              30,
+              1
+            ],
+            "tuple": [
+              7,
+              8,
+              4
+            ]
+          },
+          {
+            "date_policy": "M_23",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-03-08",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 2,
+              "lunarDay": 1,
+              "leap": false
+            },
+            "input": [
+              8,
+              2,
+              1,
+              1
+            ],
+            "tuple": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "date_policy": "M_23",
+            "year_policy": "lichun",
+            "day_key": "2027-03-08",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 2,
+              "lunarDay": 1,
+              "leap": false
+            },
+            "input": [
+              8,
+              2,
+              1,
+              1
+            ],
+            "tuple": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "date_policy": "A_23",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-03-08",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 2,
+              "lunarDay": 1,
+              "leap": false
+            },
+            "input": [
+              8,
+              2,
+              1,
+              1
+            ],
+            "tuple": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "date_policy": "A_23",
+            "year_policy": "lichun",
+            "day_key": "2027-03-08",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 2,
+              "lunarDay": 1,
+              "leap": false
+            },
+            "input": [
+              8,
+              2,
+              1,
+              1
+            ],
+            "tuple": [
+              3,
+              4,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "id": "E19",
+        "season_boundary_from_prior": "after_Lichun_published_minute",
+        "candidates": [
+          {
+            "date_policy": "C_midnight",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-02-08",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 1,
+              "lunarDay": 3,
+              "leap": false
+            },
+            "input": [
+              8,
+              1,
+              3,
+              1
+            ],
+            "tuple": [
+              4,
+              5,
+              1
+            ]
+          },
+          {
+            "date_policy": "C_midnight",
+            "year_policy": "lichun",
+            "day_key": "2027-02-08",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 1,
+              "lunarDay": 3,
+              "leap": false
+            },
+            "input": [
+              8,
+              1,
+              3,
+              1
+            ],
+            "tuple": [
+              4,
+              5,
+              1
+            ]
+          },
+          {
+            "date_policy": "M_midnight",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-02-07",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 1,
+              "lunarDay": 2,
+              "leap": false
+            },
+            "input": [
+              8,
+              1,
+              2,
+              1
+            ],
+            "tuple": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "date_policy": "M_midnight",
+            "year_policy": "lichun",
+            "day_key": "2027-02-07",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 1,
+              "lunarDay": 2,
+              "leap": false
+            },
+            "input": [
+              8,
+              1,
+              2,
+              1
+            ],
+            "tuple": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "date_policy": "A_midnight",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-02-07",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 1,
+              "lunarDay": 2,
+              "leap": false
+            },
+            "input": [
+              8,
+              1,
+              2,
+              1
+            ],
+            "tuple": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "date_policy": "A_midnight",
+            "year_policy": "lichun",
+            "day_key": "2027-02-07",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 1,
+              "lunarDay": 2,
+              "leap": false
+            },
+            "input": [
+              8,
+              1,
+              2,
+              1
+            ],
+            "tuple": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "date_policy": "M_23",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-02-08",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 1,
+              "lunarDay": 3,
+              "leap": false
+            },
+            "input": [
+              8,
+              1,
+              3,
+              1
+            ],
+            "tuple": [
+              4,
+              5,
+              1
+            ]
+          },
+          {
+            "date_policy": "M_23",
+            "year_policy": "lichun",
+            "day_key": "2027-02-08",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 1,
+              "lunarDay": 3,
+              "leap": false
+            },
+            "input": [
+              8,
+              1,
+              3,
+              1
+            ],
+            "tuple": [
+              4,
+              5,
+              1
+            ]
+          },
+          {
+            "date_policy": "A_23",
+            "year_policy": "lunar_new_year",
+            "day_key": "2027-02-08",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 1,
+              "lunarDay": 3,
+              "leap": false
+            },
+            "input": [
+              8,
+              1,
+              3,
+              1
+            ],
+            "tuple": [
+              4,
+              5,
+              1
+            ]
+          },
+          {
+            "date_policy": "A_23",
+            "year_policy": "lichun",
+            "day_key": "2027-02-08",
+            "calendar_label": {
+              "lunarYear": 2027,
+              "lunarMonth": 1,
+              "lunarDay": 3,
+              "leap": false
+            },
+            "input": [
+              8,
+              1,
+              3,
+              1
+            ],
+            "tuple": [
+              4,
+              5,
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "interpretability": {
+    "M01": "若其他输入固定，时数候选可能使下卦与动爻改变；若采用不同日期查表，按B1135三分量公式。",
+    "M02_M03": "单数加时方法按具体见证计算，未将夜扣门双声公式泛化；有独立时数才比较。",
+    "M07_and_double_sound": "固定物/方或两声音数，h入动爻，h差6倍数可能结构等价。",
+    "M04_C04": "同声调输入，三钟改标签不改起卦结构。若改观察序列则另立因素。",
+    "M08_M09": "起源时间锚选择先于转换；时刻和词义资料不足时不可计算，不能以现在时替代。",
+    "M13_M16_M17": "节气/月令、日应、应期与起卦输入分别保存；候选只改解释性标签时不改原结构，但可能改冻结预测。",
+    "remaining": "其他方法依B1135 19项映射，外应/观察选择/成卦阶段不是统一时数函数。"
+  },
+  "difference_gate": {
+    "criteria": [
+      "R0 同一问题、同一事件、同一时刻原始记录及足以支持所选锚点的地点和精度；重复钟面保留UTC候选，非存在钟面拒绝自动补值。",
+      "R1 先固定历日政策、年/月/日界及方法分支，再比较C/M/A；若比较历日政策，先固定时支或显式记录联动。所有组合的候选盘和排除原因在结果前冻结。",
+      "R2 按可辨识性分层：输入差异→完整结构差异→解释标签差异→冻结预测差异→独立目标可观察。输入相同不等于真实时基相同；结构相同不等于解释相同；冻结预测相同不贡献候选间方向性胜负。",
+      "R3 保留无差分样本、边界不确定、缺资料和失访；差分样本只用于预先定义对照，不能按结果筛选，也不能把压力夹具当真实样本。",
+      "R4 预先锁定主比较、目标、评分、最大招募期限/样本量、最小有效差异、最少可评价差分及误差处理；统计设计依B1135，q=可评价差分率，若q未知则先独立预试或保守功效计划。q=0时该样本域不可辨识，不能宣布候选等效。",
+      "R5 与无额外预测信息基线比较；不得把天文时标的不变性、历史文本支持、确定性计算及实际预测效验混为一谈。"
+    ],
+    "stop": "本轮已得到反例和最小判别条件；真实独立前瞻数据为0，实际历史原件、起卦/交接时刻仍缺。无独立新证据不继续排列组合或拟造样本，不裁定唯一时基。保留P0 MH-Q-0064/0065/0066及主线见证Q-0001；转回取象语义证据。"
+  },
+  "ledger": {
+    "new_sources": 0,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 0,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2862,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    {
+      "id": "T01",
+      "name": "hash_vector",
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "name": "previous_exact",
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "name": "prior_13_pair_diff_recheck",
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "name": "all_clock_branch_recomputed",
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "name": "civil_roundtrip_utc",
+      "pass": true
+    },
+    {
+      "id": "T06",
+      "name": "mean_solar_offset_recomputed",
+      "pass": true
+    },
+    {
+      "id": "T07",
+      "name": "apparent_offset_recomputed",
+      "pass": true
+    },
+    {
+      "id": "T08",
+      "name": "zone_only_label_invariance",
+      "pass": true
+    },
+    {
+      "id": "T09",
+      "name": "longitude_changes_solar",
+      "pass": true
+    },
+    {
+      "id": "T10",
+      "name": "apparent_boundary_both_directions",
+      "pass": true
+    },
+    {
+      "id": "T11",
+      "name": "clock_date_only_cross",
+      "pass": true
+    },
+    {
+      "id": "T12",
+      "name": "fold",
+      "pass": true
+    },
+    {
+      "id": "T13",
+      "name": "US_China_dst_jump",
+      "pass": true
+    },
+    {
+      "id": "T14",
+      "name": "method_numeric_projection",
+      "pass": true
+    },
+    {
+      "id": "T15",
+      "name": "HKO_prior_registered_values",
+      "pass": true
+    },
+    {
+      "id": "T16",
+      "name": "new_year_midnight",
+      "pass": true
+    },
+    {
+      "id": "T17",
+      "name": "new_year_spring_independent",
+      "pass": true
+    },
+    {
+      "id": "T18",
+      "name": "month_midnight",
+      "pass": true
+    },
+    {
+      "id": "T19",
+      "name": "ordinary_day_midnight",
+      "pass": true
+    },
+    {
+      "id": "T20",
+      "name": "late_zi_date_advance",
+      "pass": true
+    },
+    {
+      "id": "T21",
+      "name": "lichun_year_only",
+      "pass": true
+    },
+    {
+      "id": "T22",
+      "name": "term_interpretation_only_condition",
+      "pass": true
+    },
+    {
+      "id": "T23",
+      "name": "new_paths",
+      "pass": true
+    }
+  ],
+  "verification": "本地Python 27项实际断言（19事件、逆映射、时区与经度负对照、DST、121点离散精度等）；23项JS回核，含50条HKO条件候选。新HEAD CI待验；无新原页或真实效验。"
+}
