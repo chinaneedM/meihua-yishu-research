@@ -2612,9 +2612,12 @@
     "scripts/audit-four-remaining-days-b1107.py",
     "docs/ONE-FIRE-TWO-POSITIONS-AND-SPRING-PROXIMITY-B1108.json",
     "docs/batches/B1108-ONE-FIRE-TWO-POSITIONS-AND-SPRING-PROXIMITY.md",
-    "scripts/audit-fire-roles-and-spring-b1108.py"
+    "scripts/audit-fire-roles-and-spring-b1108.py",
+    "docs/TEN-TIGER-YEARS-AND-MINOR-COLD-ON-DAY-ONE-B1109.json",
+    "docs/batches/B1109-TEN-TIGER-YEARS-AND-MINOR-COLD-ON-DAY-ONE.md",
+    "scripts/audit-ten-tiger-years-b1109.py"
   ],
-  "next": "B1108 王、田同日两宅，兑都在体侧互卦，离分别为用与互。韩二王宅‘用’下疑不，和两印本火读分列。十七个历日无法区别三种近春天数阈值和小寒分界。 B1109 复核附《新增萬年書》所收十个寅年，按十二月初一午时比较小寒和距立春天数。先查同日交节、闰月、残字与跨页，三种阈值各自检验。原刻未清则分层，不据吻合造古法。保留四P0、软件冻结。",
+  "next": "B1109 附历十寅年二十页。丙寅十二月朔当日丑正小寒，午时距立春日期差29天。28日不能复现小寒分组，29、30均留。三处疑行全撤仍同。 B1110 对读同治五年十二月同日交节的历书与复算，分清当年颁历、后出表、现代北京时间及合朔时刻，追查1842与1927疑字。再回三宅木体、坎水、近春的原句。保留四P0，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2700,16 +2703,16 @@
     }
   },
   "last_batch": {
-    "id": "B1108",
-    "kind": "one_fire_two_positions_and_spring_proximity",
-    "public_audit": "docs/ONE-FIRE-TWO-POSITIONS-AND-SPRING-PROXIMITY-B1108.json",
+    "id": "B1109",
+    "kind": "ten_tiger_years_and_minor_cold_on_day_one",
+    "public_audit": "docs/TEN-TIGER-YEARS-AND-MINOR-COLD-ON-DAY-ONE-B1109.json",
     "new_sources": 0,
-    "updated_sources": 5,
+    "updated_sources": 1,
     "new_questions": 0,
-    "updated_questions": 4,
+    "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 0,
+    "new_page_coverage": 18,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
@@ -2718,8 +2721,8 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 6,
-    "ci": "Exact push, two independently reconstructed charts, four opening passages, 17 dated contrasts."
+    "validation_checks": 7,
+    "ci": "Exact push, ten year pairs, month lengths, ganzhi, three threshold checks, exclusion sensitivity."
   },
   "execution_policy": {
     "version": "R1",
@@ -4695,6 +4698,12 @@
         "audit": "docs/ONE-FIRE-TWO-POSITIONS-AND-SPRING-PROXIMITY-B1108.json",
         "active_sha256": "96598d7ad5307717739bfd96821461a57374c4d434142f6e8b398c5ce487483d",
         "audit_sha256": "3a791fe95e4463d631be28b7173f32525a4a708de5cd71745b26d7f045010f2f"
+      },
+      {
+        "batch": "B1109",
+        "audit": "docs/TEN-TIGER-YEARS-AND-MINOR-COLD-ON-DAY-ONE-B1109.json",
+        "active_sha256": "504ea88ffe61fb7f26350cf553e95f2d48020253af9e02b9346c4c347b31a32c",
+        "audit_sha256": "99b6c97cc28afc1aa2f764ba3e1eb3e5ec159f33584d8e2c6938ed6a2116435c"
       }
     ]
   },
@@ -4767,5 +4776,6 @@
   "progress_B1105": "B1105 立春至立秋日记与附历十三组均同日同支，十一组同刻。相邻三年四十八组同气差帮助识别惊蛰异常，仍不能裁定清明。五个节名所配月份异于正文月号。",
   "progress_B1106": "B1106 两册日记一整轮二十四气与附表日干支、时支皆合，二十处同刻。两处日期争议得到日记直接旁证。下一立春的节名已带辛卯，报头仍列光绪十六年十二月廿六。",
   "progress_B1107": "B1107 ‘明年已立春’与次日仍为庚寅并存。以同手字形和四日实记校‘殘厤’。庚寅十二月初一丙申为三宅增加同名历史日期，给定两种月界算式不能区分。",
-  "progress_B1108": "B1108 王、田同日两宅，兑都在体侧互卦，离分别为用与互。韩二王宅‘用’下疑不，和两印本火读分列。十七个历日无法区别三种近春天数阈值和小寒分界。"
+  "progress_B1108": "B1108 王、田同日两宅，兑都在体侧互卦，离分别为用与互。韩二王宅‘用’下疑不，和两印本火读分列。十七个历日无法区别三种近春天数阈值和小寒分界。",
+  "progress_B1109": "B1109 附历十寅年二十页。丙寅十二月朔当日丑正小寒，午时距立春日期差29天。28日不能复现小寒分组，29、30均留。三处疑行全撤仍同。"
 }
