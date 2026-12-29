@@ -1,0 +1,302 @@
+{
+  "schema": "MH-QING-ALMANAC-CONTENT-AND-ISSUE-CASES-V1",
+  "batch": "B1125",
+  "date": "2026-12-29",
+  "parent_batch": "B1124",
+  "title": "清代历书翻刻案的字段级对勘与传播时点",
+  "baseline": {
+    "head": "3b3c6f6e309c97e98370eb2bab098a97f47e3f6e",
+    "tree": "f88e5cd4a3256fb7ca1bfa11aa36825395c42e35",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52479576623,
+    "recovery_job": 162350535573,
+    "recovery": "精确HEAD远端R5回执及转换PASS实读；未作本地Git启动。"
+  },
+  "summary": "B1125 乾隆九年俞在中案具口供删各省节气时刻表、刑部查干支节气无误但官衔旧；莊二另一来源本字画有舛漏而干支节气同官本。乾隆五年涂饰印信翻刻例与十六年删例分记。刘大亨案主体与官板查对相同，夹印及早售另议；嘉庆二十四年标题仅据同案检索，原录文二十年十月查获及上年上谕分层。四来源两案及例文不重复计独立观测。增术语0102；3个合成比较门禁反例只证未知、相等、差异不混。未获官私原页，不裁朔日或时基。",
+  "next": "B1126 先核Q0066所需同年度官私历书实物配对：优先故宮017433及同类溪口通书与相同覆盖年的时宪书馆藏目录、原页可用性；须至少分别取得可辨月序/朔日/年号等字段才作数据对勘，无原页则仅登记检索受阻并转四P0其他未决直接证据（历史占例时间锚、时辰起点或传本题名）。禁止把不同载体或同案复录误作独立定朔；软件继续冻结。",
+  "prior": [
+    "docs/QING-ALMANAC-ISSUE-AND-PRIVATE-COPIES-B1124.json",
+    "docs/research/Q0064-Q0066-QING-LOCAL-TIME-TABLE-20261226.md"
+  ],
+  "evidence": {
+    "sources": [
+      "MH-S-2824",
+      "MH-S-2825",
+      "MH-S-2826",
+      "MH-S-2827"
+    ],
+    "levels": "MH-S-2824–2826读到电子录文；MH-S-2827仅搜索返回正文，直接访问失败。未取得涉案历书实物、原始历日表或作者/术者使用记录。"
+  },
+  "case_comparison": [
+    {
+      "id": "YU-1744",
+      "year": "乾隆九年二月",
+      "source": "MH-S-2824",
+      "calendar_labels": "reported_equal",
+      "solar_terms": "reported_equal",
+      "full_core": "not_established",
+      "local_table": "omitted_by_testimony",
+      "authority_mark": "imperfect_imitation_by_testimony",
+      "official_titles": "reported_different",
+      "supplement": "地亩经语句另议",
+      "sale_timing": "unknown",
+      "basis": "刑部查对结论与俞氏口供分栏；无具体逐月朔日值或当地节气时刻表。"
+    },
+    {
+      "id": "ZHUANG2-1744",
+      "year": "乾隆九年二月同案",
+      "source": "MH-S-2824",
+      "calendar_labels": "reported_equal",
+      "solar_terms": "reported_equal",
+      "full_core": "reported_different_in_characters",
+      "local_table": "unknown",
+      "authority_mark": "unknown",
+      "official_titles": "unknown",
+      "supplement": "unknown",
+      "sale_timing": "unknown",
+      "basis": "交换所得大憲書并非俞氏翻刻；官查偶有文字遗漏，干支节气仍同官本；不可把俞氏删表口供移给此书。"
+    },
+    {
+      "id": "LIU-1819",
+      "year": "嘉庆二十四年案（检索标题）；原录文称二十年十月查获",
+      "source": "MH-S-2826",
+      "crosscheck": "MH-S-2827",
+      "calendar_labels": "core_reported_equal_not_itemized",
+      "solar_terms": "core_reported_equal_not_itemized",
+      "full_core": "reported_equal",
+      "local_table": "unknown",
+      "authority_mark": "unknown",
+      "official_titles": "unknown",
+      "supplement": "另附太阳经等，组合卷不同于单一官历",
+      "sale_timing": "reported_before_promulgation",
+      "basis": "承审官逐细查对历书主体相同；提前售卖及夹印另行审议。未见全书原页；不扩展至每一地方表。"
+    }
+  ],
+  "legal_chronology": [
+    {
+      "year": "1740（乾隆五年）",
+      "source": "MH-S-2825",
+      "fact": "特定照板翻刻并黄丹仿印的拟罪条"
+    },
+    {
+      "year": "1744（乾隆九年）",
+      "source": "MH-S-2824",
+      "fact": "刑部议覆区分照板翻刻和改变原文的伪造，附刊另议，奉旨依议"
+    },
+    {
+      "year": "1751（乾隆十六年）",
+      "source": "MH-S-2825",
+      "fact": "后出例文案语记该条删除"
+    },
+    {
+      "year": "1819（嘉庆二十四年案标题，仅同案检索）",
+      "source": "MH-S-2827",
+      "fact": "承审曾查历书主体，提前销售及夹刊另有审议；不将案年等同查获年、颁朔年或历书覆盖年"
+    }
+  ],
+  "synthetic_field_comparisons": [
+    {
+      "id": "SYNTH-01",
+      "a": {
+        "day": "甲子",
+        "term": "立春",
+        "local": "A",
+        "stamp": "official"
+      },
+      "b": {
+        "day": "甲子",
+        "term": "立春",
+        "local": null,
+        "stamp": "private"
+      },
+      "expected": [
+        "equal",
+        "equal",
+        "unknown",
+        "different"
+      ],
+      "actual": [
+        "equal",
+        "equal",
+        "unknown",
+        "different"
+      ]
+    },
+    {
+      "id": "SYNTH-02",
+      "a": {
+        "day": "甲子",
+        "term": "立春",
+        "local": "A",
+        "stamp": "official"
+      },
+      "b": {
+        "day": "乙丑",
+        "term": "立春",
+        "local": "A",
+        "stamp": "official"
+      },
+      "expected": [
+        "different",
+        "equal",
+        "equal",
+        "equal"
+      ],
+      "actual": [
+        "different",
+        "equal",
+        "equal",
+        "equal"
+      ]
+    },
+    {
+      "id": "SYNTH-03",
+      "a": {
+        "day": null,
+        "term": null,
+        "local": null,
+        "stamp": "private"
+      },
+      "b": {
+        "day": null,
+        "term": null,
+        "local": null,
+        "stamp": "private"
+      },
+      "expected": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "equal"
+      ],
+      "actual": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "equal"
+      ]
+    }
+  ],
+  "findings": [
+    "存在有明确官样复制来源、干支节气获承审确认相同而地方时刻表据口供未复制的记录；省表缺不说明当地另算。",
+    "另一翻刻本的文字舛漏与历日相同必须并记。刘案查对主体相同与整卷另附内容须分开，不能从核心相同补每一字段。",
+    "当前未获得实际年月朔值或地区时差；不能由案件的历名、罪名、发行日期推断梅花历日或自然时间。"
+  ],
+  "entries": [
+    {
+      "id": "MH-LEX-0102",
+      "term": "翻刻／偽造時憲書／干支節氣無異",
+      "system": "梅花易数（历史历法与时间术语）",
+      "work": "《成案質疑》卷二十四之二、《欽定大清會典事例》刑部、《刑案匯覽》及《刑案匯覽三編》",
+      "anchors": [
+        "MH-S-2824 L193–203、218–232",
+        "MH-S-2825 条例7",
+        "MH-S-2826 L324–345",
+        "MH-S-2827 L26–27（检索）"
+      ],
+      "context": "翻刻是依样复制行为；是否改历数据、官衔、印信、地方栏表、附刊内容、发售先后及相关法规须分别判定。判文中干支节气同只约束所报告查对范围。",
+      "grammar": "干支节气与官衔/字画差异对举；各省节气时刻与十二月日時分列；颁朔之前限定售卖时间而非天文朔时。",
+      "preferred": "按实物或案件的具体字段、陈述主体及查核范围分别登记，不能以是否官刻、历名、书面标题或案件罪名判定历算版本。",
+      "alternatives": [
+        "相同历日而省时刻表缺",
+        "相同历书主体而夹刻他书",
+        "官样复制中官衔滞后或字符舛漏",
+        "日期实际不同（须另有数值原证）"
+      ],
+      "impact": "支持历法数据、传播载体和使用时点的独立比较；缺失不等差异，查对相同不等独立定朔或当地时基已定。",
+      "status": "conditional_scope",
+      "support": [
+        "MH-S-2824",
+        "MH-S-2825",
+        "MH-S-2826",
+        "MH-S-2827"
+      ],
+      "limit": "仅司法及条例录文、同案检索；没有取得案中官私两历的朔日原页，不证明现代预测效验或古代梅花术者所用本。"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0066": "乾隆九年两类翻刻历书在判文中干支节气同官本但其他栏可异/缺；刘案主体相同与夹印、早售可并存。私刻与地方重算朔望不能划等号；未获原历逐月朔日，不裁三个候选时基。",
+    "MH-Q-0064": "案中四月预发历式、十月颁朔、实际提前售历及查获、奏议年份分别登记。日期供给与实际术者用时不可等同；地方表缺失不证地方钟制或真太阳时采用。"
+  },
+  "ledger": {
+    "new_sources": 4,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 2,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2827,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    {
+      "id": "T01",
+      "name": "baseline_chain",
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "name": "source_ids",
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "name": "two_questions_open",
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "name": "four_P0",
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "name": "term_append",
+      "pass": true
+    },
+    {
+      "id": "T06",
+      "name": "testimony_not_transferred",
+      "pass": true
+    },
+    {
+      "id": "T07",
+      "name": "no_itemized_inference",
+      "pass": true
+    },
+    {
+      "id": "T08",
+      "name": "all_refs_bound",
+      "pass": true
+    },
+    {
+      "id": "T09",
+      "name": "SYNTH-01",
+      "pass": true
+    },
+    {
+      "id": "T10",
+      "name": "SYNTH-02",
+      "pass": true
+    },
+    {
+      "id": "T11",
+      "name": "SYNTH-03",
+      "pass": true
+    },
+    {
+      "id": "T12",
+      "name": "no_historical_values_invented",
+      "pass": true
+    }
+  ],
+  "verification": "12项JS实际检查含继承/编号/P0/术语/来源及三组合成字段门禁，不是历史事件复原、统计抽样或预测验证。暂无新增原页。"
+}
