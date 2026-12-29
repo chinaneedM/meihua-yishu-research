@@ -2677,9 +2677,11 @@
     "docs/SONG-LOCAL-TIME-SIGNALS-AND-DIVINATION-DATE-B1132.json",
     "docs/batches/B1132-SONG-LOCAL-TIME-SIGNALS-AND-DIVINATION-DATE.md",
     "docs/GUILIN-DIVINATION-DATE-ROLES-AND-CALENDAR-B1133.json",
-    "docs/batches/B1133-GUILIN-DIVINATION-DATE-ROLES-AND-CALENDAR.md"
+    "docs/batches/B1133-GUILIN-DIVINATION-DATE-ROLES-AND-CALENDAR.md",
+    "docs/SONG-LICHUN-PINGQI-AND-MODERN-LONGITUDE-B1134.json",
+    "docs/batches/B1134-SONG-LICHUN-PINGQI-AND-MODERN-LONGITUDE.md"
   ],
-  "next": "B1133完成桂林解之姤历史日期角色与人物候选交叉核验：《粤西文载》卷22及大典另一录文对读，新增《要录》卷95–97等独立纪年背景，五年十一月李弥大改授尚书、十二月胡舜陟新知静江；陇西公暂列李弥大候选，任命/实际到离任及《广西通志》纪年差异未决。按己亥朔、己巳朔及现代历日表，前一甲子候选五年十二月二十六（儒略1136-01-30/逆推格里1136-02-06），距署日5日，非起卦日、非已证历史立春或实际复门日。重审B1037时间锚矩阵12行，绝对时间缺口保持；新增9来源录文/历日参考、更新2问题；目标原图0、真实占验0、软件冻结。 B1134继续P0时间锚：优先核绍兴五年使用历法及冬至—立春历史节气日序（宋纪元历实际施行与官方历算/现代天文计算分别核证），查是否支持甲子候选；不能以现代315度瞬时直接替代宋历平气或当年颁历。查桂林地方原碑/刻本原图及李弥大到离任证据；若无可得证据则封存具体候选、不强行闭合，回到梅花传统时间输入的可辨识性、地方计时制度和前瞻配对研究设计；以不改软件和规则为边界。",
+  "next": "B1134完成绍兴改历与甲子立春双模型复算：《宋史》81/83、《玉海》等核六年颁统元、后世名实混用；纪元历用己卯日元、1136积年28613496，统元历用甲子日元、积年94251592，按传世岁周/24平气两模型皆戊寅冬至、甲子立春（十二月二十六、逆推格里1136-02-06），天正积年±1年负对照；支持桂林文献历日，非颁历原件或占时。实际运行Swiss Ephemeris 2.10.03 Moshier：315°约1136-02-04 19:34 UT、东经110°示例地方平太阳日02-05癸亥，与历史平气标签差一日；现代定气不能替换历史历日，未裁占法。新增4来源、更新3问题；原页0、真实效验0、软件冻结。 B1135：历史时间锚阶段收敛，保留桂林甲子候选及原碑/颁历原件、实际起卦与交接时刻缺口，不重复无收益搜寻。转入梅花核心时间输入辨识性：据B1037各例及已存时间参照矩阵，构建历史平气/现代定气、历日与观测时支的分层最小反例，明确何种输入会改变上卦下卦动爻、何种只改应期/卦气；以条件测试、不改规则及软件为界，拟定同一原始事件的预注册配对比较和无法辨识时的停止条件。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2765,26 +2767,26 @@
     }
   },
   "last_batch": {
-    "id": "B1133",
-    "kind": "guilin_divination_date_roles_and_calendar",
-    "public_audit": "docs/GUILIN-DIVINATION-DATE-ROLES-AND-CALENDAR-B1133.json",
-    "new_sources": 9,
+    "id": "B1134",
+    "kind": "song_lichun_pingqi_and_modern_longitude",
+    "public_audit": "docs/SONG-LICHUN-PINGQI-AND-MODERN-LONGITUDE-B1134.json",
+    "new_sources": 4,
     "updated_sources": 0,
     "new_questions": 0,
-    "updated_questions": 2,
+    "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2858,
+    "source_count_after": 2862,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 14,
-    "ci": "Pending exact push; 14 JS checks; historical target original pages 0."
+    "validation_checks": 15,
+    "ci": "Pending exact push; 15 JS checks and 2 local astronomy roots; historical target original pages 0."
   },
   "execution_policy": {
     "version": "R1",
@@ -4910,6 +4912,12 @@
         "audit": "docs/GUILIN-DIVINATION-DATE-ROLES-AND-CALENDAR-B1133.json",
         "active_sha256": "0efc3126f47ecf2ad63ed221dfa867df88c09f6b020bf1717714a6e8043300a3",
         "audit_sha256": "4155d24aef456d777c7fa978c9d4029d143713dbab3d5c93d487121dba50376d"
+      },
+      {
+        "batch": "B1134",
+        "audit": "docs/SONG-LICHUN-PINGQI-AND-MODERN-LONGITUDE-B1134.json",
+        "active_sha256": "c32a7a6275a6644e0acad0b4eeaf9c972d90177b74d067f047f4d704650f54d2",
+        "audit_sha256": "8006d550fbad945922633c475eebd38f6c1049584b27c8978f44441aa3dc6905"
       }
     ]
   },
@@ -5007,5 +5015,6 @@
   "progress_B1130": "B1130 跨学科独立时间对照：《宝庆四明志》卷四叙水15组朔望配日初正末潮候；《西溪丛语》卷上海潮碑及鲁西奇2024论文第10页原图。分开周期性潮候表、观测自述与原始日志；同书录文非独立传本。等三段40分钟假设下105对约束交集(40,45)分钟/日，与百刻百分53.568及96刻百分55.8不相容；只否证联合模型，不定历史钟制、地理潮相、梅花取时。国图宋刻本定位成功，实见物理29卷三驿铺非目标页，32–34不可达；目标原页仍欠。新增4来源，Q0064/0065保持开放，软件冻结。",
   "progress_B1131": "B1131 分离燕肃莲花漏制度、潮论数制、官测评审和地方器用：《青箱杂记》四觚各25刻、总6000分、午时4刻10分日影起漏，配《事林广记》百刻60分、每时8刻20分正好时辰中点；另三种数制不等60分钟。旧MH-S-2815朝鲜录文保留1030不合崇天历及1034复测合天道、难久用的不同阶段；《海录碎事》明州海潮论归属线索；《洪武永州府志》现代注本卷一吴民先1159莲花漏记载地方器用废弛与重制，未获原碑。新增4来源，Q0064/0065仍开，历史目标原页0；宋刻本目标页仍不可达。仅证文本与条件算术，不裁梅花时基、古今精度或效验；软件冻结。",
   "progress_B1132": "B1132 地方漏刻、公共信号与占例时间角色：欧阳修《归田录》州郡使用旁证；《姑苏志》页399与正德录文对照，宋平江绍兴十九年（1149）始作刻漏，日晡、申、黄昏、四更和三点信号分层，元大德重建设备另期；旧《吴郡志》该条只明建楼题额，未列刻漏。《永乐大典》引莆阳、瑞州、岳州1171重建1172署记、广德谯楼记，地方器用与制度非一；桂林尹穑记黎新解之姤及立春甲子复门建议，清《临桂县志》同文，三爻差分，建议日期非占时，不归梅花单动爻例。新增6来源，Q0064/0065开放；历史目标原页0，不裁时基、精度、效验或软件。",
-  "progress_B1133": "B1133完成桂林解之姤历史日期角色与人物候选交叉核验：《粤西文载》卷22及大典另一录文对读，新增《要录》卷95–97等独立纪年背景，五年十一月李弥大改授尚书、十二月胡舜陟新知静江；陇西公暂列李弥大候选，任命/实际到离任及《广西通志》纪年差异未决。按己亥朔、己巳朔及现代历日表，前一甲子候选五年十二月二十六（儒略1136-01-30/逆推格里1136-02-06），距署日5日，非起卦日、非已证历史立春或实际复门日。重审B1037时间锚矩阵12行，绝对时间缺口保持；新增9来源录文/历日参考、更新2问题；目标原图0、真实占验0、软件冻结。"
+  "progress_B1133": "B1133完成桂林解之姤历史日期角色与人物候选交叉核验：《粤西文载》卷22及大典另一录文对读，新增《要录》卷95–97等独立纪年背景，五年十一月李弥大改授尚书、十二月胡舜陟新知静江；陇西公暂列李弥大候选，任命/实际到离任及《广西通志》纪年差异未决。按己亥朔、己巳朔及现代历日表，前一甲子候选五年十二月二十六（儒略1136-01-30/逆推格里1136-02-06），距署日5日，非起卦日、非已证历史立春或实际复门日。重审B1037时间锚矩阵12行，绝对时间缺口保持；新增9来源录文/历日参考、更新2问题；目标原图0、真实占验0、软件冻结。",
+  "progress_B1134": "B1134完成绍兴改历与甲子立春双模型复算：《宋史》81/83、《玉海》等核六年颁统元、后世名实混用；纪元历用己卯日元、1136积年28613496，统元历用甲子日元、积年94251592，按传世岁周/24平气两模型皆戊寅冬至、甲子立春（十二月二十六、逆推格里1136-02-06），天正积年±1年负对照；支持桂林文献历日，非颁历原件或占时。实际运行Swiss Ephemeris 2.10.03 Moshier：315°约1136-02-04 19:34 UT、东经110°示例地方平太阳日02-05癸亥，与历史平气标签差一日；现代定气不能替换历史历日，未裁占法。新增4来源、更新3问题；原页0、真实效验0、软件冻结。"
 }

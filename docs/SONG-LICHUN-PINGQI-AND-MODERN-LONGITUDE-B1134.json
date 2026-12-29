@@ -1,0 +1,439 @@
+{
+  "schema": "MH-SONG-LOCAL-TIME-SIGNALS-AND-DIVINATION-DATE-B1132-V1",
+  "batch": "B1134",
+  "date": "2026-12-29",
+  "parent_batch": "B1133",
+  "title": "绍兴平气立春甲子与现代视黄经对照",
+  "baseline": {
+    "head": "1c32eabca08efae546d247311d092740f29d5c9d",
+    "tree": "f48921c8ba0047288d269b8aed95259dc86f025c",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52496637804,
+    "recovery_job": 162407828820,
+    "recovery": "同HEAD12/12通过；R5 transition PASS和startup绑定HEAD/tree回执实际读取；连接器恢复；现代天文计算在本地运行"
+  },
+  "summary": "B1134完成绍兴改历与甲子立春双模型复算：《宋史》81/83、《玉海》等核六年颁统元、后世名实混用；纪元历用己卯日元、1136积年28613496，统元历用甲子日元、积年94251592，按传世岁周/24平气两模型皆戊寅冬至、甲子立春（十二月二十六、逆推格里1136-02-06），天正积年±1年负对照；支持桂林文献历日，非颁历原件或占时。实际运行Swiss Ephemeris 2.10.03 Moshier：315°约1136-02-04 19:34 UT、东经110°示例地方平太阳日02-05癸亥，与历史平气标签差一日；现代定气不能替换历史历日，未裁占法。新增4来源、更新3问题；原页0、真实效验0、软件冻结。",
+  "next": "B1135：历史时间锚阶段收敛，保留桂林甲子候选及原碑/颁历原件、实际起卦与交接时刻缺口，不重复无收益搜寻。转入梅花核心时间输入辨识性：据B1037各例及已存时间参照矩阵，构建历史平气/现代定气、历日与观测时支的分层最小反例，明确何种输入会改变上卦下卦动爻、何种只改应期/卦气；以条件测试、不改规则及软件为界，拟定同一原始事件的预注册配对比较和无法辨识时的停止条件。",
+  "prior": [
+    "docs/GUILIN-DIVINATION-DATE-ROLES-AND-CALENDAR-B1133.json",
+    "MH-S-0144",
+    "MH-S-0086",
+    "MH-S-0465"
+  ],
+  "evidence": {
+    "source_ids": [
+      "MH-S-2859",
+      "MH-S-2860",
+      "MH-S-2861",
+      "MH-S-2862"
+    ],
+    "rechecked_sources": [
+      {
+        "id": "MH-S-0144",
+        "recheck": "《宋史》卷79，turn947611search1、turn947611search5、turn158931view0：1100积年28613460，1106积年28613466，日法7290，期实2662626，旬周437400，己卯算外；气策15日1592太。已有来源不重复计数。"
+      },
+      {
+        "id": "MH-S-0086",
+        "recheck": "Swiss Ephemeris 2.10.03文档已有；本轮对照官方HTML turn989216search0，Moshier flag 4；实际本地版本2.10.03。"
+      },
+      {
+        "id": "MH-S-0465",
+        "recheck": "《直斋书录解题》卷12旧来源；turn258883search7对照书目著录，后续复用而不重复计数。"
+      }
+    ],
+    "existing": [],
+    "access": "无历史目标原图；只使用经读录文及现代历算模型，未核1136颁历原件。"
+  },
+  "findings": [
+    "《宋史》卷81载五年造历及六年颁行，卷28本纪六月定名，《玉海》五年二月诏造、六月定名、十月历书上进；历志八月历成、请名的叙事差别照录，不强行定唯一行政日。后来《统元》名与《纪元》实际推步不一，仅说明不能以书名裁定具体地方历用，不能提前断定1136地方混用。",
+    "传世参数与积年严格分开：纪元用1100积年28613460，加36；统元用1135积年94251591，加1；天正是所求年之前冬至，不把1136冬季误作1136春的前置冬至。用整型模60周期复算，积年±1年另列为负对照。日元己卯=15、甲子=0，气策用岁周/24，源文分数单位与岁周相符。",
+    "公式：D=24*日法，W=mod(积年*岁周*24+日元序*D,60*D)，L=mod(W+3*岁周,60*D)，取整数日序和日内分数。两种模型同得戊寅冬至、甲子立春；结合B1133定位前者于逆推格里1135-12-22，后者1136-02-06，署日02-11。纪元与统元日内比例分别102582/174960和98118/166320，约14.07与14.16小时只是历算日内分数换算，不是实测或现代地方钟时。",
+    "本地实际运行SWISS Ephemeris 2.10.03 Moshier flag4、SciPy brentq求视黄经270/315根。东经110°仅近似经度比较条件，冬至地方平太阳日12-22、现代定气立春地方平太阳日02-05癸亥；历史平气甲子晚一个日期标签。UT日期02-04与地方日期02-05不可混；Delta T为模型值。计算结果不证明宋时观测精度、实际地方颁历或预测准确率。",
+    "原碑、原刻或颁历原件未得；本轮无新增可靠的实际复门或起卦时刻，李弥大仍候选，不再重复无新增收益的泛搜。该比较给出跨术数共享的历史平气和现代定气分离反例。"
+  ],
+  "synthetic": {
+    "parameters": [
+      {
+        "calendar": "纪元历",
+        "base_year": 1100,
+        "base_acc": 28613460,
+        "period": 2662626,
+        "day": 7290,
+        "origin_idx": 15,
+        "term_src": "15日1592太",
+        "subden": 4,
+        "term_numerator": 443771
+      },
+      {
+        "calendar": "统元历",
+        "base_year": 1135,
+        "base_acc": 94251591,
+        "period": 2531138,
+        "day": 6930,
+        "origin_idx": 0,
+        "term_src": "15日1514秒15",
+        "subden": 180,
+        "term_numerator": 18983535
+      }
+    ],
+    "results": [
+      {
+        "calendar": "纪元历",
+        "calendar_year": 1136,
+        "acc": 28613496,
+        "winter_solstice": {
+          "idx": 14,
+          "label": "戊寅",
+          "fraction_numerator": 162864,
+          "fraction_denominator": 174960,
+          "nominal_hours": 22.340740740740742
+        },
+        "lichun": {
+          "idx": 0,
+          "label": "甲子",
+          "fraction_numerator": 102582,
+          "fraction_denominator": 174960,
+          "nominal_hours": 14.071604938271605
+        }
+      },
+      {
+        "calendar": "统元历",
+        "calendar_year": 1136,
+        "acc": 94251592,
+        "winter_solstice": {
+          "idx": 14,
+          "label": "戊寅",
+          "fraction_numerator": 155424,
+          "fraction_denominator": 166320,
+          "nominal_hours": 22.427705627705627
+        },
+        "lichun": {
+          "idx": 0,
+          "label": "甲子",
+          "fraction_numerator": 98118,
+          "fraction_denominator": 166320,
+          "nominal_hours": 14.15844155844156
+        }
+      }
+    ],
+    "sensitivity": [
+      {
+        "calendar": "纪元历",
+        "calendar_year": 1135,
+        "acc": 28613495,
+        "winter_solstice": {
+          "idx": 9,
+          "label": "癸酉",
+          "fraction_numerator": 120240,
+          "fraction_denominator": 174960,
+          "nominal_hours": 16.493827160493826
+        },
+        "lichun": {
+          "idx": 55,
+          "label": "己未",
+          "fraction_numerator": 59958,
+          "fraction_denominator": 174960,
+          "nominal_hours": 8.22469135802469
+        }
+      },
+      {
+        "calendar": "纪元历",
+        "calendar_year": 1137,
+        "acc": 28613497,
+        "winter_solstice": {
+          "idx": 20,
+          "label": "甲申",
+          "fraction_numerator": 30528,
+          "fraction_denominator": 174960,
+          "nominal_hours": 4.187654320987654
+        },
+        "lichun": {
+          "idx": 5,
+          "label": "己巳",
+          "fraction_numerator": 145206,
+          "fraction_denominator": 174960,
+          "nominal_hours": 19.918518518518518
+        }
+      },
+      {
+        "calendar": "统元历",
+        "calendar_year": 1135,
+        "acc": 94251591,
+        "winter_solstice": {
+          "idx": 9,
+          "label": "癸酉",
+          "fraction_numerator": 114912,
+          "fraction_denominator": 166320,
+          "nominal_hours": 16.581818181818182
+        },
+        "lichun": {
+          "idx": 55,
+          "label": "己未",
+          "fraction_numerator": 57606,
+          "fraction_denominator": 166320,
+          "nominal_hours": 8.312554112554112
+        }
+      },
+      {
+        "calendar": "统元历",
+        "calendar_year": 1137,
+        "acc": 94251593,
+        "winter_solstice": {
+          "idx": 20,
+          "label": "甲申",
+          "fraction_numerator": 29616,
+          "fraction_denominator": 166320,
+          "nominal_hours": 4.273593073593074
+        },
+        "lichun": {
+          "idx": 5,
+          "label": "己巳",
+          "fraction_numerator": 138630,
+          "fraction_denominator": 166320,
+          "nominal_hours": 20.004329004329005
+        }
+      }
+    ],
+    "formula": "D=24*day; W=mod(acc*period*24+origin_idx*D,60*D); L=mod(W+3*period,60*D); floor(W/D),floor(L/D) give sexagenary labels; residual /D is day fraction. BigInt used.",
+    "historical_lichun_candidate": {
+      "jdn": 2136011,
+      "gregorian": "1136-02-06",
+      "julian": "1136-01-30",
+      "chinese": "绍兴五年十二月二十六甲子",
+      "source_status": "双模型一致，非已见颁历或独立观测"
+    },
+    "modern": {
+      "version": "2.10.03",
+      "ephemeris": "Moshier (flag=4 observed)",
+      "coordinates": "地心、日期真春分点黄道、视黄经，未置真位置/恒星黄道/地心以外旗标",
+      "time": "calc_ut 模型UT，Delta T估计；东经110度仅地方平太阳时示例，不宣称历史桂林经度或实际钟时",
+      "script": "import swisseph as s\nfrom scipy.optimize import brentq\nprint(s.version)\nfor target, lo, hi in [(270,(1135,12,17),(1135,12,26)),(315,(1136,2,1),(1136,2,9))]:\n    a=s.julday(*lo,0,s.GREG_CAL); b=s.julday(*hi,0,s.GREG_CAL)\n    f=lambda t:(s.calc_ut(t,s.SUN,s.FLG_MOSEPH)[0][0]-target+180)%360-180\n    root=brentq(f,a,b,xtol=1e-8)\n    print(root,s.revjul(root,s.GREG_CAL),s.revjul(root,s.JUL_CAL),s.calc_ut(root,s.SUN,s.FLG_MOSEPH)[1],s.deltat(root)*86400,s.revjul(root+110/360,s.GREG_CAL),f(root))",
+      "output": [
+        {
+          "target": 270,
+          "jd_ut": 2135965.0295039574,
+          "gregorian_ut": [
+            1135,
+            12,
+            22,
+            12.708094976842403
+          ],
+          "julian_ut": [
+            1135,
+            12,
+            15,
+            12.708094976842403
+          ],
+          "flags": 4,
+          "delta_t_seconds": 955.9328783319497,
+          "gregorian_mean_solar_110E": [
+            1135,
+            12,
+            22,
+            20.041428308933973
+          ],
+          "residual_deg": -3.9395331441482995e-9
+        },
+        {
+          "target": 315,
+          "jd_ut": 2136009.3155095656,
+          "gregorian_ut": [
+            1136,
+            2,
+            4,
+            19.572229575365782
+          ],
+          "julian_ut": [
+            1136,
+            1,
+            28,
+            19.572229575365782
+          ],
+          "flags": 4,
+          "delta_t_seconds": 955.6001017961108,
+          "gregorian_mean_solar_110E": [
+            1136,
+            2,
+            5,
+            2.9055629074573517
+          ],
+          "residual_deg": -2.2799895305070095e-9
+        }
+      ],
+      "limits": "现代模型根值残差非历史实际准确度；不外推秒级精度；未使用独立JPL或古代实测验证。"
+    },
+    "comparison": {
+      "modern_local_jdn": 2136010,
+      "modern_local_label": "癸亥",
+      "difference_in_date_labels": 1,
+      "clock_comparison_authorized": false
+    },
+    "actual_casting_time": null,
+    "official_printed_lichun_page": null,
+    "actual_restoration_time": null
+  },
+  "entries": [
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/SONG-LICHUN-PINGQI-AND-MODERN-LONGITUDE-B1134.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2859",
+      "title": "《宋史》卷81·绍兴改历与名实分离",
+      "url": "https://zh.wikisource.org/zh-hans/宋史/卷081",
+      "locator": "turn662881search0/1；绍兴五年改造、六年颁行及后来兼用旧法",
+      "assessment": "制度史与实际推步分离；卷81录文八月历成与《玉海》记六月命名、十月上书存在阶段和异文差别，不合并为单一生效日。"
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/SONG-LICHUN-PINGQI-AND-MODERN-LONGITUDE-B1134.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2860",
+      "title": "《宋史》卷83·绍兴统元历步气朔及日躔",
+      "url": "https://zh.wikisource.org/zh-hans/宋史/卷083",
+      "locator": "turn693088search8；turn158931view1 L164–196、L214–273",
+      "assessment": "积年94251591（绍兴五年）、元法6930、岁周2531138、旬周415800、甲子算外、气策15日余1514秒15（秒法180）；立春中积45日余4542秒45。以传世常数复算平气，不视为当年历书。"
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/SONG-LICHUN-PINGQI-AND-MODERN-LONGITUDE-B1134.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2861",
+      "title": "《玉海》历法·绍兴统元历",
+      "url": "https://www.shidianguji.com/book/SK1978/chapter/1l96l4l2m03ka",
+      "locator": "turn158931search3；绍兴统元历条",
+      "assessment": "五年二月诏造、六月定名、十月上书，六年颁用；后有暗用纪元法而以统元名颁历的记载。历书名称、制度、算法与实际地方使用须分离。"
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/SONG-LICHUN-PINGQI-AND-MODERN-LONGITUDE-B1134.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2862",
+      "title": "《文献通考》卷219·纪元历与统元历书目",
+      "url": "https://ctext.org/wiki.pl?chapter=582193&if=gb&remap=gb",
+      "locator": "turn258883search1；两历著录",
+      "assessment": "保存纪元历与统元历书目及五年进献线索；相关文字引陈氏，不能计独立实测证据或独立观测。"
+    }
+  ],
+  "question_updates": [
+    {
+      "id": "MH-Q-0064",
+      "progress": "B1134 桂林立春甲子经纪元/统元两种平气算术支持；Moshier现代视黄经315°地方平太阳日示例为癸亥。区分历史历日与自然瞬时；未确定梅花起卦时基及预测增益。开放。"
+    },
+    {
+      "id": "MH-Q-0065",
+      "progress": "B1134《宋史》81与《玉海》载改历颁行和后来名实混用；两种平气同日不代表真实漏刻、时辰界线与报时一致。原件与地方施用未核。开放。"
+    },
+    {
+      "id": "MH-Q-0066",
+      "progress": "B1134 历史官方历法、现代重算定气、地方日界分离的具体绍兴案例；不能由历法模型反推民用输入。清代问题本身未决。开放。"
+    }
+  ],
+  "ledger": {
+    "new_sources": 4,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 3,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2862,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    {
+      "id": "T01",
+      "name": "sha256_known_vector",
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "name": "previous_audit_bytes",
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "name": "previous_active_text",
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "name": "new_sources_unique",
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "name": "recorded_year_increment",
+      "pass": true
+    },
+    {
+      "id": "T06",
+      "name": "source_term_fraction",
+      "pass": true
+    },
+    {
+      "id": "T07",
+      "name": "dual_winter_solstice",
+      "pass": true
+    },
+    {
+      "id": "T08",
+      "name": "dual_lichun",
+      "pass": true
+    },
+    {
+      "id": "T09",
+      "name": "year_sensitivity",
+      "pass": true
+    },
+    {
+      "id": "T10",
+      "name": "date_role_prior",
+      "pass": true
+    },
+    {
+      "id": "T11",
+      "name": "astronomy_record_integrity",
+      "pass": true
+    },
+    {
+      "id": "T12",
+      "name": "separate_date_labels",
+      "pass": true
+    },
+    {
+      "id": "T13",
+      "name": "questions_remain_open",
+      "pass": true
+    },
+    {
+      "id": "T14",
+      "name": "no_image_or_prediction_claim",
+      "pass": true
+    },
+    {
+      "id": "T15",
+      "name": "new_paths",
+      "pass": true
+    }
+  ],
+  "verification": "15项实际JS检查通过；另有本地2个实际天文根计算；新HEAD CI待验；新增来源4，历史原页0、预测验证0。"
+}
