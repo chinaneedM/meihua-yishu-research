@@ -109,3 +109,5 @@ jobs:
         run: python3 scripts/audit-house-reverse-b1090.py
       - name: Check B1091 chair dates and placement of additional numbers
         run: python3 scripts/audit-added-numbers-b1091.py
+      - name: Check B1092 season versus branch month conflicts
+        run: python3 scripts/audit-seasonal-conflicts-b1092.py

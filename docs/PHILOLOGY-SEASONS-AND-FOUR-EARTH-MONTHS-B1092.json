@@ -1,0 +1,569 @@
+{
+  "schema": "MH-PHILOLOGY-SEASONS-AND-FOUR-EARTH-MONTHS-V1",
+  "batch": "B1092",
+  "date": "2026-12-29",
+  "parent_batch": "B1091",
+  "title": "春三月与四土月，哪些卦能分出相反读法",
+  "baseline": {
+    "head": "299e70f712e54bf4269c52008637cd0ea8e956b2",
+    "tree": "d2ecee6be31304a9727160f9614aa5469361d48d",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52447788756,
+    "recovery_job": 162246187496,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1092 四本27页位，德聚堂卷一7页新增。震时序D与韩一春三月，文明春二月。按名义月将整季与土月优先分开，96格中22格标签有别，只有三月艮坤、十二月坎直接旺衰反转。两花无对应反转卦，田宅有坎却只明生体。增4词至65，未裁月界与土用。",
+  "next": "B1093 由D25体用总诀小字向同书时令之应和衰旺论复核。校文明卷二6的夏艮兑、末坎或坎艮与检索录文，核韩二8、38–39、46–47及K27，重点比较月日与月、衰与无气、当令与所应之月。找能限制B1092三格翻转的明示语，再处理可回流的历法旁证。四P0保留，软件冻结。",
+  "prior": [
+    "docs/TRIGRAM-IMAGE-VARIANT-CROSS-WITNESS-B204.json",
+    "docs/SEASON-SEMANTICS-AND-MONTH-BOUNDARY-B206.json",
+    "docs/HISTORICAL-CASE-MONTH-DISCRIMINATION-B207.json",
+    "docs/CASTING-MONTH-AND-STRENGTH-FACTORIAL-B253.json",
+    "docs/SEASONAL-STATE-AND-PARTY-COLLATION-B652.json",
+    "docs/SUMMER-DECLINE-AND-FOUR-COLUMN-COLLATION-B653.json",
+    "docs/KOREAN-CASTING-SEASON-AND-TIMING-B964.json",
+    "docs/LEAP-MONTH-AND-SEASON-COMMENTARIES-B965.json",
+    "docs/PLUM-PEONY-AND-MONTH-LABELS-B996.json",
+    "docs/PHILOLOGY-STATIC-OBJECTS-AND-TRIGGER-HOURS-B1089.json",
+    "docs/PHILOLOGY-THREE-HOUSES-AND-CHANGED-HEXAGRAMS-B1090.json",
+    "docs/PHILOLOGY-CHAIR-PILLOW-AND-ADDED-NUMBERS-B1091.json"
+  ],
+  "work_package": "卷一卦气旺衰与万物类栏同书校读。固定同一名义月，先检验归属不同如何影响状态，再查三案是否有明言反转卦的证据。",
+  "access": "德聚堂、韩藏一、文明主读图，庆应7、11、21协同复查，27全页主读。D旧页复用见逐项标识。W96重读。D6末丑未小字保留并排，不据左右构造季节次序。",
+  "readings": {
+    "zhen": {
+      "D": 3,
+      "H1": 3,
+      "W": 2,
+      "K": null
+    },
+    "D": "震春三月并卯，巽春夏之交列三四月和辰巳，坎冬十一月子，离夏五月午火，艮十二月丑寅，兑秋八月酉。",
+    "K": "简表目标栏无该时序。先天定期另有震配寅卯。体用总诀盛有四季之月，衰作四季之坎，旁记土用。K11无时序只限已核栏。",
+    "limit": "四支后加月的范围与哪个月历、是否覆盖整季是不同问题。表的未列只表示没有给出旺或衰字样。"
+  },
+  "test_design": {
+    "models": [
+      "整季，月序1至3、4至6、7至9、10至12按春夏秋冬。",
+      "土月优先，另按辰未戌丑为名义3、6、9、12替换成土旺水衰。"
+    ],
+    "mismatches": {
+      "3": 5,
+      "6": 6,
+      "9": 7,
+      "12": 4
+    },
+    "reversals": [
+      [
+        3,
+        7,
+        "衰",
+        "旺"
+      ],
+      [
+        3,
+        8,
+        "衰",
+        "旺"
+      ],
+      [
+        12,
+        6,
+        "旺",
+        "衰"
+      ]
+    ],
+    "description": "每项按年支数、月数、日、时支数、额外加数排列。slots按本、互、变各上下，重复保留，局部差异取卦序并集。",
+    "cases": [
+      {
+        "name": "观梅",
+        "inputs": [
+          5,
+          12,
+          17,
+          9,
+          0
+        ],
+        "slots": [
+          2,
+          3,
+          1,
+          5,
+          2,
+          7
+        ],
+        "reversal_present": [],
+        "any_change": [
+          3,
+          7
+        ]
+      },
+      {
+        "name": "牡丹",
+        "inputs": [
+          6,
+          3,
+          16,
+          4,
+          0
+        ],
+        "slots": [
+          1,
+          5,
+          1,
+          1,
+          3,
+          5
+        ],
+        "reversal_present": [],
+        "any_change": [
+          5
+        ]
+      },
+      {
+        "name": "田宅",
+        "inputs": [
+          3,
+          12,
+          1,
+          7,
+          6
+        ],
+        "slots": [
+          6,
+          5,
+          3,
+          2,
+          8,
+          5
+        ],
+        "reversal_present": [
+          6
+        ],
+        "any_change": [
+          3,
+          6,
+          8
+        ]
+      }
+    ],
+    "limits": "若季节与支月并行，翻转格会同时出现两标签。若土用只覆盖部分时段，必须先有精确边界。此试验固定名义月，不把时序月名当实际历法，不推预测效验。"
+  },
+  "witnesses": {
+    "D": {
+      "source": "MH-S-2706",
+      "edition": "《故宮珍本叢刊》415册首书德聚堂本（馆藏影印线索）；清刊依目录，不定刊年或版次。",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GGZBCK415_梅花易數_増補詳注六爻一撮金易數_官板大六壬神課金口訣_邵子易數_大六壬課經集.pdf",
+      "pdf_pages": 502,
+      "catalog": "https://commons.wikimedia.org/wiki/File:GGZBCK415_梅花易數_増補詳注六爻一撮金易數_官板大六壬神課金口訣_邵子易數_大六壬課經集.pdf"
+    },
+    "H1": {
+      "source": "MH-S-0038",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CNTS-00047981941_1_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D%28%E5%AE%8B%29_%E8%91%97.pdf",
+      "edition": "韩国国立中央图书馆藏第一文件，具体抄写及成书时代不由本批决定",
+      "pdf_pages": 78
+    },
+    "W": {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "edition": "文明书局本，1925",
+      "pdf_pages": 232
+    },
+    "K": {
+      "source": "MH-S-0036",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "edition": "庆应义塾藏写本；馆目鉴定室町后期写，序纪景泰甲戌，不由此定本文起源",
+      "pdf_pages": 41
+    }
+  },
+  "views": [
+    {
+      "witness": "D",
+      "pdf_page": 6,
+      "zero_based": 5,
+      "receipt": "turn651300482view0",
+      "scope": "下一，卦数、旺与衰，四支末小字。",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "D",
+      "pdf_page": 7,
+      "zero_based": 6,
+      "receipt": "turn993711038view0",
+      "scope": "上二下三，年月日時起例、物数。",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "D",
+      "pdf_page": 17,
+      "zero_based": 16,
+      "receipt": "turn365551119view0",
+      "scope": "上廿二，震春三月、卯及四三八。",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "D",
+      "pdf_page": 18,
+      "zero_based": 17,
+      "receipt": "turn798142935view0",
+      "scope": "上廿四，巽春夏之交、三月及四月。",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "D",
+      "pdf_page": 19,
+      "zero_based": 18,
+      "receipt": "turn316042262view0",
+      "scope": "上廿六，坎冬十一月。",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "D",
+      "pdf_page": 20,
+      "zero_based": 19,
+      "receipt": "turn158466337view0",
+      "scope": "上廿八，离夏五月。",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "D",
+      "pdf_page": 21,
+      "zero_based": 20,
+      "receipt": "turn700224755view0",
+      "scope": "上三十艮十二月、下三十一兑秋八月。",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "H1",
+      "pdf_page": 30,
+      "zero_based": 29,
+      "receipt": "turn406102853view0",
+      "scope": "卦气旺首部。",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H1",
+      "pdf_page": 31,
+      "zero_based": 30,
+      "receipt": "turn828422468view0",
+      "scope": "坎、坤艮及衰尾。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "H1",
+      "pdf_page": 33,
+      "zero_based": 32,
+      "receipt": "turn840674101view0",
+      "scope": "年月日时起例前三项。",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H1",
+      "pdf_page": 34,
+      "zero_based": 33,
+      "receipt": "turn445098834view1",
+      "scope": "续时数，物占数配下。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "H1",
+      "pdf_page": 61,
+      "zero_based": 60,
+      "receipt": "turn654835334view0",
+      "scope": "震春三月。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "H1",
+      "pdf_page": 64,
+      "zero_based": 63,
+      "receipt": "turn329803306view0",
+      "scope": "巽及三月、辰巳、四月。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 13,
+      "zero_based": 12,
+      "receipt": "turn438150888view0",
+      "scope": "卦气旺衰。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 15,
+      "zero_based": 14,
+      "receipt": "turn503592259view0",
+      "scope": "年月日时起例。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 39,
+      "zero_based": 38,
+      "receipt": "turn825233688view0",
+      "scope": "震春二月。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 42,
+      "zero_based": 41,
+      "receipt": "turn627327967view0",
+      "scope": "巽时序。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 96,
+      "zero_based": 95,
+      "receipt": "turn666496874view0",
+      "scope": "田宅水生木、火无气与木体近春。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 7,
+      "zero_based": 6,
+      "receipt": "turn507808818view0",
+      "scope": "年月日时数，协同。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 11,
+      "zero_based": 10,
+      "receipt": "turn409425376view0",
+      "scope": "震栏节录，协同。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 21,
+      "zero_based": 20,
+      "receipt": "turn832319157view0",
+      "scope": "先天定期，震配寅卯，协同。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 27,
+      "zero_based": 26,
+      "receipt": "turn698183697view0",
+      "scope": "四季之月坤艮、四季之坎，旁注土用。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "D",
+      "pdf_page": 10,
+      "zero_based": 9,
+      "receipt": "turn965628663view0",
+      "scope": "观梅和牡丹起数。",
+      "coverage": "reuse_B1089",
+      "preview_width": 960,
+      "prior": "B1089"
+    },
+    {
+      "witness": "D",
+      "pdf_page": 11,
+      "zero_based": 10,
+      "receipt": "turn308049715view0",
+      "scope": "牡丹续卦。",
+      "coverage": "reuse_B1089",
+      "preview_width": 960,
+      "prior": "B1089"
+    },
+    {
+      "witness": "D",
+      "pdf_page": 39,
+      "zero_based": 38,
+      "receipt": "turn423720316view0",
+      "scope": "田宅井之升。",
+      "coverage": "reuse_B1090",
+      "preview_width": 960,
+      "prior": "B1090"
+    },
+    {
+      "witness": "D",
+      "pdf_page": 40,
+      "zero_based": 39,
+      "receipt": "turn289749374view0",
+      "scope": "三宅期数。",
+      "coverage": "reuse_B1090",
+      "preview_width": 960,
+      "prior": "B1090"
+    },
+    {
+      "witness": "D",
+      "pdf_page": 45,
+      "zero_based": 44,
+      "receipt": "turn956673031view0",
+      "scope": "全卦数与后续生体克体年月。",
+      "coverage": "reuse_B1091",
+      "preview_width": 960,
+      "prior": "B1091"
+    }
+  ],
+  "entries": [
+    {
+      "id": "MH-LEX-0062",
+      "term": "旺於辰戌丑未月／辰戌丑未坎",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "D6下",
+        "H1:30–31",
+        "W13",
+        "K27"
+      ],
+      "context": "卦气旺以卦为主语，衰换成季名领起。",
+      "grammar": "D、H1和W在旺段四支后写月，衰段四支之后接坎，D及H1见小字分排。K总诀写四季之月坤艮、四季之坎，旁小字土用另记。",
+      "preferred": "四支与月关联有直文，衰栏按前项理解为月是承省读法，录字不添月。",
+      "alternatives": [
+        "季节先定再入土月",
+        "季与四支月分别保留",
+        "另限土用时段"
+      ],
+      "impact": "保留何时开始用土、覆盖哪些标签两个独立问题。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-2706",
+        "MH-S-0038",
+        "MH-S-0004",
+        "MH-S-0036"
+      ],
+      "limit": "没有自此而改取、惟、除等足以排除一般季节的明确文句。K旁记不充正文。"
+    },
+    {
+      "id": "MH-LEX-0063",
+      "term": "春三月／春二月／卯年月日時",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "D17上、18上、19上、20上、21上下",
+        "H1:61、64",
+        "W39、42",
+        "K11、21"
+      ],
+      "context": "各卦时序把月名、支名与数字簇分列。",
+      "grammar": "D与H1春三月，旁列卯及四三八。W春二月。D巽列三月和四月并辰巳。另三正卦夏五、秋八、冬十一与午酉子并列。",
+      "preferred": "保留德聚堂、韩藏的三。文明二与四正月序相配，可作平行读法，不能强改其他见证。",
+      "alternatives": [
+        "三月为季内第三月",
+        "三月为三个月总称",
+        "二三传写差异"
+      ],
+      "impact": "不可将时序栏某月直接写成震卦旺期或年月日时起卦的月数。",
+      "status": "open_variant",
+      "support": [
+        "MH-S-2706",
+        "MH-S-0038",
+        "MH-S-0004",
+        "MH-S-0036"
+      ],
+      "limit": "K11所核短表未列本项。K21应期另有震配寅卯，属不同任务。"
+    },
+    {
+      "id": "MH-LEX-0064",
+      "term": "正月一數／以年月日",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "D7下",
+        "H1:33–34",
+        "W15",
+        "K7"
+      ],
+      "context": "年月日起例列首尾月数，后另起物数。",
+      "grammar": "月从正月一至十二月十二，值为序号；日数、时支序另列。物数的时数配下不提供换月条款。",
+      "preferred": "本处给定月名如何入数，所见本段未定如何划界。",
+      "alternatives": [
+        "按所用历书之月名",
+        "另定交节参照，须额外文证"
+      ],
+      "impact": "同一刻可保留不同的起卦月、当令月和未来应期，不互相覆盖。",
+      "status": "context_supported",
+      "support": [
+        "MH-S-2706",
+        "MH-S-0038",
+        "MH-S-0004",
+        "MH-S-0036"
+      ],
+      "limit": "日注B965的闰月语另存，不能反填诸本。"
+    },
+    {
+      "id": "MH-LEX-0065",
+      "term": "火雖無氣／木體近春／亥子水年月日",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "D39下–40上",
+        "W96",
+        "D45上"
+      ],
+      "context": "田宅十二月初一，井变升。",
+      "grammar": "无气形容火，近春就木体，亥子年月日另论进益。坎水生体是生克方向。",
+      "preferred": "未见本案直说当时坎旺或坎衰。不能把近春拆成已经交春。",
+      "alternatives": [
+        "无气可和冬离的衰并读，也可能是本案局势语。"
+      ],
+      "impact": "须找同一时刻明判坎旺衰的例子，不能借进益的断年作该时状态。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-2706",
+        "MH-S-0004"
+      ],
+      "limit": "火虽无气仍制金的叙述不能给出数值权重。"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0023": "B1092 德聚堂旺列辰戌丑未月，衰列四支后接坎。两种月标签下三月艮坤、十二月坎旺衰相反，边界与覆盖仍分题。",
+    "MH-Q-0027": "B1092 D17震春三月同韩一，W39春二月。时序、正月一数、当令与未来年月日不同。",
+    "MH-Q-0066": "B1092 明给月序不能直接裁朔日、节令或地方历月。十二月初一只给名义日期，缺历年与地点。",
+    "MH-Q-0067": "B1092 观梅及牡丹无对应月份的旺衰翻转卦，田宅现坎但生体未必当令。亥子水年月日是另列的未来时段。",
+    "MH-Q-0064": "B1092 核十二数月序与日时另列，区分历月归属、旺衰标签及类象时序。"
+  },
+  "source_updates": {
+    "MH-S-2706": "德聚堂卷一卦气旺衰、起例及震巽坎离艮兑时序，回指观梅、牡丹、田宅与克应。",
+    "MH-S-0038": "卦气旺衰、年月日时、震春三月及巽辰巳。",
+    "MH-S-0004": "卷一旺衰、月数、震春二月、巽与田宅。",
+    "MH-S-0036": "月数、简表、应期震寅卯及总诀四季之月与衰例。"
+  },
+  "ledger": {
+    "new_sources": 0,
+    "updated_sources": 4,
+    "new_questions": 0,
+    "updated_questions": 5,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 7,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2706,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "旺衰大小字",
+    "时序与月序",
+    "四正和巽艮",
+    "庆应应期另题",
+    "96格逐比较",
+    "22项差别",
+    "三处反转",
+    "三案例重排",
+    "术语绑定"
+  ]
+}
