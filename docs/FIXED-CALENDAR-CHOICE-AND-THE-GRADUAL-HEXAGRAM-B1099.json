@@ -1,0 +1,298 @@
+{
+  "schema": "MH-FIXED-CALENDAR-CHOICE-AND-THE-GRADUAL-HEXAGRAM-V1",
+  "batch": "B1099",
+  "date": "2026-12-29",
+  "parent_batch": "B1098",
+  "title": "固定用历与风山渐，1922年例题的同日换历和同数异日",
+  "baseline": {
+    "head": "fc1bf1cebc1ffc5da2bca628e5f0ef33d8f47f7a",
+    "tree": "9ebe325117086dbb2f4f0c65ef4ae43feb5df0ba",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52452475445,
+    "recovery_job": 162261693208,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1099 复读B966日本教材，阳历3月15日与同日复原旧历二月十七，酉十得渐三与比四。只改时支为戌得观四，同下卦同动爻不等同盘。固定年数十一去日期有26组公历日时支同渐三。1916鸿文题署只登记线索。",
+  "next": "B1100 核印80明治二十三年二月十一日的历日歧义。优先神宫官历实图、上海同期报头、相邻两朔及现代网页闰十二月分歧。区分按题面取二月十一、同日换历及同数异日，验六四与九四。保留四P0及软件冻结。",
+  "prior": [
+    "docs/CLOCK-BOUNDARY-AND-SOLAR-CALENDAR-EXAMPLES-B966.json",
+    "docs/MIDNIGHT-PROJECTION-AND-REMOTE-CASTING-B1096.json",
+    "docs/BEIJING-MEAN-TIME-AND-THE-1916-NEW-YEAR-B1097.json",
+    "docs/NOVEMBER-NEW-MOONS-AND-ALMANAC-DATES-B1098.json"
+  ],
+  "work_package": "B966已定原书两例和时界缺口。本批只扩同日异历、同数异日及无日期反推。核1912至1928三次分歧日期与现核教材是否有实际交集。",
+  "scope": "W卷一起例和观梅是重印旧例，J1明说举例。上述页位未见B1098三个日期的同期实占。1916鸿文题署照片不计完整页，出版年月不作占时。未以检索未获断言不存在。",
+  "markers_hutime": [
+    "1922-01-28T08:48",
+    "1922-02-27T03:48",
+    "1922-03-28T22:03",
+    "1922-04-27T14:04"
+  ],
+  "fixed_year": 11,
+  "example": "1922-03-15T19:00",
+  "same_label": "1922-04-11",
+  "rows": [
+    {
+      "m": 3,
+      "d": 15,
+      "h": 10,
+      "name": "風山漸",
+      "computed": [
+        5,
+        7,
+        3
+      ],
+      "status": "printed_example"
+    },
+    {
+      "m": 3,
+      "d": 15,
+      "h": 11,
+      "name": "風地觀",
+      "computed": [
+        5,
+        8,
+        4
+      ],
+      "status": "counterfactual"
+    },
+    {
+      "m": 2,
+      "d": 17,
+      "h": 10,
+      "name": "水地比",
+      "computed": [
+        6,
+        8,
+        4
+      ],
+      "status": "counterfactual"
+    },
+    {
+      "m": 2,
+      "d": 17,
+      "h": 11,
+      "name": "水天需",
+      "computed": [
+        6,
+        1,
+        5
+      ],
+      "status": "counterfactual"
+    }
+  ],
+  "inverse": {
+    "scope": "全年365个公历月日，固定戌年十一，时数1到12。只问算式可逆性，无历法换年立场。",
+    "slots": 4380,
+    "hits": 26,
+    "hours": {
+      "2": 13,
+      "10": 13
+    },
+    "month_day_sums": {
+      "2": [
+        2,
+        26
+      ],
+      "10": [
+        18,
+        42
+      ]
+    },
+    "at_march_fifteenth": [
+      10
+    ]
+  },
+  "source_note": "MH-S-2757仅影照。右页题署民國五年仲夏月、上海鴻文書局印。上半另照题页，目录见另图，缺连续页序，未判同一实物。仲夏月不改录为公历6月。",
+  "limit": "日本作者设例用阳历，阴历月配十二支的条目并不规定本题更换月数。未由择历自由推出切年、日界、卦气或术者共同惯例。",
+  "hutime_note": "日方旧历用HuTime复原值，非当年官历逐日旧历原栏。UT分钟表换东九区和HuTime的分差为0、1、0、1，未判算法原因。",
+  "witnesses": {
+    "J1": {
+      "source": "MH-S-0309",
+      "edition": "羽化仙人《梅花心易即座考》神誠館1922，NDL911921分件一",
+      "url": "https://commons.wikimedia.org/wiki/File:NDL911921_梅花心易即座考_part1.pdf",
+      "pdf_pages": 100
+    },
+    "W": {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "edition": "文明书局本，1925",
+      "pdf_pages": 232
+    },
+    "ZY": {
+      "source": "MH-S-2742",
+      "edition": "中華書局《二十世紀陰陽合曆》民國十七年再版",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NLC416-08jh010859-36488_二十世紀陰陽合曆.pdf",
+      "pdf_pages": 250
+    }
+  },
+  "views": [
+    {
+      "witness": "J1",
+      "pdf_page": 20,
+      "zero_based": 19,
+      "receipt": "turn701395513view0",
+      "scope": "印24–25，十二支与钟面。",
+      "coverage": "re-read_existing",
+      "verification": "协同原图"
+    },
+    {
+      "witness": "J1",
+      "pdf_page": 21,
+      "zero_based": 20,
+      "receipt": "turn596708228view2",
+      "scope": "印26，阴历月配支。",
+      "coverage": "re-read_existing",
+      "verification": "协同原图"
+    },
+    {
+      "witness": "J1",
+      "pdf_page": 46,
+      "zero_based": 45,
+      "receipt": "turn304955182view0",
+      "scope": "印76–77，择历固定、年取占时、阳历示例。",
+      "coverage": "re-read_existing",
+      "verification": "主读图及协同复核，B966已核同件"
+    },
+    {
+      "witness": "J1",
+      "pdf_page": 47,
+      "zero_based": 46,
+      "receipt": "turn938591042view0",
+      "scope": "印78–79，下午七时照取酉、上下卦与爻、整除。",
+      "coverage": "re-read_existing",
+      "verification": "主读图及协同复核，B966已核同件"
+    },
+    {
+      "witness": "J1",
+      "pdf_page": 48,
+      "zero_based": 47,
+      "receipt": "turn125973776view0",
+      "scope": "印80–81，明治例不复标历名，回指渐卦。",
+      "coverage": "re-read_existing",
+      "verification": "主读图及协同复核，B966已核同件"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 15,
+      "zero_based": 14,
+      "receipt": "turn845118488view2",
+      "scope": "卷一三，年支序、月日序、时支序。",
+      "coverage": "re-read_existing",
+      "verification": "协同原图"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 23,
+      "zero_based": 22,
+      "receipt": "turn514895840view1",
+      "scope": "卷一十一，观梅旧案，辰年十二月十七日申时。",
+      "coverage": "re-read_existing",
+      "verification": "协同原图"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 231,
+      "zero_based": 230,
+      "receipt": "turn779285387view3",
+      "scope": "版权页民国十四年十一月。",
+      "coverage": "re-read_existing",
+      "verification": "协同原图"
+    },
+    {
+      "witness": "ZY",
+      "pdf_page": 46,
+      "zero_based": 45,
+      "receipt": "turn909144250view0",
+      "scope": "原四十四，1922年2月27日旧二月初一，3月15日十七，3月28日旧三月初一。",
+      "coverage": "new_page",
+      "verification": "协同原图"
+    }
+  ],
+  "entries": [
+    {
+      "id": "MH-LEX-0075",
+      "term": "半途に變更（用历）",
+      "system": "梅花易数",
+      "work": "羽化仙人《梅花心易即座考》神誠館大正十一年，印25–26及76–79",
+      "anchors": [
+        "J1:46 印76–77"
+      ],
+      "context": "先允许占者选太阳历或太阴历，后接固定选择的限制，次页示阳历用数。",
+      "grammar": "何方か承上两历。半途修饰变更。",
+      "preferred": "两者择一后不宜中途改动。",
+      "alternatives": [
+        "每个步骤分别自由择历",
+        "该句规定必须一生只用一历"
+      ],
+      "impact": "本题不能为配合卦象只换月不换日，或根据结果再选历。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-0309"
+      ],
+      "limit": "无明示固定期限，不能据此独定换年、闰月或用气。"
+    },
+    {
+      "id": "MH-LEX-0076",
+      "term": "酉の半刻（当例）",
+      "system": "梅花易数",
+      "work": "羽化仙人《梅花心易即座考》神誠館大正十一年，印25–26及76–79",
+      "anchors": [
+        "J1:20–21",
+        "J1:46–47"
+      ],
+      "context": "第六章以18时酉、20时戌作锚。示例特指下午7时。",
+      "grammar": "半刻在因由句内，后承仍看作酉。",
+      "preferred": "此例19时取酉十。",
+      "alternatives": [
+        "按现代17至19时右端排除",
+        "凭这一点推出19时以后每分钟所属"
+      ],
+      "impact": "主例总39，换戌变40。取阴历对照时分开时支。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-0309"
+      ],
+      "limit": "没有明说19:01、19:30或其他时支的端点。"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0001": "B1099 1916鸿文题署仅影照线索，不把书商图的题页、目录与题署强拼一册。",
+    "MH-Q-0064": "B1099 B966示例本时支可在日期固定后反求。去掉日期，即使固定年数十一，同样卦爻有酉十和丑二两解。",
+    "MH-Q-0066": "B1099 1922阳历3月15日对应日本复原旧历二月十七，先定同日还是同名再验盘。",
+    "MH-Q-0027": "B1099 2×2用历时支复算。换历与换时可同下卦同动爻。未据本例裁历制。"
+  },
+  "source_updates": {
+    "MH-S-0309": "B966同件再读，馆目turn268806553view0 L116–131、分件turn140869075view0 L107。印76、78作词例，印80不补历名。",
+    "MH-S-0004": "1925上海本，只核当段年月日时及例题与版权年。",
+    "MH-S-2742": "民国十一年左右行阴阳历对照，非当年日方历表。",
+    "MH-S-1454": "turn510277525view1 L408–411。1922年2月朔UT18:47换东九区03:47，HuTime复原资料列03:48。保留一分钟差，不影响本例日期。"
+  },
+  "ledger": {
+    "new_sources": 6,
+    "updated_sources": 4,
+    "new_questions": 0,
+    "updated_questions": 4,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 1,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2757,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "书影旧读、新历表与拼图分层",
+    "择历和半刻两词",
+    "同日两套月日",
+    "时支二乘二对照",
+    "反代日期与全部十二时支",
+    "同名不同日",
+    "原例锚点回归"
+  ]
+}

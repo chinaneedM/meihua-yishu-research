@@ -2582,9 +2582,12 @@
     "scripts/audit-beijing-mean-time-b1097.py",
     "docs/NOVEMBER-NEW-MOONS-AND-ALMANAC-DATES-B1098.json",
     "docs/batches/B1098-NOVEMBER-NEW-MOONS-AND-ALMANAC-DATES.md",
-    "scripts/audit-november-new-moons-b1098.py"
+    "scripts/audit-november-new-moons-b1098.py",
+    "docs/FIXED-CALENDAR-CHOICE-AND-THE-GRADUAL-HEXAGRAM-B1099.json",
+    "docs/batches/B1099-FIXED-CALENDAR-CHOICE-AND-THE-GRADUAL-HEXAGRAM.md",
+    "scripts/audit-fixed-calendar-choice-b1099.py"
   ],
-  "next": "B1098 1912至1928年全部210次朔，两经线含朔日异者三次。序中1914、1920年11月朔指公历11月内旧历十月朔。两组连续《申报》报头和合历相合。两年各自十月初二与十一月初一所有同名时支同盘。 B1099 回到同期梅花文本，查民国及日方公开著作是否明确查历、岁首或换日，区分正文纪年、成书时代、作者自占和重讲宋事。将上述三次差异作为筛选条件。若无明载，回到原书纪年、月名和卦数能排除的候选，不扩列历表。保留四P0及软件冻结。",
+  "next": "B1099 复读B966日本教材，阳历3月15日与同日复原旧历二月十七，酉十得渐三与比四。只改时支为戌得观四，同下卦同动爻不等同盘。固定年数十一去日期有26组公历日时支同渐三。1916鸿文题署只登记线索。 B1100 核印80明治二十三年二月十一日的历日歧义。优先神宫官历实图、上海同期报头、相邻两朔及现代网页闰十二月分歧。区分按题面取二月十一、同日换历及同数异日，验六四与九四。保留四P0及软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2670,26 +2673,26 @@
     }
   },
   "last_batch": {
-    "id": "B1098",
-    "kind": "november_new_moons_and_almanac_dates",
-    "public_audit": "docs/NOVEMBER-NEW-MOONS-AND-ALMANAC-DATES-B1098.json",
+    "id": "B1099",
+    "kind": "fixed_calendar_choice_and_the_gradual_hexagram",
+    "public_audit": "docs/FIXED-CALENDAR-CHOICE-AND-THE-GRADUAL-HEXAGRAM-B1099.json",
     "new_sources": 6,
     "updated_sources": 4,
     "new_questions": 0,
-    "updated_questions": 3,
+    "updated_questions": 4,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 10,
+    "new_page_coverage": 1,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2751,
+    "source_count_after": 2757,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
     "validation_checks": 7,
-    "ci": "Exact push, 210 consecutive UT new moons, two meridians, four newspapers and 24 hour pairs."
+    "ci": "Exact push, 1922 dated teaching examples, lunar reconstructions and 4380 inverse checks."
   },
   "execution_policy": {
     "version": "R1",
@@ -4605,6 +4608,12 @@
         "audit": "docs/NOVEMBER-NEW-MOONS-AND-ALMANAC-DATES-B1098.json",
         "active_sha256": "896fdab04d3f39623de4040c897f25f70b662e20c0bba1c50cd4608531f5b15d",
         "audit_sha256": "f4a41ee43aab86e26dfc8fd10511d1aab3b32e97f57f7d0a633d1802099888b1"
+      },
+      {
+        "batch": "B1099",
+        "audit": "docs/FIXED-CALENDAR-CHOICE-AND-THE-GRADUAL-HEXAGRAM-B1099.json",
+        "active_sha256": "1882bd065de406ae9481a6b3e352592cf66da45bde2baeb46ec6615883ba1f9c",
+        "audit_sha256": "3b2f01075c224747fd1331fcc2f924b91f85ba657eb6e854c1a57c20d386666f"
       }
     ]
   },
@@ -4667,5 +4676,6 @@
   "progress_B1095": "B1095 香港2011-01-04、2022-12-23均为十二月初一，朔在17:03、18:17。午时按历表用十二月一，按朔瞬换月的两种假设都落十一月第三十格，若从朔后次日零时起算则十一月廿九。逐分对照并核香港夏令时和另一机构日干支。",
   "progress_B1096": "B1096 2013五月朔同刻异日。以香港农历五月固定720小时，按零时进日、各用当地日期和时支，同一瞬间有29小时同盘，另319小时仅下卦和动爻相同。把23时起查次日列为假设后，同盘只剩末一小时。韩国月表只读检索层。",
   "progress_B1097": "B1097 1916年中央观象台刊文按北京平时2月3日23:51定丙辰正月朔，上海报头旁证。香港当时已用格林尼治平时加八，换算跨至4日。区分编历、查历、地方钟面。2月4日初二配立春前卯四与重排初一配辰五同盘。新增三个词例。",
-  "progress_B1098": "B1098 1912至1928年全部210次朔，两经线含朔日异者三次。序中1914、1920年11月朔指公历11月内旧历十月朔。两组连续《申报》报头和合历相合。两年各自十月初二与十一月初一所有同名时支同盘。"
+  "progress_B1098": "B1098 1912至1928年全部210次朔，两经线含朔日异者三次。序中1914、1920年11月朔指公历11月内旧历十月朔。两组连续《申报》报头和合历相合。两年各自十月初二与十一月初一所有同名时支同盘。",
+  "progress_B1099": "B1099 复读B966日本教材，阳历3月15日与同日复原旧历二月十七，酉十得渐三与比四。只改时支为戌得观四，同下卦同动爻不等同盘。固定年数十一去日期有26组公历日时支同渐三。1916鸿文题署只登记线索。"
 }
