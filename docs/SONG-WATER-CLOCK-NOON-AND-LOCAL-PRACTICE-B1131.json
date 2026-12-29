@@ -1,0 +1,250 @@
+{
+  "schema": "MH-SONG-WATER-CLOCK-NOON-AND-LOCAL-PRACTICE-B1131-V1",
+  "batch": "B1131",
+  "date": "2026-12-29",
+  "parent_batch": "B1130",
+  "title": "莲花漏午正校准、数制及地方使用的分层",
+  "baseline": {
+    "head": "b25f735fe3e759339a6b14cd2a3f7735324e3613",
+    "tree": "580850d295e66c4653af3ee7f64ad9d4df9bac2d",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52493235322,
+    "recovery_job": 162396400095,
+    "recovery": "同HEAD R5 startup及transition PASS；本地Git DNS不可达"
+  },
+  "summary": "B1131 分离燕肃莲花漏制度、潮论数制、官测评审和地方器用：《青箱杂记》四觚各25刻、总6000分、午时4刻10分日影起漏，配《事林广记》百刻60分、每时8刻20分正好时辰中点；另三种数制不等60分钟。旧MH-S-2815朝鲜录文保留1030不合崇天历及1034复测合天道、难久用的不同阶段；《海录碎事》明州海潮论归属线索；《洪武永州府志》现代注本卷一吴民先1159莲花漏记载地方器用废弛与重制，未获原碑。新增4来源，Q0064/0065仍开，历史目标原页0；宋刻本目标页仍不可达。仅证文本与条件算术，不裁梅花时基、古今精度或效验；软件冻结。",
+  "next": "B1132 延续P0历史时间锚：优先查燕肃地方刻石莲花漏法、地方漏刻与更鼓实际报时的原始碑记或可靠古籍原页，核1050年代皇祐纠偏与日影校漏的阶段差别；补《青箱杂记》《事林广记》可访问原页及《四明志》目标页，区分制度、设备、校准、传报、接收、起卦六层。若原页入口仍阻，转P0历史时间锚实例及原例可定位年月日时，禁止从推算或文献归属裁唯一时基。",
+  "prior": [
+    "docs/SONG-TIDE-LABELS-AND-DAILY-SHIFT-B1130.json",
+    "MH-S-2815《诸家历象集》卷四·晷漏",
+    "MH-S-2838"
+  ],
+  "evidence": [
+    {
+      "source_id": "MH-S-2840",
+      "locator": "turn451241view1 L134–140；识典同录 turn791540search1；鲁西奇MH-S-2838脚注",
+      "assessment": "无标点的刻六十四面，以四觚各25刻、四面百刻总6000分及事林广记60分每刻互核，支持刻六十、四面百刻的断句；不是64面。午时四刻十分及北影中起漏是特定装置校准叙述，非全宋公共报时或梅花时基。梓潼/东颍/青社昼增1/2/3刻与夜等损不等经度校正。原页未得。"
+    },
+    {
+      "source_id": "MH-S-2841",
+      "locator": "turn451241view2 L49–51；MH-S-2838现代论文脚注旁证",
+      "assessment": "百刻分十二时、每时8刻20分、每刻60分明确。其余OCR如登夜、梁180刻及岁统数等不据此裁定。尚缺原页，亦不把类书的制度回顾视为所有地方使用情况。"
+    },
+    {
+      "source_id": "MH-S-2842",
+      "locator": "turn400135view0 L0–8",
+      "assessment": "将献漏不合崇天历与在明州作海潮图、海潮论相连。为作品归属及地点的旁证，不证四明志潮候表正出燕肃同一观测记录；未核完整卷页、刻本及来源关系。"
+    },
+    {
+      "source_id": "MH-S-2843",
+      "locator": "turn451241view0 L0–36出版信息；turn400135view1 L1647–1666，印刷63–64页；turn400135view2零基87截图失败",
+      "assessment": "现代注本转录1159年十一月望日署名吴民先记述地方计时器先废后重制，涉及春陵郡，具体治所待核。可作实际器具并非连续可用的旁证；日晷符合属记述评价，无具体偏差数据；未见洪武本原页或原碑，不声称已读原图。"
+    }
+  ],
+  "findings": [
+    "青箱杂记数制内部互核：四觚各25刻、100刻、总6000分；在60分/刻的候选下，午时4刻10分恰为120分钟的一半。断句由内部约束支持，尚缺目标原图。",
+    "MH-S-2815旧录文（本轮 turn548698search8 重获）记天圣八年王立评议不合崇天历，景祐元年杨惟德复测合天道，丁度难久行而另详定；必须分期、分装置、分评价标准。",
+    "MH-S-2842记明州海潮论，不证燕肃潮论刻分和莲花漏同制。不能强行将72分按60分进位，亦不可据此断定普遍96刻。",
+    "1159莲花漏记的地方器用废弛/重制，是制度与实际设施不同步线索；现代注本非原碑。未证明普通占者接收到的时报或使用的时间。",
+    "四明志卷四目标页仍未获：turn791540view0/1，B1130原PDF及32–34亦未获；青箱杂记原页目录候选 turn368970search1，尚未定位目标页。"
+  ],
+  "synthetic": {
+    "models": [
+      {
+        "day": 100,
+        "fen": 60,
+        "noon_offset_min": 60,
+        "branch_duration_min": 120,
+        "exact_midpoint": true
+      },
+      {
+        "day": 100,
+        "fen": 100,
+        "noon_offset_min": 59.03999999999999,
+        "branch_duration_min": 120,
+        "exact_midpoint": false
+      },
+      {
+        "day": 96,
+        "fen": 60,
+        "noon_offset_min": 62.5,
+        "branch_duration_min": 120,
+        "exact_midpoint": false
+      },
+      {
+        "day": 96,
+        "fen": 100,
+        "noon_offset_min": 61.49999999999999,
+        "branch_duration_min": 120,
+        "exact_midpoint": false
+      }
+    ],
+    "model_scope": "以现代均匀1440分钟抽象日、每时辰120分钟，比较四种刻分数制下4刻10分偏移；仅算术一致性，不说明真实日长、地理经度或太阳时采用。",
+    "local_adjustments": [
+      {
+        "day_ke_delta": 1,
+        "night_ke_delta": -1,
+        "total_delta": 0,
+        "min_if_100_ke": 14.4
+      },
+      {
+        "day_ke_delta": 2,
+        "night_ke_delta": -2,
+        "total_delta": 0,
+        "min_if_100_ke": 28.8
+      },
+      {
+        "day_ke_delta": 3,
+        "night_ke_delta": -3,
+        "total_delta": 0,
+        "min_if_100_ke": 43.2
+      }
+    ],
+    "annual_scale": "216万分与6000分/日的比值360为数值检查线索，不将其当实际年长；相关文字待原页校勘。"
+  },
+  "entries": [
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/SONG-WATER-CLOCK-NOON-AND-LOCAL-PRACTICE-B1131.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2840",
+      "title": "吴处厚《青箱雜記》卷九·蓮花漏",
+      "url": "https://zh.wikisource.org/zh-hans/青箱雜記/卷九",
+      "locator": "turn451241view1 L134–140；识典同录 turn791540search1；鲁西奇MH-S-2838脚注",
+      "assessment": "无标点的刻六十四面，以四觚各25刻、四面百刻总6000分及事林广记60分每刻互核，支持刻六十、四面百刻的断句；不是64面。午时四刻十分及北影中起漏是特定装置校准叙述，非全宋公共报时或梅花时基。梓潼/东颍/青社昼增1/2/3刻与夜等损不等经度校正。原页未得。"
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/SONG-WATER-CLOCK-NOON-AND-LOCAL-PRACTICE-B1131.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2841",
+      "title": "陈元靓《事林廣記》历候名数·刻漏制度",
+      "url": "https://www.shidianguji.com/book/JDLS0081/chapter/1lydf1v3m3l83",
+      "locator": "turn451241view2 L49–51；MH-S-2838现代论文脚注旁证",
+      "assessment": "百刻分十二时、每时8刻20分、每刻60分明确。其余OCR如登夜、梁180刻及岁统数等不据此裁定。尚缺原页，亦不把类书的制度回顾视为所有地方使用情况。"
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/SONG-WATER-CLOCK-NOON-AND-LOCAL-PRACTICE-B1131.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2842",
+      "title": "叶廷圭《海錄碎事》燕肃献莲花漏条",
+      "url": "https://www.shidianguji.com/mid-page/7622418006719709211",
+      "locator": "turn400135view0 L0–8",
+      "assessment": "将献漏不合崇天历与在明州作海潮图、海潮论相连。为作品归属及地点的旁证，不证四明志潮候表正出燕肃同一观测记录；未核完整卷页、刻本及来源关系。"
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/SONG-WATER-CLOCK-NOON-AND-LOCAL-PRACTICE-B1131.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2843",
+      "title": "《明·洪武永州府志注释》（2013）卷一·吴民先《莲花漏记》",
+      "url": "https://dsfz.yzcity.gov.cn/yzdqw/jzjz/202004/8b6a084e598d4376b68a0df2b92c59e8/files/a6dc9114c2f94047840b132aed901888.pdf",
+      "locator": "turn451241view0 L0–36出版信息；turn400135view1 L1647–1666，印刷63–64页；turn400135view2零基87截图失败",
+      "assessment": "现代注本转录1159年十一月望日署名吴民先记述地方计时器先废后重制，涉及春陵郡，具体治所待核。可作实际器具并非连续可用的旁证；日晷符合属记述评价，无具体偏差数据；未见洪武本原页或原碑，不声称已读原图。"
+    }
+  ],
+  "question_updates": [
+    {
+      "id": "MH-Q-0064",
+      "progress": "B1131 莲花漏日影校准记录、潮论候潮模型、官方历法审核、地方装置可用性分层。1159地方重制为具体时间实践旁证，未得原碑和误差记录，不裁真实占时或钟制；保持P0开放。"
+    },
+    {
+      "id": "MH-Q-0065",
+      "progress": "B1131 百刻60分下4刻10分=250分=时辰中点60分钟，8刻20分=500分=120分钟；潮论72分数值不据此自动归并。1030不合历、1034复测评价及地方使用不同阶段，不能一概推广。未取得古籍原页及具体历法误差，保持P0开放。"
+    }
+  ],
+  "ledger": {
+    "new_sources": 4,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 2,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2843,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    {
+      "id": "T01",
+      "name": "sha256_known_vector",
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "name": "previous_audit_bytes",
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "name": "previous_active_text",
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "name": "source_ids_new",
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "name": "source_urls_new",
+      "pass": true
+    },
+    {
+      "id": "T06",
+      "name": "four_faces",
+      "pass": true
+    },
+    {
+      "id": "T07",
+      "name": "branch_partition",
+      "pass": true
+    },
+    {
+      "id": "T08",
+      "name": "noon_midpoint",
+      "pass": true
+    },
+    {
+      "id": "T09",
+      "name": "seasonal_adjustments_net_zero",
+      "pass": true
+    },
+    {
+      "id": "T10",
+      "name": "no_page_claim",
+      "pass": true
+    },
+    {
+      "id": "T11",
+      "name": "questions_remain_open",
+      "pass": true
+    },
+    {
+      "id": "T12",
+      "name": "new_paths",
+      "pass": true
+    }
+  ],
+  "verification": "12项实际JS检查；目标历史原页0；新HEAD CI待验。"
+}
