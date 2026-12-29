@@ -1,0 +1,462 @@
+{
+  "schema": "MH-BEIJING-MEAN-TIME-AND-THE-1916-NEW-YEAR-V1",
+  "batch": "B1097",
+  "date": "2026-12-29",
+  "parent_batch": "B1096",
+  "title": "北京平时、日序与月建大小，1916年正月朔的刊文和历表",
+  "baseline": {
+    "head": "de3b7253c3a4c63b250da0606d5b56c26cc32525",
+    "tree": "f59fde28234699caa89753361da94828d5c0cb1b",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52451219215,
+    "recovery_job": 162257529594,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1097 1916年中央观象台刊文按北京平时2月3日23:51定丙辰正月朔，上海报头旁证。香港当时已用格林尼治平时加八，换算跨至4日。区分编历、查历、地方钟面。2月4日初二配立春前卯四与重排初一配辰五同盘。新增三个词例。",
+  "next": "B1098 核刘氏历表序的1914年11月朔与1920年11月的朔。并排查公历11月内、阴历十一月两种读法，核同期报头、民国对照表、香港年表与UT。用1912至1928年11月与12月完整有限集检验跨日条件，回到年月日时卦。保留四P0及软件冻结。",
+  "prior": [
+    "docs/ALMANAC-MIDNIGHT-LOCAL-DATE-B248.json",
+    "docs/VIETNAM-CALENDAR-REVISION-AND-LOCAL-DATE-PROJECTION-B593.json",
+    "docs/CONJUNCTION-CIVIL-DATE-AND-HOUSE-INPUTS-B1095.json",
+    "docs/MIDNIGHT-PROJECTION-AND-REMOTE-CASTING-B1096.json"
+  ],
+  "work_package": "经线用于编历、民钟用于判当地日期、历表用于查该日标签，分别作答。只将最终日期送入起卦复算。",
+  "evidence": "CX16封面据协同，目录与正文1–2主读图。L160序、SB16版头、ZY合历及HK16据协同图，序与HK16另核抽取层。CX16的总页数未由页面元数据确证，标null，verified_through只作已取页位下界。官历条码130004仅见书目。本批不把天文资料计作梅花文本谱系。 SB15据协同放大核缩图题位、二十九日与小建，正文用录文并保留缺字。",
+  "claims": [
+    [
+      "CX16:5",
+      "北京平时在2月3日23:51。文中以若迟入四日解释月尽，另以北京23:30和吉林次日00:12作假设；后者不能代换本次合朔。"
+    ],
+    [
+      "CX16:6",
+      "列举各表算法，区别定历的都城子午线和个人另选地点。只证本文所述，未独立复现三家月表。"
+    ],
+    [
+      "SB16:1",
+      "新历2月6日旧历初四。回推初一，未见2月3日报头。"
+    ],
+    [
+      "L160:4",
+      "编历经度116°23′。书中历日依所据旧历，朔望时刻另算，允许同页分属两种口径。"
+    ]
+  ],
+  "phases_ut": [
+    "1916-01-05T04:45",
+    "1916-02-03T16:05",
+    "1916-03-04T03:57"
+  ],
+  "meridians": [
+    {
+      "basis": "116°23′E",
+      "seconds": 27932,
+      "dates": [
+        "1916-01-05",
+        "1916-02-03",
+        "1916-03-04"
+      ],
+      "lengths": [
+        29,
+        30
+      ],
+      "february_minute": "1916-02-03T23:51"
+    },
+    {
+      "basis": "120°E",
+      "seconds": 28800,
+      "dates": [
+        "1916-01-05",
+        "1916-02-04",
+        "1916-03-04"
+      ],
+      "lengths": [
+        30,
+        29
+      ],
+      "february_minute": "1916-02-04T00:05"
+    }
+  ],
+  "source_resolution": "按NASA的UT分钟表，以每经度4分换算到两地，输入只到分。零秒代入仅供计算核对。两经线差14分28秒，不能声称1920年前有UTC计时或取得秒级观测。",
+  "published": {
+    "first": "1916-02-03",
+    "spring": "1916-02-05",
+    "shanghai": [
+      "1916-02-06",
+      4
+    ]
+  },
+  "controls": [
+    {
+      "ymd": [
+        4,
+        12,
+        29
+      ],
+      "zi": [
+        5,
+        6,
+        4
+      ],
+      "wu": [
+        5,
+        4,
+        4
+      ]
+    },
+    {
+      "ymd": [
+        4,
+        12,
+        30
+      ],
+      "zi": [
+        6,
+        7,
+        5
+      ],
+      "wu": [
+        6,
+        5,
+        5
+      ]
+    },
+    {
+      "ymd": [
+        5,
+        1,
+        1
+      ],
+      "zi": [
+        7,
+        8,
+        2
+      ],
+      "wu": [
+        7,
+        6,
+        2
+      ]
+    },
+    {
+      "ymd": [
+        4,
+        1,
+        1
+      ],
+      "zi": [
+        6,
+        7,
+        1
+      ],
+      "wu": [
+        6,
+        5,
+        1
+      ]
+    },
+    {
+      "ymd": [
+        5,
+        1,
+        2
+      ],
+      "zi": [
+        8,
+        1,
+        3
+      ],
+      "wu": [
+        8,
+        7,
+        3
+      ]
+    },
+    {
+      "ymd": [
+        4,
+        1,
+        2
+      ],
+      "zi": [
+        7,
+        8,
+        2
+      ],
+      "wu": [
+        7,
+        6,
+        2
+      ]
+    }
+  ],
+  "model": "公历2月2日至4日，地点钟面固定。历表依台刊所述日期，重排从120°含朔日开始。岁支取各自正月进年或暂以立春前卯四，卯四辰五。夜子控制限2日和3日23时，先查次日，再看年界，时数均一。",
+  "limits": "本处不称朔时就是春节换年点，不把平太阳时当真太阳时，不把编历经度推作术者经度。不能断定坊本差异起因或当时各地均采用同一月日。",
+  "witnesses": {
+    "CX16": {
+      "source": "MH-S-2738",
+      "edition": "教育部中央觀象臺《觀象叢報》第一卷第八冊，常福元〈治曆明時不容歧異說〉",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/NLC404-01J000146-73104_觀象叢報_1916年1卷8期.pdf",
+      "pdf_pages": null,
+      "verified_through": 6
+    },
+    "L160": {
+      "source": "MH-S-2739",
+      "edition": "刘宝琳、刘婷婷《一百六十年历表》科学出版社2006年，序",
+      "url": "https://www.ecsponline.com/yz/B85F68F80F9344CA383FFD69174AFA6DD000.pdf",
+      "pdf_pages": 30,
+      "bound_note": "限出版社试阅PDF，页30为印页25，图turn918946986view0。"
+    },
+    "SB16": {
+      "source": "MH-S-2741",
+      "edition": "《申報》1916年2月6日上海版第一版",
+      "url": "https://commons.wikimedia.org/wiki/File:Shenbao_1916-02-06.pdf",
+      "pdf_pages": 16,
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Shenbao_1916-02-06.pdf/page1-1920px-Shenbao_1916-02-06.pdf.jpg"
+    },
+    "ZY": {
+      "source": "MH-S-2742",
+      "edition": "中華書局《二十世紀陰陽合曆》民國十七年再版",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NLC416-08jh010859-36488_二十世紀陰陽合曆.pdf",
+      "pdf_pages": 250
+    },
+    "HK16": {
+      "source": "MH-S-2743",
+      "edition": "香港天文台《1916年公曆與農曆日期對照表》",
+      "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/1916.pdf",
+      "pdf_pages": 1
+    },
+    "SB15": {
+      "source": "MH-S-2745",
+      "edition": "《申報》1915年12月16日，第十二版来函栏缩图",
+      "url": "https://commons.wikimedia.org/w/index.php?page=11&title=File:Shenbao_1915-12-16.pdf",
+      "pdf_pages": 18,
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Shenbao_1915-12-16.pdf/page11-1920px-Shenbao_1915-12-16.pdf.jpg"
+    }
+  },
+  "views": [
+    {
+      "witness": "CX16",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn751070901view0",
+      "scope": "刊名、卷册、发行机构。",
+      "coverage": "new_page",
+      "verification": "协同核图，主读据页位及回执分列"
+    },
+    {
+      "witness": "CX16",
+      "pdf_page": 2,
+      "zero_based": 1,
+      "receipt": "turn541082454view0",
+      "scope": "目录著译首篇及署名。",
+      "coverage": "new_page",
+      "verification": "主读目录原图，协同turn532460672view0"
+    },
+    {
+      "witness": "CX16",
+      "pdf_page": 5,
+      "zero_based": 4,
+      "receipt": "turn557770016view0",
+      "scope": "正文页1。丙辰元旦合朔北京平时2月3日23:51，入四日日序之条件、大小尽、吉林设例。",
+      "coverage": "new_page",
+      "verification": "主读原图，另有协同复核"
+    },
+    {
+      "witness": "CX16",
+      "pdf_page": 6,
+      "zero_based": 5,
+      "receipt": "turn557770016view1",
+      "scope": "正文页2。表法、都城子午线与个人另算的区分。",
+      "coverage": "new_page",
+      "verification": "主读原图，另有协同复核"
+    },
+    {
+      "witness": "L160",
+      "pdf_page": 3,
+      "zero_based": 2,
+      "receipt": "turn183603396view0",
+      "scope": "序i，历表编排所据。",
+      "coverage": "new_page",
+      "verification": "协同核图，主读据页位及回执分列"
+    },
+    {
+      "witness": "L160",
+      "pdf_page": 4,
+      "zero_based": 3,
+      "receipt": "turn489310675view0",
+      "scope": "序ii，1916年旧历月日与另排的朔望时刻。",
+      "coverage": "new_page",
+      "verification": "协同核图，主读据页位及回执分列"
+    },
+    {
+      "witness": "SB16",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn676766975view0",
+      "scope": "版头2月6日、礼拜日、旧历丙辰正月初四日。",
+      "coverage": "new_page",
+      "verification": "协同核图，主读据页位及回执分列"
+    },
+    {
+      "witness": "ZY",
+      "pdf_page": 2,
+      "zero_based": 1,
+      "receipt": "turn899284625view2",
+      "scope": "例言，右阳历左阴历。",
+      "coverage": "new_page",
+      "verification": "协同核图，主读据页位及回执分列"
+    },
+    {
+      "witness": "ZY",
+      "pdf_page": 34,
+      "zero_based": 33,
+      "receipt": "turn899284625view0",
+      "scope": "版边三十二，民国五年二月3日正月初一、4日初二，5日立春。",
+      "coverage": "new_page",
+      "verification": "协同核图，主读据页位及回执分列"
+    },
+    {
+      "witness": "ZY",
+      "pdf_page": 249,
+      "zero_based": 248,
+      "receipt": "turn669455844view0",
+      "scope": "版权页，民国十三年一月发行、十七年六月再版。",
+      "coverage": "new_page",
+      "verification": "协同核图，主读据页位及回执分列"
+    },
+    {
+      "witness": "HK16",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn533833861view0",
+      "scope": "正月初一落2月3日，2月5日立春。页脚仅有颜色提示。",
+      "coverage": "new_page",
+      "verification": "协同原图，主读抽取层turn433569403view1 L39–45、71及前后月"
+    },
+    {
+      "witness": "SB15",
+      "pdf_page": 11,
+      "zero_based": 10,
+      "receipt": "turn712197504view0",
+      "scope": "第11帧第十二版，气候报告与杂评二之间，中央观象台来函题。放大局部见二十九日与小建。",
+      "coverage": "new_page",
+      "verification": "协同缩图定位，实收642×1000，未逐字核正文"
+    }
+  ],
+  "entries": [
+    {
+      "id": "MH-LEX-0071",
+      "term": "北京平時（编历）",
+      "system": "梅花易数",
+      "work": "常福元〈治曆明時不容歧異說〉，教育部中央觀象臺《觀象叢報》第一卷第八冊及平行材料",
+      "anchors": [
+        "CX16:5–6",
+        "L160:4"
+      ],
+      "context": "丙辰元旦合朔，作者用都城子午线解释官历取日。",
+      "grammar": "以……計限定所报时刻的基准。北京修饰平时，平时是平太阳时。",
+      "preferred": "依其经线折算的北京地方平时。",
+      "alternatives": [
+        "现代东八区北京时间",
+        "北京真太阳时",
+        "问卜者所在地域自行改朔"
+      ],
+      "impact": "不可直接移成现代标准时。合朔在本例将换公历日。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-2738",
+        "MH-S-2739",
+        "MH-S-2723",
+        "MH-S-2744"
+      ],
+      "limit": "不推出民间钟表普遍使用或《梅花》用时。"
+    },
+    {
+      "id": "MH-LEX-0072",
+      "term": "月建（大小建、大小盡）",
+      "system": "梅花易数",
+      "work": "常福元〈治曆明時不容歧異說〉，教育部中央觀象臺《觀象叢報》第一卷第八冊及平行材料",
+      "anchors": [
+        "CX16:5",
+        "《申報》1915-12-16 来函录文"
+      ],
+      "context": "作者讨论乙卯十二月终于哪一天。前段用大小建，继而以大小尽及北京子午线说明。",
+      "grammar": "月建为被判断的对象，小尽、大尽是并列述语。来函把廿九日与小建相接。",
+      "preferred": "本句讨论月的大小，即月底在廿九或三十。",
+      "alternatives": [
+        "以建子建丑为十二支月序",
+        "直接读成节气换月或卦气旺衰"
+      ],
+      "impact": "需要月长才能算下一日的日序，本处不提供节月取数。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-2738",
+        "MH-S-2740",
+        "MH-S-2742",
+        "MH-S-2743",
+        "MH-S-2745"
+      ],
+      "limit": "仅约束该刊论战中的搭配，不能覆写别书或整词通义。"
+    },
+    {
+      "id": "MH-LEX-0073",
+      "term": "日序（入四日之日序）",
+      "system": "梅花易数",
+      "work": "常福元〈治曆明時不容歧異說〉，教育部中央觀象臺《觀象叢報》第一卷第八冊及平行材料",
+      "anchors": [
+        "CX16:5"
+      ],
+      "context": "北京平时三日晚十一时五十一分，若推迟到第四日则乙卯十二月大尽。",
+      "grammar": "入后面接四日所指日期，先有新历二月三日，后承四日。",
+      "preferred": "公历二月四日的日期范围。",
+      "alternatives": [
+        "干支日次序",
+        "子初已经自动进次日"
+      ],
+      "impact": "原文在23:51仍指三日。可判作者讨论历日时没有以当晚23时为四日开端。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-2738",
+        "MH-S-2739"
+      ],
+      "limit": "不足以裁决术数夜子换日，未穷尽古代分秒与边界。"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0066": "B1097 台刊明指丙辰正月以都城子午线定朔，并承认别处另算可异。上海版头相合，颁历凡例及梅花实际采用证据未齐。",
+    "MH-Q-0064": "B1097 北京平时与香港当时民钟分列。23:51仍指三日仅限台刊定朔的日期，未定夜子换日。",
+    "MH-Q-0027": "B1097 2月4日年数取卯四配初二和取辰五配初一，三数对全部十二时支同盘。只看本变卦无法鉴别。"
+  },
+  "source_updates": {
+    "MH-S-0114": "turn421624420view3 L194–200，英文目录同条码130004，民国五年朱墨套印本尚未数字化。",
+    "MH-S-1454": "turn572853531view1 L293–303，UT月相表，1916年1月5日04:45、2月3日16:05、3月4日03:57，新月栏。",
+    "MH-S-2723": "turn466012103view0 L15，1916年2月3日23:51和4日00:05。由同年台刊和序文核准其编历含义。",
+    "MH-S-2721": "干支次序与时数只作固定同一时支的条件复算。"
+  },
+  "ledger": {
+    "new_sources": 8,
+    "updated_sources": 4,
+    "new_questions": 0,
+    "updated_questions": 3,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 12,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2745,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "台刊目录与两正文页",
+    "来函录文与报头分级",
+    "三条朔时与北京经度换算",
+    "朔望月大小及立春次序",
+    "两套月日及两种年界",
+    "子时查次日选择",
+    "十二时支复算及三词绑定"
+  ]
+}

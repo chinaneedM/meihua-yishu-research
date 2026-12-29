@@ -2576,9 +2576,12 @@
     "scripts/audit-conjunction-house-inputs-b1095.py",
     "docs/MIDNIGHT-PROJECTION-AND-REMOTE-CASTING-B1096.json",
     "docs/batches/B1096-MIDNIGHT-PROJECTION-AND-REMOTE-CASTING.md",
-    "scripts/audit-midnight-projection-b1096.py"
+    "scripts/audit-midnight-projection-b1096.py",
+    "docs/BEIJING-MEAN-TIME-AND-THE-1916-NEW-YEAR-B1097.json",
+    "docs/batches/B1097-BEIJING-MEAN-TIME-AND-THE-1916-NEW-YEAR.md",
+    "scripts/audit-beijing-mean-time-b1097.py"
   ],
-  "next": "B1096 2013五月朔同刻异日。以香港农历五月固定720小时，按零时进日、各用当地日期和时支，同一瞬间有29小时同盘，另319小时仅下卦和动爻相同。把23时起查次日列为假设后，同盘只剩末一小时。韩国月表只读检索层。 B1097 回到1916年正月朔。核当年中央观象台来函、民国历表、天文表与香港授时史，分开历书制定经线、查历地点、当地报时及年界。用正月初一与十二月末两个年支复算，检查立春前用年和夜子处理。留四P0，软件冻结。",
+  "next": "B1097 1916年中央观象台刊文按北京平时2月3日23:51定丙辰正月朔，上海报头旁证。香港当时已用格林尼治平时加八，换算跨至4日。区分编历、查历、地方钟面。2月4日初二配立春前卯四与重排初一配辰五同盘。新增三个词例。 B1098 核刘氏历表序的1914年11月朔与1920年11月的朔。并排查公历11月内、阴历十一月两种读法，核同期报头、民国对照表、香港年表与UT。用1912至1928年11月与12月完整有限集检验跨日条件，回到年月日时卦。保留四P0及软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2664,26 +2667,26 @@
     }
   },
   "last_batch": {
-    "id": "B1096",
-    "kind": "midnight_projection_and_remote_casting",
-    "public_audit": "docs/MIDNIGHT-PROJECTION-AND-REMOTE-CASTING-B1096.json",
+    "id": "B1097",
+    "kind": "beijing_mean_time_and_the_1916_new_year",
+    "public_audit": "docs/BEIJING-MEAN-TIME-AND-THE-1916-NEW-YEAR-B1097.json",
     "new_sources": 8,
-    "updated_sources": 3,
+    "updated_sources": 4,
     "new_questions": 0,
     "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 3,
+    "new_page_coverage": 12,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2737,
+    "source_count_after": 2745,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
     "validation_checks": 7,
-    "ci": "Exact push, three conjunctions, two date conventions and four 720-hour comparisons."
+    "ci": "Exact push, three phase anchors, two meridians, historical scope and 1916 date collisions."
   },
   "execution_policy": {
     "version": "R1",
@@ -4587,6 +4590,12 @@
         "audit": "docs/MIDNIGHT-PROJECTION-AND-REMOTE-CASTING-B1096.json",
         "active_sha256": "6d9fa765ba6fe70eca4f2e41dafb568a48d0b856583eefc1cf4dddf8d88cdfdd",
         "audit_sha256": "56523019842f072398b0365d0ce5fe79aa84fad8ebeab31528922c5fd709e447"
+      },
+      {
+        "batch": "B1097",
+        "audit": "docs/BEIJING-MEAN-TIME-AND-THE-1916-NEW-YEAR-B1097.json",
+        "active_sha256": "c5e2fad75e3f0a21d84a5616c77ee066a2e4412b9f7f66479afee3d9ac99bb3f",
+        "audit_sha256": "3a94d540aa8ac4989a0df306eadd77c2f420a765051b69fec26c270d8aace7bf"
       }
     ]
   },
@@ -4647,5 +4656,6 @@
   "progress_B1093": "B1093 三篇分校，15页位含德聚堂新增3页。文明总诀书影夏艮兑、末坎，检索层夏坎兑、末坎艮。时令篇在已知支属下明确土旺水衰。月、日分别取支的144组合中56组有旺衰相反的经卦，方位另题。增4词至69，未授权单一权重。",
   "progress_B1094": "B1094 六次寅年腊月初一连续抽取，按香港天文台12张年表及年历干支日对照，4次在小寒前、2次后。保留起卦月数12则三宅盘恒同，独立改用节令参照能使坎的标签变动。1962与2022同名壬寅也不同日支。增15个官方资源定位及1词至70。现代对照不定历史案年。",
   "progress_B1095": "B1095 香港2011-01-04、2022-12-23均为十二月初一，朔在17:03、18:17。午时按历表用十二月一，按朔瞬换月的两种假设都落十一月第三十格，若从朔后次日零时起算则十一月廿九。逐分对照并核香港夏令时和另一机构日干支。",
-  "progress_B1096": "B1096 2013五月朔同刻异日。以香港农历五月固定720小时，按零时进日、各用当地日期和时支，同一瞬间有29小时同盘，另319小时仅下卦和动爻相同。把23时起查次日列为假设后，同盘只剩末一小时。韩国月表只读检索层。"
+  "progress_B1096": "B1096 2013五月朔同刻异日。以香港农历五月固定720小时，按零时进日、各用当地日期和时支，同一瞬间有29小时同盘，另319小时仅下卦和动爻相同。把23时起查次日列为假设后，同盘只剩末一小时。韩国月表只读检索层。",
+  "progress_B1097": "B1097 1916年中央观象台刊文按北京平时2月3日23:51定丙辰正月朔，上海报头旁证。香港当时已用格林尼治平时加八，换算跨至4日。区分编历、查历、地方钟面。2月4日初二配立春前卯四与重排初一配辰五同盘。新增三个词例。"
 }
