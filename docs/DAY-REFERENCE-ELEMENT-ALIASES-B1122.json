@@ -1,0 +1,439 @@
+{
+  "schema": "MH-DAY-REFERENCE-ELEMENT-ALIASES-V1",
+  "batch": "B1122",
+  "date": "2026-12-29",
+  "parent_batch": "B1121",
+  "title": "本日参照、支五行压缩与跨日可识别性",
+  "baseline": {
+    "head": "7716d12d6b56f7de09f7cbe710279ad76c6950e1",
+    "tree": "9ed24a8ab3c0eba1fdcf8b919ade20cac2750906",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52473764176,
+    "recovery_job": 162331423227,
+    "recovery": "Exact-head R5 PASS; actual remote receipt read; local Git checkout unavailable."
+  },
+  "summary": "B1122 重验文明W84–85时令月日与W129十应总目三既有图；W93/130原页本轮未获，沿B1074/B1036旧图并核录文，检索层「所占卦日」待图核。日应支五行条件模型：相邻支有4处同五行，96组固定体对照52组宜/不宜/未列标签不同，24组宜不宜反向。两连续日五行序列能识别12支循环相位；任两不同体元素可区分五种日元素，两日固定三值探针最少4个。形式判别非效验，不把日应、旺衰、应期或起卦时基合并。",
+  "next": "B1123 转Q0065历史时辰边界及P0时间锚点的独立证据：定位五代时始/时正及宋皇祐漏刻旧审计，优先合法原书/录文与同源关系，区分制度定义、仪器读数、实际报时；寻找可复核的边界相位约束，不重复B1079示意网格，不由日应反推时钟。四P0开放；W93/130、D/H2仅新可用图时重开；软件冻结。",
+  "prior": [
+    "docs/DAY-RESPONSE-VARIANT-B089.json",
+    "docs/TEMPORAL-REFERENCE-AND-STATIC-OBSERVATION-B370.json",
+    "docs/DATE-HOUR-CAST-DAY-RESPONSE-COLLISION-B851.json",
+    "docs/STATIC-YEAR-STEM-BRANCH-REFERENCE-B853.json",
+    "docs/MEIHUA-TEMPORAL-REFERENCE-AND-INPUT-MAPPING-B1036.json",
+    "docs/MEIHUA-TIME-ANCHOR-METHOD-CROSSWALK-B1040.json",
+    "docs/STATIC-YEAR-IMAGE-COLLATION-B1074.json",
+    "docs/PHILOLOGY-MONTH-DAY-AND-DIRECTION-B1093.json"
+  ],
+  "evidence": {
+    "source": "MH-S-0004",
+    "pdf": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+    "views": [
+      {
+        "pdf_page": 84,
+        "zero_based": 83,
+        "receipt": "turn299209view2",
+        "scope": "卷二30；时令、月日值之、五组旺衰；既有页"
+      },
+      {
+        "pdf_page": 85,
+        "zero_based": 84,
+        "receipt": "turn519242view2",
+        "scope": "卷二31；时令末生体旺克体衰与方卦分题；既有页"
+      },
+      {
+        "pdf_page": 129,
+        "zero_based": 128,
+        "receipt": "turn519242view3",
+        "scope": "卷三27；十应总目列方应，非日应正文；既有页"
+      }
+    ],
+    "readings": [
+      {
+        "source": "MH-S-0006",
+        "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+        "receipt": "turn299209view1 L517/562; turn789726view2 L599",
+        "scope": "时令、今日/明日、静占"
+      },
+      {
+        "source": "MH-S-0006",
+        "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+        "receipt": "turn299209view0 L438/456–462",
+        "scope": "十应同卦今日明日、日应本日、刻应占卜之顷"
+      }
+    ],
+    "failed": [
+      {
+        "page": 93,
+        "refs": [
+          "turn299209view3",
+          "turn355908view0",
+          "turn765639view1"
+        ],
+        "search_layer": "turn928656search0",
+        "scope": "静占；仅B1074既有原图及本轮录文/检索文字，不计图验"
+      },
+      {
+        "page": 130,
+        "refs": [
+          "turn299209view4",
+          "turn355908view1",
+          "turn765639view0"
+        ],
+        "search_layer": "turn928656search1",
+        "scope": "日应；检索层所占卦日属何卦与维基所占属何卦不同，原字不定"
+      }
+    ],
+    "other_access": "D/H2目标未重获；容器原PDF下载失败。网页图像返回3幅既有页，无新增页/实物/谱系。"
+  },
+  "entries": [
+    {
+      "id": "MH-LEX-0100",
+      "term": "本日／今日／明日",
+      "system": "梅花易数",
+      "work": "卷二遗论、卷三占卜十应诀（日应）",
+      "anchors": [
+        "W129卷三27（总目）",
+        "W130卷三28（B1036旧原页，非本轮目验）",
+        "维基卷二L562、卷三L438/458"
+      ],
+      "context": "先举同一卦在今日明日是否同断，再分日应、刻应和外应。日应取本日所属卦气；未明本日的历法日界和参照地点。",
+      "grammar": "本为指示限定，今日与明日是相对于叙述占时的日期词；不能仅凭该字指定民用、地方平太阳或真太阳日期。",
+      "preferred": "本日先按该次占卜解释性日期的待定锚点登记，与事件发生日及未来应期分开。",
+      "alternatives": [
+        "问题提出的本日",
+        "起卦当时的本日",
+        "解释/观察发生的本日",
+        "其他地点的历日（现代远程情景候选）"
+      ],
+      "impact": "一天偏差有可能日元素不变，不能用相同标签证明同日或正确时基。",
+      "status": "conditional_scope",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0006"
+      ],
+      "limit": "W130检索层看所占卦日与通行录文看所占不同，原页本轮失败，不立版本异文。"
+    }
+  ],
+  "findings": [
+    "W84–85同时明列月日与生体旺、克体衰，未定义月日合成权重。W129只证明同一既有本列十应含方应，不是W130日应正文。",
+    "B1074韩藏H51全卦月日与W93年月日为既有原页对证；本轮不重读。年月日取数与静占解释性日期仍分离。",
+    "日应形式模型采用B089日支元素、B853三类条件；体克日未明列，不补吉凶。假设其他量（体及方法）固定，仅更换解释日期的日支，不改变起卦年月日时，不把日期差真实发生概率当均匀。",
+    "四处相邻支同五行；64/96严格关系改变但仅52/96三类改变，其中24直接反向、28涉及未列，另12/96虽然关系不同但三类相同。故同一三类标签不足以识别是否换日。",
+    "十二支五行单值仅5种，两个相邻日元素组成有序对则12种皆异，最多恢复循环相位，不能恢复干支纪日或绝对日期。",
+    "在可计算的三类条件标签下，每个体元素仅有3种类；任意两个不同体元素的标签组合可区分5种日元素。两日的固定探针（偏移0或1、选体元素）三项不足以区分12支，任意每日至少两个不同体元素的四项足够。证明：第一日若为土有四个起点，第二日也有四个土起点；若有一日只一个三值探针，另一日相同元素的四种起点至少两者混淆。穷举10个探针1至4项并独立Python验证。",
+    "这仅是计算输出的信息压缩，不是从吉凶结果反推日支的经验方法；无证据可令不同占的体及反馈独立满足该类映射。历史材料仍须独立日期/地点/仪器。"
+  ],
+  "formal": {
+    "day_branches": [
+      "子",
+      "丑",
+      "寅",
+      "卯",
+      "辰",
+      "巳",
+      "午",
+      "未",
+      "申",
+      "酉",
+      "戌",
+      "亥"
+    ],
+    "day_elements": [
+      "水",
+      "土",
+      "木",
+      "木",
+      "土",
+      "火",
+      "火",
+      "土",
+      "金",
+      "金",
+      "土",
+      "水"
+    ],
+    "body_trigram_order": [
+      "乾",
+      "兑",
+      "离",
+      "震",
+      "巽",
+      "坎",
+      "艮",
+      "坤"
+    ],
+    "body_elements": [
+      "金",
+      "金",
+      "火",
+      "木",
+      "木",
+      "水",
+      "土",
+      "土"
+    ],
+    "relation_model": "日五行与体五行的五有向关系；宜=生体或比和；不宜=克体或体生；体克日=未列。只作明列类的条件投影。",
+    "offsets": [
+      {
+        "offset": 0,
+        "same_element_branches": 12,
+        "same_relation": 96,
+        "class_changes": 0,
+        "opposite": 0,
+        "unknown_involved": 0
+      },
+      {
+        "offset": 1,
+        "same_element_branches": 4,
+        "same_relation": 32,
+        "class_changes": 52,
+        "opposite": 24,
+        "unknown_involved": 28
+      },
+      {
+        "offset": 2,
+        "same_element_branches": 0,
+        "same_relation": 0,
+        "class_changes": 78,
+        "opposite": 38,
+        "unknown_involved": 40
+      },
+      {
+        "offset": 3,
+        "same_element_branches": 4,
+        "same_relation": 32,
+        "class_changes": 52,
+        "opposite": 28,
+        "unknown_involved": 24
+      },
+      {
+        "offset": 4,
+        "same_element_branches": 0,
+        "same_relation": 0,
+        "class_changes": 78,
+        "opposite": 38,
+        "unknown_involved": 40
+      },
+      {
+        "offset": 5,
+        "same_element_branches": 0,
+        "same_relation": 0,
+        "class_changes": 76,
+        "opposite": 36,
+        "unknown_involved": 40
+      },
+      {
+        "offset": 6,
+        "same_element_branches": 4,
+        "same_relation": 32,
+        "class_changes": 48,
+        "opposite": 24,
+        "unknown_involved": 24
+      },
+      {
+        "offset": 7,
+        "same_element_branches": 0,
+        "same_relation": 0,
+        "class_changes": 76,
+        "opposite": 36,
+        "unknown_involved": 40
+      },
+      {
+        "offset": 8,
+        "same_element_branches": 0,
+        "same_relation": 0,
+        "class_changes": 78,
+        "opposite": 38,
+        "unknown_involved": 40
+      },
+      {
+        "offset": 9,
+        "same_element_branches": 4,
+        "same_relation": 32,
+        "class_changes": 52,
+        "opposite": 28,
+        "unknown_involved": 24
+      },
+      {
+        "offset": 10,
+        "same_element_branches": 0,
+        "same_relation": 0,
+        "class_changes": 78,
+        "opposite": 38,
+        "unknown_involved": 40
+      },
+      {
+        "offset": 11,
+        "same_element_branches": 4,
+        "same_relation": 32,
+        "class_changes": 52,
+        "opposite": 24,
+        "unknown_involved": 28
+      }
+    ],
+    "adjacent_aliases": [
+      {
+        "pair": "寅卯",
+        "element": "木",
+        "equal": true
+      },
+      {
+        "pair": "巳午",
+        "element": "火",
+        "equal": true
+      },
+      {
+        "pair": "申酉",
+        "element": "金",
+        "equal": true
+      },
+      {
+        "pair": "亥子",
+        "element": "水",
+        "equal": true
+      }
+    ],
+    "two_day_ordered_codes": [
+      {
+        "start": "子",
+        "code": "水土"
+      },
+      {
+        "start": "丑",
+        "code": "土木"
+      },
+      {
+        "start": "寅",
+        "code": "木木"
+      },
+      {
+        "start": "卯",
+        "code": "木土"
+      },
+      {
+        "start": "辰",
+        "code": "土火"
+      },
+      {
+        "start": "巳",
+        "code": "火火"
+      },
+      {
+        "start": "午",
+        "code": "火土"
+      },
+      {
+        "start": "未",
+        "code": "土金"
+      },
+      {
+        "start": "申",
+        "code": "金金"
+      },
+      {
+        "start": "酉",
+        "code": "金土"
+      },
+      {
+        "start": "戌",
+        "code": "土水"
+      },
+      {
+        "start": "亥",
+        "code": "水水"
+      }
+    ],
+    "distinct_body_element_pairs": [
+      "金水",
+      "金木",
+      "金火",
+      "金土",
+      "水木",
+      "水火",
+      "水土",
+      "木火",
+      "木土",
+      "火土"
+    ],
+    "max_distinct_branch_signatures_by_fixed_probe_count": [
+      3,
+      8,
+      10,
+      12
+    ],
+    "probe_scope": "两个连续日，每个探针为(偏移,固定体元素)的形式标签；非真实占例、非选择实际日期规则。两个元素识别五类不等于两个实际占验可恢复元素。"
+  },
+  "question_updates": {
+    "MH-Q-0064": "B1122 解释性本日锚点与起卦日期不可默认同一。偏移一天的12个支起点中4个同元素，96固定体对照只有52三值标签异；连续两日元素序列可识别十二支相位，不还原绝对日界、时钟或地点。",
+    "MH-Q-0067": "B1122 W84–85原页确认时令月日及生体宜旺、克体宜衰；没有两轴权重。日应三值候选存在压缩别名，独立未来应期或静占年轴仍未裁。W93/130本轮未得原页，旧B1036/B1074证据不重计。"
+  },
+  "ledger": {
+    "new_sources": 0,
+    "updated_sources": 2,
+    "new_questions": 0,
+    "updated_questions": 2,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2811,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    {
+      "id": "T01",
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "pass": true
+    },
+    {
+      "id": "T06",
+      "pass": true
+    },
+    {
+      "id": "T07",
+      "pass": true
+    },
+    {
+      "id": "T08",
+      "pass": true
+    },
+    {
+      "id": "T09",
+      "pass": true
+    },
+    {
+      "id": "T10",
+      "pass": true
+    },
+    {
+      "id": "T11",
+      "pass": true
+    },
+    {
+      "id": "T12",
+      "pass": true
+    }
+  ],
+  "verification": "独立Python本地实际运行：12偏移、支五行别名、10体元素对和两日最少四探针断言通过；JS显式生克映射12项检查通过。无真实前瞻占验、原典校定或软件改动。"
+}

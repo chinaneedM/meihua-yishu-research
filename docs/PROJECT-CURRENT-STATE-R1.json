@@ -2651,9 +2651,12 @@
     "scripts/audit-whole-hexagram-multiplicity-b1120.py",
     "docs/UTENSIL-DUI-EXCEPTION-AND-CONTROL-SCOPE-B1121.json",
     "docs/batches/B1121-UTENSIL-DUI-EXCEPTION-AND-CONTROL-SCOPE.md",
-    "scripts/audit-utensil-dui-exception-b1121.py"
+    "scripts/audit-utensil-dui-exception-b1121.py",
+    "docs/DAY-REFERENCE-ELEMENT-ALIASES-B1122.json",
+    "docs/batches/B1122-DAY-REFERENCE-ELEMENT-ALIASES.md",
+    "scripts/audit-day-reference-element-aliases-b1122.py"
   ],
-  "next": "B1121 文明器物占W97–98两既有页复核，兑毁折、乾坎例外与一般无克久长不是同谓词。384普通四位兑专象但无克25、共末和192中14；兑专象有而本用非兑51，乾坎遇兑可仍有他卦克体7，均为可区分结构非古法裁决。成毁与材质寿命分轴，申酉与卜年月日不定合取，日月年不定阈值。新增术语用例0099，不定软件。 B1122 继续转低覆盖的术数底层参照问题，先定位当前四P0及此前时间锚点研究有效NEXT；优先寻找新合法原页校「本日」「時令」「靜占」的指代及日期参照，区别月令与实际节令、日应与未来应期。B1118–1121体用/重复/应期工作包已保存，W125及D/H2缺页、物数特殊互与回归期门禁只在新可区分证据时重开，不重复旧探针。软件冻结。",
+  "next": "B1122 重验文明W84–85时令月日与W129十应总目三既有图；W93/130原页本轮未获，沿B1074/B1036旧图并核录文，检索层「所占卦日」待图核。日应支五行条件模型：相邻支有4处同五行，96组固定体对照52组宜/不宜/未列标签不同，24组宜不宜反向。两连续日五行序列能识别12支循环相位；任两不同体元素可区分五种日元素，两日固定三值探针最少4个。形式判别非效验，不把日应、旺衰、应期或起卦时基合并。 B1123 转Q0065历史时辰边界及P0时间锚点的独立证据：定位五代时始/时正及宋皇祐漏刻旧审计，优先合法原书/录文与同源关系，区分制度定义、仪器读数、实际报时；寻找可复核的边界相位约束，不重复B1079示意网格，不由日应反推时钟。四P0开放；W93/130、D/H2仅新可用图时重开；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2739,13 +2742,13 @@
     }
   },
   "last_batch": {
-    "id": "B1121",
-    "kind": "utensil_dui_exception_and_control_scope",
-    "public_audit": "docs/UTENSIL-DUI-EXCEPTION-AND-CONTROL-SCOPE-B1121.json",
+    "id": "B1122",
+    "kind": "day_reference_element_aliases",
+    "public_audit": "docs/DAY-REFERENCE-ELEMENT-ALIASES-B1122.json",
     "new_sources": 0,
-    "updated_sources": 1,
+    "updated_sources": 2,
     "new_questions": 0,
-    "updated_questions": 3,
+    "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
@@ -2758,7 +2761,7 @@
     "private_manuscript_read": false,
     "production_software_changed": false,
     "validation_checks": 12,
-    "ci": "Pending exact push; 12 direct-array checks, independent integer bit-mask calculation, 2 reobtained existing-page images."
+    "ci": "Pending exact push; 12 JS explicit element checks and independent Python modulo checks; 3 existing-page screenshots."
   },
   "execution_policy": {
     "version": "R1",
@@ -4812,6 +4815,12 @@
         "audit": "docs/UTENSIL-DUI-EXCEPTION-AND-CONTROL-SCOPE-B1121.json",
         "active_sha256": "9d2ee724934a280bd62d90d19e587b86ee4bf04db6ff9ea3a8b484eb94275cbe",
         "audit_sha256": "30fde75ddff3771fb7cead95ecf0784f1ebec05928be8ae966cd8ce8c77ffc76"
+      },
+      {
+        "batch": "B1122",
+        "audit": "docs/DAY-REFERENCE-ELEMENT-ALIASES-B1122.json",
+        "active_sha256": "6fcca95a9038d8c5bf8a24bdf6cdb5e50603ffac7dbb2504ac157f040a39f384",
+        "audit_sha256": "273d14e2ab602eb0b3de36c2eb7693d2f8a7efa3c0c34605ed70cd1f178e6800"
       }
     ]
   },
@@ -4897,5 +4906,6 @@
   "progress_B1118": "B1118 承B137六爻旧校，未重得原页。新核犯的两辞书条与卷二三录文：有凶犯非已定义的外应同义语。乾体见离无土的16种普通四位结构每种恰一离，追加存在性条件恒真、重复火位恒假；纳变互时4种双计均重复未变的同一互位，且不属共末和取爻可达域。",
   "progress_B1119": "B1119 行人归期新增可达域反事实：384普通四用位中无生体且无比和44，共末和可达192中25；32组同日基数、同本卦同体而时数差八的配对，15组资格向量变、2组由仅比和转全无。巽辰巳日与木寅卯日不重合，震卯仅木日子集；日期投影与卦内门禁独立。未得新原页，不裁比和取期及归期算法。",
   "progress_B1120": "B1120 重获文明8既有目标/上下文原页，补B1118–1119原页回执。W96明言全卦六卦之成数，W114日卦之可也、W115归期迟仍保留；W126–127观物多、变卦与所见各异任务。384普通结构六槽和>五槽和≥卦名去重和，五槽与去重和仅124同；共末和192中62同，22个整数三口径均可达，已知盘和只知总数判别力不同。卦位算术重复不等于独立信息重复，不全局去重，不裁统一应期。",
-  "progress_B1121": "B1121 文明器物占W97–98两既有页复核，兑毁折、乾坎例外与一般无克久长不是同谓词。384普通四位兑专象但无克25、共末和192中14；兑专象有而本用非兑51，乾坎遇兑可仍有他卦克体7，均为可区分结构非古法裁决。成毁与材质寿命分轴，申酉与卜年月日不定合取，日月年不定阈值。新增术语用例0099，不定软件。"
+  "progress_B1121": "B1121 文明器物占W97–98两既有页复核，兑毁折、乾坎例外与一般无克久长不是同谓词。384普通四位兑专象但无克25、共末和192中14；兑专象有而本用非兑51，乾坎遇兑可仍有他卦克体7，均为可区分结构非古法裁决。成毁与材质寿命分轴，申酉与卜年月日不定合取，日月年不定阈值。新增术语用例0099，不定软件。",
+  "progress_B1122": "B1122 重验文明W84–85时令月日与W129十应总目三既有图；W93/130原页本轮未获，沿B1074/B1036旧图并核录文，检索层「所占卦日」待图核。日应支五行条件模型：相邻支有4处同五行，96组固定体对照52组宜/不宜/未列标签不同，24组宜不宜反向。两连续日五行序列能识别12支循环相位；任两不同体元素可区分五种日元素，两日固定三值探针最少4个。形式判别非效验，不把日应、旺衰、应期或起卦时基合并。"
 }
