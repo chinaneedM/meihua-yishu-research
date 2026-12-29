@@ -1,0 +1,1006 @@
+{
+  "schema": "MH-TEMPORAL-INPUT-IDENTIFIABILITY-B1135-V1",
+  "batch": "B1135",
+  "date": "2026-12-29",
+  "parent_batch": "B1134",
+  "title": "时间输入的分层反例、结构可辨识性与前瞻配对设计",
+  "baseline": {
+    "head": "6831ec0ef2db53c944e21f63da9804fb377d5970",
+    "tree": "28f59df0a1e7ef92f24092e62d6365471bfd8d77",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52497676062,
+    "recovery_job": 162411305613,
+    "recovery": "读取精确HEAD R5 startup PASS及同HEAD 12/12；本会话未本地运行全仓R5脚本。"
+  },
+  "summary": "B1135收敛历史时间锚，回接B1036的19方法、B1037的12案例及B960的9个定量路径。历日S=年+月+日与时支h分离：年月日时法(余8(S),余8(S+h),余6(S+h))，完整结构同值当且仅当ΔS≡0(mod8)、ΔS+Δh≡0(mod24)；固定两卦加时法只在动爻见模6，声调两组不输入历日时支。复算9原路径、13组条件反例与2927组整数/时支对照；节气标签、日历、时支、应期不得互代。提出同事件预注册配对、无区分力停查及缺证门禁；原页0、真实效验0、新规则0、软件冻结。",
+  "next": "B1136：把B1135的配对辨识方案推进为可复算的候选时间映射压力测试：以同一UTC事件、经纬度和精度为原始输入，分离民用时/地方平太阳时/地方真太阳时与日历政策，在时支边界、时区/DST折叠、地方日期边界、年/月日换界构造有限合成对照；对实际输入方法逐项判定可辨识、结构等价、仅解释差异、资料不足，区分物理时刻和政策映射。不改生产规则/软件，不把合成对照计作效验；随后以差分样本门槛收敛时间底层研究，缺少真实预注册记录则转回可独立推进的主线。",
+  "evidence": [
+    {
+      "path": "docs/MEIHUA-TEMPORAL-REFERENCE-AND-INPUT-MAPPING-B1036.json",
+      "locator": "method_matrix M01–M19; temporal_roles; response_time_models"
+    },
+    {
+      "path": "docs/MEIHUA-TIME-ANCHOR-CASE-COLLATION-B1037.json",
+      "locator": "case_matrix C01–C12"
+    },
+    {
+      "path": "docs/CASTING-EXAMPLES-AND-BOUNDARY-EVIDENCE-B960.json",
+      "locator": "paths plum,peony,knock,ask,old,boy,ox,chicken,branch"
+    },
+    {
+      "path": "docs/MEIHUA-TIME-ANCHOR-PROJECTIONS-B1042.json",
+      "locator": "rows C01–C12"
+    },
+    {
+      "path": "docs/MEIHUA-TIME-ANCHOR-METHOD-CROSSWALK-B1040.json",
+      "locator": "method_crosswalk,case_crosswalk"
+    },
+    {
+      "path": "docs/MEIHUA-TIME-ANCHOR-RECORD-SEMANTICS-B1041.json",
+      "locator": "semantic_findings,compatibility"
+    },
+    {
+      "path": "docs/SONG-LICHUN-PINGQI-AND-MODERN-LONGITUDE-B1134.json",
+      "locator": "synthetic,findings; prior historical vs modern date labels"
+    }
+  ],
+  "historical_closure": {
+    "historical_lichun": "宋代纪元/统元模型甲子（逆推格里1136-02-06）；现代定气以B1134东经110°示例得癸亥（02-05），并非两项实际起卦记录。",
+    "remaining": "原碑/原刻、地方颁历原件、实际起卦及交接时刻未得；桂林人事身份及甲子历日候选保留，不由日期吻合补全。",
+    "stopping": "无新可核原件或独立资料，不重复泛搜；P0及相关历史问题保持开放。"
+  },
+  "layers": [
+    "原始事件、观察者、事件时间/记录时间及地点和精度",
+    "物理时刻及天文量：UTC/UT、当地太阳时角、太阳视黄经等",
+    "钟面/民用历日/日界/年界/节气算法政策",
+    "方法选择与明确映射：输入历日数、时支数或声/物/方位；解释性标签另存",
+    "确定性卦元组(U,L,m)及变卦、互卦等派生",
+    "预测终点、应期窗口、断语冻结、观察与结果；独立评价"
+  ],
+  "case_map": [
+    {
+      "id": "C01_PLUM",
+      "mode": "calendar",
+      "input": "年/月/日入S；h入总数",
+      "sensitivity": "历日→三分量；时支→下卦、动爻",
+      "limit": "庆应日期不可补"
+    },
+    {
+      "id": "C02_PEONY",
+      "mode": "calendar",
+      "input": "年/月/日与卯时",
+      "sensitivity": "同C01",
+      "limit": "明日午时非起卦输入；己巳字形待校"
+    },
+    {
+      "id": "C03_NIGHT_KNOCK",
+      "mode": "sound_hour",
+      "input": "两声计数与酉时",
+      "sensitivity": "时支→动爻；冬夕只表时节",
+      "limit": "不能复原具体日期"
+    },
+    {
+      "id": "C04_TODAY_MOTION",
+      "mode": "paired",
+      "input": "两组声调和",
+      "sensitivity": "时基不进入该结构",
+      "limit": "今日非历日取数"
+    },
+    {
+      "id": "C05_ANIMAL_BIRTH",
+      "mode": "origin_calendar_candidate",
+      "input": "初生年月日时",
+      "sensitivity": "若采用M01映射则同C01；需定出生锚",
+      "limit": "原条列至时，不补钟点"
+    },
+    {
+      "id": "C06_ANIMAL_PURCHASE",
+      "mode": "origin_date_only_text",
+      "input": "初置买年月日",
+      "sensitivity": "原文日粒度；无独立时数可复原",
+      "limit": "不得强加时数或借当前时辰"
+    },
+    {
+      "id": "C07_HOUSE_CONSTRUCTION",
+      "mode": "origin_unspecified",
+      "input": "屋宅初创之时",
+      "sensitivity": "具体历日/时支映射待证",
+      "limit": "初创不是竣工或提问"
+    },
+    {
+      "id": "C08_TREE_PLANTING",
+      "mode": "origin_unspecified",
+      "input": "初植/初置",
+      "sensitivity": "同上",
+      "limit": "置/植异文保留"
+    },
+    {
+      "id": "C09_UTENSIL_COMPLETION",
+      "mode": "origin_unspecified",
+      "input": "器物置成",
+      "sensitivity": "同上",
+      "limit": "置办/安置/完成待校"
+    },
+    {
+      "id": "C10_OX_CALL",
+      "mode": "object_hour",
+      "input": "牛象、来向、午时",
+      "sensitivity": "时支→动爻",
+      "limit": "癸卯日另有叙事角色；21/20日异读"
+    },
+    {
+      "id": "C11_CHICKEN_CALL",
+      "mode": "object_hour",
+      "input": "鸡象、来向、卯时",
+      "sensitivity": "时支→动爻",
+      "limit": "当/内与叙验分离"
+    },
+    {
+      "id": "C12_DEAD_BRANCH",
+      "mode": "object_hour",
+      "input": "枝象、来向、辰时",
+      "sensitivity": "时支→动爻",
+      "limit": "坠枝与后续伐树分离"
+    }
+  ],
+  "method_map": [
+    {
+      "id": "M01",
+      "method": "年月日时起例",
+      "role": "calendar_numeric"
+    },
+    {
+      "id": "M02",
+      "method": "物数占",
+      "role": "count_hour_version_specific"
+    },
+    {
+      "id": "M03",
+      "method": "声音次数占",
+      "role": "sound_hour_version_specific"
+    },
+    {
+      "id": "M04",
+      "method": "为人占语声/多语选择",
+      "role": "sequence_selection_not_time_numeric"
+    },
+    {
+      "id": "M05",
+      "method": "触外物/服色/取身",
+      "role": "simultaneous_observation_selection"
+    },
+    {
+      "id": "M06",
+      "method": "自己占",
+      "role": "branch_specific"
+    },
+    {
+      "id": "M07",
+      "method": "占单一运动物",
+      "role": "object_direction_hour"
+    },
+    {
+      "id": "M08",
+      "method": "动物初生/置买",
+      "role": "origin_anchor_and_granularity"
+    },
+    {
+      "id": "M09",
+      "method": "静物占",
+      "role": "origin_anchor_unresolved"
+    },
+    {
+      "id": "M10",
+      "method": "观梅/牡丹/枯枝等触发例",
+      "role": "trigger_not_target"
+    },
+    {
+      "id": "M11",
+      "method": "动静篇的起念与群动选择",
+      "role": "intent_selection"
+    },
+    {
+      "id": "M12",
+      "method": "向背",
+      "role": "relative_direction_interpretive"
+    },
+    {
+      "id": "M13",
+      "method": "静占",
+      "role": "seasonal_interpretation"
+    },
+    {
+      "id": "M14",
+      "method": "观物克应法/覆物辨识",
+      "role": "pre_post_chart_observation"
+    },
+    {
+      "id": "M15",
+      "method": "万物赋",
+      "role": "stage_observation"
+    },
+    {
+      "id": "M16",
+      "method": "十应",
+      "role": "separate_reference_roles"
+    },
+    {
+      "id": "M17",
+      "method": "克应之诀/应期",
+      "role": "response_time_only_unless_separate_cast_rule"
+    },
+    {
+      "id": "M18",
+      "method": "对象耐久与应期单位",
+      "role": "response_scale"
+    },
+    {
+      "id": "M19",
+      "method": "坐端与姿态迟速",
+      "role": "observer_direction_and_response_speed"
+    }
+  ],
+  "math": {
+    "residue": "r_n(x)=((x-1) mod n)+1，正余数1..n；余零取n；Δ为B-A。",
+    "calendar": "S=y+m+d; H=S+h; (r8(S),r8(H),r6(H)). U同值 iff ΔS≡0 mod8; L同值 iff ΔS+Δh≡0 mod8; 动爻同值 iff ΔS+Δh≡0 mod6; 三者同值 iff ΔS≡0 mod8 and ΔS+Δh≡0 mod24。",
+    "fixed_two_trigrams": "(r8(u),r8(l),r6(u+l+h))；u/l同值且相同原始上、下输入时，h相差6的倍数无法从结构辨识。不能跨法将该式赋给M02/03的一般单数起卦。",
+    "paired": "(r8(u),r8(l),r6(u+l))；无数值h。",
+    "changed": "初爻到上爻；三位以初爻为最低位，八卦1..8对应7,3,5,1,6,2,4,0；翻一爻得变卦。完整结构含动爻；变卦或本卦单独相同不能推出完整结构等价。",
+    "integer_tests": {
+      "calendar_deltas": 2783,
+      "fixed_hour_pairs": 144,
+      "domain_note": "ΔS=-60..60, Δh=-11..11用于整数同余恒等式检验，不是有效日历域全覆盖；fixed对h=1..12穷举。"
+    }
+  },
+  "layer_counterexamples": [
+    {
+      "id": "L1",
+      "change": "同UTC、同地点、同民用历日及观测时支，平气与定气产生不同节气标签",
+      "effect": "若仅用于月令/卦气/日应或应期，则起卦结构不变，解释或预测可能变；不必然改变农历月日。若某另行预注册方法明确以节气月映射取数，才可能改变S。",
+      "basis": "B1134只证历史历日标签与现代天文时刻不能互换，非实际占时重建。"
+    },
+    {
+      "id": "L2",
+      "change": "同一物理时刻因时间表示不同产生跨日标签",
+      "effect": "只在实际采用该历日数且输入改变时才影响S；天文合朔日不自动替换官颁历日。"
+    },
+    {
+      "id": "L3",
+      "change": "同一历日，时支候选分跨边界",
+      "effect": "时数参与的年月日时及固定两卦法按上式；时支不入数的声调两组法不改结构。"
+    },
+    {
+      "id": "L4",
+      "change": "只改变预测窗口或结果知悉时间",
+      "effect": "不得改原卦；须固定断语与评价，不能把目标时辰回填。"
+    }
+  ],
+  "trials": [
+    {
+      "id": "plum_hour",
+      "mode": "calendar",
+      "A": {
+        "input": [
+          5,
+          12,
+          17,
+          9
+        ],
+        "tuple": [
+          2,
+          3,
+          1
+        ],
+        "changed": [
+          2,
+          7
+        ]
+      },
+      "B": {
+        "input": [
+          5,
+          12,
+          17,
+          10
+        ],
+        "tuple": [
+          2,
+          4,
+          2
+        ],
+        "changed": [
+          2,
+          2
+        ]
+      },
+      "change": "仅时支数+1",
+      "diff": [
+        "lower",
+        "moving"
+      ],
+      "notes": "观梅锚点既有数值；B是假设，不是历史重建。"
+    },
+    {
+      "id": "plum_day",
+      "mode": "calendar",
+      "A": {
+        "input": [
+          5,
+          12,
+          17,
+          9
+        ],
+        "tuple": [
+          2,
+          3,
+          1
+        ],
+        "changed": [
+          2,
+          7
+        ]
+      },
+      "B": {
+        "input": [
+          5,
+          12,
+          18,
+          9
+        ],
+        "tuple": [
+          3,
+          4,
+          2
+        ],
+        "changed": [
+          3,
+          2
+        ]
+      },
+      "change": "仅历日数+1",
+      "diff": [
+        "upper",
+        "lower",
+        "moving"
+      ],
+      "notes": "不是将现代立春日期回填观梅；只检验日期数字扰动。"
+    },
+    {
+      "id": "peony_wrong_horizon",
+      "mode": "calendar",
+      "A": {
+        "input": [
+          6,
+          3,
+          16,
+          4
+        ],
+        "tuple": [
+          1,
+          5,
+          5
+        ],
+        "changed": [
+          3,
+          5
+        ]
+      },
+      "B": {
+        "input": [
+          6,
+          3,
+          16,
+          7
+        ],
+        "tuple": [
+          1,
+          8,
+          2
+        ],
+        "changed": [
+          1,
+          6
+        ]
+      },
+      "change": "错误将目标午时替换输入卯时",
+      "diff": [
+        "lower",
+        "moving"
+      ],
+      "notes": "负对照；B不得当真实起卦候选。"
+    },
+    {
+      "id": "knock_hour",
+      "mode": "sound_hour",
+      "A": {
+        "input": [
+          1,
+          5,
+          10
+        ],
+        "tuple": [
+          1,
+          5,
+          4
+        ],
+        "changed": [
+          5,
+          5
+        ]
+      },
+      "B": {
+        "input": [
+          1,
+          5,
+          11
+        ],
+        "tuple": [
+          1,
+          5,
+          5
+        ],
+        "changed": [
+          3,
+          5
+        ]
+      },
+      "change": "仅时数+1",
+      "diff": [
+        "moving"
+      ],
+      "notes": "两声数上下卦固定，不能把时数另作下卦。"
+    },
+    {
+      "id": "ox_hour",
+      "mode": "object_hour",
+      "A": {
+        "input": [
+          8,
+          6,
+          7
+        ],
+        "tuple": [
+          8,
+          6,
+          3
+        ],
+        "changed": [
+          8,
+          5
+        ]
+      },
+      "B": {
+        "input": [
+          8,
+          6,
+          8
+        ],
+        "tuple": [
+          8,
+          6,
+          4
+        ],
+        "changed": [
+          4,
+          6
+        ]
+      },
+      "change": "仅时数+1",
+      "diff": [
+        "moving"
+      ],
+      "notes": "物与来向不变；应期另计算。"
+    },
+    {
+      "id": "chicken_hour",
+      "mode": "object_hour",
+      "A": {
+        "input": [
+          5,
+          1,
+          4
+        ],
+        "tuple": [
+          5,
+          1,
+          4
+        ],
+        "changed": [
+          1,
+          1
+        ]
+      },
+      "B": {
+        "input": [
+          5,
+          1,
+          5
+        ],
+        "tuple": [
+          5,
+          1,
+          5
+        ],
+        "changed": [
+          7,
+          1
+        ]
+      },
+      "change": "仅时数+1",
+      "diff": [
+        "moving"
+      ],
+      "notes": "不解决当/内异文。"
+    },
+    {
+      "id": "branch_hour",
+      "mode": "object_hour",
+      "A": {
+        "input": [
+          3,
+          2,
+          5
+        ],
+        "tuple": [
+          3,
+          2,
+          4
+        ],
+        "changed": [
+          7,
+          2
+        ]
+      },
+      "B": {
+        "input": [
+          3,
+          2,
+          6
+        ],
+        "tuple": [
+          3,
+          2,
+          5
+        ],
+        "changed": [
+          1,
+          2
+        ]
+      },
+      "change": "仅时数+1",
+      "diff": [
+        "moving"
+      ],
+      "notes": "方位取数按既有复算。"
+    },
+    {
+      "id": "paired_no_time",
+      "mode": "paired",
+      "A": {
+        "input": [
+          8,
+          5
+        ],
+        "tuple": [
+          8,
+          5,
+          1
+        ],
+        "changed": [
+          8,
+          1
+        ]
+      },
+      "B": {
+        "input": [
+          8,
+          5
+        ],
+        "tuple": [
+          8,
+          5,
+          1
+        ],
+        "changed": [
+          8,
+          1
+        ]
+      },
+      "change": "外部时支、日历、节气标签改变但声调输入不变",
+      "diff": [],
+      "notes": "今日动静用两组声调；不是日历输入。"
+    },
+    {
+      "id": "hour_wrap",
+      "mode": "calendar",
+      "A": {
+        "input": [
+          5,
+          12,
+          17,
+          12
+        ],
+        "tuple": [
+          2,
+          6,
+          4
+        ],
+        "changed": [
+          6,
+          6
+        ]
+      },
+      "B": {
+        "input": [
+          5,
+          12,
+          17,
+          1
+        ],
+        "tuple": [
+          2,
+          3,
+          5
+        ],
+        "changed": [
+          4,
+          3
+        ]
+      },
+      "change": "亥→子但假定历日固定",
+      "diff": [
+        "lower",
+        "moving"
+      ],
+      "notes": "时支数差-11；另行处理日界及实际年月日。"
+    },
+    {
+      "id": "lunar_month_rollover",
+      "mode": "calendar",
+      "A": {
+        "input": [
+          5,
+          1,
+          29,
+          5
+        ],
+        "tuple": [
+          3,
+          8,
+          4
+        ],
+        "changed": [
+          7,
+          8
+        ]
+      },
+      "B": {
+        "input": [
+          5,
+          2,
+          1,
+          5
+        ],
+        "tuple": [
+          8,
+          5,
+          1
+        ],
+        "changed": [
+          8,
+          1
+        ]
+      },
+      "change": "合成29日小月结束",
+      "diff": [
+        "upper",
+        "lower",
+        "moving"
+      ],
+      "notes": "S差-27，不是简单+1；并非指定某历史日期。"
+    },
+    {
+      "id": "compensating_input",
+      "mode": "calendar",
+      "A": {
+        "input": [
+          5,
+          1,
+          1,
+          9
+        ],
+        "tuple": [
+          7,
+          8,
+          4
+        ],
+        "changed": [
+          3,
+          8
+        ]
+      },
+      "B": {
+        "input": [
+          5,
+          1,
+          9,
+          1
+        ],
+        "tuple": [
+          7,
+          8,
+          4
+        ],
+        "changed": [
+          3,
+          8
+        ]
+      },
+      "change": "S+8、h-8",
+      "diff": [],
+      "notes": "不同时间编码产生相同完整结构，不能据成卦判定参照候选。"
+    },
+    {
+      "id": "calendar_24_collision",
+      "mode": "calendar",
+      "A": {
+        "input": [
+          5,
+          1,
+          1,
+          3
+        ],
+        "tuple": [
+          7,
+          2,
+          4
+        ],
+        "changed": [
+          3,
+          2
+        ]
+      },
+      "B": {
+        "input": [
+          5,
+          1,
+          25,
+          3
+        ],
+        "tuple": [
+          7,
+          2,
+          4
+        ],
+        "changed": [
+          3,
+          2
+        ]
+      },
+      "change": "S+24",
+      "diff": [],
+      "notes": "输入相异而结构相同；不是同一事件的真实转换幅度。"
+    },
+    {
+      "id": "fixed_hour_6_collision",
+      "mode": "object_hour",
+      "A": {
+        "input": [
+          8,
+          6,
+          1
+        ],
+        "tuple": [
+          8,
+          6,
+          3
+        ],
+        "changed": [
+          8,
+          5
+        ]
+      },
+      "B": {
+        "input": [
+          8,
+          6,
+          7
+        ],
+        "tuple": [
+          8,
+          6,
+          3
+        ],
+        "changed": [
+          8,
+          5
+        ]
+      },
+      "change": "h+6",
+      "diff": [],
+      "notes": "上下卦固定时只观测模6。"
+    }
+  ],
+  "preregistration": {
+    "unit": "同一原始事件+同一问题+同一方法，事件/参与者重复需簇标记；不把同一事件多个候选当独立样本。",
+    "raw_fields": [
+      "raw UTC或带偏移原始时间、来源、精度/区间",
+      "事件与观察/问占/接收时间分别记录，地点/坐标及误差、历史历日原始文字",
+      "问题类型、目标事件定义、预定观察期、失访规则",
+      "方法分支、取数及边界政策、预先定义的候选转换、历日与节气参照",
+      "所有候选的输入、U/L/m、派生盘、解释标签、冻结时间及预测/评分；不采纳候选亦保留"
+    ],
+    "candidate_design": "同一个观测锚下分别比较民用标准钟面、地方平太阳时、地方真太阳时；另对事件/观察者/起念/对象起源锚分组测试，先固定一个因素再比较另一个。年界、月界、日界、历日政策独立指定。共同用同一原始记录、方法和预定解释流程，不按结果替换锚点。无法确定历史历日或坐标时标为不可计算，不补值。",
+    "inclusion": "连续登记所有符合预注册范围的事件，先根据输入是否跨边界判定结构差异并保留所有一致样本；不能按结果择例。时间区间跨边界且无法确定候选输出时保留输出集合或标不可辨识，不以区间中点伪造精度。",
+    "comparison": "分别计算输入差异、完整结构差异、解释标签差异、冻结预测差异。只在目标与冻结预测可区分时检验预测；同盘同断不提供该对照的胜负信息，但保留分母。可预先选唯一二元目标与固定观察窗，配对0/1命中比较；候选A/B均错或均对为平局，异向对用精确配对二项检验；报告全样本命中、差值及区间、可区分率、缺失率和每类计数。多候选需预定主比较及多重检验处理；概率预测用预定严格评分，不与二元命中混用。重复占者或关联事件按簇作推断，不能假定全独立。",
+    "controls": "同一解释者/固定流程、盲化候选标签与已知结果；在结构不同但冻结预测相同时标记预测不可辨识；保留事前基线（例如固定类别频率或无额外预测信息），不以两种候选之间微小差别替代对基线的检验。",
+    "stop": "事先冻结样本量/招募期限、目标最小有意义差值与可区分样本最低数；依独立预试或保守功效设计确定，不按中途胜负变更。若有效差分样本不足、误差覆盖候选边界、预测相同、历史锚缺失或无法独立记录结果，则报告未辨识而不是接受等效或选最灵；若需要继续，另建事先限定的新试验。",
+    "limits": "设计提案未招募、未预注册实际试验、未产生真实预测或样本；不决定真太阳时优劣。"
+  },
+  "ledger": {
+    "new_sources": 0,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 0,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2862,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    {
+      "id": "T01",
+      "name": "sha256_known_vector",
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "name": "pinned_state_and_prior",
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "name": "B960_plum",
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "name": "B960_peony",
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "name": "B960_knock",
+      "pass": true
+    },
+    {
+      "id": "T06",
+      "name": "B960_ask",
+      "pass": true
+    },
+    {
+      "id": "T07",
+      "name": "B960_old",
+      "pass": true
+    },
+    {
+      "id": "T08",
+      "name": "B960_boy",
+      "pass": true
+    },
+    {
+      "id": "T09",
+      "name": "B960_ox",
+      "pass": true
+    },
+    {
+      "id": "T10",
+      "name": "B960_chicken",
+      "pass": true
+    },
+    {
+      "id": "T11",
+      "name": "B960_branch",
+      "pass": true
+    },
+    {
+      "id": "T12",
+      "name": "plum_hour",
+      "pass": true
+    },
+    {
+      "id": "T13",
+      "name": "plum_day",
+      "pass": true
+    },
+    {
+      "id": "T14",
+      "name": "peony_wrong_horizon",
+      "pass": true
+    },
+    {
+      "id": "T15",
+      "name": "knock_hour",
+      "pass": true
+    },
+    {
+      "id": "T16",
+      "name": "ox_hour",
+      "pass": true
+    },
+    {
+      "id": "T17",
+      "name": "chicken_hour",
+      "pass": true
+    },
+    {
+      "id": "T18",
+      "name": "branch_hour",
+      "pass": true
+    },
+    {
+      "id": "T19",
+      "name": "paired_no_time",
+      "pass": true
+    },
+    {
+      "id": "T20",
+      "name": "hour_wrap",
+      "pass": true
+    },
+    {
+      "id": "T21",
+      "name": "lunar_month_rollover",
+      "pass": true
+    },
+    {
+      "id": "T22",
+      "name": "compensating_input",
+      "pass": true
+    },
+    {
+      "id": "T23",
+      "name": "calendar_24_collision",
+      "pass": true
+    },
+    {
+      "id": "T24",
+      "name": "fixed_hour_6_collision",
+      "pass": true
+    },
+    {
+      "id": "T25",
+      "name": "integer_delta_calendar_equivalence",
+      "pass": true
+    },
+    {
+      "id": "T26",
+      "name": "hour_pair_fixed_equivalence",
+      "pass": true
+    },
+    {
+      "id": "T27",
+      "name": "case_coverage",
+      "pass": true
+    },
+    {
+      "id": "T28",
+      "name": "method_coverage",
+      "pass": true
+    },
+    {
+      "id": "T29",
+      "name": "new_paths",
+      "pass": true
+    }
+  ],
+  "verification": "实际执行29项JS断言；9个原路径与13组条件对照、2927组同余条件；新HEAD CI待验。既有见证引用不算本轮新图验。"
+}
