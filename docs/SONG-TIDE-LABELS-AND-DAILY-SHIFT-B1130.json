@@ -1,0 +1,384 @@
+{
+  "schema": "MH-SONG-TIDE-LABELS-AND-DAILY-SHIFT-B1130-V1",
+  "batch": "B1130",
+  "date": "2026-12-29",
+  "parent_batch": "B1129",
+  "title": "宋代潮候标签与每日时移：独立时间对照及联合假设反证",
+  "baseline": {
+    "head": "951d97b2f79bbf3eb8d998c42013247176c11f8a",
+    "tree": "dabeae36809e5273132487eeae63c8d8eb9ae0cd",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52491949671,
+    "recovery_job": 162392044656,
+    "recovery": "同HEAD远端R5启动及transition PASS；本地git DNS不可达，采用远端实际回执及定向数据层核验"
+  },
+  "summary": "B1130 跨学科独立时间对照：《宝庆四明志》卷四叙水15组朔望配日初正末潮候；《西溪丛语》卷上海潮碑及鲁西奇2024论文第10页原图。分开周期性潮候表、观测自述与原始日志；同书录文非独立传本。等三段40分钟假设下105对约束交集(40,45)分钟/日，与百刻百分53.568及96刻百分55.8不相容；只否证联合模型，不定历史钟制、地理潮相、梅花取时。国图宋刻本定位成功，实见物理29卷三驿铺非目标页，32–34不可达；目标原页仍欠。新增4来源，Q0064/0065保持开放，软件冻结。",
+  "next": "B1131 续P0历史时间锚：优先取得《宝庆四明志》国图善本12360第二册卷四叙水目标原页及《海潮论》传本，查明潮候表地理参照、初正末具体语义和刻分制度，保留多模型；若入口仍不可达，转定向核宋代潮候实录与制度性漏刻报时的区分，并追查《青箱杂记》燕肃莲花漏和《事林广记》刻漏制度原页。不得把拟合潮候视作梅花效验，MH-S-2835欠页继续保留；软件冻结。",
+  "prior": [
+    "docs/KOREAN-BACKUP-CASTING-CROSSWITNESS-B1129.json",
+    "B1050–B1053 宋漏及日出入时标研究",
+    "B1123 朝鲜报时",
+    "B1124–B1126 历日参照"
+  ],
+  "evidence": [
+    {
+      "source_id": "MH-S-2836",
+      "locator": "turn993406view0 L146–156；turn237660view0 L155–179；识典同书录文 https://www.shidianguji.com/zh/book/SK0982a/chapter/1l8zdd4ww3or3 turn237660view1 L21–51",
+      "assessment": "引燕肃潮论后列15组日期，每组两日相差15，昼夜两个潮平标签相差六支。初七由寅正跳卯初，无寅末行；十三日已/巳形暂按巳读并留异体。表无逐次观测日期、地点和分钟刻度。两录文仅互核，不算独立原件或独立观测。"
+    },
+    {
+      "source_id": "MH-S-2837",
+      "locator": "turn993406view1 L113–117，旧于会稽得一石碑段",
+      "assessment": "姚宽自述不知碑作者，录文有求之刻漏、十年用心及大尽三刻七十二分、小尽三刻七十三分半等。四明志归燕肃，需再校传本及归属；不把叙述当十年逐日原始观测数据。"
+    },
+    {
+      "source_id": "MH-S-2838",
+      "locator": "turn237660view2 L105–111；turn237660view4 PDF零基5、印刷第10页实际图；零基7截图未获",
+      "assessment": "作者以一日96刻、每刻100分解潮论，每日55分48秒；脚注另引百刻每刻60分制度，解释实践96刻为作者观点。本文只用为竞争换算假设，不能据其现代北京时间回代确证宋代实际时界。"
+    },
+    {
+      "source_id": "MH-S-2839",
+      "locator": "turn585796view0 L108、127–154、178；善本12360，58物理页；turn905783view0 物理29实际预览（驿铺，非潮候）；turn310492view0/1/2物理32/33/34访问失败；turn993406view2原PDF失败",
+      "assessment": "目录载宋刻本卷三、四；目标叙水尚未定位到可读图，既有可访问物理29非目标，因此不计潮候原页覆盖或新独立证实谱系。"
+    }
+  ],
+  "findings": [
+    "表列重复15日标签，是候潮规律表而非具有逐次日期地点钟器读数的原始观测日志。‘平’依语境为潮平，不是第四时间段，更不能解作平太阳时。",
+    "燕肃潮论与姚宽所录会稽碑有近似文字；归属、地点、观测链均未完成独立核定。海潮相位受当地水域条件影响，不把不同地区潮候统一。",
+    "宋刻本目录与非目标页实际预览不等于目标原页。现代论文印刷第10页实际截图只验证作者论述，不证所引宋代实物。",
+    "只在等三段、固定每日增量、连续不另绕周、同一相位的联合假设下得到反例；不可据此判古人时正起点、日长、刻分换算、梅花起卦时基或古人错误。"
+  ],
+  "synthetic": {
+    "rows": [
+      {
+        "dates": [
+          1,
+          16
+        ],
+        "first": "子末",
+        "second": "午末",
+        "bin": 2
+      },
+      {
+        "dates": [
+          2,
+          17
+        ],
+        "first": "丑初",
+        "second": "未初",
+        "bin": 3
+      },
+      {
+        "dates": [
+          3,
+          18
+        ],
+        "first": "丑正",
+        "second": "未正",
+        "bin": 4
+      },
+      {
+        "dates": [
+          4,
+          19
+        ],
+        "first": "丑末",
+        "second": "未末",
+        "bin": 5
+      },
+      {
+        "dates": [
+          5,
+          20
+        ],
+        "first": "寅初",
+        "second": "申初",
+        "bin": 6
+      },
+      {
+        "dates": [
+          6,
+          21
+        ],
+        "first": "寅正",
+        "second": "申正",
+        "bin": 7
+      },
+      {
+        "dates": [
+          7,
+          22
+        ],
+        "first": "卯初",
+        "second": "酉初",
+        "bin": 9
+      },
+      {
+        "dates": [
+          8,
+          23
+        ],
+        "first": "卯正",
+        "second": "酉正",
+        "bin": 10
+      },
+      {
+        "dates": [
+          9,
+          24
+        ],
+        "first": "卯末",
+        "second": "酉末",
+        "bin": 11
+      },
+      {
+        "dates": [
+          10,
+          25
+        ],
+        "first": "辰初",
+        "second": "戌初",
+        "bin": 12
+      },
+      {
+        "dates": [
+          11,
+          26
+        ],
+        "first": "辰正",
+        "second": "戌正",
+        "bin": 13
+      },
+      {
+        "dates": [
+          12,
+          27
+        ],
+        "first": "辰末",
+        "second": "戌末",
+        "bin": 14
+      },
+      {
+        "dates": [
+          13,
+          28
+        ],
+        "first": "巳初",
+        "second": "亥初",
+        "bin": 15
+      },
+      {
+        "dates": [
+          14,
+          29
+        ],
+        "first": "巳正",
+        "second": "亥正",
+        "bin": 16
+      },
+      {
+        "dates": [
+          15,
+          30
+        ],
+        "first": "巳末",
+        "second": "亥末",
+        "bin": 17
+      }
+    ],
+    "normalization": "初正末等宽40分钟是人工候选；十三日已初规范化作巳初，保留录文形。仅初一至十五首潮序列；第二潮相差六支，十六至三十日复用标签，不当独立观测。",
+    "model": "t_i=phi+i*d, 40*b_i<=t_i<40*(b_i+1), i=0..14。任意i<j要求40*(b_j-b_i-1)/(j-i)<d<40*(b_j-b_i+1)/(j-i)。全对约束等价于共同phi区间非空。",
+    "pair_constraints": 105,
+    "lower": 40,
+    "upper": 45,
+    "lower_witness_days": [
+      1,
+      7
+    ],
+    "upper_witness_days": [
+      7,
+      15
+    ],
+    "feasible_daily_shift_min": "(40,45)",
+    "witness_daily_shift_min": 42,
+    "witness_phi_min_interval": [
+      108,
+      110
+    ],
+    "daily_candidates": [
+      {
+        "day_ke": 100,
+        "fen_per_ke": 100,
+        "shift_min": 53.568000000000005,
+        "feasible": false
+      },
+      {
+        "day_ke": 96,
+        "fen_per_ke": 100,
+        "shift_min": 55.800000000000004,
+        "feasible": false
+      }
+    ],
+    "endpoint_diff_min": "(560,640)",
+    "endpoint_daily_models": [
+      749.9520000000001,
+      781.2
+    ],
+    "limit": "百刻60分下72分不是规范化余数，不自动套入；真实潮相、时标、段宽未知；模型不是历史校时实证。"
+  },
+  "entries": [
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/SONG-TIDE-LABELS-AND-DAILY-SHIFT-B1130.json",
+      "id": "MH-S-2836",
+      "kind": "historical_text_transcription",
+      "title": "《寶慶四明志》（四庫全書本）卷四·叙水",
+      "url": "https://zh.wikisource.org/zh-hans/寶慶四明志_(四庫全書本)/卷04",
+      "locator": "turn993406view0 L146–156；turn237660view0 L155–179；识典同书录文 https://www.shidianguji.com/zh/book/SK0982a/chapter/1l8zdd4ww3or3 turn237660view1 L21–51",
+      "assessment": "引燕肃潮论后列15组日期，每组两日相差15，昼夜两个潮平标签相差六支。初七由寅正跳卯初，无寅末行；十三日已/巳形暂按巳读并留异体。表无逐次观测日期、地点和分钟刻度。两录文仅互核，不算独立原件或独立观测。",
+      "access_level": "text_read",
+      "image_verified": false
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/SONG-TIDE-LABELS-AND-DAILY-SHIFT-B1130.json",
+      "id": "MH-S-2837",
+      "kind": "historical_text_transcription",
+      "title": "《西溪樷語》（四庫全書本）卷上·會稽海潮碑錄文",
+      "url": "https://zh.wikisource.org/zh-hans/西溪樷語_(四庫全書本)/卷上",
+      "locator": "turn993406view1 L113–117，旧于会稽得一石碑段",
+      "assessment": "姚宽自述不知碑作者，录文有求之刻漏、十年用心及大尽三刻七十二分、小尽三刻七十三分半等。四明志归燕肃，需再校传本及归属；不把叙述当十年逐日原始观测数据。",
+      "access_level": "text_read",
+      "image_verified": false
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/SONG-TIDE-LABELS-AND-DAILY-SHIFT-B1130.json",
+      "id": "MH-S-2838",
+      "kind": "modern_research",
+      "title": "鲁西奇《宋代对海潮的认识与利用》，《中国社会科学院大学学报》2024年第6期",
+      "url": "https://xbbjb.ucass.edu.cn/__local/2/C3/74/BD3466BD240370F317B785E318B_D103A609_144168.pdf",
+      "locator": "turn237660view2 L105–111；turn237660view4 PDF零基5、印刷第10页实际图；零基7截图未获",
+      "assessment": "作者以一日96刻、每刻100分解潮论，每日55分48秒；脚注另引百刻每刻60分制度，解释实践96刻为作者观点。本文只用为竞争换算假设，不能据其现代北京时间回代确证宋代实际时界。",
+      "access_level": "page_read",
+      "image_verified": true
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/SONG-TIDE-LABELS-AND-DAILY-SHIFT-B1130.json",
+      "id": "MH-S-2839",
+      "kind": "library_catalog",
+      "title": "中国国家图书馆藏宋刻本《四明志 寶慶 二十一卷》第2册，数字古籍412004000602（Commons备份）",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000602-401922_四明志_寶慶_二十一卷_第2冊.pdf",
+      "locator": "turn585796view0 L108、127–154、178；善本12360，58物理页；turn905783view0 物理29实际预览（驿铺，非潮候）；turn310492view0/1/2物理32/33/34访问失败；turn993406view2原PDF失败",
+      "assessment": "目录载宋刻本卷三、四；目标叙水尚未定位到可读图，既有可访问物理29非目标，因此不计潮候原页覆盖或新独立证实谱系。",
+      "access_level": "catalog_and_description_read",
+      "image_verified": false
+    }
+  ],
+  "question_updates": [
+    {
+      "id": "MH-Q-0064",
+      "progress": "B1130 宋代潮候表独立时间对照，证实初正末文字标签与朔望日期成对记录；无地点精确潮相、钟器校准与实际时刻。等三段假设下固定日移53.568/55.8分钟均不能拟合全表；不能裁地方平/真太阳时、标准时、起卦事件。保持开放。"
+    },
+    {
+      "id": "MH-Q-0065",
+      "progress": "B1130 四明志潮候初正末与百刻/96刻百分候选分离；现代研究页10脚注的百刻60分和实践96刻100分之别为研究意见。105对约束只否证等三段+固定日移联合模型，不证宋制度时正位置或普遍民间实践；原书目标页待核。保持开放。"
+    }
+  ],
+  "ledger": {
+    "new_sources": 4,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 2,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2839,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    {
+      "id": "T01",
+      "name": "sha256_known_vector",
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "name": "previous_audit_bytes",
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "name": "previous_active_text",
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "name": "source_ids_new",
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "name": "source_urls_new",
+      "pass": true
+    },
+    {
+      "id": "T06",
+      "name": "15_paired_lunar_dates",
+      "pass": true
+    },
+    {
+      "id": "T07",
+      "name": "opposite_branch_same_part",
+      "pass": true
+    },
+    {
+      "id": "T08",
+      "name": "one_two_bin_step",
+      "pass": true
+    },
+    {
+      "id": "T09",
+      "name": "pairwise_intersection",
+      "pass": true
+    },
+    {
+      "id": "T10",
+      "name": "phase_witness_and_boundaries",
+      "pass": true
+    },
+    {
+      "id": "T11",
+      "name": "daily_shift_candidates_incompatible",
+      "pass": true
+    },
+    {
+      "id": "T12",
+      "name": "endpoints",
+      "pass": true
+    },
+    {
+      "id": "T13",
+      "name": "questions_remain_open",
+      "pass": true
+    },
+    {
+      "id": "T14",
+      "name": "new_paths",
+      "pass": true
+    }
+  ],
+  "verification": "14项JS实际检查；现代论文1幅目标页原图，宋刻本1幅非目标页原图，历史目标原页0；未全库语义验收，新HEAD CI待验。"
+}
