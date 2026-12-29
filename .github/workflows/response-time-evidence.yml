@@ -157,3 +157,5 @@ jobs:
         run: python3 scripts/audit-absence-of-generation-b1114.py
       - name: Check B1115 masked six-character casting and Kun readings
         run: python3 scripts/audit-kun-alone-b1115.py
+      - name: Check B1116 parallel syntax and the target of a gloss
+        run: python3 scripts/audit-reciprocal-giving-b1116.py
