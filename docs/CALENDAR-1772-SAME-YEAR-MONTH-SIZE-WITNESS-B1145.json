@@ -1,0 +1,230 @@
+{
+  "schema": "MH-CALENDAR-1772-SAME-YEAR-MONTH-SIZE-WITNESS-V1",
+  "batch": "B1145",
+  "date": "2026-12-29",
+  "parent_batch": "B1144",
+  "title": "1772同年历本前六个月大小：转载实图与馆解的有限对照",
+  "baseline": {
+    "head": "76e5cf180f334b11b24e7a544ce0e3d5906af1aa",
+    "tree": "d8a6b07489acd52fc765c97d5f01fa1eb3fb3dfd",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52541493179,
+    "recovery": "同HEAD远端Exact-head context recovery workflow success；未本地执行，未重取job日志。"
+  },
+  "summary": "B1145取得1772朝鲜观象监日课历高宫2894-1卷首第三方转载实图（博物馆藏品编号与馆解交叉定位）；前六个月小大小序29/30/30/29/30/29，和同年清历奎中3500馆解逐项一致，177日。实图可见朱印、页上手写，未细释，不计新增独立实物。清本原页、朝鲜后半年及两本日序/节气时刻仍缺；1759纠历双本亦待核。新增转载定位来源1、更新旧源1及两问题，实图新增1，四P0开放，不增规则或效验、软件冻结。",
+  "next": "B1146：延续Q0066/Q0064，优先奎中3500原单历张/同月历面及高宫2894-1后半年和明确日课手记；官网M/F PDF入口可定位但动态链接未取，尝试馆方可用的公开原页路径，不规避限制。以B1145前六个月匹配作有限部分对照，不将馆解冒充双本实图；另循1759 NCL-06348、英祖纠历及已知同年清历与地方日记。原图仍难达则转有明确纪日的当地日记/题记，保留B0939/B0940及N26/40/94未核缺口。四P0不关闭，软件不改。",
+  "prior": {
+    "B1144": "docs/CALENDAR-ARTIFACT-PROVENANCE-AND-ANNOTATION-B1144.json",
+    "source_ids": [
+      "MH-S-2878",
+      "MH-S-2879"
+    ]
+  },
+  "sources": [
+    {
+      "id": "MH-S-2882",
+      "title": "国立古宫博物馆藏1772年《时宪书》高宫2894-1卷首照片（第三方转载）",
+      "url": "https://dalmondgom.com/wp-content/uploads/2026/11/dongji-siheonseo-1772-seal.webp",
+      "locator": "turn481268view0；转载说明 turn100080view3 L44–45；馆方 turn883602view1 L268–289",
+      "assessment": "实际浏览转载照片：左叶大清乾隆三十七年岁次壬辰时宪书、正月小二月大三月大四月小五月大六月小、朱印及上部密集手书；右叶空白。右下图注고궁2894-1。馆方著录观象监印及朝廷日课记录；印文与手记逐字未核。照片来源为转载，非馆方服务器直接图验；馆方图链turn481268view1未获。仅同一馆藏对象补证，不另计独立实物或梅花见证。",
+      "kind": "institutional_object_image_reproduction",
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/CALENDAR-1772-SAME-YEAR-MONTH-SIZE-WITNESS-B1145.json",
+      "access_level": "dated_object_image_viewed",
+      "image_verified": true
+    }
+  ],
+  "image_evidence": {
+    "source_id": "MH-S-2882",
+    "object": "고궁2894-1",
+    "receipt": "turn481268view0",
+    "access": "actual_third_party_reproduction_image",
+    "page": "卷首单历张左叶、右叶空白",
+    "observed": [
+      "大清乾隆三十七年岁次壬辰时宪书",
+      "正月小",
+      "二月大",
+      "三月大",
+      "四月小",
+      "五月大",
+      "六月小",
+      "朱印",
+      "上部手书"
+    ],
+    "official_catalog": "turn883602view1 L268–289",
+    "repost_attribution": "turn100080view3 L44–45",
+    "official_image_attempt": "turn481268view1 unavailable",
+    "limits": "未释印文、手书及各节气数字；不核后半年；只链接不复制"
+  },
+  "comparison": {
+    "qing_source": "MH-S-2878",
+    "qing_receipt": "turn856001view0 L284–291",
+    "qing_access": "institutional_catalog_transcription_not_original_page",
+    "joseon_source": "MH-S-2882",
+    "joseon_access": "actual_reproduction",
+    "rows": [
+      {
+        "month": 1,
+        "qing_catalog_days": 29,
+        "joseon_image_days": 29,
+        "match": true
+      },
+      {
+        "month": 2,
+        "qing_catalog_days": 30,
+        "joseon_image_days": 30,
+        "match": true
+      },
+      {
+        "month": 3,
+        "qing_catalog_days": 30,
+        "joseon_image_days": 30,
+        "match": true
+      },
+      {
+        "month": 4,
+        "qing_catalog_days": 29,
+        "joseon_image_days": 29,
+        "match": true
+      },
+      {
+        "month": 5,
+        "qing_catalog_days": 30,
+        "joseon_image_days": 30,
+        "match": true
+      },
+      {
+        "month": 6,
+        "qing_catalog_days": 29,
+        "joseon_image_days": 29,
+        "match": true
+      }
+    ],
+    "first_six_days": 177,
+    "qing_catalog_full_year_days": 354,
+    "interpretation": "仅月份长短一致，不证明对应朔日干支、绝对日期或节气时刻一致；无起卦实际用时或效验。"
+  },
+  "access_limits": [
+    "馆方原图不可达；转载照片与馆目相互定位但非独立来源物件。",
+    "清历动态M/F PDF按钮未取得原页（turn100080view2 L469–475）；未作双本原图完整比对。",
+    "1759官方原录及双本、N26/40/94仍缺。"
+  ],
+  "question_updates": [
+    {
+      "id": "MH-Q-0064",
+      "source_add": [
+        "MH-S-2882"
+      ],
+      "progress": "B1145取得1772朝鲜高宫2894-1卷首转载实图：印历正月小、二月大、三月大、四月小、五月大、六月小，与奎中3500馆解所列同年清历前六个月逐项相同，均177日。馆方原始图片链接未达；照片与馆目同对象，不另计独立实物。清本单历张、朝鲜后半年、双本朔日干支与节气时刻、手记释读未完成。不能从大小序推出起卦采用的地方时或历日政策。"
+    },
+    {
+      "id": "MH-Q-0066",
+      "source_add": [
+        "MH-S-2882"
+      ],
+      "progress": "B1145取得1772朝鲜高宫2894-1卷首转载实图：印历正月小、二月大、三月大、四月小、五月大、六月小，与奎中3500馆解所列同年清历前六个月逐项相同，均177日。馆方原始图片链接未达；照片与馆目同对象，不另计独立实物。清本单历张、朝鲜后半年、双本朔日干支与节气时刻、手记释读未完成。不能从大小序推出起卦采用的地方时或历日政策。"
+    }
+  ],
+  "ledger": {
+    "new_sources": 1,
+    "updated_sources": 1,
+    "new_questions": 0,
+    "updated_questions": 2,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 1,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2882,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    {
+      "id": "T01",
+      "name": "sha256_known_vector",
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "name": "prior_active_hash",
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "name": "prior_audit_hash",
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "name": "prior_batch",
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "name": "new_source_identity",
+      "pass": true
+    },
+    {
+      "id": "T06",
+      "name": "existing_source_binding",
+      "pass": true
+    },
+    {
+      "id": "T07",
+      "name": "six_month_match",
+      "pass": true
+    },
+    {
+      "id": "T08",
+      "name": "first_six_day_sum",
+      "pass": true
+    },
+    {
+      "id": "T09",
+      "name": "qing_catalog_year_sum",
+      "pass": true
+    },
+    {
+      "id": "T10",
+      "name": "question_MH-Q-0064",
+      "pass": true
+    },
+    {
+      "id": "T11",
+      "name": "question_MH-Q-0066",
+      "pass": true
+    },
+    {
+      "id": "T12",
+      "name": "P0_open",
+      "pass": true
+    },
+    {
+      "id": "T13",
+      "name": "source_count",
+      "pass": true
+    },
+    {
+      "id": "T14",
+      "name": "open_count",
+      "pass": true
+    },
+    {
+      "id": "T15",
+      "name": "new_paths",
+      "pass": true
+    },
+    {
+      "id": "T16",
+      "name": "no_new_rules_or_prediction",
+      "pass": true
+    }
+  ],
+  "verification": "16项实际JS链、数量、绑定和前六月大小比对；1张转载实图。未核完整历本；提交后CI另验。"
+}

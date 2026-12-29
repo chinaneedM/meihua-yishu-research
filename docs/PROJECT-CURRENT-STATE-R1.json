@@ -2700,9 +2700,11 @@
     "docs/CALENDAR-DISTRIBUTION-CORRECTION-AND-USE-B1143.json",
     "docs/batches/B1143-CALENDAR-DISTRIBUTION-CORRECTION-AND-USE.md",
     "docs/CALENDAR-ARTIFACT-PROVENANCE-AND-ANNOTATION-B1144.json",
-    "docs/batches/B1144-CALENDAR-ARTIFACT-PROVENANCE-AND-ANNOTATION.md"
+    "docs/batches/B1144-CALENDAR-ARTIFACT-PROVENANCE-AND-ANNOTATION.md",
+    "docs/CALENDAR-1772-SAME-YEAR-MONTH-SIZE-WITNESS-B1145.json",
+    "docs/batches/B1145-CALENDAR-1772-SAME-YEAR-MONTH-SIZE-WITNESS.md"
   ],
-  "next": "B1144核1772清版历书奎中3500解题及两层封面实图（中国钦天监刊、朝鲜后加外装），定位朝鲜观象监1772日课历同年候选及1779印历日记馆解，区分制历地、藏地、书名、版次与实际手记；1759 NCL-06348仅目录，朝鲜纠历官方原录、改前后双本及同月原页未得。并发去重补N17、18、20、96，累计41正文+2图式+1封面；初生、初置买、观察事件与方位输入分层，末张为图式仍无可定1642的抄记。新增4来源（1目录线索、2馆解、1馆解附实图），更新2来源及4问题；新证据页6（N4、历本封面2），四P0开放，无新增规则/效验，软件冻结。 B1145：继续Q0066/Q0064，从B1144已定位的奎中3500（1772清历）与古宫2894内1772朝鲜历，优先取得单历张、同月月历及明确同册日课手记，逐列记月大小/朔日、时刻表参照及题签/印记，避免把馆解月大小或后加外装当原页。另保留1759 NCL-06348及英祖改历双本线索；若有限合法访问仍失败，转明清中国同年历本+有明确纪日的当地日记或题记，复用B0939/B0940而不重复计乡城异岁。N26/40/94及其余未读页定向补核，目录1642不升证。四P0保持开放，不扩无辨识力模拟，不改生产软件。",
+  "next": "B1145取得1772朝鲜观象监日课历高宫2894-1卷首第三方转载实图（博物馆藏品编号与馆解交叉定位）；前六个月小大小序29/30/30/29/30/29，和同年清历奎中3500馆解逐项一致，177日。实图可见朱印、页上手写，未细释，不计新增独立实物。清本原页、朝鲜后半年及两本日序/节气时刻仍缺；1759纠历双本亦待核。新增转载定位来源1、更新旧源1及两问题，实图新增1，四P0开放，不增规则或效验、软件冻结。 B1146：延续Q0066/Q0064，优先奎中3500原单历张/同月历面及高宫2894-1后半年和明确日课手记；官网M/F PDF入口可定位但动态链接未取，尝试馆方可用的公开原页路径，不规避限制。以B1145前六个月匹配作有限部分对照，不将馆解冒充双本实图；另循1759 NCL-06348、英祖纠历及已知同年清历与地方日记。原图仍难达则转有明确纪日的当地日记/题记，保留B0939/B0940及N26/40/94未核缺口。四P0不关闭，软件不改。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2788,26 +2790,26 @@
     }
   },
   "last_batch": {
-    "id": "B1144",
-    "kind": "calendar_artifact_provenance_and_annotation",
-    "public_audit": "docs/CALENDAR-ARTIFACT-PROVENANCE-AND-ANNOTATION-B1144.json",
-    "new_sources": 4,
-    "updated_sources": 2,
+    "id": "B1145",
+    "kind": "calendar_1772_same_year_month_size_witness",
+    "public_audit": "docs/CALENDAR-1772-SAME-YEAR-MONTH-SIZE-WITNESS-B1145.json",
+    "new_sources": 1,
+    "updated_sources": 1,
     "new_questions": 0,
-    "updated_questions": 4,
+    "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 6,
+    "new_page_coverage": 1,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2881,
+    "source_count_after": 2882,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 17,
-    "ci": "Pending exact push; 17 JS checks; 4 N PDF pages + 2 calendar cover images; no predictive results."
+    "validation_checks": 16,
+    "ci": "Pending exact push; 16 JS checks; 1 reproduced calendar image; no predictive results."
   },
   "execution_policy": {
     "version": "R1",
@@ -4999,6 +5001,12 @@
         "audit": "docs/CALENDAR-ARTIFACT-PROVENANCE-AND-ANNOTATION-B1144.json",
         "active_sha256": "f324c455b731a080b3728f50d2b178efb7b5da1d6aa2585263099e04449d18a4",
         "audit_sha256": "f2174af6bcc2ddc9da46b858ee45103a40a957c2317087e09fab1f83609148d3"
+      },
+      {
+        "batch": "B1145",
+        "audit": "docs/CALENDAR-1772-SAME-YEAR-MONTH-SIZE-WITNESS-B1145.json",
+        "active_sha256": "ba5d2a0fff39fed5b8b9447787b708b5ed4ad70deb47fefb3a655dfc35b2434f",
+        "audit_sha256": "36851ca6adcef4f39e29af382f97bdce56802c798f2b6fed3071733b93f9fe7b"
       }
     ]
   },
@@ -5107,5 +5115,6 @@
   "progress_B1141": "B1141 MH-S-2835实获8张新书影（物理36–39、41–42、93、95；7文字+1图式），累计37文字+1图式+1封面。牛21余3、鸡10余4、枯枝10余4，与B1082 W/H/K旧原页记录一致；日干支叙事标签不入三例明算，於方为发生位置而非朝向，风鸟候象与声数另分域。95图非已核抄记；17/18/20/26/40/94/96访问失败，1642仍目录级。四P0开放，不增独立谱系、规则或效验，软件冻结。",
   "progress_B1142": "B1142核明代李年《松江府壶漏记略》在方岳贡府志、清重修、嘉庆志、古今图书集成及扫描提取层五入口（同一事件）。成化戊戌1478记王侯察钟鼓误差、旧铜壶废弛后焚香受燥湿风势影响、复造器具及公众观览，不能由制度倒推地方守时报时实况。诸录文八刻二分/六十秒(杪)，提取八刻二十分；百刻/十二时=8又1/3刻，若每刻60细分则余20，不以合理性裁原字、单位。目标截图失败，原页0；新增5来源、更新Q0064/0065，四P0开放，效验0、软件冻结。",
   "progress_B1143": "B1143核《大明会典》卷103地方刊历及嘉靖七年分配、清末Hoang 1904制度记述的学术转引、朝鲜英祖三十四年戊寅十二月二十九日《承政院日记》改历纠错与家庭历书持有记录。区分中央算制、模板、地方翻印、刊误更正、实际取得和使用；官历同源不保证每份副本同版或每户已更新，朝鲜差一日导致两月大小之异不归因于经度。并发去重补MH-S-2835物理43听声音占1正文页，累计38正文+1图式+1封面。新增3来源、更新4问题，四P0开放；新规则/实证效验0、软件冻结。",
-  "progress_B1144": "B1144核1772清版历书奎中3500解题及两层封面实图（中国钦天监刊、朝鲜后加外装），定位朝鲜观象监1772日课历同年候选及1779印历日记馆解，区分制历地、藏地、书名、版次与实际手记；1759 NCL-06348仅目录，朝鲜纠历官方原录、改前后双本及同月原页未得。并发去重补N17、18、20、96，累计41正文+2图式+1封面；初生、初置买、观察事件与方位输入分层，末张为图式仍无可定1642的抄记。新增4来源（1目录线索、2馆解、1馆解附实图），更新2来源及4问题；新证据页6（N4、历本封面2），四P0开放，无新增规则/效验，软件冻结。"
+  "progress_B1144": "B1144核1772清版历书奎中3500解题及两层封面实图（中国钦天监刊、朝鲜后加外装），定位朝鲜观象监1772日课历同年候选及1779印历日记馆解，区分制历地、藏地、书名、版次与实际手记；1759 NCL-06348仅目录，朝鲜纠历官方原录、改前后双本及同月原页未得。并发去重补N17、18、20、96，累计41正文+2图式+1封面；初生、初置买、观察事件与方位输入分层，末张为图式仍无可定1642的抄记。新增4来源（1目录线索、2馆解、1馆解附实图），更新2来源及4问题；新证据页6（N4、历本封面2），四P0开放，无新增规则/效验，软件冻结。",
+  "progress_B1145": "B1145取得1772朝鲜观象监日课历高宫2894-1卷首第三方转载实图（博物馆藏品编号与馆解交叉定位）；前六个月小大小序29/30/30/29/30/29，和同年清历奎中3500馆解逐项一致，177日。实图可见朱印、页上手写，未细释，不计新增独立实物。清本原页、朝鲜后半年及两本日序/节气时刻仍缺；1759纠历双本亦待核。新增转载定位来源1、更新旧源1及两问题，实图新增1，四P0开放，不增规则或效验、软件冻结。"
 }
