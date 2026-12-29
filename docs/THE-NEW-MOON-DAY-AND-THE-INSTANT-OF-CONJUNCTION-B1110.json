@@ -1,0 +1,679 @@
+{
+  "schema": "MH-THE-NEW-MOON-DAY-AND-THE-INSTANT-OF-CONJUNCTION-V1",
+  "batch": "B1110",
+  "date": "2026-12-29",
+  "parent_batch": "B1109",
+  "title": "朔日、交节和合朔在一天里怎样排，重核丙寅年十二月初一",
+  "baseline": {
+    "head": "9e5958b2a5964081f837caa01b5ccedcab02060d",
+    "tree": "992353fc1b70a184d38440b846ae88da7f07f3bb",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52460260674,
+    "recovery_job": 162287182183,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1110 同治丙寅朔日，李氏日记、观象监本和两种后表同记丑正小寒，刻数分歧。现代同标尺下先小寒后合朔，相隔389分，仍同属十二月初一。午时在两者之后。",
+  "next": "B1111 校附表1842寒雪、1927庚子及穀雨。以当年历、同期公函和另本分辨日期、干支、节名与刻序，再回田宅近春、喜逢坎水及用字。保留四P0，软件冻结。",
+  "prior": [
+    "docs/PRINCIPAL-TERMS-AND-TWO-LEAP-MONTH-LABELS-B1101.json",
+    "docs/YEAR-OF-QUARTER-HOURS-AND-TWO-DATE-CONFLICTS-B1103.json",
+    "docs/DIARY-FULL-CYCLE-AND-TWO-CALENDAR-DAYS-B1106.json",
+    "docs/FOUR-DAYS-LEFT-AND-SPRING-OF-NEXT-YEAR-B1107.json",
+    "docs/ONE-FIRE-TWO-POSITIONS-AND-SPRING-PROXIMITY-B1108.json",
+    "docs/TEN-TIGER-YEARS-AND-MINOR-COLD-ON-DAY-ONE-B1109.json"
+  ],
+  "work_package": "判断同一日的‘朔’是否必指合朔瞬间。验证丙寅日例对小寒界的判别力，保留刻差，向其他误字和三宅原句回流。",
+  "diary_fields": [
+    "帧",
+    "题日",
+    "干支",
+    "节名",
+    "原时刻",
+    "日内分钟投影"
+  ],
+  "diary": [
+    [
+      3,
+      "十一月朔",
+      "丙辰",
+      "大雪",
+      "申初二刻二分",
+      932
+    ],
+    [
+      27,
+      "十二月朔",
+      "丙戌",
+      "小寒",
+      "丑正一刻三分",
+      138
+    ],
+    [
+      31,
+      "十五日",
+      "庚子",
+      "大寒",
+      "戌初二刻四分",
+      1174
+    ],
+    [
+      38,
+      "歲除日",
+      "乙卯",
+      "立春",
+      "未初三刻七分",
+      832
+    ],
+    [
+      41,
+      "正月元日",
+      "丙辰",
+      null,
+      null,
+      null
+    ]
+  ],
+  "day_wording": "岁除在廿九日甲寅之后、元日丙辰之前。三十为顺数和历书所核，非日记原字。",
+  "two_almanacs": [
+    [
+      "丙戌",
+      "丑正初",
+      120
+    ],
+    [
+      "庚子",
+      "戌初一",
+      1155
+    ],
+    [
+      "乙卯",
+      "未初二",
+      810
+    ]
+  ],
+  "korean_fields": [
+    "帧",
+    "题月",
+    "月题",
+    "月首干支",
+    "合朔可读层",
+    "交节",
+    "日序",
+    "交节日干支",
+    "韩本刻",
+    "附表刻",
+    "韩刻起点距当月初一零点分钟",
+    "附表相应分钟"
+  ],
+  "cross_calendar": [
+    [
+      25,
+      10,
+      "建己亥",
+      "丙戌",
+      "酉正",
+      "立冬",
+      2,
+      "丁亥",
+      "子正一",
+      "夜子二",
+      1455,
+      1410
+    ],
+    [
+      27,
+      11,
+      "建庚子",
+      "丙辰",
+      "未初",
+      "大雪",
+      1,
+      "丙辰",
+      "申正初",
+      "申初二",
+      960,
+      930
+    ],
+    [
+      29,
+      12,
+      "建辛丑",
+      "丙戌",
+      "辰正",
+      "小寒",
+      1,
+      "丙戌",
+      "丑正三",
+      "丑正初",
+      165,
+      120
+    ]
+  ],
+  "day_columns": {
+    "10": [
+      "丙戌建",
+      "丁亥建",
+      "戊子除",
+      "己丑滿"
+    ],
+    "11": [
+      "丙辰定",
+      "丁巳執"
+    ],
+    "12": [
+      "丙戌收",
+      "丁亥開"
+    ]
+  },
+  "korean_limit": "合朔栏此处只取初正层，不补分钟。十月、十一月先合朔后交节，十二月次序反转。十月初一日在统一题建己亥的版面内，逐日建除并未按亥一律起算。",
+  "offset": {
+    "test_minutes": 42,
+    "delta_of_blocks": [
+      45,
+      30,
+      45
+    ],
+    "admissible_under_truncation": [
+      31,
+      44
+    ],
+    "remainder_bounds_in_first_clock": [
+      [
+        3,
+        14
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        14
+      ]
+    ],
+    "scope": "仅试两端截至一刻的模型。各刻内允许整数分0至14。未定截尾、四舍五入或二书同源，也不以1800年奏文证明1866年算法。"
+  },
+  "reconstruction": {
+    "baseline": "B1103 modern.commit、blobs，DE441模式。UT1+8，12月31日起，区分两年下标。",
+    "fields": [
+      "年下标",
+      "事件",
+      "md",
+      "复算",
+      "紫台节气分钟，或只核朔日日期"
+    ],
+    "rows": [
+      [
+        5367,
+        "合朔",
+        449256,
+        "1866-11-07T18:25",
+        "1866-11-07"
+      ],
+      [
+        5367,
+        "立冬",
+        449524,
+        "1866-11-07T22:53",
+        "1866-11-07T22:53"
+      ],
+      [
+        5367,
+        "合朔",
+        492186,
+        "1866-12-07T13:25",
+        "1866-12-07"
+      ],
+      [
+        5367,
+        "大雪",
+        492285,
+        "1866-12-07T15:04",
+        "1866-12-07T15:04"
+      ],
+      [
+        5368,
+        "小寒",
+        8767,
+        "1867-01-06T02:01",
+        "1867-01-06T02:01"
+      ],
+      [
+        5368,
+        "合朔",
+        9156,
+        "1867-01-06T08:30",
+        "1867-01-06"
+      ],
+      [
+        5368,
+        "大寒",
+        29985,
+        "1867-01-20T19:25",
+        "1867-01-20T19:26"
+      ],
+      [
+        5368,
+        "立春",
+        51266,
+        "1867-02-04T13:51",
+        "1867-02-04T13:51"
+      ],
+      [
+        5368,
+        "合朔",
+        52012,
+        "1867-02-05T02:16",
+        "1867-02-05"
+      ]
+    ],
+    "term_minus_conjunction": [
+      268,
+      99,
+      -389
+    ],
+    "modern_minus_institution_min": [
+      0,
+      0,
+      0,
+      -1,
+      0
+    ]
+  },
+  "time_probe": {
+    "date": "1867-01-06",
+    "fields": [
+      "分钟",
+      "已到小寒",
+      "已到合朔",
+      "历月日"
+    ],
+    "snapshots": [
+      [
+        15,
+        false,
+        false,
+        [
+          12,
+          1
+        ]
+      ],
+      [
+        360,
+        true,
+        false,
+        [
+          12,
+          1
+        ]
+      ],
+      [
+        720,
+        true,
+        true,
+        [
+          12,
+          1
+        ]
+      ]
+    ],
+    "scope": "仅现代复算同标尺的比较点。午时才是原设。题面取数的对照承前批。"
+  },
+  "limits": [
+    "李氏是同一记录人，不算多位独立观察者。郑重区分日记、后印表、朝鲜颁本、机构历表和现代复算。",
+    "未获同治五年清廷当年颁行北京原页。未将各记录绝对分差直接解释成经度。",
+    "转换模板不作新规则。三宅题面未指定此年或地点。"
+  ],
+  "witnesses": {
+    "QBy": {
+      "source": "MH-S-1461",
+      "edition": "《新編增補萬年曆》NLC416-13jh000110-45377",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/NLC416-13jh000110-45377_新編增補萬年曆.pdf",
+      "pdf_pages": 70
+    },
+    "LC8": {
+      "source": "MH-S-2798",
+      "edition": "李慈銘《越縵堂日記》第8冊，《受禮廬日記》SSID-13369957",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/SSID-13369957_越縵堂日記_第8冊.pdf",
+      "pdf_pages": 169,
+      "catalog": "turn980498463view3 L107，turn596087724view1 L125–129。169页，目录列北京浙江公会1912。未判印次。"
+    },
+    "KR": {
+      "source": "MH-S-2799",
+      "edition": "觀象監《時憲書》CNTS-00047988696 分件126，内题同治五年丙寅",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/CNTS-00047988696_126_大淸道光二十八年戊申時憲書.pdf",
+      "pdf_pages": 32,
+      "metadata": "turn411179253view0 L106及124–137，木活字本，226册，分件126共32帧。"
+    },
+    "PMO": {
+      "source": "MH-S-2800",
+      "edition": "中国科学院紫金山天文台《1821—2026年日历》",
+      "url": "https://pmo.cas.cn/xwdt2019/kpdt2019/202203/P020261214739793493358.pdf",
+      "pdf_pages": 620,
+      "sha256": "c3d8b73cb55bbdd8199da38264d3d7a7ccbe3da5768f17b21cfb1da06cbcab53",
+      "bytes": 5745563,
+      "catalog": "https://pmo.cas.cn/xwdt2019/kpdt2019/202203/t20220309_6386774.html"
+    },
+    "ZYF": {
+      "source": "MH-S-2769",
+      "edition": "《子平真詮》合刊附《新增萬年書》，NLC416-11jh010455-35296",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/NLC416-11jh010455-35296_子平真詮.pdf",
+      "pdf_pages": 287,
+      "sha256": "71402a780b0351b54edf121a51bc4a4a4ce5896496c35b954563ee06f1a6f620",
+      "bytes": 7126096
+    }
+  },
+  "views": [
+    {
+      "witness": "QBy",
+      "pdf_page": 30,
+      "zero_based": 29,
+      "receipt": "turn630099682view1",
+      "scope": "印七右下，同治五年十二月丙戌起，三节逐项。",
+      "coverage": "new_page",
+      "receipt_type": "catalog_or_page_plus_original_preview",
+      "preview_width": 1920,
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/NLC416-13jh000110-45377_新編增補萬年曆.pdf/page30-1920px-NLC416-13jh000110-45377_新編增補萬年曆.pdf.jpg",
+      "preview_sha256": "c9b200ec92307bdb6c8c60b9830e26a71ce7286a33b4a18f14845c3b05c82a46",
+      "verification": "回执指同件或同页。主读按所附预览URL和哈希逐页核字，协同另读。"
+    },
+    {
+      "witness": "LC8",
+      "pdf_page": 3,
+      "zero_based": 2,
+      "receipt": "turn615009841view0",
+      "scope": "同治丙寅十一月朔自识、十一月丙辰朔大雪。",
+      "coverage": "new_page",
+      "verification": "回执指同件或同页。主读按所附预览URL和哈希逐页核字，协同另读。",
+      "receipt_type": "catalog_or_page_plus_original_preview",
+      "preview_width": 960,
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/SSID-13369957_越縵堂日記_第8冊.pdf/page3-960px-SSID-13369957_越縵堂日記_第8冊.pdf.jpg",
+      "preview_sha256": "e8b1e4e95d7559559f95b8bd4b7e87336b291e76978daf729a1650b6f9166084"
+    },
+    {
+      "witness": "LC8",
+      "pdf_page": 27,
+      "zero_based": 26,
+      "receipt": "turn327267949view2",
+      "scope": "右一，十二月丙戌朔，丑正一刻三分小寒。",
+      "coverage": "new_page",
+      "verification": "回执指同件或同页。主读按所附预览URL和哈希逐页核字，协同另读。",
+      "receipt_type": "catalog_or_page_plus_original_preview",
+      "preview_width": 960,
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/SSID-13369957_越縵堂日記_第8冊.pdf/page27-960px-SSID-13369957_越縵堂日記_第8冊.pdf.jpg",
+      "preview_sha256": "0a24e452bd47ed7ed9a89aedcc32f8f2581090e3d1fe1a6d362d0ac41ec78fbd"
+    },
+    {
+      "witness": "LC8",
+      "pdf_page": 31,
+      "zero_based": 30,
+      "receipt": "turn907865075view0",
+      "scope": "十五日庚子，戌初二刻四分大寒。",
+      "coverage": "new_page",
+      "verification": "回执指同件或同页。主读按所附预览URL和哈希逐页核字，协同另读。",
+      "receipt_type": "catalog_or_page_plus_original_preview",
+      "preview_width": 960,
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/SSID-13369957_越縵堂日記_第8冊.pdf/page31-960px-SSID-13369957_越縵堂日記_第8冊.pdf.jpg",
+      "preview_sha256": "a4f2f5af4c0c6b5f5be5bb8f463f27091555bbabe625b0a079eca84e31c17961"
+    },
+    {
+      "witness": "LC8",
+      "pdf_page": 38,
+      "zero_based": 37,
+      "receipt": "turn907865075view3",
+      "scope": "二十九甲寅之后，岁除乙卯未初三刻七分立春。",
+      "coverage": "new_page",
+      "verification": "回执指同件或同页。主读按所附预览URL和哈希逐页核字，协同另读。",
+      "receipt_type": "catalog_or_page_plus_original_preview",
+      "preview_width": 960,
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/SSID-13369957_越縵堂日記_第8冊.pdf/page38-960px-SSID-13369957_越縵堂日記_第8冊.pdf.jpg",
+      "preview_sha256": "35a71c069c556509af1e2071f7fdd6c09994817f999f2d48838395c5d1b696c4"
+    },
+    {
+      "witness": "LC8",
+      "pdf_page": 41,
+      "zero_based": 40,
+      "receipt": "turn676839812view2",
+      "scope": "丁卯正月元日丙辰。",
+      "coverage": "new_page",
+      "verification": "回执指同件或同页。主读按所附预览URL和哈希逐页核字，协同另读。",
+      "receipt_type": "catalog_or_page_plus_original_preview",
+      "preview_width": 500,
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/SSID-13369957_越縵堂日記_第8冊.pdf/page41-500px-SSID-13369957_越縵堂日記_第8冊.pdf.jpg",
+      "preview_sha256": "03c2121deedfa2d6e1a3d5873562e844a42877c59b23dc53287b77a2edacd3bf"
+    },
+    {
+      "witness": "KR",
+      "pdf_page": 3,
+      "zero_based": 2,
+      "receipt": "turn645409864view0",
+      "scope": "年题和前半年。",
+      "coverage": "new_page",
+      "verification": "回执指同件或同页。主读按所附预览URL和哈希逐页核字，协同另读。",
+      "receipt_type": "catalog_or_page_plus_original_preview",
+      "preview_width": 1920,
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/CNTS-00047988696_126_大淸道光二十八年戊申時憲書.pdf/page3-1920px-CNTS-00047988696_126_大淸道光二十八年戊申時憲書.pdf.jpg",
+      "preview_sha256": "1bf30ece0c35773a5d175b42bb53ba4c819df36611b6f14d9b0ce4da20552254"
+    },
+    {
+      "witness": "KR",
+      "pdf_page": 4,
+      "zero_based": 3,
+      "receipt": "turn645409864view1",
+      "scope": "下半年，十二月大，总日数三百五十五，立春刻序暂不据此定。",
+      "coverage": "new_page",
+      "verification": "回执指同件或同页。主读按所附预览URL和哈希逐页核字，协同另读。",
+      "receipt_type": "catalog_or_page_plus_original_preview",
+      "preview_width": 1920,
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/CNTS-00047988696_126_大淸道光二十八年戊申時憲書.pdf/page4-1920px-CNTS-00047988696_126_大淸道光二十八年戊申時憲書.pdf.jpg",
+      "preview_sha256": "e38311092534f780d276baa65509c34764916604a62752772f68399ce61f5f1e"
+    },
+    {
+      "witness": "KR",
+      "pdf_page": 29,
+      "zero_based": 28,
+      "receipt": "turn645409864view2",
+      "scope": "右端一日丙戌丑正三刻小寒，另见建辛丑。",
+      "coverage": "new_page",
+      "verification": "回执指同件或同页。主读按所附预览URL和哈希逐页核字，协同另读。",
+      "receipt_type": "catalog_or_page_plus_original_preview",
+      "preview_width": 1920,
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/CNTS-00047988696_126_大淸道光二十八年戊申時憲書.pdf/page29-1920px-CNTS-00047988696_126_大淸道光二十八年戊申時憲書.pdf.jpg",
+      "preview_sha256": "4ab9d9017eda9225294655bf326b20094e282bd8a79d9453f7f6cab9b4897bb2"
+    },
+    {
+      "witness": "KR",
+      "pdf_page": 30,
+      "zero_based": 29,
+      "receipt": "turn645409864view3",
+      "scope": "下半月末，三十日乙卯。",
+      "coverage": "new_page",
+      "verification": "回执指同件或同页。主读按所附预览URL和哈希逐页核字，协同另读。",
+      "receipt_type": "catalog_or_page_plus_original_preview",
+      "preview_width": 1920,
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/CNTS-00047988696_126_大淸道光二十八年戊申時憲書.pdf/page30-1920px-CNTS-00047988696_126_大淸道光二十八年戊申時憲書.pdf.jpg",
+      "preview_sha256": "e043a9851637a14badb2e4db2df5c2ffc91929f003bb676f1bd14fc5516998fa"
+    },
+    {
+      "witness": "PMO",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn630099682view0",
+      "scope": "标题及编制单位。",
+      "coverage": "new_page",
+      "verification": "回执指机构附件目录。另取固定哈希原件，逐页本地渲染，主读协同分核。",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "dce8443c1513b2159ebff2d5508644beb200a5d8f4a4b1febb2972b2b7674f35",
+      "render": "pdftoppm -f 1 -l 1 -scale-to 710 -singlefile -png"
+    },
+    {
+      "witness": "PMO",
+      "pdf_page": 2,
+      "zero_based": 1,
+      "receipt": "turn630099682view0",
+      "scope": "编制说明第3、5项的两种依据。",
+      "coverage": "new_page",
+      "verification": "回执指机构附件目录。另取固定哈希原件，逐页本地渲染，主读协同分核。",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "7a3bfe0c28fff423728147518d9b44d00a9096a913e686ad821fef8afbf35277",
+      "render": "pdftoppm -f 2 -l 2 -scale-to 710 -singlefile -png"
+    },
+    {
+      "witness": "PMO",
+      "pdf_page": 141,
+      "zero_based": 140,
+      "receipt": "turn630099682view0",
+      "scope": "1867年1、2月月日、星期、干支、节气时刻。",
+      "coverage": "new_page",
+      "verification": "回执指机构附件目录。另取固定哈希原件，逐页本地渲染，主读协同分核。",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "7be3fb8ce222e7d8f4f0dd01baa5c40477f25b6c393a8bae0ed5fbc0b15a29b5",
+      "render": "pdftoppm -f 141 -l 141 -scale-to 960 -x 0 -y 34 -W 380 -H 898 -singlefile -png"
+    },
+    {
+      "witness": "KR",
+      "pdf_page": 25,
+      "zero_based": 24,
+      "receipt": "turn753115175view1",
+      "scope": "十月大建己亥，初二交立冬，初一、初二日栏皆建。",
+      "coverage": "new_page",
+      "receipt_type": "catalog_or_page_plus_original_preview",
+      "preview_width": 1920,
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/CNTS-00047988696_126_大淸道光二十八年戊申時憲書.pdf/page25-1920px-CNTS-00047988696_126_大淸道光二十八年戊申時憲書.pdf.jpg",
+      "preview_sha256": "8aa37059acdbb541902b19c6d4e7d926c277d75508a0cb10b2226e75075235c8",
+      "verification": "回执指同件或同页。主读按所附预览URL和哈希逐页核字，协同另读。"
+    },
+    {
+      "witness": "KR",
+      "pdf_page": 27,
+      "zero_based": 26,
+      "receipt": "turn753115175view2",
+      "scope": "十一月建庚子，月首合朔未初，初一申正大雪。",
+      "coverage": "new_page",
+      "receipt_type": "catalog_or_page_plus_original_preview",
+      "preview_width": 1920,
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/CNTS-00047988696_126_大淸道光二十八年戊申時憲書.pdf/page27-1920px-CNTS-00047988696_126_大淸道光二十八年戊申時憲書.pdf.jpg",
+      "preview_sha256": "0a381cdc48b085e8200359bd8a9d2abf5ece1d96c868837464280af7d073e129",
+      "verification": "回执指同件或同页。主读按所附预览URL和哈希逐页核字，协同另读。"
+    },
+    {
+      "witness": "PMO",
+      "pdf_page": 140,
+      "zero_based": 139,
+      "receipt": "turn630099682view0",
+      "scope": "1866年公历11月、12月朔日与立冬、大雪。",
+      "coverage": "new_page",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "2bb4a2d4d39fe7848f06272a21afda6a08f508a977a94254f7ba4bb10887b9c4",
+      "render": "pdftoppm -f 140 -l 140 -scale-to 960 -x 350 -y 18 -W 337 -H 895 -singlefile -png",
+      "verification": "回执指机构附件目录。另取固定哈希原件，逐页本地渲染，主读协同分核。"
+    },
+    {
+      "witness": "ZYF",
+      "pdf_page": 220,
+      "zero_based": 219,
+      "receipt": "turn544209847view0",
+      "scope": "同一原页复核十至十二月立冬、大雪和小寒。",
+      "coverage": "re-read_existing",
+      "receipt_type": "original_pdf_plus_local_render_sha256",
+      "render_sha256": "adec5619693c5a22069869c78c435619425dd956a2db64fb67072e49e2ce08e9",
+      "render": "pdftoppm -f 220 -l 220 -scale-to 1400 -x 80 -y 650 -W 370 -H 530 -singlefile -png",
+      "heading_sha256": "427e774948441ed02d89f9e4d9cce938b9fa551febcacdb1dabef50960e83055",
+      "heading_render": "pdftoppm -f 220 -l 220 -scale-to 1080 -x 98 -y 199 -W 454 -H 440 -singlefile -png",
+      "verification": "回执只指PDF原件。本地核原件哈希、逐幅实读，协同另核同件。"
+    }
+  ],
+  "entries": [
+    {
+      "id": "MH-LEX-0086",
+      "term": "丙戌朔／一日丙戌（纪日）",
+      "system": "梅花易数",
+      "work": "李慈銘《受禮廬日記》及觀象監历书，对读《梅花易數》三宅日期",
+      "anchors": [
+        "LC8 3、27、31、38、41",
+        "KR 3–4、29–30",
+        "PMO 2、141",
+        "B1101 朔时对照"
+      ],
+      "context": "前一月题丙辰朔，本月首日以丙戌朔领起，继以时刻和节名，次日另列初二丁亥。",
+      "grammar": "十二月、丙戌、朔同指题日。丑正一刻三分下接小寒。‘一日丙戌’的平行形式与下一日的题头互证。",
+      "preferred": "此处朔可释作本月第一天，不将紧随的丑正读为合朔时刻。",
+      "alternatives": [
+        "历算表中的朔可列合朔时分，另见MH-LEX-0074。",
+        "把丑正同时分给合朔和小寒，需要同刻的独立证据。"
+      ],
+      "impact": "辨清题日后才有条件问起卦当取哪一日。只按先后推月号，会在小寒早于合朔的这一天混淆时点与历日。",
+      "status": "context_supported",
+      "support": [
+        "MH-S-2798",
+        "MH-S-2799",
+        "MH-S-2800",
+        "MH-S-2777"
+      ],
+      "limit": "日记用途限于纪日，不据此替其他文本定起日时刻。"
+    },
+    {
+      "id": "MH-LEX-0087",
+      "term": "建己亥／戌日建、亥日建",
+      "system": "梅花易数",
+      "work": "朝鲜觀象監本《時憲書》同治五年十月至十二月，平行历例",
+      "anchors": [
+        "KR 25、27、29",
+        "ZYF 220"
+      ],
+      "context": "十月栏目统题建己亥，初二才交立冬，逐日栏连续两日见建。",
+      "grammar": "月题建后接干支。逐日栏的建与除、满等列在同一位置，须按栏位分读。",
+      "preferred": "统题给月份名称。逐日栏前后两建可由节日换建的日尺度解释。",
+      "alternatives": [
+        "初一即一律取亥会使戌日标签失配。",
+        "初二尚有交节前的一小段，日历单字不足以定该段每个时点的切换。"
+      ],
+      "impact": "不能把月题、逐日建除与梅花取月数合并。遇到同字，先找同栏相邻日再解释。",
+      "status": "context_supported",
+      "support": [
+        "MH-S-2799",
+        "MH-S-2769"
+      ],
+      "limit": "朝鲜附历例，未证明中国各本同法。"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0064": "B1110 李氏同治五年日记与观象监本、后出表均把小寒放在十二月初一丑正，刻数不同。即使分差未定，也足以判别午时在交节之后。未假定同一时制。",
+    "MH-Q-0027": "B1110 李氏日记以朔标日期，另记交节时刻。现代复算小寒比合朔早389分而日期相同，不能因为交节在合朔前，就把历书当日的小寒退到十一月。",
+    "MH-Q-0067": "B1110 日记岁除记录立春，次日元日丙辰。年首和交节可以分别表达。未据此确定梅花的年支切换。"
+  },
+  "source_updates": {
+    "MH-S-1461": "另核同治五年丙寅，十二月三项均与B1109附表同干支同刻。不能视作两个独立算法。",
+    "MH-S-2769": "重看B1109第220页，十、十一、十二月分核立冬、大雪、小寒，另比月末立春。",
+    "MH-S-2777": "按B1103固定提交复算年下标5367和5368，取立冬、大雪、小寒、大寒、立春及四朔。"
+  },
+  "ledger": {
+    "new_sources": 4,
+    "updated_sources": 3,
+    "new_questions": 0,
+    "updated_questions": 3,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 16,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2801,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "日记五处题日",
+    "观象监目录与分件内题",
+    "两表同刻与日记异刻",
+    "现代日历日期和时间来源拆分",
+    "原码还原与同日次序",
+    "三宅午时与比较时点",
+    "相邻三个月合朔与交节顺序",
+    "月题与逐日建除错位",
+    "截刻假设的共同整数分区间"
+  ]
+}

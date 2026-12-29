@@ -2615,9 +2615,12 @@
     "scripts/audit-fire-roles-and-spring-b1108.py",
     "docs/TEN-TIGER-YEARS-AND-MINOR-COLD-ON-DAY-ONE-B1109.json",
     "docs/batches/B1109-TEN-TIGER-YEARS-AND-MINOR-COLD-ON-DAY-ONE.md",
-    "scripts/audit-ten-tiger-years-b1109.py"
+    "scripts/audit-ten-tiger-years-b1109.py",
+    "docs/THE-NEW-MOON-DAY-AND-THE-INSTANT-OF-CONJUNCTION-B1110.json",
+    "docs/batches/B1110-THE-NEW-MOON-DAY-AND-THE-INSTANT-OF-CONJUNCTION.md",
+    "scripts/audit-conjunction-day-and-hours-b1110.py"
   ],
-  "next": "B1109 附历十寅年二十页。丙寅十二月朔当日丑正小寒，午时距立春日期差29天。28日不能复现小寒分组，29、30均留。三处疑行全撤仍同。 B1110 对读同治五年十二月同日交节的历书与复算，分清当年颁历、后出表、现代北京时间及合朔时刻，追查1842与1927疑字。再回三宅木体、坎水、近春的原句。保留四P0，软件冻结。",
+  "next": "B1110 同治丙寅朔日，李氏日记、观象监本和两种后表同记丑正小寒，刻数分歧。现代同标尺下先小寒后合朔，相隔389分，仍同属十二月初一。午时在两者之后。 B1111 校附表1842寒雪、1927庚子及穀雨。以当年历、同期公函和另本分辨日期、干支、节名与刻序，再回田宅近春、喜逢坎水及用字。保留四P0，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2703,26 +2706,26 @@
     }
   },
   "last_batch": {
-    "id": "B1109",
-    "kind": "ten_tiger_years_and_minor_cold_on_day_one",
-    "public_audit": "docs/TEN-TIGER-YEARS-AND-MINOR-COLD-ON-DAY-ONE-B1109.json",
-    "new_sources": 0,
-    "updated_sources": 1,
+    "id": "B1110",
+    "kind": "the_new_moon_day_and_the_instant_of_conjunction",
+    "public_audit": "docs/THE-NEW-MOON-DAY-AND-THE-INSTANT-OF-CONJUNCTION-B1110.json",
+    "new_sources": 4,
+    "updated_sources": 3,
     "new_questions": 0,
     "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 18,
+    "new_page_coverage": 16,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2797,
+    "source_count_after": 2801,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 7,
-    "ci": "Exact push, ten year pairs, month lengths, ganzhi, three threshold checks, exclusion sensitivity."
+    "validation_checks": 9,
+    "ci": "Exact push, verified diary and almanac entries, day names, minute codes, no assumed common meridian."
   },
   "execution_policy": {
     "version": "R1",
@@ -4704,6 +4707,12 @@
         "audit": "docs/TEN-TIGER-YEARS-AND-MINOR-COLD-ON-DAY-ONE-B1109.json",
         "active_sha256": "504ea88ffe61fb7f26350cf553e95f2d48020253af9e02b9346c4c347b31a32c",
         "audit_sha256": "99b6c97cc28afc1aa2f764ba3e1eb3e5ec159f33584d8e2c6938ed6a2116435c"
+      },
+      {
+        "batch": "B1110",
+        "audit": "docs/THE-NEW-MOON-DAY-AND-THE-INSTANT-OF-CONJUNCTION-B1110.json",
+        "active_sha256": "442bd7c5172442872922e9e8a455455c0eea5f5eb92dd975b9ed75040139e737",
+        "audit_sha256": "612fe795465eae64f522bd88f4b3cb2708042107fedc68aa8df086fc7b7e8917"
       }
     ]
   },
@@ -4777,5 +4786,6 @@
   "progress_B1106": "B1106 两册日记一整轮二十四气与附表日干支、时支皆合，二十处同刻。两处日期争议得到日记直接旁证。下一立春的节名已带辛卯，报头仍列光绪十六年十二月廿六。",
   "progress_B1107": "B1107 ‘明年已立春’与次日仍为庚寅并存。以同手字形和四日实记校‘殘厤’。庚寅十二月初一丙申为三宅增加同名历史日期，给定两种月界算式不能区分。",
   "progress_B1108": "B1108 王、田同日两宅，兑都在体侧互卦，离分别为用与互。韩二王宅‘用’下疑不，和两印本火读分列。十七个历日无法区别三种近春天数阈值和小寒分界。",
-  "progress_B1109": "B1109 附历十寅年二十页。丙寅十二月朔当日丑正小寒，午时距立春日期差29天。28日不能复现小寒分组，29、30均留。三处疑行全撤仍同。"
+  "progress_B1109": "B1109 附历十寅年二十页。丙寅十二月朔当日丑正小寒，午时距立春日期差29天。28日不能复现小寒分组，29、30均留。三处疑行全撤仍同。",
+  "progress_B1110": "B1110 同治丙寅朔日，李氏日记、观象监本和两种后表同记丑正小寒，刻数分歧。现代同标尺下先小寒后合朔，相隔389分，仍同属十二月初一。午时在两者之后。"
 }
