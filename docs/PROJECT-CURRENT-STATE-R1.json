@@ -2540,9 +2540,12 @@
     "scripts/audit-philology-arithmetic-scope-b1083.py",
     "docs/PHILOLOGY-BODY-USE-DIRECTED-RELATIONS-B1084.json",
     "docs/batches/B1084-PHILOLOGY-BODY-USE-DIRECTED-RELATIONS.md",
-    "scripts/audit-philology-body-use-b1084.py"
+    "scripts/audit-philology-body-use-b1084.py",
+    "docs/PHILOLOGY-BODY-USE-PARALLEL-READINGS-B1085.json",
+    "docs/batches/B1085-PHILOLOGY-BODY-USE-PARALLEL-READINGS.md",
+    "scripts/audit-philology-parallels-b1085.py"
   ],
-  "next": "B1084文明卷二/三9既有頁初核體用主賓、有向五關係、即/中間/終應、體互用互與黨多盛衰、外應輕重；5形式對照+2時序控制，6索引含2追加勘誤、4新義項，累計32。修正B1083兩處錯用revision_of（0023不修訂人品；0026與0015僅相關），保留原批及歷史鏈。卷二體用總訣頁位勘正；W56應用事體及W109觀梅疑文不改。H/K體用對讀未做，非三見證驗收，4P0、軟件凍結。 B1085補足體用及互變的H/K定向書影對讀：先定位其同名/平行段與缺段，核W卷二5–6/11及卷三6–8所見主賓、生克、互變階段及體互選擇；區分卷次、版本、省略與語義，不重跑B1084五關係；再核W109觀梅恒/互兌乾疑文及少年牛例，不以算式補原字。王力正文未取得仍列目錄級，四P0與尺寸加時、選句等開放，生產軟件凍結，不越倉。",
+  "next": "B1085三见证40页定向对读，韩藏第二册新增定位58–67共10页含1低清。H2:65同见观梅恒、互兑乾，取兑前但/俱及圈读分层。K19与W56分读，K22末字倾向賁。少年牛用互皆震、变用皆巽，两例不能唯一支持取用互。复算否定与俱的作用域，新增5词条共37，辞书1。四P0及生产软件冻结保留。 B1086承接韩藏二册印57末器物占，核物理57–58及68–74与文明卷二43–44、卷三动静、克应和万物赋。重点辨可久、不可久、至速与我行则速的主语，全卦之数、省略、日卦与以日计之；复查B374–377、B1075，不重做材质六探针，不以例配单位。再回尺寸加时和语声选句。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2628,26 +2631,26 @@
     }
   },
   "last_batch": {
-    "id": "B1084",
-    "kind": "philology_body_use_directed_relations",
-    "public_audit": "docs/PHILOLOGY-BODY-USE-DIRECTED-RELATIONS-B1084.json",
-    "new_sources": 0,
-    "updated_sources": 1,
+    "id": "B1085",
+    "kind": "philology_body_use_parallel_readings",
+    "public_audit": "docs/PHILOLOGY-BODY-USE-PARALLEL-READINGS-B1085.json",
+    "new_sources": 1,
+    "updated_sources": 6,
     "new_questions": 0,
-    "updated_questions": 4,
+    "updated_questions": 5,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 0,
+    "new_page_coverage": 10,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2703,
+    "source_count_after": 2704,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
     "validation_checks": 7,
-    "ci": "GitHub Actions for exact commit; 5 relation, 2 stage controls and correction guards."
+    "ci": "Exact push on main plus page, term, role and negation checks."
   },
   "execution_policy": {
     "version": "R1",
@@ -4479,6 +4482,12 @@
         "audit": "docs/PHILOLOGY-BODY-USE-DIRECTED-RELATIONS-B1084.json",
         "active_sha256": "ef977529a3398a0d20bcd3a26f62f2429c89acd79e5b805b8c0b20d63c98fb2a",
         "audit_sha256": "26fb7c8a8ed007b5ab8b6b5c289d1d65e7af78b5b74c4286b8ecb9564a25bae8"
+      },
+      {
+        "batch": "B1085",
+        "audit": "docs/PHILOLOGY-BODY-USE-PARALLEL-READINGS-B1085.json",
+        "active_sha256": "1bca5519511b8a250ae6254ebec3168794deda24f2fc4eedc8c4d69204b663e8",
+        "audit_sha256": "fb1bb5f41728cda50e39c515e742bdef4734d63891e3ecfed11076f5f573c8ff"
       }
     ]
   },
@@ -4527,5 +4536,6 @@
   "progress_B1081": "B1081将用户认可的古汉语/训诂、文字、音韵、校勘、文献与语境考证固化为常驻研究协议及首版术语索引；复读W8页、H9页（既有覆盖）及卷一电子录文。12组词语含因、遂逐、人品、初植初置、置买置成、或则可、动静、时、方位动词及应期情态。W初植/H初置需保留事件候选；遂/逐电子差异不混改。6例事件/观察/问/取数/应期复审及5组合成敏感性复算；均不足择钟。新增4书目、6辞书词条、2跨时文献录文入口，不计完整研读、新古籍页或效验。",
   "progress_B1082": "B1082复读庆应K9/10/14–16、W29/30、H49/50九既有图，复用本轮B1081十页，增7个语义用例（共19）。承接B118、B124/125、B1054/55：老人从巽来/往巽同取巽不等于物理向量同；后一句不定第二/末，W或与H疑合不强合；K自客问、初置时成器之时及初植分别归档。五端法例、两相反合成轨迹和六句选取假设反例说明语义差异可进入算法；不裁祖本、语声通法或观测原点。4个辞书词条实读，4教材仍目录级。",
   "progress_B1083": "B1083三見證20既有頁運算定向復讀，補5既有方向頁及李本固現錄文；零/整/除盡、運算賓語與數源、尺寸加時、聲音配數分層；三既有例原數/歸約有2可辨1同爻，尺寸1人工分支、2正整除對照；7條語義索引增至26，3來源(辭書、九章錄文、王力第二冊目錄)。B1082並發已完成後重置基線，保留其成果。H缺圖及K局部省略未裁，4P0、軟件凍結。",
-  "progress_B1084": "B1084文明卷二/三9既有頁初核體用主賓、有向五關係、即/中間/終應、體互用互與黨多盛衰、外應輕重；5形式對照+2時序控制，6索引含2追加勘誤、4新義項，累計32。修正B1083兩處錯用revision_of（0023不修訂人品；0026與0015僅相關），保留原批及歷史鏈。卷二體用總訣頁位勘正；W56應用事體及W109觀梅疑文不改。H/K體用對讀未做，非三見證驗收，4P0、軟件凍結。"
+  "progress_B1084": "B1084文明卷二/三9既有頁初核體用主賓、有向五關係、即/中間/終應、體互用互與黨多盛衰、外應輕重；5形式對照+2時序控制，6索引含2追加勘誤、4新義項，累計32。修正B1083兩處錯用revision_of（0023不修訂人品；0026與0015僅相關），保留原批及歷史鏈。卷二體用總訣頁位勘正；W56應用事體及W109觀梅疑文不改。H/K體用對讀未做，非三見證驗收，4P0、軟件凍結。",
+  "progress_B1085": "B1085三见证40页定向对读，韩藏第二册新增定位58–67共10页含1低清。H2:65同见观梅恒、互兑乾，取兑前但/俱及圈读分层。K19与W56分读，K22末字倾向賁。少年牛用互皆震、变用皆巽，两例不能唯一支持取用互。复算否定与俱的作用域，新增5词条共37，辞书1。四P0及生产软件冻结保留。"
 }

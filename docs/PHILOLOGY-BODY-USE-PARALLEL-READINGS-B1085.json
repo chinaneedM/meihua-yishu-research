@@ -1,0 +1,704 @@
+{
+  "schema": "MH-PHILOLOGY-BODY-USE-PARALLEL-READINGS-V1",
+  "batch": "B1085",
+  "date": "2026-12-29",
+  "parent_batch": "B1084",
+  "title": "體用、互變平行段與觀梅、少年、牛的語法範圍",
+  "baseline": {
+    "head": "7d3e8dab065c879799f25486e7b8c4e3913cedf0",
+    "tree": "d249a5402b2e2f6bb177bdd2096ddbabe5abcde4",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52359589904,
+    "recovery_job": 161947783261,
+    "recovery": "R5 PASS via matching remote CI. State and ledger contents bound by Git blob IDs."
+  },
+  "summary": "B1085三见证40页定向对读，韩藏第二册新增定位58–67共10页含1低清。H2:65同见观梅恒、互兑乾，取兑前但/俱及圈读分层。K19与W56分读，K22末字倾向賁。少年牛用互皆震、变用皆巽，两例不能唯一支持取用互。复算否定与俱的作用域，新增5词条共37，辞书1。四P0及生产软件冻结保留。",
+  "next": "B1086承接韩藏二册印57末器物占，核物理57–58及68–74与文明卷二43–44、卷三动静、克应和万物赋。重点辨可久、不可久、至速与我行则速的主语，全卦之数、省略、日卦与以日计之；复查B374–377、B1075，不重做材质六探针，不以例配单位。再回尺寸加时和语声选句。",
+  "work_package": "对读同名及平行段，分清不同文本层次。见证缺文或字迹不能判读处只记取得边界。近代辞书与电子标点不作古本。",
+  "prior": [
+    "docs/MUTUAL-SELECTION-COUNTEREXAMPLES-B132.json",
+    "docs/HENG-BODY-MUTUAL-PUNCTUATION-B243.json",
+    "docs/MUTUAL-FIGURE-SELECTION-AND-RELATION-CONFLICT-B359.json",
+    "docs/MUTUAL-ROLE-LINE-MEMBERSHIP-B384.json",
+    "docs/MUTUAL-SELECTION-CONDITION-COVERAGE-B487.json",
+    "docs/OBSERVING-PLUM-INVERSE-MUTUAL-CONSTRAINTS-B562.json",
+    "docs/PRIORITY-SCOPE-TEMPORAL-SELECTION-DECISION-B1032.json",
+    "docs/PHILOLOGY-BODY-USE-DIRECTED-RELATIONS-B1084.json"
+  ],
+  "access": {
+    "method": "W及H2整本直取失败，改从Commons逐页翻至图像，pdf_page为文件物理页，页脚另记。K、H1以PDF截图。K36据协同复读。",
+    "thumbnail": "在对应文件 URL 把 upload.wikimedia.org/wikipedia/commons/ 换作 thumb.wikimedia.org/wikipedia/commons/thumb/，追加 /page{物理页}-{preview_width}px-{文件名}.jpg。",
+    "prior_coverage": "MH-S-0127对照B160–162、205、290、890–891、963–964及1074–75。此前58/59访问失败不计旧图。新增为本链页位与局部复读，未宣称逐字精校。",
+    "secondary": [
+      "教育部俱、或条分别见MH-S-2704与2700。唐诗俱字例和明代游记或字例仅作普通用法对照。",
+      "T3 https://zh.wikisource.org/wiki/梅花易數/卷三 L218–220 turn943294199view0，非第三种古本。王力各书仍限书目。"
+    ]
+  },
+  "variants": {
+    "selection": {
+      "W109": "俱取",
+      "H2:65": "但取",
+      "T3": "但取"
+    },
+    "cow_negative": {
+      "W58": "不生",
+      "H2:7": "不生",
+      "K22": "不克"
+    },
+    "order": "W109末句兑乾，H2印64疑乾兑，均在前文互兑乾之后。次序不可用来反定互位。W第二处体互后见圈，H2未凭小图判句读。",
+    "gap": "K22遗论后接内外动静图，K23为图、K27总诀、K28人事，K36十八占后终题。指定序列未得同名互变专条。不得以本轮未得推定整本无文或删去卷三。",
+    "internal": "W23及H1:42初动革，W55与W88论不可照搬，W107、H2:61/63革相关图文，W109、H2:65另见恒。H2:66–67内外物色与W109–110平行。分例、假设例、传写错接并存，莫用计算改字。"
+  },
+  "contrasts": {
+    "order": "自下而上。slots依次体、用、下互、上互、体互、用互、变用。match按该互及变用均合方向，皆取检两互，任一为存在量词。正向生克按施事对体。",
+    "narrative": [
+      {
+        "case": "少年",
+        "bottom_up": "101001",
+        "moving": 5,
+        "slots": [
+          "離",
+          "艮",
+          "坎",
+          "震",
+          "坎",
+          "震",
+          "巽"
+        ],
+        "predicate": "生",
+        "match": {
+          "上互": true,
+          "下互": false,
+          "體互": false,
+          "用互": true,
+          "皆取": false,
+          "只取震": true,
+          "任一": true
+        }
+      },
+      {
+        "case": "牛",
+        "bottom_up": "010000",
+        "moving": 3,
+        "slots": [
+          "坤",
+          "坎",
+          "震",
+          "坤",
+          "坤",
+          "震",
+          "巽"
+        ],
+        "predicate": "克",
+        "match": {
+          "上互": false,
+          "下互": true,
+          "體互": false,
+          "用互": true,
+          "皆取": false,
+          "只取震": true,
+          "任一": true
+        }
+      }
+    ],
+    "negatives": [
+      {
+        "use": "坎",
+        "body": "坤",
+        "not_generate_not_control": [
+          true,
+          true
+        ],
+        "basis": "牛"
+      },
+      {
+        "use": "震",
+        "body": "離",
+        "not_generate_not_control": [
+          false,
+          true
+        ],
+        "basis": "构造"
+      },
+      {
+        "use": "坎",
+        "body": "離",
+        "not_generate_not_control": [
+          true,
+          false
+        ],
+        "basis": "构造"
+      }
+    ],
+    "limit": "只取震为展示不可识别性的人工竞争条件，无全书明文。未重跑B487与B562，不把藏本复述当独立试验。"
+  },
+  "witnesses": {
+    "W": {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "edition": "文明书局本，1925",
+      "pdf_pages": 232
+    },
+    "H1": {
+      "source": "MH-S-0038",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CNTS-00047981941_1_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D%28%E5%AE%8B%29_%E8%91%97.pdf",
+      "edition": "韩国国立中央图书馆藏第一文件，具体抄写及成书时代不由本批决定",
+      "pdf_pages": 78
+    },
+    "H2": {
+      "source": "MH-S-0127",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/CNTS-00047981941_2_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D(%E5%AE%8B)_%E8%91%97.pdf",
+      "pdf_pages": 107,
+      "edition": "韩国国立中央图书馆藏 CNTS-00047981941 第二文件，与H1同馆藏分册。抄年未裁。"
+    },
+    "K": {
+      "source": "MH-S-0036",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "edition": "庆应义塾藏写本；馆目鉴定室町后期写，序纪景泰甲戌，不由此定本文起源",
+      "pdf_pages": 41
+    }
+  },
+  "views": [
+    {
+      "witness": "W",
+      "pdf_page": 23,
+      "zero_based": 22,
+      "receipt": "turn937839501view0",
+      "scope": "一11 观梅",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 28,
+      "zero_based": 27,
+      "receipt": "turn937839501view1",
+      "scope": "一16 少年与牛",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 55,
+      "zero_based": 54,
+      "receipt": "turn937839501view2",
+      "scope": "二1 玄機复得革兆",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 56,
+      "zero_based": 55,
+      "receipt": "turn566711021view0",
+      "scope": "二2 占卜總訣『應用事體』",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 58,
+      "zero_based": 57,
+      "receipt": "turn937839501view3",
+      "scope": "二4 卦斷遺論",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 59,
+      "zero_based": 58,
+      "receipt": "turn566711021view1",
+      "scope": "二5 遗论末、体用总诀",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 60,
+      "zero_based": 59,
+      "receipt": "turn566711021view2",
+      "scope": "二6 总诀续",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 65,
+      "zero_based": 64,
+      "receipt": "turn566711021view3",
+      "scope": "二11 人事占第二",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 88,
+      "zero_based": 87,
+      "receipt": "turn696150117view0",
+      "scope": "二34 遺論再论观梅",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 107,
+      "zero_based": 106,
+      "receipt": "turn696150117view1",
+      "scope": "三5 革变咸图说",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 108,
+      "zero_based": 107,
+      "receipt": "turn220639137view0",
+      "scope": "三6 占卦訣、體用互變之訣",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 109,
+      "zero_based": 108,
+      "receipt": "turn220639137view1",
+      "scope": "三7 体互、观梅恒、内外生克",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 110,
+      "zero_based": 109,
+      "receipt": "turn220639137view2",
+      "scope": "三8 轻重、衰旺",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 3,
+      "zero_based": 2,
+      "receipt": "turn119675139view0",
+      "scope": "印2 占卜總訣次看体用",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 6,
+      "zero_based": 5,
+      "receipt": "turn221826021view0",
+      "scope": "印5 卦斷遺論",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 7,
+      "zero_based": 6,
+      "receipt": "turn221826021view1",
+      "scope": "印6 少年牛与体用诀",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 8,
+      "zero_based": 7,
+      "receipt": "turn935047439view1",
+      "scope": "印7 总诀主行及小字",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 9,
+      "zero_based": 8,
+      "receipt": "turn935047439view2",
+      "scope": "印8 党多、中间与末后",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 14,
+      "zero_based": 13,
+      "receipt": "turn405524555view0",
+      "scope": "印13 人事占第二起",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 15,
+      "zero_based": 14,
+      "receipt": "turn675820198view0",
+      "scope": "印14 人事续、家宅另起",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 58,
+      "zero_based": 57,
+      "receipt": "turn482518964view0",
+      "scope": "印57 器物占尾、卷二终",
+      "coverage": "new_page",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 59,
+      "zero_based": 58,
+      "receipt": "turn136288093view0",
+      "scope": "印58 三卷内题与八卦方位图",
+      "coverage": "new_page",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 60,
+      "zero_based": 59,
+      "receipt": "turn906468637view0",
+      "scope": "印59 觀梅數訣序、八卦定阴阳次序",
+      "coverage": "new_page",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 61,
+      "zero_based": 60,
+      "receipt": "turn749186906view0",
+      "scope": "印60 革变图、动为用静为体",
+      "coverage": "new_page",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 62,
+      "zero_based": 61,
+      "receipt": "turn572684121view0",
+      "scope": "印61 诸图，定位未逐爻校",
+      "coverage": "new_page",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 63,
+      "zero_based": 62,
+      "receipt": "turn266554617view0",
+      "scope": "印62 革、初爻变艮及少女",
+      "coverage": "new_page",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 64,
+      "zero_based": 63,
+      "receipt": "turn204160998view0",
+      "scope": "印63 只定位占卦訣，低清",
+      "coverage": "new_page",
+      "preview_width": 250
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 65,
+      "zero_based": 64,
+      "receipt": "turn269510750view0",
+      "scope": "印64 阶段、体互、观梅恒",
+      "coverage": "new_page",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 66,
+      "zero_based": 65,
+      "receipt": "turn670896846view0",
+      "scope": "印65 内外生克",
+      "coverage": "new_page",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 67,
+      "zero_based": 66,
+      "receipt": "turn528254515view0",
+      "scope": "印66 轻重及衰旺",
+      "coverage": "new_page",
+      "preview_width": 500
+    },
+    {
+      "witness": "H1",
+      "pdf_page": 42,
+      "zero_based": 41,
+      "receipt": "turn758075803view0",
+      "scope": "观梅革初、乾巽",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "H1",
+      "pdf_page": 48,
+      "zero_based": 47,
+      "receipt": "turn758075803view1",
+      "scope": "少年十七五动",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "H1",
+      "pdf_page": 49,
+      "zero_based": 48,
+      "receipt": "turn758075803view2",
+      "scope": "牛师三动升",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 15,
+      "zero_based": 14,
+      "receipt": "turn568877401view0",
+      "scope": "少年与牛原例、鸡小畜字形",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 19,
+      "zero_based": 18,
+      "receipt": "turn733131222view0",
+      "scope": "占卜總說",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 22,
+      "zero_based": 21,
+      "receipt": "turn571773857view0",
+      "scope": "卦斷遺論及下接图题",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 23,
+      "zero_based": 22,
+      "receipt": "turn568877401view1",
+      "scope": "右图大畜小畜字形",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 27,
+      "zero_based": 26,
+      "receipt": "turn571773857view1",
+      "scope": "心易八卦體用訣及總訣",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 28,
+      "zero_based": 27,
+      "receipt": "turn651823088view1",
+      "scope": "总诀续、天时与人事",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 36,
+      "zero_based": 35,
+      "receipt": "turn131226816view2",
+      "scope": "坟墓十八、终题，左附记，协同复核",
+      "coverage": "re-read_existing"
+    }
+  ],
+  "entries": [
+    {
+      "id": "MH-LEX-0033",
+      "term": "事應／事之應／人事之應",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "W56",
+        "H2:3",
+        "K19",
+        "K28",
+        "W65",
+        "H2:14–15"
+      ],
+      "context": "占卜总说次看体用，人事占第二另起。",
+      "grammar": "K19『用爲事之應』可在應字后断，下一用为生体的主语。H2:3『事應用〔重墨〕體』未辨之。W56『用為事。應用事體及比和則吉』照录疑处。",
+      "preferred": "W65与H2人事用为宾，K28用为人事之应。支持角色与下句施受分开。",
+      "alternatives": [
+        "W的事可能涉生的传写或排印，亦可能语段错接。需他本辨。"
+      ],
+      "impact": "不从连续的应用二字生成一条应用程序式命令，也不把用固定为某个来人。",
+      "status": "open_reading",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0127",
+        "MH-S-0036"
+      ],
+      "limit": "K19不能反改W56。K27『用卦爲』后主字形旁有小字，未裁。"
+    },
+    {
+      "id": "MH-LEX-0034",
+      "term": "中應／末應／未來之期／末後之期",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "W59–60",
+        "H2:8–9",
+        "K27–28",
+        "H2:65",
+        "W108–109"
+      ],
+      "context": "总诀位置与互变专条平行。",
+      "grammar": "K27以事之中應、末應为互变表语。W60未来，H2:9及K28末後。W108、H2:65另列即、中间、终。K28两种先后前见或。",
+      "preferred": "相对阶段可对齐，情态单列。‘或’可为不确定或分举。",
+      "alternatives": [
+        "把两句作为确定次序的例式，不能据此删除或。"
+      ],
+      "impact": "阶段标签没有给出具体天数。B1084两组先后测试只核次序，保留K语气。",
+      "status": "method_limited",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0036",
+        "MH-S-0127",
+        "MH-S-2700"
+      ],
+      "limit": "不由此制定权重、时长、应验率或支序。"
+    },
+    {
+      "id": "MH-LEX-0035",
+      "term": "體互／互見／但取／俱取",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "W23",
+        "W55",
+        "W88",
+        "W107–109",
+        "H1:42",
+        "H2:61",
+        "H2:63",
+        "H2:65",
+        "T3:L218–220"
+      ],
+      "context": "同侧定义后接折花人物。W的体后圈与体互后圈位置不同。",
+      "grammar": "H2:65『兌爲體互見女子』中互可上属體或下连見。若乾一侧互在則之前。下文乾兑均克体却只取兑。",
+      "preferred": "按同侧定义，优先试读『兌爲體互｜見…』与『乾爲體互｜則…』平行。W保留圈点及俱取，H2此处倾向但取。",
+      "alternatives": [
+        "照W首圈读体、互见，需解释体是本体还是省称。",
+        "T3把第二互断到则前作下句，属现代标点层。"
+      ],
+      "impact": "人物取象不等价于生克裁决。W与H均见恒、兑乾及另一处革，不能改一字消掉问题。",
+      "status": "open_punctuation",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0038",
+        "MH-S-0127",
+        "MH-S-0006"
+      ],
+      "limit": "不推两本独立、祖本或既定动爻，缺少能裁决首句的早期标点。"
+    },
+    {
+      "id": "MH-LEX-0036",
+      "term": "二者俱吉／互變俱生／互變俱克",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "W28",
+        "W58–59",
+        "K15",
+        "K22",
+        "H1:48–49",
+        "H2:6–7"
+      ],
+      "context": "少年与牛原例及复述。语义对齐时克统摄尅等形。",
+      "grammar": "少年二者回指喜色与易辞，后接互变。俱统摄哪个集合要先找主语层次。K15并有俱是生气之卦。",
+      "preferred": "互、变可作两项归纳，互内部取哪一卦尚未明示。",
+      "alternatives": [
+        "两互逐一与变用皆同向，两例不合。",
+        "用互、特取震或任一互满足，两例均无法区分。"
+      ],
+      "impact": "分开集合与量词。另记牛例W58及H2:7用不生体，K22用不尅体，两否定在此盘恰同真。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0036",
+        "MH-S-0038",
+        "MH-S-0127",
+        "MH-S-2704"
+      ],
+      "limit": "合例只约束局部归纳，不反推一般取舍、成功率或预言。"
+    },
+    {
+      "id": "MH-LEX-0037",
+      "term": "山〔大形〕賁",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "K15",
+        "K22",
+        "K23",
+        "W58",
+        "H2:7"
+      ],
+      "context": "K22左页复述少年。",
+      "grammar": "中间字近大，末字下部开脚，较近K15賁之六五、賁于丘园的賁。K23图右大畜、小畜及K15左鸡例畜下收田。",
+      "preferred": "保留中字疑形，末字倾向賁。",
+      "alternatives": [
+        "中字可能是火的简写。若连读大畜，须另解末字与原例对应。"
+      ],
+      "impact": "录字、校读、卦名三栏处理。不能把大形直接登记为第二种起卦结果。",
+      "status": "open_glyph",
+      "support": [
+        "MH-S-0036",
+        "MH-S-0004",
+        "MH-S-0127"
+      ],
+      "limit": "图形比较未定书手或承传。未以十七或束帛单独定字。"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0001": "B1085 韩藏第二文件首次补定位58–67。卷二终、卷三内题、图说及体互例连见。与第一册同馆藏，不增谱系。",
+    "MH-Q-0017": "B1085 K19事之应、K28人事之应与W65、韩二14宾分列。W56应用事体及K27旁字待校。",
+    "MH-Q-0024": "B1085 牛例用不生体和用不克体在本盘同真，形式反例能分。不可把两个否定当同义。",
+    "MH-Q-0036": "B1085 韩二65亦有观梅恒、互兑乾，取兑前似但。少年牛的用互恰皆震且变巽，两例不识别用互、取震与任一合向，俱的集合未决。",
+    "MH-Q-0038": "B1085 韩二66–67与W109–110同见内外生克、物与色及轻重，不能用形式关系消除混合条件。"
+  },
+  "source_updates": {
+    "MH-S-0004": "文明本13旧页。观梅三处革相关文字与卷三恒例、体互分词、两例及分章重读。",
+    "MH-S-0038": "韩藏第一册观梅、少年、牛原例3旧页，分册不另算传承。",
+    "MH-S-0127": "第二册卷二旧页7，另补物理58至67连续10页定位，64低清，仅识题。卷三印64体互及恒例。",
+    "MH-S-0036": "庆应7旧页，卦名对字、总说、总诀、人事占及终题，不把未见直接记为删节。",
+    "MH-S-0006": "卷三L218–220网上录文，turn943294199view0，断句与W圈位分开。",
+    "MH-S-2700": "或条L36、42，turn372537514view0，K28或先的情态与分举候选。"
+  },
+  "ledger": {
+    "new_sources": 1,
+    "updated_sources": 6,
+    "new_questions": 0,
+    "updated_questions": 5,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 10,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2704,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "四套页码与来源回写",
+    "新增页与低清范围",
+    "五条词典及辞书绑定",
+    "取兑及否定的三方读法",
+    "两例体用、互、变位",
+    "七种互选择的区分力",
+    "否定谓语反例"
+  ]
+}
