@@ -1,0 +1,701 @@
+{
+  "schema": "MH-SPATIAL-RELATIVE-MOTION-AND-OBSERVATION-BOUNDARY-B1139-V1",
+  "batch": "B1139",
+  "date": "2026-12-29",
+  "parent_batch": "B1138",
+  "title": "空间参照：移动观察者、相对运动、端点与观测资格",
+  "baseline": {
+    "head": "961b280fb698c8c965f09e3dc4143889cc827924",
+    "tree": "121342763c7f88a86570eeea02b591604d87c86d",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52530867649,
+    "recovery_job": 162523698002,
+    "recovery": "实际读取精确HEAD R5 PASS；本地未运行启动脚本；一次状态对象误回显导致截断，随后改精确字段；不宣称平台稳定"
+  },
+  "summary": "B1139复核卷一端法五例、风鸟声音、卷二方卦动静向背、卷三动静坐端电子录文，承B1082/1083三本语法差异与B421/B443/B577既有方位矩阵，不重计原页或来源。新增移动观察者的相对运动条件反例：同地理方位及同物体速度可随观察者运动改变接近/远离；瞬时切向、端点等距、经过最近点及共点分离。12合成轨迹、7距离区间、53项JS断言，坐标平移/共速度与旋转不变量；不是古法定义或效验，不以二时点净距离代替全过程向背。更新Q0042/Q0070，原页0、真实效验0、新规则0，软件冻结。",
+  "next": "B1140：空间底层支线阶段收敛，只有新原页、可判别的真实事前观察或独立历史测向证据再重开。优先P0 MH-Q-0001及时间/数输入的实际见证：回接B1127–1129韩国馆藏CNTS-00047693311《心易梅花數》日本写本，尝试合法逐页取得N12起尚未核目标文字页与末页抄记，聚焦占动物/静物、端法、方位图及声音/字数等具体篇章；按物理页、图内页、目录纪年、实际抄记分层，与W/H/K已有原页记录定向比较，不重复计N2–11。若图像不可达，先定位可核的目录/镜像/其他独立见证，仍无实质证据即记录阻塞转下一有区分力的底层输入任务；四P0开放，不改生产软件。",
+  "evidence": [
+    {
+      "source_id": "MH-S-1693",
+      "location": "卷一占动物、端法 L348–368；五例 L433–469；风觉占、鸟占、听声音 L476–491",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+      "scope": "实际电子录文重读，未取得新原页"
+    },
+    {
+      "source_id": "MH-S-1694",
+      "location": "卷二方卦 L519–523；动静及向背 L584–599",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷二",
+      "scope": "实际电子录文重读"
+    },
+    {
+      "source_id": "MH-S-1695",
+      "location": "卷三动静、坐端 L232–251",
+      "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+      "scope": "实际电子录文重读"
+    }
+  ],
+  "prior_scope": {
+    "B115": "768端法输入与方位敏感性，不重跑",
+    "B116": "磁北/真北与八方角界，不重跑",
+    "B421": "位置/来源/原点与共点已分层",
+    "B443": "远程媒介与姿态依赖已分层",
+    "B577": "身体朝向、地理方向与显示旋转已分层",
+    "B1082": "W/H往巽与K从巽语法差异、五例角色及反向轨迹已核，不作新发现",
+    "B1083": "坐端局部原点与李本固电子层异文已核，未重取原页"
+  },
+  "clauses": [
+    [
+      "占動物",
+      "物來之方位",
+      "来源字面候选；例文含三种语法，不统一速度方向",
+      "物体过去实际位置、观察者原点、边界未明"
+    ],
+    [
+      "老人",
+      "往巽方（W/H）；從巽方來（K）",
+      "去向／来源；旧B1082三本同下卦巽",
+      "瞬时速度、途中位置、与占者距离变化未明"
+    ],
+    [
+      "少年",
+      "從離方來",
+      "来源方离",
+      "准确轨迹及接近速率未明"
+    ],
+    [
+      "牛、雞",
+      "鳴于坎方／乾方",
+      "鸣叫事件方位",
+      "面向、速度、声传播路径未明"
+    ],
+    [
+      "枯枝",
+      "墜地于兌方",
+      "坠地事件方位",
+      "树根方位、三维路径、水平速度未明"
+    ],
+    [
+      "風覺占",
+      "風從何方而來",
+      "来风方向",
+      "局地气流、上游历史轨迹不是同物理量"
+    ],
+    [
+      "鳥／聽聲音",
+      "方所",
+      "所见／所闻方所",
+      "直接声源、反射及媒介未明"
+    ],
+    [
+      "方卦之應",
+      "來占之人在何卦位／水從坎來",
+      "前者人位参用，后者来方旺衰再参体",
+      "不等同端法下卦或向背"
+    ],
+    [
+      "向背",
+      "相向而來／相背而去",
+      "动态关系；古文未给速度或距离判据",
+      "相对距离模型只作候选，不裁古法"
+    ],
+    [
+      "坐端",
+      "以我之所坐為中",
+      "局部明确占者原点",
+      "坐向和所有其他法的原点未明"
+    ]
+  ],
+  "model": {
+    "status": "research_candidate_only",
+    "definitions": "在固定局部平面参考系、相同事件时点，r=P−O，w=vP−vO；若r非零且速度可得，距离瞬时导数为r·w/|r|。符号区分瞬时接近、远离及径向速度为零。匀速假设下Δ|r|²=2Δt(r·w)+Δt²|w|²，最近时点候选t*=−r·w/|w|²；只反映物理量，不将其定义为古籍向背。若相对速度不恒定，端点净变化不能推出中间路径。单帧、共点、原点缺失保留未知；共点时距离本身有定义，方向和上述导数表达式无定义。",
+    "interval_rule": "非负距离闭区间：若after.max<before.min，可证采样端点净接近；若after.min>before.max，可证净远离；两区间同为一个点且相同仅证端点等距；重叠、接触、缺失时严格符号未定。这里不含相关误差模型，不证明单调或古法。",
+    "record_conditions": [
+      "方法与观察角色及冻结时点",
+      "对象与占者分别定位，原点及参考系、地理/磁/身体/屏幕方向标记",
+      "原始事件的观察时窗、两者同步位置序列/速度（或标未知）、距离误差区间",
+      "来源方、目的方、事件位置、对象自身朝向、声源和听觉感知方分别记录，不能从下卦倒推",
+      "媒介位置和原事件位置分离；前瞻比较先固定模型及弃权，不能以结果回选",
+      "无现场方向、轨迹或误差证据不补造；不选择径向模型作为传统定义"
+    ],
+    "counterexamples": [
+      {
+        "id": "F01",
+        "observer": [
+          0,
+          0
+        ],
+        "object": [
+          5,
+          0
+        ],
+        "observer_v": [
+          1,
+          0
+        ],
+        "object_v": [
+          0,
+          0
+        ],
+        "dt": 1,
+        "expect": [
+          -1,
+          -1,
+          false
+        ],
+        "meaning": "静物、观察者接近",
+        "observed": {
+          "r": [
+            5,
+            0
+          ],
+          "w": [
+            -1,
+            0
+          ],
+          "radial": -1,
+          "end_delta": -9,
+          "net": -1,
+          "interior_minimum": false,
+          "coincident_start": false
+        }
+      },
+      {
+        "id": "F02",
+        "observer": [
+          0,
+          0
+        ],
+        "object": [
+          5,
+          0
+        ],
+        "observer_v": [
+          -1,
+          0
+        ],
+        "object_v": [
+          0,
+          0
+        ],
+        "dt": 1,
+        "expect": [
+          1,
+          1,
+          false
+        ],
+        "meaning": "同一位置、静物，观察者远离",
+        "observed": {
+          "r": [
+            5,
+            0
+          ],
+          "w": [
+            1,
+            0
+          ],
+          "radial": 1,
+          "end_delta": 11,
+          "net": 1,
+          "interior_minimum": false,
+          "coincident_start": false
+        }
+      },
+      {
+        "id": "F03",
+        "observer": [
+          0,
+          0
+        ],
+        "object": [
+          5,
+          0
+        ],
+        "observer_v": [
+          2,
+          0
+        ],
+        "object_v": [
+          1,
+          0
+        ],
+        "dt": 1,
+        "expect": [
+          -1,
+          -1,
+          false
+        ],
+        "meaning": "同向东行，观察者追近",
+        "observed": {
+          "r": [
+            5,
+            0
+          ],
+          "w": [
+            -1,
+            0
+          ],
+          "radial": -1,
+          "end_delta": -9,
+          "net": -1,
+          "interior_minimum": false,
+          "coincident_start": false
+        }
+      },
+      {
+        "id": "F04",
+        "observer": [
+          0,
+          0
+        ],
+        "object": [
+          5,
+          0
+        ],
+        "observer_v": [
+          0,
+          0
+        ],
+        "object_v": [
+          1,
+          0
+        ],
+        "dt": 1,
+        "expect": [
+          1,
+          1,
+          false
+        ],
+        "meaning": "同一物体速度，观察者静止",
+        "observed": {
+          "r": [
+            5,
+            0
+          ],
+          "w": [
+            1,
+            0
+          ],
+          "radial": 1,
+          "end_delta": 11,
+          "net": 1,
+          "interior_minimum": false,
+          "coincident_start": false
+        }
+      },
+      {
+        "id": "F05",
+        "observer": [
+          0,
+          0
+        ],
+        "object": [
+          5,
+          0
+        ],
+        "observer_v": [
+          0,
+          0
+        ],
+        "object_v": [
+          0,
+          1
+        ],
+        "dt": 1,
+        "expect": [
+          0,
+          1,
+          false
+        ],
+        "meaning": "瞬时切向，随后距离增加",
+        "observed": {
+          "r": [
+            5,
+            0
+          ],
+          "w": [
+            0,
+            1
+          ],
+          "radial": 0,
+          "end_delta": 1,
+          "net": 1,
+          "interior_minimum": false,
+          "coincident_start": false
+        }
+      },
+      {
+        "id": "F06",
+        "observer": [
+          0,
+          0
+        ],
+        "object": [
+          2,
+          0
+        ],
+        "observer_v": [
+          0,
+          0
+        ],
+        "object_v": [
+          -3,
+          0
+        ],
+        "dt": 1,
+        "expect": [
+          -1,
+          -1,
+          true
+        ],
+        "meaning": "越过原点，净距缩短但途中先近后远",
+        "observed": {
+          "r": [
+            2,
+            0
+          ],
+          "w": [
+            -3,
+            0
+          ],
+          "radial": -1,
+          "end_delta": -3,
+          "net": -1,
+          "interior_minimum": true,
+          "coincident_start": false
+        }
+      },
+      {
+        "id": "F07",
+        "observer": [
+          0,
+          0
+        ],
+        "object": [
+          1,
+          0
+        ],
+        "observer_v": [
+          0,
+          0
+        ],
+        "object_v": [
+          -2,
+          0
+        ],
+        "dt": 1,
+        "expect": [
+          -1,
+          0,
+          true
+        ],
+        "meaning": "越过原点，端点等距而非静止",
+        "observed": {
+          "r": [
+            1,
+            0
+          ],
+          "w": [
+            -2,
+            0
+          ],
+          "radial": -1,
+          "end_delta": 0,
+          "net": 0,
+          "interior_minimum": true,
+          "coincident_start": false
+        }
+      },
+      {
+        "id": "F08",
+        "observer": [
+          0,
+          0
+        ],
+        "object": [
+          5,
+          0
+        ],
+        "observer_v": [
+          1,
+          2
+        ],
+        "object_v": [
+          1,
+          2
+        ],
+        "dt": 1,
+        "expect": [
+          0,
+          0,
+          false
+        ],
+        "meaning": "共同平移，相对静止但地理运动",
+        "observed": {
+          "r": [
+            5,
+            0
+          ],
+          "w": [
+            0,
+            0
+          ],
+          "radial": 0,
+          "end_delta": 0,
+          "net": 0,
+          "interior_minimum": false,
+          "coincident_start": false
+        }
+      },
+      {
+        "id": "F09",
+        "observer": [
+          0,
+          0
+        ],
+        "object": [
+          0,
+          0
+        ],
+        "observer_v": [
+          0,
+          0
+        ],
+        "object_v": [
+          1,
+          0
+        ],
+        "dt": 1,
+        "expect": [
+          null,
+          1,
+          false
+        ],
+        "meaning": "初始共点，方位和径向方向未定义",
+        "observed": {
+          "r": [
+            0,
+            0
+          ],
+          "w": [
+            1,
+            0
+          ],
+          "radial": null,
+          "end_delta": 1,
+          "net": 1,
+          "interior_minimum": false,
+          "coincident_start": true
+        }
+      },
+      {
+        "id": "F10",
+        "observer": [
+          0,
+          0
+        ],
+        "object": [
+          5,
+          0
+        ],
+        "observer_v": null,
+        "object_v": null,
+        "dt": 1,
+        "expect": [
+          null,
+          null,
+          false
+        ],
+        "meaning": "单帧方位不能判断接近",
+        "observed": {
+          "r": [
+            5,
+            0
+          ],
+          "w": null,
+          "radial": null,
+          "end_delta": null,
+          "net": null,
+          "interior_minimum": false,
+          "coincident_start": false
+        }
+      },
+      {
+        "id": "F11",
+        "observer": null,
+        "object": [
+          5,
+          0
+        ],
+        "observer_v": null,
+        "object_v": [
+          1,
+          0
+        ],
+        "dt": 1,
+        "expect": [
+          null,
+          null,
+          false
+        ],
+        "meaning": "原点缺失，不能生成相对运动",
+        "observed": {
+          "r": null,
+          "w": null,
+          "radial": null,
+          "end_delta": null,
+          "net": null,
+          "interior_minimum": false,
+          "coincident_start": false
+        }
+      },
+      {
+        "id": "F12",
+        "observer": [
+          0,
+          0
+        ],
+        "object": [
+          2,
+          1
+        ],
+        "observer_v": [
+          0,
+          0
+        ],
+        "object_v": [
+          -4,
+          0
+        ],
+        "dt": 1,
+        "expect": [
+          -1,
+          0,
+          true
+        ],
+        "meaning": "未过原点，仍先近后远并端点等距",
+        "observed": {
+          "r": [
+            2,
+            1
+          ],
+          "w": [
+            -4,
+            0
+          ],
+          "radial": -1,
+          "end_delta": 0,
+          "net": 0,
+          "interior_minimum": true,
+          "coincident_start": false
+        }
+      }
+    ],
+    "intervals": [
+      {
+        "id": "I01",
+        "before": [
+          4,
+          5
+        ],
+        "after": [
+          1,
+          2
+        ],
+        "expect": -1
+      },
+      {
+        "id": "I02",
+        "before": [
+          1,
+          2
+        ],
+        "after": [
+          4,
+          5
+        ],
+        "expect": 1
+      },
+      {
+        "id": "I03",
+        "before": [
+          2,
+          4
+        ],
+        "after": [
+          3,
+          5
+        ],
+        "expect": null
+      },
+      {
+        "id": "I04",
+        "before": [
+          2,
+          4
+        ],
+        "after": [
+          4,
+          6
+        ],
+        "expect": null
+      },
+      {
+        "id": "I05",
+        "before": [
+          3,
+          3
+        ],
+        "after": [
+          3,
+          3
+        ],
+        "expect": 0
+      },
+      {
+        "id": "I06",
+        "before": null,
+        "after": [
+          1,
+          2
+        ],
+        "expect": null
+      },
+      {
+        "id": "I07",
+        "before": [
+          1,
+          3
+        ],
+        "after": [
+          2,
+          2
+        ],
+        "expect": null
+      }
+    ],
+    "checks": 53
+  },
+  "question_updates": {
+    "MH-Q-0042": "B1139电子录文回查并承B421/B443/B577/B1082/1083原页记录，不重计。方应、端法方位、坐端位置与向背动态关系分开；移动观察者与相对距离为现代测量候选，不定义传统向背。",
+    "MH-Q-0070": "B1139新增移动观察者相对运动最小反例与距离区间门禁：同位置/物体速度随观察者运动可有反向径向标签，端点等距或净接近不证全过程，单帧与共点不补方向。记录对象、观察者、事件时窗、参考系、两者位置/速度、来源/目的/声源分别及误差；不裁古法或预测。"
+  },
+  "ledger": {
+    "new_sources": 0,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 2,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2869,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "verification": "实际执行研究用JS断言 53 项；12合成轨迹、7区间；脚本可复算。旧原页只引用既有回执；本轮新原页0、独立见证0、真实预测0；新HEAD CI待验。"
+}
