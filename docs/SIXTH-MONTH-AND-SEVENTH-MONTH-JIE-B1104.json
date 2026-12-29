@@ -1,0 +1,491 @@
+{
+  "schema": "MH-SIXTH-MONTH-AND-SEVENTH-MONTH-JIE-V1",
+  "batch": "B1104",
+  "date": "2026-12-29",
+  "parent_batch": "B1103",
+  "title": "六月廿二为什么能写立秋七月节",
+  "baseline": {
+    "head": "7e0aa3ff20647f77ebf17b11802ec6c3a334aff4",
+    "tree": "1aaacf9e26aa31c69a809e1e216dc2d3884a1702",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52456189967,
+    "recovery_job": 162273877852,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1104 李慈铭六月廿二记立秋七月节，四期《申报》到九天后才换七月。节名、起卦月数、当令支分列。若只改七月或只进一日，子时两种输入可同得上八下一动三。",
+  "next": "B1105 扩至庚寅日记前十三气，与附历逐格核省分及惊蛰异文。用同书邻年作外部约束，区分日记、附编与现代回算的误差，回到梅花的取时、换日、月令分辨。保留四P0，软件冻结。",
+  "prior": [
+    "docs/PHILOLOGY-MONTH-DAY-AND-DIRECTION-B1093.json",
+    "docs/NIGHT-ZI-AND-MINUTES-IN-TWO-ALMANACS-B1102.json",
+    "docs/YEAR-OF-QUARTER-HOURS-AND-TWO-DATE-CONFLICTS-B1103.json"
+  ],
+  "work_package": "直接检查七月節是否要求日历也已进入七月。用同一条立秋分别测试月号、时支、换日及旺衰四种问题，控制一次只改一个参数。",
+  "diary": {
+    "start": [
+      169,
+      6,
+      1,
+      "己亥"
+    ],
+    "entries": [
+      [
+        190,
+        21,
+        "己未"
+      ],
+      [
+        191,
+        22,
+        "庚申"
+      ],
+      [
+        192,
+        23,
+        "辛酉"
+      ]
+    ],
+    "record": "二十二日庚申末伏夜子初一刻六分立秋七月節",
+    "minute": 1401,
+    "within_quarter": 6,
+    "companion": {
+      "record": "二十一日〔己〕丑未初二刻四分小暑六月節",
+      "month": 5,
+      "preceding": "戊子",
+      "following": "庚寅",
+      "caution": "干字写法简，初读近乙。与相邻日、六月朔及附表互证后校作己，仍保留字形疑点。"
+    }
+  },
+  "mastheads": [
+    [
+      "SB0807",
+      "1890-08-07",
+      6,
+      22
+    ],
+    [
+      "SB0808",
+      "1890-08-08",
+      6,
+      23
+    ],
+    [
+      "SB0815",
+      "1890-08-15",
+      6,
+      30
+    ],
+    [
+      "SB0816",
+      "1890-08-16",
+      7,
+      1
+    ]
+  ],
+  "parallel": [
+    [
+      "小暑",
+      6,
+      "節"
+    ],
+    [
+      "大暑",
+      6,
+      "中"
+    ],
+    [
+      "立秋",
+      7,
+      "節"
+    ],
+    [
+      "處暑",
+      7,
+      "中"
+    ]
+  ],
+  "times": [
+    [
+      "当日日记题注",
+      84060,
+      1
+    ],
+    [
+      "附表所列刻首",
+      83700,
+      1
+    ],
+    [
+      "116°23′名义平时投影",
+      82412,
+      12
+    ]
+  ],
+  "time_basis": "前二项采用B1102的半时辰读法。第三项为B1103的对照。各自表内判支，不假定钟面同源、同制或史料精确到秒。",
+  "test_inputs": [
+    [
+      6,
+      22,
+      1,
+      [
+        7,
+        8,
+        2
+      ]
+    ],
+    [
+      6,
+      22,
+      12,
+      [
+        7,
+        3,
+        1
+      ]
+    ],
+    [
+      6,
+      23,
+      1,
+      [
+        8,
+        1,
+        3
+      ]
+    ],
+    [
+      6,
+      23,
+      12,
+      [
+        8,
+        4,
+        2
+      ]
+    ],
+    [
+      7,
+      22,
+      1,
+      [
+        8,
+        1,
+        3
+      ]
+    ],
+    [
+      7,
+      22,
+      12,
+      [
+        8,
+        4,
+        2
+      ]
+    ],
+    [
+      7,
+      23,
+      1,
+      [
+        1,
+        2,
+        4
+      ]
+    ],
+    [
+      7,
+      23,
+      12,
+      [
+        1,
+        5,
+        3
+      ]
+    ]
+  ],
+  "key_pair": [
+    [
+      6,
+      23,
+      1
+    ],
+    [
+      7,
+      22,
+      1
+    ]
+  ],
+  "ref_branches": [
+    [
+      "月号六配未",
+      "未",
+      "土",
+      "水"
+    ],
+    [
+      "节后另配申",
+      "申",
+      "金",
+      "木"
+    ],
+    [
+      "纪日庚申",
+      "申",
+      "金",
+      "木"
+    ],
+    [
+      "次日辛酉",
+      "酉",
+      "金",
+      "木"
+    ]
+  ],
+  "limit": "代数交叉表包括反事实组合。只用子时比较子初进日；亥时的次日行是另一日取样。节气题注不是占例，更不以现代回算认定当时具体钟制。",
+  "witnesses": {
+    "LCM": {
+      "source": "MH-S-2778",
+      "edition": "李慈銘《荀學齋日記》後甲集之下，1988北京燕山出版社影印，SSID-12529229",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/SSID-12529229_荀學齋日記_2_後甲集下.pdf",
+      "pdf_pages": 202,
+      "catalog": "https://ci.nii.ac.jp/ncid/BA65010546",
+      "catalog_check": "turn917605005view1",
+      "scan_information": "turn917605005view0"
+    },
+    "ZYF": {
+      "source": "MH-S-2769",
+      "edition": "《子平真詮》合刊附《新增萬年書》，NLC416-11jh010455-35296",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/NLC416-11jh010455-35296_子平真詮.pdf",
+      "pdf_pages": 287
+    },
+    "D": {
+      "source": "MH-S-2706",
+      "edition": "《故宮珍本叢刊》415册首书德聚堂本（馆藏影印线索）；清刊依目录，不定刊年或版次。",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GGZBCK415_梅花易數_増補詳注六爻一撮金易數_官板大六壬神課金口訣_邵子易數_大六壬課經集.pdf",
+      "pdf_pages": 502,
+      "catalog": "https://commons.wikimedia.org/wiki/File:GGZBCK415_梅花易數_増補詳注六爻一撮金易數_官板大六壬神課金口訣_邵子易數_大六壬課經集.pdf"
+    },
+    "SB0807": {
+      "source": "MH-S-2785",
+      "edition": "《申報》1890-08-07 报头",
+      "url": "https://commons.wikimedia.org/wiki/File:Shenbao_1890-08-07.pdf",
+      "pdf_pages": 14,
+      "metadata": "turn742750883view0"
+    },
+    "SB0808": {
+      "source": "MH-S-2786",
+      "edition": "《申報》1890-08-08 报头",
+      "url": "https://commons.wikimedia.org/wiki/File:Shenbao_1890-08-08.pdf",
+      "pdf_pages": 10,
+      "metadata": "turn742750883view1"
+    },
+    "SB0815": {
+      "source": "MH-S-2787",
+      "edition": "《申報》1890-08-15 报头",
+      "url": "https://commons.wikimedia.org/wiki/File:Shenbao_1890-08-15.pdf",
+      "pdf_pages": 12,
+      "metadata": "turn742750883view2"
+    },
+    "SB0816": {
+      "source": "MH-S-2788",
+      "edition": "《申報》1890-08-16 报头",
+      "url": "https://commons.wikimedia.org/wiki/File:Shenbao_1890-08-16.pdf",
+      "pdf_pages": 10,
+      "metadata": "turn742750883view3"
+    }
+  },
+  "views": [
+    {
+      "witness": "D",
+      "pdf_page": 34,
+      "zero_based": 33,
+      "receipt": "turn253663931view0",
+      "scope": "上、下廿三至廿四，时令之应分跨页栏及方卦。",
+      "coverage": "reuse_B1093",
+      "preview_width": 960,
+      "prior": "B1093"
+    },
+    {
+      "witness": "ZYF",
+      "pdf_page": 244,
+      "zero_based": 243,
+      "receipt": "turn284168689view0",
+      "scope": "附表六月大，廿二庚申夜子一刻立秋；次月七月小。",
+      "coverage": "reuse_B1103",
+      "prior": "B1103"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 159,
+      "zero_based": 158,
+      "receipt": "turn283494379view0",
+      "scope": "五月二十日戊子",
+      "coverage": "new_page",
+      "verification": "协同核图"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 160,
+      "zero_based": 159,
+      "receipt": "turn261068759view0",
+      "scope": "廿一日〔己〕丑未初二刻四分小暑六月節。",
+      "coverage": "new_page",
+      "verification": "主读与协同核图"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 161,
+      "zero_based": 160,
+      "receipt": "turn283494379view2",
+      "scope": "二十二日庚寅",
+      "coverage": "new_page",
+      "verification": "协同核图"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 169,
+      "zero_based": 168,
+      "receipt": "turn517073432view0",
+      "scope": "右一六月己亥朔。",
+      "coverage": "new_page",
+      "verification": "主读与协同核图"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 190,
+      "zero_based": 189,
+      "receipt": "turn489580360view0",
+      "scope": "二十一日己未",
+      "coverage": "new_page",
+      "verification": "协同核图"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 191,
+      "zero_based": 190,
+      "receipt": "turn456442821view0",
+      "scope": "右二，廿二日庚申、末伏、立秋七月節。",
+      "coverage": "new_page",
+      "verification": "主读与协同核图"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 192,
+      "zero_based": 191,
+      "receipt": "turn387585919view0",
+      "scope": "二十三日辛酉。",
+      "coverage": "new_page",
+      "verification": "主读与协同核图"
+    },
+    {
+      "witness": "SB0807",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn335027527view0",
+      "scope": "右光绪十六年，左6月22日。",
+      "coverage": "new_page",
+      "verification": "主读原页500像素预览"
+    },
+    {
+      "witness": "SB0808",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn335027527view1",
+      "scope": "右光绪十六年，左6月23日。",
+      "coverage": "new_page",
+      "verification": "主读原页500像素预览"
+    },
+    {
+      "witness": "SB0815",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn335027527view2",
+      "scope": "右光绪十六年，左6月30日。",
+      "coverage": "new_page",
+      "verification": "主读原页500像素预览"
+    },
+    {
+      "witness": "SB0816",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn335027527view3",
+      "scope": "右光绪十六年，左7月1日。",
+      "coverage": "new_page",
+      "verification": "主读原页500像素预览"
+    }
+  ],
+  "entries": [
+    {
+      "id": "MH-LEX-0080",
+      "term": "七月節／七月中（節氣配月）",
+      "system": "梅花易数",
+      "work": "李慈铭日记、节气配列平行文本。《梅花易數》卷二作应用对照",
+      "anchors": [
+        "LCM 169、190–192",
+        "SB0807、SB0808、SB0815、SB0816各1",
+        "《月令七十二候集解》小暑至处暑",
+        "《七政算內外篇》六月、七月",
+        "D34上下"
+      ],
+      "context": "日记前置廿二日庚申，后接立秋七月節，纸上连续日序仍属六月。",
+      "grammar": "立秋｜七月節与處暑｜七月中形成对举。七月限定節，中与節成对。该语境的中不能直接解作十五日，節也不等同朔。",
+      "preferred": "先把七月節作为立秋在节中配列里的名称说明，日记纪日另从朔与连续日名读取。",
+      "alternatives": [
+        "可另考以交节为支月界。该语法本身未宣布把纪日月数同步改七。",
+        "七月中也可在别的句型作七月之内；须有节气列举等上下文。"
+      ],
+      "impact": "先分记日期月数、节气名下的月号与当令支。按月日值之取旺衰还须交代参照。",
+      "status": "context_supported",
+      "support": [
+        "MH-S-2778",
+        "MH-S-2769",
+        "MH-S-2785",
+        "MH-S-2786",
+        "MH-S-2787",
+        "MH-S-2788",
+        "MH-S-2789",
+        "MH-S-2790",
+        "MH-S-2706"
+      ],
+      "limit": "单一日记只证该例可并写。历家名法不能独自裁决梅花年、月、日、时数与卦气。"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0027": "B1104 立秋七月节与六月廿二日同条，朔后月序和节气配月能异名。将节号当起卦月数与把子初当次日两种独立改动可产生完全相同的盘。",
+    "MH-Q-0064": "B1104 立秋日记夜子初一刻六分、附编夜子一刻，均与固定经线现代平时投影分属子、亥。历史日记已见该差，不由现代回算改写题注。",
+    "MH-Q-0066": "B1104 当年上海四期报头与日记前后相证。六月廿二至七月朔相隔九个日期步长；历月换名与七月节分记。",
+    "MH-Q-0067": "B1104 当令若取未和申，分属土旺水衰、金旺木衰。日支庚申与次日辛酉均在金组，两套取数即使同盘，同样不足以判用月或日。"
+  },
+  "source_updates": {
+    "MH-S-2778": "核六月朔与廿一至廿三三日连续文字，小暑再核前后日。七月節在六月廿二日下。",
+    "MH-S-2769": "沿B1103整页，立秋夜子一刻，与日记初一刻六分相容。",
+    "MH-S-2706": "沿B1093德聚堂34上下，仅给定支之后比较五行旺衰，不从表名决定支。"
+  },
+  "ledger": {
+    "new_sources": 6,
+    "updated_sources": 3,
+    "new_questions": 0,
+    "updated_questions": 4,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 11,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2790,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "六月朔和连续日干支",
+    "小暑前后两日与疑字",
+    "四报首核月末与新朔",
+    "节中配列平行录文",
+    "时支与刻分复算",
+    "月日输入等和及全盘同值",
+    "月支、日支分别问旺衰"
+  ]
+}

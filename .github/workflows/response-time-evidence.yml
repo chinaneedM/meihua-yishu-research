@@ -133,3 +133,5 @@ jobs:
         run: python3 scripts/audit-night-zi-b1102.py
       - name: Check B1103 annual quarter hours and two date conflicts
         run: python3 scripts/audit-calendar-quarters-b1103.py
+      - name: Check B1104 calendar month and jie label at autumn onset
+        run: python3 scripts/audit-sixth-month-seventh-jie-b1104.py
