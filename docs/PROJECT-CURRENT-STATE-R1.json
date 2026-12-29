@@ -2600,9 +2600,12 @@
     "scripts/audit-calendar-quarters-b1103.py",
     "docs/SIXTH-MONTH-AND-SEVENTH-MONTH-JIE-B1104.json",
     "docs/batches/B1104-SIXTH-MONTH-AND-SEVENTH-MONTH-JIE.md",
-    "scripts/audit-sixth-month-seventh-jie-b1104.py"
+    "scripts/audit-sixth-month-seventh-jie-b1104.py",
+    "docs/DIARY-THIRTEEN-TERMS-AND-THREE-YEAR-CONTROLS-B1105.json",
+    "docs/batches/B1105-DIARY-THIRTEEN-TERMS-AND-THREE-YEAR-CONTROLS.md",
+    "scripts/audit-diary-quarter-controls-b1105.py"
   ],
-  "next": "B1104 李慈铭六月廿二记立秋七月节，四期《申报》到九天后才换七月。节名、起卦月数、当令支分列。若只改七月或只进一日，子时两种输入可同得上八下一动三。 B1105 扩至庚寅日记前十三气，与附历逐格核省分及惊蛰异文。用同书邻年作外部约束，区分日记、附编与现代回算的误差，回到梅花的取时、换日、月令分辨。保留四P0，软件冻结。",
+  "next": "B1105 立春至立秋日记与附历十三组均同日同支，十一组同刻。相邻三年四十八组同气差帮助识别惊蛰异常，仍不能裁定清明。五个节名所配月份异于正文月号。 B1106 延至李慈铭后乙上，核处暑到次轮立春十二组及换年题注。检查冬至、小寒两个争议日数与时分，汇合全轮但分开末条，以立春检验年、月、日、时输入的等和问题。保留四P0与软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2688,16 +2691,16 @@
     }
   },
   "last_batch": {
-    "id": "B1104",
-    "kind": "sixth_month_and_seventh_month_jie",
-    "public_audit": "docs/SIXTH-MONTH-AND-SEVENTH-MONTH-JIE-B1104.json",
-    "new_sources": 6,
-    "updated_sources": 3,
+    "id": "B1105",
+    "kind": "diary_thirteen_terms_and_three_year_controls",
+    "public_audit": "docs/DIARY-THIRTEEN-TERMS-AND-THREE-YEAR-CONTROLS-B1105.json",
+    "new_sources": 0,
+    "updated_sources": 2,
     "new_questions": 0,
-    "updated_questions": 4,
+    "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 11,
+    "new_page_coverage": 12,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
@@ -2707,7 +2710,7 @@
     "private_manuscript_read": false,
     "production_software_changed": false,
     "validation_checks": 7,
-    "ci": "Exact push, diary sequence, four contemporary mastheads and collision of date inputs."
+    "ci": "Exact push, 13 matched diary entries, 48 annual deltas and two substitutions as controls."
   },
   "execution_policy": {
     "version": "R1",
@@ -4659,6 +4662,12 @@
         "audit": "docs/SIXTH-MONTH-AND-SEVENTH-MONTH-JIE-B1104.json",
         "active_sha256": "cfbfac07a494295bd40106673a052366e627f9578d433741f3b7126654697157",
         "audit_sha256": "3a0006d29ae15fa98ad1bc388f54aee5b3c73d3c996364f96a63fd8219ff2f63"
+      },
+      {
+        "batch": "B1105",
+        "audit": "docs/DIARY-THIRTEEN-TERMS-AND-THREE-YEAR-CONTROLS-B1105.json",
+        "active_sha256": "c548bd29ca697f253c123058dc971fe0f19f9d9eb34b081ef63d978d2725fa1d",
+        "audit_sha256": "c45ab743e3f7929e37d03d1a3e25069deb9f27798c720892e64baeec98c6e973"
       }
     ]
   },
@@ -4727,5 +4736,6 @@
   "progress_B1101": "B1101 1890年两历四次朔日起点相同。日本历印雨水、春分为同朔日凌晨，向西投影可落前日。两表分别列闰十二月、闰二月。若只重复月数且年数固定，88天窗内最后29天虽月名不同仍全同盘。",
   "progress_B1102": "B1102 李慈铭日记两处月末夜子与附历同日同刻，雨水余十三分能区分省分和就近取刻。乾隆谷雨两地差24分跨日，同取子一仍有两套日数。",
   "progress_B1103": "B1103 查附《新增萬年書》光绪十六年整页25格。冬至、小寒保留原字，两期《申报》支持十一月十一、廿五。二十四气与现代平时投影有8处换支，固定时差加省分不足以解释全页。",
-  "progress_B1104": "B1104 李慈铭六月廿二记立秋七月节，四期《申报》到九天后才换七月。节名、起卦月数、当令支分列。若只改七月或只进一日，子时两种输入可同得上八下一动三。"
+  "progress_B1104": "B1104 李慈铭六月廿二记立秋七月节，四期《申报》到九天后才换七月。节名、起卦月数、当令支分列。若只改七月或只进一日，子时两种输入可同得上八下一动三。",
+  "progress_B1105": "B1105 立春至立秋日记与附历十三组均同日同支，十一组同刻。相邻三年四十八组同气差帮助识别惊蛰异常，仍不能裁定清明。五个节名所配月份异于正文月号。"
 }

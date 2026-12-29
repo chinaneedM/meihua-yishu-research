@@ -1,0 +1,682 @@
+{
+  "schema": "MH-DIARY-THIRTEEN-TERMS-AND-THREE-YEAR-CONTROLS-V1",
+  "batch": "B1105",
+  "date": "2026-12-29",
+  "parent_batch": "B1104",
+  "title": "同日同支，刻数为什么仍有差别",
+  "baseline": {
+    "head": "874298b935cd1e488331304fd167cd761d73e62b",
+    "tree": "121e0627d85f76b99771927d116f3ec274c382ec",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52456735416,
+    "recovery_job": 162275686072,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1105 立春至立秋日记与附历十三组均同日同支，十一组同刻。相邻三年四十八组同气差帮助识别惊蛰异常，仍不能裁定清明。五个节名所配月份异于正文月号。",
+  "next": "B1106 延至李慈铭后乙上，核处暑到次轮立春十二组及换年题注。检查冬至、小寒两个争议日数与时分，汇合全轮但分开末条，以立春检验年、月、日、时输入的等和问题。保留四P0与软件冻结。",
+  "prior": [
+    "docs/NIGHT-ZI-AND-MINUTES-IN-TWO-ALMANACS-B1102.json",
+    "docs/YEAR-OF-QUARTER-HOURS-AND-TWO-DATE-CONFLICTS-B1103.json",
+    "docs/SIXTH-MONTH-AND-SEVENTH-MONTH-JIE-B1104.json"
+  ],
+  "work_package": "先判两载体相差哪一层，再用附编前后年检验异格。连续13气止于同一册。",
+  "fields": [
+    "影印帧",
+    "节气",
+    "日记所属月",
+    "日",
+    "日干支校读",
+    "时刻照读",
+    "分或空值",
+    "题下注月",
+    "只比刻序与初正是否同附表"
+  ],
+  "diary": [
+    [
+      5,
+      "立春",
+      "正",
+      15,
+      "丙辰",
+      "寅初二刻十分",
+      10,
+      "正月節",
+      true
+    ],
+    [
+      22,
+      "雨水",
+      "正",
+      29,
+      "庚午",
+      "夜子初二刻十三分",
+      13,
+      "正月中",
+      true
+    ],
+    [
+      43,
+      "驚蟄",
+      "二",
+      15,
+      "乙酉",
+      "亥正初刻六分",
+      6,
+      "二月節",
+      false
+    ],
+    [
+      55,
+      "春分",
+      "二",
+      30,
+      "庚子",
+      "夜子初一刻七分",
+      7,
+      "二月中",
+      true
+    ],
+    [
+      75,
+      "清明",
+      "閏二",
+      16,
+      "丙辰",
+      "寅初三刻二分",
+      2,
+      "三月節",
+      false
+    ],
+    [
+      89,
+      "穀雨",
+      "三",
+      2,
+      "辛未",
+      "午初一刻九分",
+      9,
+      "三月中",
+      true
+    ],
+    [
+      105,
+      "立夏",
+      "三",
+      17,
+      "丙戌",
+      "亥正初刻四分",
+      4,
+      "四月節",
+      true
+    ],
+    [
+      118,
+      "小滿",
+      "四",
+      3,
+      "壬寅",
+      "午初一刻十二分",
+      12,
+      "四月中",
+      true
+    ],
+    [
+      130,
+      "芒種",
+      "四",
+      19,
+      "戊午",
+      "丑正三刻十三分",
+      13,
+      "五月節",
+      true
+    ],
+    [
+      146,
+      "夏至",
+      "五",
+      5,
+      "癸酉",
+      "戌初三刻十二分",
+      12,
+      "五月中",
+      true
+    ],
+    [
+      160,
+      "小暑",
+      "五",
+      21,
+      "己丑",
+      "未初二刻四分",
+      4,
+      "六月節",
+      true
+    ],
+    [
+      174,
+      "大暑",
+      "六",
+      7,
+      "乙巳",
+      "辰初初刻",
+      null,
+      "六月中",
+      true
+    ],
+    [
+      191,
+      "立秋",
+      "六",
+      22,
+      "庚申",
+      "夜子初一刻六分",
+      6,
+      "七月節",
+      true
+    ]
+  ],
+  "qualifications": [
+    "5帧题年月后接立春。",
+    "55帧七分依B1102暂读。57帧只写閏月辛丑朔，依前后次序标为閏二。",
+    "118帧十二分的十参146帧同手，保留分数不确定时的子样本。",
+    "146帧初五癸酉与夏至时刻之间另有天气等文字。160帧己丑干字依B1104。",
+    "174帧刻后即气名，分留空。"
+  ],
+  "comparison": {
+    "term_count": 13,
+    "known_or_provisional": 12,
+    "match_at_mark": 11,
+    "floor_matches": 10,
+    "nearest_matches": 4,
+    "excluding_uncertain_minutes": [
+      55,
+      118
+    ],
+    "secure_subset": [
+      10,
+      8,
+      3
+    ],
+    "different_month_number": [
+      4,
+      6,
+      8,
+      10,
+      12
+    ],
+    "different_quarter": [
+      2,
+      4
+    ],
+    "same_branch": 13
+  },
+  "controls": {
+    "previous": [
+      "庚戌亥初三",
+      "乙丑酉初三",
+      "庚辰申正一",
+      "乙未酉初三",
+      "庚戌亥初三",
+      "丙寅卯初二",
+      "辛巳申正初",
+      "丁酉卯初二",
+      "壬子亥初初",
+      "戊辰未正初",
+      "甲申辰初三",
+      "庚子丑初初",
+      "乙卯酉初二",
+      "辛未辰正初",
+      "丙戌戌正初",
+      "壬寅卯初一",
+      "丁巳午初初",
+      "壬申未初三",
+      "丁亥未初二",
+      "壬寅巳正二",
+      "丁巳卯初二",
+      "辛未夜子初",
+      "丙戌申正初",
+      "辛丑巳初一"
+    ],
+    "following": [
+      "辛酉巳初一",
+      "丙子卯初二",
+      "辛卯寅初三",
+      "丙午卯初初",
+      "辛酉巳初二",
+      "丙子酉初初",
+      "壬辰寅初三",
+      "丁未酉初初",
+      "癸亥辰正三",
+      "己卯丑初二",
+      "甲午戌初一",
+      "庚戌午正三",
+      "丙寅卯初初",
+      "辛巳戌初二",
+      "丁酉辰初三",
+      "壬子申正三",
+      "丁卯亥正三",
+      "癸未丑初二",
+      "戊戌丑初一",
+      "壬子亥正一",
+      "丁卯酉初一",
+      "壬午巳正三",
+      "丁酉寅初三",
+      "辛亥亥初初"
+    ],
+    "quarter_differences": [
+      [
+        23,
+        23
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        20,
+        26
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        23
+      ],
+      [
+        24,
+        23
+      ],
+      [
+        23,
+        23
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        23
+      ],
+      [
+        23,
+        23
+      ],
+      [
+        24,
+        23
+      ],
+      [
+        23,
+        23
+      ],
+      [
+        23,
+        23
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        23
+      ],
+      [
+        24,
+        23
+      ],
+      [
+        24,
+        23
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        24,
+        23
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        24
+      ]
+    ],
+    "order": "按立春至大寒，年格仅保留日干支、时半、刻，初为首刻。下年立春取244末，同年余23气取245。每项假设以365日为中心取最近的六十日循环代表。未规定真年长或附表编算法。",
+    "counts": {
+      "20": 1,
+      "22": 1,
+      "23": 31,
+      "24": 14,
+      "26": 1
+    },
+    "hypothetical": [
+      [
+        2,
+        "乙酉亥正初",
+        [
+          23,
+          23
+        ]
+      ],
+      [
+        4,
+        "丙辰寅初三",
+        [
+          24,
+          23
+        ]
+      ]
+    ],
+    "detail": "245大暑午正三刻的三有竖笔干扰，以三横校读。若排除触及此字的一对，异常惊蛰与清明对照不变。"
+  },
+  "interior_checks": [
+    [
+      "驚蟄",
+      2,
+      1275,
+      1326,
+      1305,
+      12
+    ],
+    [
+      "清明",
+      4,
+      210,
+      227,
+      226,
+      3
+    ]
+  ],
+  "limits": "日记题注不等实测。无论原表继承、另算或者后人误刻都要另证。历日与题注一致不确定卦气换月法，年差也不是预测概率。",
+  "interior_fields": [
+    "节气",
+    "行号",
+    "附表刻首分钟",
+    "日记分钟",
+    "假设同一钟面且位于其间的测试分",
+    "同一时支号"
+  ],
+  "witnesses": {
+    "LCM": {
+      "source": "MH-S-2778",
+      "edition": "李慈銘《荀學齋日記》後甲集之下，1988北京燕山出版社影印，SSID-12529229",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/SSID-12529229_荀學齋日記_2_後甲集下.pdf",
+      "pdf_pages": 202,
+      "catalog": "https://ci.nii.ac.jp/ncid/BA65010546",
+      "catalog_check": "turn917605005view1",
+      "scan_information": "turn917605005view0"
+    },
+    "ZYF": {
+      "source": "MH-S-2769",
+      "edition": "《子平真詮》合刊附《新增萬年書》，NLC416-11jh010455-35296",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/NLC416-11jh010455-35296_子平真詮.pdf",
+      "pdf_pages": 287,
+      "sha256": "71402a780b0351b54edf121a51bc4a4a4ce5896496c35b954563ee06f1a6f620",
+      "bytes": 7126096
+    }
+  },
+  "views": [
+    {
+      "witness": "ZYF",
+      "pdf_page": 244,
+      "zero_based": 243,
+      "receipt": "turn284168689view0",
+      "scope": "光绪十六年页。取全页24气及下年度立春，月份与日数的两处未决依B1103。",
+      "coverage": "reuse_B1103",
+      "prior": "B1103"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 5,
+      "zero_based": 4,
+      "receipt": "turn770456613view0",
+      "scope": "正文题年之后立春节刻与分。",
+      "coverage": "re-read_existing",
+      "verification": "主读、协同图验"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 43,
+      "zero_based": 42,
+      "receipt": "turn573996069view0",
+      "scope": "左二，乙酉，亥正初刻六分惊蛰。",
+      "coverage": "new_page",
+      "verification": "主读、协同图验"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 75,
+      "zero_based": 74,
+      "receipt": "turn418389321view0",
+      "scope": "右二，清明三月节。",
+      "coverage": "new_page",
+      "verification": "主读、协同图验"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 89,
+      "zero_based": 88,
+      "receipt": "turn571493726view0",
+      "scope": "三月庚午朔、初二辛未谷雨。",
+      "coverage": "new_page",
+      "verification": "主读、协同图验"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 105,
+      "zero_based": 104,
+      "receipt": "turn498946521view0",
+      "scope": "左二，立夏，四月节。",
+      "coverage": "new_page",
+      "verification": "主读、协同图验"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 117,
+      "zero_based": 116,
+      "receipt": "turn598136041view0",
+      "scope": "四月庚子朔。",
+      "coverage": "new_page",
+      "verification": "协同图验"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 118,
+      "zero_based": 117,
+      "receipt": "turn770937451view0",
+      "scope": "右三，小满。",
+      "coverage": "new_page",
+      "verification": "主读、协同图验"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 130,
+      "zero_based": 129,
+      "receipt": "turn824044517view0",
+      "scope": "右四，芒种。",
+      "coverage": "new_page",
+      "verification": "主读、协同图验"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 143,
+      "zero_based": 142,
+      "receipt": "turn598136041view1",
+      "scope": "五月己巳朔。",
+      "coverage": "new_page",
+      "verification": "协同图验"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 146,
+      "zero_based": 145,
+      "receipt": "turn353862712view0",
+      "scope": "右三，夏至。",
+      "coverage": "new_page",
+      "verification": "主读、协同图验"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 174,
+      "zero_based": 173,
+      "receipt": "turn123787706view0",
+      "scope": "左二，大暑。",
+      "coverage": "new_page",
+      "verification": "主读、协同图验"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 22,
+      "zero_based": 21,
+      "receipt": "turn853762549view0",
+      "scope": "正月廿九庚午小尽，雨水时刻。",
+      "coverage": "reuse_B1102",
+      "verification": "主读与协同，协同另据turn710393131view3",
+      "prior": "B1102"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 25,
+      "zero_based": 24,
+      "receipt": "turn293540142view0",
+      "scope": "二月辛未朔",
+      "coverage": "reuse_B1102",
+      "verification": "协同核图，主读据页位及回执分列",
+      "prior": "B1102"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 55,
+      "zero_based": 54,
+      "receipt": "turn468414626view0",
+      "scope": "三十日庚子，右六夜子初一刻七分春分二月中，七暂读。",
+      "coverage": "reuse_B1102",
+      "verification": "主读、协同",
+      "prior": "B1102"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 57,
+      "zero_based": 56,
+      "receipt": "turn562138550view1",
+      "scope": "閏月辛丑朔",
+      "coverage": "reuse_B1102",
+      "verification": "协同核图，主读据页位及回执分列",
+      "prior": "B1102"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 160,
+      "zero_based": 159,
+      "receipt": "turn261068759view0",
+      "scope": "廿一日〔己〕丑未初二刻四分小暑六月節。",
+      "coverage": "reuse_B1104",
+      "verification": "主读与协同核图",
+      "prior": "B1104"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 169,
+      "zero_based": 168,
+      "receipt": "turn517073432view0",
+      "scope": "右一六月己亥朔。",
+      "coverage": "reuse_B1104",
+      "verification": "主读与协同核图",
+      "prior": "B1104"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 191,
+      "zero_based": 190,
+      "receipt": "turn456442821view0",
+      "scope": "右二，廿二日庚申、末伏、立秋七月節。",
+      "coverage": "reuse_B1104",
+      "verification": "主读与协同核图",
+      "prior": "B1104"
+    },
+    {
+      "witness": "ZYF",
+      "pdf_page": 243,
+      "zero_based": 242,
+      "receipt": "turn544209847view0",
+      "scope": "刊八十四己丑年24项。",
+      "coverage": "new_page",
+      "receipt_type": "original_pdf_plus_local_render_sha256",
+      "render_sha256": "ff5e665aaee733f2af3082fb4f933bc7a869faa327dea9ad7d663f3b99861bc1",
+      "embedded_image_xref": 973,
+      "render": "pdftoppm -f 243 -l 245 -scale-to 1300 -png",
+      "verification": "回执号仅为原件入口。原PDF核哈希、本地渲染实读，协同另读内嵌原图。网页截图未取得。"
+    },
+    {
+      "witness": "ZYF",
+      "pdf_page": 245,
+      "zero_based": 244,
+      "receipt": "turn544209847view0",
+      "scope": "刊八十六辛卯年雨水至大寒23项。",
+      "coverage": "new_page",
+      "receipt_type": "original_pdf_plus_local_render_sha256",
+      "render_sha256": "fcaff1ff63d941c1863dc337d77cebc56cafd3056481aad3e14e0a086cc8447e",
+      "embedded_image_xref": 981,
+      "render": "pdftoppm -f 243 -l 245 -scale-to 1300 -png",
+      "verification": "回执号仅为原件入口。原PDF核哈希、本地渲染实读，协同另读内嵌原图。网页截图未取得。"
+    }
+  ],
+  "entries": [],
+  "question_updates": {
+    "MH-Q-0064": "B1105 两载体立春至立秋同日同支，惊蛰、清明不同刻。若事件处于候选交节间，支月标签可分歧，不随之改时数。",
+    "MH-Q-0065": "B1105 日记分数明确或可暂读的十二条中，十条省分同刻，四条就近同刻。无分者单列。惊蛰两年外推检验支持亥正初刻，但不能判定差异发生在哪一传抄环节。",
+    "MH-Q-0027": "B1105 五处所配节令月号与日记纪日月号不同，闰月不另加一。节名可跨月，时支可在刻分不同的两表中一致。"
+  },
+  "source_updates": {
+    "MH-S-2778": "后甲下立春至立秋13项。大暑止刻不补零。小满十二分暂读，春分七分与小暑己字沿前批校记。",
+    "MH-S-2769": "实读原PDF邻页243、245与已核244。48个相邻年度同气之差，先对印值，再作替换试算。"
+  },
+  "ledger": {
+    "new_sources": 0,
+    "updated_sources": 2,
+    "new_questions": 0,
+    "updated_questions": 3,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 12,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2790,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "日记13条逐格映射",
+    "月首标记及节中配列",
+    "无分空值",
+    "同支异刻与分值对照",
+    "三年首尾拼接",
+    "48个余刻及两组反事实",
+    "交节夹时区间"
+  ]
+}
