@@ -1,0 +1,667 @@
+{
+  "schema": "MH-WANG-WOOD-SCOPE-AND-COUNTERFACTUAL-READINGS-V1",
+  "batch": "B1113",
+  "date": "2026-12-29",
+  "parent_batch": "B1112",
+  "title": "不见震巽指谁，王宅句读与单动爻各位置的限制",
+  "baseline": {
+    "head": "5b47e7ab2fe2ff807f7e9e94dfca220033e862fe",
+    "tree": "f6d4c7516c947d83b3117ae1ad72b38661d7c80f",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52463223665,
+    "recovery_job": 162296901838,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1113 复核王宅。木体96种单动结构的体互一概无木，不能据此选择检查范围。若按王宅实无震巽，四位置全部15种统一范围无解。保留文明原圈的让步解释与无点本重断。",
+  "next": "B1114 查同书‘不见’‘虽无’‘卦中有无’的平行句。区分卦内有无、时令补足、取象与应期。把三宅结论带回一组起卦输入完整、能区分卦内与时令的原例，停止无新增判别的枚举。保留四P0，软件冻结。",
+  "prior": [
+    "docs/HOUSE-WOOD-ABSENCE-AND-SEASONAL-SCOPE-B383.json",
+    "docs/PHILOLOGY-BODY-USE-PARALLEL-READINGS-B1085.json",
+    "docs/PHILOLOGY-THREE-HOUSES-AND-CHANGED-HEXAGRAMS-B1090.json",
+    "docs/PHILOLOGY-SEASONS-AND-FOUR-EARTH-MONTHS-B1092.json",
+    "docs/PHILOLOGY-MONTH-DAY-AND-DIRECTION-B1093.json",
+    "docs/ONE-FIRE-TWO-POSITIONS-AND-SPRING-PROXIMITY-B1108.json",
+    "docs/KAN-NOURISHES-THE-BODY-AND-THE-PUNCTUATION-OF-YONG-B1112.json"
+  ],
+  "work_package": "承接B383的七种观察范围，穷尽四个非固定位置的子集。用卦画判别读法的代价，保留无点原字的另一断法。",
+  "grammar": {
+    "printed": [
+      "雖不見坎",
+      "終是利水年",
+      "生體之氣",
+      "不見震巽",
+      "亦逢寅卯",
+      "為體卦得局之時也"
+    ],
+    "resegmented": [
+      "雖不見坎",
+      "終是利水年",
+      "生體之氣不見",
+      "震巽亦逢寅卯",
+      "為體卦得局之時也"
+    ],
+    "next": [
+      "凡有震有巽",
+      "此居寅卯與木之氣運年月",
+      "必大得意"
+    ],
+    "tone": "繁简异体归并。W97照圈恢复句界。D40、H2 56连续，换栏未见若或另等字。重断只作试读，不冒充刊本句读。",
+    "analogies": [
+      [
+        "W96",
+        "寅卯年／當大快意／比和之氣也",
+        "先时间与结果，后以气释。支持保留气后停顿。"
+      ],
+      [
+        "W97",
+        "必不成／即成／亦被",
+        "同页反设有即。D40、H2 57作如成必被，不能倒补王宅原字。"
+      ],
+      [
+        "W96–97",
+        "若非有兌",
+        "田、韩另见若，不能说王宅也明写若。"
+      ],
+      [
+        "W60",
+        "他卦者／謂用互變也",
+        "其他卦不宜无证缩成单一用卦。"
+      ],
+      [
+        "W113–114",
+        "卦中有坤艮／卦中無坤艮",
+        "求名等段的卦内见字和年月分列，不据此补屋宅算法。"
+      ]
+    ]
+  },
+  "roles": {
+    "keys": [
+      "本用",
+      "体互",
+      "用互",
+      "变卦动侧"
+    ],
+    "mask_weights": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "order": "编码串首字为体，后四字按上述次序。变卦动侧指动爻所在经卦变后的一侧。",
+    "houses": [
+      [
+        "王",
+        4,
+        3,
+        3,
+        "震離兌巽震"
+      ],
+      [
+        "田",
+        6,
+        5,
+        5,
+        "巽坎兌離坤"
+      ],
+      [
+        "韩",
+        5,
+        4,
+        2,
+        "巽震艮坤兌"
+      ]
+    ],
+    "scope": "韩按二十一画复得益二，另本三十一画的算术冲突沿B1090保留。不要求韩成立时，田一例的离、兑、坎已足以检验。"
+  },
+  "formal": {
+    "columns": [
+      "掩码",
+      "无另木无坎",
+      "无另木有坎",
+      "有另木无坎",
+      "有另木有坎"
+    ],
+    "all": [
+      [
+        1,
+        60,
+        12,
+        24,
+        0
+      ],
+      [
+        2,
+        84,
+        12,
+        0,
+        0
+      ],
+      [
+        3,
+        54,
+        18,
+        21,
+        3
+      ],
+      [
+        4,
+        60,
+        12,
+        24,
+        0
+      ],
+      [
+        5,
+        30,
+        18,
+        42,
+        6
+      ],
+      [
+        6,
+        48,
+        24,
+        24,
+        0
+      ],
+      [
+        7,
+        24,
+        24,
+        39,
+        9
+      ],
+      [
+        8,
+        60,
+        12,
+        24,
+        0
+      ],
+      [
+        9,
+        32,
+        16,
+        40,
+        8
+      ],
+      [
+        10,
+        53,
+        19,
+        21,
+        3
+      ],
+      [
+        11,
+        30,
+        18,
+        35,
+        13
+      ],
+      [
+        12,
+        38,
+        18,
+        34,
+        6
+      ],
+      [
+        13,
+        15,
+        17,
+        45,
+        19
+      ],
+      [
+        14,
+        31,
+        25,
+        31,
+        9
+      ],
+      [
+        15,
+        13,
+        19,
+        40,
+        24
+      ]
+    ],
+    "arithmetic": [
+      [
+        1,
+        31,
+        5,
+        12,
+        0
+      ],
+      [
+        2,
+        44,
+        4,
+        0,
+        0
+      ],
+      [
+        3,
+        29,
+        7,
+        11,
+        1
+      ],
+      [
+        4,
+        28,
+        8,
+        12,
+        0
+      ],
+      [
+        5,
+        14,
+        10,
+        21,
+        3
+      ],
+      [
+        6,
+        24,
+        12,
+        12,
+        0
+      ],
+      [
+        7,
+        12,
+        12,
+        20,
+        4
+      ],
+      [
+        8,
+        29,
+        7,
+        12,
+        0
+      ],
+      [
+        9,
+        16,
+        8,
+        20,
+        4
+      ],
+      [
+        10,
+        27,
+        9,
+        11,
+        1
+      ],
+      [
+        11,
+        16,
+        8,
+        18,
+        6
+      ],
+      [
+        12,
+        17,
+        11,
+        16,
+        4
+      ],
+      [
+        13,
+        7,
+        9,
+        21,
+        11
+      ],
+      [
+        14,
+        15,
+        13,
+        15,
+        5
+      ],
+      [
+        15,
+        7,
+        9,
+        19,
+        13
+      ]
+    ],
+    "counts": [
+      [
+        384,
+        96
+      ],
+      [
+        192,
+        48
+      ],
+      [
+        24,
+        6
+      ]
+    ],
+    "fixed_hour": [
+      [
+        4,
+        4,
+        3,
+        3,
+        "震離兌巽震"
+      ],
+      [
+        5,
+        5,
+        4,
+        4,
+        "震巽坤艮乾"
+      ],
+      [
+        6,
+        6,
+        5,
+        5,
+        "巽坎兌離坤"
+      ],
+      [
+        13,
+        5,
+        4,
+        6,
+        "震巽坤艮坎"
+      ],
+      [
+        20,
+        4,
+        3,
+        1,
+        "震離兌巽艮"
+      ],
+      [
+        21,
+        5,
+        4,
+        2,
+        "巽震艮坤兌"
+      ]
+    ],
+    "mutual": {
+      "震下": [
+        "艮",
+        "坤"
+      ],
+      "巽下": [
+        "乾",
+        "兌"
+      ],
+      "震上": [
+        "兌",
+        "坎"
+      ],
+      "巽上": [
+        "離",
+        "艮"
+      ]
+    },
+    "limits": "日期和姓数只化为同余输入，时序1至12。并未把形式可达当成历史日期、真实姓名或概率。所有结构只用通常二三四、三四五爻取互，木体时不涉及纯乾坤例外。"
+  },
+  "scope_tests": {
+    "wang_lacks_wood": [
+      1,
+      2,
+      3
+    ],
+    "wang_lacks_wood_and_water": [
+      1,
+      2,
+      3
+    ],
+    "also_tian_kan": [
+      1,
+      3
+    ],
+    "also_tian_dui": [
+      3
+    ],
+    "also_tian_li": [],
+    "or_han_dui": [],
+    "both_wood_absent_if_including_body": 0,
+    "condition": "条件性反证。用同一范围查各宅‘见’及‘有’，并要求王宅实际无震无巽。改作每句有不同取位条件，或把不见作为假设，就不受这一反证。"
+  },
+  "rank": [
+    [
+      "原圈让步",
+      "先依W圈。承前虽，解释成木体即便不另见同类仍可逢寅卯。田宅构成结构例，句中未写若、另、他卦。"
+    ],
+    [
+      "改点",
+      "把不见上属生体之气，震巽领亦逢寅卯。符合王盘的无水有木，无需另限位置。代价是改动W两处句界、重复无水，削弱与田例的平行。"
+    ],
+    [
+      "局部实指",
+      "限本用离或体互兑可读出无木，不能作三宅统一范围。须另有证据说明何处收窄。"
+    ],
+    [
+      "全盘实指",
+      "与明列震、巽及重震冲突。"
+    ]
+  ],
+  "authorial_punctuation_fixed": false,
+  "witnesses": {
+    "D": {
+      "source": "MH-S-2706",
+      "edition": "《故宮珍本叢刊》415册首书德聚堂本（馆藏影印线索）；清刊依目录，不定刊年或版次。",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GGZBCK415_梅花易數_増補詳注六爻一撮金易數_官板大六壬神課金口訣_邵子易數_大六壬課經集.pdf",
+      "pdf_pages": 502,
+      "catalog": "https://commons.wikimedia.org/wiki/File:GGZBCK415_梅花易數_増補詳注六爻一撮金易數_官板大六壬神課金口訣_邵子易數_大六壬課經集.pdf"
+    },
+    "W": {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "edition": "文明书局本，1925",
+      "pdf_pages": 232,
+      "sha256": "af608094ab11ae209eae91a9365565e7c9cff604aac3da5e753e04d1cc4598c0",
+      "bytes": 5621631
+    },
+    "H2": {
+      "source": "MH-S-0127",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/CNTS-00047981941_2_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D(%E5%AE%8B)_%E8%91%97.pdf",
+      "pdf_pages": 107,
+      "edition": "韩国国立中央图书馆藏 CNTS-00047981941 第二文件，与H1同馆藏分册。抄年未裁。",
+      "sha256": "d00d81f239d40dc860ef75b19795bbf0757a162be4900d4b3aef017ef232bcac",
+      "bytes": 16252361
+    }
+  },
+  "views": [
+    {
+      "witness": "D",
+      "pdf_page": 40,
+      "zero_based": 39,
+      "receipt": "turn665852396view0",
+      "scope": "上王宅正文、下器物占，核连续字序。",
+      "coverage": "re-read_existing",
+      "preview_width": 1920,
+      "verification": "回执指同件或同页。主读按所附预览URL和哈希逐页核字，协同另读。",
+      "receipt_type": "catalog_or_page_plus_original_preview",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/GGZBCK415_梅花易數_増補詳注六爻一撮金易數_官板大六壬神課金口訣_邵子易數_大六壬課經集.pdf/page40-1920px-GGZBCK415_梅花易數_増補詳注六爻一撮金易數_官板大六壬神課金口訣_邵子易數_大六壬課經集.pdf.jpg",
+      "preview_sha256": "d50572d5f1ce46ff113bdc97a5590a11500921b3054472448b461345d8d39c5d"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 60,
+      "zero_based": 59,
+      "receipt": "turn805180257view0",
+      "scope": "体用及王宅句界，承B1112同件。",
+      "coverage": "re-read_existing",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "cab97ab5775b3529f7a231086c4c140d42fdf7258c8a13d3fdd7ce7a4deea9ac",
+      "render": "pdftoppm -f 60 -l 60 -scale-to 936 -x 64 -y 77 -W 535 -H 732 -singlefile -png",
+      "verification": "回执为同页图。协同核图及主读固定哈希PDF局部独立复核。"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 96,
+      "zero_based": 95,
+      "receipt": "turn805180257view4",
+      "scope": "体用及王宅句界，承B1112同件。",
+      "coverage": "re-read_existing",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "6327edaa1142a86edf8e1a28838ac2b0f978e3e241474fa4dcb351d1168ea36c",
+      "render": "pdftoppm -f 96 -l 96 -scale-to 1130 -x 55 -y 68 -W 693 -H 995 -singlefile -png",
+      "verification": "回执为同页图。协同核图及主读固定哈希PDF局部独立复核。"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 97,
+      "zero_based": 96,
+      "receipt": "turn805180257view5",
+      "scope": "体用及王宅句界，承B1112同件。",
+      "coverage": "re-read_existing",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "58692b370f77ccd78fcec1618c3f0c577f8b66f39c779798c3b9af1af00d05ee",
+      "render": "pdftoppm -f 97 -l 97 -scale-to 1130 -x 55 -y 68 -W 693 -H 995 -singlefile -png",
+      "verification": "回执为同页图。协同核图及主读固定哈希PDF局部独立复核。"
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 55,
+      "zero_based": 54,
+      "receipt": "turn658482713view0",
+      "scope": "田、王段字序及换栏。",
+      "coverage": "re-read_existing",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "31ac1b2804bdee0c4a26726eea7365a9790feae4f546232c619ae83f6b5d577a",
+      "render": "pdftoppm -f 55 -l 55 -scale-to 1010 -singlefile -png",
+      "verification": "回执为同页图。协同核图及主读固定哈希PDF局部独立复核。"
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 56,
+      "zero_based": 55,
+      "receipt": "turn658482713view1",
+      "scope": "田、王段字序及换栏。",
+      "coverage": "re-read_existing",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "4b23869cc6dcfcd1ca5e3283e8e29a881d00f72ad84417a654aceb3e49199464",
+      "render": "pdftoppm -f 56 -l 56 -scale-to 1010 -singlefile -png",
+      "verification": "回执为同页图。协同核图及主读固定哈希PDF局部独立复核。"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 113,
+      "zero_based": 112,
+      "receipt": "turn631590599view0",
+      "scope": "卷三克应，年月远近与对象。",
+      "coverage": "re-read_existing",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "a63c876934551d8b57400039a131b6168e53a27c0ef68faa18cf29a1333ace21",
+      "render": "pdftoppm -f 113 -l 113 -scale-to 885 -x 35 -y 35 -W 529 -H 750 -singlefile -png",
+      "verification": "本次本地渲染实读。W回执指PDF入口，H2沿用B1090页码回执，另附本次渲染哈希。"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 114,
+      "zero_based": 113,
+      "receipt": "turn631590599view0",
+      "scope": "生体、比和及卦中有无对读。",
+      "coverage": "re-read_existing",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "6b7828be3cf3536a93a43f561e5b66acbdd0fc1d589d79b44dc5ea53202574c1",
+      "render": "pdftoppm -f 114 -l 114 -scale-to 885 -x 35 -y 35 -W 529 -H 750 -singlefile -png",
+      "verification": "本次本地渲染实读。W回执指PDF入口，H2沿用B1090页码回执，另附本次渲染哈希。"
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 57,
+      "zero_based": 56,
+      "receipt": "turn863258391view0",
+      "scope": "韩宅末段、器物占如成必被。",
+      "coverage": "re-read_existing",
+      "receipt_type": "landing_page_plus_original_pdf_and_local_render",
+      "render_sha256": "85e71366030fcc937cd1119ff9aaae5e042368429433416c2a770290f06df286",
+      "render": "pdftoppm -f 57 -l 57 -scale-to 876 -singlefile -png",
+      "verification": "本次本地渲染实读。W回执指PDF入口，H2沿用B1090页码回执，另附本次渲染哈希。"
+    }
+  ],
+  "entries": [
+    {
+      "id": "MH-LEX-0090",
+      "term": "不見震巽／生體之氣不見",
+      "system": "梅花易数",
+      "work": "《梅花易數》卷二屋宅之占訣王宅",
+      "anchors": [
+        "W96–97",
+        "D40上",
+        "H2 56",
+        "B383",
+        "本批十五种范围"
+      ],
+      "context": "王宅丰三，互兑巽，变重震。无坎而有两处非固定的木。",
+      "grammar": "文明本在气、巽后各有圈。连续字序允许试把第二个不见上属。",
+      "preferred": "依文明本圈点，优先试作承上虽的让步假设，排除体自身。无点本另存重断。",
+      "alternatives": [
+        "生体之气不见，震巽亦逢寅卯。文字不改，须重定停顿。",
+        "限原用或体互可成立，但须另说明取位。"
+      ],
+      "impact": "遇否定先核主语、条件和所查位置，不能让同一张卦同时承担无震巽与有震巽的全盘实指。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-0004",
+        "MH-S-2706",
+        "MH-S-0127",
+        "MH-S-1694",
+        "MH-S-0157"
+      ],
+      "limit": "两种可读方案都须加解释，作者句读未定。"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0024": "B1113 木体的体互在全部96种结构中均不可能为震或巽。只查体互得到无木没有区分力。另四位无木与无坎可分，不能用‘不见’推断年、月、日。",
+    "MH-Q-0036": "B1113 承B383扩大到四个位置的15种非空范围。若不见震巽解成王盘实况，则无统一范围可同时解释田宅所见离及韩宅所见变兑。另留无点本改断句。",
+    "MH-Q-0067": "B1113 文明原圈暂优先依前后平行句试作让步，限卦中另见同类。固定午时七数、24加数余类的6种木体里，田例有水无另木，王例相反。实盘不能替代作者原意。"
+  },
+  "source_updates": {
+    "MH-S-0004": "第96至97页圈点，‘气’‘巽’后有圈。体用总诀和卷三克应的有无分说只据各段语境。",
+    "MH-S-2706": "40上下，核王宅‘不见’句、相邻‘凡有’和器物占。",
+    "MH-S-0127": "第二文件55至57，王宅前后及种植句。如同无点本试句读，明示与文明原圈不同。",
+    "MH-S-1694": "turn631590599view2 L659、665，断气后，凡有震有巽后‘此居’位置与文明本异。",
+    "MH-S-0157": "turn553924804view0 L307、309。利水年生体之气连读，仍断气后，部分省文，非新谱系。"
+  },
+  "ledger": {
+    "new_sources": 0,
+    "updated_sources": 5,
+    "new_questions": 0,
+    "updated_questions": 3,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2809,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "B383与B1090角色逐一交叉核对",
+    "文明原圈和无点句读",
+    "全部384种结构直接生成",
+    "年月日加数及小时的192种可达结构",
+    "定午时24个余类",
+    "体互不见木的四种截取",
+    "十五个非空范围和最小冲突",
+    "两种断句的相同字序",
+    "田王对读及韩宅对应限制"
+  ]
+}
