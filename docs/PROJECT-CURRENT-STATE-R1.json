@@ -2654,9 +2654,12 @@
     "scripts/audit-utensil-dui-exception-b1121.py",
     "docs/DAY-REFERENCE-ELEMENT-ALIASES-B1122.json",
     "docs/batches/B1122-DAY-REFERENCE-ELEMENT-ALIASES.md",
-    "scripts/audit-day-reference-element-aliases-b1122.py"
+    "scripts/audit-day-reference-element-aliases-b1122.py",
+    "docs/JOSEON-TIME-SIGNAL-PHASE-B1123.json",
+    "docs/batches/B1123-JOSEON-TIME-SIGNAL-PHASE.md",
+    "scripts/audit-joseon-time-signal-phase-b1123.py"
   ],
-  "next": "B1122 重验文明W84–85时令月日与W129十应总目三既有图；W93/130原页本轮未获，沿B1074/B1036旧图并核录文，检索层「所占卦日」待图核。日应支五行条件模型：相邻支有4处同五行，96组固定体对照52组宜/不宜/未列标签不同，24组宜不宜反向。两连续日五行序列能识别12支循环相位；任两不同体元素可区分五种日元素，两日固定三值探针最少4个。形式判别非效验，不把日应、旺衰、应期或起卦时基合并。 B1123 转Q0065历史时辰边界及P0时间锚点的独立证据：定位五代时始/时正及宋皇祐漏刻旧审计，优先合法原书/录文与同源关系，区分制度定义、仪器读数、实际报时；寻找可复核的边界相位约束，不重复B1079示意网格，不由日应反推时钟。四P0开放；W93/130、D/H2仅新可用图时重开；软件冻结。",
+  "next": "B1123 重读1437日星定时仪MH-S-1707；新增朝鲜1434新漏、1443祭礼定时及门外携行漏、1491报更纠偏三条实录汉文，另《诸家历象集》卷四、跋、奎章阁藏目。1443三更一/三/五点配子初/子正/丑初一刻；条件性百刻均分为864秒/刻、六分144秒/分、半时25分，等刻偏移消去。相位可行区(c−3600,c]，非实测。定法、测守时、报时及受信分层，不裁梅花时基。新增6源、复核1旧源，无新原页。 B1124 转Q0066历法日期边界与民用授时证据：先核此前朔日地方可见与官方历日分层审计，检索独立历史材料明确颁历/地方日期/日界三者的关系，优先实际可读原书或馆方录文；不把太阳正午、子正校准或地方观测直接当统一历日改日证据，不重复既有形式算例。四P0开放；W93/130、D/H2仅新可用图时重开；软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2742,11 +2745,11 @@
     }
   },
   "last_batch": {
-    "id": "B1122",
-    "kind": "day_reference_element_aliases",
-    "public_audit": "docs/DAY-REFERENCE-ELEMENT-ALIASES-B1122.json",
-    "new_sources": 0,
-    "updated_sources": 2,
+    "id": "B1123",
+    "kind": "joseon_time_signal_phase",
+    "public_audit": "docs/JOSEON-TIME-SIGNAL-PHASE-B1123.json",
+    "new_sources": 6,
+    "updated_sources": 1,
     "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
@@ -2755,13 +2758,13 @@
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2811,
+    "source_count_after": 2817,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 12,
-    "ci": "Pending exact push; 12 JS explicit element checks and independent Python modulo checks; 3 existing-page screenshots."
+    "validation_checks": 11,
+    "ci": "Pending exact push; 11 JS checks and independent Python phase audit PASS; no new original pages."
   },
   "execution_policy": {
     "version": "R1",
@@ -4821,6 +4824,12 @@
         "audit": "docs/DAY-REFERENCE-ELEMENT-ALIASES-B1122.json",
         "active_sha256": "6fcca95a9038d8c5bf8a24bdf6cdb5e50603ffac7dbb2504ac157f040a39f384",
         "audit_sha256": "273d14e2ab602eb0b3de36c2eb7693d2f8a7efa3c0c34605ed70cd1f178e6800"
+      },
+      {
+        "batch": "B1123",
+        "audit": "docs/JOSEON-TIME-SIGNAL-PHASE-B1123.json",
+        "active_sha256": "a128d0307bbc9f049def9af3eaf0f554908faedc54a7b37f5ab035c17e340128",
+        "audit_sha256": "42208a994dc08924524c601314f86ccb11ae58af5d2a7ffae84cc606475e2f9d"
       }
     ]
   },
@@ -4907,5 +4916,6 @@
   "progress_B1119": "B1119 行人归期新增可达域反事实：384普通四用位中无生体且无比和44，共末和可达192中25；32组同日基数、同本卦同体而时数差八的配对，15组资格向量变、2组由仅比和转全无。巽辰巳日与木寅卯日不重合，震卯仅木日子集；日期投影与卦内门禁独立。未得新原页，不裁比和取期及归期算法。",
   "progress_B1120": "B1120 重获文明8既有目标/上下文原页，补B1118–1119原页回执。W96明言全卦六卦之成数，W114日卦之可也、W115归期迟仍保留；W126–127观物多、变卦与所见各异任务。384普通结构六槽和>五槽和≥卦名去重和，五槽与去重和仅124同；共末和192中62同，22个整数三口径均可达，已知盘和只知总数判别力不同。卦位算术重复不等于独立信息重复，不全局去重，不裁统一应期。",
   "progress_B1121": "B1121 文明器物占W97–98两既有页复核，兑毁折、乾坎例外与一般无克久长不是同谓词。384普通四位兑专象但无克25、共末和192中14；兑专象有而本用非兑51，乾坎遇兑可仍有他卦克体7，均为可区分结构非古法裁决。成毁与材质寿命分轴，申酉与卜年月日不定合取，日月年不定阈值。新增术语用例0099，不定软件。",
-  "progress_B1122": "B1122 重验文明W84–85时令月日与W129十应总目三既有图；W93/130原页本轮未获，沿B1074/B1036旧图并核录文，检索层「所占卦日」待图核。日应支五行条件模型：相邻支有4处同五行，96组固定体对照52组宜/不宜/未列标签不同，24组宜不宜反向。两连续日五行序列能识别12支循环相位；任两不同体元素可区分五种日元素，两日固定三值探针最少4个。形式判别非效验，不把日应、旺衰、应期或起卦时基合并。"
+  "progress_B1122": "B1122 重验文明W84–85时令月日与W129十应总目三既有图；W93/130原页本轮未获，沿B1074/B1036旧图并核录文，检索层「所占卦日」待图核。日应支五行条件模型：相邻支有4处同五行，96组固定体对照52组宜/不宜/未列标签不同，24组宜不宜反向。两连续日五行序列能识别12支循环相位；任两不同体元素可区分五种日元素，两日固定三值探针最少4个。形式判别非效验，不把日应、旺衰、应期或起卦时基合并。",
+  "progress_B1123": "B1123 重读1437日星定时仪MH-S-1707；新增朝鲜1434新漏、1443祭礼定时及门外携行漏、1491报更纠偏三条实录汉文，另《诸家历象集》卷四、跋、奎章阁藏目。1443三更一/三/五点配子初/子正/丑初一刻；条件性百刻均分为864秒/刻、六分144秒/分、半时25分，等刻偏移消去。相位可行区(c−3600,c]，非实测。定法、测守时、报时及受信分层，不裁梅花时基。新增6源、复核1旧源，无新原页。"
 }

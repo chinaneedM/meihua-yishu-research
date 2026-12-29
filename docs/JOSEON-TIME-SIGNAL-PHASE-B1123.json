@@ -1,0 +1,230 @@
+{
+  "schema": "MH-JOSEON-TIME-SIGNAL-PHASE-V1",
+  "batch": "B1123",
+  "date": "2026-12-29",
+  "parent_batch": "B1122",
+  "title": "朝鲜初正与更点配对、行漏报时及历象文献传播",
+  "baseline": {
+    "head": "bc02666f755dd888b66eda432e792b6bb12e6a08",
+    "tree": "9051ae420d39b500cfa1c7c86b33d6991e62f00b",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52475762819,
+    "recovery_job": 162337989674,
+    "recovery": "Exact-head R5 PASS; actual remote receipt read; local Git checkout unavailable."
+  },
+  "summary": "B1123 重读1437日星定时仪MH-S-1707；新增朝鲜1434新漏、1443祭礼定时及门外携行漏、1491报更纠偏三条实录汉文，另《诸家历象集》卷四、跋、奎章阁藏目。1443三更一/三/五点配子初/子正/丑初一刻；条件性百刻均分为864秒/刻、六分144秒/分、半时25分，等刻偏移消去。相位可行区(c−3600,c]，非实测。定法、测守时、报时及受信分层，不裁梅花时基。新增6源、复核1旧源，无新原页。",
+  "next": "B1124 转Q0066历法日期边界与民用授时证据：先核此前朔日地方可见与官方历日分层审计，检索独立历史材料明确颁历/地方日期/日界三者的关系，优先实际可读原书或馆方录文；不把太阳正午、子正校准或地方观测直接当统一历日改日证据，不重复既有形式算例。四P0开放；W93/130、D/H2仅新可用图时重开；软件冻结。",
+  "prior": [
+    "docs/SONG-WATER-CLOCK-B1050.json",
+    "docs/SONG-TERM-TABLE-B1051.json",
+    "docs/SONG-ARROWS-B1052.json",
+    "docs/WINTER-KNOCKING-B1053.json",
+    "docs/HISTORICAL-TIME-INTERVAL-IDENTIFIABILITY-B1079.json",
+    "docs/DAY-REFERENCE-ELEMENT-ALIASES-B1122.json"
+  ],
+  "evidence": {
+    "new_sources": [
+      {
+        "id": "MH-S-2812",
+        "kind": "institutional_historical_transcription",
+        "title": "《世宗实录》卷64世宗十六年六月二十四日第六条（1434）",
+        "url": "https://sillok.history.go.kr/id/kda_11606024_006",
+        "locator": "turn620754view2 L190–193；太白山史库本20册64卷44张B面，国编影印本3册574面",
+        "assessment": "依据授时历新造漏器；旧更点、人定和罢漏与新制有差异，旧有随宜进退，王认可从新漏。为制度讨论及采纳记录，毫厘不差是文中评价，不是独立误差测量。",
+        "access_level": "text_read",
+        "image_verified": false,
+        "redistribution": "link_only",
+        "access_checked": "2026-12-29",
+        "audit": "docs/JOSEON-TIME-SIGNAL-PHASE-B1123.json"
+      },
+      {
+        "id": "MH-S-2813",
+        "kind": "institutional_historical_transcription",
+        "title": "《世宗实录》卷100世宗二十五年四月七日第四条（1443）",
+        "url": "https://sillok.history.go.kr/id/kda_12504007_004",
+        "locator": "turn620754view1 L160–176；太白山史库本32册100卷2张A面，国编影印本4册469面",
+        "assessment": "三更一、三、五点分别配子初、子正、丑初一刻；雅乐令不知漏刻而先后失时；城门外未闻更点，中祀以上遣官携行漏到祭所报时。为定法和实施纠偏，不是三次独立实际测时。",
+        "access_level": "text_read",
+        "image_verified": false,
+        "redistribution": "link_only",
+        "access_checked": "2026-12-29",
+        "audit": "docs/JOSEON-TIME-SIGNAL-PHASE-B1123.json"
+      },
+      {
+        "id": "MH-S-2814",
+        "kind": "institutional_historical_transcription",
+        "title": "《成宗实录》卷259成宗二十二年十一月五日第三条（1491）",
+        "url": "https://sillok.history.go.kr/id/kia_12211005_003",
+        "locator": "turn863778view0 L108–140；太白山史库本40册259卷4张A面，国编影印本12册111面",
+        "assessment": "报更失时及三四鼓互误；令制三件窺標据天时纠正禁漏。为纠偏命令，不是完成日志；鼓数误不等于精确一更偏差。",
+        "access_level": "text_read",
+        "image_verified": false,
+        "redistribution": "link_only",
+        "access_checked": "2026-12-29",
+        "audit": "docs/JOSEON-TIME-SIGNAL-PHASE-B1123.json"
+      },
+      {
+        "id": "MH-S-2815",
+        "kind": "historical_text_transcription",
+        "title": "李纯之奉命编《诸家历象集》卷四·晷漏",
+        "url": "https://zh.wikisource.org/zh-hans/諸家曆象集/卷四",
+        "locator": "turn970898view3 L235–255；oldid=2404056",
+        "assessment": "录文见百刻初正讨论、《国朝会要》天圣燕肃莲华漏、景祐再验与皇祐文德殿漏等引文。证明技术文献传播线索，不重复计算宋代独立观测。此为可读录文，未与馆藏影像逐叶对校。",
+        "access_level": "text_read",
+        "image_verified": false,
+        "redistribution": "link_only",
+        "access_checked": "2026-12-29",
+        "audit": "docs/JOSEON-TIME-SIGNAL-PHASE-B1123.json"
+      },
+      {
+        "id": "MH-S-2816",
+        "kind": "historical_text_transcription",
+        "title": "《诸家历象集》李纯之跋",
+        "url": "https://zh.wikisource.org/wiki/諸家曆象集/跋",
+        "locator": "turn970898view4 L107–113；oldid=2404057",
+        "assessment": "署正统十年三月；记自宣德癸丑起仪象晷漏历法考订及奉命汇辑。是编纂语境，非起卦实践或各器具实际精度。",
+        "access_level": "text_read",
+        "image_verified": false,
+        "redistribution": "link_only",
+        "access_checked": "2026-12-29",
+        "audit": "docs/JOSEON-TIME-SIGNAL-PHASE-B1123.json"
+      },
+      {
+        "id": "MH-S-2817",
+        "kind": "library_catalog",
+        "title": "首尔大学奎章阁藏《诸家曆象集》",
+        "url": "https://kyudb.snu.ac.kr/book/view.do?book_cd=GK00691_00",
+        "locator": "turn620754view4 L223–269；奎691-v.1-3",
+        "assessment": "李纯之受命编，4卷3册，训炼都监字，目录年代据1445年跋，不能将跋年认作此印本确切刊印年。仅核藏目，未目验卷四原页。",
+        "access_level": "catalog_only",
+        "image_verified": false,
+        "redistribution": "link_only",
+        "access_checked": "2026-12-29",
+        "audit": "docs/JOSEON-TIME-SIGNAL-PHASE-B1123.json"
+      }
+    ],
+    "existing_recheck": {
+      "id": "MH-S-1707",
+      "locator": "turn620754view0 L50,61–64",
+      "assessment": "重读1437年日星定时仪：日晷百刻环、星晷百刻环，每刻六分；冬至晨前子正以漏及北极第二星作初度校准。四件配置与用途；不把分当现代分钟，不把占候等同梅花。未得原影，沿同一条目，不新增独立来源。",
+      "access_checked": "2026-12-29",
+      "audit": "docs/JOSEON-TIME-SIGNAL-PHASE-B1123.json"
+    },
+    "access_limit": "馆方实录汉文及现代书目、维基录文；本轮无原叶目验、无新增版本谱系；朝鲜纪年所列月日按原历日，不假定公历。"
+  },
+  "findings": [
+    "1434：新漏按授时历制作，旧更点与人定/罢漏存在操作差异；定法采纳并非当时每次报时精度测定。",
+    "1437：同一既有原文明确昼夜百刻环每刻六分，日晷与星晷并立，冬至晨前子正用漏与北极第二星校准；年调节是具体仪器方案，不能推广到每地每时代或梅花法。",
+    "1443：一、三、五点分别与子初、子正、丑初一刻作定法配对；误时、未闻更点及遣官携行漏是制度、发信、接收三层的直接区别。三组不是独立钟观测，也不推出所有更点等长。",
+    "1491：三四鼓错置和观星纠禁漏命令说明报时标签与天时可有错位；没有可量化的实际延误分布。",
+    "1445跋与卷四所引宋代漏刻材料：技术文本跨地域传播，未建立梅花传本或起卦实践之间的直接传承。馆藏年代按跋，不能认作现存印本刊年。",
+    "相对时刻配对可约束名义边界，无法凭单一制度生成的标签反求独立物理相位、日界、地点或真太阳时。"
+  ],
+  "formal": {
+    "scope": "条件性等长百刻、十二等时支、日长取86400秒的名义坐标；子正坐标0，半支H=3600秒，原文一刻的共同偏移c∈[0,864]为敏感性假设，非测量误差区间；δ为相对名义中心分区起始位置的平移，在一个日周期近零代表内比较。",
+    "units": {
+      "day_seconds": 86400,
+      "ke_seconds": 864,
+      "subdivision_seconds": 144,
+      "half_branch_seconds": 3600,
+      "half_branch_ke": "25/6",
+      "half_branch_subdivisions": 25
+    },
+    "pairs": [
+      {
+        "watch": "三更一点",
+        "label": "子初一刻",
+        "coordinate": "−H+c"
+      },
+      {
+        "watch": "三更三点",
+        "label": "子正一刻",
+        "coordinate": "c"
+      },
+      {
+        "watch": "三更五点",
+        "label": "丑初一刻",
+        "coordinate": "H+c"
+      }
+    ],
+    "phase_condition": "左闭右开支区间，固定c三标签一致当且仅当c−H<δ≤c；对c∈[0,K]求存在性并集(−3600,864]，求所有c交集(−2736,0]。仅比较形式兼容性，不是历史估计或置信区间。",
+    "comparison": {
+      "centered": "子、子、丑",
+      "start_at_zheng_shift_plus_H": "亥、子、子"
+    },
+    "non_inferences": [
+      "三组定法同源，不能确认实际物理时钟偏移",
+      "不外推其他月份、所有更点等长或日界",
+      "不将当地定时仪、授时历直接作为梅花通用取数法"
+    ]
+  },
+  "question_updates": {
+    "MH-Q-0064": "B1123 朝鲜1434新漏采纳、1443祭礼报时与城门外未闻更点、1491报更纠偏，分离定法、实际发信、可达性及受信。1437日星仪百刻环与子正校准是具体制度，不给梅花古例的独立起卦时间；地方平太阳时、真太阳时、标准时仍开放。",
+    "MH-Q-0065": "B1123 1443三更一/三/五点配子初/子正/丑初一刻，提供初正名义序列及同刻偏移消去的相对约束；固定半时3600秒、百刻均分、一刻内偏移c、边界相移δ的条件模型可行区(c−3600,c]，不是实测置信区间。1491鼓数误不等于一更的实测偏差。与五代、皇祐条分时期地域，不移植梅花取数。"
+  },
+  "ledger": {
+    "new_sources": 6,
+    "updated_sources": 1,
+    "new_questions": 0,
+    "updated_questions": 2,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2817,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    {
+      "id": "T01",
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "pass": true
+    },
+    {
+      "id": "T06",
+      "pass": true
+    },
+    {
+      "id": "T07",
+      "pass": true
+    },
+    {
+      "id": "T08",
+      "pass": true
+    },
+    {
+      "id": "T09",
+      "pass": true
+    },
+    {
+      "id": "T10",
+      "pass": true
+    },
+    {
+      "id": "T11",
+      "pass": true
+    }
+  ],
+  "verification": "JS实际核验11项含完整日周期的3种c边界、865整数c近边界与P0/源数；独立Python脚本已在本地实际运行PASS。无新前瞻效验、原典图页、排盘软件或规则改动。"
+}
