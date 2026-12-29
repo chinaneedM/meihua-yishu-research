@@ -1,0 +1,650 @@
+{
+  "schema": "MH-CALENDAR-1772-PRIVATE-DIARY-AND-MONTH-CORRECTION-V1",
+  "batch": "B1147",
+  "date": "2026-12-29",
+  "parent_batch": "B1146",
+  "title": "1773闰月大小异文、跨年日干支及立秋冲突",
+  "baseline": {
+    "head": "f81ecd80b885811d1626d7caad812d04585c4652",
+    "tree": "f9daa3534f5f768487ea3e223a9d5ce7e11bf995",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52545676406,
+    "recovery": "B1146精确推送12/12全绿，同HEAD远端恢复workflow成功，未重新执行本地R5；沿本轮已恢复游标。"
+  },
+  "summary": "B1147取得1773奎中3498单历张前后馆方缩图2，馆解四月小致383日却称384日，图首栏四月大、后幅总384日；卢尚枢日记同13月大小及闰三月，四月三十戊午实际记事支持四月大。保留馆解原字，校读384日；12处年内月首与1772→1773→1774两个跨年边界相合。25节气日干支内检24合1异：六月十九丙午立秋依月首应丁未，丙午为十八，保留原录不择改日数或干支。闰三月仅列立夏节，历月与节气月分离。1774初四占卜仅候选。新增5来源、更新2问题、实图2同一物件，四P0开放、软件冻结。",
+  "next": "B1148：继续Q0066/Q0064，优先1773六月立秋异文，取得同月逐日录文、馆方/朝鲜原历相应行及译注或影印以区分十九/十八、丙午/丁未，保留未决；并核1774清历与日记年度表、跨年及节气。1772/1773顺天府与朝鲜同节气刻分原页、朝鲜官历后半年、1759双本及B0939/B0940、N26/40/94仍待。1774初四占卜仅语义及传本候选，不倒推梅花时基；四P0不关闭，软件不改。",
+  "prior": {
+    "audit": "docs/CALENDAR-1772-PRIVATE-DIARY-AND-MONTH-CORRECTION-B1146.json",
+    "active_sha256": "c841fbaa87a62869d7d88ee7937e914135df924fb7843587bae99faf895fa11c",
+    "audit_sha256": "e39d3b18a6a043096e153ea8809c0d09d2137ea023663f67a4dece55ea04860d"
+  },
+  "sources": [
+    {
+      "id": "MH-S-2887",
+      "title": "奎章阁藏乾隆三十八年时宪书奎中3498单历张前半馆方缩图",
+      "url": "https://kyudb.snu.ac.kr/hej_cgh/img/GCB10_06T_03_00_00_i03.jpg",
+      "locator": "turn915711view0；馆解 turn456678view1 L328–335",
+      "assessment": "实际查看馆方图，月序首栏可读四月大；小图细刻分不作逐字认定。与后半同一物件。",
+      "kind": "institutional_object_image",
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/CALENDAR-1773-LEAP-MONTH-AND-CROSS-YEAR-DIARY-B1147.json",
+      "access_level": "dated_object_image_viewed",
+      "image_verified": true
+    },
+    {
+      "id": "MH-S-2888",
+      "title": "奎章阁藏乾隆三十八年时宪书奎中3498单历张后半馆方缩图",
+      "url": "https://kyudb.snu.ac.kr/hej_cgh/img/GCB10_06T_03_00_00_i04.jpg",
+      "locator": "turn915711view1；馆解 turn456678view1 L328–335",
+      "assessment": "实际查看馆方图，六月至十二月大小栏及总384日可读。与2887同一实物。",
+      "kind": "institutional_object_image",
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/CALENDAR-1773-LEAP-MONTH-AND-CROSS-YEAR-DIARY-B1147.json",
+      "access_level": "dated_object_image_viewed",
+      "image_verified": true
+    },
+    {
+      "id": "MH-S-2889",
+      "title": "卢尚枢日记 癸巳历 英宗四十九年正月至十二月 原文录本",
+      "url": "https://db.history.go.kr/diachronic/level.do?levelId=sa_0600_0100_0010",
+      "locator": "turn456678view0 L242–276",
+      "assessment": "13月首干支、大小及25节气日期录文；六月十九丙午立秋与月首递推抵触，保留。不是朝鲜官历影像。",
+      "kind": "historical_primary_text_transcription",
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/CALENDAR-1773-LEAP-MONTH-AND-CROSS-YEAR-DIARY-B1147.json",
+      "access_level": "full_text_read",
+      "image_verified": false
+    },
+    {
+      "id": "MH-S-2890",
+      "title": "卢尚枢日记 癸巳年四月逐日记事 原文录本",
+      "url": "https://db.history.go.kr/modern/level.do?levelId=sa_0600_0100_0060",
+      "locator": "turn915711view2 L368–375, L480–485",
+      "assessment": "四月大、初一己丑、三十戊午。实际使用30日标签，不直接证明定朔制度。",
+      "kind": "historical_primary_text_transcription",
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/CALENDAR-1773-LEAP-MONTH-AND-CROSS-YEAR-DIARY-B1147.json",
+      "access_level": "full_text_read",
+      "image_verified": false
+    },
+    {
+      "id": "MH-S-2891",
+      "title": "卢尚枢日记 甲午年正月逐日记事 原文录本",
+      "url": "https://db.history.go.kr/modern/level.do?levelId=sa_0600_0110_0020",
+      "locator": "turn456678view2 L368–387",
+      "assessment": "初一乙卯验证跨年；初四戊午另有占卜记事，未载足够方法或时基，不计案例效验。",
+      "kind": "historical_primary_text_transcription",
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/CALENDAR-1773-LEAP-MONTH-AND-CROSS-YEAR-DIARY-B1147.json",
+      "access_level": "full_text_read",
+      "image_verified": false
+    }
+  ],
+  "image_evidence": [
+    {
+      "source_id": "MH-S-2887",
+      "receipt": "turn915711view0",
+      "object": "奎中3498",
+      "observed": "前幅大小栏，四月大",
+      "access": "actual_institutional_small_image",
+      "limits": "非高清细格逐字校读"
+    },
+    {
+      "source_id": "MH-S-2888",
+      "receipt": "turn915711view1",
+      "object": "奎中3498",
+      "observed": "后幅大小栏，全年384日",
+      "access": "actual_institutional_small_image",
+      "limits": "与前幅同一物件"
+    }
+  ],
+  "comparison": {
+    "qing_catalog": {
+      "receipt": "turn456678view1 L328–335",
+      "literal_months": [
+        29,
+        30,
+        30,
+        29,
+        29,
+        30,
+        29,
+        29,
+        30,
+        29,
+        30,
+        29,
+        30
+      ],
+      "reported_total": 384,
+      "calculated_total": 383,
+      "note": "馆解四月小原字保留，图与日记支持校读大"
+    },
+    "month_rows": [
+      {
+        "month": "正",
+        "diary_days": 29,
+        "qing_image_days": 29,
+        "qing_catalog_days": 29,
+        "diary_head": "辛卯",
+        "next_expected": "庚申",
+        "next_observed": "庚申",
+        "pass": true
+      },
+      {
+        "month": "二",
+        "diary_days": 30,
+        "qing_image_days": 30,
+        "qing_catalog_days": 30,
+        "diary_head": "庚申",
+        "next_expected": "庚寅",
+        "next_observed": "庚寅",
+        "pass": true
+      },
+      {
+        "month": "三",
+        "diary_days": 30,
+        "qing_image_days": 30,
+        "qing_catalog_days": 30,
+        "diary_head": "庚寅",
+        "next_expected": "庚申",
+        "next_observed": "庚申",
+        "pass": true
+      },
+      {
+        "month": "闰三",
+        "diary_days": 29,
+        "qing_image_days": 29,
+        "qing_catalog_days": 29,
+        "diary_head": "庚申",
+        "next_expected": "己丑",
+        "next_observed": "己丑",
+        "pass": true
+      },
+      {
+        "month": "四",
+        "diary_days": 30,
+        "qing_image_days": 30,
+        "qing_catalog_days": 29,
+        "diary_head": "己丑",
+        "next_expected": "己未",
+        "next_observed": "己未",
+        "pass": true
+      },
+      {
+        "month": "五",
+        "diary_days": 30,
+        "qing_image_days": 30,
+        "qing_catalog_days": 30,
+        "diary_head": "己未",
+        "next_expected": "己丑",
+        "next_observed": "己丑",
+        "pass": true
+      },
+      {
+        "month": "六",
+        "diary_days": 29,
+        "qing_image_days": 29,
+        "qing_catalog_days": 29,
+        "diary_head": "己丑",
+        "next_expected": "戊午",
+        "next_observed": "戊午",
+        "pass": true
+      },
+      {
+        "month": "七",
+        "diary_days": 29,
+        "qing_image_days": 29,
+        "qing_catalog_days": 29,
+        "diary_head": "戊午",
+        "next_expected": "丁亥",
+        "next_observed": "丁亥",
+        "pass": true
+      },
+      {
+        "month": "八",
+        "diary_days": 30,
+        "qing_image_days": 30,
+        "qing_catalog_days": 30,
+        "diary_head": "丁亥",
+        "next_expected": "丁巳",
+        "next_observed": "丁巳",
+        "pass": true
+      },
+      {
+        "month": "九",
+        "diary_days": 29,
+        "qing_image_days": 29,
+        "qing_catalog_days": 29,
+        "diary_head": "丁巳",
+        "next_expected": "丙戌",
+        "next_observed": "丙戌",
+        "pass": true
+      },
+      {
+        "month": "十",
+        "diary_days": 30,
+        "qing_image_days": 30,
+        "qing_catalog_days": 30,
+        "diary_head": "丙戌",
+        "next_expected": "丙辰",
+        "next_observed": "丙辰",
+        "pass": true
+      },
+      {
+        "month": "十一",
+        "diary_days": 29,
+        "qing_image_days": 29,
+        "qing_catalog_days": 29,
+        "diary_head": "丙辰",
+        "next_expected": "乙酉",
+        "next_observed": "乙酉",
+        "pass": true
+      },
+      {
+        "month": "十二",
+        "diary_days": 30,
+        "qing_image_days": 30,
+        "qing_catalog_days": 30,
+        "diary_head": "乙酉",
+        "next_expected": "乙卯",
+        "next_observed": "乙卯",
+        "pass": true
+      }
+    ],
+    "year_total": 384,
+    "term_day_stem_checks": [
+      {
+        "month": "正",
+        "day": 12,
+        "term": "立春",
+        "observed": "壬寅",
+        "expected": "壬寅",
+        "pass": true
+      },
+      {
+        "month": "正",
+        "day": 27,
+        "term": "雨水",
+        "observed": "丁巳",
+        "expected": "丁巳",
+        "pass": true
+      },
+      {
+        "month": "二",
+        "day": 13,
+        "term": "惊蛰",
+        "observed": "壬申",
+        "expected": "壬申",
+        "pass": true
+      },
+      {
+        "month": "二",
+        "day": 28,
+        "term": "春分",
+        "observed": "丁亥",
+        "expected": "丁亥",
+        "pass": true
+      },
+      {
+        "month": "三",
+        "day": 13,
+        "term": "清明",
+        "observed": "壬寅",
+        "expected": "壬寅",
+        "pass": true
+      },
+      {
+        "month": "三",
+        "day": 29,
+        "term": "谷雨",
+        "observed": "戊午",
+        "expected": "戊午",
+        "pass": true
+      },
+      {
+        "month": "闰三",
+        "day": 14,
+        "term": "立夏",
+        "observed": "癸酉",
+        "expected": "癸酉",
+        "pass": true
+      },
+      {
+        "month": "四",
+        "day": 1,
+        "term": "小满",
+        "observed": "己丑",
+        "expected": "己丑",
+        "pass": true
+      },
+      {
+        "month": "四",
+        "day": 16,
+        "term": "芒种",
+        "observed": "甲辰",
+        "expected": "甲辰",
+        "pass": true
+      },
+      {
+        "month": "五",
+        "day": 2,
+        "term": "夏至",
+        "observed": "庚申",
+        "expected": "庚申",
+        "pass": true
+      },
+      {
+        "month": "五",
+        "day": 18,
+        "term": "小暑",
+        "observed": "丙子",
+        "expected": "丙子",
+        "pass": true
+      },
+      {
+        "month": "六",
+        "day": 4,
+        "term": "大暑",
+        "observed": "壬辰",
+        "expected": "壬辰",
+        "pass": true
+      },
+      {
+        "month": "六",
+        "day": 19,
+        "term": "立秋",
+        "observed": "丙午",
+        "expected": "丁未",
+        "pass": false
+      },
+      {
+        "month": "七",
+        "day": 6,
+        "term": "处暑",
+        "observed": "癸亥",
+        "expected": "癸亥",
+        "pass": true
+      },
+      {
+        "month": "七",
+        "day": 21,
+        "term": "白露",
+        "observed": "戊寅",
+        "expected": "戊寅",
+        "pass": true
+      },
+      {
+        "month": "八",
+        "day": 8,
+        "term": "秋分",
+        "observed": "甲午",
+        "expected": "甲午",
+        "pass": true
+      },
+      {
+        "month": "八",
+        "day": 23,
+        "term": "寒露",
+        "observed": "己酉",
+        "expected": "己酉",
+        "pass": true
+      },
+      {
+        "month": "九",
+        "day": 8,
+        "term": "霜降",
+        "observed": "甲子",
+        "expected": "甲子",
+        "pass": true
+      },
+      {
+        "month": "九",
+        "day": 23,
+        "term": "立冬",
+        "observed": "己卯",
+        "expected": "己卯",
+        "pass": true
+      },
+      {
+        "month": "十",
+        "day": 9,
+        "term": "小雪",
+        "observed": "甲午",
+        "expected": "甲午",
+        "pass": true
+      },
+      {
+        "month": "十",
+        "day": 24,
+        "term": "大雪",
+        "observed": "己酉",
+        "expected": "己酉",
+        "pass": true
+      },
+      {
+        "month": "十一",
+        "day": 8,
+        "term": "冬至",
+        "observed": "癸亥",
+        "expected": "癸亥",
+        "pass": true
+      },
+      {
+        "month": "十一",
+        "day": 23,
+        "term": "小寒",
+        "observed": "戊寅",
+        "expected": "戊寅",
+        "pass": true
+      },
+      {
+        "month": "十二",
+        "day": 9,
+        "term": "大寒",
+        "observed": "癸巳",
+        "expected": "癸巳",
+        "pass": true
+      },
+      {
+        "month": "十二",
+        "day": 24,
+        "term": "立春",
+        "observed": "戊申",
+        "expected": "戊申",
+        "pass": true
+      }
+    ],
+    "term_conflict": {
+      "source": "MH-S-2889",
+      "literal": "六月十九丙午申正三刻立秋",
+      "expected_on_day_19": "丁未",
+      "expected_on_day_18": "丙午",
+      "status": "unresolved",
+      "note": "首次断言25全合被实际算术检查拒绝；改为记录24合1异，并验证冲突保留。既不静默改十八，也不改丁未；待官历图、同月记事及原本。"
+    },
+    "cross_year": [
+      {
+        "from": "1772十二月朔辛酉",
+        "days": 30,
+        "to": "1773正月朔辛卯",
+        "pass": true
+      },
+      {
+        "from": "1773十二月朔乙酉",
+        "days": 30,
+        "to": "1774正月初一乙卯",
+        "pass": true
+      }
+    ],
+    "leap_month": "闰三月十四癸酉立夏（四月节）；录文未列中气；四月初一己丑小满（四月中）。不是闰月起卦规则。",
+    "daily_april": "四月初一己丑、三十戊午、下月朔己未",
+    "candidate": "1774初四戊午占卜，方法与时刻不充分，不作梅花占例或效验。"
+  },
+  "limits": [
+    "1772顺天府/朝鲜同节气刻分、朝鲜官历后半年及1759双本未取得。",
+    "1773缩图非高清全叶，不认定细刻分。",
+    "日记年度与逐日同一文本，不重复计独立见证。相合日期不证明实际使用特定清历或地方独立定朔。",
+    "天文独立复算、古时刻与UTC映射、梅花起卦政策及效验未证。"
+  ],
+  "question_updates": [
+    {
+      "id": "MH-Q-0064",
+      "source_add": [
+        "MH-S-2887",
+        "MH-S-2888",
+        "MH-S-2889",
+        "MH-S-2890",
+        "MH-S-2891"
+      ],
+      "progress": "B1147 1773馆解四月小与总384日矛盾，馆方两图与日记13月序及四月三十戊午支持四月大；12处年内月首、2处跨年相合。25节气内检24合1异，六月十九丙午立秋按月首应丁未，丙午为十八，不擅改。闰三月仅列立夏节。日记实际日期标签不等术者选时，具体历本、细刻分、朝鲜官历原页未定。见 docs/CALENDAR-1773-LEAP-MONTH-AND-CROSS-YEAR-DIARY-B1147.json"
+    },
+    {
+      "id": "MH-Q-0066",
+      "source_add": [
+        "MH-S-2887",
+        "MH-S-2888",
+        "MH-S-2889",
+        "MH-S-2890",
+        "MH-S-2891"
+      ],
+      "progress": "B1147 1773馆解四月小与总384日矛盾，馆方两图与日记13月序及四月三十戊午支持四月大；12处年内月首、2处跨年相合。25节气内检24合1异，六月十九丙午立秋按月首应丁未，丙午为十八，不擅改。闰三月仅列立夏节。日记实际日期标签不等术者选时，具体历本、细刻分、朝鲜官历原页未定。见 docs/CALENDAR-1773-LEAP-MONTH-AND-CROSS-YEAR-DIARY-B1147.json"
+    }
+  ],
+  "ledger": {
+    "new_sources": 5,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 2,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 2,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2891,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    {
+      "id": "T01",
+      "name": "sha256_known_vector",
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "name": "prior_active_hash",
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "name": "prior_audit_hash",
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "name": "prior_next_binding",
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "name": "1773_13_months",
+      "pass": true
+    },
+    {
+      "id": "T06",
+      "name": "catalog_literal_383",
+      "pass": true
+    },
+    {
+      "id": "T07",
+      "name": "image_diary_384",
+      "pass": true
+    },
+    {
+      "id": "T08",
+      "name": "single_catalog_month_difference",
+      "pass": true
+    },
+    {
+      "id": "T09",
+      "name": "1773_internal_month_head_links_12",
+      "pass": true
+    },
+    {
+      "id": "T10",
+      "name": "1772_to_1773",
+      "pass": true
+    },
+    {
+      "id": "T11",
+      "name": "1773_to_1774",
+      "pass": true
+    },
+    {
+      "id": "T12",
+      "name": "1773_april_30_diary",
+      "pass": true
+    },
+    {
+      "id": "T13",
+      "name": "1773_25_terms_24_matches_one_preserved_conflict",
+      "pass": true
+    },
+    {
+      "id": "T14",
+      "name": "conflicting_stem_matches_previous_day",
+      "pass": true
+    },
+    {
+      "id": "T15",
+      "name": "leap_month_has_only_jie_no_listed_zhongqi",
+      "pass": true
+    },
+    {
+      "id": "T16",
+      "name": "source_ids_and_urls_unique",
+      "pass": true
+    },
+    {
+      "id": "T17",
+      "name": "prior_source_count",
+      "pass": true
+    },
+    {
+      "id": "T18",
+      "name": "target_questions_open",
+      "pass": true
+    },
+    {
+      "id": "T19",
+      "name": "four_p0_open",
+      "pass": true
+    },
+    {
+      "id": "T20",
+      "name": "post_source_count",
+      "pass": true
+    },
+    {
+      "id": "T21",
+      "name": "question_count_unchanged",
+      "pass": true
+    },
+    {
+      "id": "T22",
+      "name": "no_rule_case_software_changes",
+      "pass": true
+    }
+  ],
+  "verification": "实际JS 22项验证检查通过，包含正确检出并保留1处历史录文冲突；并非25条原录全部一致。图2，录文3；精确推送CI另验。"
+}
