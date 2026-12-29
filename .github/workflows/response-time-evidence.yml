@@ -131,3 +131,5 @@ jobs:
         run: python3 scripts/audit-principal-terms-b1101.py
       - name: Check B1102 night zi and quarter hour labels
         run: python3 scripts/audit-night-zi-b1102.py
+      - name: Check B1103 annual quarter hours and two date conflicts
+        run: python3 scripts/audit-calendar-quarters-b1103.py

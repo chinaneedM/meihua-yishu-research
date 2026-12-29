@@ -2594,9 +2594,12 @@
     "scripts/audit-principal-terms-b1101.py",
     "docs/NIGHT-ZI-AND-MINUTES-IN-TWO-ALMANACS-B1102.json",
     "docs/batches/B1102-NIGHT-ZI-AND-MINUTES-IN-TWO-ALMANACS.md",
-    "scripts/audit-night-zi-b1102.py"
+    "scripts/audit-night-zi-b1102.py",
+    "docs/YEAR-OF-QUARTER-HOURS-AND-TWO-DATE-CONFLICTS-B1103.json",
+    "docs/batches/B1103-YEAR-OF-QUARTER-HOURS-AND-TWO-DATE-CONFLICTS.md",
+    "scripts/audit-calendar-quarters-b1103.py"
   ],
-  "next": "B1102 李慈铭日记两处月末夜子与附历同日同刻，雨水余十三分能区分省分和就近取刻。乾隆谷雨两地差24分跨日，同取子一仍有两套日数。 B1103 对附历光绪十六年整页检验省分假说。逐格核日期、干支、初正与二十四气，分列次年立春、小寒疑字。对照年暦与固定数表，量化哪些差异会换时支及动爻，保留四P0，软件冻结。",
+  "next": "B1103 查附《新增萬年書》光绪十六年整页25格。冬至、小寒保留原字，两期《申报》支持十一月十一、廿五。二十四气与现代平时投影有8处换支，固定时差加省分不足以解释全页。 B1104 查当年日记立秋与夏秋其他实格。分辨六月廿二与七月節、时支和刻分、省分与历源。用外部同日材料区分古人日用标签与回算，保留四P0及软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2682,26 +2685,26 @@
     }
   },
   "last_batch": {
-    "id": "B1102",
-    "kind": "night_zi_and_minutes_in_two_almanacs",
-    "public_audit": "docs/NIGHT-ZI-AND-MINUTES-IN-TWO-ALMANACS-B1102.json",
-    "new_sources": 1,
-    "updated_sources": 2,
+    "id": "B1103",
+    "kind": "year_of_quarter_hours_and_two_date_conflicts",
+    "public_audit": "docs/YEAR-OF-QUARTER-HOURS-AND-TWO-DATE-CONFLICTS-B1103.json",
+    "new_sources": 6,
+    "updated_sources": 4,
     "new_questions": 0,
-    "updated_questions": 3,
+    "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 18,
+    "new_page_coverage": 10,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2778,
+    "source_count_after": 2784,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 7,
-    "ci": "Exact push, separate date and hour hypotheses, minute controls, two month ends."
+    "validation_checks": 8,
+    "ci": "Exact push, 13 lunar starts, 25 entries, seven Japan controls, two mastheads, eight changed branches."
   },
   "execution_policy": {
     "version": "R1",
@@ -4641,6 +4644,12 @@
         "audit": "docs/NIGHT-ZI-AND-MINUTES-IN-TWO-ALMANACS-B1102.json",
         "active_sha256": "dc44baec48f4d43d8eec57bd1f217458c4ca45784f6172461ac58d9c4270d495",
         "audit_sha256": "cb55a882bbf5d5be156e9619cfad269de0b85078ad70f3abd7ecf5cbc0c79db1"
+      },
+      {
+        "batch": "B1103",
+        "audit": "docs/YEAR-OF-QUARTER-HOURS-AND-TWO-DATE-CONFLICTS-B1103.json",
+        "active_sha256": "7256a0fc265d1b42f57fde084f187e1e989e38c0173067caefd1d288b0308157",
+        "audit_sha256": "2afb0e9c8e46be161119c06571209c11a94b96708486c1c67653a4a455060fe4"
       }
     ]
   },
@@ -4707,5 +4716,6 @@
   "progress_B1099": "B1099 复读B966日本教材，阳历3月15日与同日复原旧历二月十七，酉十得渐三与比四。只改时支为戌得观四，同下卦同动爻不等同盘。固定年数十一去日期有26组公历日时支同渐三。1916鸿文题署只登记线索。",
   "progress_B1100": "B1100 日本民历、官历与上海报头对举。公历1890-02-11、上海旧历二月十一对应03-01、日本旧历二月十一对应03-31，按同一分项皆师四。卦图与经文定本爻六四，印80后文九四保留，不臆补指解。",
   "progress_B1101": "B1101 1890年两历四次朔日起点相同。日本历印雨水、春分为同朔日凌晨，向西投影可落前日。两表分别列闰十二月、闰二月。若只重复月数且年数固定，88天窗内最后29天虽月名不同仍全同盘。",
-  "progress_B1102": "B1102 李慈铭日记两处月末夜子与附历同日同刻，雨水余十三分能区分省分和就近取刻。乾隆谷雨两地差24分跨日，同取子一仍有两套日数。"
+  "progress_B1102": "B1102 李慈铭日记两处月末夜子与附历同日同刻，雨水余十三分能区分省分和就近取刻。乾隆谷雨两地差24分跨日，同取子一仍有两套日数。",
+  "progress_B1103": "B1103 查附《新增萬年書》光绪十六年整页25格。冬至、小寒保留原字，两期《申报》支持十一月十一、廿五。二十四气与现代平时投影有8处换支，固定时差加省分不足以解释全页。"
 }
