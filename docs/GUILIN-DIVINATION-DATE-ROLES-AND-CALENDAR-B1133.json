@@ -1,0 +1,331 @@
+{
+  "schema": "MH-SONG-LOCAL-TIME-SIGNALS-AND-DIVINATION-DATE-B1132-V1",
+  "batch": "B1133",
+  "date": "2026-12-29",
+  "parent_batch": "B1132",
+  "title": "桂林筮例日期角色、历日与人物核验",
+  "baseline": {
+    "head": "75d558ce1958f74a33e27a7715e18fe6157cb6ff",
+    "tree": "d49366c1c670ce1e60bfcd27f2df20dd5d090a98",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52495343344,
+    "recovery_job": 162403486032,
+    "recovery": "精确HEAD全12项Actions success；恢复job实际读取R5 transition PASS及startup绑定HEAD/tree；本轮仍使用连接器而非本地Git"
+  },
+  "summary": "B1133完成桂林解之姤历史日期角色与人物候选交叉核验：《粤西文载》卷22及大典另一录文对读，新增《要录》卷95–97等独立纪年背景，五年十一月李弥大改授尚书、十二月胡舜陟新知静江；陇西公暂列李弥大候选，任命/实际到离任及《广西通志》纪年差异未决。按己亥朔、己巳朔及现代历日表，前一甲子候选五年十二月二十六（儒略1136-01-30/逆推格里1136-02-06），距署日5日，非起卦日、非已证历史立春或实际复门日。重审B1037时间锚矩阵12行，绝对时间缺口保持；新增9来源录文/历日参考、更新2问题；目标原图0、真实占验0、软件冻结。",
+  "next": "B1134继续P0时间锚：优先核绍兴五年使用历法及冬至—立春历史节气日序（宋纪元历实际施行与官方历算/现代天文计算分别核证），查是否支持甲子候选；不能以现代315度瞬时直接替代宋历平气或当年颁历。查桂林地方原碑/刻本原图及李弥大到离任证据；若无可得证据则封存具体候选、不强行闭合，回到梅花传统时间输入的可辨识性、地方计时制度和前瞻配对研究设计；以不改软件和规则为边界。",
+  "prior": [
+    "docs/SONG-LOCAL-TIME-SIGNALS-AND-DIVINATION-DATE-B1132.json",
+    "docs/MEIHUA-TIME-ANCHOR-CASE-COLLATION-B1037.json",
+    "MH-S-2847",
+    "MH-S-2849"
+  ],
+  "evidence": {
+    "source_ids": [
+      "MH-S-2850",
+      "MH-S-2851",
+      "MH-S-2852",
+      "MH-S-2853",
+      "MH-S-2854",
+      "MH-S-2855",
+      "MH-S-2856",
+      "MH-S-2857",
+      "MH-S-2858"
+    ],
+    "access": "新来源均为录文或现代历日表；原碑/原图未获，CTEXT十二月直页与部分卷直页首次访问失败，后通过卷96/97录文和正月表补日序；无原图声明。",
+    "dependencies": "三载体为同一记文的传承材料，独立编年史仅校历日和官员背景。",
+    "reused_cases": "B1037 12行同HEAD读取，旧原图不计新覆盖。"
+  },
+  "findings": [
+    "三种文献载体（《永乐大典》引桂林郡志、清《临桂县志》、《粤西文载》）与另一大典数字录文对读；共享故事不能计多起独立事件。卷22文载本录文缺署尾，标题/语词异读不得据简繁或OCR裁定版本系谱。",
+    "《要录》卷95乙酉李弥大试工部尚书、卷96丙午胡舜陟新知静江府；《宋史》本传支持任职序列。《广西通志》却列李弥大六年任；《胡少师年谱》讨论五年冬授命与六年赴官，不能据任命替换实际交接。陇西公为李弥大候选，未获直接签名或地方交接档案。",
+    "《要录》卷96己亥朔，甲子条确在该月；卷97己巳朔。由六十日循环推出前一甲子为十二月二十六，距六年正月初一5日；JDN儒略与逆推格里两种日期转换一致，现代历日表与史载朔日相合。未定位宋代颁历节气条；不以现代逆推验证历史立春，不声称绝对起卦。",
+    "立春甲子为择定复门日候选；原文叙述应验不等独立气象。卷96戊辰雨雹不是甲子桂林记录，不移植地点和时日。绝对日期定位能力不等于效验。",
+    "B1037十二行复核：观梅叙述与应期、牡丹卯时与次日午时、夜扣门声音时支、今日动静纯数、对象起源规则及三则干支日时例均有不同时间角色；缺纪年与实际观测时钟者不具唯一绝对时刻，不重计原图或重算卦，不从一见证向另一见证补齐日期。"
+  ],
+  "synthetic": {
+    "date_check": {
+      "dec_first": "己亥",
+      "dec_first_idx": 35,
+      "selected_candidate": "绍兴五年十二月二十六日甲子",
+      "selected_candidate_idx": 0,
+      "document_date": "绍兴六年正月初一己巳",
+      "document_date_idx": 5,
+      "candidate_gregorian": "1136-02-06",
+      "candidate_julian": "1136-01-30",
+      "document_gregorian": "1136-02-11",
+      "document_julian": "1136-02-04",
+      "candidate_jdn": 2136011,
+      "document_jdn": 2136016,
+      "days_between": 5,
+      "source_of_lunar_month_start": "《要录》卷96/97",
+      "date_conversion_reference": "MH-S-2855",
+      "status": "候选历日，不是起卦日期、实证立春、复门实际发生时刻或独立效验"
+    },
+    "case_role_crosswalk": [
+      {
+        "id": "C01_PLUM",
+        "type": "casting_input",
+        "known": "辰年十二月十七日申时（NDL/九州）",
+        "missing": "绝对纪年、独立时刻基准；庆应本无完整日期"
+      },
+      {
+        "id": "C02_PEONY",
+        "type": "casting_vs_response",
+        "known": "巳年三月十六日卯时取数；明日午时目标",
+        "missing": "绝对纪年、具体钟面与时制"
+      },
+      {
+        "id": "C03_NIGHT_KNOCK",
+        "type": "observation_and_count",
+        "known": "冬夕酉时及声数",
+        "missing": "绝对日期与时刻"
+      },
+      {
+        "id": "C04_TODAY_MOTION",
+        "type": "numeric_input",
+        "known": "两数输入8/5",
+        "missing": "具体年月日时，今日不是可转换绝对日期"
+      },
+      {
+        "id": "C05–C09",
+        "type": "object_origin",
+        "known": "动物初生、初置买、屋宅初创、树木初植、器物置成",
+        "missing": "具体实例独立时间；不可用占问时间替代对象规则指定时点"
+      },
+      {
+        "id": "C10–C12",
+        "type": "day_pillar_and_hour",
+        "known": "癸卯日午时、甲申日卯时、戊子日辰时",
+        "missing": "绝对年月日及实际钟面，干支循环不能唯一定位"
+      }
+    ],
+    "casting_time": null,
+    "actual_restoration_time": null,
+    "official_lichun": null,
+    "identified_officer": {
+      "candidate": "李弥大",
+      "confirmed": false
+    }
+  },
+  "entries": [
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/GUILIN-DIVINATION-DATE-ROLES-AND-CALENDAR-B1133.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2850",
+      "title": "《粤西文载》四库本卷22·尹穑桂州谯门记",
+      "url": "https://zh.wikisource.org/zh-hans/粤西文载_(四库全书本)/卷22",
+      "locator": "turn884308search0；篇题、正文",
+      "assessment": "同事件第三种传承载体的录文；解之姤、立春甲子与此前一致，传漏/传示、兵火/水火、物遂/物章、思/恩等需原图裁判；本录文无六年正月一日署尾。不能视为独立目击。"
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/GUILIN-DIVINATION-DATE-ROLES-AND-CALENDAR-B1133.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2851",
+      "title": "《永乐大典》识典录文·谯门",
+      "url": "https://www.shidianguji.com/book/YLDD00001/chapter/1lmfjmxqhsklb",
+      "locator": "turn884308search1；桂林郡志尹穑复谯门记",
+      "assessment": "用于对读B1132大典维基录文，标题、变卦和复门日期角色一致；异文不以数字录文投票裁判，未取得原页，不新增独立传本或事件。"
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/GUILIN-DIVINATION-DATE-ROLES-AND-CALENDAR-B1133.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2852",
+      "title": "《建炎以来系年要录》卷95·绍兴五年十一月",
+      "url": "https://zh.wikisource.org/zh-hans/建炎以来系年要录/卷095",
+      "locator": "turn664476view0 L186–188；卷首庚午朔 turn113383search1",
+      "assessment": "乙酉记原知静江府李弥大试工部尚书，支持人物候选及改任先于甲子，不能将任命日期等同离任到任日期。"
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/GUILIN-DIVINATION-DATE-ROLES-AND-CALENDAR-B1133.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2853",
+      "title": "《建炎以来系年要录》卷96·绍兴五年十二月",
+      "url": "https://zh.wikisource.org/zh-hans/建炎以来系年要录/卷096",
+      "locator": "turn113383search0 卷首；turn664476view1 L152–159；turn747256view0 L240–261",
+      "assessment": "十二月己亥朔、丙午胡舜陟新知静江府；甲子日条确在该月、戊辰月末。甲子条为朝廷屯田政事，未载桂林复门或立春；戊辰夜雨雹不可移作桂林甲子气象。"
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/GUILIN-DIVINATION-DATE-ROLES-AND-CALENDAR-B1133.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2854",
+      "title": "《建炎以来系年要录》卷97·绍兴六年正月",
+      "url": "https://www.shidianguji.com/book/SK0758/chapter/1kfpos351hvs5",
+      "locator": "turn747256search0 卷首",
+      "assessment": "六年正月己巳朔，上在临安。作为独立于谯门记的日序史料；不是桂林事件或施占日期独立记录。"
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/GUILIN-DIVINATION-DATE-ROLES-AND-CALENDAR-B1133.json",
+      "kind": "historical_calendar_reference",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2855",
+      "title": "中国哲学书电子化计划·绍兴六年正月历日",
+      "url": "https://ctext.org/date.pl?day=&entityid=474358&if=gb&month=1&remap=gb&year=6",
+      "locator": "turn884308search2；格里历/儒略历表及朔日干支",
+      "assessment": "现代历日转换参照，正月初一己巳对应儒略1136-02-04、逆推格里1136-02-11，非当时历书原件；不可提供实际起卦或节气时刻。"
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/GUILIN-DIVINATION-DATE-ROLES-AND-CALENDAR-B1133.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2856",
+      "title": "《宋史》卷382·李弥大传",
+      "url": "https://zh.wikisource.org/zh-hans/宋史/卷382",
+      "locator": "turn633236search5 本传末",
+      "assessment": "李弥大知静江后入工部尚书，支持陇西公候选，未直载复门故事；人名归属仍为候选。"
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/GUILIN-DIVINATION-DATE-ROLES-AND-CALENDAR-B1133.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2857",
+      "title": "《胡少师年谱》卷下·绍兴五六年",
+      "url": "https://www.shidianguji.com/book/CADAL02020921/chapter/1l5j3l0ibyhhv",
+      "locator": "turn399737search3 绍兴五/六年",
+      "assessment": "整理者注意到五年冬任命与丙辰随父赴岭右不同，提供官命和到任不能等同的具体线索；引文所据原页未见。"
+    },
+    {
+      "access_checked": "2026-12-29",
+      "redistribution": "link_only",
+      "audit": "docs/GUILIN-DIVINATION-DATE-ROLES-AND-CALENDAR-B1133.json",
+      "kind": "historical_text_transcription",
+      "access_level": "text_read",
+      "image_verified": false,
+      "id": "MH-S-2858",
+      "title": "《广西通志》四库本卷51·知静江府",
+      "url": "https://zh.wikisource.org/zh-hans/广西通志_(四库全书本)/卷051",
+      "locator": "turn399737search6；职官序列",
+      "assessment": "李弥大列绍兴六年任、胡舜陟继列，与《要录》五年十一月原任及新知材料存在纪年差异；保留，不能选择性舍弃。"
+    }
+  ],
+  "question_updates": [
+    {
+      "id": "MH-Q-0064",
+      "progress": "B1133 历日、节气日名、实际起卦、建议行动、事件及记文署日须分离。桂林甲子仅候选历日；B1037十二行原有时间锚重审，无新增绝对起卦时刻或时基判定。开放。"
+    },
+    {
+      "id": "MH-Q-0065",
+      "progress": "B1133《要录》与《谯门记》核月朔、干支日期与官员任命；候选日期跨旧年十二月至新年正月，未核当年颁历立春、桂林实际报时、时辰边界或具体钟差。开放。"
+    }
+  ],
+  "ledger": {
+    "new_sources": 9,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 2,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2858,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    {
+      "id": "T01",
+      "name": "sha256_known_vector",
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "name": "previous_audit_bytes",
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "name": "previous_active_text",
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "name": "source_ids_new",
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "name": "source_urls_new",
+      "pass": true
+    },
+    {
+      "id": "T06",
+      "name": "calendar_both_date_conventions",
+      "pass": true
+    },
+    {
+      "id": "T07",
+      "name": "sexagenary_days",
+      "pass": true
+    },
+    {
+      "id": "T08",
+      "name": "candidate_lunar_day_and_interval",
+      "pass": true
+    },
+    {
+      "id": "T09",
+      "name": "document_not_casting",
+      "pass": true
+    },
+    {
+      "id": "T10",
+      "name": "case_rows",
+      "pass": true
+    },
+    {
+      "id": "T11",
+      "name": "questions_remain_open",
+      "pass": true
+    },
+    {
+      "id": "T12",
+      "name": "no_image_claim",
+      "pass": true
+    },
+    {
+      "id": "T13",
+      "name": "new_paths",
+      "pass": true
+    },
+    {
+      "id": "T14",
+      "name": "no_predictive_claim",
+      "pass": true
+    }
+  ],
+  "verification": "14项实际JS检查通过；新HEAD CI待验；原页0、预测验证0。"
+}
