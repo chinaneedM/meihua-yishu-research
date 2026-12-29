@@ -1,0 +1,243 @@
+{
+  "schema": "meihua-return-gate-reachability-and-timing-labels-b1119",
+  "batch": "B1119",
+  "date": "2026-12-29",
+  "parent_batch": "B1118",
+  "title": "行人归期的卦内资格可达域与时序标签",
+  "baseline": {
+    "head": "3d24195e20b31ab443b7247d653417b17f42b26f",
+    "tree": "d8b411226cdcff060484150526fcc39ae720876f",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52470640832,
+    "recovery_job": 162321205972,
+    "recovery": "Exact-head R5 startup receipt read; all 12 workflows completed successfully."
+  },
+  "summary": "B1119 行人归期新增可达域反事实：384普通四用位中无生体且无比和44，共末和可达192中25；32组同日基数、同本卦同体而时数差八的配对，15组资格向量变、2组由仅比和转全无。巽辰巳日与木寅卯日不重合，震卯仅木日子集；日期投影与卦内门禁独立。未得新原页，不裁比和取期及归期算法。",
+  "next": "B1120 接续卷三刻期与观物克应法，围绕「全卦之数」「卦爻之数」「所起之卦」明确运算对象和时间尺度；定向核卷三对应原页，先查已存B377、B350与三宅及器物案例，不重复既有探针。原页阻塞留待新合法入口；四P0开放、软件冻结，不作现实寻人定位。",
+  "prior": [
+    "B350",
+    "B377",
+    "B378",
+    "B379",
+    "B1118"
+  ],
+  "evidence": {
+    "readings": [
+      {
+        "source": "MH-S-0006",
+        "ref": "turn394249view0",
+        "loc": "卷三L265",
+        "scope": "行人条与相邻求名、一般应期条同段；不提供比和具体选日算法"
+      },
+      {
+        "source": "MH-S-0006",
+        "ref": "turn765639view1",
+        "loc": "卷一L669/727",
+        "scope": "震卯年月日時、巽辰巳月日時；本轮仅录文，非原页"
+      }
+    ],
+    "original_pages": "B350/B378/B379旧目验仅继承；W目标影像当前入口仍阻塞；未重取D及H2目标原页。新增独立见证0。",
+    "new_web_transcription": "turn519242search1 现代章页可检索，底本独立性未证，不重复登记为独立见证。"
+  },
+  "findings": [
+    "卦内S/H资格是候选解释层，而非文本已定义的行人日期筛选算法。B350的全十二支窗口和B378的抽象门禁反事实不重计；此轮仅增加结构可达域和固定本卦配对。",
+    "排除体自身；同五行与同经卦不同，若误纳体自身则H恒真，抹去全域136、可达域68个原本H假的结构。",
+    "配对使用n=1..24、t=1..4与t+8，保留同静侧。不是96个现实日期，而是余类；32组同体，前后仅变用变化，2组H独占至全无。",
+    "巽体比和木时狭义专属支辰巳与常用支元素假设寅卯无交，震卯为后者子集；这些只比较已标类型，不自动选择完整时序表或合并一般四时、数字日。",
+    "日域缺乏限制时不能由卦内全无推出日期不存在；无S有H也不能推出比和日必为归期。保持封存。"
+  ],
+  "formal": {
+    "domain": "先天序1..8；单动爻1..6；固定静侧体；用位顺序本用、上本互、下本互、变用；S=任一用位五行生体，H=任一用位五行同体；不含体本身、变互、外应、旺衰、旬空等。",
+    "all": {
+      "n": 384,
+      "gates": {
+        "10": 92,
+        "11": 89,
+        "01": 159,
+        "00": 44
+      },
+      "same_element_only": 100,
+      "missing_h": 136
+    },
+    "reachable": {
+      "n": 192,
+      "gates": {
+        "10": 43,
+        "11": 47,
+        "01": 77,
+        "00": 25
+      },
+      "same_element_only": 50,
+      "missing_h": 68
+    },
+    "paired": {
+      "n": 32,
+      "gates_changed": 15,
+      "S_changed": 7,
+      "H_changed": 9,
+      "union_changed": 2,
+      "transitions": {
+        "01→01": 10,
+        "11→01": 4,
+        "10→11": 1,
+        "11→10": 5,
+        "10→10": 5,
+        "01→11": 2,
+        "10→01": 1,
+        "01→00": 2,
+        "00→00": 2
+      }
+    },
+    "union_flip_examples": [
+      {
+        "n": 21,
+        "t": 4,
+        "t2": 12,
+        "upper": "巽",
+        "lower": "乾",
+        "body": "巽",
+        "m": [
+          1,
+          3
+        ],
+        "roles": [
+          [
+            "乾",
+            "离",
+            "兑",
+            "巽"
+          ],
+          [
+            "乾",
+            "离",
+            "兑",
+            "兑"
+          ]
+        ],
+        "gates": [
+          "01",
+          "00"
+        ]
+      },
+      {
+        "n": 24,
+        "t": 4,
+        "t2": 12,
+        "upper": "坤",
+        "lower": "震",
+        "body": "震",
+        "m": [
+          4,
+          6
+        ],
+        "roles": [
+          [
+            "坤",
+            "坤",
+            "坤",
+            "震"
+          ],
+          [
+            "坤",
+            "坤",
+            "坤",
+            "艮"
+          ]
+        ],
+        "gates": [
+          "01",
+          "00"
+        ]
+      }
+    ],
+    "label_examples": [
+      {
+        "trigram": "巽",
+        "dedicated": "辰巳",
+        "element_hypothesis": "寅卯",
+        "intersection": []
+      },
+      {
+        "trigram": "震",
+        "dedicated": "卯",
+        "element_hypothesis": "寅卯",
+        "intersection": [
+          "卯"
+        ]
+      }
+    ],
+    "proof": "u=((n-1) mod8)+1，l=((n+t-1) mod8)+1，m=((n+t-1) mod6)+1；共末和模8与模6奇偶一致且充分；t+8保上下，m增加2 mod6。排除体侧变更。所有结论为条件形式，不是经验效验。"
+  },
+  "question_updates": {
+    "MH-Q-0067": "B1119 192共末和可达结构中25无生体且无比和；32组固定本卦与体的同日基数对照15资格改变、2并集变。日期标签专属支与五行日有冲突，不据此裁定古法门禁或旺衰。"
+  },
+  "ledger": {
+    "new_sources": 0,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 1,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2811,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    {
+      "id": "T01",
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "pass": true
+    },
+    {
+      "id": "T06",
+      "pass": true
+    },
+    {
+      "id": "T07",
+      "pass": true
+    },
+    {
+      "id": "T08",
+      "pass": true
+    },
+    {
+      "id": "T09",
+      "pass": true
+    },
+    {
+      "id": "T10",
+      "pass": true
+    },
+    {
+      "id": "T11",
+      "pass": true
+    },
+    {
+      "id": "T12",
+      "pass": true
+    }
+  ],
+  "verification": "本轮逐位数组实现12断言全部通过；本地独立整数位掩码脚本实跑复算384、192、32域及两反例。无新古籍原页、规则、案例、预测效验。"
+}
