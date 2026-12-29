@@ -2663,9 +2663,11 @@
     "docs/QING-ALMANAC-CONTENT-AND-ISSUE-CASES-B1125.json",
     "docs/batches/B1125-QING-ALMANAC-CONTENT-AND-ISSUE-CASES.md",
     "docs/YONGZHENG-FIVE-ALMANAC-PAIR-AND-BAYER-DATE-BOUNDARIES-B1126.json",
-    "docs/batches/B1126-YONGZHENG-FIVE-ALMANAC-PAIR-AND-BAYER-DATE-BOUNDARIES.md"
+    "docs/batches/B1126-YONGZHENG-FIVE-ALMANAC-PAIR-AND-BAYER-DATE-BOUNDARIES.md",
+    "docs/KOREAN-BACKUP-1642-MANUSCRIPT-PREFACE-B1127.json",
+    "docs/batches/B1127-KOREAN-BACKUP-1642-MANUSCRIPT-PREFACE.md"
   ],
-  "next": "B1126 查同年度官私历配对：故宫017433及目录五条丁未时宪历未取得可辨月序原叶，不作官私数据对勘。格拉斯哥Bayer目录p197–199实看HC1/6题记转录1727-01-22至1728-01-09/384日不合（实际353、差31），前后年起日和清实录戊子/壬子支持384日及1728-02-09候选末日；未见原题记，不订正。实录闰三月21日丁丑逆推丁巳，与检索朔条一致；故宫王澍题款图实际目验闰三月朔旦，非历书、非占例。新增7源、复核2旧源；8年条件算术及约束，13月384日与前3月89日仍留756序列。无新主本或同期历书原叶，四P0保持开放。 B1127 依B1126受阻门禁转P0 Q0001：针对现存主线版本与合法数字原件查缺，先读Q0001近期定向审计（B952四见证、B953篇目、B1033参考矩阵），优先可定位的新增馆藏、题名异文或目标原页。只计新版本/原页实证，旧目录不重复入账；若无实质增量则回P0历史时间锚与时辰初正，继续冻结生产软件。",
+  "next": "B1127 新检出韩国国立中央图书馆数字资源备份 CNTS-00047693311《心易梅花數》（目录标1642日本写本、一册、23×15.5cm、96扫描页）。按CNTS、EOL、UCI、master_bib_no在2834条旧来源中查重为零。PDF识别但截图失败，经Commons逐页预览实际看1–6六图，首幅黑封面，2–6五幅文字：第一序题及跨页明景泰甲戌、三百七十八年、仲冬日；第二序题及枕破、遗书、观梅叙事。具日本训点状小字，未定其手、年代或语义；1642仅目录纪年，未获末页抄记，原馆正式记录未取，文件独立标识不等独立实物或谱系。新增1源、5文字原页覆盖；不增占例或预测效验，四P0开放。 B1128 继续Q0001新检出CNTS-00047693311：以Commons逐页页面链接的960px预览实取第7页以后第二序结束、正文起首、卦数／时支输入与末页抄记，重点核1642纪年的来源；按原页字形、卷次、训点及接缝与国会/九州/庆应对校，不把访问失败作缺页，不重复计已取1–6。若关键图不可取则封存缺口并回P0时辰初正与历史时间锚；生产软件保持冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2751,26 +2753,26 @@
     }
   },
   "last_batch": {
-    "id": "B1126",
-    "kind": "yongzheng_five_almanac_pair_and_bayer_date_boundaries",
-    "public_audit": "docs/YONGZHENG-FIVE-ALMANAC-PAIR-AND-BAYER-DATE-BOUNDARIES-B1126.json",
-    "new_sources": 7,
-    "updated_sources": 2,
+    "id": "B1127",
+    "kind": "korean_backup_1642_manuscript_preface",
+    "public_audit": "docs/KOREAN-BACKUP-1642-MANUSCRIPT-PREFACE-B1127.json",
+    "new_sources": 1,
+    "updated_sources": 0,
     "new_questions": 0,
-    "updated_questions": 2,
+    "updated_questions": 1,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 0,
+    "new_page_coverage": 5,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2834,
+    "source_count_after": 2835,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
     "validation_checks": 12,
-    "ci": "Pending exact push; 12 JS checks, Python interval crosscheck; no target almanac original pages."
+    "ci": "Pending exact push; 12 JS structure checks, 6 actual preview images, manuscript date unresolved."
   },
   "execution_policy": {
     "version": "R1",
@@ -4854,6 +4856,12 @@
         "audit": "docs/YONGZHENG-FIVE-ALMANAC-PAIR-AND-BAYER-DATE-BOUNDARIES-B1126.json",
         "active_sha256": "b191e2135cc30edb46cb1c0c6a628550dc0f2d141946e4b6442184bde0394c5f",
         "audit_sha256": "cbc7f95e8d608fe71eea9339d8f605ec24a21721c89f08fc6122ad8d2893ca1f"
+      },
+      {
+        "batch": "B1127",
+        "audit": "docs/KOREAN-BACKUP-1642-MANUSCRIPT-PREFACE-B1127.json",
+        "active_sha256": "72101ce837b49d042b8a85ce901ecd8dac7c32210b79698db851d4d0529a9915",
+        "audit_sha256": "0c756ff39c8f0c866b2e0bbcf9fa10e0a92a9e126026c974ef5ca3d35f433881"
       }
     ]
   },
@@ -4944,5 +4952,6 @@
   "progress_B1123": "B1123 重读1437日星定时仪MH-S-1707；新增朝鲜1434新漏、1443祭礼定时及门外携行漏、1491报更纠偏三条实录汉文，另《诸家历象集》卷四、跋、奎章阁藏目。1443三更一/三/五点配子初/子正/丑初一刻；条件性百刻均分为864秒/刻、六分144秒/分、半时25分，等刻偏移消去。相位可行区(c−3600,c]，非实测。定法、测守时、报时及受信分层，不裁梅花时基。新增6源、复核1旧源，无新原页。",
   "progress_B1124": "B1124 新得雍正元年黑硕色禁私历奏、七年十二月自庚戌年始官版刊售条、会典则例礼部/钦天监相关条与茶余客话，并登记故宫017433《雍正五年溪口全书》1726私印实物线索。六来源按事件及载体分组；1723奏报非定量普查，1729准售不等重新定朔，乾隆二年青海配送调整与年度日号分层。增术语0101。未获官私历同年月日原页，不裁朔日差异或梅花时基。",
   "progress_B1125": "B1125 乾隆九年俞在中案具口供删各省节气时刻表、刑部查干支节气无误但官衔旧；莊二另一来源本字画有舛漏而干支节气同官本。乾隆五年涂饰印信翻刻例与十六年删例分记。刘大亨案主体与官板查对相同，夹印及早售另议；嘉庆二十四年标题仅据同案检索，原录文二十年十月查获及上年上谕分层。四来源两案及例文不重复计独立观测。增术语0102；3个合成比较门禁反例只证未知、相等、差异不混。未获官私原页，不裁朔日或时基。",
-  "progress_B1126": "B1126 查同年度官私历配对：故宫017433及目录五条丁未时宪历未取得可辨月序原叶，不作官私数据对勘。格拉斯哥Bayer目录p197–199实看HC1/6题记转录1727-01-22至1728-01-09/384日不合（实际353、差31），前后年起日和清实录戊子/壬子支持384日及1728-02-09候选末日；未见原题记，不订正。实录闰三月21日丁丑逆推丁巳，与检索朔条一致；故宫王澍题款图实际目验闰三月朔旦，非历书、非占例。新增7源、复核2旧源；8年条件算术及约束，13月384日与前3月89日仍留756序列。无新主本或同期历书原叶，四P0保持开放。"
+  "progress_B1126": "B1126 查同年度官私历配对：故宫017433及目录五条丁未时宪历未取得可辨月序原叶，不作官私数据对勘。格拉斯哥Bayer目录p197–199实看HC1/6题记转录1727-01-22至1728-01-09/384日不合（实际353、差31），前后年起日和清实录戊子/壬子支持384日及1728-02-09候选末日；未见原题记，不订正。实录闰三月21日丁丑逆推丁巳，与检索朔条一致；故宫王澍题款图实际目验闰三月朔旦，非历书、非占例。新增7源、复核2旧源；8年条件算术及约束，13月384日与前3月89日仍留756序列。无新主本或同期历书原叶，四P0保持开放。",
+  "progress_B1127": "B1127 新检出韩国国立中央图书馆数字资源备份 CNTS-00047693311《心易梅花數》（目录标1642日本写本、一册、23×15.5cm、96扫描页）。按CNTS、EOL、UCI、master_bib_no在2834条旧来源中查重为零。PDF识别但截图失败，经Commons逐页预览实际看1–6六图，首幅黑封面，2–6五幅文字：第一序题及跨页明景泰甲戌、三百七十八年、仲冬日；第二序题及枕破、遗书、观梅叙事。具日本训点状小字，未定其手、年代或语义；1642仅目录纪年，未获末页抄记，原馆正式记录未取，文件独立标识不等独立实物或谱系。新增1源、5文字原页覆盖；不增占例或预测效验，四P0开放。"
 }
