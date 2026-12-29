@@ -1,0 +1,305 @@
+{
+  "schema": "MH-YONGZHENG-FIVE-ALMANAC-PAIR-AND-BAYER-DATE-BOUNDARIES-V1",
+  "batch": "B1126",
+  "date": "2026-12-29",
+  "parent_batch": "B1125",
+  "title": "雍正五年官私历候选目录与Bayer日期边界校验",
+  "baseline": {
+    "head": "297e54e0797837388fc03745bd5eb80bd2097231",
+    "tree": "33b1f1e216c62884b066fad9324687215dfece2a",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52480561997,
+    "recovery_job": 162353811446,
+    "recovery": "远端实际R5回执PASS；本轮未作本地git启动。"
+  },
+  "summary": "B1126 查同年度官私历配对：故宫017433及目录五条丁未时宪历未取得可辨月序原叶，不作官私数据对勘。格拉斯哥Bayer目录p197–199实看HC1/6题记转录1727-01-22至1728-01-09/384日不合（实际353、差31），前后年起日和清实录戊子/壬子支持384日及1728-02-09候选末日；未见原题记，不订正。实录闰三月21日丁丑逆推丁巳，与检索朔条一致；故宫王澍题款图实际目验闰三月朔旦，非历书、非占例。新增7源、复核2旧源；8年条件算术及约束，13月384日与前3月89日仍留756序列。无新主本或同期历书原叶，四P0保持开放。",
+  "next": "B1127 依B1126受阻门禁转P0 Q0001：针对现存主线版本与合法数字原件查缺，先读Q0001近期定向审计（B952四见证、B953篇目、B1033参考矩阵），优先可定位的新增馆藏、题名异文或目标原页。只计新版本/原页实证，旧目录不重复入账；若无实质增量则回P0历史时间锚与时辰初正，继续冻结生产软件。",
+  "prior": [
+    "docs/QING-ALMANAC-CONTENT-AND-ISSUE-CASES-B1125.json",
+    "docs/QING-ALMANAC-ISSUE-AND-PRIVATE-COPIES-B1124.json"
+  ],
+  "evidence": {
+    "new_sources": [
+      {
+        "id": "MH-S-2828",
+        "kind": "library_catalog",
+        "title": "David Weston, The Bayer Collection, version 1.1 (2022), pp.197–199",
+        "url": "https://www.gla.ac.uk/media/Media_899087_smxx.pdf",
+        "locator": "turn637026view0 L0–15；turn191448view1/0/2 目录印页197/198/199实际查看",
+        "assessment": "格拉斯哥大学Bayer藏书目录HC1/2–10。雍正五年HC1/6刻本42叶缺封面题名，出版地[Beijing?]；目录转录其注记1727-01-22至1728-01-09、384天，日期计数矛盾，次本HC1/7起于1728-02-10。只目验现代目录，未得Bayer原笔记和历书原叶，不自动勘改或认定具体官印身份。",
+        "access_level": "catalog_pages_viewed",
+        "image_verified": false,
+        "redistribution": "link_only",
+        "access_checked": "2026-12-29",
+        "audit": "docs/YONGZHENG-FIVE-ALMANAC-PAIR-AND-BAYER-DATE-BOUNDARIES-B1126.json"
+      },
+      {
+        "id": "MH-S-2829",
+        "kind": "modern_research",
+        "title": "黃一農〈從尹灣漢墓簡牘看中國社會的擇日傳統〉，《中央研究院歷史語言研究所集刊》70.3（1999）",
+        "url": "https://www11.ihp.sinica.edu.tw/storage/w2_file/3142tUjuBFN.pdf",
+        "locator": "turn897036view1 L0–14；turn120124view1 L854–888、1022–1025；turn973397search48；turn103722view2截图失败",
+        "assessment": "作者报告1727故宫溪口全书未铺注复日，并讨论重葬术规则；另有1690/1691/1702与后期通书定位。为研究者见书报告，非本轮原页实校；择日栏目规则不等朔望推步，不据此重构月日。",
+        "access_level": "text_read",
+        "image_verified": false,
+        "redistribution": "link_only",
+        "access_checked": "2026-12-29",
+        "audit": "docs/YONGZHENG-FIVE-ALMANAC-PAIR-AND-BAYER-DATE-BOUNDARIES-B1126.json"
+      },
+      {
+        "id": "MH-S-2830",
+        "kind": "historical_text_transcription",
+        "title": "《清實錄·世宗憲皇帝實錄》卷四十九·雍正四年十月颁历",
+        "url": "https://www.shidianguji.com/zh/book/LS0027/chapter/1kens6wjtpert",
+        "locator": "turn370408view0 L5–15",
+        "assessment": "雍正四年冬十月己未朔下明载颁翌年时宪历。证颁朔日期标签，不证明某地收到时间、具体私历发行时刻或书中历算数据。",
+        "access_level": "text_read",
+        "image_verified": false,
+        "redistribution": "link_only",
+        "access_checked": "2026-12-29",
+        "audit": "docs/YONGZHENG-FIVE-ALMANAC-PAIR-AND-BAYER-DATE-BOUNDARIES-B1126.json"
+      },
+      {
+        "id": "MH-S-2831",
+        "kind": "historical_text_transcription",
+        "title": "《清實錄·世宗憲皇帝實錄》卷五十二·雍正五年正月",
+        "url": "https://www.shidianguji.com/zh/book/LS0027/chapter/1kens72izx4j6",
+        "locator": "turn370408view1 L5–11",
+        "assessment": "丁未正月戊子朔；可约束年起日候选。为同一清实录电子录文，非当年时宪历图页。",
+        "access_level": "text_read",
+        "image_verified": false,
+        "redistribution": "link_only",
+        "access_checked": "2026-12-29",
+        "audit": "docs/YONGZHENG-FIVE-ALMANAC-PAIR-AND-BAYER-DATE-BOUNDARIES-B1126.json"
+      },
+      {
+        "id": "MH-S-2832",
+        "kind": "historical_text_transcription",
+        "title": "《清實錄·世宗憲皇帝實錄》卷六十五·雍正六年正月",
+        "url": "https://www.shidianguji.com/zh/book/LS0027/chapter/1kens7pxq5jii",
+        "locator": "turn858380view0 L5–11",
+        "assessment": "戊申正月壬子朔；与上年朔干支差相合的年长候选384日（模60差24）。不证明完整月表或地方钟制。",
+        "access_level": "text_read",
+        "image_verified": false,
+        "redistribution": "link_only",
+        "access_checked": "2026-12-29",
+        "audit": "docs/YONGZHENG-FIVE-ALMANAC-PAIR-AND-BAYER-DATE-BOUNDARIES-B1126.json"
+      },
+      {
+        "id": "MH-S-2833",
+        "kind": "historical_text_transcription",
+        "title": "韩国国史编纂委员会明清实录数据库·世宗卷五十五闰三月二十一日",
+        "url": "https://sillok.history.go.kr/mc/id/qsilok_006_0550_0010_0010_0160_0010",
+        "locator": "turn427728view0 L38–61；CTP卷55 turn858380search1 条3为丁巳朔，turn586464view0直开失败",
+        "assessment": "机构录文标题为雍正五年闰三月二十一日，正文丁丑；在日干支连续的条件下倒推初一丁巳，与CTP检索所见朔条相合。仍是清实录同一作品，非朝鲜独立观测或历书原页。",
+        "access_level": "text_read",
+        "image_verified": false,
+        "redistribution": "link_only",
+        "access_checked": "2026-12-29",
+        "audit": "docs/YONGZHENG-FIVE-ALMANAC-PAIR-AND-BAYER-DATE-BOUNDARIES-B1126.json"
+      },
+      {
+        "id": "MH-S-2834",
+        "kind": "institutional_object_catalog",
+        "title": "國立故宮博物院·清王澍書積書巖帖（一）冊 臨壇山石刻四字",
+        "url": "https://digitalarchive.npm.gov.tw/opendata/Pub/Detail/20745?dep=P&mode=full",
+        "locator": "turn858380view1 L15、39–46；题款图turn586464view3 imageId=529484；前两图turn586464view1/2为临摹篆字",
+        "assessment": "作品号故書00072100003，第三图实际可读雍正五年歲次丁未閏三月朔旦及书写地点题款。首两图所临古刻吉日癸巳不是1727年题款干支；不误移。该图是另件私人书写日期旁证，不知所用历书或钟制，不是梅花占例和官私历书月表。",
+        "access_level": "dated_object_image_viewed",
+        "image_verified": true,
+        "redistribution": "link_only",
+        "access_checked": "2026-12-29",
+        "audit": "docs/YONGZHENG-FIVE-ALMANAC-PAIR-AND-BAYER-DATE-BOUNDARIES-B1126.json"
+      }
+    ],
+    "updated_sources": [
+      "MH-S-0560",
+      "MH-S-2822"
+    ],
+    "image_scope": "Bayer三页为现代馆藏目录；王澍题款目标图1幅（另看临古刻字形前两幅）为独立时间史旁证，不计梅花主本文献或同期历书页覆盖。两本历书可辨月序/朔日配对0；原Bayer题记未见。",
+    "blocked": [
+      "故宫017433按馆藏编号公开检索入口 turn842280view0访问失败",
+      "故宫选介及期刊直开失败 turn897036view2/3；馆方检索说明返回",
+      "善本目录PDF目标页与黄一农论文截图失败 turn103722view0/1/2",
+      "CTP卷55直开失败 turn586464view0，检索条目保留",
+      "格拉斯哥HC1/6历书原叶未得到，不把现代目录图当原历图"
+    ]
+  },
+  "calendar_catalog": [
+    {
+      "id": "HC1/2",
+      "year": 1724,
+      "start": "1724-01-26",
+      "printed_end": "1725-02-12",
+      "reported_days": 384,
+      "counted_days": 384,
+      "consistent_end": "1725-02-12"
+    },
+    {
+      "id": "HC1/3",
+      "year": 1725,
+      "start": "1725-02-13",
+      "printed_end": "1726-02-01",
+      "reported_days": 354,
+      "counted_days": 354,
+      "consistent_end": "1726-02-01"
+    },
+    {
+      "id": "HC1/4",
+      "year": 1726,
+      "start": "1726-02-02",
+      "printed_end": "1727-01-21",
+      "reported_days": 354,
+      "counted_days": 354,
+      "consistent_end": "1727-01-21"
+    },
+    {
+      "id": "HC1/6",
+      "year": 1727,
+      "start": "1727-01-22",
+      "printed_end": "1728-01-09",
+      "reported_days": 384,
+      "counted_days": 353,
+      "consistent_end": "1728-02-09"
+    },
+    {
+      "id": "HC1/7",
+      "year": 1728,
+      "start": "1728-02-10",
+      "printed_end": "1729-01-28",
+      "reported_days": 354,
+      "counted_days": 354,
+      "consistent_end": "1729-01-28"
+    },
+    {
+      "id": "HC1/8",
+      "year": 1729,
+      "start": "1729-01-29",
+      "printed_end": "1730-02-16",
+      "reported_days": 384,
+      "counted_days": 384,
+      "consistent_end": "1730-02-16"
+    },
+    {
+      "id": "HC1/9",
+      "year": 1730,
+      "start": "1730-02-17",
+      "printed_end": "1731-02-06",
+      "reported_days": 355,
+      "counted_days": 355,
+      "consistent_end": "1731-02-06"
+    },
+    {
+      "id": "HC1/10",
+      "year": 1731,
+      "start": "1731-02-07",
+      "printed_end": "1732-01-26",
+      "reported_days": 354,
+      "counted_days": 354,
+      "consistent_end": "1732-01-26"
+    }
+  ],
+  "conditional_calculation": {
+    "model": "仅使用目录印载西历日期的公历整日计数、日序连续及JDN+49模60常数；另检验+11日候选，不判原书所有日期制度。假定13个月均29或30日、年首/次年首及闰三月日支候选成立。",
+    "year_days": 384,
+    "printed_end": "1728-01-09",
+    "candidate_end": "1728-02-09",
+    "leap_month_start_gz": "丁巳",
+    "leap_start_offset_days": 89,
+    "leap_start_candidate": "1727-04-21",
+    "first_three_big_months": 2,
+    "remaining_ten_big_months": 5,
+    "sequence_candidates": 756,
+    "limitations": "同一清实录各卷与同案复录不是独立观测。七个连续年份符合，HC1/5另本重复1726不另计年。31日缺口不是公历/儒略历11日解释；候选修订仅内部一致性及跨文献约束。756只为组合上界（给定上述条件后的解数），未利用真实每朔天文，不能挑任一序列代古历。"
+  },
+  "findings": [
+    "实物配对未完成，目录同名多个条目未确定馆藏分配与独立实体。不得由私刻存在或现代目录错字断历算方法。",
+    "王澍临写古刻的癸巳与本人雍正五年闰三月朔旦题款分属不同时间层；不得将癸巳移作题款干支。题款只证明日期词在私人文书中出现。",
+    "中央颁历、历书年度范围、同年闰月词、目录西历题注及实际使用不同层。黄一农报告的铺注差异不证定朔差异。"
+  ],
+  "question_updates": {
+    "MH-Q-0066": "B1126 1727官私历书目录与Bayer七政历书旁证增补，官私原历同页缺失。题记目录日期长度矛盾可通过连续年界/干支检验定位，但不能补历书朔日。私人王澍题款说明闰三月日期标签进入书写实践，所据历书仍未知。",
+    "MH-Q-0064": "B1126 颁历（前一年十月）、1727元日、闰三月朔旦与现代西历候选独立登记；两年元日干支在公历候选相合而+11日解释不合，不以此确定原题记通用公历政策、术者时支或太阳时。"
+  },
+  "ledger": {
+    "new_sources": 7,
+    "updated_sources": 2,
+    "new_questions": 0,
+    "updated_questions": 2,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2834,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    {
+      "id": "T01",
+      "name": "seven_other_years_match",
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "name": "target_interval",
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "name": "neighbor_start",
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "name": "prior_year_boundary",
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "name": "year_anchor_ganzhi",
+      "pass": true
+    },
+    {
+      "id": "T06",
+      "name": "julian_shift_rejected_under_model",
+      "pass": true
+    },
+    {
+      "id": "T07",
+      "name": "leap_first_from_21",
+      "pass": true
+    },
+    {
+      "id": "T08",
+      "name": "first_three_months",
+      "pass": true
+    },
+    {
+      "id": "T09",
+      "name": "conditional_full_year_options",
+      "pass": true
+    },
+    {
+      "id": "T10",
+      "name": "source_counts",
+      "pass": true
+    },
+    {
+      "id": "T11",
+      "name": "four_P0_open",
+      "pass": true
+    },
+    {
+      "id": "T12",
+      "name": "open_count",
+      "pass": true
+    }
+  ],
+  "verification": "12项实际JS检查；日期长度及候选末日另以容器Python datetime复算（1727条353/384、1728-02-09），非历史真太阳时或预测检验。"
+}
