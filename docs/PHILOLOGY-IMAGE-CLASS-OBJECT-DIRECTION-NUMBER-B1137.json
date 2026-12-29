@@ -1,0 +1,697 @@
+{
+  "schema": "MH-PHILOLOGY-IMAGE-CLASS-OBJECT-DIRECTION-NUMBER-B1137-V1",
+  "batch": "B1137",
+  "date": "2026-12-29",
+  "parent_batch": "B1136",
+  "title": "象、类、物、方、数：取象语义角色与成卦边界",
+  "baseline": {
+    "head": "15586752645c074c6f9870b314ddb2f0d01d7d4a",
+    "tree": "af7d3fbeb90355f29f3c3c193d32f9cee76e9e6a",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52527859997,
+    "recovery_job": 162513411098,
+    "recovery": "远端精确HEAD R5 PASS回执读回；无开放PR；未本地执行全仓R5。"
+  },
+  "summary": "B1137回接取象原义，重目1925文明本10个既有页（卷一7–10/20–22、卷二2–4，不计新增独立本或唯一页），核系辞、说卦、孔疏、明象及象字数据库/解老。分象的动物名、观象、动词拟象、所成表征及释象；方形、物来方位、方以类聚之方分义，物类归卦先于卦数运算。乾马/震马善鸣/坎马特征与乾龙爻辞分角色，王弼非梅花技法背书；圆且刚同形占仍乾兑二候选。新增8术语至113、4来源、更新3开放问题；7层关系模型及7个条件反例为研究提案，真实效验0、新规则0、软件冻结。",
+  "next": "B1138：在B1137的语义角色边界上，做取象关系生成的有限竞争模型辨识，优先《说卦》八种卦性与动植物、形态、身体、方位，及文明本形物占。定向回接B221/B323/B644既有属性依赖与输入输出研究，禁止重复旧权重或枯枝枚举；选至少一个同法内部多候选及一个不同法同名异义的最小反例，区分经文直接列举、注家理由、现代候选机制、独立预测；检验单一属性/唯一卦名/类比关系何时失效，建立可复核的候选生成与拒绝规则，不设未经证实的优先级。若已有文献和反例充分，停止无收益扩量，转向可验证关系的下一具体主线。",
+  "prior": {
+    "reuse": [
+      "B1036 M05/M07/M12/M14",
+      "B221 shape vs catalogue and commentary",
+      "B323 feature dependence/ranking",
+      "B644 input/output separation",
+      "B505 query-bound interpretation",
+      "B1089 static origins and trigger"
+    ],
+    "increment": "不重复既有权重/历史取象数值或原页唯一覆盖，新增词义层、角色类型与语法门禁；用户关注的乾马震龙问题作为有限反例。"
+  },
+  "evidence": [
+    {
+      "source": "MH-S-0004",
+      "locator": "1925 文明書局本 卷一印7–10,20–22，卷二印2–4",
+      "assessment": "本轮目验下列10页；原书文字与断句层分离。既有实物，不计新增独立传本。"
+    },
+    {
+      "source": "MH-S-0006",
+      "locator": "卷一 L325–400,496–526；卷二 L190–202,588–599",
+      "assessment": "turn516961view2; turn600261view0/1; turn240851view1；数字录文与印本不能重复算作独立史源。"
+    },
+    {
+      "source": "MH-S-0654",
+      "locator": "《系辞上》一、二、八、九章",
+      "assessment": "turn644033view2 L141,147,164,196–198; turn600261view2 L180；观象、形容、以象计数不是同一语法。"
+    },
+    {
+      "source": "MH-S-0028",
+      "locator": "《系辞下》第二章",
+      "assessment": "turn600261view3 L141–152；观天、观地、近取诸身、远取诸物、以类万物之情。"
+    },
+    {
+      "source": "MH-S-0014",
+      "locator": "《说卦》第五、七、八、九、十一章",
+      "assessment": "turn516961view7 L159–168,189–245；卦性、动物、身体、方位和物性分项。"
+    },
+    {
+      "source": "MH-S-0449",
+      "locator": "《周易正义》说卦十一",
+      "assessment": "turn142391view1 L113–126；孔疏乾马行健，震马善鸣取雷声；后世注释不能倒作经文原作者自述。"
+    },
+    {
+      "source": "MH-S-1208",
+      "locator": "《周易正义》系辞下八之二",
+      "assessment": "turn142391view0 L113–119；韩注离取丽义，孔疏指出制器取爻象体与取名的差别，记录争论而非以此裁原始发明史。"
+    },
+    {
+      "source": "MH-S-1123",
+      "locator": "《周易略例·明象》数字录文",
+      "assessment": "turn644033view1 L109–112；中段与识典呈现范围不同；不据录文差异确定正文/附注归属。"
+    },
+    {
+      "source": "MH-S-2863",
+      "locator": "香港中文大学《汉语多功能字库》象条",
+      "assessment": "turn197158view0 L137–206；数据库引甲金文及《说文》、古例，非本轮亲验甲骨实物或拓片。"
+    },
+    {
+      "source": "MH-S-2864",
+      "locator": "《韩非子·解老》",
+      "assessment": "turn197158view2 L152；活象/死象骨与意想的古代词义解释，不认定其说为唯一历史词源。"
+    },
+    {
+      "source": "MH-S-2865",
+      "locator": "《周易正义》系辞上七之一",
+      "assessment": "turn197158view1 L129–135；孔疏以法术性行释方，非梅花罗盘八方。"
+    },
+    {
+      "source": "MH-S-2866",
+      "locator": "识典《周易（周易注）·明象》",
+      "assessment": "turn644033view0 L6–8；与既有维基录文共同段复核，非独立古本证据。"
+    }
+  ],
+  "page_review": {
+    "successful_reinspection": 10,
+    "core_target_pages": 8,
+    "context_pages": 2,
+    "initial_failed_then_retried": "PDF18 initial turn942758view0 failed; turn600261view4 succeeded",
+    "pages": [
+      {
+        "source": "MH-S-0004",
+        "zero": 18,
+        "printed": "卷一印7",
+        "receipt": "turn600261view4",
+        "scope": "为人占，觀人品、取諸其身、取諸其物、因服色。",
+        "coverage": "reinspection_no_unique_coverage_claim"
+      },
+      {
+        "source": "MH-S-0004",
+        "zero": 19,
+        "printed": "卷一印8",
+        "receipt": "turn942758view1",
+        "scope": "觸其外物、占動物；群物之動、此物、物來之方位、合物卦數及方位卦數。",
+        "coverage": "reinspection_no_unique_coverage_claim"
+      },
+      {
+        "source": "MH-S-0004",
+        "zero": 20,
+        "printed": "卷一印9",
+        "receipt": "turn942758view2",
+        "scope": "後天端法、八卦萬物屬類並為上卦；乾圓物/剛物、坤方物/金、震馬鳴。",
+        "coverage": "reinspection_no_unique_coverage_claim"
+      },
+      {
+        "source": "MH-S-0004",
+        "zero": 21,
+        "printed": "卷一印10",
+        "receipt": "turn942758view3",
+        "scope": "余五卦端法表及八卦方位圖，巽東南、離南、坤西南等。",
+        "coverage": "reinspection_no_unique_coverage_claim"
+      },
+      {
+        "source": "MH-S-0004",
+        "zero": 31,
+        "printed": "卷一印20",
+        "receipt": "turn644033view3",
+        "scope": "形物占圓乾/剛兌；驗色白兌、黑坎；乾類象圖。",
+        "coverage": "reinspection_no_unique_coverage_claim"
+      },
+      {
+        "source": "MH-S-0004",
+        "zero": 32,
+        "printed": "卷一印21",
+        "receipt": "turn644033view4",
+        "scope": "七卦类象图；图列与下文按用途详细表不混。",
+        "coverage": "reinspection_no_unique_coverage_claim"
+      },
+      {
+        "source": "MH-S-0004",
+        "zero": 33,
+        "printed": "卷一印22",
+        "receipt": "turn644033view5",
+        "scope": "乾的動物欄列馬、天鵝、獅、象；靜物欄有剛物、圓物。",
+        "coverage": "reinspection_no_unique_coverage_claim"
+      },
+      {
+        "source": "MH-S-0004",
+        "zero": 55,
+        "printed": "卷二印2",
+        "receipt": "turn142391view2",
+        "scope": "占卜論理訣：飲食震龍取鯉魚之類、冬月雷聲改風撼震動之類；古代情境判断，不等于现代气候规律。",
+        "coverage": "reinspection_no_unique_coverage_claim"
+      },
+      {
+        "source": "MH-S-0004",
+        "zero": 56,
+        "printed": "卷二印3",
+        "receipt": "turn142391view3",
+        "scope": "先天後天論承接前页；本轮仅作上下文，卦数/后天九宫另题。",
+        "coverage": "reinspection_no_unique_coverage_claim"
+      },
+      {
+        "source": "MH-S-0004",
+        "zero": 57,
+        "printed": "卷二印4",
+        "receipt": "turn142391view4",
+        "scope": "卦斷遺論承接；解象与体用条件有关，非无条件任意改盘。",
+        "coverage": "reinspection_no_unique_coverage_claim"
+      }
+    ],
+    "unique_new_page_claim": 0
+  },
+  "entries": [
+    {
+      "id": "MH-LEX-0106",
+      "term": "象（動物）",
+      "system": "梅花易数及易学语义参照",
+      "work": "《梅花易數》卷一乾卦動物栏",
+      "anchors": [
+        "W22，PDF33；图列W20"
+      ],
+      "context": "象与马、天鹅、狮同属动物名；与象数、卦象中的象不能合并。",
+      "grammar": "名词、动物栏并列",
+      "preferred": "象=大象；近义不可将象自动解释为抽象符号。",
+      "alternatives": [
+        "保留同形词在不同原文、版本、句法、任务中的竞争义项；不得以现代模型替代训诂。"
+      ],
+      "impact": "若词典按单字全局替换，乾之動物欄变成抽象符号，范畴错误。",
+      "support": [
+        "MH-S-0004",
+        "MH-S-2863",
+        "MH-S-2864"
+      ],
+      "status": "witness_limited",
+      "limit": "限已核书影或指定电子录文；古文字数据库非亲验出土原件，跨时代传承及技术算法优先级未证。"
+    },
+    {
+      "id": "MH-LEX-0107",
+      "term": "觀象／象其物宜／設卦觀象",
+      "system": "梅花易数及易学语义参照",
+      "work": "《系辞》上下",
+      "anchors": [
+        "上L141,147,180；下L141"
+      ],
+      "context": "观天时现象、拟形容而象物宜、设卦后观象，宾语/动作阶段有别。",
+      "grammar": "觀为及物动词；象其物宜的象为动词；謂之象的象为名词；觀象於天与設卦觀象分别有取源、读卦语境。",
+      "preferred": "表示、模拟、所成表征均是候选义项；不强定所有象皆外形、天象或图像。",
+      "alternatives": [
+        "保留同形词在不同原文、版本、句法、任务中的竞争义项；不得以现代模型替代训诂。"
+      ],
+      "impact": "同字不能直接得到八卦编码；观物获取候选与成卦后解释不可混。",
+      "support": [
+        "MH-S-0654",
+        "MH-S-0028"
+      ],
+      "status": "conditional_scope",
+      "limit": "限已核书影或指定电子录文；古文字数据库非亲验出土原件，跨时代传承及技术算法优先级未证。"
+    },
+    {
+      "id": "MH-LEX-0108",
+      "term": "取諸其身／取諸其物／類萬物之情",
+      "system": "梅花易数及易学语义参照",
+      "work": "《梅花易數》卷一為人占及《系辞下》",
+      "anchors": [
+        "W7，PDF18；系辞下L141；正义L113–117"
+      ],
+      "context": "选择已观察的人体动作或所持物与八卦联系；系辞远近取材是作卦叙述，非梅花同一算法。",
+      "grammar": "諸在该处通常释之於的合音兼词；以類萬物之情中類可作动词，孔疏以類象解释。",
+      "preferred": "取材→候选关系→卦的步骤须辨；類可作分类动作，也可作类比表征，具体训释不排他。",
+      "alternatives": [
+        "保留同形词在不同原文、版本、句法、任务中的竞争义项；不得以现代模型替代训诂。"
+      ],
+      "impact": "頭動、足動不是按头/足的件数；不将作八卦和个别起卦当同一事件。",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0028",
+        "MH-S-1208"
+      ],
+      "status": "conditional_scope",
+      "limit": "限已核书影或指定电子录文；古文字数据库非亲验出土原件，跨时代传承及技术算法优先级未证。"
+    },
+    {
+      "id": "MH-LEX-0109",
+      "term": "萬物屬類／之屬／之類",
+      "system": "梅花易数及易学语义参照",
+      "work": "《梅花易數》卷一八卦萬物屬類（並為上卦）",
+      "anchors": [
+        "W7,9–10,20–22；PDF18,20–21,31–33"
+      ],
+      "context": "各类对象、性质、颜色、角色等与经卦并列，标题明确端法上卦用途；非单一生物分类法。",
+      "grammar": "屬可作归属谓词；之屬/之類为归类或例举延伸语；非唯一充分必要定义。",
+      "preferred": "关系可能由类别、形态、功能、行为或语境限定；未明冲突时的优先顺序。",
+      "alternatives": [
+        "保留同形词在不同原文、版本、句法、任务中的竞争义项；不得以现代模型替代训诂。"
+      ],
+      "impact": "圓且剛的物在形物法同时触发乾和兌；端法乾剛物和形物剛兌不能全局合票。",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0006",
+        "MH-S-0014"
+      ],
+      "status": "witness_limited",
+      "limit": "限已核书影或指定电子录文；古文字数据库非亲验出土原件，跨时代传承及技术算法优先级未证。"
+    },
+    {
+      "id": "MH-LEX-0110",
+      "term": "方物／物來之方位／方以類聚",
+      "system": "梅花易数及易学语义参照",
+      "work": "《梅花易數》卷一；《系辞上》第一章",
+      "anchors": [
+        "W7–10 PDF18–21；正义七之一L129–135"
+      ],
+      "context": "方物是形制，方位是空间参照，方以類聚的方按孔疏释法术性行/趣舍。",
+      "grammar": "方修饰物，名词方位承接物來；方以類聚另为主语。",
+      "preferred": "方形、来方、法术/道三种不同语义；经文方的注家解释不是全史唯一义。",
+      "alternatives": [
+        "保留同形词在不同原文、版本、句法、任务中的竞争义项；不得以现代模型替代训诂。"
+      ],
+      "impact": "不能用方物的坤替代方位卦，也不能以方以類聚证明八个罗盘方向。",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0654",
+        "MH-S-2865"
+      ],
+      "status": "conditional_scope",
+      "limit": "限已核书影或指定电子录文；古文字数据库非亲验出土原件，跨时代传承及技术算法优先级未证。"
+    },
+    {
+      "id": "MH-LEX-0111",
+      "term": "此物／物來之方位／合物卦數及方位卦數",
+      "system": "梅花易数及易学语义参照",
+      "work": "《梅花易數》卷一占動物、端法",
+      "anchors": [
+        "W8–9 PDF19–20"
+      ],
+      "context": "此物指已选择的一物；其来方和物本身分别给出上下经卦，数值运算在归卦后。",
+      "grammar": "此为近指代词；物卦數为物所取卦之数；方位卦數为方所取卦之数；合…加…为运算次序。",
+      "preferred": "物类关系非物的件数；方位参照/来向如何观测需单列，不能把物当前方位和运动速度方向无条件互换。",
+      "alternatives": [
+        "保留同形词在不同原文、版本、句法、任务中的竞争义项；不得以现代模型替代训诂。"
+      ],
+      "impact": "固定同物和时间，来方变可改下卦；同方和时间，物类变可改上卦。",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0006"
+      ],
+      "status": "witness_limited",
+      "limit": "限已核书影或指定电子录文；古文字数据库非亲验出土原件，跨时代传承及技术算法优先级未证。"
+    },
+    {
+      "id": "MH-LEX-0112",
+      "term": "數者既備／數說當也／以理論之／類代之",
+      "system": "梅花易数及易学语义参照",
+      "work": "《梅花易數》卷二总诀及论理诀",
+      "anchors": [
+        "W2 PDF55；录文卷二L190–202"
+      ],
+      "context": "在成卦后讨论爻辞、体用、克应、迟速，又在论理诀中以所占事类解释震。",
+      "grammar": "數者在此可能为前列数项，不能一律理解成算术数值；以理論之有以…为凭据的结构；代之在原例为语境替代。",
+      "preferred": "所问饮食中以鲤鱼替龙、冬月震另取风撼震动，是后续解释；不重选本卦，也未明现代普适筛选规则。",
+      "alternatives": [
+        "保留同形词在不同原文、版本、句法、任务中的竞争义项；不得以现代模型替代训诂。"
+      ],
+      "impact": "把鲤鱼作为新的起卦物会改变问题角色；把冬月无雷当物理定律也超出原文证据。",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0006"
+      ],
+      "status": "conditional_scope",
+      "limit": "限已核书影或指定电子录文；古文字数据库非亲验出土原件，跨时代传承及技术算法优先级未证。"
+    },
+    {
+      "id": "MH-LEX-0113",
+      "term": "觸類／合義／得意忘象",
+      "system": "梅花易数及易学语义参照",
+      "work": "王弼《周易略例·明象》",
+      "anchors": [
+        "turn644033view1 L109–112；turn644033view0 L8"
+      ],
+      "context": "象与意、言的关系；同健/顺之义不拘马/牛，反对拘泥固定物象和事后补取。",
+      "grammar": "觸類、合義为条件动作；非指定物的唯一归卦算法。",
+      "preferred": "支持将解释关系而非物名等同作为竞争框架；王弼同时批评借互体、卦变、五行补象，不能被当作认可梅花整套断法。",
+      "alternatives": [
+        "保留同形词在不同原文、版本、句法、任务中的竞争义项；不得以现代模型替代训诂。"
+      ],
+      "impact": "同一解释与事后补象都可能自洽，需证据与预先限定；历史影响关系未证。",
+      "support": [
+        "MH-S-1123",
+        "MH-S-2866"
+      ],
+      "status": "conditional_scope",
+      "limit": "限已核书影或指定电子录文；古文字数据库非亲验出土原件，跨时代传承及技术算法优先级未证。"
+    }
+  ],
+  "layers": [
+    {
+      "role": "observe",
+      "domain": "事件/物体/声音/行动/人品/所处环境",
+      "codomain": "观察记录",
+      "condition": "时间、观察者、所问、对象角色与可得信息先冻结"
+    },
+    {
+      "role": "feature_relation",
+      "domain": "观察到的对象或特征及适用篇章",
+      "codomain": "有据的经卦候选集",
+      "condition": "保持原文局部规则、特征与关系类型；无优先级不强定唯一"
+    },
+    {
+      "role": "direction_encode",
+      "domain": "物来方位或该法明定的空间参照",
+      "codomain": "下卦候选",
+      "condition": "后天方位表与相对向背分别记录；方位轴和速度朝向不能互代"
+    },
+    {
+      "role": "numeric_encode",
+      "domain": "已经选择的经卦及合法时数/物数等",
+      "codomain": "本卦+动爻",
+      "condition": "该法数域和先后顺序固定，不能将物卦数当计件"
+    },
+    {
+      "role": "derive_chart",
+      "domain": "冻结本卦+动爻",
+      "codomain": "变、互等派生结构",
+      "condition": "既定确定性规则；不因解释而回填"
+    },
+    {
+      "role": "interpret",
+      "domain": "已成卦、问事范围、所见外应、季节及已有证据",
+      "codomain": "有约束的释象候选或预冻结断语",
+      "condition": "与起卦候选不同；不得事后挑象改变卦"
+    },
+    {
+      "role": "evaluate",
+      "domain": "冻结断语、独立反馈、观察期",
+      "codomain": "可复核评价",
+      "condition": "非故事反推或文本自称应验"
+    }
+  ],
+  "typed_relations": [
+    {
+      "object": "馬",
+      "feature": "動物類",
+      "trigram": "乾",
+      "role": "animal_catalog",
+      "source": "MH-S-0014",
+      "locator": "说卦第八章"
+    },
+    {
+      "object": "馬",
+      "feature": "善鳴",
+      "trigram": "震",
+      "role": "animal_feature",
+      "source": "MH-S-0014",
+      "locator": "说卦十一；孔疏取雷声"
+    },
+    {
+      "object": "馬",
+      "feature": "美脊/下首等",
+      "trigram": "坎",
+      "role": "animal_feature",
+      "source": "MH-S-0014",
+      "locator": "说卦十一"
+    },
+    {
+      "object": "龍",
+      "feature": "動物配象",
+      "trigram": "震",
+      "role": "animal_catalog",
+      "source": "MH-S-0014",
+      "locator": "说卦八、十一"
+    },
+    {
+      "object": "龍",
+      "feature": "乾卦爻辞之龙",
+      "trigram": "乾",
+      "role": "hexagram_line_text",
+      "source": "MH-S-0006",
+      "locator": "卷二总决引乾初九、九二；turn240851view0 L122–128交叉确认乾经卦为重卦，不当经卦表"
+    },
+    {
+      "object": "圓物",
+      "feature": "圓",
+      "trigram": "乾",
+      "role": "shape_input",
+      "source": "MH-S-0004",
+      "locator": "W20"
+    },
+    {
+      "object": "剛物",
+      "feature": "剛",
+      "trigram": "兌",
+      "role": "shape_input",
+      "source": "MH-S-0004",
+      "locator": "W20"
+    },
+    {
+      "object": "剛物",
+      "feature": "剛",
+      "trigram": "乾",
+      "role": "object_catalog",
+      "source": "MH-S-0004",
+      "locator": "W9、W22"
+    },
+    {
+      "object": "方物",
+      "feature": "方形",
+      "trigram": "坤",
+      "role": "shape_input",
+      "source": "MH-S-0004",
+      "locator": "W20"
+    },
+    {
+      "object": "東方來物",
+      "feature": "來方",
+      "trigram": "震",
+      "role": "direction_input",
+      "source": "MH-S-0004",
+      "locator": "W8–10"
+    },
+    {
+      "object": "圓物",
+      "feature": "圓",
+      "trigram": null,
+      "role": "external_interpretation",
+      "source": "MH-S-0004",
+      "locator": "卷二印2 见圆物事易成（传统文本判断，非验证）"
+    },
+    {
+      "object": "震象",
+      "feature": "飲食所問",
+      "trigram": "震",
+      "role": "contextual_output",
+      "source": "MH-S-0004",
+      "locator": "卷二印2，龙非可取，鲤鱼之类代之"
+    }
+  ],
+  "conditional_counterexamples": [
+    {
+      "id": "C1",
+      "description": "圆且刚的同一物，形物占两个规则同时满足",
+      "candidate": [
+        "乾",
+        "兌"
+      ],
+      "limit": "同一方法内部非唯一；角色分层仍不足以裁优先。"
+    },
+    {
+      "id": "C2",
+      "description": "刚物按端法属类表与按形物法",
+      "candidate": [
+        "乾(object_catalog)",
+        "兌(shape_input)"
+      ],
+      "limit": "不能混票；必须先确定方法。"
+    },
+    {
+      "id": "C3",
+      "description": "同一匹马，动物名、鸣叫状态、脊/首状态",
+      "candidate": [
+        "乾",
+        "震",
+        "坎"
+      ],
+      "limit": "特征关系不同；《说卦》非自动梅花起卦优先级。"
+    },
+    {
+      "id": "C4",
+      "description": "来方东与器物方形",
+      "candidate": [
+        "震(direction_input)",
+        "坤(shape_input)"
+      ],
+      "limit": "同形方字不等于同种输入。"
+    },
+    {
+      "id": "C5",
+      "description": "观梅二雀事件引发年月日时占；群物之动限制在占动物端法所述分支",
+      "candidate": [
+        "触发事件",
+        "单物上卦选择"
+      ],
+      "limit": "不能以群物禁令抹去观梅，也不能证明任何群体可直接作为端法上卦。"
+    },
+    {
+      "id": "C6",
+      "description": "同一震卦在饮食/天时问事里的解释",
+      "candidate": [
+        "饮食：鲤鱼之类",
+        "天时：雷或风撼震动之类"
+      ],
+      "limit": "问事约束输出；冬雷非绝对不可能；不反向择卦。"
+    },
+    {
+      "id": "C7",
+      "description": "《系辞》制器离，韩注取丽名义与孔疏所主张的卦爻形象",
+      "candidate": [
+        "名称语义",
+        "结构形态"
+      ],
+      "limit": "古代已有竞争解释；无考古证据不证发明史或原算法。"
+    }
+  ],
+  "source_distinctions": {
+    "shuogua": "经卦动物配象、动物特征、身体、方位、卦性分章；不能以乾卦龙爻辞反证说卦震龙错误。",
+    "kong": "唐疏理由有行健、雷声等，并非唯一机制或实占证据。",
+    "wang": "王弼反对将马固定于乾，且批事后以互体、卦变、五行补象；此为经学争论，不能截取为梅花整个系统的权威认证。",
+    "language": "象字早期大象释形据CUHK学术数据库，未独立目验甲骨/金文拓片；韩非解释是一种传世古训，不证明词源演变单一路径。",
+    "transcription_limits": "明象识典与维基共同段可对照，维基额外中段的层次不裁。卷一图列表与详细分类不强并；录文的断句和字形异文按既有B221等保留。"
+  },
+  "question_updates": {
+    "MH-Q-0029": "B1137将象的动物名、天象、模拟/表征、卦象解释及方的三种语义分离；王弼和孔疏保留不同解释层；现代关系模型不称古代原始算法。",
+    "MH-Q-0033": "B1137复核说卦乾马、震马善鸣、坎马美脊/下首；孔疏依行健、雷鸣解释，明象则反对拘物名，并批补互体卦变五行；不判直接影响梅花或唯一归属。",
+    "MH-Q-0048": "B1137实际重目文明本W7–10、W20–22、卷二W2–4；区分此物、来方、卦数、形占与断后释象。圆且刚在同一形占仍存在两候选，分角色不是万能解法；观察与断语冻结及优先级待证。"
+  },
+  "ledger": {
+    "new_sources": 4,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 3,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2866,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    {
+      "id": "T01",
+      "name": "hash_known_vector",
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "name": "exact_predecessor",
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "name": "image_locations_unique",
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "name": "lex_ids_append_only",
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "name": "source_ids_unique",
+      "pass": true
+    },
+    {
+      "id": "T06",
+      "name": "source_urls_unique",
+      "pass": true
+    },
+    {
+      "id": "T07",
+      "name": "shape_round_hard_nonunique",
+      "pass": true
+    },
+    {
+      "id": "T08",
+      "name": "catalog_vs_shape_hard",
+      "pass": true
+    },
+    {
+      "id": "T09",
+      "name": "square_not_direction",
+      "pass": true
+    },
+    {
+      "id": "T10",
+      "name": "external_round_not_cast_input",
+      "pass": true
+    },
+    {
+      "id": "T11",
+      "name": "horse_role_difference",
+      "pass": true
+    },
+    {
+      "id": "T12",
+      "name": "dragon_line_vs_catalog",
+      "pass": true
+    },
+    {
+      "id": "T13",
+      "name": "context_output_not_numeric",
+      "pass": true
+    },
+    {
+      "id": "T14",
+      "name": "question_open_MH-Q-0029",
+      "pass": true
+    },
+    {
+      "id": "T15",
+      "name": "question_open_MH-Q-0033",
+      "pass": true
+    },
+    {
+      "id": "T16",
+      "name": "question_open_MH-Q-0048",
+      "pass": true
+    },
+    {
+      "id": "T17",
+      "name": "new_paths",
+      "pass": true
+    },
+    {
+      "id": "T18",
+      "name": "typed_evidence_referential",
+      "pass": true
+    },
+    {
+      "id": "T19",
+      "name": "no_fictitious_page_or_prediction_credit",
+      "pass": true
+    }
+  ],
+  "verification": "实际19项JS断言，含ID/链、候选分角色及反例完整性；本轮直接重目10页，非新增见证，古典电子录文非出土原件。新HEAD CI待验。"
+}

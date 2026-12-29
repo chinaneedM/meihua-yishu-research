@@ -2683,9 +2683,11 @@
     "docs/MEIHUA-TEMPORAL-INPUT-IDENTIFIABILITY-B1135.json",
     "docs/batches/B1135-MEIHUA-TEMPORAL-INPUT-IDENTIFIABILITY.md",
     "docs/MEIHUA-TIME-MAPPING-PRESSURE-TEST-B1136.json",
-    "docs/batches/B1136-MEIHUA-TIME-MAPPING-PRESSURE-TEST.md"
+    "docs/batches/B1136-MEIHUA-TIME-MAPPING-PRESSURE-TEST.md",
+    "docs/PHILOLOGY-IMAGE-CLASS-OBJECT-DIRECTION-NUMBER-B1137.json",
+    "docs/batches/B1137-PHILOLOGY-IMAGE-CLASS-OBJECT-DIRECTION-NUMBER.md"
   ],
-  "next": "B1136实际运行Swiss Ephemeris 2.10.03及系统tzdb 2025b，19组UTC/经度/时区合成测试、27项Python断言；JS回核钟面、时支、太阳时差、B1135反例及B084既有香港2027历表。纽约重复01:30含两个UTC，1988上海夏令时01:59→03:00但平/真太阳时支不变；同UTC同经度更换钟面标签不改太阳时，异经度可改。香港年/月/日边界5事件×10政策，区分官历查表、地方日期重索引、23时换日、正月/立春年界，非地方重算朔望历。±60秒离散精度反例；提出差分样本门槛并收敛底层时间包。原页0、真实效验0、新规则0、软件冻结。 B1137：历史时间锚与候选时间映射阶段性收敛，P0时间参照问题因无独立前瞻记录及历史原件仍开放，不无收益扩测。回到梅花核心取象的原典语义主线：先核2026-12-29古汉语与语义考证协议、术语索引及既存梅花取象专题，选取B1036 M05/M07等具体规则和已有原页定位中与‘象、类、物、方、数’有关的最小证据集，区分‘观象’、物类归象、方位定卦、数值成卦及断后解释；保留原字、版本、语法、竞争义项、反例和可回流底层编码问题。先识别已有成果避免重复，未重新目验的影像不得计新覆盖；不扩为泛语言学，不解冻软件。",
+  "next": "B1137回接取象原义，重目1925文明本10个既有页（卷一7–10/20–22、卷二2–4，不计新增独立本或唯一页），核系辞、说卦、孔疏、明象及象字数据库/解老。分象的动物名、观象、动词拟象、所成表征及释象；方形、物来方位、方以类聚之方分义，物类归卦先于卦数运算。乾马/震马善鸣/坎马特征与乾龙爻辞分角色，王弼非梅花技法背书；圆且刚同形占仍乾兑二候选。新增8术语至113、4来源、更新3开放问题；7层关系模型及7个条件反例为研究提案，真实效验0、新规则0、软件冻结。 B1138：在B1137的语义角色边界上，做取象关系生成的有限竞争模型辨识，优先《说卦》八种卦性与动植物、形态、身体、方位，及文明本形物占。定向回接B221/B323/B644既有属性依赖与输入输出研究，禁止重复旧权重或枯枝枚举；选至少一个同法内部多候选及一个不同法同名异义的最小反例，区分经文直接列举、注家理由、现代候选机制、独立预测；检验单一属性/唯一卦名/类比关系何时失效，建立可复核的候选生成与拒绝规则，不设未经证实的优先级。若已有文献和反例充分，停止无收益扩量，转向可验证关系的下一具体主线。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2771,26 +2773,26 @@
     }
   },
   "last_batch": {
-    "id": "B1136",
-    "kind": "temporal_mapping_pressure_test",
-    "public_audit": "docs/MEIHUA-TIME-MAPPING-PRESSURE-TEST-B1136.json",
-    "new_sources": 0,
+    "id": "B1137",
+    "kind": "philology_image_class_object_direction_number",
+    "public_audit": "docs/PHILOLOGY-IMAGE-CLASS-OBJECT-DIRECTION-NUMBER-B1137.json",
+    "new_sources": 4,
     "updated_sources": 0,
     "new_questions": 0,
-    "updated_questions": 0,
+    "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2862,
+    "source_count_after": 2866,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 23,
-    "ci": "Pending exact push; 27 local Python assertions and 23 JS checks; no original pages or prospective results."
+    "validation_checks": 19,
+    "ci": "Pending exact push; 19 JS checks; 10 existing page reinspection; no new unique pages or predictive results."
   },
   "execution_policy": {
     "version": "R1",
@@ -4934,6 +4936,12 @@
         "audit": "docs/MEIHUA-TIME-MAPPING-PRESSURE-TEST-B1136.json",
         "active_sha256": "6c21046f9e553f49ac5b70f5f9e5fd173b4798bf5cbf775a1dd5c63b3ce67d77",
         "audit_sha256": "7b34635f42c307870317707a3746c5242e24c0b0eed615d59cb4b45e960dd222"
+      },
+      {
+        "batch": "B1137",
+        "audit": "docs/PHILOLOGY-IMAGE-CLASS-OBJECT-DIRECTION-NUMBER-B1137.json",
+        "active_sha256": "4df2895b9b3a29c7a2450c39cbc43f3df67f6d281f09f8ba067c091bfff47f5c",
+        "audit_sha256": "c861a30156130d048e5c0f7bdfc3f18b1a42e465c562261ea37ed6fe0a29c204"
       }
     ]
   },
@@ -5034,5 +5042,6 @@
   "progress_B1133": "B1133完成桂林解之姤历史日期角色与人物候选交叉核验：《粤西文载》卷22及大典另一录文对读，新增《要录》卷95–97等独立纪年背景，五年十一月李弥大改授尚书、十二月胡舜陟新知静江；陇西公暂列李弥大候选，任命/实际到离任及《广西通志》纪年差异未决。按己亥朔、己巳朔及现代历日表，前一甲子候选五年十二月二十六（儒略1136-01-30/逆推格里1136-02-06），距署日5日，非起卦日、非已证历史立春或实际复门日。重审B1037时间锚矩阵12行，绝对时间缺口保持；新增9来源录文/历日参考、更新2问题；目标原图0、真实占验0、软件冻结。",
   "progress_B1134": "B1134完成绍兴改历与甲子立春双模型复算：《宋史》81/83、《玉海》等核六年颁统元、后世名实混用；纪元历用己卯日元、1136积年28613496，统元历用甲子日元、积年94251592，按传世岁周/24平气两模型皆戊寅冬至、甲子立春（十二月二十六、逆推格里1136-02-06），天正积年±1年负对照；支持桂林文献历日，非颁历原件或占时。实际运行Swiss Ephemeris 2.10.03 Moshier：315°约1136-02-04 19:34 UT、东经110°示例地方平太阳日02-05癸亥，与历史平气标签差一日；现代定气不能替换历史历日，未裁占法。新增4来源、更新3问题；原页0、真实效验0、软件冻结。",
   "progress_B1135": "B1135收敛历史时间锚，回接B1036的19方法、B1037的12案例及B960的9个定量路径。历日S=年+月+日与时支h分离：年月日时法(余8(S),余8(S+h),余6(S+h))，完整结构同值当且仅当ΔS≡0(mod8)、ΔS+Δh≡0(mod24)；固定两卦加时法只在动爻见模6，声调两组不输入历日时支。复算9原路径、13组条件反例与2927组整数/时支对照；节气标签、日历、时支、应期不得互代。提出同事件预注册配对、无区分力停查及缺证门禁；原页0、真实效验0、新规则0、软件冻结。",
-  "progress_B1136": "B1136实际运行Swiss Ephemeris 2.10.03及系统tzdb 2025b，19组UTC/经度/时区合成测试、27项Python断言；JS回核钟面、时支、太阳时差、B1135反例及B084既有香港2027历表。纽约重复01:30含两个UTC，1988上海夏令时01:59→03:00但平/真太阳时支不变；同UTC同经度更换钟面标签不改太阳时，异经度可改。香港年/月/日边界5事件×10政策，区分官历查表、地方日期重索引、23时换日、正月/立春年界，非地方重算朔望历。±60秒离散精度反例；提出差分样本门槛并收敛底层时间包。原页0、真实效验0、新规则0、软件冻结。"
+  "progress_B1136": "B1136实际运行Swiss Ephemeris 2.10.03及系统tzdb 2025b，19组UTC/经度/时区合成测试、27项Python断言；JS回核钟面、时支、太阳时差、B1135反例及B084既有香港2027历表。纽约重复01:30含两个UTC，1988上海夏令时01:59→03:00但平/真太阳时支不变；同UTC同经度更换钟面标签不改太阳时，异经度可改。香港年/月/日边界5事件×10政策，区分官历查表、地方日期重索引、23时换日、正月/立春年界，非地方重算朔望历。±60秒离散精度反例；提出差分样本门槛并收敛底层时间包。原页0、真实效验0、新规则0、软件冻结。",
+  "progress_B1137": "B1137回接取象原义，重目1925文明本10个既有页（卷一7–10/20–22、卷二2–4，不计新增独立本或唯一页），核系辞、说卦、孔疏、明象及象字数据库/解老。分象的动物名、观象、动词拟象、所成表征及释象；方形、物来方位、方以类聚之方分义，物类归卦先于卦数运算。乾马/震马善鸣/坎马特征与乾龙爻辞分角色，王弼非梅花技法背书；圆且刚同形占仍乾兑二候选。新增8术语至113、4来源、更新3开放问题；7层关系模型及7个条件反例为研究提案，真实效验0、新规则0、软件冻结。"
 }
