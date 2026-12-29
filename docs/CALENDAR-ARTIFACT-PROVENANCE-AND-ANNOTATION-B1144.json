@@ -1,0 +1,341 @@
+{
+  "schema": "MH-CALENDAR-ARTIFACT-PROVENANCE-AND-ANNOTATION-V1",
+  "batch": "B1144",
+  "date": "2026-12-29",
+  "parent_batch": "B1143",
+  "title": "历本来源、同年对照候选和实际手记；写本缺页增证",
+  "baseline": {
+    "head": "81d67dceb949a6ad3507c03b589f923fd90d8c89",
+    "tree": "0d9de7768eb9e68f9e14d72dff18760fce44304a",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52540018713,
+    "recovery_job": 162555117144,
+    "recovery": "同HEAD远端R5启动及transition PASS；未本地执行。"
+  },
+  "summary": "B1144核1772清版历书奎中3500解题及两层封面实图（中国钦天监刊、朝鲜后加外装），定位朝鲜观象监1772日课历同年候选及1779印历日记馆解，区分制历地、藏地、书名、版次与实际手记；1759 NCL-06348仅目录，朝鲜纠历官方原录、改前后双本及同月原页未得。并发去重补N17、18、20、96，累计41正文+2图式+1封面；初生、初置买、观察事件与方位输入分层，末张为图式仍无可定1642的抄记。新增4来源（1目录线索、2馆解、1馆解附实图），更新2来源及4问题；新证据页6（N4、历本封面2），四P0开放，无新增规则/效验，软件冻结。",
+  "next": "B1145：继续Q0066/Q0064，从B1144已定位的奎中3500（1772清历）与古宫2894内1772朝鲜历，优先取得单历张、同月月历及明确同册日课手记，逐列记月大小/朔日、时刻表参照及题签/印记，避免把馆解月大小或后加外装当原页。另保留1759 NCL-06348及英祖改历双本线索；若有限合法访问仍失败，转明清中国同年历本+有明确纪日的当地日记或题记，复用B0939/B0940而不重复计乡城异岁。N26/40/94及其余未读页定向补核，目录1642不升证。四P0保持开放，不扩无辨识力模拟，不改生产软件。",
+  "prior": {
+    "B1143": "docs/CALENDAR-DISTRIBUTION-CORRECTION-AND-USE-B1143.json",
+    "B1141": "docs/KOREAN-BACKUP-ANIMAL-WIND-ENDPAGES-B1141.json",
+    "B1140": "docs/KOREAN-BACKUP-CASTING-CASES-DIRECTION-B1140.json",
+    "source": "MH-S-2835",
+    "prior_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      41,
+      42,
+      43,
+      93,
+      95
+    ],
+    "concurrency": "本轮起始B1140，保存前发现B1141–1143并发完成；以B1143为父重新去重；不计重取N36–39/42/95。"
+  },
+  "sources": [
+    {
+      "id": "MH-S-2878",
+      "title": "首尔大学奎章阁《中国历书》解题·乾隆三十七年壬辰《时宪书》（奎中3500）及同系列",
+      "url": "https://kyudb.snu.ac.kr/brd/viewBrd.do?book_cate=HEJ31&focus=d11&listChk=tree&menuId=10246&mid=HEJ&postSeq=20220&siteCd=DBSP",
+      "locator": "turn733805view0 L268–291；turn733805view1 L323–338；两层封面实图 turn756124view1、turn756124view2",
+      "assessment": "馆解1771年清印、1772年使用，赴朝鲜后加白纸外装题壬辰年清書；实际小图可辨外装题及内黄封大清乾隆三十七年时宪书、钦天监印造语。馆解单历张中顺天府节气及清本月历大小，另有各省、蒙古时刻表。未取得该册单历张、具体月页；大小序来自解题，非本轮图验。此是清版传入朝鲜的具体见证，不因藏地而判朝鲜制历。",
+      "access_level": "catalog_pages_viewed"
+    },
+    {
+      "id": "MH-S-2879",
+      "title": "韩国国立古宫博物馆《时宪书》五册（고궁2894，1772、1775、1786、1796、1801）",
+      "url": "https://www.gogung.go.kr/gogung/pgm/psgudMng/view.do?cl=&gubunCd=&menuNo=800065&pageIndex=&pn=&psgudSn=376503&searchClCd=&searchCondition=&searchKeyword=",
+      "locator": "turn755031search8；turn756124view0 L268–287",
+      "assessment": "馆方称日课历、观象监印及按日期的朝廷日课记录，含1772年，与奎中3500形成同年不同制历机关的可定位候选。未核具体1772年印记、历面及笔记，不断言全部五册逐日填写或同一民户使用。",
+      "access_level": "catalog_and_description_read"
+    },
+    {
+      "id": "MH-S-2880",
+      "title": "韩国国立古宫博物馆己亥《时宪历》（고궁3972，1779）",
+      "url": "https://www.gogung.go.kr/gogung/pgm/psgudMng/view.do?cl=&gubunCd=&menuNo=800067&pageIndex=&pn=&psgudSn=437330&searchClCd=&searchCondition=&searchKeyword=",
+      "locator": "turn834394view2 L265–285；图像链接 turn756124view3/4 未获",
+      "assessment": "馆方称观象监刊、卷首大清乾隆四十四年岁次己亥时宪书、观象监印，日期印面有日记（见人、访地、事）、节气线记、封里祭文。证明馆藏解题层级的日期使用和印本/手记复合形态；未核具体日记字句、写入时间或个人采用的时基，不以1779代1759。",
+      "access_level": "catalog_and_description_read"
+    },
+    {
+      "id": "MH-S-2881",
+      "title": "台湾国家图书馆藏乾隆二十四年己卯《时宪书》备份目录线索（NCL-06348）",
+      "url": "https://commons.wikimedia.org/wiki/Commons%3ALibrary_back_up_project/file_list/Rare_Books_%26_Special_Collections%2C_National_Central_Library/%E5%8F%A4%E7%B1%8D%E8%88%87%E7%89%B9%E8%97%8F%E6%96%87%E7%8D%BB1",
+      "locator": "turn921373search0、turn328498search0；单文件入口 turn328498view0 未获",
+      "assessment": "列表列NCL-06348及全题，对应1759历年线索；本轮未取得独立馆目、原PDF、日序或月大小。作为B1143朝鲜纠历同年清历的待核入口，不声称已核对比或原件。",
+      "access_level": "catalog_only"
+    }
+  ],
+  "new_manuscript_pages": [
+    {
+      "physical_page": 17,
+      "pdf_zero_based": 16,
+      "image_footer": 16,
+      "receipt": "turn837272view0",
+      "classification": "text",
+      "observation": "為人占续：执物类别、服色、外物及年月日时、问意字数等输入支路；占自己另起标题。小字与个别语法未逐字校，不合并为统一算法。",
+      "source_id": "MH-S-2835",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/CNTS-00047693311_%E5%BF%83%E6%98%93%E6%A2%85%E8%8A%B1%E6%95%B8.pdf#page=17",
+      "access": "actual_pdf_page_screenshot"
+    },
+    {
+      "physical_page": 18,
+      "pdf_zero_based": 17,
+      "image_footer": 17,
+      "receipt": "turn837272view1",
+      "classification": "text",
+      "observation": "占動物：初生年月日、初置买年月日以及单物观察不同入口；物卦上、动来方位下、合数加时取爻；群物与一物的适用差别可见。此处对时点语义的贡献不等于裁定时辰物理标准；占静物标题续。",
+      "source_id": "MH-S-2835",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/CNTS-00047693311_%E5%BF%83%E6%98%93%E6%A2%85%E8%8A%B1%E6%95%B8.pdf#page=18",
+      "access": "actual_pdf_page_screenshot"
+    },
+    {
+      "physical_page": 20,
+      "pdf_zero_based": 19,
+      "image_footer": 19,
+      "receipt": "turn837272view2",
+      "classification": "text",
+      "observation": "八卦万物属类并为上卦；乾、坤、震、巽卦画和物类表可见，接B1140物理21。物类分类与物来方位下卦分层；夹注未逐字校。",
+      "source_id": "MH-S-2835",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/CNTS-00047693311_%E5%BF%83%E6%98%93%E6%A2%85%E8%8A%B1%E6%95%B8.pdf#page=20",
+      "access": "actual_pdf_page_screenshot"
+    },
+    {
+      "physical_page": 96,
+      "pdf_zero_based": 95,
+      "image_footer": 95,
+      "receipt": "turn837272view6",
+      "classification": "diagram",
+      "observation": "末张有四组卦画、纵书短语及旁写，接物理95图式；所见未有可确定1642抄年之明确纪年，不能由此证明全册无抄记或断定抄本谱系。",
+      "source_id": "MH-S-2835",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/CNTS-00047693311_%E5%BF%83%E6%98%93%E6%A2%85%E8%8A%B1%E6%95%B8.pdf#page=96",
+      "access": "actual_pdf_page_screenshot"
+    }
+  ],
+  "calendar_cover_evidence": [
+    {
+      "source_id": "MH-S-2878",
+      "layer": "later_outer_cover",
+      "url": "https://kyudb.snu.ac.kr/hej_cgh/img/GCB10_06T_02_00_00_i01.jpg",
+      "receipt": "turn756124view1",
+      "observation": "壬辰年清書外题，馆解朝鲜后加白纸装；小图不详识全部印签。",
+      "access": "actual_catalog_linked_image"
+    },
+    {
+      "source_id": "MH-S-2878",
+      "layer": "qing_inner_yellow_cover",
+      "url": "https://kyudb.snu.ac.kr/hej_cgh/img/GCB10_06T_02_00_00_i02.jpg",
+      "receipt": "turn756124view2",
+      "observation": "大清乾隆三十七年时宪书及钦天监印造颁行语，红印可见；印文精读依馆解，未核单历张。",
+      "access": "actual_catalog_linked_image"
+    }
+  ],
+  "findings": [
+    {
+      "topic": "同年馆藏对照候选",
+      "detail": "1772清历奎中3500有清印内封与朝鲜后加外题；朝鲜观象监日课历高宫2894馆解含1772。两对象可定位，未见同月双本原页；清本354日及月大小序仅据奎章阁解题。外装/藏地不能定制历机关，印历名号相同亦非日序必同。",
+      "source_ids": [
+        "MH-S-2878",
+        "MH-S-2879"
+      ]
+    },
+    {
+      "topic": "印刷层及书写层",
+      "detail": "1779高宫3972与藏书阁K3-399馆解载日期印面日记和书眉官私记录。历本有实际用作记录的物质形态，但需定位具体页、写入年代与日标签才可用作个人历日证据；不得由馆解推太阳时。",
+      "source_ids": [
+        "MH-S-2880",
+        "MH-S-1149"
+      ]
+    },
+    {
+      "topic": "1759纠历差",
+      "detail": "重读B1143《承政院日记》录文，报告清历与朝鲜历差一日并令印补，未获官方原录。NCL-06348仅备份目录，未获原件或订正两版，不判错误成因或月份。",
+      "source_ids": [
+        "MH-S-2877",
+        "MH-S-2881"
+      ]
+    },
+    {
+      "topic": "古例触发时点",
+      "detail": "N18的初生、取得和观察分属事件时点，不必等于求占者提问时间；动来方位与物类上卦是不同输入。N17之颜色/物类/字数及N20之类表保持分域。N96与N95末段图式非纪年证明。",
+      "source_ids": [
+        "MH-S-2835"
+      ]
+    }
+  ],
+  "access_limits": [
+    "SJW-F34120290与实录日入口不可达 turn189499view0/1、turn155150view0；未获改前后双本。NCL-06348单文件未获 turn328498view0。",
+    "K3-399第一册PDF识别40页但0–4截图均失败；古宫3972图链接失败 turn756124view3/4；1772古宫2894未核具体书页及手记。",
+    "N26/40/41截图尝试未获；41已有B1141证据，不重计；N94尚未复核。N96所见为图，不证明全册无抄记。",
+    "文献内容和形式研究，不产生预测效验或独立梅花文本谱系；未作全册逐字校。"
+  ],
+  "question_updates": [
+    {
+      "id": "MH-Q-0001",
+      "source_add": [],
+      "progress": "B1144实获N17/18/20/96（3正文1图式），累计41正文+2图式+1封面；物理95–96卦画短语不见可定抄年的明确纪年，目录1642仍未核定，26/40/94访问失败，其他未读页不冒充已读。"
+    },
+    {
+      "id": "MH-Q-0042",
+      "source_add": [],
+      "progress": "B1144 N17、18、20：初生/初置买/单物观察分入口，动来方位为下卦与万物属类上卦分开；不把群物、物色、字数及所有时点强并为统一规则。"
+    },
+    {
+      "id": "MH-Q-0064",
+      "source_add": [
+        "MH-S-2878",
+        "MH-S-2879",
+        "MH-S-2880",
+        "MH-S-2881"
+      ],
+      "progress": "B1144 N18的初生/初置买/观察时间角色分立；1772清本外装/内封原图与朝鲜日课历著录、1779印面日记馆解区分名义历制、印行、实际使用。无个人时支物理边界或前瞻性增益证据。"
+    },
+    {
+      "id": "MH-Q-0066",
+      "source_add": [
+        "MH-S-2878",
+        "MH-S-2879",
+        "MH-S-2880",
+        "MH-S-2881"
+      ],
+      "progress": "B1144 1772奎中3500清印内黄封与朝鲜后加外装实见；古宫2894含同年观象监日课历、古宫3972 1779日记馆解。制历/装订/藏地/使用不得同一化；1759 NCL-06348仅目录，改历前后同月日序未获，不判经度或印制原因。"
+    }
+  ],
+  "ledger": {
+    "new_sources": 4,
+    "updated_sources": 2,
+    "new_questions": 0,
+    "updated_questions": 4,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 6,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2881,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    {
+      "id": "T01",
+      "name": "sha256_known_vector",
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "name": "prior_active_hash",
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "name": "prior_audit_hash",
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "name": "prior_batch",
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "name": "P0_open",
+      "pass": true
+    },
+    {
+      "id": "T06",
+      "name": "new_N_pages_not_previously_counted",
+      "pass": true
+    },
+    {
+      "id": "T07",
+      "name": "N_coverage_totals",
+      "pass": true
+    },
+    {
+      "id": "T08",
+      "name": "new_source_ids_and_urls",
+      "pass": true
+    },
+    {
+      "id": "T09",
+      "name": "existing_source_bindings",
+      "pass": true
+    },
+    {
+      "id": "T10",
+      "name": "question_bindings",
+      "pass": true
+    },
+    {
+      "id": "T11",
+      "name": "source_bindings",
+      "pass": true
+    },
+    {
+      "id": "T12",
+      "name": "source_count",
+      "pass": true
+    },
+    {
+      "id": "T13",
+      "name": "open_count",
+      "pass": true
+    },
+    {
+      "id": "T14",
+      "name": "cover_receipt_identity",
+      "pass": true
+    },
+    {
+      "id": "T15",
+      "name": "calendar_month_size_sum_catalog_only",
+      "pass": true
+    },
+    {
+      "id": "T16",
+      "name": "new_paths",
+      "pass": true
+    },
+    {
+      "id": "T17",
+      "name": "no_new_rules_or_prediction",
+      "pass": true
+    }
+  ],
+  "verification": "17项实际JS结构、摘要链、去重及目录日数加总检查；N4张实际PDF截图、清历两层封面小图；其余为馆解或目录，原页缺口明确。提交前检查lease，CI另验。"
+}
