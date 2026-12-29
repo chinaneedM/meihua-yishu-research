@@ -32,3 +32,28 @@ CI运行继承反例、查询反例、输出/分页边界、R1归档保护、R3/
 ## 未完成工作包定位（B952补充）
 
 可选 `docs/CURRENT-WORK-PACKAGE-CHECKPOINT-R1.json` 只指向一份已保存的阶段稿：固定最后完成批次、当前NEXT目标批号、PARTIAL状态、受限路径及精确Git blob。R5在同HEAD树上检查定位与内容身份，只回传小型 `partial_checkpoint`，不加载阶段稿全文，不另立完成事实源，不改state.next及audit链。指针≤1024B，未知字段、重复键、缺稿、blob不符、越界路径、过期批号或错误完成状态拒绝。若同一最后完成批次继续存在，旧指针不得静默删除；替换指针仍须保留旧阶段稿。正式完成或更换批次时须删除或合法更新指针，旧稿保留。无指针的旧HEAD保持原输出。初次阶段稿遗漏入口、补充动作与局限见B952研究记录。此检查仅覆盖仓内可控定位，不代表平台上下文稳定。
+
+## 连接器回传门禁（2026-12-30，B1148基线）
+
+用户明确报告连续多轮单次聊天触发上下文限制；次数及平台容量未知。本轮另实见一次宽提取回显累积字段名导致工具截断，属于执行缺陷。R5数据层通过不等于对话稳定。
+
+- 无本地运行条件时，先固定main完整SHA，核同SHA的push恢复检查成功；从recovery作业日志只提取唯一匹配的MH-R5-STARTUP-V1对象，核head、tree、result及必要身份，完整回传当前任务、开放P0、历史和未完包定位；PAGED_REQUIRED须按R5连续取全页。不能取完整回执则明确阻塞，不默认回读全state、问题表或来源表。CI日志内的R4等其他回执不重复回传；本地未执行须明示。
+- 数据层允许为核证、更新而内部解析大JSON；模型可见返回必须先显式选择当前所需字段/ID/路径、组装一次JSON、测量实际UTF-8字节再输出。禁止打印完整键名、路径列表、行对象的全部历史、完整工具包装或所有日志。查询多个独立ID亦共用单次总预算。不得先输出后截断，不得用slice隐藏当前任务或P0等必读内容；超限仅回传状态和字节数，再按明确页或字段读取。研究原页、图像、必要证据仍须完整定向核读，不把普通文本预算当平台总上下文容量。
+- 工具执行端可直接采用以下小型JS门禁（一次调用只用一次emit，不另打印raw、keys或debug；无该执行环境时沿R3/R5原生有界查询）：
+
+```js
+const emit = value => {
+  const wire = JSON.stringify(value);
+  const n = encodeURIComponent(wire).replace(/%[0-9a-f]{2}/gi,"x").length + 1;
+  if (n > 4096) {
+    text(JSON.stringify({status:"OVER_BUDGET",bytes:n,limit:4096}));
+    return false;
+  }
+  text(wire);
+  return true;
+};
+// emit({batch: state.last_batch.id, audit: state.last_batch.public_audit});
+// 不传完整state、Object.keys(state)或所有progress。
+```
+
+本门禁约束可控的执行端输出；它不是平台内部拦截器，必须在每次临时查询实际使用。工作包仍持续推进；有真实风险时按既有PARTIAL定位保存证据与未完动作，不能等到下一次用户触限才补写。不得仅凭治理提交、CI成功或一次小回传宣布单轮触限已解决。
