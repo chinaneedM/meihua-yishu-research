@@ -1,0 +1,527 @@
+{
+  "schema": "MH-ADDITIONAL-FAN-CONDITION-AND-NUCLEAR-PROVENANCE-V1",
+  "batch": "B1118",
+  "date": "2026-12-29",
+  "parent_batch": "B1117",
+  "title": "凶犯是否为附加观察条件：否卦体用、重复互位与乾体火位",
+  "baseline": {
+    "head": "43f9c6a4ff04fea222c16d0a26b8c09e557f74dc",
+    "tree": "9f64cbbbcc77bc67bab91646f1c1d91d7a7c42e0",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52467166887,
+    "recovery_job": 162309865448,
+    "recovery": "R5 PASS from exact-head remote CI; no local git checkout."
+  },
+  "summary": "B1118 承B137六爻旧校，未重得原页。新核犯的两辞书条与卷二三录文：有凶犯非已定义的外应同义语。乾体见离无土的16种普通四位结构每种恰一离，追加存在性条件恒真、重复火位恒假；纳变互时4种双计均重复未变的同一互位，且不属共末和取爻可达域。",
+  "next": "B1119 接续卷三行人归期。定向继承B350、B377–379，区分生体日、比和日、卦中资格和专属支/五行日映射；仅做新的可达域判别，无新增原页则保持封存。优先找文明73、108–109、114–115及德聚堂、韩藏对应页合法入口；B1118未完成原页重读保留，不重计旧回执。四P0开放，软件冻结。",
+  "prior": [
+    "docs/CLASSIFICATION-CROSSWALK-CHANGED-MUTUAL-B137.json",
+    "docs/DISEASE-THREE-WITNESS-COLLATION-B951.json",
+    "docs/QIAN-LI-AND-THE-SCOPE-OF-ABSENT-EARTH-B1117.json",
+    "docs/NAME-WEALTH-TIMING-LABEL-TYPE-AND-GATE-B379.json"
+  ],
+  "evidence": {
+    "current_transcriptions": [
+      {
+        "source": "MH-S-0006",
+        "url": "https://zh.wikisource.org/zh-hant/梅花易數/卷二",
+        "receipt": "turn299209view2 L380; turn355908view2 L383",
+        "scope": "有犯语境、否卦六爻、外应和看兆"
+      },
+      {
+        "source": "MH-S-1695",
+        "url": "https://zh.wikisource.org/wiki/梅花易數/卷三",
+        "receipt": "turn789726view1 L211–226; turn299209view3 L265,489,493; turn355908view3 L434–480",
+        "scope": "占卦诀、克应、外应、刻应、日应；有犯而有禍不凶"
+      }
+    ],
+    "lexicography": [
+      "MH-S-2810",
+      "MH-S-2811"
+    ],
+    "original_pages_this_batch": 0,
+    "access_attempts": [
+      "turn893994view0 原PDF无法读取",
+      "turn299209view0/1 目标页参数失败",
+      "turn608792view0 73页缩略图失败",
+      "turn608792view1 仅馆目",
+      "本地容器curl DNS失败"
+    ],
+    "old_evidence_only": [
+      "B137 W73",
+      "B951 NDL43–44、九州43–44、庆应34–35 未见问答插段",
+      "B1117 W114–115 D45 H2 72"
+    ]
+  },
+  "findings": [
+    "二爻普通本互巽艮，变后巽离与录文相合。B137既有结论，不重计。初至三体乾、四至上坤；初上不辨互源，三爻不问互，四爻未列互名，五爻逐位俱生不成立。",
+    "卷三十应将所见兆、外物所属卦、日应分项。卷二称外应与看兆；凶犯无明示同义或排他定义。另段有犯与有禍不凶同见，不把所有犯字直接等同凶兆。",
+    "凶犯若指内卦有克体，乾体见离已满足；若要求另一独立克体位置，四位16例无一满足。不因偏好非冗余而断定外应。",
+    "四个双离均初/上动、互窗不变。重复同窗不是第二独立位置，共末和奇偶也排除这四例。"
+  ],
+  "formal": {
+    "domain": "384单动爻结构；常规本互/变互机械候选；纯乾坤特殊互法未裁；不按发生频率加权。",
+    "role_order": [
+      "本用",
+      "上本互",
+      "下本互",
+      "变用",
+      "上变互",
+      "下变互"
+    ],
+    "filter": "乾体，所列角色至少一离且无坤艮",
+    "profiles": {
+      "four": {
+        "n": 16,
+        "once": 16,
+        "twice": 0,
+        "reachable": 4,
+        "twice_reachable": 0
+      },
+      "changed": {
+        "n": 16,
+        "once": 16,
+        "twice": 0,
+        "reachable": 5,
+        "twice_reachable": 0
+      },
+      "both": {
+        "n": 18,
+        "once": 14,
+        "twice": 4,
+        "reachable": 4,
+        "twice_reachable": 0
+      }
+    },
+    "qualified_four": [
+      {
+        "id": "乾乾2",
+        "roles": [
+          "乾",
+          "乾",
+          "乾",
+          "离"
+        ],
+        "reachable": false
+      },
+      {
+        "id": "乾乾5",
+        "roles": [
+          "乾",
+          "乾",
+          "乾",
+          "离"
+        ],
+        "reachable": true
+      },
+      {
+        "id": "乾兑1",
+        "roles": [
+          "兑",
+          "巽",
+          "离",
+          "坎"
+        ],
+        "reachable": false
+      },
+      {
+        "id": "乾兑2",
+        "roles": [
+          "兑",
+          "巽",
+          "离",
+          "震"
+        ],
+        "reachable": true
+      },
+      {
+        "id": "乾兑3",
+        "roles": [
+          "兑",
+          "巽",
+          "离",
+          "乾"
+        ],
+        "reachable": false
+      },
+      {
+        "id": "乾离2",
+        "roles": [
+          "离",
+          "乾",
+          "巽",
+          "乾"
+        ],
+        "reachable": false
+      },
+      {
+        "id": "乾离3",
+        "roles": [
+          "离",
+          "乾",
+          "巽",
+          "震"
+        ],
+        "reachable": true
+      },
+      {
+        "id": "乾坎1",
+        "roles": [
+          "坎",
+          "巽",
+          "离",
+          "兑"
+        ],
+        "reachable": false
+      },
+      {
+        "id": "乾坎3",
+        "roles": [
+          "坎",
+          "巽",
+          "离",
+          "巽"
+        ],
+        "reachable": false
+      },
+      {
+        "id": "离乾5",
+        "roles": [
+          "离",
+          "兑",
+          "乾",
+          "乾"
+        ],
+        "reachable": true
+      },
+      {
+        "id": "离乾6",
+        "roles": [
+          "离",
+          "兑",
+          "乾",
+          "震"
+        ],
+        "reachable": false
+      },
+      {
+        "id": "震乾6",
+        "roles": [
+          "震",
+          "兑",
+          "乾",
+          "离"
+        ],
+        "reachable": false
+      },
+      {
+        "id": "巽乾4",
+        "roles": [
+          "巽",
+          "离",
+          "兑",
+          "乾"
+        ],
+        "reachable": false
+      },
+      {
+        "id": "巽乾6",
+        "roles": [
+          "巽",
+          "离",
+          "兑",
+          "坎"
+        ],
+        "reachable": false
+      },
+      {
+        "id": "坎乾4",
+        "roles": [
+          "坎",
+          "离",
+          "兑",
+          "兑"
+        ],
+        "reachable": false
+      },
+      {
+        "id": "坎乾6",
+        "roles": [
+          "坎",
+          "离",
+          "兑",
+          "巽"
+        ],
+        "reachable": false
+      }
+    ],
+    "duplicates_both": [
+      {
+        "id": "乾兑1",
+        "roles": [
+          "兑",
+          "巽",
+          "离",
+          "坎",
+          "巽",
+          "离"
+        ],
+        "reachable": false
+      },
+      {
+        "id": "乾坎1",
+        "roles": [
+          "坎",
+          "巽",
+          "离",
+          "兑",
+          "巽",
+          "离"
+        ],
+        "reachable": false
+      },
+      {
+        "id": "巽乾6",
+        "roles": [
+          "巽",
+          "离",
+          "兑",
+          "坎",
+          "离",
+          "兑"
+        ],
+        "reachable": false
+      },
+      {
+        "id": "坎乾6",
+        "roles": [
+          "坎",
+          "离",
+          "兑",
+          "巽",
+          "离",
+          "兑"
+        ],
+        "reachable": false
+      }
+    ],
+    "pi_rows": [
+      {
+        "line": 1,
+        "body": "乾",
+        "use": "坤",
+        "original_mutual": [
+          "巽",
+          "艮"
+        ],
+        "changed_mutual": [
+          "巽",
+          "艮"
+        ],
+        "changed_use": "震"
+      },
+      {
+        "line": 2,
+        "body": "乾",
+        "use": "坤",
+        "original_mutual": [
+          "巽",
+          "艮"
+        ],
+        "changed_mutual": [
+          "巽",
+          "离"
+        ],
+        "changed_use": "坎"
+      },
+      {
+        "line": 3,
+        "body": "乾",
+        "use": "坤",
+        "original_mutual": [
+          "巽",
+          "艮"
+        ],
+        "changed_mutual": [
+          "乾",
+          "巽"
+        ],
+        "changed_use": "艮"
+      },
+      {
+        "line": 4,
+        "body": "坤",
+        "use": "乾",
+        "original_mutual": [
+          "巽",
+          "艮"
+        ],
+        "changed_mutual": [
+          "艮",
+          "坤"
+        ],
+        "changed_use": "巽"
+      },
+      {
+        "line": 5,
+        "body": "坤",
+        "use": "乾",
+        "original_mutual": [
+          "巽",
+          "艮"
+        ],
+        "changed_mutual": [
+          "坎",
+          "艮"
+        ],
+        "changed_use": "离"
+      },
+      {
+        "line": 6,
+        "body": "坤",
+        "use": "乾",
+        "original_mutual": [
+          "巽",
+          "艮"
+        ],
+        "changed_mutual": [
+          "巽",
+          "艮"
+        ],
+        "changed_use": "兑"
+      }
+    ],
+    "arithmetic": "年月日时共末和法下卦数与爻数同奇偶，其他起卦法不加此限制。",
+    "additional_condition": {
+      "any_internal_control": "16/16",
+      "second_distinct_internal_control": "0/16",
+      "external_observation": null
+    }
+  },
+  "entries": [
+    {
+      "id": "MH-LEX-0097",
+      "term": "凶犯／有犯／凶兆",
+      "system": "梅花易数",
+      "work": "卷二疾病例、卷三克应及论事十大应",
+      "anchors": [
+        "W73（B137旧页）",
+        "W114（B1117旧页）",
+        "维基卷二380–383、卷三265/489/493"
+      ],
+      "context": "凶犯接在乾体见离无坤艮之后。另有明确称外应、兆及犯方隅等语。",
+      "grammar": "及有为追加存在谓词，宾语凶犯未由此句定义。",
+      "preferred": "广义不利之犯/触是语义候选，外应是可能证据域而非已证专指。",
+      "alternatives": [
+        "外应或凶兆",
+        "另有卦内范围",
+        "古代鬼神语境的犯（不作现实病因）",
+        "重申离克体"
+      ],
+      "impact": "四位单有克体冗余，第二火位无解；不得把未记录外应填为没有。",
+      "status": "conditional_scope",
+      "support": [
+        "MH-S-0006",
+        "MH-S-1695",
+        "MH-S-2810",
+        "MH-S-2811"
+      ],
+      "limit": "仅电子录文及辞书，旧原页不计重读。"
+    },
+    {
+      "id": "MH-LEX-0098",
+      "term": "互见／更看／亦宜看",
+      "system": "梅花易数",
+      "work": "卷二否卦六动爻问答及卷三体用互变、十应诀",
+      "anchors": [
+        "B137 W73",
+        "维基卷二382–383、卷三218/456–480"
+      ],
+      "context": "二爻列巽离，六爻见巽艮；另列占时所见和看兆。",
+      "grammar": "更看与亦宜看增加观察层，不定义凶犯或统一互源。",
+      "preferred": "固定同一单动盘静侧为体，跨动侧不共享体；第二爻局部合变互。",
+      "alternatives": [
+        "本互变互并列",
+        "部分语句类象或传本异常",
+        "五爻俱生文字待校"
+      ],
+      "impact": "互源、重复位、观察通道、旺衰字段分开。",
+      "status": "conditional_scope",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0006",
+        "MH-S-1695"
+      ],
+      "limit": "B137旧图和B951缺段仅继承，不作本轮图验。"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0017": "B1118 否卦初至三乾体、四至上坤体，二爻仅变互巽离与文字相合（B137旧证）。纳前后两互的四个双离均未变同窗，不当两项独立信息。",
+    "MH-Q-0067": "B1118 乾体见离无土的普通四位16结构均仅一离；附加存在克体恒真、第二火位恒假。辞书及同书有犯/凶兆用例不能裁凶犯专指外应；条件未知，不作健康判断。"
+  },
+  "ledger": {
+    "new_sources": 2,
+    "updated_sources": 0,
+    "new_questions": 0,
+    "updated_questions": 2,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2811,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    {
+      "id": "T01",
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "pass": true
+    },
+    {
+      "id": "T06",
+      "pass": true
+    },
+    {
+      "id": "T07",
+      "pass": true
+    },
+    {
+      "id": "T08",
+      "pass": true
+    },
+    {
+      "id": "T09",
+      "pass": true
+    },
+    {
+      "id": "T10",
+      "pass": true
+    },
+    {
+      "id": "T11",
+      "pass": true
+    }
+  ],
+  "verification": "当前函数逐位数组实现11项断言；本地容器另用位掩码独立复算四位/变互/两互并查分布及四个重复例。无新原页、预测样本、临床数据或软件更改。"
+}
