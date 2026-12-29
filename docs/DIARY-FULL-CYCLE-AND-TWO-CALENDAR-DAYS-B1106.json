@@ -1,0 +1,665 @@
+{
+  "schema": "MH-DIARY-FULL-CYCLE-AND-TWO-CALENDAR-DAYS-V1",
+  "batch": "B1106",
+  "date": "2026-12-29",
+  "parent_batch": "B1105",
+  "title": "立春至大寒同支，冬至和小寒日数有旁证",
+  "baseline": {
+    "head": "6b6951a29277d3246385fc35dde425663c509d95",
+    "tree": "0b0b6da7917381037902d013a4b24422f4774a6b",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52457241465,
+    "recovery_job": 162277305568,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1106 两册日记一整轮二十四气与附表日干支、时支皆合，二十处同刻。两处日期争议得到日记直接旁证。下一立春的节名已带辛卯，报头仍列光绪十六年十二月廿六。",
+  "next": "B1107 查后乙上189至191相连的节名、辛卯立春题及同日诗，分校残字与明年已立春指代。核同一庚寅十二月初一能否给三宅增加真实历史对照。回读梅花年界与近春原句，不把日记升为梅花规则。保留四P0、软件冻结。",
+  "prior": [
+    "docs/YEAR-OF-QUARTER-HOURS-AND-TWO-DATE-CONFLICTS-B1103.json",
+    "docs/SIXTH-MONTH-AND-SEVENTH-MONTH-JIE-B1104.json",
+    "docs/DIARY-THIRTEEN-TERMS-AND-THREE-YEAR-CONTROLS-B1105.json"
+  ],
+  "work_package": "从后乙上补足光绪十六年二十四气。把下一次立春单列，横看日期年与节气题年，不把年数自动换入梅花。",
+  "fields": [
+    "影印帧",
+    "节气",
+    "日记所属月",
+    "日",
+    "日干支校读",
+    "时刻照读",
+    "分或空值",
+    "题下注月",
+    "只比刻序与初正是否同附表"
+  ],
+  "diary": [
+    [
+      11,
+      "處暑",
+      "七",
+      8,
+      "丙子",
+      "未初三刻九分",
+      9,
+      "七月中",
+      true
+    ],
+    [
+      19,
+      "白露",
+      "七",
+      24,
+      "壬辰",
+      "丑初三刻十三分",
+      13,
+      "八月節",
+      true
+    ],
+    [
+      43,
+      "秋分",
+      "八",
+      10,
+      "丁未",
+      "午初二刻六分",
+      6,
+      "八月中",
+      false
+    ],
+    [
+      58,
+      "寒露",
+      "八",
+      25,
+      "壬戌",
+      "酉初初刻二分",
+      2,
+      "九月節",
+      true
+    ],
+    [
+      76,
+      "霜降",
+      "九",
+      10,
+      "丁丑",
+      "戌初三刻",
+      null,
+      "九月中",
+      true
+    ],
+    [
+      87,
+      "立冬",
+      "九",
+      25,
+      "壬辰",
+      "戌初一刻十分",
+      10,
+      "十月節",
+      true
+    ],
+    [
+      103,
+      "小雪",
+      "十",
+      11,
+      "丁未",
+      "申正一刻十二分",
+      12,
+      "十月中",
+      true
+    ],
+    [
+      115,
+      "大雪",
+      "十",
+      26,
+      "壬戌",
+      "午初一刻十一分",
+      11,
+      "十一月節",
+      true
+    ],
+    [
+      131,
+      "冬至",
+      "十一",
+      11,
+      "丁丑",
+      "卯初初刻",
+      null,
+      "十一月中",
+      true
+    ],
+    [
+      141,
+      "小寒",
+      "十一",
+      25,
+      "辛卯",
+      "亥正初刻",
+      null,
+      "十二月節",
+      false
+    ],
+    [
+      168,
+      "大寒",
+      "十二",
+      11,
+      "丙午",
+      "申初初刻十三分",
+      13,
+      "十二月中",
+      true
+    ],
+    [
+      189,
+      "立春",
+      "十二",
+      26,
+      "辛酉",
+      "巳初一刻十四分",
+      14,
+      "辛卯正月節",
+      true
+    ]
+  ],
+  "month_starts": [
+    [
+      5,
+      "七",
+      "己巳"
+    ],
+    [
+      35,
+      "八",
+      "戊戌"
+    ],
+    [
+      67,
+      "九",
+      "戊辰"
+    ],
+    [
+      95,
+      "十",
+      "丁酉"
+    ],
+    [
+      123,
+      "十一",
+      "丁卯"
+    ],
+    [
+      149,
+      "十二",
+      "丙申"
+    ]
+  ],
+  "disputed": [
+    [
+      "冬至",
+      131,
+      "十一日丁丑卯初初刻冬至十一月中",
+      "SB1222"
+    ],
+    [
+      "小寒",
+      141,
+      "二十五日辛卯亥正初刻小寒十二月節",
+      "SB0105"
+    ]
+  ],
+  "whole": {
+    "term_count": 24,
+    "same_day_ganzhi": 24,
+    "same_branch": 24,
+    "same_mark": 20,
+    "disagreements": [
+      "驚蟄",
+      "清明",
+      "秋分",
+      "小寒"
+    ],
+    "no_minutes": [
+      "大暑",
+      "霜降",
+      "冬至",
+      "小寒"
+    ],
+    "with_minute_floor_nearest": [
+      20,
+      17,
+      5
+    ],
+    "exclude_provisional": [
+      18,
+      15,
+      4
+    ],
+    "different_from_mean": 8
+  },
+  "rollover": {
+    "text": "二十六日辛酉巳初一刻十四分立春辛卯正月節",
+    "date": "1891-02-04",
+    "newspaper": [
+      "光緒十六年",
+      "十二月廿六日",
+      6394
+    ],
+    "inputs": [
+      [
+        3,
+        12,
+        26,
+        6,
+        [
+          1,
+          7,
+          5
+        ]
+      ],
+      [
+        3,
+        1,
+        26,
+        6,
+        [
+          6,
+          4,
+          6
+        ]
+      ],
+      [
+        4,
+        12,
+        26,
+        6,
+        [
+          2,
+          8,
+          6
+        ]
+      ],
+      [
+        4,
+        1,
+        26,
+        6,
+        [
+          7,
+          5,
+          1
+        ]
+      ]
+    ],
+    "example": [
+      3,
+      12,
+      27,
+      6,
+      [
+        2,
+        8,
+        6
+      ]
+    ]
+  },
+  "availability": "京都大学吉田南综合图书馆登记200028997233的五年合册列及庚寅，钦天监印记不清，未取得庚寅年原帧。傅斯年图书馆81408见B1101。",
+  "limits": "两册同一日记，不能按两位记录者计数。题注、附表不一定独立。小寒亥正初刻与亥初三刻差一刻，仍同亥；大暑等无分的地方不作零分。",
+  "witnesses": {
+    "ZYF": {
+      "source": "MH-S-2769",
+      "edition": "《子平真詮》合刊附《新增萬年書》，NLC416-11jh010455-35296",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/NLC416-11jh010455-35296_子平真詮.pdf",
+      "pdf_pages": 287,
+      "sha256": "71402a780b0351b54edf121a51bc4a4a4ce5896496c35b954563ee06f1a6f620",
+      "bytes": 7126096
+    },
+    "LC2": {
+      "source": "MH-S-2791",
+      "edition": "李慈銘《郇學齋日記後乙集之上》，北京燕山出版社1988影印，SSID-12529230",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/SSID-12529230_郇學齋日記後乙集之上.pdf",
+      "pdf_pages": 193,
+      "sha256": "4c325ea869b209f28c790a721dae0d8794e047ecde59fbaff23ac051cf3baba8",
+      "bytes": 54634728,
+      "metadata": "turn129098460view0 L107、126–130",
+      "title_page": "第5帧荀學齋日記後乙集之上，按形保留内题。"
+    },
+    "SB1222": {
+      "source": "MH-S-2779",
+      "edition": "《申報》1890-12-22 第6350号",
+      "url": "https://commons.wikimedia.org/wiki/File:Shenbao_1890-12-22.pdf",
+      "pdf_pages": 10,
+      "metadata": "turn131451424view0"
+    },
+    "SB0105": {
+      "source": "MH-S-2780",
+      "edition": "《申報》1891-01-05 第6364号",
+      "url": "https://commons.wikimedia.org/wiki/File:Shenbao_1891-01-05.pdf",
+      "pdf_pages": 14,
+      "metadata": "turn390071270view0"
+    },
+    "SB0204": {
+      "source": "MH-S-2792",
+      "edition": "《申報》1891-02-04 第6394号",
+      "url": "https://commons.wikimedia.org/wiki/File:Shenbao_1891-02-04.pdf",
+      "pdf_pages": 8,
+      "metadata": "turn995461625view0"
+    }
+  },
+  "views": [
+    {
+      "witness": "ZYF",
+      "pdf_page": 244,
+      "zero_based": 243,
+      "receipt": "turn284168689view0",
+      "scope": "年表后11气和次轮立春，日数原字与校数均依B1103。",
+      "coverage": "reuse_B1103",
+      "prior": "B1103"
+    },
+    {
+      "witness": "LC2",
+      "pdf_page": 5,
+      "zero_based": 4,
+      "receipt": "turn129098460view0",
+      "scope": "七月己巳朔",
+      "coverage": "new_page",
+      "verification": "目录回执只证原件入口，按同一PDF页序本地渲染实读。协同另由原件逐栏核。",
+      "receipt_type": "catalog_plus_local_render_sha256",
+      "render_sha256": "6b9f474ea4c0ef53ed6645e1ea408c8f1d4ce268d312ad96649aa06733e338c1",
+      "crop_height": 590,
+      "render": "pdftoppm -f N -l N -scale-to 1100 -x 0 -y 110 -W 600 -H HEIGHT -singlefile -png"
+    },
+    {
+      "witness": "LC2",
+      "pdf_page": 11,
+      "zero_based": 10,
+      "receipt": "turn129098460view0",
+      "scope": "七月8日丙子，未初三刻九分處暑七月中。",
+      "coverage": "new_page",
+      "verification": "目录回执只证原件入口，按同一PDF页序本地渲染实读。协同另由原件逐栏核。",
+      "receipt_type": "catalog_plus_local_render_sha256",
+      "render_sha256": "cbd0428a29c8aaacf100c76d8e2f8cdf485496d561cc074727307ac5fcca0c1e",
+      "crop_height": 630,
+      "render": "pdftoppm -f N -l N -scale-to 1100 -x 0 -y 110 -W 600 -H HEIGHT -singlefile -png"
+    },
+    {
+      "witness": "LC2",
+      "pdf_page": 19,
+      "zero_based": 18,
+      "receipt": "turn129098460view0",
+      "scope": "七月24日壬辰，丑初三刻十三分白露八月節。",
+      "coverage": "new_page",
+      "verification": "目录回执只证原件入口，按同一PDF页序本地渲染实读。协同另由原件逐栏核。",
+      "receipt_type": "catalog_plus_local_render_sha256",
+      "render_sha256": "dc4c816caaf4eff946a8deac9999b7213cd2191695110cb4e6b05cf8ff420aef",
+      "crop_height": 630,
+      "render": "pdftoppm -f N -l N -scale-to 1100 -x 0 -y 110 -W 600 -H HEIGHT -singlefile -png"
+    },
+    {
+      "witness": "LC2",
+      "pdf_page": 35,
+      "zero_based": 34,
+      "receipt": "turn129098460view0",
+      "scope": "八月戊戌朔",
+      "coverage": "new_page",
+      "verification": "目录回执只证原件入口，按同一PDF页序本地渲染实读。协同另由原件逐栏核。",
+      "receipt_type": "catalog_plus_local_render_sha256",
+      "render_sha256": "11e7a7aace011f8757b9c8efc823a603245d6f083d907fa020c1d27f56ea3bb4",
+      "crop_height": 590,
+      "render": "pdftoppm -f N -l N -scale-to 1100 -x 0 -y 110 -W 600 -H HEIGHT -singlefile -png"
+    },
+    {
+      "witness": "LC2",
+      "pdf_page": 43,
+      "zero_based": 42,
+      "receipt": "turn129098460view0",
+      "scope": "八月10日丁未，午初二刻六分秋分八月中。",
+      "coverage": "new_page",
+      "verification": "目录回执只证原件入口，按同一PDF页序本地渲染实读。协同另由原件逐栏核。",
+      "receipt_type": "catalog_plus_local_render_sha256",
+      "render_sha256": "aa7a188332d5617fd7e681a23c9602c9ea778ea3f9e1e7bdb5286c4fd275afd1",
+      "crop_height": 590,
+      "render": "pdftoppm -f N -l N -scale-to 1100 -x 0 -y 110 -W 600 -H HEIGHT -singlefile -png"
+    },
+    {
+      "witness": "LC2",
+      "pdf_page": 58,
+      "zero_based": 57,
+      "receipt": "turn129098460view0",
+      "scope": "八月25日壬戌，酉初初刻二分寒露九月節。",
+      "coverage": "new_page",
+      "verification": "目录回执只证原件入口，按同一PDF页序本地渲染实读。协同另由原件逐栏核。",
+      "receipt_type": "catalog_plus_local_render_sha256",
+      "render_sha256": "c8336e4b44cb2a9abd866be1b36110b85c7cec0bd8bb235320600eec8e77d457",
+      "crop_height": 630,
+      "render": "pdftoppm -f N -l N -scale-to 1100 -x 0 -y 110 -W 600 -H HEIGHT -singlefile -png"
+    },
+    {
+      "witness": "LC2",
+      "pdf_page": 67,
+      "zero_based": 66,
+      "receipt": "turn129098460view0",
+      "scope": "九月戊辰朔",
+      "coverage": "new_page",
+      "verification": "目录回执只证原件入口，按同一PDF页序本地渲染实读。协同另由原件逐栏核。",
+      "receipt_type": "catalog_plus_local_render_sha256",
+      "render_sha256": "16ab1ac3d7200c36b28a08cec967feb6e30441b8062b5363dcb5b5ac1650766c",
+      "crop_height": 590,
+      "render": "pdftoppm -f N -l N -scale-to 1100 -x 0 -y 110 -W 600 -H HEIGHT -singlefile -png"
+    },
+    {
+      "witness": "LC2",
+      "pdf_page": 76,
+      "zero_based": 75,
+      "receipt": "turn129098460view0",
+      "scope": "九月10日丁丑，戌初三刻霜降九月中。",
+      "coverage": "new_page",
+      "verification": "目录回执只证原件入口，按同一PDF页序本地渲染实读。协同另由原件逐栏核。",
+      "receipt_type": "catalog_plus_local_render_sha256",
+      "render_sha256": "f6af0f411604e3e073db7339343227a036dcd7ee8e6040034ebab670f103eb1f",
+      "crop_height": 440,
+      "render": "pdftoppm -f N -l N -scale-to 1100 -x 0 -y 110 -W 600 -H HEIGHT -singlefile -png"
+    },
+    {
+      "witness": "LC2",
+      "pdf_page": 87,
+      "zero_based": 86,
+      "receipt": "turn129098460view0",
+      "scope": "九月25日壬辰，戌初一刻十分立冬十月節。",
+      "coverage": "new_page",
+      "verification": "目录回执只证原件入口，按同一PDF页序本地渲染实读。协同另由原件逐栏核。",
+      "receipt_type": "catalog_plus_local_render_sha256",
+      "render_sha256": "56d7e9fe4f5c7eecdc3fb358548d75fd83f895d5309a2d883c4f57793af5dbed",
+      "crop_height": 630,
+      "render": "pdftoppm -f N -l N -scale-to 1100 -x 0 -y 110 -W 600 -H HEIGHT -singlefile -png"
+    },
+    {
+      "witness": "LC2",
+      "pdf_page": 95,
+      "zero_based": 94,
+      "receipt": "turn129098460view0",
+      "scope": "十月丁酉朔",
+      "coverage": "new_page",
+      "verification": "目录回执只证原件入口，按同一PDF页序本地渲染实读。协同另由原件逐栏核。",
+      "receipt_type": "catalog_plus_local_render_sha256",
+      "render_sha256": "3871d6c129fce83baa40caebb99cc28e5288918b8fa76574901171dbbaf4f1c1",
+      "crop_height": 590,
+      "render": "pdftoppm -f N -l N -scale-to 1100 -x 0 -y 110 -W 600 -H HEIGHT -singlefile -png"
+    },
+    {
+      "witness": "LC2",
+      "pdf_page": 103,
+      "zero_based": 102,
+      "receipt": "turn129098460view0",
+      "scope": "十月11日丁未，申正一刻十二分小雪十月中。",
+      "coverage": "new_page",
+      "verification": "目录回执只证原件入口，按同一PDF页序本地渲染实读。协同另由原件逐栏核。",
+      "receipt_type": "catalog_plus_local_render_sha256",
+      "render_sha256": "e6dc7fcc04c1604ee11679263d90c052a2f546622ed72967da13b13b39385ae3",
+      "crop_height": 650,
+      "render": "pdftoppm -f N -l N -scale-to 1100 -x 0 -y 110 -W 600 -H HEIGHT -singlefile -png"
+    },
+    {
+      "witness": "LC2",
+      "pdf_page": 115,
+      "zero_based": 114,
+      "receipt": "turn129098460view0",
+      "scope": "十月26日壬戌，午初一刻十一分大雪十一月節。",
+      "coverage": "new_page",
+      "verification": "目录回执只证原件入口，按同一PDF页序本地渲染实读。协同另由原件逐栏核。",
+      "receipt_type": "catalog_plus_local_render_sha256",
+      "render_sha256": "a75c42b2637ed4c9609742ceb85b30f16959dee0cfb19c205571d1e509024002",
+      "crop_height": 630,
+      "render": "pdftoppm -f N -l N -scale-to 1100 -x 0 -y 110 -W 600 -H HEIGHT -singlefile -png"
+    },
+    {
+      "witness": "LC2",
+      "pdf_page": 123,
+      "zero_based": 122,
+      "receipt": "turn129098460view0",
+      "scope": "十一月丁卯朔",
+      "coverage": "new_page",
+      "verification": "目录回执只证原件入口，按同一PDF页序本地渲染实读。协同另由原件逐栏核。",
+      "receipt_type": "catalog_plus_local_render_sha256",
+      "render_sha256": "cda3bc3e5a180c48b10d1ed2a63fa9f4a2cc8334f35499dac0f174c66b8eee7b",
+      "crop_height": 590,
+      "render": "pdftoppm -f N -l N -scale-to 1100 -x 0 -y 110 -W 600 -H HEIGHT -singlefile -png"
+    },
+    {
+      "witness": "LC2",
+      "pdf_page": 131,
+      "zero_based": 130,
+      "receipt": "turn129098460view0",
+      "scope": "十一月11日丁丑，卯初初刻冬至十一月中。",
+      "coverage": "new_page",
+      "verification": "目录回执只证原件入口，按同一PDF页序本地渲染实读。协同另由原件逐栏核。",
+      "receipt_type": "catalog_plus_local_render_sha256",
+      "render_sha256": "6561e853424345ca9708a563dafd75713972f2aa0d9e9d17f5000cbc42051ccf",
+      "crop_height": 650,
+      "render": "pdftoppm -f N -l N -scale-to 1100 -x 0 -y 110 -W 600 -H HEIGHT -singlefile -png"
+    },
+    {
+      "witness": "LC2",
+      "pdf_page": 141,
+      "zero_based": 140,
+      "receipt": "turn129098460view0",
+      "scope": "十一月25日辛卯，亥正初刻小寒十二月節。",
+      "coverage": "new_page",
+      "verification": "目录回执只证原件入口，按同一PDF页序本地渲染实读。协同另由原件逐栏核。",
+      "receipt_type": "catalog_plus_local_render_sha256",
+      "render_sha256": "0d41fb3b59c042093da9de121370a5011530300dce693facd1bb35045886058a",
+      "crop_height": 650,
+      "render": "pdftoppm -f N -l N -scale-to 1100 -x 0 -y 110 -W 600 -H HEIGHT -singlefile -png"
+    },
+    {
+      "witness": "LC2",
+      "pdf_page": 149,
+      "zero_based": 148,
+      "receipt": "turn129098460view0",
+      "scope": "十二月丙申朔",
+      "coverage": "new_page",
+      "verification": "目录回执只证原件入口，按同一PDF页序本地渲染实读。协同另由原件逐栏核。",
+      "receipt_type": "catalog_plus_local_render_sha256",
+      "render_sha256": "01246a961a32b02747a9219f38e8c4c48040b36195843f7bbb057fdc2b4d225e",
+      "crop_height": 440,
+      "render": "pdftoppm -f N -l N -scale-to 1100 -x 0 -y 110 -W 600 -H HEIGHT -singlefile -png"
+    },
+    {
+      "witness": "LC2",
+      "pdf_page": 168,
+      "zero_based": 167,
+      "receipt": "turn129098460view0",
+      "scope": "十二月11日丙午，申初初刻十三分大寒十二月中。",
+      "coverage": "new_page",
+      "verification": "目录回执只证原件入口，按同一PDF页序本地渲染实读。协同另由原件逐栏核。",
+      "receipt_type": "catalog_plus_local_render_sha256",
+      "render_sha256": "64bbbbdc8471ac972a92013c4311a20712bbfb09421cea4e42356b00ca6c001c",
+      "crop_height": 630,
+      "render": "pdftoppm -f N -l N -scale-to 1100 -x 0 -y 110 -W 600 -H HEIGHT -singlefile -png"
+    },
+    {
+      "witness": "LC2",
+      "pdf_page": 189,
+      "zero_based": 188,
+      "receipt": "turn129098460view0",
+      "scope": "十二月26日辛酉，巳初一刻十四分立春辛卯正月節。",
+      "coverage": "new_page",
+      "verification": "目录回执只证原件入口，按同一PDF页序本地渲染实读。协同另由原件逐栏核。",
+      "receipt_type": "catalog_plus_local_render_sha256",
+      "render_sha256": "31ce33507907a3994f4b717b2576122963ae12bab09ca83beb5e68f475f81c7e",
+      "crop_height": 630,
+      "render": "pdftoppm -f N -l N -scale-to 1100 -x 0 -y 110 -W 600 -H HEIGHT -singlefile -png"
+    },
+    {
+      "witness": "SB1222",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn808191745view0",
+      "scope": "右光绪十六年，左十一月十一日，横栏西历与礼拜一。",
+      "coverage": "reuse_B1103",
+      "verification": "主读及独立复核",
+      "prior": "B1103"
+    },
+    {
+      "witness": "SB0105",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn220080390view0",
+      "scope": "右光绪十六年，左十一月廿五日，横栏西历与礼拜一。",
+      "coverage": "reuse_B1103",
+      "verification": "主读及独立复核",
+      "prior": "B1103"
+    },
+    {
+      "witness": "SB0204",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn710199147view0",
+      "scope": "右光绪十六年，左十二月廿六，横栏西历一八九一年二月初四，礼拜三。",
+      "coverage": "new_page",
+      "verification": "主读原页"
+    }
+  ],
+  "entries": [],
+  "question_updates": {
+    "MH-Q-0064": "B1106 二十四气以日记对附表皆同支，四项异刻。八处现代平时投影换支在日记一侧也存在，不能全归因后刻本。",
+    "MH-Q-0066": "B1106 日记明确冬至十一日丁丑，小寒廿五日辛卯，补足报头没有写干支的限度。次轮立春题辛卯正月节仍在庚寅十二月廿六日下。",
+    "MH-Q-0027": "B1106 在同一廿六日巳时，寅卯年数与十二月、正月数组成四个异盘。年支进一与保留原年月但日数进一可同盘。需查同人题诗和起例本身。"
+  },
+  "source_updates": {
+    "MH-S-2769": "光绪十六年冬至十二丁丑与小寒廿丑辛卯并记。日记支持校数十一、廿五。",
+    "MH-S-2778": "B1105后甲下13条复用于全轮统计，分字存疑依原注。",
+    "MH-S-2779": "沿B1103取冬至对照日十二月廿二日的上海农历标签。",
+    "MH-S-2780": "沿B1103取小寒对照次年一月五日的上海农历标签。"
+  },
+  "ledger": {
+    "new_sources": 3,
+    "updated_sources": 4,
+    "new_questions": 0,
+    "updated_questions": 3,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 19,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2793,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "六个月朔独立核序",
+    "后11气及立春另列",
+    "两处日数原格与实记",
+    "同支异刻计数",
+    "缺分及疑分敏感性",
+    "下一立春的四种输入",
+    "同一影印件不重复计源"
+  ]
+}
