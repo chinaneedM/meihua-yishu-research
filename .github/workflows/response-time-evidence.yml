@@ -105,3 +105,5 @@ jobs:
         run: python3 scripts/audit-sound-units-b1088.py
       - name: Check B1089 static objects and method specific hours
         run: python3 scripts/audit-static-trigger-hours-b1089.py
+      - name: Check B1090 three houses and changed hexagrams
+        run: python3 scripts/audit-house-reverse-b1090.py
