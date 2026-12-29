@@ -121,3 +121,5 @@ jobs:
         run: python3 scripts/audit-midnight-projection-b1096.py
       - name: Check B1097 1916 meridian and year controls
         run: python3 scripts/audit-beijing-mean-time-b1097.py
+      - name: Check B1098 1912 through 1928 civil dates and month readings
+        run: python3 scripts/audit-november-new-moons-b1098.py
