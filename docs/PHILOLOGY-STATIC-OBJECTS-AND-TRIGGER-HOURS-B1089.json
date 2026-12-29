@@ -1,0 +1,481 @@
+{
+  "schema": "MH-PHILOLOGY-STATIC-OBJECTS-AND-TRIGGER-HOURS-V1",
+  "batch": "B1089",
+  "date": "2026-12-29",
+  "parent_batch": "B1088",
+  "title": "树木初置与初植，三种触发和两种时数用途",
+  "baseline": {
+    "head": "dd5f787da45904df7687a1f25242a14a5898ec62",
+    "tree": "9c7449b55e0d11e5e5baa24cecbaacc760e81708",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52446036736,
+    "recovery_job": 162240372605,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1089 四本17页位，德聚堂13新入。D9和韩一39写树木初置，文明20和庆应10初植。动物置买与器物置成分条。观梅、牡丹、枯枝三案所问与取数分开。384种上下卦和动爻中192种两式都能给出，其中144种的候选时支不交，48种有共同支。三案均属不交，未定实际计时点。增4词到53。",
+  "next": "B1090 主读德聚堂D39–40与韩二54–57、文明95–98。优先核韩姓二十一画或三十一画跨栏、田王韩宅起卦数与六卦成年数及王宅22/疑27，以同页得意、进益对形核D40疑意及D39残字。再从D45和韩二71的此年月日時与事物之数入手，检验器物起点、加数和期长，转核椅、枕题记。四P0与生产软件冻结保留。",
+  "prior": [
+    "docs/DATE-HOUR-CAST-DAY-RESPONSE-COLLISION-B851.json",
+    "docs/WINTER-KNOCKING-B1053.json",
+    "docs/OBJECT-TIME-CORRIGENDA-B1054.json",
+    "docs/OBJECT-COMMENTARIES-B1055.json",
+    "docs/QUESTION-TRIGGER-AND-TIME-INPUT-B1076.json",
+    "docs/QUESTION-OBSERVER-AND-RULE-BRANCHES-B1077.json",
+    "docs/PHILOLOGY-DEIXIS-AND-CLAUSE-SELECTION-B1082.json",
+    "docs/PHILOLOGY-SOUND-UNITS-AND-SPEECH-BOUNDARIES-B1088.json"
+  ],
+  "work_package": "核初置与初植，盯住同页三处置的宾语，跨题回看三例，检验同一盘形能否还原时支用途。",
+  "access": "据四个已登记文件的一基页序。D9、D11标前批直接复用；D13、H1、W核主读图，K两图协同。另H1:39–40协同核对。仅做同本和跨本比较，不推谱系。",
+  "lexical_alignment": {
+    "D": [
+      "置",
+      "置成"
+    ],
+    "H1": [
+      "置",
+      "置成"
+    ],
+    "W": [
+      "植",
+      "置成"
+    ],
+    "K": [
+      "植",
+      "初置時成器之時"
+    ]
+  },
+  "cases": [
+    {
+      "name": "观梅",
+      "unit": "争枝坠地引占，二雀未作上卦数",
+      "sites": [
+        "D10下",
+        "W23",
+        "H1:42"
+      ],
+      "method": "date",
+      "inputs": [
+        5,
+        12,
+        17,
+        9
+      ],
+      "line_sum": 43,
+      "chart": [
+        2,
+        3,
+        1
+      ],
+      "calendar_hours": [
+        1,
+        9
+      ],
+      "directional_hours": [
+        2,
+        8
+      ]
+    },
+    {
+      "name": "牡丹",
+      "unit": "客问而占，未把问语转成字数或调值",
+      "sites": [
+        "D10下–11上",
+        "W24",
+        "H1:43"
+      ],
+      "method": "date",
+      "inputs": [
+        6,
+        3,
+        16,
+        4
+      ],
+      "line_sum": 29,
+      "chart": [
+        1,
+        5,
+        5
+      ],
+      "calendar_hours": [
+        4,
+        12
+      ],
+      "directional_hours": [
+        5,
+        11
+      ]
+    },
+    {
+      "name": "枯枝",
+      "unit": "无风自坠，槁木离、兑方，辰五只进取爻",
+      "sites": [
+        "D13上",
+        "W29–30",
+        "H1:50",
+        "K16"
+      ],
+      "method": "directional",
+      "inputs": [
+        3,
+        2,
+        5
+      ],
+      "line_sum": 10,
+      "chart": [
+        3,
+        2,
+        4
+      ],
+      "calendar_hours": [
+        7
+      ],
+      "directional_hours": [
+        5,
+        11
+      ]
+    }
+  ],
+  "comparison": {
+    "convention": "上序u、下序v、爻m。日期式原始年月日和s遍历模24，时序h取1至12，端法暂允许任何物方卦序。仅比较两式的数值像，替换不自动具备文本适格性。",
+    "counts": {
+      "both_same_hour": 48,
+      "both_disjoint": 144,
+      "directional_only": 192
+    },
+    "limits": "不指定真实年份、月日合法性、地点、时制、事件的相对钟点。改变候选方法会改变集合。两个形式分支不能代替传本、既定规则或外部反馈。"
+  },
+  "witnesses": {
+    "D": {
+      "source": "MH-S-2706",
+      "edition": "《故宮珍本叢刊》415册首书德聚堂本（馆藏影印线索）；清刊依目录，不定刊年或版次。",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GGZBCK415_梅花易數_増補詳注六爻一撮金易數_官板大六壬神課金口訣_邵子易數_大六壬課經集.pdf",
+      "pdf_pages": 502,
+      "catalog": "https://commons.wikimedia.org/wiki/File:GGZBCK415_梅花易數_増補詳注六爻一撮金易數_官板大六壬神課金口訣_邵子易數_大六壬課經集.pdf"
+    },
+    "W": {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "edition": "文明书局本，1925",
+      "pdf_pages": 232
+    },
+    "H1": {
+      "source": "MH-S-0038",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CNTS-00047981941_1_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D%28%E5%AE%8B%29_%E8%91%97.pdf",
+      "edition": "韩国国立中央图书馆藏第一文件，具体抄写及成书时代不由本批决定",
+      "pdf_pages": 78
+    },
+    "K": {
+      "source": "MH-S-0036",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "edition": "庆应义塾藏写本；馆目鉴定室町后期写，序纪景泰甲戌，不由此定本文起源",
+      "pdf_pages": 41
+    }
+  },
+  "views": [
+    {
+      "witness": "D",
+      "pdf_page": 9,
+      "zero_based": 8,
+      "receipt": "turn868145646view0",
+      "scope": "下·七动静两题，置买、初置、置成对形和各条标识。",
+      "coverage": "reuse_B1088",
+      "preview_width": 960,
+      "prior": "B1088"
+    },
+    {
+      "witness": "D",
+      "pdf_page": 10,
+      "zero_based": 9,
+      "receipt": "turn965628663view0",
+      "scope": "下·九观梅、牡丹。",
+      "coverage": "re-read_existing",
+      "preview_width": 960
+    },
+    {
+      "witness": "D",
+      "pdf_page": 11,
+      "zero_based": 10,
+      "receipt": "turn308049715view0",
+      "scope": "上·十牡丹续算。",
+      "coverage": "reuse_B1088",
+      "preview_width": 960,
+      "prior": "B1088"
+    },
+    {
+      "witness": "D",
+      "pdf_page": 13,
+      "zero_based": 12,
+      "receipt": "turn399190703view0",
+      "scope": "上·十四枯枝、后天例收束。",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "W",
+      "pdf_page": 20,
+      "zero_based": 19,
+      "receipt": "turn762494098view0",
+      "scope": "动物初生、置买，静物初创、初植。",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 21,
+      "zero_based": 20,
+      "receipt": "turn762494098view1",
+      "scope": "接上之时，置成及三例摘要。",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 23,
+      "zero_based": 22,
+      "receipt": "turn438122664view0",
+      "scope": "观梅。",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 24,
+      "zero_based": 23,
+      "receipt": "turn438122664view1",
+      "scope": "牡丹。",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 29,
+      "zero_based": 28,
+      "receipt": "turn659992982view0",
+      "scope": "枯枝坠地。",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 30,
+      "zero_based": 29,
+      "receipt": "turn343528495view0",
+      "scope": "接枯枝及先得卦。",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H1",
+      "pdf_page": 39,
+      "zero_based": 38,
+      "receipt": "turn178174319view0",
+      "scope": "初置对形，置成，末栏无故。",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H1",
+      "pdf_page": 40,
+      "zero_based": 39,
+      "receipt": "turn132456510view0",
+      "scope": "首字不占，三例小字及另题端法。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "H1",
+      "pdf_page": 42,
+      "zero_based": 41,
+      "receipt": "turn903775641view0",
+      "scope": "观梅。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "H1",
+      "pdf_page": 43,
+      "zero_based": 42,
+      "receipt": "turn903775641view1",
+      "scope": "牡丹问与算式。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "H1",
+      "pdf_page": 50,
+      "zero_based": 49,
+      "receipt": "turn903775641view2",
+      "scope": "枯枝与结句。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 10,
+      "zero_based": 9,
+      "receipt": "turn561318712view0",
+      "scope": "右初生置买，左初植、器物两时及限制。协同复读。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 16,
+      "zero_based": 15,
+      "receipt": "turn428324687view1",
+      "scope": "枯枝、辰时五。协同复读。",
+      "coverage": "re-read_existing"
+    }
+  ],
+  "entries": [
+    {
+      "id": "MH-LEX-0050",
+      "term": "初置／初植（德聚堂对形）",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "D9下·七",
+        "H1:39",
+        "W20–21",
+        "K10"
+      ],
+      "context": "屋宅和树木后各说可起卦之时，前文动物有置买。",
+      "grammar": "D树木之下的字上有扁目，下近直，近邻置買、初置買和置成之置，未见独立木旁。H1同叶初置买、置成相参。W植跨页接之時，K亦植。",
+      "preferred": "D与H1分录初置。K与W分录初植。初字限定的是各本写下的动作。",
+      "alternatives": [
+        "置可涉及设立、安置，未排除在树木上指栽植。",
+        "买入、移栽、首次定植为可能不同的事件，不能预合。"
+      ],
+      "impact": "树木原始记录保留栽种、购入、移栽等已知事件，原字与所指分栏。",
+      "status": "witness_variant",
+      "support": [
+        "MH-S-2706",
+        "MH-S-0038",
+        "MH-S-0004",
+        "MH-S-0036"
+      ],
+      "limit": "B1054的四本不含D和H1。相似版文不计独立源头，勿以数量定原貌。",
+      "revision_of": "MH-LEX-0019"
+    },
+    {
+      "id": "MH-LEX-0051",
+      "term": "置買／置成／成器",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "D9下·七",
+        "H1:39",
+        "W20–21",
+        "K10"
+      ],
+      "context": "动物、器物隔着另题和屋宅树木。",
+      "grammar": "置买前有买卖动物语境，置成在至于器之后。K器物有初置時与成器之時两个带时的片段，中间未见或。",
+      "preferred": "D/H1/W保留置成一个表面结构，K保留两个时语。",
+      "alternatives": [
+        "制成、购得、安置完毕可以分开记录。",
+        "K可分列两时，D置成可连读。"
+      ],
+      "impact": "不能自动拿购买日代制作日或启用日。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-2706",
+        "MH-S-0038",
+        "MH-S-0004",
+        "MH-S-0036"
+      ],
+      "limit": "谚解的分解见B1055，属于解释材料，不能补写四本正文。",
+      "revision_of": "MH-LEX-0018"
+    },
+    {
+      "id": "MH-LEX-0052",
+      "term": "餘則無故不占／不動不占",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "D9下、10下",
+        "H1:39–40、42",
+        "W21、23",
+        "K10"
+      ],
+      "context": "静物段接器物举例后转入观梅等触发事件。",
+      "grammar": "餘則是范围转换，D/H1/W此处无故不占后列事例，K相邻另有不动不占。观梅例又说不动与不因事。",
+      "preferred": "动静、事由、能否占与怎样成卦须分别记录。",
+      "alternatives": [
+        "动可指观察中发生的变故。",
+        "有问可另成事由，未必是所占物移动。"
+      ],
+      "impact": "一次来问可以触发起卦，不保证问句是取数输入。",
+      "status": "context_supported",
+      "support": [
+        "MH-S-2706",
+        "MH-S-0038",
+        "MH-S-0004",
+        "MH-S-0036"
+      ],
+      "limit": "不把观梅引语移印到每本静物正文，未定跨案所需的充要条件。"
+    },
+    {
+      "id": "MH-LEX-0053",
+      "term": "自有問／而後占",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "D9下、10下–11上、13上",
+        "H1:40、42–43、50",
+        "W21、23–24、29–30",
+        "K10、16"
+      ],
+      "context": "静物段列三例，后文分见年月日时占和端法。",
+      "grammar": "有问或客问为行占缘由。而后占有事序，缺少精确时间间隔。问、见、坠等动词所指不同。",
+      "preferred": "观梅、牡丹用现场历日和时支，枯枝用物、方及辰时。未见回溯到植树、购花的操作。",
+      "alternatives": [
+        "观察、发问、开始推算可能落在同一时支，也可能跨界。"
+      ],
+      "impact": "不可据叙述先后唯一确定计时起点。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-2706",
+        "MH-S-0038",
+        "MH-S-0004",
+        "MH-S-0036"
+      ],
+      "limit": "K自字、D小字细部不据别本强补。没有分开计时证据或独立结果。",
+      "revision_of": "MH-LEX-0017"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0064": "B1089 树木条D及H1初置，W及K初植。观梅、牡丹用现场历日，枯枝用物方时。穷举两种示意算法，缺时支时仅凭盘不能选定方法或钟制。",
+    "MH-Q-0071": "B1089 三项摘要与正文逐案对齐。两雀争枝、客问、无风枝落分为触发与运算，不把临事观察与树木初始事件合并。",
+    "MH-Q-0016": "B1089 动物初置买有独立句法范围。观梅见二雀并未按两只取数，既非群物一律可占的证明，也非抹去鸟占分支。",
+    "MH-Q-0013": "B1089 以观梅牡丹历日两路、枯枝端法为约束，比较384盘的时支集合。仅48盘两式有共同可行时支。"
+  },
+  "source_updates": {
+    "MH-S-2706": "卷一七动静条，观梅、牡丹、枯枝。初置对形及枯枝辰五。",
+    "MH-S-0038": "静物跨39–40、观梅牡丹、枯枝与后天结语。",
+    "MH-S-0004": "动静段跨页，三例触发、时数与先后天结语。",
+    "MH-S-0036": "协同重读初植、初置時成器之時、无故与不动及枯枝另加辰五。"
+  },
+  "ledger": {
+    "new_sources": 0,
+    "updated_sources": 4,
+    "new_questions": 0,
+    "updated_questions": 4,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 1,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2706,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "四本文字与页位",
+    "不动与无故的写法范围",
+    "三例触发和实际操作数",
+    "历日余数全域",
+    "物方支序全域",
+    "384盘逐一核时支集合",
+    "同支极限与异支反例",
+    "词条及开放问题"
+  ]
+}

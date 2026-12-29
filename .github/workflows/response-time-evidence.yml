@@ -103,3 +103,5 @@ jobs:
         run: python3 scripts/audit-length-hour-b1087.py
       - name: Check B1088 sound units and boundary collisions
         run: python3 scripts/audit-sound-units-b1088.py
+      - name: Check B1089 static objects and method specific hours
+        run: python3 scripts/audit-static-trigger-hours-b1089.py
