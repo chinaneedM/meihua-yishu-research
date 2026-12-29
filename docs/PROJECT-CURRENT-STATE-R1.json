@@ -2573,9 +2573,12 @@
     "scripts/audit-tiger-calendar-b1094.py",
     "docs/CONJUNCTION-CIVIL-DATE-AND-HOUSE-INPUTS-B1095.json",
     "docs/batches/B1095-CONJUNCTION-CIVIL-DATE-AND-HOUSE-INPUTS.md",
-    "scripts/audit-conjunction-house-inputs-b1095.py"
+    "scripts/audit-conjunction-house-inputs-b1095.py",
+    "docs/MIDNIGHT-PROJECTION-AND-REMOTE-CASTING-B1096.json",
+    "docs/batches/B1096-MIDNIGHT-PROJECTION-AND-REMOTE-CASTING.md",
+    "scripts/audit-midnight-projection-b1096.py"
   ],
-  "next": "B1095 香港2011-01-04、2022-12-23均为十二月初一，朔在17:03、18:17。午时按历表用十二月一，按朔瞬换月的两种假设都落十一月第三十格，若从朔后次日零时起算则十一月廿九。逐分对照并核香港夏令时和另一机构日干支。 B1096 以2013年五月朔的香港23:56和东九区次日为跨日试验，核前后两朔、当地历书明载、节令与日界。分离历书来源、同一瞬间与同名钟点，再用固定时支回算年月日卦。旧历推算差与时区投影分列。保留四P0及软件冻结。",
+  "next": "B1096 2013五月朔同刻异日。以香港农历五月固定720小时，按零时进日、各用当地日期和时支，同一瞬间有29小时同盘，另319小时仅下卦和动爻相同。把23时起查次日列为假设后，同盘只剩末一小时。韩国月表只读检索层。 B1097 回到1916年正月朔。核当年中央观象台来函、民国历表、天文表与香港授时史，分开历书制定经线、查历地点、当地报时及年界。用正月初一与十二月末两个年支复算，检查立春前用年和夜子处理。留四P0，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2661,26 +2664,26 @@
     }
   },
   "last_batch": {
-    "id": "B1095",
-    "kind": "conjunction_civil_date_and_house_inputs",
-    "public_audit": "docs/CONJUNCTION-CIVIL-DATE-AND-HOUSE-INPUTS-B1095.json",
+    "id": "B1096",
+    "kind": "midnight_projection_and_remote_casting",
+    "public_audit": "docs/MIDNIGHT-PROJECTION-AND-REMOTE-CASTING-B1096.json",
     "new_sources": 8,
-    "updated_sources": 6,
+    "updated_sources": 3,
     "new_questions": 0,
-    "updated_questions": 4,
+    "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 1,
+    "new_page_coverage": 3,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2729,
+    "source_count_after": 2737,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
     "validation_checks": 7,
-    "ci": "Exact push, paired almanacs, two 48-hour minute sweeps, day and DST controls."
+    "ci": "Exact push, three conjunctions, two date conventions and four 720-hour comparisons."
   },
   "execution_policy": {
     "version": "R1",
@@ -4578,6 +4581,12 @@
         "audit": "docs/CONJUNCTION-CIVIL-DATE-AND-HOUSE-INPUTS-B1095.json",
         "active_sha256": "25347d85944d5d193d94289eb20b89ed782f6681823c686a5b5490d106f16806",
         "audit_sha256": "52599e89dd477a3195ddef5a119b2ec0931bf3f3c56e8522ebd1af885301254d"
+      },
+      {
+        "batch": "B1096",
+        "audit": "docs/MIDNIGHT-PROJECTION-AND-REMOTE-CASTING-B1096.json",
+        "active_sha256": "6d9fa765ba6fe70eca4f2e41dafb568a48d0b856583eefc1cf4dddf8d88cdfdd",
+        "audit_sha256": "56523019842f072398b0365d0ce5fe79aa84fad8ebeab31528922c5fd709e447"
       }
     ]
   },
@@ -4637,5 +4646,6 @@
   "progress_B1092": "B1092 四本27页位，德聚堂卷一7页新增。震时序D与韩一春三月，文明春二月。按名义月将整季与土月优先分开，96格中22格标签有别，只有三月艮坤、十二月坎直接旺衰反转。两花无对应反转卦，田宅有坎却只明生体。增4词至65，未裁月界与土用。",
   "progress_B1093": "B1093 三篇分校，15页位含德聚堂新增3页。文明总诀书影夏艮兑、末坎，检索层夏坎兑、末坎艮。时令篇在已知支属下明确土旺水衰。月、日分别取支的144组合中56组有旺衰相反的经卦，方位另题。增4词至69，未授权单一权重。",
   "progress_B1094": "B1094 六次寅年腊月初一连续抽取，按香港天文台12张年表及年历干支日对照，4次在小寒前、2次后。保留起卦月数12则三宅盘恒同，独立改用节令参照能使坎的标签变动。1962与2022同名壬寅也不同日支。增15个官方资源定位及1词至70。现代对照不定历史案年。",
-  "progress_B1095": "B1095 香港2011-01-04、2022-12-23均为十二月初一，朔在17:03、18:17。午时按历表用十二月一，按朔瞬换月的两种假设都落十一月第三十格，若从朔后次日零时起算则十一月廿九。逐分对照并核香港夏令时和另一机构日干支。"
+  "progress_B1095": "B1095 香港2011-01-04、2022-12-23均为十二月初一，朔在17:03、18:17。午时按历表用十二月一，按朔瞬换月的两种假设都落十一月第三十格，若从朔后次日零时起算则十一月廿九。逐分对照并核香港夏令时和另一机构日干支。",
+  "progress_B1096": "B1096 2013五月朔同刻异日。以香港农历五月固定720小时，按零时进日、各用当地日期和时支，同一瞬间有29小时同盘，另319小时仅下卦和动爻相同。把23时起查次日列为假设后，同盘只剩末一小时。韩国月表只读检索层。"
 }

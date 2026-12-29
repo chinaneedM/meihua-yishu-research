@@ -1,0 +1,284 @@
+{
+  "schema": "MH-MIDNIGHT-PROJECTION-AND-REMOTE-CASTING-V1",
+  "batch": "B1096",
+  "date": "2026-12-29",
+  "parent_batch": "B1095",
+  "title": "2013五月初一，两份历书中的同一时刻与同名钟点",
+  "baseline": {
+    "head": "60d9d13d90f1ab106df5155b947f3b4fd8047b55",
+    "tree": "14b7ddd39335a15abaa3286c7e862d7fd470429b",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52450669600,
+    "recovery_job": 162255724851,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1096 2013五月朔同刻异日。以香港农历五月固定720小时，按零时进日、各用当地日期和时支，同一瞬间有29小时同盘，另319小时仅下卦和动爻相同。把23时起查次日列为假设后，同盘只剩末一小时。韩国月表只读检索层。",
+  "next": "B1097 回到1916年正月朔。核当年中央观象台来函、民国历表、天文表与香港授时史，分开历书制定经线、查历地点、当地报时及年界。用正月初一与十二月末两个年支复算，检查立春前用年和夜子处理。留四P0，软件冻结。",
+  "prior": [
+    "docs/ALMANAC-MIDNIGHT-LOCAL-DATE-B248.json",
+    "docs/VIETNAM-CALENDAR-REVISION-AND-LOCAL-DATE-PROJECTION-B593.json",
+    "docs/TIGER-YEAR-TWELFTH-MONTH-AND-THREE-HOUSES-B1094.json",
+    "docs/CONJUNCTION-CIVIL-DATE-AND-HOUSE-INPUTS-B1095.json",
+    "docs/TIME-BASIS-LATE-ZI-B074.json"
+  ],
+  "work_package": "把取同一瞬间、取两地同名钟点、选哪张历表和从何时查次日逐个拆开。固定香港五月的起止点并覆盖全部小时。",
+  "evidence": "香港三月表协同看图、主读抽取文本。日方直接读月相和节气表。韩方明确列公农历的三行只取检索层。东九区本试验以日方朔时投影的含朔日和四至六月的连续月序构造，韩方仅作旁核，不称实见2013年韩历原件或日本定历。",
+  "markers": [
+    {
+      "lunar": 4,
+      "utc": "2013-05-10T00:28",
+      "hk": "2013-05-10T08:28",
+      "east9": "2013-05-10T09:28",
+      "korea_index": "2013-05-10T09:28"
+    },
+    {
+      "lunar": 5,
+      "utc": "2013-06-08T15:56",
+      "hk": "2013-06-08T23:56",
+      "east9": "2013-06-09T00:56",
+      "korea_index": "2013-06-09T00:56"
+    },
+    {
+      "lunar": 6,
+      "utc": "2013-07-08T07:14",
+      "hk": "2013-07-08T15:14",
+      "east9": "2013-07-08T16:14",
+      "korea_index": "2013-07-08T16:14"
+    }
+  ],
+  "civil_lengths": {
+    "hk": [
+      29,
+      30
+    ],
+    "east9": [
+      30,
+      29
+    ]
+  },
+  "terms": {
+    "hk": [
+      "2013-06-05T20:23",
+      "2013-07-07T06:35"
+    ],
+    "east9": [
+      "2013-06-05T21:23",
+      "2013-07-07T07:35"
+    ],
+    "caution": "韩国旧站检索片段07:34，一处列表有多年份，无法逐行核实年款与原表。排除该值，不据此指称历书误差。两套直接原表支持的交节时刻都与六月朔分开。"
+  },
+  "window": {
+    "start": "2013-06-08T00:00",
+    "end_exclusive": "2013-07-08T00:00",
+    "time_zone": "UTC+08:00",
+    "year_branch": 6,
+    "calendar_order": "月日以两区含朔日推算。23时对照直接查当地次日的整套月日，仍按子一，日干支不入数。",
+    "hour_map": "子23至次日1时，时段左闭右开。两区按各自钟面。",
+    "formula": "以通常年月日时算式固定巳六，不加姓画。上取6+m+d除八，下与动加时后分别除八、六，余零取足数。",
+    "key": "三位依次表示上、下、动，1为相同。计小时。clock指同公历日期同钟点，instant指香港钟面在东九区增加一小时。"
+  },
+  "equality_hours": {
+    "instant_0": {
+      "111": 29,
+      "000": 343,
+      "011": 319,
+      "001": 29
+    },
+    "instant_23": {
+      "100": 29,
+      "111": 1,
+      "000": 371,
+      "011": 319
+    },
+    "clock_0": {
+      "000": 720
+    },
+    "clock_23": {
+      "111": 1,
+      "000": 719
+    }
+  },
+  "examples": [
+    [
+      "2013-06-08T11:30",
+      [
+        5,
+        1,
+        7
+      ],
+      [
+        4,
+        30,
+        7
+      ],
+      [
+        4,
+        3,
+        1
+      ],
+      [
+        8,
+        7,
+        5
+      ]
+    ],
+    [
+      "2013-06-08T23:56",
+      [
+        5,
+        1,
+        1
+      ],
+      [
+        5,
+        1,
+        1
+      ],
+      [
+        4,
+        5,
+        1
+      ],
+      [
+        4,
+        5,
+        1
+      ]
+    ],
+    [
+      "2013-06-09T00:30",
+      [
+        5,
+        2,
+        1
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        6,
+        2
+      ],
+      [
+        4,
+        6,
+        2
+      ]
+    ],
+    [
+      "2013-07-07T23:30",
+      [
+        5,
+        30,
+        1
+      ],
+      [
+        6,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        5,
+        6,
+        2
+      ]
+    ]
+  ],
+  "example_order": "同一瞬间，零时进日。香港时间、香港月日时、东九区月日时、香港上卦下卦动爻、东九区上卦下卦动爻。",
+  "limits": "没有以当地时标自动决定编历经线或占者所在地。未改变民用历书，仅切换查表日。统计限所定720小时，不能据此比较预测能力。",
+  "witnesses": {
+    "HK13M5": {
+      "source": "MH-S-2730",
+      "edition": "香港天文台年曆2013年5月",
+      "url": "https://www.hko.gov.hk/tc/gts/astron2013/files/2013cal05.pdf",
+      "pdf_pages": 1
+    },
+    "HK13M6": {
+      "source": "MH-S-2731",
+      "edition": "香港天文台年曆2013年6月",
+      "url": "https://www.hko.gov.hk/tc/gts/astron2013/files/2013cal06.pdf",
+      "pdf_pages": 1
+    },
+    "HK13M7": {
+      "source": "MH-S-2732",
+      "edition": "香港天文台年曆2013年7月",
+      "url": "https://www.hko.gov.hk/tc/gts/astron2013/files/2013cal07.pdf",
+      "pdf_pages": 1
+    }
+  },
+  "views": [
+    {
+      "witness": "HK13M5",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn281935737view0",
+      "scope": "5月10日四月初一，朔08:28。",
+      "coverage": "new_page",
+      "verification": "协同原图，主读对应PDF抽取表及行序"
+    },
+    {
+      "witness": "HK13M6",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn519441323view0",
+      "scope": "癸巳，6月8日五月初一乙巳，朔23:56。9日初二。芒种5日20:23。",
+      "coverage": "new_page",
+      "verification": "协同原图，主读对应PDF抽取表及行序"
+    },
+    {
+      "witness": "HK13M7",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn281935737view1",
+      "scope": "7月7日五月三十，小暑06:35。8日六月初一，朔15:14。",
+      "coverage": "new_page",
+      "verification": "协同原图，主读对应PDF抽取表及行序"
+    }
+  ],
+  "entries": [],
+  "question_updates": {
+    "MH-Q-0064": "B1096 同一瞬间分别查本地历书，与两地各取同名时刻，在2013年香港五月的720小时窗内各得29和0小时同盘。以23时查次日则各为1。",
+    "MH-Q-0066": "B1096 五月朔香港6月8日23:56，东九区6月9日00:56。香港和日方三朔时刻相合，韩方旧站历表只核索引。",
+    "MH-Q-0027": "B1096 两处时支与历日分开替换，下卦和动爻在319小时相同而上卦有别。三项都核，保留夜子两读。"
+  },
+  "source_updates": {
+    "MH-S-2723": "turn466012103view0 L5、11–12。2013年端午之争，同一时区内算法差异与跨区投影分开。",
+    "MH-S-2725": "turn102842002view0 L10，中央标准时。",
+    "MH-S-2721": "沿用B1095的现代时辰分段和六十干支次序。"
+  },
+  "ledger": {
+    "new_sources": 8,
+    "updated_sources": 3,
+    "new_questions": 0,
+    "updated_questions": 3,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 3,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2737,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "三次朔同分钟，两组月长",
+    "节令时刻与来源层级",
+    "同名钟点与同一瞬间分开",
+    "六月八日午时、酉后及子时锚点",
+    "两种取日边界各720小时",
+    "逐项等盘与历日时支差分",
+    "解析推导319小时及末日反例"
+  ]
+}
