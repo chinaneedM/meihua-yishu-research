@@ -1,0 +1,505 @@
+{
+  "schema": "MH-TIGER-YEAR-TWELFTH-MONTH-AND-THREE-HOUSES-V1",
+  "batch": "B1094",
+  "date": "2026-12-29",
+  "parent_batch": "B1093",
+  "title": "同写寅年十二月初一，六次历日的节月、日支与三宅卦",
+  "baseline": {
+    "head": "30168b6edbc0843292b1bfa4db186985cc455cc6",
+    "tree": "8c1ecd96ae1347493f557b53a6894bcf14dc12fb",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52449133024,
+    "recovery_job": 162250667606,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1094 六次寅年腊月初一连续抽取，按香港天文台12张年表及年历干支日对照，4次在小寒前、2次后。保留起卦月数12则三宅盘恒同，独立改用节令参照能使坎的标签变动。1962与2022同名壬寅也不同日支。增15个官方资源定位及1词至70。现代对照不定历史案年。",
+  "next": "B1095 沿2011-01-04及2022-12-23午时再查香港天文台月相时刻及官方历法说明。厘清含朔日为初一、朔瞬间换月、当地日界与延至次日日界的可检验差别。重点区分上一月末日、是否连带日序更换及小寒换支，回算三宅，不作古法裁决。兼核干支日独立锚点与夏令时范围，四P0继续、软件冻结。",
+  "prior": [
+    "docs/HISTORICAL-CASE-MONTH-DISCRIMINATION-B207.json",
+    "docs/CASTING-MONTH-AND-STRENGTH-FACTORIAL-B253.json",
+    "docs/DATE-HOUR-CAST-DAY-RESPONSE-COLLISION-B851.json",
+    "docs/HOUSEHOLD-MONTH-AND-STROKE-CONTROLS-B962.json",
+    "docs/PHILOLOGY-THREE-HOUSES-AND-CHANGED-HEXAGRAMS-B1090.json",
+    "docs/PHILOLOGY-SEASONS-AND-FOUR-EARTH-MONTHS-B1092.json",
+    "docs/PHILOLOGY-MONTH-DAY-AND-DIRECTION-B1093.json"
+  ],
+  "work_package": "固定年支寅、农历十二月初一、午七以及三姓加数。1962到2022每隔12年取一例，包括两端同为壬寅。独立更改取数输入与旺衰参照，检验可分性。",
+  "access": "12份香港天文台单页年表在主线读取文字，逐图标主读或协同。灰格为初一。年历两册仅读提取层，整册截图重试未取，未计原图。来源登记12份年表、两册年历、一张六十干支表，同机构同系列不计独立古本。原书四个页位直接指回前批。",
+  "calendar_rows": [
+    {
+      "label": "壬寅",
+      "date": "1962-12-27",
+      "sources": [
+        "HK1962",
+        "HK1963"
+      ],
+      "major_snow": "1962-12-07",
+      "minor_cold": "1963-01-06",
+      "spring": "1963-02-04",
+      "offset": -10,
+      "day": "己亥",
+      "day_basis": "自2022-12-23庚戌连续推日，非年表直书",
+      "term_branch": "子",
+      "term_water": "旺",
+      "day_water": "旺"
+    },
+    {
+      "label": "甲寅",
+      "date": "1975-01-12",
+      "sources": [
+        "HK1974",
+        "HK1975"
+      ],
+      "major_snow": "1974-12-07",
+      "minor_cold": "1975-01-06",
+      "spring": "1975-02-04",
+      "offset": 6,
+      "day": "戊午",
+      "day_basis": "自2022-12-23庚戌连续推日，非年表直书",
+      "term_branch": "丑",
+      "term_water": "衰",
+      "day_water": "未列"
+    },
+    {
+      "label": "丙寅",
+      "date": "1986-12-31",
+      "sources": [
+        "HK1986",
+        "HK1987"
+      ],
+      "major_snow": "1986-12-07",
+      "minor_cold": "1987-01-06",
+      "spring": "1987-02-04",
+      "offset": -6,
+      "day": "己酉",
+      "day_basis": "自2022-12-23庚戌连续推日，非年表直书",
+      "term_branch": "子",
+      "term_water": "旺",
+      "day_water": "未列"
+    },
+    {
+      "label": "戊寅",
+      "date": "1999-01-17",
+      "sources": [
+        "HK1998",
+        "HK1999"
+      ],
+      "major_snow": "1998-12-07",
+      "minor_cold": "1999-01-06",
+      "spring": "1999-02-04",
+      "offset": 11,
+      "day": "己巳",
+      "day_basis": "自2022-12-23庚戌连续推日，非年表直书",
+      "term_branch": "丑",
+      "term_water": "衰",
+      "day_water": "未列"
+    },
+    {
+      "label": "庚寅",
+      "date": "2011-01-04",
+      "sources": [
+        "HK2010",
+        "HK2011"
+      ],
+      "major_snow": "2010-12-07",
+      "minor_cold": "2011-01-06",
+      "spring": "2011-02-04",
+      "offset": -2,
+      "day": "己未",
+      "day_basis": "自2022-12-23庚戌连续推日，非年表直书",
+      "term_branch": "子",
+      "term_water": "旺",
+      "day_water": "衰"
+    },
+    {
+      "label": "壬寅",
+      "date": "2022-12-23",
+      "sources": [
+        "HK2022",
+        "HK2023"
+      ],
+      "major_snow": "2022-12-07",
+      "minor_cold": "2023-01-05",
+      "spring": "2023-02-04",
+      "offset": -13,
+      "day": "庚戌",
+      "day_basis": "年历主格直录，抽取文本",
+      "term_branch": "子",
+      "term_water": "旺",
+      "day_water": "衰"
+    }
+  ],
+  "day_evidence": {
+    "primary": "MH-S-2719，turn236086479view0 L2097–99。2022-12-23庚戌，前后己酉、辛亥。",
+    "check": "MH-S-2720，turn236086479view1 L375。2023-01-05癸亥，两日差13。抽取侧栏L338初四与主格十四相冲。另查2023对照表初十起，1月5日十四。不据此判原印讹误。",
+    "sequence": "MH-S-2721六十干支表，甲子下标0，庚戌46、癸亥59，按连续公历日差推演。两锚来自同一机构，不称两种独立传承。除2022年外的五个样本中，日干支均为本批计算，非年表逐日直录。"
+  },
+  "models": {
+    "11": [
+      [
+        3,
+        2,
+        2
+      ],
+      [
+        5,
+        4,
+        4
+      ],
+      [
+        4,
+        3,
+        1
+      ]
+    ],
+    "12": [
+      [
+        4,
+        3,
+        3
+      ],
+      [
+        6,
+        5,
+        5
+      ],
+      [
+        5,
+        4,
+        2
+      ]
+    ],
+    "order": "王4、田6、韩21。仅作B1090主对照式。三元组上、下、动。表内11仅换月原数，日序故意仍定为一，非改用节后累计日。"
+  },
+  "scope": "节令模型仅约定大雪至小寒前为子，小寒至立春前为丑。所有样本离交节日最少两公历日。名义月序十二配丑的模型、节月标签的模型、把节月序数送入排卦的模型分开。未验证当地仪器、时支、农历朔瞬间或历史原案。",
+  "witnesses": {
+    "D": {
+      "source": "MH-S-2706",
+      "edition": "《故宮珍本叢刊》415册首书德聚堂本（馆藏影印线索）；清刊依目录，不定刊年或版次。",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GGZBCK415_梅花易數_増補詳注六爻一撮金易數_官板大六壬神課金口訣_邵子易數_大六壬課經集.pdf",
+      "pdf_pages": 502,
+      "catalog": "https://commons.wikimedia.org/wiki/File:GGZBCK415_梅花易數_増補詳注六爻一撮金易數_官板大六壬神課金口訣_邵子易數_大六壬課經集.pdf"
+    },
+    "W": {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "edition": "文明书局本，1925",
+      "pdf_pages": 232
+    },
+    "HK1962": {
+      "source": "MH-S-2707",
+      "edition": "香港天文台《1962年公曆與農曆日期對照表》",
+      "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/1962.pdf",
+      "pdf_pages": 1
+    },
+    "HK1963": {
+      "source": "MH-S-2708",
+      "edition": "香港天文台《1963年公曆與農曆日期對照表》",
+      "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/1963.pdf",
+      "pdf_pages": 1
+    },
+    "HK1974": {
+      "source": "MH-S-2709",
+      "edition": "香港天文台《1974年公曆與農曆日期對照表》",
+      "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/1974.pdf",
+      "pdf_pages": 1
+    },
+    "HK1975": {
+      "source": "MH-S-2710",
+      "edition": "香港天文台《1975年公曆與農曆日期對照表》",
+      "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/1975.pdf",
+      "pdf_pages": 1
+    },
+    "HK1986": {
+      "source": "MH-S-2711",
+      "edition": "香港天文台《1986年公曆與農曆日期對照表》",
+      "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/1986.pdf",
+      "pdf_pages": 1
+    },
+    "HK1987": {
+      "source": "MH-S-2712",
+      "edition": "香港天文台《1987年公曆與農曆日期對照表》",
+      "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/1987.pdf",
+      "pdf_pages": 1
+    },
+    "HK1998": {
+      "source": "MH-S-2713",
+      "edition": "香港天文台《1998年公曆與農曆日期對照表》",
+      "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/1998.pdf",
+      "pdf_pages": 1
+    },
+    "HK1999": {
+      "source": "MH-S-2714",
+      "edition": "香港天文台《1999年公曆與農曆日期對照表》",
+      "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/1999.pdf",
+      "pdf_pages": 1
+    },
+    "HK2010": {
+      "source": "MH-S-2715",
+      "edition": "香港天文台《2010年公曆與農曆日期對照表》",
+      "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/2010.pdf",
+      "pdf_pages": 1
+    },
+    "HK2011": {
+      "source": "MH-S-2716",
+      "edition": "香港天文台《2011年公曆與農曆日期對照表》",
+      "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/2011.pdf",
+      "pdf_pages": 1
+    },
+    "HK2022": {
+      "source": "MH-S-2717",
+      "edition": "香港天文台《2022年公曆與農曆日期對照表》",
+      "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/2022.pdf",
+      "pdf_pages": 1
+    },
+    "HK2023": {
+      "source": "MH-S-2718",
+      "edition": "香港天文台《2023年公曆與農曆日期對照表》",
+      "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/2023.pdf",
+      "pdf_pages": 1
+    }
+  },
+  "views": [
+    {
+      "witness": "HK1962",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn599378951view0",
+      "scope": "壬寅，12月27日十二月初一。12月7日大雪。",
+      "coverage": "new_page",
+      "text_receipt": "turn524176981view0",
+      "verification": "主读图和抽取文字"
+    },
+    {
+      "witness": "HK1963",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn819577892view0",
+      "scope": "1月1日初六，1月6日小寒，2月4日立春。",
+      "coverage": "new_page",
+      "text_receipt": "turn524176981view1",
+      "verification": "主读抽取文字及协同核原表图"
+    },
+    {
+      "witness": "HK1974",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn375131878view0",
+      "scope": "甲寅，12月14日十一月初一。12月7日大雪。",
+      "coverage": "new_page",
+      "text_receipt": "turn524176981view2",
+      "verification": "主读抽取文字及协同核原表图"
+    },
+    {
+      "witness": "HK1975",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn254626638view0",
+      "scope": "1月12日十二月初一，1月6日小寒，2月4日立春。",
+      "coverage": "new_page",
+      "text_receipt": "turn351432965view0",
+      "verification": "主读图和抽取文字"
+    },
+    {
+      "witness": "HK1986",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn120355979view0",
+      "scope": "丙寅，12月31日十二月初一。12月7日大雪。",
+      "coverage": "new_page",
+      "text_receipt": "turn351432965view1",
+      "verification": "主读抽取文字及协同核原表图"
+    },
+    {
+      "witness": "HK1987",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn120355979view1",
+      "scope": "1月1日初二，1月6日小寒，2月4日立春。",
+      "coverage": "new_page",
+      "text_receipt": "turn351432965view2",
+      "verification": "主读抽取文字及协同核原表图"
+    },
+    {
+      "witness": "HK1998",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn768677854view0",
+      "scope": "戊寅，12月19日十一月初一。12月7日大雪。",
+      "coverage": "new_page",
+      "text_receipt": "turn586961350view0",
+      "verification": "主读抽取文字及协同核原表图"
+    },
+    {
+      "witness": "HK1999",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn768677854view1",
+      "scope": "1月17日十二月初一，1月6日小寒，2月4日立春。",
+      "coverage": "new_page",
+      "text_receipt": "turn586961350view1",
+      "verification": "主读抽取文字及协同核原表图"
+    },
+    {
+      "witness": "HK2010",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn819577892view1",
+      "scope": "庚寅，12月6日十一月初一。12月7日大雪。",
+      "coverage": "new_page",
+      "text_receipt": "turn586961350view2",
+      "verification": "主读抽取文字及协同核原表图"
+    },
+    {
+      "witness": "HK2011",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn819577892view2",
+      "scope": "1月4日十二月初一，1月6日小寒，2月4日立春。",
+      "coverage": "new_page",
+      "text_receipt": "turn504173259view0",
+      "verification": "主读抽取文字及协同核原表图"
+    },
+    {
+      "witness": "HK2022",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn375131878view2",
+      "scope": "壬寅，12月23日十二月初一。12月7日大雪。",
+      "coverage": "new_page",
+      "text_receipt": "turn504173259view1",
+      "verification": "主读抽取文字及协同核原表图"
+    },
+    {
+      "witness": "HK2023",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn537459418view0",
+      "scope": "1月5日十四、小寒，2月4日立春。",
+      "coverage": "new_page",
+      "text_receipt": "turn504173259view2",
+      "verification": "主读抽取文字及协同核原表图"
+    },
+    {
+      "witness": "D",
+      "pdf_page": 39,
+      "zero_based": 38,
+      "receipt": "turn423720316view0",
+      "scope": "上卷二三十三至下三十四，起卦加数、三姓和田宅初段。",
+      "coverage": "reuse_B1090",
+      "preview_width": 960,
+      "prior": "B1090"
+    },
+    {
+      "witness": "D",
+      "pdf_page": 40,
+      "zero_based": 39,
+      "receipt": "turn289749374view0",
+      "scope": "上三十五至下三十六，意与益对形，王宅二十二、韩宅三十一，器物年数。",
+      "coverage": "reuse_B1090",
+      "preview_width": 960,
+      "prior": "B1090"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 96,
+      "zero_based": 95,
+      "receipt": "turn666496874view0",
+      "scope": "田宅水生木、火无气与木体近春。",
+      "coverage": "reuse_B1092",
+      "prior": "B1092"
+    },
+    {
+      "witness": "D",
+      "pdf_page": 34,
+      "zero_based": 33,
+      "receipt": "turn253663931view0",
+      "scope": "上、下廿三至廿四，时令之应分跨页栏及方卦。",
+      "coverage": "reuse_B1093",
+      "preview_width": 960,
+      "prior": "B1093"
+    }
+  ],
+  "entries": [
+    {
+      "id": "MH-LEX-0070",
+      "term": "寅年十二月初一日午時（历日对照）",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "D39–40",
+        "W96",
+        "HK1962–63、1974–75、1986–87、1998–99、2010–11、2022–23"
+      ],
+      "context": "起屋例给出年支、月日序数及时支。",
+      "grammar": "寅限年支；初一给出日序，未指明干支日。午为支序七，未列分钟及地点。",
+      "preferred": "至少在六个现代同名对照日，月、日序相同而小寒前后与日支可异。",
+      "alternatives": [
+        "固定历表序数，另用交节取月支。",
+        "把节月序数也送入上卦，为竞争假设。"
+      ],
+      "impact": "即使支年、历月、日期序数及时支足以复算卦，也不能由该卦唯一恢复所处节月或日支。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-2706",
+        "MH-S-0004",
+        "MH-S-2707",
+        "MH-S-2708",
+        "MH-S-2709",
+        "MH-S-2710",
+        "MH-S-2711",
+        "MH-S-2712",
+        "MH-S-2713",
+        "MH-S-2714",
+        "MH-S-2715",
+        "MH-S-2716",
+        "MH-S-2717",
+        "MH-S-2718",
+        "MH-S-2719",
+        "MH-S-2720",
+        "MH-S-2721"
+      ],
+      "limit": "这些现代日期仅作判别输入的反例，无一认作原案。"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0066": "B1094 六个寅年按香港历表十二月初一，四次小寒前、两次后。即使同为壬寅，日支还会不同。对照未裁古历。",
+    "MH-Q-0064": "B1094 取名义午七，不定现代钟点对应。月序十二保留和按节改月是两条操作，分别核三宅。",
+    "MH-Q-0067": "B1094 2011-01-04、2022-12-23按节取子则水旺，示例日支未、戌均使水衰。未判月日优先。",
+    "MH-Q-0027": "B1094 只改当令依据不改三宅原卦；又把十一写进月数才改变四次小寒前的盘。不能由同盘反推换月习惯。",
+    "MH-Q-0045": "B1094 同年支名义日期六例的三宅算式全同。只在把小寒前按十一取数的备选中发生变化，不能据此定原年。"
+  },
+  "source_updates": {
+    "MH-S-2706": "复用D39–40起造、D34月日支气。",
+    "MH-S-0004": "复用W96田宅日期与断语，未增原页。"
+  },
+  "ledger": {
+    "new_sources": 15,
+    "updated_sources": 2,
+    "new_questions": 0,
+    "updated_questions": 5,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 12,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2721,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "六次寅年无跳年",
+    "历表及跨年范围",
+    "大雪小寒立春各界",
+    "日支两锚",
+    "两种日数计算",
+    "六次名义三宅盘",
+    "两处月日相反",
+    "新来源绑定",
+    "非效验"
+  ]
+}

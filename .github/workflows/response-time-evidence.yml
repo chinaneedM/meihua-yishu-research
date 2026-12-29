@@ -113,3 +113,5 @@ jobs:
         run: python3 scripts/audit-seasonal-conflicts-b1092.py
       - name: Check B1093 branch month and day scope
         run: python3 scripts/audit-month-day-b1093.py
+      - name: Check B1094 tiger year civil and solar month controls
+        run: python3 scripts/audit-tiger-calendar-b1094.py
