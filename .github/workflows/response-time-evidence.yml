@@ -129,3 +129,5 @@ jobs:
         run: python3 scripts/audit-meiji-shanghai-b1100.py
       - name: Check B1101 1890 principal terms and civil date boundaries
         run: python3 scripts/audit-principal-terms-b1101.py
+      - name: Check B1102 night zi and quarter hour labels
+        run: python3 scripts/audit-night-zi-b1102.py

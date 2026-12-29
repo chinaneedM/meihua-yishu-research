@@ -1,0 +1,461 @@
+{
+  "schema": "MH-NIGHT-ZI-AND-MINUTES-IN-TWO-ALMANACS-V1",
+  "batch": "B1102",
+  "date": "2026-12-29",
+  "parent_batch": "B1101",
+  "title": "夜子落在哪一天，省掉的分还能找回吗",
+  "baseline": {
+    "head": "083fbbf2319e964a340f9341386a7640fc121309",
+    "tree": "69543a2d3bcacb99a39f4558e33f97d1f7af7cae",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52454775869,
+    "recovery_job": 162269199172,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1102 李慈铭日记两处月末夜子与附历同日同刻，雨水余十三分能区分省分和就近取刻。乾隆谷雨两地差24分跨日，同取子一仍有两套日数。",
+  "next": "B1103 对附历光绪十六年整页检验省分假说。逐格核日期、干支、初正与二十四气，分列次年立春、小寒疑字。对照年暦与固定数表，量化哪些差异会换时支及动爻，保留四P0，软件冻结。",
+  "prior": [
+    "docs/ALMANAC-MIDNIGHT-LOCAL-DATE-B248.json",
+    "docs/PRINCIPAL-TERMS-AND-TWO-LEAP-MONTH-LABELS-B1101.json"
+  ],
+  "work_package": "以同一节气不同层次的题注，检验夜子的时段及系日，给整刻表的精度设界。",
+  "appendix_scope": {
+    "pages_checked_by_collaborator": [
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169
+    ],
+    "method": "同一PDF本地逐页渲染协查，未逐页保留公开图像回执，单列不算图验新增。",
+    "sha256": "71402a780b0351b54edf121a51bc4a4a4ce5896496c35b954563ee06f1a6f620",
+    "bytes": 7126096,
+    "summary": "刊二至六由月令、起运、小运诸条至起八字訣終。刊七起嘉庆十七年。核读范围未见取整明文，不能证明全书绝无说明。"
+  },
+  "literal_labels": [
+    [
+      170,
+      "初七丁巳",
+      "夜子初刻",
+      "驚蟄"
+    ],
+    [
+      170,
+      "廿三癸酉",
+      "子正三刻",
+      "春分"
+    ],
+    [
+      174,
+      "初六癸丑",
+      "夜子三刻",
+      "雨水"
+    ],
+    [
+      174,
+      "廿三己卯",
+      "夜子一刻",
+      "立夏"
+    ],
+    [
+      244,
+      "廿九庚午",
+      "夜子二刻",
+      "雨水"
+    ],
+    [
+      244,
+      "三十庚子",
+      "夜子一刻",
+      "春分"
+    ]
+  ],
+  "q64": {
+    "reference": "甲申歲各省節氣時刻。格内自右为日期、时刻、分。盛京而下按经度列序，省城各定。",
+    "quarter_minutes": 15,
+    "controls": [
+      [
+        "立春",
+        "未初三刻五分",
+        "未正初刻十四分"
+      ],
+      [
+        "雨水",
+        "巳正初刻十分",
+        "巳正二刻四分"
+      ],
+      [
+        "清明",
+        "申初二刻四分",
+        "申初三刻十三分"
+      ]
+    ],
+    "held_out": [
+      "穀雨",
+      [
+        3,
+        19,
+        "夜子初二刻九分"
+      ],
+      [
+        3,
+        20,
+        "子正初刻三分"
+      ]
+    ],
+    "predicted_quarter": 2,
+    "places": [
+      "盛京",
+      "三姓"
+    ],
+    "cast_fixed_year_month_hour": [
+      9,
+      3,
+      1
+    ],
+    "printed_date": [
+      [
+        7,
+        8,
+        2
+      ],
+      [
+        8,
+        1,
+        3
+      ]
+    ],
+    "zi_start": [
+      [
+        8,
+        1,
+        3
+      ],
+      [
+        8,
+        1,
+        3
+      ]
+    ]
+  },
+  "diary": [
+    {
+      "term": "雨水",
+      "page": 22,
+      "date": [
+        1,
+        29,
+        "庚午"
+      ],
+      "reading": "二十九日庚午小盡夜子初二刻十三分雨水正月中",
+      "residue": 13,
+      "secure": true,
+      "mark": [
+        23,
+        30
+      ],
+      "floor": true,
+      "nearest": false
+    },
+    {
+      "term": "春分",
+      "page": 55,
+      "date": [
+        2,
+        30,
+        "庚子"
+      ],
+      "reading": "三十日庚子……夜子初一刻七分春分二月中",
+      "residue": 7,
+      "secure": false,
+      "mark": [
+        23,
+        15
+      ],
+      "floor": true,
+      "nearest": true
+    }
+  ],
+  "boundary": "同年同事可对读，来源关系未证，分值不当实测。省分、就近只在假设使用同一精细时刻时比较，整点仅作时段参照；节气表不决定梅花换日。",
+  "witnesses": {
+    "ZYF": {
+      "source": "MH-S-2769",
+      "edition": "《子平真詮》合刊附《新增萬年書》，NLC416-11jh010455-35296",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/NLC416-11jh010455-35296_子平真詮.pdf",
+      "pdf_pages": 287
+    },
+    "Q64": {
+      "source": "MH-S-0104",
+      "edition": "《大清乾隆二十九年歲次甲申時憲書》國圖06349",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/NCL-06349_大清乾隆二十九年歲次甲申時憲書.pdf",
+      "pdf_pages": 43
+    },
+    "LCM": {
+      "source": "MH-S-2778",
+      "edition": "李慈銘《荀學齋日記》後甲集之下，1988北京燕山出版社影印，SSID-12529229",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/SSID-12529229_荀學齋日記_2_後甲集下.pdf",
+      "pdf_pages": 202,
+      "catalog": "https://ci.nii.ac.jp/ncid/BA65010546",
+      "catalog_check": "turn917605005view1",
+      "scan_information": "turn917605005view0"
+    }
+  },
+  "views": [
+    {
+      "witness": "Q64",
+      "pdf_page": 6,
+      "zero_based": 5,
+      "receipt": "turn588504391view0",
+      "scope": "甲申歲各省節氣時刻，盛京、三姓。立春、雨水、清明及穀雨四列。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "Q64",
+      "pdf_page": 11,
+      "zero_based": 10,
+      "receipt": "turn588504391view1",
+      "scope": "右節氣有諸方不同之故，末栏每十五分為一刻各省俱依省城所定。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "ZYF",
+      "pdf_page": 244,
+      "zero_based": 243,
+      "receipt": "turn738785931view0",
+      "scope": "光绪十六年两处夜子，印八十五。",
+      "coverage": "reuse_B1101",
+      "verification": "主读原页，协同复核",
+      "prior": "B1101"
+    },
+    {
+      "witness": "ZYF",
+      "pdf_page": 158,
+      "zero_based": 157,
+      "receipt": "turn790777773view0",
+      "scope": "《偉人星命錄》三十六",
+      "coverage": "new_page",
+      "verification": "协同复核原图"
+    },
+    {
+      "witness": "ZYF",
+      "pdf_page": 159,
+      "zero_based": 158,
+      "receipt": "turn790777773view1",
+      "scope": "附编另起题页，乙丑仲秋，山陰隴西山人校正",
+      "coverage": "new_page",
+      "verification": "协同复核原图"
+    },
+    {
+      "witness": "ZYF",
+      "pdf_page": 160,
+      "zero_based": 159,
+      "receipt": "turn404682086view0",
+      "scope": "刊一，起八字訣",
+      "coverage": "new_page",
+      "verification": "协同复核原图"
+    },
+    {
+      "witness": "ZYF",
+      "pdf_page": 170,
+      "zero_based": 169,
+      "receipt": "turn898754745view0",
+      "scope": "刊十一，嘉庆二十一。惊蛰夜子初刻，春分子正三刻。",
+      "coverage": "new_page",
+      "verification": "协同复核原图"
+    },
+    {
+      "witness": "ZYF",
+      "pdf_page": 171,
+      "zero_based": 170,
+      "receipt": "turn679705511view0",
+      "scope": "刊十二，夜子初刻小雪",
+      "coverage": "new_page",
+      "verification": "协同复核原图"
+    },
+    {
+      "witness": "ZYF",
+      "pdf_page": 174,
+      "zero_based": 173,
+      "receipt": "turn342252887view1",
+      "scope": "刊十五，嘉庆二十五年正月雨水、三月立夏。",
+      "coverage": "new_page",
+      "verification": "主读、协同"
+    },
+    {
+      "witness": "ZYF",
+      "pdf_page": 285,
+      "zero_based": 284,
+      "receipt": "turn211819395view1",
+      "scope": "一二六，民国二十年末表",
+      "coverage": "new_page",
+      "verification": "协同复核原图"
+    },
+    {
+      "witness": "ZYF",
+      "pdf_page": 286,
+      "zero_based": 285,
+      "receipt": "turn415218756view0",
+      "scope": "版记",
+      "coverage": "new_page",
+      "verification": "协同复核原图"
+    },
+    {
+      "witness": "ZYF",
+      "pdf_page": 287,
+      "zero_based": 286,
+      "receipt": "turn415218756view1",
+      "scope": "空尾",
+      "coverage": "new_page",
+      "verification": "协同复核原图"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 1,
+      "zero_based": 0,
+      "receipt": "turn874149365view0",
+      "scope": "外签郇學齋日記後甲集之上，与内题相异",
+      "coverage": "new_page",
+      "verification": "协同核图，主读据页位及回执分列"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 3,
+      "zero_based": 2,
+      "receipt": "turn710393131view0",
+      "scope": "内题後甲集之下",
+      "coverage": "new_page",
+      "verification": "协同核图，主读据页位及回执分列"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 5,
+      "zero_based": 4,
+      "receipt": "turn710393131view2",
+      "scope": "正文荀學齋日記後甲集之下，光緒十有六年庚寅春正月十五日丙辰",
+      "coverage": "new_page",
+      "verification": "协同核图，主读据页位及回执分列"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 22,
+      "zero_based": 21,
+      "receipt": "turn853762549view0",
+      "scope": "正月廿九庚午小尽，雨水时刻。",
+      "coverage": "new_page",
+      "verification": "主读与协同，协同另据turn710393131view3"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 25,
+      "zero_based": 24,
+      "receipt": "turn293540142view0",
+      "scope": "二月辛未朔",
+      "coverage": "new_page",
+      "verification": "协同核图，主读据页位及回执分列"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 52,
+      "zero_based": 51,
+      "receipt": "turn598292081view0",
+      "scope": "右一二十七日丁酉，七的同手字形。",
+      "coverage": "new_page",
+      "verification": "主读、协同"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 54,
+      "zero_based": 53,
+      "receipt": "turn293540142view1",
+      "scope": "二十九日己亥",
+      "coverage": "new_page",
+      "verification": "协同核图，主读据页位及回执分列"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 55,
+      "zero_based": 54,
+      "receipt": "turn468414626view0",
+      "scope": "三十日庚子，右六夜子初一刻七分春分二月中，七暂读。",
+      "coverage": "new_page",
+      "verification": "主读、协同"
+    },
+    {
+      "witness": "LCM",
+      "pdf_page": 57,
+      "zero_based": 56,
+      "receipt": "turn562138550view1",
+      "scope": "閏月辛丑朔",
+      "coverage": "new_page",
+      "verification": "协同核图，主读据页位及回执分列"
+    }
+  ],
+  "entries": [
+    {
+      "id": "MH-LEX-0079",
+      "term": "夜子初二刻／夜子二刻",
+      "system": "梅花易数",
+      "work": "《時憲書》各省表、《荀學齋日記》及附《新增萬年書》",
+      "anchors": [
+        "Q64 6、11",
+        "LCM 22、55",
+        "ZYF 170、174、244"
+      ],
+      "context": "经度分行的节气表、当日所记节气和后出按年排表，三类语境分开。",
+      "grammar": "夜子｜初｜二刻｜十三分。初标时辰的前半，与子正的正相对。初刻的初另指这半时辰的首刻。",
+      "preferred": "当组夜子二刻可与夜子初二刻对读；在日记两例仍系本日。",
+      "alternatives": [
+        "把夜子当子正后，或把初二连读为某月初二，均难容同格的月日及另一地的子正。",
+        "特定术法可另约子初换日，仍须另有取数证据。"
+      ],
+      "impact": "同属子时的两地可能用异日数。只看子一不能定月日。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-0104",
+        "MH-S-2769",
+        "MH-S-2778"
+      ],
+      "limit": "从日记节气题注到占时实务缺桥；也不由删初、删分推定两书承袭。"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0064": "B1102 同为子一，以两地节气表所印日期取数，得7/8/2与8/1/3，允许另行子初换日则两输入合流。",
+    "MH-Q-0065": "B1102 古表每刻十五分，初、正与初刻分层。日记月末两处夜子和附表对应，未由清代倒推宋代时制。",
+    "MH-Q-0066": "B1102 乾隆各省表三组日内差均24分，另一组跨日。光绪日记两处月末夜子仍系当日。分隔节气属日、日记系日和起卦日。"
+  },
+  "source_updates": {
+    "MH-S-0104": "复核B248未定的穀雨刻分。三组不跨日时刻差支持盛京夜子初二刻九分、三姓子正初刻三分。",
+    "MH-S-2769": "界定附编，核夜子初、一、二、三刻及子正三刻。印八十五与当年日记配对，不认定附编的分值处理通例。"
+  },
+  "ledger": {
+    "new_sources": 1,
+    "updated_sources": 2,
+    "new_questions": 0,
+    "updated_questions": 3,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 18,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2778,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "分署题、卷、实页与书签",
+    "初正与刻序辨析",
+    "三组旁证独立反推淡字",
+    "跨日与同支取数",
+    "月末日序复核",
+    "省分与近刻辨识",
+    "保留分字不确定时的结论"
+  ]
+}
