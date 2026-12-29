@@ -2564,9 +2564,12 @@
     "scripts/audit-added-numbers-b1091.py",
     "docs/PHILOLOGY-SEASONS-AND-FOUR-EARTH-MONTHS-B1092.json",
     "docs/batches/B1092-PHILOLOGY-SEASONS-AND-FOUR-EARTH-MONTHS.md",
-    "scripts/audit-seasonal-conflicts-b1092.py"
+    "scripts/audit-seasonal-conflicts-b1092.py",
+    "docs/PHILOLOGY-MONTH-DAY-AND-DIRECTION-B1093.json",
+    "docs/batches/B1093-PHILOLOGY-MONTH-DAY-AND-DIRECTION.md",
+    "scripts/audit-month-day-b1093.py"
   ],
-  "next": "B1092 四本27页位，德聚堂卷一7页新增。震时序D与韩一春三月，文明春二月。按名义月将整季与土月优先分开，96格中22格标签有别，只有三月艮坤、十二月坎直接旺衰反转。两花无对应反转卦，田宅有坎却只明生体。增4词至65，未裁月界与土用。 B1093 由D25体用总诀小字向同书时令之应和衰旺论复核。校文明卷二6的夏艮兑、末坎或坎艮与检索录文，核韩二8、38–39、46–47及K27，重点比较月日与月、衰与无气、当令与所应之月。找能限制B1092三格翻转的明示语，再处理可回流的历法旁证。四P0保留，软件冻结。",
+  "next": "B1093 三篇分校，15页位含德聚堂新增3页。文明总诀书影夏艮兑、末坎，检索层夏坎兑、末坎艮。时令篇在已知支属下明确土旺水衰。月、日分别取支的144组合中56组有旺衰相反的经卦，方位另题。增4词至69，未授权单一权重。 B1094 以寅年十二月初一午时和三宅原加数作现代同名日期对照。按1962至2022每十二年连续检查香港天文台公农历原表，核小寒、立春及可得日干支。比较起卦月数不变而节月不同、支日另变，避免挑年。限现代历书反例，不能冒充宋代复原或原案年份。后续回流梅花判例。四P0与软件冻结保留。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2652,16 +2655,16 @@
     }
   },
   "last_batch": {
-    "id": "B1092",
-    "kind": "philology_seasons_and_four_earth_months",
-    "public_audit": "docs/PHILOLOGY-SEASONS-AND-FOUR-EARTH-MONTHS-B1092.json",
+    "id": "B1093",
+    "kind": "philology_month_day_and_direction",
+    "public_audit": "docs/PHILOLOGY-MONTH-DAY-AND-DIRECTION-B1093.json",
     "new_sources": 0,
     "updated_sources": 4,
     "new_questions": 0,
     "updated_questions": 5,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 7,
+    "new_page_coverage": 3,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
@@ -2670,8 +2673,8 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 9,
-    "ci": "Exact push, annual label comparisons and six-slot recomputation."
+    "validation_checks": 8,
+    "ci": "Exact push and branch-scope regression checks with all ordered pairs."
   },
   "execution_policy": {
     "version": "R1",
@@ -4551,6 +4554,12 @@
         "audit": "docs/PHILOLOGY-SEASONS-AND-FOUR-EARTH-MONTHS-B1092.json",
         "active_sha256": "04072b4a49ba84010e548ccf3f1c2a14e2db66b93d5948bcb5ae02b36b01198d",
         "audit_sha256": "62155712148abe29bea53db40ec8516247f84acc65ddc5ff0d66efd88d0a2524"
+      },
+      {
+        "batch": "B1093",
+        "audit": "docs/PHILOLOGY-MONTH-DAY-AND-DIRECTION-B1093.json",
+        "active_sha256": "c7b59244d537685571ab99ef941c54c95d3d68c7eb8f6af0dc68ad1c2205dded",
+        "audit_sha256": "d170771a13b198f39f6c3dd24804be34d9847f159401c0503949a8cefd786913"
       }
     ]
   },
@@ -4607,5 +4616,6 @@
   "progress_B1089": "B1089 四本17页位，德聚堂13新入。D9和韩一39写树木初置，文明20和庆应10初植。动物置买与器物置成分条。观梅、牡丹、枯枝三案所问与取数分开。384种上下卦和动爻中192种两式都能给出，其中144种的候选时支不交，48种有共同支。三案均属不交，未定实际计时点。增4词到53。",
   "progress_B1090": "B1090 复核三本11页，D39新增。德聚堂韩姓二十一，D40得后近意，计算释益；韩藏三十一画保留。只用王四田六和两宅变卦，在同参假设下已可定日期和模24余16、时序7，韩宅变中孚限定加数模24余21。只用三宅断年并套六卦和则余两解。增4词至57。未改底文、未验效。",
   "progress_B1091": "B1091 复读四组五文件20页位，德聚堂第1页新入。枕破、授书、置椅取时及椅底期限分开。克应诀起卦加数与卦成后审全卦分步。加数示意四路，经6912组与三种缺字段反查，同盘不证加数出处。增4词至61，未发现器物原例数值或独立占验。",
-  "progress_B1092": "B1092 四本27页位，德聚堂卷一7页新增。震时序D与韩一春三月，文明春二月。按名义月将整季与土月优先分开，96格中22格标签有别，只有三月艮坤、十二月坎直接旺衰反转。两花无对应反转卦，田宅有坎却只明生体。增4词至65，未裁月界与土用。"
+  "progress_B1092": "B1092 四本27页位，德聚堂卷一7页新增。震时序D与韩一春三月，文明春二月。按名义月将整季与土月优先分开，96格中22格标签有别，只有三月艮坤、十二月坎直接旺衰反转。两花无对应反转卦，田宅有坎却只明生体。增4词至65，未裁月界与土用。",
+  "progress_B1093": "B1093 三篇分校，15页位含德聚堂新增3页。文明总诀书影夏艮兑、末坎，检索层夏坎兑、末坎艮。时令篇在已知支属下明确土旺水衰。月、日分别取支的144组合中56组有旺衰相反的经卦，方位另题。增4词至69，未授权单一权重。"
 }

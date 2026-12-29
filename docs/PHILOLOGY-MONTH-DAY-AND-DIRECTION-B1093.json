@@ -1,0 +1,427 @@
+{
+  "schema": "MH-PHILOLOGY-MONTH-DAY-AND-DIRECTION-V1",
+  "batch": "B1093",
+  "date": "2026-12-29",
+  "parent_batch": "B1092",
+  "title": "月日值之与来方，时令旺衰的适用范围",
+  "baseline": {
+    "head": "4525367b6eed1473bb168f9fd89d6fed4e1f6019",
+    "tree": "00736c093524725cbccdc9b76743895f6ca19704",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52448540980,
+    "recovery_job": 162248667957,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1093 三篇分校，15页位含德聚堂新增3页。文明总诀书影夏艮兑、末坎，检索层夏坎兑、末坎艮。时令篇在已知支属下明确土旺水衰。月、日分别取支的144组合中56组有旺衰相反的经卦，方位另题。增4词至69，未授权单一权重。",
+  "next": "B1094 以寅年十二月初一午时和三宅原加数作现代同名日期对照。按1962至2022每十二年连续检查香港天文台公农历原表，核小寒、立春及可得日干支。比较起卦月数不变而节月不同、支日另变，避免挑年。限现代历书反例，不能冒充宋代复原或原案年份。后续回流梅花判例。四P0与软件冻结保留。",
+  "prior": [
+    "docs/HISTORICAL-CASE-MONTH-DISCRIMINATION-B207.json",
+    "docs/STRENGTH-REFERENCE-AND-RESPONSE-CONDITIONS-B210.json",
+    "docs/CASTING-MONTH-AND-STRENGTH-FACTORIAL-B253.json",
+    "docs/SEASONAL-STATE-AND-PARTY-COLLATION-B652.json",
+    "docs/SUMMER-DECLINE-AND-FOUR-COLUMN-COLLATION-B653.json",
+    "docs/KOREAN-CASTING-SEASON-AND-TIMING-B964.json",
+    "docs/PHILOLOGY-THREE-HOUSES-AND-CHANGED-HEXAGRAMS-B1090.json",
+    "docs/PHILOLOGY-SEASONS-AND-FOUR-EARTH-MONTHS-B1092.json"
+  ],
+  "work_package": "用时令篇限制三处可能反转，不把按支可判误写成已定月历。复核文字检索对照原页。",
+  "access": "D25、34、37与H2目标页由主读和协同分读。W60、84、85、90用原PDF，W60检索层另核。前批三页引用见标记。未验全书全部异文。",
+  "parallel": {
+    "W60": {
+      "page": [
+        "艮兌",
+        "坎"
+      ],
+      "index": [
+        "坎兌",
+        "坎艮"
+      ],
+      "locator": "turn652969964view0 L1346，同一文明PDF检索显示。生成方式不明，非新版本。"
+    },
+    "D25": {
+      "status": "unclear",
+      "summer": "夏后墨团，一字位较稳，不补乾兑",
+      "end": "坎下临版框疑有墨字，作坎□待核。"
+    },
+    "D34": "上末接下首，土支末字形近木，不据此更改四支，末字释未据D6、W84及韩二38。五个则句齐。",
+    "D37": "衰列夏乾兑、冬离、四季之月坎。此处篇首为既明生克，卦气旺在凡占卜体卦宜盛下。",
+    "counterparts": "W13、90，H2:47，K27夏乾兑。H2:8小字不作唯一依据。K27衰处未重写月。"
+  },
+  "order": [
+    [
+      "寅卯",
+      "木",
+      "土"
+    ],
+    [
+      "巳午",
+      "火",
+      "金"
+    ],
+    [
+      "申酉",
+      "金",
+      "木"
+    ],
+    [
+      "亥子",
+      "水",
+      "火"
+    ],
+    [
+      "辰戌丑未",
+      "土",
+      "水"
+    ]
+  ],
+  "diagnostic": {
+    "assumption": "月日各自套同一支组，只为比较两个参照的差异，未定月日作合取、分取或先后。每组第一列为支，第二、三列为旺和衰。",
+    "branch_pairs": {
+      "opposite": 56,
+      "same": 32,
+      "different_no_opposite": 56
+    },
+    "trigram_conflicts": {
+      "0": 88,
+      "1": 24,
+      "2": 32
+    },
+    "controls": [
+      [
+        "丑",
+        "亥",
+        "水",
+        "衰旺"
+      ],
+      [
+        "子",
+        "未",
+        "水",
+        "旺衰"
+      ],
+      [
+        "辰",
+        "辰",
+        "土",
+        "旺旺"
+      ],
+      [
+        "丑",
+        "卯",
+        "水",
+        "衰缺"
+      ]
+    ],
+    "spatial": "W85、D34下与韩二39水自坎、坤艮来分旺与衰。缺只表示该条没列，方位判断与月、日暂不合成。",
+    "limits": "等数遍历不代表实际历法概率。对于未给日支和月份基准的占例，暂保留候选。"
+  },
+  "witnesses": {
+    "D": {
+      "source": "MH-S-2706",
+      "edition": "《故宮珍本叢刊》415册首书德聚堂本（馆藏影印线索）；清刊依目录，不定刊年或版次。",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GGZBCK415_梅花易數_増補詳注六爻一撮金易數_官板大六壬神課金口訣_邵子易數_大六壬課經集.pdf",
+      "pdf_pages": 502,
+      "catalog": "https://commons.wikimedia.org/wiki/File:GGZBCK415_梅花易數_増補詳注六爻一撮金易數_官板大六壬神課金口訣_邵子易數_大六壬課經集.pdf"
+    },
+    "W": {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "edition": "文明书局本，1925",
+      "pdf_pages": 232
+    },
+    "H2": {
+      "source": "MH-S-0127",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/CNTS-00047981941_2_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D(%E5%AE%8B)_%E8%91%97.pdf",
+      "pdf_pages": 107,
+      "edition": "韩国国立中央图书馆藏 CNTS-00047981941 第二文件，与H1同馆藏分册。抄年未裁。"
+    },
+    "K": {
+      "source": "MH-S-0036",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "edition": "庆应义塾藏写本；馆目鉴定室町后期写，序纪景泰甲戌，不由此定本文起源",
+      "pdf_pages": 41
+    }
+  },
+  "views": [
+    {
+      "witness": "D",
+      "pdf_page": 25,
+      "zero_based": 24,
+      "receipt": "turn845311361view0",
+      "scope": "上五，体用总诀双行小字。",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "D",
+      "pdf_page": 34,
+      "zero_based": 33,
+      "receipt": "turn253663931view0",
+      "scope": "上、下廿三至廿四，时令之应分跨页栏及方卦。",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "D",
+      "pdf_page": 37,
+      "zero_based": 36,
+      "receipt": "turn861856616view0",
+      "scope": "上廿九，衰旺论。",
+      "coverage": "new_page",
+      "preview_width": 960
+    },
+    {
+      "witness": "W",
+      "pdf_page": 60,
+      "zero_based": 59,
+      "receipt": "turn902356773view0",
+      "scope": "卷二六总诀，实物字形。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 84,
+      "zero_based": 83,
+      "receipt": "turn393600506view0",
+      "scope": "卷二三十，时令月日及五组关系。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 85,
+      "zero_based": 84,
+      "receipt": "turn617575529view0",
+      "scope": "卷二三十一，宜与方卦。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 90,
+      "zero_based": 89,
+      "receipt": "turn218863675view0",
+      "scope": "卷二三十六，衰旺论。",
+      "coverage": "re-read_existing"
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 8,
+      "zero_based": 7,
+      "receipt": "turn163398589view0",
+      "scope": "总诀小字，谨慎判读。",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 38,
+      "zero_based": 37,
+      "receipt": "turn421128430view0",
+      "scope": "时令月日五组、接生体。",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 39,
+      "zero_based": 38,
+      "receipt": "turn604641210view0",
+      "scope": "接前页、方卦之应。",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 46,
+      "zero_based": 45,
+      "receipt": "turn312704938view0",
+      "scope": "前段生克及页末衰旺论题。",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 47,
+      "zero_based": 46,
+      "receipt": "turn880970975view0",
+      "scope": "衰旺论两见四季之月。",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "D",
+      "pdf_page": 6,
+      "zero_based": 5,
+      "receipt": "turn651300482view0",
+      "scope": "下一，卦数、旺与衰，四支末小字。",
+      "coverage": "reuse_B1092",
+      "preview_width": 960,
+      "prior": "B1092"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 13,
+      "zero_based": 12,
+      "receipt": "turn438150888view0",
+      "scope": "卦气旺衰。",
+      "coverage": "reuse_B1092",
+      "prior": "B1092"
+    },
+    {
+      "witness": "K",
+      "pdf_page": 27,
+      "zero_based": 26,
+      "receipt": "turn698183697view0",
+      "scope": "四季之月坤艮、四季之坎，旁注土用。",
+      "coverage": "reuse_B1092",
+      "prior": "B1092"
+    }
+  ],
+  "entries": [
+    {
+      "id": "MH-LEX-0066",
+      "term": "夏艮兌／夏乾兌／夏坎兌",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "W13、60、90",
+        "D6、25、37",
+        "H2:8、47",
+        "K27"
+      ],
+      "context": "同一文明版本有不同的夏衰字面，检索层另异。",
+      "grammar": "W60右一栏末夏艮兌，对照同页乾兌金之乾、坤艮土之艮。检索文字L1346作夏坎兌。W13、90及韩二47、K27作乾兌。",
+      "preferred": "录文保留W60艮。就卷一、衰旺论及火旺金衰的关系，以乾为有平行支持的校读。",
+      "alternatives": [
+        "W60字面仍应留艮",
+        "检索所得坎仅记为识读差异"
+      ],
+      "impact": "录入依据分层，机器检索文字不增加版本票数。",
+      "status": "witness_variant",
+      "support": [
+        "MH-S-0004",
+        "MH-S-2706",
+        "MH-S-0127",
+        "MH-S-0036"
+      ],
+      "limit": "B653已核文明内部异文。此处补德聚堂书影、检索层与同册互勘，不另立异版。"
+    },
+    {
+      "id": "MH-LEX-0067",
+      "term": "四季之月坎／四季之坎",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "D37上",
+        "W60、90",
+        "H2:47",
+        "K27"
+      ],
+      "context": "总诀和衰旺论重现同一组时令。",
+      "grammar": "K27盛处有月、衰处四季之坎。W60末接坎是也，检索层另出现艮。W90和韩二47的两组均明写月。",
+      "preferred": "月可从平行结构理解，文本没有时仍不补作明文。",
+      "alternatives": [
+        "K旁记土用给予解释线索，不能据此定统一时段。"
+      ],
+      "impact": "末尾若误加艮，就会使艮在同一土月同时有旺、衰两条。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-2706",
+        "MH-S-0004",
+        "MH-S-0127",
+        "MH-S-0036"
+      ],
+      "limit": "W60重复识别的艮不入实物异文。土用是否限部分天数未定。"
+    },
+    {
+      "id": "MH-LEX-0068",
+      "term": "月日值之／土旺則水衰",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "D34上下",
+        "W84–85",
+        "H2:38–39"
+      ],
+      "context": "复明时令之应依次列五类月日及其所衰。",
+      "grammar": "寅卯、巳午、申酉、亥子、辰戌丑未依次接月日。五个则句分别给出旺的五行所克者衰。",
+      "preferred": "支已知并指定按该层取值时可判旺衰。辰戌丑未这组属土，由土旺得水衰。",
+      "alternatives": [
+        "按月、按日、月日并参的取舍尚待明确证据。"
+      ],
+      "impact": "分列支月和支日。原例的初一是日期序数，不足以识别该日干支。",
+      "status": "context_supported",
+      "support": [
+        "MH-S-2706",
+        "MH-S-0004",
+        "MH-S-0127"
+      ],
+      "limit": "不能由月日相邻推出谁优先，也未见此段定义支月切换时刻。"
+    },
+    {
+      "id": "MH-LEX-0069",
+      "term": "宜值／宜乘／從……來",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "D34下",
+        "W85",
+        "H2:39"
+      ],
+      "context": "时令段尾谈生体、克体之卦气，其后另题方卦。",
+      "grammar": "宜提示对何种状态有利的判断。水从坎或坤艮来另有方位条件。",
+      "preferred": "先记判定对象与关系，再分月、日和来方。",
+      "alternatives": [
+        "同一卦可有同向提示，也会在不同参照下相反。"
+      ],
+      "impact": "方位的坎旺不能自动改写时令水衰，也不取多数票。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-2706",
+        "MH-S-0004",
+        "MH-S-0127"
+      ],
+      "limit": "未获三种参照统一权重，亦无独立准确率。"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0023": "B1093 德聚堂37、韩二47、文明90衰旺论均见夏乾兑与四季之月坎，文明60同页影像艮兑、检索坎兑分开。",
+    "MH-Q-0027": "B1093 时令段以支明确土旺水衰；在使用月支且已知为丑时能定水衰，未定何时换丑，未排除另看日支。",
+    "MH-Q-0067": "B1093 月日各用五组支的示意域，144有序对里56对至少一卦旺衰相反。无明文定优先、合并或权重。",
+    "MH-Q-0042": "B1093 时令之应后另列方卦，水从坎来得旺与土月水衰能并存于不同参照。",
+    "MH-Q-0066": "B1093 寅年十二月初一不含日支，也未给绝对年。以可定位历表构造分辨对照，不能倒定古例年份。"
+  },
+  "source_updates": {
+    "MH-S-2706": "卷二第25、34、37页的总诀小字、月日及方、衰旺论。D25墨团未补。",
+    "MH-S-0127": "卷二8与38–39、46–47复核。",
+    "MH-S-0004": "卷二6、30–31、36，总诀与检索层对照。",
+    "MH-S-0036": "复用B1092第27页总诀与土用旁记。"
+  },
+  "ledger": {
+    "new_sources": 0,
+    "updated_sources": 4,
+    "new_questions": 0,
+    "updated_questions": 5,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 3,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2706,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "同页对形与检索层",
+    "德聚堂小字难辨不补",
+    "五组支与五个则句",
+    "时令方卦分题",
+    "144有序支对",
+    "逐经卦反向计数",
+    "四组对照",
+    "术语索引与来源绑定"
+  ]
+}
