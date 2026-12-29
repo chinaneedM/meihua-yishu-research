@@ -1,0 +1,500 @@
+{
+  "schema": "MH-PHILOLOGY-DAY-COUNT-AND-EVENT-SCOPE-V1",
+  "batch": "B1086",
+  "date": "2026-12-29",
+  "parent_batch": "B1085",
+  "title": "小笔墨按日计吗？日、卦、計异文与器物迟速",
+  "baseline": {
+    "head": "bb4bd04a81067e2228d41eb6ec187e957cbbae42",
+    "tree": "bfde79ecd6eb00760e1efd02dd4c5316f35fa7c3",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52443868044,
+    "recovery_job": 162233316946,
+    "recovery": "R5 PASS via matching remote CI; current task, state blob, P0 count and tree rechecked."
+  },
+  "summary": "B1086两本18个页位，韩藏二册新增68–74共7页。H2:72笔墨小者以日計之，文明114原图为日卦之，检索文字却作日計之，电子录文另有數。W前句有乎，笔墨按岁非无条件。区分物之至速与我行则速，月期与日数区别承省。新增5条共42，辞书1，6组合成对照。‘日卦’仍无确定算法，四P0、软件冻结。",
+  "next": "B1087回到起卦输入，核丈尺、尺寸分段及取爻。对读W18–19、韩一37、K8–11及先后天总论，实核《故宫珍本丛刊》415册德聚堂本书影与同册取数例，顺查其卷三笔墨与恒例。辨加时的宾语、回指与注文字级；找出原占需要记什么方能识别两读，不重复B491/583/1003/1083的单位变换或单个人工例。接续语声选句与分段输入，四P0保留，不解冻。",
+  "prior": [
+    "docs/TIMING-POSTURE-STAGE-AND-UNIT-ELIGIBILITY-B374.json",
+    "docs/TIMING-MATERIAL-DURABILITY-AND-ENDPOINT-B375.json",
+    "docs/WHOLE-HEXAGRAM-SLOT-SUM-DISCRIMINATION-B376.json",
+    "docs/DAY-HEXAGRAM-TERM-AND-RETURN-CANDIDATE-DOMAIN-B377.json",
+    "docs/WANG-HOUSE-YEARS-AND-INQUIRY-B1075.json"
+  ],
+  "work_package": "以新取得的韩藏平行段重开B377的笔墨问题，区分字、语气、计量单位与取数范围。无指名算法即保留，未重复物性枚举。",
+  "brush_variants": [
+    {
+      "layer": "H2-image",
+      "witness": "H2",
+      "receipt": "turn192248383view0",
+      "small": "以日計之可也",
+      "hu": "待校",
+      "note": "物理72页脚71，右起第二大栏。上承岁计，计下疑乎，未拿它裁问句。",
+      "specific_day_algorithm": null
+    },
+    {
+      "layer": "W-image",
+      "witness": "W",
+      "receipt": "turn137941896view0",
+      "small": "即以日卦之可也",
+      "hu": "有",
+      "note": "物理114零基113印12，右起第六大栏。首字即按通行字录。之与可间未见數，卦字与邻栏全卦、計字形可比。",
+      "specific_day_algorithm": null
+    },
+    {
+      "layer": "W-search",
+      "witness": "W",
+      "receipt": "turn889877813view0 L2093",
+      "small": "則以日計之可也",
+      "hu": "有",
+      "note": "同PDF检索抽取，与图有差，来源机制未判，禁作第二本。",
+      "specific_day_algorithm": null
+    },
+    {
+      "layer": "T3",
+      "witness": "T",
+      "receipt": "turn543219447view0 L265",
+      "small": "以日卦之數可也",
+      "hu": "无",
+      "note": "https://zh.wikisource.org/wiki/梅花易數/卷三 ，当前录文含數，不标图验。",
+      "specific_day_algorithm": null
+    }
+  ],
+  "comparison": [
+    "W98、韩二58句法完整到年数，月、日另起。W114及韩二71–72由近到又近，月字后韩本疑則，未改期。日期一支没有再写之數。",
+    "器物新置、事物之数属起卦前，卦成后全卦之数属另一层。后文生体、比和的年月为择期语法，不能与经过多少年月直接相加。",
+    "以日計之在韩二72后文人、动物的日计叙述有同页平行。没有给笔墨一例算明天数。以日为月后续行上部有缺，不据文明补韩本。",
+    "W116与韩二74万物赋另说远近与否革上下数字。不给完整动爻与总和，不用它裁定小者取数。"
+  ],
+  "access": "W114全图由检索条目打开PDF后截图，与500px缩图同一页。韩二册循Commons页码至500px缩图。H2:58/67复用不计当批新图。W二印44为物理98，三印12为物理114，避免把旧批零基页当物理页。",
+  "additional_rechecks": [
+    {
+      "receipt": "turn783538971view0",
+      "page": "W109",
+      "finding": "上批原处圈位及俱取不改"
+    },
+    {
+      "receipt": "turn783538971view1",
+      "page": "W58",
+      "finding": "牛第一次举例为用不生体"
+    },
+    {
+      "receipt": "turn783538971view2",
+      "page": "W56",
+      "finding": "应用事体及复验己身动静，行与走分别言速及愈速"
+    }
+  ],
+  "scope_limit": {
+    "tier_threshold": null,
+    "basis": "六组构造先给定两个标签，分别取本句所明示的单位与速度。第三格为由这两标签能否直接读出的具体量，均空。非自动归类，也不是断期算法。",
+    "stop": "除非取得具体笔墨实算、日卦同书定义或更早可核本，否则不裁原字、不量化久速。王力教材未作正文证据。"
+  },
+  "scope_probes": [
+    {
+      "duration": "可久",
+      "stance": "行",
+      "result": [
+        "年",
+        "速",
+        null
+      ]
+    },
+    {
+      "duration": "至速",
+      "stance": "行",
+      "result": [
+        "日",
+        "速",
+        null
+      ]
+    },
+    {
+      "duration": null,
+      "stance": "行",
+      "result": [
+        null,
+        "速",
+        null
+      ]
+    },
+    {
+      "duration": "至速",
+      "stance": "坐",
+      "result": [
+        "日",
+        "遲",
+        null
+      ]
+    },
+    {
+      "duration": "不可久",
+      "stance": "立",
+      "result": [
+        "月",
+        "半遲半速",
+        null
+      ]
+    },
+    {
+      "duration": "至速",
+      "stance": null,
+      "result": [
+        "日",
+        null,
+        null
+      ]
+    }
+  ],
+  "witnesses": {
+    "W": {
+      "source": "MH-S-0004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "edition": "文明书局本，1925",
+      "pdf_pages": 232
+    },
+    "H2": {
+      "source": "MH-S-0127",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/CNTS-00047981941_2_%E6%96%B0%E5%88%BB%E5%A2%9E%E5%AE%9A%E9%82%B5%E5%BA%B7%E7%AF%80%E5%85%88%E7%94%9F%E6%A2%85%E8%8A%B1%E8%A7%80%E6%A2%85%E6%8A%98%E5%AD%97%E6%95%B8%E5%85%A8%E9%9B%86._%E5%8D%B71-5-_%E9%82%B5%E9%9B%8D(%E5%AE%8B)_%E8%91%97.pdf",
+      "pdf_pages": 107,
+      "edition": "韩国国立中央图书馆藏 CNTS-00047981941 第二文件，与H1同馆藏分册。抄年未裁。"
+    }
+  },
+  "views": [
+    {
+      "witness": "W",
+      "pdf_page": 97,
+      "zero_based": 96,
+      "receipt": "turn162783486view0",
+      "scope": "二43 器物占",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 98,
+      "zero_based": 97,
+      "receipt": "turn162783486view1",
+      "scope": "二44 成毁、年/月/日数",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 111,
+      "zero_based": 110,
+      "receipt": "turn660260042view0",
+      "scope": "三9 内外动静",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 112,
+      "zero_based": 111,
+      "receipt": "turn162783486view2",
+      "scope": "三10 我坐行立",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 113,
+      "zero_based": 112,
+      "receipt": "turn162783486view3",
+      "scope": "三11 占卜尅應之訣前半",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 114,
+      "zero_based": 113,
+      "receipt": "turn137941896view0",
+      "scope": "三12 硯及筆墨、迟速与日期",
+      "coverage": "re-read_existing",
+      "thumbnail_receipt": "turn162783486view4"
+    },
+    {
+      "witness": "W",
+      "pdf_page": 115,
+      "zero_based": 114,
+      "receipt": "turn660260042view1",
+      "scope": "三13 萬物賦起",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "W",
+      "pdf_page": 116,
+      "zero_based": 115,
+      "receipt": "turn660260042view2",
+      "scope": "三14 远近与否革",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 57,
+      "zero_based": 56,
+      "receipt": "turn137037578view0",
+      "scope": "印56 器物占、末字體",
+      "coverage": "re-read_existing",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 58,
+      "zero_based": 57,
+      "receipt": "turn482518964view0",
+      "scope": "印57 逢克至速，卷二终",
+      "coverage": "reuse_B1085",
+      "preview_width": 500,
+      "prior": "B1085"
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 67,
+      "zero_based": 66,
+      "receipt": "turn528254515view0",
+      "scope": "印66 衰旺起",
+      "coverage": "reuse_B1085",
+      "preview_width": 500,
+      "prior": "B1085"
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 68,
+      "zero_based": 67,
+      "receipt": "turn214632213view0",
+      "scope": "印67 动静起",
+      "coverage": "new_page",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 69,
+      "zero_based": 68,
+      "receipt": "turn927423399view0",
+      "scope": "印68 我坐行立、小字",
+      "coverage": "new_page",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 70,
+      "zero_based": 69,
+      "receipt": "turn808333849view0",
+      "scope": "印69 克应起",
+      "coverage": "new_page",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 71,
+      "zero_based": 70,
+      "receipt": "turn883718306view0",
+      "scope": "印70 数理、全卦与时间单位",
+      "coverage": "new_page",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 72,
+      "zero_based": 71,
+      "receipt": "turn192248383view0",
+      "scope": "印71 笔墨小者、日计、后半污损",
+      "coverage": "new_page",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 73,
+      "zero_based": 72,
+      "receipt": "turn856999217view0",
+      "scope": "印72 万物赋起",
+      "coverage": "new_page",
+      "preview_width": 500
+    },
+    {
+      "witness": "H2",
+      "pdf_page": 74,
+      "zero_based": 73,
+      "receipt": "turn871305556view0",
+      "scope": "印73 远近、否革",
+      "coverage": "new_page",
+      "preview_width": 500
+    }
+  ],
+  "entries": [
+    {
+      "id": "MH-LEX-0038",
+      "term": "可久／不可久／至速",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "W97–98",
+        "H2:57–58",
+        "T2:L667",
+        "H2:71–72"
+      ],
+      "context": "器物占末另说成毁。H2跨页，前页末字体接下页逢克。",
+      "grammar": "前三个者字结构按器物所涉期限分类。全卦之直接修饰年数，月数、日数不重出这个定语。",
+      "preferred": "时间单位明确。对照卷三，月数承用全卦之数有平行证据，日期一支仍缺逐项等式。",
+      "alternatives": [
+        "至速可为不可久的下位特例，也可理解为并列三类。"
+      ],
+      "impact": "保留原词和条件。未给出可把任一物自动分为三档的阈值。",
+      "status": "method_limited",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0127",
+        "MH-S-0006"
+      ],
+      "limit": "不等于体逢克就必按日，不从材质或故事结局补边界。"
+    },
+    {
+      "id": "MH-LEX-0039",
+      "term": "我行／事應於速／半遲半速",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "W111–112",
+        "H2:68–69",
+        "W56",
+        "H2:3"
+      ],
+      "context": "体用动静及总诀的动静。",
+      "grammar": "我为坐行立的主体，事为应的主语。‘我’的现实身份还需现场记录。对外物之动另分层。",
+      "preferred": "行指向相对快，立在迟速之间，未在此句标日、月、年或数值分母。",
+      "alternatives": [
+        "另章可有倍减，但须独立证明所指及条件。"
+      ],
+      "impact": "不能用‘速’的字面相同把行走自动映射为按日计。",
+      "status": "context_supported",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0127"
+      ],
+      "limit": "只据这个局部句式。远程占、求问者姿态与物动不合并。"
+    },
+    {
+      "id": "MH-LEX-0040",
+      "term": "為歲計乎／為歲計",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "W114",
+        "H2:72",
+        "T3:L265",
+        "MH-S-2705"
+      ],
+      "context": "砚与笔墨比较，后句再限小者。",
+      "grammar": "W句末有乎和圈点。H2小字接缝形近乎，暂不凭缩图定字。T3现录作计后句止。",
+      "preferred": "W优先保留可否之问，可能反问，也可能设问接小者的限定。",
+      "alternatives": [
+        "按T3读成肯定的通例再附小者例外。",
+        "推测语气须另证。"
+      ],
+      "impact": "不将笔墨一概设为按年，更不能凭乎把一切笔墨的年期全部排除。",
+      "status": "open_modality",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0127",
+        "MH-S-0006",
+        "MH-S-2705"
+      ],
+      "limit": "辞典韩愈及薛福成文例只提供普通句尾语气。不能由现代标点裁古本。"
+    },
+    {
+      "id": "MH-LEX-0041",
+      "term": "以日計之／以日卦之／以日卦之數",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "H2:72",
+        "W114",
+        "W-search:L2093",
+        "T3:L265",
+        "B377"
+      ],
+      "context": "笔墨小者，旁证同页少年鸡牛等以日计。",
+      "grammar": "H2以日作方式或单位，计为动词，之为所计对象。W若读卦为动词需用例，若读日卦为名词则之下缺可确定中心词。T3名词结构完整。",
+      "preferred": "韩藏支持日计的释义。文明影印与检索层相冲，维持原字分层。",
+      "alternatives": [
+        "W可疑計、卦传写有差或有脱字。",
+        "日卦之数为特殊数源须得同书定义或对应算法。"
+      ],
+      "impact": "单位的证据增强，数源和具体天数仍不唯一。",
+      "status": "open_operand",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0127",
+        "MH-S-0006"
+      ],
+      "limit": "不据韩藏改W，不据T3补數。异书技术义与本站检索结果都不能投票。"
+    },
+    {
+      "id": "MH-LEX-0042",
+      "term": "全卦之數／全卦為日期／事端之遲速",
+      "system": "梅花易数",
+      "work": "《梅花易數》及平行文本，书影与录文据 anchors 分列",
+      "anchors": [
+        "W113–114",
+        "H2:70–72",
+        "W116",
+        "H2:74"
+      ],
+      "context": "克应条先举起卦输入，再转成卦后看体用互变，万物赋另有远近。",
+      "grammar": "年月日时及所加事物数处于起卦之前。全卦数位于卦成之后。远近为事件期限，非物理距离的量值。",
+      "preferred": "两种数分栏。年、月语句见数，日期语句见全卦，未逐项列槽。",
+      "alternatives": [
+        "可承上省数，也可仅指在全卦范围内定日。"
+      ],
+      "impact": "不从否、革的上下两个序数推出全卦只取两数相加。",
+      "status": "open_scope",
+      "support": [
+        "MH-S-0004",
+        "MH-S-0127"
+      ],
+      "limit": "三宅六数合有局部证据，不自动移到笔墨。"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0001": "B1086 韩藏第二册68–74页补定位，卷三有动静、克应、万物赋。站点检索层与实际原图分别记。",
+    "MH-Q-0045": "B1086 H2印71小笔墨以日计之，W印12近即以日卦之可也，T3日卦之数。单位与数源分离。W句末乎保留疑问，不能硬定所有笔墨按年。",
+    "MH-Q-0046": "B1086 我行则速修饰事应的相对快慢。器物成毁的至速另定日数。大类相同不足以通用折半。",
+    "MH-Q-0067": "B1086 事件久速、体用外应动静、吉凶年月、成毁年期分开。‘按日计’仍不规定首次起算、具体天数或起卦时支。"
+  },
+  "source_updates": {
+    "MH-S-0004": "二43–44、三9–14，物理114原图与检索文字不同。B377卷三印12对应零基113，非物理113。复核W56、58、109见附加回执。",
+    "MH-S-0127": "器物占至卷三动静、克应。新增物理68–74，57重读，58、67沿用B1085同次回执。72笔墨小者作以日计之。",
+    "MH-S-0006": "卷二 L667 turn524914828view0，卷三 L265 turn543219447view0。卷三现录小笔墨处有日卦之数，前句无乎。"
+  },
+  "ledger": {
+    "new_sources": 1,
+    "updated_sources": 3,
+    "new_questions": 0,
+    "updated_questions": 4,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_page_coverage": 7,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "source_count_after": 2705,
+    "open_questions_after": 89,
+    "schema_modified": false,
+    "private_manuscript_read": false,
+    "production_software_changed": false
+  },
+  "checks": [
+    "两本物理页与新旧范围",
+    "复用回执绑定",
+    "W图像及检索层独立",
+    "乎字异同与日卦异读",
+    "术语索引与来源",
+    "六组作用域对照",
+    "无自动阈值和预测算法"
+  ]
+}
