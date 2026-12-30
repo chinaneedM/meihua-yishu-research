@@ -2719,9 +2719,12 @@
     "scripts/audit-solar-labels-b1150.py",
     "docs/JOSEON-ALMANACS-B1151.json",
     "docs/batches/B1151-JOSEON-ALMANACS.md",
-    "scripts/audit-joseon-almanacs-b1151.py"
+    "scripts/audit-joseon-almanacs-b1151.py",
+    "docs/GAPO-ECLIPSE-CLOCKS-B1152.json",
+    "docs/batches/B1152-GAPO-ECLIPSE-CLOCKS.md",
+    "scripts/audit-eclipse-clocks-b1152.py"
   ],
-  "next": "B1151 藏书阁《內用三書》三年72节气对卢记，日次72同、干支71同、时刻至刻70同。甲午冬至印历丑初与韩译巳时分叉。66个分字可读候选中汉阳真时平均绝对差12.59分、平时17.38分，仍有季节性残差。壬辰小满分离时支与日界，未判梅花唯一时基。 B1152：Q0064/0066，甲午八月朔日食。核藏书阁册10合朔页、七月三十预报及八月初一记事，分地点与钟面复算初亏/食甚/复圆，回到时支与起卦参照者。顺天府同项刻分、朝鲜历算法、1759双本、B0939/B0940、N26/40/94待。四P0开放、软件冻结。",
+  "next": "B1152 甲午八月朔：分离前日预报、当地日食、世界食甚、黄经合朔和事后问答。两套算法支持汉阳食甚约09:06地方平时，北京约08:13。两种地点与两种钟面交叉，辰初辰正一组粗标签无法反推地点和时制。 B1153：Q0064/0066，检验B1151三年真平时排序是否会被同节气反复出现的季节性残差解释，逐年留出、同名节气对照，清方同项原页与朝鲜算法另证。顺天府同项刻分、1759双本、B0939/B0940和N26/40/94待。四P0开放、软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2807,25 +2810,25 @@
     }
   },
   "last_batch": {
-    "id": "B1151",
-    "kind": "joseon_almanacs",
-    "public_audit": "docs/JOSEON-ALMANACS-B1151.json",
-    "new_sources": 2,
+    "id": "B1152",
+    "kind": "gapo_eclipse_clocks",
+    "public_audit": "docs/GAPO-ECLIPSE-CLOCKS-B1152.json",
+    "new_sources": 6,
     "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 7,
-    "new_independent_physical_items": 2,
+    "new_independent_physical_items": 1,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2941,
+    "source_count_after": 2947,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 17,
+    "validation_checks": 10,
     "ci": "Pending exact push. See Actions on the published commit."
   },
   "execution_policy": {
@@ -5060,6 +5063,12 @@
         "audit": "docs/JOSEON-ALMANACS-B1151.json",
         "active_sha256": "cf547e3bb5b832141de31c52fc9e86966bc3d34c596a76291e189c91143f1aaf",
         "audit_sha256": "2f82f1ab9c2ea5399981cdfc35aefc63b2df5e8b6adf9b4acd092bfe22c8e4a8"
+      },
+      {
+        "batch": "B1152",
+        "audit": "docs/GAPO-ECLIPSE-CLOCKS-B1152.json",
+        "active_sha256": "b07888b349bfdd4b0fecaf50b4666fb401c09d11e5a59072b30c427e03543350",
+        "audit_sha256": "0fdbdc03f9b4c3565ced956eb4773b5be8bba5b0c6d065a004dec029988d101b"
       }
     ]
   },
@@ -5175,5 +5184,6 @@
   "progress_B1148": "B1148对读1773卢尚枢日记25节气汉文与同源韩译，日数23同2异：夏至初二庚申译初三、大雪廿四己酉译廿三；原录日干支支持原日数。六月十九丙午立秋为共同矛盾，保留十九丁未或十八丙午候选，未见底本。取得1774奎中3499前后实图2同一物件，馆解12月354日；依正月乙卯及清历月序递推，日记六月29日、十月29日实际干支全合，1775己酉仅候选。十月廿五乙巳渐之涣差二三爻，非单爻可达；不推断具体术法、时基或效验。新增5来源、更新2问题，四P0开放、软件冻结。",
   "progress_B1149": "B1149 甲午年十二月首均得日记汉文，月大小同全年表及清历基线，共354日。英祖实录支持1775正月己酉。七至九月汉韩可配88日标同，汉文页面七月初六缺项，九月十至十三同存干支异常。日食与跨年只锚定日期。",
   "progress_B1150": "B1150 藏书阁K3-389册12年表和逐日栏、奎章阁承政院日记原页、清诗注及卢记逐日互校，1773立秋取六月十九丁未，保留卢氏年表十九丙午异文。夏至五月初二庚申、大雪十月廿四己酉均有原历支持。原历闰三月小，现代附表闰二月不取。",
-  "progress_B1151": "B1151 藏书阁《內用三書》三年72节气对卢记，日次72同、干支71同、时刻至刻70同。甲午冬至印历丑初与韩译巳时分叉。66个分字可读候选中汉阳真时平均绝对差12.59分、平时17.38分，仍有季节性残差。壬辰小满分离时支与日界，未判梅花唯一时基。"
+  "progress_B1151": "B1151 藏书阁《內用三書》三年72节气对卢记，日次72同、干支71同、时刻至刻70同。甲午冬至印历丑初与韩译巳时分叉。66个分字可读候选中汉阳真时平均绝对差12.59分、平时17.38分，仍有季节性残差。壬辰小满分离时支与日界，未判梅花唯一时基。",
+  "progress_B1152": "B1152 甲午八月朔：分离前日预报、当地日食、世界食甚、黄经合朔和事后问答。两套算法支持汉阳食甚约09:06地方平时，北京约08:13。两种地点与两种钟面交叉，辰初辰正一组粗标签无法反推地点和时制。"
 }

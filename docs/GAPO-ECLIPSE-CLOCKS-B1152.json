@@ -1,0 +1,512 @@
+{
+  "schema": "MH-GAPO-ECLIPSE-CLOCKS-V1",
+  "batch": "B1152",
+  "parent_batch": "B1151",
+  "date": "2026-12-30",
+  "title": "甲午朔食预报中地点和时钟能否分辨",
+  "baseline": {
+    "head": "f52310885733740e417f7849058ae40f240777e0",
+    "tree": "aa431b34678ea10631ad8cbb0cbfe77041e85c37",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52677495045
+  },
+  "summary": "B1152 甲午八月朔：分离前日预报、当地日食、世界食甚、黄经合朔和事后问答。两套算法支持汉阳食甚约09:06地方平时，北京约08:13。两种地点与两种钟面交叉，辰初辰正一组粗标签无法反推地点和时制。",
+  "scope": "只核历表、问答和独立物理参照的可区分性。预报未给经度与钟分，止于竞争解释。",
+  "prior_notes": {},
+  "sources": [
+    "MH-S-2942",
+    "MH-S-2943",
+    "MH-S-2944",
+    "MH-S-2945",
+    "MH-S-2946",
+    "MH-S-2947"
+  ],
+  "existing_sources": [
+    "MH-S-2907",
+    "MH-S-2911",
+    "MH-S-2913",
+    "MH-S-2917",
+    "MH-S-2918",
+    "MH-S-2938",
+    "MH-S-2939",
+    "MH-S-2941"
+  ],
+  "questions": [
+    "MH-Q-0064",
+    "MH-Q-0066"
+  ],
+  "data": {
+    "events": {
+      "jd": 2369248.5,
+      "delta_t_seconds": 21.854,
+      "global_peak": [
+        117.30435,
+        117.03957
+      ],
+      "conjunction": [
+        117.73614,
+        118.16425
+      ],
+      "Hanyang": {
+        "swe": [
+          -28.44968,
+          38.09423,
+          111.31072
+        ],
+        "ae": [
+          -28.84426,
+          37.84927,
+          111.02248
+        ],
+        "equation": [
+          1.74115,
+          1.75634,
+          1.77306
+        ],
+        "diameter": 0.418456,
+        "area": 0.301427,
+        "ae_area": 0.302828
+      },
+      "Beijing": {
+        "swe": [
+          -32.00959,
+          27.34119,
+          92.6249
+        ],
+        "ae": [
+          -32.37704,
+          27.12482,
+          92.34717
+        ],
+        "equation": [
+          1.74034,
+          1.75389,
+          1.7688
+        ],
+        "diameter": 0.387055,
+        "area": 0.269432,
+        "ae_area": 0.270605
+      }
+    },
+    "projections": {
+      "Hanyang/Hanyang/mean": {
+        "swe": {
+          "clock": [
+            479.4303,
+            545.9742,
+            619.1907
+          ],
+          "branches": [
+            5,
+            6,
+            6
+          ],
+          "strict_pair": false,
+          "common_shift": [
+            -59.4303,
+            -5.9742
+          ]
+        },
+        "ae": {
+          "clock": [
+            479.0357,
+            545.7293,
+            618.9025
+          ],
+          "branches": [
+            5,
+            6,
+            6
+          ],
+          "strict_pair": false,
+          "common_shift": [
+            -59.0357,
+            -5.7293
+          ]
+        }
+      },
+      "Hanyang/Hanyang/apparent": {
+        "swe": {
+          "clock": [
+            481.1715,
+            547.7306,
+            620.9638
+          ],
+          "branches": [
+            5,
+            6,
+            6
+          ],
+          "strict_pair": false,
+          "common_shift": [
+            -61.1715,
+            -7.7306
+          ]
+        },
+        "ae": {
+          "clock": [
+            480.7769,
+            547.4856,
+            620.6755
+          ],
+          "branches": [
+            5,
+            6,
+            6
+          ],
+          "strict_pair": false,
+          "common_shift": [
+            -60.7769,
+            -7.4856
+          ]
+        }
+      },
+      "Hanyang/Beijing/mean": {
+        "swe": {
+          "clock": [
+            437.1503,
+            503.6942,
+            576.9107
+          ],
+          "branches": [
+            5,
+            5,
+            6
+          ],
+          "strict_pair": true,
+          "common_shift": [
+            -17.1503,
+            36.3058
+          ]
+        },
+        "ae": {
+          "clock": [
+            436.7557,
+            503.4493,
+            576.6225
+          ],
+          "branches": [
+            5,
+            5,
+            6
+          ],
+          "strict_pair": true,
+          "common_shift": [
+            -16.7557,
+            36.5507
+          ]
+        }
+      },
+      "Hanyang/Beijing/apparent": {
+        "swe": {
+          "clock": [
+            438.8915,
+            505.4506,
+            578.6838
+          ],
+          "branches": [
+            5,
+            5,
+            6
+          ],
+          "strict_pair": true,
+          "common_shift": [
+            -18.8915,
+            34.5494
+          ]
+        },
+        "ae": {
+          "clock": [
+            438.4969,
+            505.2056,
+            578.3955
+          ],
+          "branches": [
+            5,
+            5,
+            6
+          ],
+          "strict_pair": true,
+          "common_shift": [
+            -18.4969,
+            34.7944
+          ]
+        }
+      },
+      "Beijing/Hanyang/mean": {
+        "swe": {
+          "clock": [
+            475.8704,
+            535.2212,
+            600.5049
+          ],
+          "branches": [
+            5,
+            5,
+            6
+          ],
+          "strict_pair": true,
+          "common_shift": [
+            -55.2212,
+            4.1296
+          ]
+        },
+        "ae": {
+          "clock": [
+            475.503,
+            535.0048,
+            600.2272
+          ],
+          "branches": [
+            5,
+            5,
+            6
+          ],
+          "strict_pair": true,
+          "common_shift": [
+            -55.0048,
+            4.497
+          ]
+        }
+      },
+      "Beijing/Hanyang/apparent": {
+        "swe": {
+          "clock": [
+            477.6107,
+            536.9751,
+            602.2737
+          ],
+          "branches": [
+            5,
+            5,
+            6
+          ],
+          "strict_pair": true,
+          "common_shift": [
+            -56.9751,
+            2.3893
+          ]
+        },
+        "ae": {
+          "clock": [
+            477.2433,
+            536.7587,
+            601.996
+          ],
+          "branches": [
+            5,
+            5,
+            6
+          ],
+          "strict_pair": true,
+          "common_shift": [
+            -56.7587,
+            2.7567
+          ]
+        }
+      },
+      "Beijing/Beijing/mean": {
+        "swe": {
+          "clock": [
+            433.5904,
+            492.9412,
+            558.2249
+          ],
+          "branches": [
+            5,
+            5,
+            6
+          ],
+          "strict_pair": true,
+          "common_shift": [
+            -12.9412,
+            46.4096
+          ]
+        },
+        "ae": {
+          "clock": [
+            433.223,
+            492.7248,
+            557.9472
+          ],
+          "branches": [
+            5,
+            5,
+            6
+          ],
+          "strict_pair": true,
+          "common_shift": [
+            -12.7248,
+            46.777
+          ]
+        }
+      },
+      "Beijing/Beijing/apparent": {
+        "swe": {
+          "clock": [
+            435.3308,
+            494.6951,
+            559.9937
+          ],
+          "branches": [
+            5,
+            5,
+            6
+          ],
+          "strict_pair": true,
+          "common_shift": [
+            -14.6951,
+            44.6692
+          ]
+        },
+        "ae": {
+          "clock": [
+            434.9633,
+            494.4787,
+            559.716
+          ],
+          "branches": [
+            5,
+            5,
+            6
+          ],
+          "strict_pair": true,
+          "common_shift": [
+            -14.4787,
+            45.0367
+          ]
+        }
+      }
+    },
+    "formal": [
+      [
+        5,
+        8,
+        5,
+        3
+      ],
+      [
+        6,
+        8,
+        6,
+        4
+      ],
+      [
+        7,
+        8,
+        7,
+        5
+      ]
+    ],
+    "sites": {
+      "Hanyang": [
+        126.97,
+        37.57
+      ],
+      "Beijing": [
+        116.4,
+        39.9
+      ]
+    },
+    "eclipsewise_ut": {
+      "global_peak": 117.39333333333333,
+      "conjunction": 117.83
+    },
+    "definitions": {
+      "units": "minutes from 1774-09-06 00:00 UT for events, or from nominal midnight on the projected clock. Global/conjunction arrays are [Swiss Moshier, Astronomy Engine].",
+      "order": "local first external contact, maximum, last external contact",
+      "projection_key": "geometric observer / meridian labeling the event / mean or apparent. Both engines use the same equation of time for projection.",
+      "common_shift": "additive minutes to match [07,08) then [08,09), lower inclusive, upper exclusive. Third phase not constrained.",
+      "formal": "hour number, upper, lower, moving line. Assumed year number 7, month 8, day 1."
+    },
+    "page_count_by_source": {
+      "MH-S-2941": 6,
+      "MH-S-2947": 1
+    },
+    "image_control": {
+      "object": "K3-389_010.pdf SHA-256 per B1151",
+      "scan": [
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "read_order": [
+        68,
+        71,
+        72,
+        69,
+        70,
+        73
+      ],
+      "anchors": [
+        "July 26–27",
+        "July 28–30 and August 1",
+        "August 2–4",
+        "August 5–7",
+        "August 8–12",
+        "August 13 onwards"
+      ],
+      "conjunction_clock": null
+    },
+    "original": {
+      "file": "GK12788_00IB1353_211a.jpg",
+      "sha256": "6b53b6deead6bf5c92c20cec056487eca03e56ebc70bfdc58fe452472a92a797",
+      "size": [
+        1618,
+        1914
+      ],
+      "bytes": 593159
+    }
+  },
+  "review": {
+    "script": "scripts/audit-eclipse-clocks-b1152.py",
+    "checks": {
+      "projections": true,
+      "same_event_two_engines": true,
+      "different_peaks": true,
+      "published_reference": true,
+      "order": true,
+      "chen_ambiguity": true,
+      "local_peak": true,
+      "near_8": true,
+      "different_fractions": true,
+      "calendar_input": true
+    },
+    "new_page_coverage": 7,
+    "new_cases": 0,
+    "new_predictive_validation": 0,
+    "software_changed": false
+  },
+  "next": "B1153：Q0064/0066，检验B1151三年真平时排序是否会被同节气反复出现的季节性残差解释，逐年留出、同名节气对照，清方同项原页与朝鲜算法另证。顺天府同项刻分、1759双本、B0939/B0940和N26/40/94待。四P0开放、软件冻结。",
+  "entries": [
+    {
+      "id": "MH-LEX-0119",
+      "system": "梅花易数",
+      "term": "初虧食甚則辰初辰正／其次時",
+      "work": "英祖五十年《承政院日記》七月三十",
+      "anchors": [
+        "酉时问明日何时蚀，电子再录L1555",
+        "八月初一午时 L186"
+      ],
+      "context": "推算官和解事官入侍，问答针对次日。",
+      "grammar": "明日限定预测对象，酉时限本次入侍。两相名与两时名依次并列。其次时以先说的辰时或事件次序为参照。",
+      "preferred": "按顺序对应初亏、食甚，复圆只取后续，保留巳时候选。",
+      "alternatives": [
+        "初正指接近两个时点，未必整小时窗",
+        "其次时宽指随后，不强定巳时"
+      ],
+      "impact": "辰初辰正按时段检验和按整点检验可不同，记录时刻不可自动代入起卦。",
+      "support": [
+        "MH-S-2942",
+        "MH-S-2943",
+        "MH-S-2947"
+      ],
+      "status": "witness_limited",
+      "limit": "问答未明言经度、计时制、预报误差界限或梅花取时。"
+    }
+  ]
+}
