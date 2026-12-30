@@ -2776,9 +2776,12 @@
     "scripts/audit-speech-and-sign-b1169.py",
     "docs/ZHONGYUAN-READING-B1170.json",
     "docs/batches/B1170-ZHONGYUAN-READING.md",
-    "scripts/audit-zhongyuan-reading-b1170.py"
+    "scripts/audit-zhongyuan-reading-b1170.py",
+    "docs/GUANGYUN-SIX-B1171.json",
+    "docs/batches/B1171-GUANGYUN-SIX.md",
+    "scripts/audit-guangyun-six-b1171.py"
   ],
-  "next": "B1170 重获明刻《中原音韵》第一册，原图核六字及序文共17面，去重增9面。物理18的日列在入声作去声栏。保留入类为四得升初，按派到的去声为三得蛊上。两种读取仅此一字不同。 B1171：Q0014/0084，实核静嘉堂文库藏《大宋重修廣韻》六字所在行、卷题、韵目及小韵。先补靜字头，区分今与金的关系、反切后数字与四声取数。回到六字例考察各层证据能否定年。四P0开放，软件冻结。",
+  "next": "B1171 静嘉堂藏《廣韻》复核17面。靜的目录在131，字头在172，動在132。按此书六字得颐五，明刻曲韵按归派得蛊上，保留日入而动静取去才在三项中复现升初。相同卦爻不证年代或口音。 B1172：回到Q0001/0064，围绕MH-S-2835物理83、86两处题记及84–85夹写说明，复核与物理23–26观梅、牡丹在分组、加时、取爻次序上的关系。底本、署者与夹写范围待辨。四P0开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2864,25 +2867,25 @@
     }
   },
   "last_batch": {
-    "id": "B1170",
-    "kind": "zhongyuan_reading",
-    "public_audit": "docs/ZHONGYUAN-READING-B1170.json",
-    "new_sources": 0,
-    "updated_sources": 1,
+    "id": "B1171",
+    "kind": "guangyun_six",
+    "public_audit": "docs/GUANGYUN-SIX-B1171.json",
+    "new_sources": 1,
+    "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 9,
-    "new_independent_physical_items": 0,
+    "new_page_coverage": 17,
+    "new_independent_physical_items": 1,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 3008,
+    "source_count_after": 3009,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 16,
+    "validation_checks": 15,
     "ci": "Pending exact push. See Actions on the published commit."
   },
   "execution_policy": {
@@ -5231,6 +5234,12 @@
         "audit": "docs/ZHONGYUAN-READING-B1170.json",
         "active_sha256": "28a452f44ff22c56b9e631f57390f57e037f3852fb8ceb5e858ed941c51a5636",
         "audit_sha256": "e8149295d111138e6d120b3127750baf5d291e6f7171c285d6a36d4b7450626b"
+      },
+      {
+        "batch": "B1171",
+        "audit": "docs/GUANGYUN-SIX-B1171.json",
+        "active_sha256": "2a2a8931b601e2b34ceccac08a3a2a759a8a41d1f6aff839e9af4c070e75893c",
+        "audit_sha256": "122075e393f05a578944b0860142481c3adf4ee23776488e325ca0ff7c450889"
       }
     ]
   },
@@ -5365,5 +5374,6 @@
   "progress_B1167": "B1167 老人、少年、牛、鸡、枯枝五例，按乾一序加时，或改取坎一序不加时，动爻全同。牛例明写21非3，枯枝10非16。回到原式可排除后一反设。遍查768种组合，同爻128种，其中同总数30种。",
   "progress_B1168": "B1168 五例遮去加数，限定一至八各用一次及加时零、一、二次。120960种设定中仅凭动爻余96种，读回总数余4种，均加时一次。再看乾或巽一项及坎或坤一项即唯一。两种算法交叉复核候选集合。",
   "progress_B1169": "B1169 写本今日动静如何例，日下清楚见入声，未确见单写四。物理13入四与29合八分别约束。八坤、五巽在共用卦数表假设下足以排除前批其余三套。西林改字后“变中”下有墨，损五之中孚只列复算。",
-  "progress_B1170": "B1170 重获明刻《中原音韵》第一册，原图核六字及序文共17面，去重增9面。物理18的日列在入声作去声栏。保留入类为四得升初，按派到的去声为三得蛊上。两种读取仅此一字不同。"
+  "progress_B1170": "B1170 重获明刻《中原音韵》第一册，原图核六字及序文共17面，去重增9面。物理18的日列在入声作去声栏。保留入类为四得升初，按派到的去声为三得蛊上。两种读取仅此一字不同。",
+  "progress_B1171": "B1171 静嘉堂藏《廣韻》复核17面。靜的目录在131，字头在172，動在132。按此书六字得颐五，明刻曲韵按归派得蛊上，保留日入而动静取去才在三项中复现升初。相同卦爻不证年代或口音。"
 }
