@@ -1,0 +1,279 @@
+{
+  "schema": "MH-HOUR-NAMES-AND-OPERANDS-V1",
+  "batch": "B1180",
+  "parent_batch": "B1179",
+  "date": "2026-12-30",
+  "title": "午时为什么加七，申时为什么加九",
+  "baseline": {
+    "head": "7f25cc25ef5aa5c11d4095875372124cea3d2110",
+    "tree": "a4f1dd5089307f4ef63a1f93e8dc81e3e5fd642a",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52692734726
+  },
+  "summary": "B1180 古市本时数图并列时支、昼夜数称和支序。午渐加七、申升加九可排除直接加报时数，辰丰加五不能区分。六对昼夜同名支序都差六，时数只取动时同爻，兼取下卦时可分。未定分界钟点。",
+  "scope": "古市本时数图、求变爻之例和即事占三题，现代馆方说明只供释名。复算限于标签、时数与取余。",
+  "prior_notes": {},
+  "sources": [
+    "MH-S-3010"
+  ],
+  "existing_sources": [
+    "MH-S-2653"
+  ],
+  "questions": [
+    "MH-Q-0001",
+    "MH-Q-0013",
+    "MH-Q-0064",
+    "MH-Q-0065"
+  ],
+  "data": {
+    "original": {
+      "source": "MH-S-2653",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/WUL-bunko31_e1379_%E5%8D%9C%E7%AD%AE%E6%8C%87%E5%8D%97%E5%A4%A7%E5%85%A8_1.pdf",
+      "bytes": 34410090,
+      "sha256": "fc1a175738b02d28b064d4a365ab34862a59e31ac498b51ef092c6635022bb30",
+      "pages": 40,
+      "viewed": [
+        1,
+        2,
+        3,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ]
+    },
+    "page_count_by_source": {},
+    "rechecks": {
+      "MH-S-2653": "第一册31左、32右十二支数图、昼夜两排，32右左与33–34所用时数。核时名与支序，不预设等时。"
+    },
+    "table_fields": [
+      "时支",
+      "昼夜行",
+      "数称",
+      "支序入数"
+    ],
+    "table": [
+      [
+        "卯",
+        "昼",
+        6,
+        4
+      ],
+      [
+        "辰",
+        "昼",
+        5,
+        5
+      ],
+      [
+        "巳",
+        "昼",
+        4,
+        6
+      ],
+      [
+        "午",
+        "昼",
+        9,
+        7
+      ],
+      [
+        "未",
+        "昼",
+        8,
+        8
+      ],
+      [
+        "申",
+        "昼",
+        7,
+        9
+      ],
+      [
+        "酉",
+        "夜",
+        6,
+        10
+      ],
+      [
+        "戌",
+        "夜",
+        5,
+        11
+      ],
+      [
+        "亥",
+        "夜",
+        4,
+        12
+      ],
+      [
+        "子",
+        "夜",
+        9,
+        1
+      ],
+      [
+        "丑",
+        "夜",
+        8,
+        2
+      ],
+      [
+        "寅",
+        "夜",
+        7,
+        3
+      ]
+    ],
+    "readings": {
+      "31L": "时序如年。子为夜九，丑为次，亥为夜四，序数十二。",
+      "32R": "圆环外支内序，另列昼夜上下两行。酉栏下靠近虫损，参圆环和相邻序次核数。午渐五七加七。",
+      "32L": "辰丰四三加五，十二整除得上爻。",
+      "33R–34L": "申升八五加九。"
+    },
+    "example_fields": [
+      "卦",
+      "支",
+      "上数",
+      "下数",
+      "取动原和",
+      "动爻"
+    ],
+    "examples": [
+      [
+        "渐",
+        "午",
+        5,
+        7,
+        19,
+        1
+      ],
+      [
+        "丰",
+        "辰",
+        4,
+        3,
+        12,
+        6
+      ],
+      [
+        "升",
+        "申",
+        8,
+        5,
+        22,
+        4
+      ]
+    ],
+    "modern_time_boundary": null,
+    "computed": {
+      "pairs": {
+        "4": [
+          "巳",
+          "亥"
+        ],
+        "5": [
+          "辰",
+          "戌"
+        ],
+        "6": [
+          "卯",
+          "酉"
+        ],
+        "7": [
+          "申",
+          "寅"
+        ],
+        "8": [
+          "未",
+          "丑"
+        ],
+        "9": [
+          "午",
+          "子"
+        ]
+      },
+      "trials": [
+        [
+          "渐",
+          [
+            19,
+            21
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "丰",
+          [
+            12,
+            12
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        [
+          "升",
+          [
+            22,
+            20
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      ],
+      "same_sum": [
+        "辰",
+        "未"
+      ],
+      "same_line": [
+        "辰",
+        "未",
+        "戌",
+        "丑"
+      ],
+      "same_lower_if_hour_added": [
+        "辰",
+        "未",
+        "亥",
+        "子"
+      ]
+    }
+  },
+  "review": {
+    "script": "scripts/audit-hour-names-and-operands-b1180.py",
+    "checks": {
+      "source": true,
+      "branch_sequence": true,
+      "day_night": true,
+      "numerical_names": true,
+      "separate_pairs": true,
+      "printed_examples": true,
+      "replay": true,
+      "branch_totals": true,
+      "hour_name_control": true,
+      "zero_means_top": true,
+      "same_sum": true,
+      "same_line": true,
+      "same_lower": true,
+      "paired_mod_six": true,
+      "paired_mod_eight": true,
+      "no_clock_boundary": true
+    },
+    "new_page_coverage": 0,
+    "new_cases": 0,
+    "new_predictive_validation": 0,
+    "software_changed": false
+  },
+  "next": "B1181：Q0001/0064/0065，以可定位早期日用历或时计图核“明六、暮六”等时名究指界点、时段还是报刻，分清制度说明、实测与具体占时。优先同地域同年代且记地点、季节和时间参照的见证。未得可比时刻就保留支序候选，不回填整点。四P0开放，软件冻结。"
+}
