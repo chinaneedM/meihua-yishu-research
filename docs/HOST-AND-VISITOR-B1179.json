@@ -1,0 +1,208 @@
+{
+  "schema": "MH-HOST-AND-VISITOR-V1",
+  "batch": "B1179",
+  "parent_batch": "B1178",
+  "date": "2026-12-30",
+  "title": "同一时刻来占，客人与主人怎样区分",
+  "baseline": {
+    "head": "a9c800ae97c669747d90935b5e2fa196d7354a21",
+    "tree": "94df8cf949431d58d86515ae197f3542830dabb5",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52692256154
+  },
+  "summary": "B1179 古市本34右以客来、主静说明同用年月日时可能得同卦。其法另取人年数定内卦，未见按主客另改时支。年龄相差八仍可同盘。勘正B1173为人占多入口所在至韩国藏本物理16。",
+  "scope": "古市本同卦设问与人年入式分层审查，写本、文明本对读。脚本验证年龄余类差，不替代原图判读。",
+  "prior_notes": {},
+  "sources": [],
+  "existing_sources": [
+    "MH-S-2653",
+    "MH-S-2835",
+    "MH-S-0004"
+  ],
+  "questions": [
+    "MH-Q-0001",
+    "MH-Q-0017",
+    "MH-Q-0064",
+    "MH-Q-0071"
+  ],
+  "data": {
+    "files": {
+      "furu.pdf": {
+        "source": "MH-S-2653",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/WUL-bunko31_e1379_%E5%8D%9C%E7%AD%AE%E6%8C%87%E5%8D%97%E5%A4%A7%E5%85%A8_1.pdf",
+        "bytes": 34410090,
+        "sha256": "fc1a175738b02d28b064d4a365ab34862a59e31ac498b51ef092c6635022bb30",
+        "pages": 40,
+        "viewed": [
+          1,
+          2,
+          3,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ]
+      },
+      "book.pdf": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/CNTS-00047693311_%E5%BF%83%E6%98%93%E6%A2%85%E8%8A%B1%E6%95%B8.pdf",
+        "sha256": "ff95a24827df9cc7e622596224d5bef225b52530e611b89d97a5203a0f83c64e",
+        "bytes": 4941262,
+        "pages": 96
+      },
+      "w.pdf": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_梅花易數.pdf",
+        "bytes": 5621631,
+        "sha256": "af608094ab11ae209eae91a9365565e7c9cff604aac3da5e753e04d1cc4598c0",
+        "pdf_pages": 232
+      }
+    },
+    "calculation": {
+      "example_rows": {
+        "29": [
+          [
+            8,
+            5,
+            4
+          ],
+          [
+            4,
+            5,
+            5
+          ],
+          [
+            8,
+            1,
+            3
+          ]
+        ],
+        "37": [
+          [
+            8,
+            5,
+            4
+          ],
+          [
+            8,
+            1,
+            3
+          ],
+          [
+            8,
+            1,
+            3
+          ]
+        ],
+        "41": [
+          [
+            8,
+            1,
+            6
+          ],
+          [
+            4,
+            5,
+            5
+          ],
+          [
+            8,
+            1,
+            3
+          ]
+        ],
+        "53": [
+          [
+            8,
+            5,
+            4
+          ],
+          [
+            4,
+            5,
+            5
+          ],
+          [
+            8,
+            1,
+            3
+          ]
+        ]
+      },
+      "classes": [
+        8,
+        12,
+        1
+      ],
+      "pairs": {
+        "both": 0,
+        "neither": 240,
+        "F": 24,
+        "K": 12
+      }
+    },
+    "calculation_order": "以29、37、41、53为构造年龄，沿B1178 F、K、T，取辰年三月十六申时、偏移一。每个三元组为上、下、动。只在同一算法内配对。",
+    "explicit_change_of_hour": null,
+    "observed_outcomes": [],
+    "correction": {
+      "batch": "B1173",
+      "field": "data.negative_controls[0] 与批次文首表韩国藏本17一行",
+      "supersedes": "N17列年月日時等不同入口，未据此规定生年。",
+      "head": 15,
+      "list": 16,
+      "continuation": 17,
+      "source": "MH-S-2835",
+      "effect": "多入口列举改引物理16，17续讲外物及自占。年项身份仍未定。"
+    },
+    "readings": [
+      {
+        "page": 34,
+        "side": "R",
+        "columns": "1–5",
+        "finding": "自列梅花心易之例，解释心易未言者。只取年月日時有局限。"
+      },
+      {
+        "page": 34,
+        "side": "R",
+        "columns": "6–8",
+        "finding": "客モ亭主モ同卦，客动来、亭主静居及出入之别。"
+      },
+      {
+        "page": 34,
+        "side": "R",
+        "columns": "11–14",
+        "finding": "前例，天下一面，立上卦，其人，下卦。合31、33及左页核数。"
+      }
+    ],
+    "rechecks": {
+      "MH-S-2653": "第一册34右占法精义对照31、33、34左、35图。客与亭主同卦，动静有别。",
+      "MH-S-2835": "更正B1173为人占例不一所在，物理15末题，16右列举，17续文及自占。",
+      "MH-S-0004": "19右，为人占与年月日時为选项。"
+    },
+    "page_count_by_source": {}
+  },
+  "review": {
+    "script": "scripts/audit-host-and-visitor-b1179.py",
+    "checks": {
+      "source_identity": true,
+      "old_location": true,
+      "new_location": true,
+      "same_example": true,
+      "report_matches": true,
+      "capacities": true,
+      "pairs": true,
+      "first_age_repeat": true,
+      "eight_only": true,
+      "twelve_only": true,
+      "twenty_four": true,
+      "no_hour_change_inscribed": true,
+      "observed_outcomes": true
+    },
+    "new_page_coverage": 0,
+    "new_cases": 0,
+    "new_predictive_validation": 0,
+    "software_changed": false
+  },
+  "next": "B1180：Q0001/0013/0064/0065，核古市本31左至32右时数图。分别抄支序、昼夜、打时数及起卦加数，以午渐、辰丰、申升和整除例反查。再问同一报时数能否反推唯一时支或分界，勿直接回填现代等时钟点。四P0开放，软件冻结。"
+}
