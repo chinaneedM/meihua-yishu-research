@@ -1,0 +1,1913 @@
+{
+  "schema": "MH-TERM-CLOCK-IDENTIFIABILITY-V1",
+  "batch": "B1153",
+  "parent_batch": "B1152",
+  "date": "2026-12-30",
+  "title": "季节性误差能否遮蔽平时与真时的差别",
+  "baseline": {
+    "head": "d9a2794860105a3492b9d0757a67b3132304cad8",
+    "tree": "d07eb07dce239eb34f972f3cf7242abab951637c",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52678213483
+  },
+  "summary": "B1153 逐历年留出66项。无季节校正时汉阳真时更接近印历。另两年同一节气校正后平、真时平均绝对差4.846、4.856分，差受均时差年际变化约束。原材料能辨标签差，不能单独判钟制。",
+  "scope": "检验B1151的钟面解释，强弱假说同列，结果不回填历史记录。",
+  "prior_notes": {},
+  "sources": [],
+  "existing_sources": [
+    "MH-S-2922",
+    "MH-S-2938",
+    "MH-S-2939",
+    "MH-S-2940",
+    "MH-S-2941"
+  ],
+  "questions": [
+    "MH-Q-0064",
+    "MH-Q-0066"
+  ],
+  "data": {
+    "input": "docs/JOSEON-ALMANACS-B1151.json",
+    "blob": "bf092f6129057846f36f30b8821e794c59fc6598",
+    "report": {
+      "primary": {
+        "mean": {
+          "raw": 17.38129,
+          "constant": 15.32265,
+          "annual": 7.05565,
+          "annual_and_semiannual": 4.23646,
+          "same_term": 4.84609
+        },
+        "apparent": {
+          "raw": 12.58491,
+          "constant": 10.68811,
+          "annual": 4.23851,
+          "annual_and_semiannual": 4.23791,
+          "same_term": 4.85588
+        },
+        "n": 66,
+        "same_term_bound": 0.01108,
+        "same_term_max": 0.0335
+      },
+      "without_faint": {
+        "mean": {
+          "raw": 17.49338,
+          "constant": 15.55991,
+          "annual": 7.15506,
+          "annual_and_semiannual": 4.29081,
+          "same_term": 4.85663
+        },
+        "apparent": {
+          "raw": 12.64171,
+          "constant": 10.8395,
+          "annual": 4.29438,
+          "annual_and_semiannual": 4.29699,
+          "same_term": 4.86628
+        },
+        "n": 65,
+        "same_term_bound": 0.01114,
+        "same_term_max": 0.0335
+      },
+      "if_no_fen_is_zero": {
+        "mean": {
+          "raw": 17.62497,
+          "constant": 15.61377,
+          "annual": 7.19405,
+          "annual_and_semiannual": 4.16773,
+          "same_term": 4.40519
+        },
+        "apparent": {
+          "raw": 12.50829,
+          "constant": 10.63021,
+          "annual": 4.1761,
+          "annual_and_semiannual": 4.1654,
+          "same_term": 4.41422
+        },
+        "n": 72,
+        "same_term_bound": 0.01021,
+        "same_term_max": 0.0335
+      },
+      "alternate_site": {
+        "mean": {
+          "raw": 51.90965,
+          "constant": 15.32265,
+          "annual": 7.05565,
+          "annual_and_semiannual": 4.23646,
+          "same_term": 4.84609
+        },
+        "apparent": {
+          "raw": 51.89155,
+          "constant": 10.68811,
+          "annual": 4.23851,
+          "annual_and_semiannual": 4.23791,
+          "same_term": 4.85588
+        },
+        "n": 66,
+        "same_term_bound": 0.01108,
+        "same_term_max": 0.0335
+      },
+      "folds": [
+        {
+          "mean": {
+            "raw": 17.30991,
+            "constant": 14.07139,
+            "annual": 7.00896,
+            "annual_and_semiannual": 4.57282,
+            "same_term": 5.26368
+          },
+          "apparent": {
+            "raw": 13.00677,
+            "constant": 9.73737,
+            "annual": 4.57272,
+            "annual_and_semiannual": 4.58491,
+            "same_term": 5.27168
+          },
+          "n": 22,
+          "same_term_bound": 0.00968,
+          "same_term_max": 0.029
+        },
+        {
+          "mean": {
+            "raw": 17.06768,
+            "constant": 14.67286,
+            "annual": 6.88327,
+            "annual_and_semiannual": 3.34282,
+            "same_term": 4.12393
+          },
+          "apparent": {
+            "raw": 10.97723,
+            "constant": 9.27904,
+            "annual": 3.26625,
+            "annual_and_semiannual": 3.33903,
+            "same_term": 4.13466
+          },
+          "n": 22,
+          "same_term_bound": 0.01073,
+          "same_term_max": 0.028
+        },
+        {
+          "mean": {
+            "raw": 17.76627,
+            "constant": 17.22369,
+            "annual": 7.2747,
+            "annual_and_semiannual": 4.79373,
+            "same_term": 5.15066
+          },
+          "apparent": {
+            "raw": 13.77073,
+            "constant": 13.04794,
+            "annual": 4.87656,
+            "annual_and_semiannual": 4.7898,
+            "same_term": 5.1613
+          },
+          "n": 22,
+          "same_term_bound": 0.01282,
+          "same_term_max": 0.0335
+        }
+      ],
+      "forward": {
+        "n": 40,
+        "mean": 4.9608,
+        "apparent": 4.96845
+      }
+    },
+    "test_errors": [
+      {
+        "year": 1772,
+        "date": "1772-02-04",
+        "term": "立春",
+        "scale": "mean",
+        "errors": {
+          "raw": -13.345,
+          "constant": -21.558886,
+          "annual": -4.468815,
+          "annual_and_semiannual": 5.604542,
+          "same_term": 9.158
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-03-05",
+        "term": "惊蛰",
+        "scale": "mean",
+        "errors": {
+          "raw": -14.352,
+          "constant": -22.565886,
+          "annual": 1.032966,
+          "annual_and_semiannual": 5.912908,
+          "same_term": 5.2255
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-03-20",
+        "term": "春分",
+        "scale": "mean",
+        "errors": {
+          "raw": -10.967,
+          "constant": -19.180886,
+          "annual": 5.372364,
+          "annual_and_semiannual": 5.229997,
+          "same_term": 4.217
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-04-04",
+        "term": "清明",
+        "scale": "mean",
+        "errors": {
+          "raw": -3.909,
+          "constant": -12.122886,
+          "annual": 11.728568,
+          "annual_and_semiannual": 6.623771,
+          "same_term": 7.1275
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-04-19",
+        "term": "谷雨",
+        "scale": "mean",
+        "errors": {
+          "raw": 1.769,
+          "constant": -6.444886,
+          "annual": 15.096405,
+          "annual_and_semiannual": 6.412354,
+          "same_term": 5.9405
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-05-05",
+        "term": "立夏",
+        "scale": "mean",
+        "errors": {
+          "raw": 8.898,
+          "constant": 0.684114,
+          "annual": 18.464307,
+          "annual_and_semiannual": 8.533887,
+          "same_term": 14.44
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-05-20",
+        "term": "小满",
+        "scale": "mean",
+        "errors": {
+          "raw": 10.027,
+          "constant": 1.813114,
+          "annual": 14.637589,
+          "annual_and_semiannual": 6.115964,
+          "same_term": 4.707
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-06-05",
+        "term": "芒种",
+        "scale": "mean",
+        "errors": {
+          "raw": 15.195,
+          "constant": 6.981114,
+          "annual": 13.992973,
+          "annual_and_semiannual": 9.144607,
+          "same_term": 9.55
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-06-21",
+        "term": "夏至",
+        "scale": "mean",
+        "errors": {
+          "raw": 12.335,
+          "constant": 4.121114,
+          "annual": 4.85958,
+          "annual_and_semiannual": 4.950838,
+          "same_term": 3.744
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-07-07",
+        "term": "小暑",
+        "scale": "mean",
+        "errors": {
+          "raw": 18.073,
+          "constant": 9.859114,
+          "annual": 4.290931,
+          "annual_and_semiannual": 9.25107,
+          "same_term": 10.643
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-07-22",
+        "term": "大暑",
+        "scale": "mean",
+        "errors": {
+          "raw": 14.306,
+          "constant": 6.092114,
+          "annual": -5.386186,
+          "annual_and_semiannual": 3.055169,
+          "same_term": 2.2325
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-08-07",
+        "term": "立秋",
+        "scale": "mean",
+        "errors": {
+          "raw": 22.784,
+          "constant": 14.570114,
+          "annual": -2.019006,
+          "annual_and_semiannual": 7.572872,
+          "same_term": 8.1615
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-08-23",
+        "term": "处暑",
+        "scale": "mean",
+        "errors": {
+          "raw": 22.797,
+          "constant": 14.583114,
+          "annual": -5.969235,
+          "annual_and_semiannual": 2.126724,
+          "same_term": 1.2735
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-09-07",
+        "term": "白露",
+        "scale": "mean",
+        "errors": {
+          "raw": 32.355,
+          "constant": 24.141114,
+          "annual": 1.043213,
+          "annual_and_semiannual": 5.393452,
+          "same_term": 6.684
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-09-22",
+        "term": "秋分",
+        "scale": "mean",
+        "errors": {
+          "raw": 34.053,
+          "constant": 25.839114,
+          "annual": 1.786815,
+          "annual_and_semiannual": 1.144566,
+          "same_term": 0.7005
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-10-23",
+        "term": "霜降",
+        "scale": "mean",
+        "errors": {
+          "raw": 37.768,
+          "constant": 29.554114,
+          "annual": 8.513774,
+          "annual_and_semiannual": -0.512671,
+          "same_term": -1.7425
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-11-07",
+        "term": "立冬",
+        "scale": "mean",
+        "errors": {
+          "raw": 37.842,
+          "constant": 29.628114,
+          "annual": 12.348872,
+          "annual_and_semiannual": 2.19299,
+          "same_term": 5.881
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-11-22",
+        "term": "小雪",
+        "scale": "mean",
+        "errors": {
+          "raw": 27.809,
+          "constant": 19.595114,
+          "annual": 7.27159,
+          "annual_and_semiannual": -1.343197,
+          "same_term": -3.044
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-12-06",
+        "term": "大雪",
+        "scale": "mean",
+        "errors": {
+          "raw": 22.258,
+          "constant": 14.044114,
+          "annual": 7.533206,
+          "annual_and_semiannual": 2.730325,
+          "same_term": 2.217
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-12-21",
+        "term": "冬至",
+        "scale": "mean",
+        "errors": {
+          "raw": 7.806,
+          "constant": -0.407886,
+          "annual": -0.645401,
+          "annual_and_semiannual": -0.37311,
+          "same_term": -0.936
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1773-01-05",
+        "term": "小寒",
+        "scale": "mean",
+        "errors": {
+          "raw": 1.407,
+          "constant": -6.806886,
+          "annual": -0.737752,
+          "annual_and_semiannual": 4.52663,
+          "same_term": 5.5525
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1773-01-20",
+        "term": "大寒",
+        "scale": "mean",
+        "errors": {
+          "raw": -10.763,
+          "constant": -18.976886,
+          "annual": -6.997635,
+          "annual_and_semiannual": 1.850439,
+          "same_term": 2.6235
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-02-04",
+        "term": "立春",
+        "scale": "apparent",
+        "errors": {
+          "raw": 1.004,
+          "constant": -7.226432,
+          "annual": 5.504154,
+          "annual_and_semiannual": 5.605319,
+          "same_term": 9.176
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-03-05",
+        "term": "惊蛰",
+        "scale": "apparent",
+        "errors": {
+          "raw": -2.591,
+          "constant": -10.821432,
+          "annual": 5.928237,
+          "annual_and_semiannual": 5.739586,
+          "same_term": 5.2345
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-03-20",
+        "term": "春分",
+        "scale": "apparent",
+        "errors": {
+          "raw": -3.375,
+          "constant": -11.605432,
+          "annual": 5.5097,
+          "annual_and_semiannual": 5.234257,
+          "same_term": 4.224
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-04-04",
+        "term": "清明",
+        "scale": "apparent",
+        "errors": {
+          "raw": -0.997,
+          "constant": -9.227432,
+          "annual": 7.098234,
+          "annual_and_semiannual": 6.810994,
+          "same_term": 7.1405
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-04-19",
+        "term": "谷雨",
+        "scale": "apparent",
+        "errors": {
+          "raw": 0.62,
+          "constant": -7.610432,
+          "annual": 6.824639,
+          "annual_and_semiannual": 6.604266,
+          "same_term": 5.9455
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-05-05",
+        "term": "立夏",
+        "scale": "apparent",
+        "errors": {
+          "raw": 5.31,
+          "constant": -2.920432,
+          "annual": 8.651756,
+          "annual_and_semiannual": 8.559469,
+          "same_term": 14.469
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-05-20",
+        "term": "小满",
+        "scale": "apparent",
+        "errors": {
+          "raw": 6.183,
+          "constant": -2.047432,
+          "annual": 5.884687,
+          "annual_and_semiannual": 5.94779,
+          "same_term": 4.708
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-06-05",
+        "term": "芒种",
+        "scale": "apparent",
+        "errors": {
+          "raw": 13.249,
+          "constant": 5.018568,
+          "annual": 8.781495,
+          "annual_and_semiannual": 8.985964,
+          "same_term": 9.5665
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-06-21",
+        "term": "夏至",
+        "scale": "apparent",
+        "errors": {
+          "raw": 13.561,
+          "constant": 5.330568,
+          "annual": 4.679304,
+          "annual_and_semiannual": 4.973429,
+          "same_term": 3.742
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-07-07",
+        "term": "小暑",
+        "scale": "apparent",
+        "errors": {
+          "raw": 22.41,
+          "constant": 14.179568,
+          "annual": 9.169935,
+          "annual_and_semiannual": 9.478046,
+          "same_term": 10.657
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-07-22",
+        "term": "大暑",
+        "scale": "apparent",
+        "errors": {
+          "raw": 20.261,
+          "constant": 12.030568,
+          "annual": 3.015402,
+          "annual_and_semiannual": 3.258011,
+          "same_term": 2.228
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-08-07",
+        "term": "立秋",
+        "scale": "apparent",
+        "errors": {
+          "raw": 28.105,
+          "constant": 19.874568,
+          "annual": 7.479676,
+          "annual_and_semiannual": 7.594647,
+          "same_term": 8.177
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-08-23",
+        "term": "处暑",
+        "scale": "apparent",
+        "errors": {
+          "raw": 25.139,
+          "constant": 16.908568,
+          "annual": 1.99008,
+          "annual_and_semiannual": 1.949162,
+          "same_term": 1.2685
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-09-07",
+        "term": "白露",
+        "scale": "apparent",
+        "errors": {
+          "raw": 30.055,
+          "constant": 21.824568,
+          "annual": 5.410593,
+          "annual_and_semiannual": 5.226896,
+          "same_term": 6.694
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-09-22",
+        "term": "秋分",
+        "scale": "apparent",
+        "errors": {
+          "raw": 26.424,
+          "constant": 18.193568,
+          "annual": 1.41413,
+          "annual_and_semiannual": 1.138546,
+          "same_term": 0.6935
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-10-23",
+        "term": "霜降",
+        "scale": "apparent",
+        "errors": {
+          "raw": 22.219,
+          "constant": 13.988568,
+          "annual": -0.110809,
+          "annual_and_semiannual": -0.341137,
+          "same_term": -1.7535
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-11-07",
+        "term": "立冬",
+        "scale": "apparent",
+        "errors": {
+          "raw": 21.77,
+          "constant": 13.539568,
+          "annual": 2.303074,
+          "annual_and_semiannual": 2.196782,
+          "same_term": 5.894
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-11-22",
+        "term": "小雪",
+        "scale": "apparent",
+        "errors": {
+          "raw": 14.244,
+          "constant": 6.013568,
+          "annual": -1.582857,
+          "annual_and_semiannual": -1.536855,
+          "same_term": -3.055
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-12-06",
+        "term": "大雪",
+        "scale": "apparent",
+        "errors": {
+          "raw": 14.016,
+          "constant": 5.785568,
+          "annual": 2.358335,
+          "annual_and_semiannual": 2.543773,
+          "same_term": 2.219
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1772-12-21",
+        "term": "冬至",
+        "scale": "apparent",
+        "errors": {
+          "raw": 6.596,
+          "constant": -1.634432,
+          "annual": -0.647474,
+          "annual_and_semiannual": -0.373014,
+          "same_term": -0.9415
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1773-01-05",
+        "term": "小寒",
+        "scale": "apparent",
+        "errors": {
+          "raw": 7.326,
+          "constant": -0.904432,
+          "annual": 4.440895,
+          "annual_and_semiannual": 4.730048,
+          "same_term": 5.5625
+        }
+      },
+      {
+        "year": 1772,
+        "date": "1773-01-20",
+        "term": "大寒",
+        "scale": "apparent",
+        "errors": {
+          "raw": 0.694,
+          "constant": -7.536432,
+          "annual": 1.814428,
+          "annual_and_semiannual": 2.040078,
+          "same_term": 2.6275
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-02-18",
+        "term": "雨水",
+        "scale": "mean",
+        "errors": {
+          "raw": -17.661,
+          "constant": -27.526273,
+          "annual": -6.567071,
+          "annual_and_semiannual": 2.872048,
+          "same_term": 4.098
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-03-05",
+        "term": "惊蛰",
+        "scale": "mean",
+        "errors": {
+          "raw": -12.561,
+          "constant": -22.426273,
+          "annual": 0.832257,
+          "annual_and_semiannual": 6.94283,
+          "same_term": 7.912
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-03-20",
+        "term": "春分",
+        "scale": "mean",
+        "errors": {
+          "raw": -12.047,
+          "constant": -21.912273,
+          "annual": 2.058218,
+          "annual_and_semiannual": 3.460373,
+          "same_term": 2.597
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-04-04",
+        "term": "清明",
+        "scale": "mean",
+        "errors": {
+          "raw": -4.215,
+          "constant": -14.080273,
+          "annual": 8.966295,
+          "annual_and_semiannual": 5.542138,
+          "same_term": 6.6685
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-04-20",
+        "term": "谷雨",
+        "scale": "mean",
+        "errors": {
+          "raw": -1.016,
+          "constant": -10.881273,
+          "annual": 9.668449,
+          "annual_and_semiannual": 2.577685,
+          "same_term": 1.763
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-05-21",
+        "term": "小满",
+        "scale": "mean",
+        "errors": {
+          "raw": 7.394,
+          "constant": -2.471273,
+          "annual": 9.142214,
+          "annual_and_semiannual": 1.426517,
+          "same_term": 0.7575
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-06-05",
+        "term": "芒种",
+        "scale": "mean",
+        "errors": {
+          "raw": 9.184,
+          "constant": -0.681273,
+          "annual": 5.101813,
+          "annual_and_semiannual": 0.498696,
+          "same_term": 0.5335
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-06-21",
+        "term": "夏至",
+        "scale": "mean",
+        "errors": {
+          "raw": 9.765,
+          "constant": -0.100273,
+          "annual": -0.544031,
+          "annual_and_semiannual": -0.745475,
+          "same_term": -0.111
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-07-23",
+        "term": "大暑",
+        "scale": "mean",
+        "errors": {
+          "raw": 11.678,
+          "constant": 1.812727,
+          "annual": -10.578556,
+          "annual_and_semiannual": -3.084525,
+          "same_term": -1.7095
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-08-07",
+        "term": "立秋",
+        "scale": "mean",
+        "errors": {
+          "raw": 11.713,
+          "constant": 1.847727,
+          "annual": -15.450033,
+          "annual_and_semiannual": -6.837406,
+          "same_term": -8.445
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-08-23",
+        "term": "处暑",
+        "scale": "mean",
+        "errors": {
+          "raw": 21.413,
+          "constant": 11.547727,
+          "annual": -9.480032,
+          "annual_and_semiannual": -2.219569,
+          "same_term": -0.8025
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-09-07",
+        "term": "白露",
+        "scale": "mean",
+        "errors": {
+          "raw": 21.691,
+          "constant": 11.825727,
+          "annual": -11.50136,
+          "annual_and_semiannual": -7.732645,
+          "same_term": -9.312
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-09-23",
+        "term": "秋分",
+        "scale": "mean",
+        "errors": {
+          "raw": 32.742,
+          "constant": 22.876727,
+          "annual": -1.162322,
+          "annual_and_semiannual": -2.105633,
+          "same_term": -1.266
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-10-08",
+        "term": "寒露",
+        "scale": "mean",
+        "errors": {
+          "raw": 32.329,
+          "constant": 22.463727,
+          "annual": -0.651398,
+          "annual_and_semiannual": -6.26479,
+          "same_term": -7.939
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-10-23",
+        "term": "霜降",
+        "scale": "mean",
+        "errors": {
+          "raw": 40.029,
+          "constant": 30.163727,
+          "annual": 9.545447,
+          "annual_and_semiannual": 0.570873,
+          "same_term": 1.649
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-11-07",
+        "term": "立冬",
+        "scale": "mean",
+        "errors": {
+          "raw": 31.961,
+          "constant": 22.095727,
+          "annual": 5.377058,
+          "annual_and_semiannual": -4.718663,
+          "same_term": -5.881
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-11-22",
+        "term": "小雪",
+        "scale": "mean",
+        "errors": {
+          "raw": 31.937,
+          "constant": 22.071727,
+          "annual": 10.389683,
+          "annual_and_semiannual": 1.756597,
+          "same_term": 3.148
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-12-07",
+        "term": "大雪",
+        "scale": "mean",
+        "errors": {
+          "raw": 16.556,
+          "constant": 6.690727,
+          "annual": 0.839083,
+          "annual_and_semiannual": -4.086286,
+          "same_term": -6.336
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-12-21",
+        "term": "冬至",
+        "scale": "mean",
+        "errors": {
+          "raw": 10.095,
+          "constant": 0.229727,
+          "annual": 0.604927,
+          "annual_and_semiannual": 0.69833,
+          "same_term": 2.4975
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1774-01-05",
+        "term": "小寒",
+        "scale": "mean",
+        "errors": {
+          "raw": -6.105,
+          "constant": -15.970273,
+          "annual": -9.396134,
+          "annual_and_semiannual": -4.256033,
+          "same_term": -5.7155
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1774-01-20",
+        "term": "大寒",
+        "scale": "mean",
+        "errors": {
+          "raw": -10.894,
+          "constant": -20.759273,
+          "annual": -8.436547,
+          "annual_and_semiannual": 0.485562,
+          "same_term": 2.427
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1774-02-04",
+        "term": "立春",
+        "scale": "mean",
+        "errors": {
+          "raw": -22.503,
+          "constant": -32.368273,
+          "annual": -15.13907,
+          "annual_and_semiannual": -4.65946,
+          "same_term": -9.158
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-02-18",
+        "term": "雨水",
+        "scale": "apparent",
+        "errors": {
+          "raw": -3.355,
+          "constant": -13.212886,
+          "annual": 2.97257,
+          "annual_and_semiannual": 2.665491,
+          "same_term": 4.104
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-03-05",
+        "term": "惊蛰",
+        "scale": "apparent",
+        "errors": {
+          "raw": -0.792,
+          "constant": -10.649886,
+          "annual": 6.867122,
+          "annual_and_semiannual": 6.758816,
+          "same_term": 7.933
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-03-20",
+        "term": "春分",
+        "scale": "apparent",
+        "errors": {
+          "raw": -4.457,
+          "constant": -14.314886,
+          "annual": 3.343164,
+          "annual_and_semiannual": 3.452919,
+          "same_term": 2.601
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-04-04",
+        "term": "清明",
+        "scale": "apparent",
+        "errors": {
+          "raw": -1.298,
+          "constant": -11.155886,
+          "annual": 5.443083,
+          "annual_and_semiannual": 5.731517,
+          "same_term": 6.689
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-04-20",
+        "term": "谷雨",
+        "scale": "apparent",
+        "errors": {
+          "raw": -2.164,
+          "constant": -12.021886,
+          "annual": 2.390054,
+          "annual_and_semiannual": 2.770378,
+          "same_term": 1.7695
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-05-21",
+        "term": "小满",
+        "scale": "apparent",
+        "errors": {
+          "raw": 3.552,
+          "constant": -6.305886,
+          "annual": 1.011032,
+          "annual_and_semiannual": 1.251017,
+          "same_term": 0.7615
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-06-05",
+        "term": "芒种",
+        "scale": "apparent",
+        "errors": {
+          "raw": 7.227,
+          "constant": -2.630886,
+          "annual": 0.261553,
+          "annual_and_semiannual": 0.31089,
+          "same_term": 0.5335
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-06-21",
+        "term": "夏至",
+        "scale": "apparent",
+        "errors": {
+          "raw": 10.992,
+          "constant": 1.134114,
+          "annual": -0.591797,
+          "annual_and_semiannual": -0.748147,
+          "same_term": -0.1115
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-07-23",
+        "term": "大暑",
+        "scale": "apparent",
+        "errors": {
+          "raw": 17.634,
+          "constant": 7.776114,
+          "annual": -2.517414,
+          "annual_and_semiannual": -2.910441,
+          "same_term": -1.7125
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-08-07",
+        "term": "立秋",
+        "scale": "apparent",
+        "errors": {
+          "raw": 17.008,
+          "constant": 7.150114,
+          "annual": -6.508812,
+          "annual_and_semiannual": -6.864258,
+          "same_term": -8.4685
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-08-23",
+        "term": "处暑",
+        "scale": "apparent",
+        "errors": {
+          "raw": 23.756,
+          "constant": 13.898114,
+          "annual": -2.192132,
+          "annual_and_semiannual": -2.406618,
+          "same_term": -0.806
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-09-07",
+        "term": "白露",
+        "scale": "apparent",
+        "errors": {
+          "raw": 19.367,
+          "constant": 9.509114,
+          "annual": -7.912685,
+          "annual_and_semiannual": -7.919034,
+          "same_term": -9.338
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-09-23",
+        "term": "秋分",
+        "scale": "apparent",
+        "errors": {
+          "raw": 25.117,
+          "constant": 15.259114,
+          "annual": -2.303727,
+          "annual_and_semiannual": -2.089599,
+          "same_term": -1.267
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-10-08",
+        "term": "寒露",
+        "scale": "apparent",
+        "errors": {
+          "raw": 19.896,
+          "constant": 10.038114,
+          "annual": -6.465646,
+          "annual_and_semiannual": -6.077536,
+          "same_term": -7.967
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-10-23",
+        "term": "霜降",
+        "scale": "apparent",
+        "errors": {
+          "raw": 24.49,
+          "constant": 14.632114,
+          "annual": 0.315383,
+          "annual_and_semiannual": 0.783893,
+          "same_term": 1.653
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-11-07",
+        "term": "立冬",
+        "scale": "apparent",
+        "errors": {
+          "raw": 15.876,
+          "constant": 6.018114,
+          "annual": -5.132682,
+          "annual_and_semiannual": -4.700046,
+          "same_term": -5.894
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-11-22",
+        "term": "小雪",
+        "scale": "apparent",
+        "errors": {
+          "raw": 18.383,
+          "constant": 8.525114,
+          "annual": 1.303406,
+          "annual_and_semiannual": 1.591759,
+          "same_term": 3.1535
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-12-07",
+        "term": "大雪",
+        "scale": "apparent",
+        "errors": {
+          "raw": 8.301,
+          "constant": -1.556886,
+          "annual": -4.354115,
+          "annual_and_semiannual": -4.282022,
+          "same_term": -6.3535
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1773-12-21",
+        "term": "冬至",
+        "scale": "apparent",
+        "errors": {
+          "raw": 8.893,
+          "constant": -0.964886,
+          "annual": 0.856234,
+          "annual_and_semiannual": 0.695476,
+          "same_term": 2.504
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1774-01-05",
+        "term": "小寒",
+        "scale": "apparent",
+        "errors": {
+          "raw": -0.204,
+          "constant": -10.061886,
+          "annual": -3.743278,
+          "annual_and_semiannual": -4.093798,
+          "same_term": -5.7325
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1774-01-20",
+        "term": "大寒",
+        "scale": "apparent",
+        "errors": {
+          "raw": 0.565,
+          "constant": -9.292886,
+          "annual": 1.095851,
+          "annual_and_semiannual": 0.64682,
+          "same_term": 2.434
+        }
+      },
+      {
+        "year": 1773,
+        "date": "1774-02-04",
+        "term": "立春",
+        "scale": "apparent",
+        "errors": {
+          "raw": -8.172,
+          "constant": -18.029886,
+          "annual": -4.275751,
+          "annual_and_semiannual": -4.708117,
+          "same_term": -9.176
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-02-18",
+        "term": "雨水",
+        "scale": "mean",
+        "errors": {
+          "raw": -21.759,
+          "constant": -32.568795,
+          "annual": -12.895901,
+          "annual_and_semiannual": -3.900703,
+          "same_term": -4.098
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-03-05",
+        "term": "惊蛰",
+        "scale": "mean",
+        "errors": {
+          "raw": -26.594,
+          "constant": -37.403795,
+          "annual": -15.944083,
+          "annual_and_semiannual": -10.81811,
+          "same_term": -13.1375
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-03-20",
+        "term": "春分",
+        "scale": "mean",
+        "errors": {
+          "raw": -18.321,
+          "constant": -29.130795,
+          "annual": -7.337234,
+          "annual_and_semiannual": -7.41587,
+          "same_term": -6.814
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-04-05",
+        "term": "清明",
+        "scale": "mean",
+        "errors": {
+          "raw": -17.858,
+          "constant": -28.667795,
+          "annual": -8.016107,
+          "annual_and_semiannual": -13.250804,
+          "same_term": -13.796
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-04-20",
+        "term": "谷雨",
+        "scale": "mean",
+        "errors": {
+          "raw": -7.327,
+          "constant": -18.136795,
+          "annual": -0.024883,
+          "annual_and_semiannual": -8.998723,
+          "same_term": -7.7035
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-05-05",
+        "term": "立夏",
+        "scale": "mean",
+        "errors": {
+          "raw": -5.542,
+          "constant": -16.351795,
+          "annual": -2.004482,
+          "annual_and_semiannual": -12.313483,
+          "same_term": -14.44
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-05-21",
+        "term": "小满",
+        "scale": "mean",
+        "errors": {
+          "raw": 3.246,
+          "constant": -7.563795,
+          "annual": 2.050648,
+          "annual_and_semiannual": -6.847259,
+          "same_term": -5.4645
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-06-06",
+        "term": "芒种",
+        "scale": "mean",
+        "errors": {
+          "raw": 2.106,
+          "constant": -8.703795,
+          "annual": -4.467957,
+          "annual_and_semiannual": -9.601679,
+          "same_term": -10.0835
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-06-21",
+        "term": "夏至",
+        "scale": "mean",
+        "errors": {
+          "raw": 7.417,
+          "constant": -3.392795,
+          "annual": -4.814752,
+          "annual_and_semiannual": -4.853433,
+          "same_term": -3.633
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-07-07",
+        "term": "小暑",
+        "scale": "mean",
+        "errors": {
+          "raw": 7.43,
+          "constant": -3.379795,
+          "annual": -10.35317,
+          "annual_and_semiannual": -5.342416,
+          "same_term": -10.643
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-07-23",
+        "term": "大暑",
+        "scale": "mean",
+        "errors": {
+          "raw": 12.469,
+          "constant": 1.659205,
+          "annual": -10.380889,
+          "annual_and_semiannual": -1.727414,
+          "same_term": -0.523
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-08-07",
+        "term": "立秋",
+        "scale": "mean",
+        "errors": {
+          "raw": 17.532,
+          "constant": 6.722205,
+          "annual": -9.554621,
+          "annual_and_semiannual": 0.354372,
+          "same_term": 0.2835
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-08-23",
+        "term": "处暑",
+        "scale": "mean",
+        "errors": {
+          "raw": 21.634,
+          "constant": 10.824205,
+          "annual": -8.57064,
+          "annual_and_semiannual": -0.13018,
+          "same_term": -0.471
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-09-08",
+        "term": "白露",
+        "scale": "mean",
+        "errors": {
+          "raw": 29.651,
+          "constant": 18.841205,
+          "annual": -2.340458,
+          "annual_and_semiannual": 2.304498,
+          "same_term": 2.628
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-09-23",
+        "term": "秋分",
+        "scale": "mean",
+        "errors": {
+          "raw": 33.963,
+          "constant": 23.153205,
+          "annual": 1.637693,
+          "annual_and_semiannual": 1.184542,
+          "same_term": 0.5655
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-10-08",
+        "term": "寒露",
+        "scale": "mean",
+        "errors": {
+          "raw": 40.268,
+          "constant": 29.458205,
+          "annual": 9.084565,
+          "annual_and_semiannual": 3.607376,
+          "same_term": 7.939
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-10-23",
+        "term": "霜降",
+        "scale": "mean",
+        "errors": {
+          "raw": 38.992,
+          "constant": 28.182205,
+          "annual": 10.348342,
+          "annual_and_semiannual": 1.28056,
+          "same_term": 0.0935
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-11-22",
+        "term": "小雪",
+        "scale": "mean",
+        "errors": {
+          "raw": 29.769,
+          "constant": 18.959205,
+          "annual": 9.622811,
+          "annual_and_semiannual": 0.936707,
+          "same_term": -0.104
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-12-07",
+        "term": "大雪",
+        "scale": "mean",
+        "errors": {
+          "raw": 23.526,
+          "constant": 12.716205,
+          "annual": 8.758416,
+          "annual_and_semiannual": 3.972856,
+          "same_term": 4.119
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-12-22",
+        "term": "冬至",
+        "scale": "mean",
+        "errors": {
+          "raw": 7.389,
+          "constant": -3.420795,
+          "annual": -1.720789,
+          "annual_and_semiannual": -1.298674,
+          "same_term": -1.5615
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1775-01-05",
+        "term": "小寒",
+        "scale": "mean",
+        "errors": {
+          "raw": -2.186,
+          "constant": -12.995795,
+          "annual": -5.744372,
+          "annual_and_semiannual": -0.191591,
+          "same_term": 0.163
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1775-01-20",
+        "term": "大寒",
+        "scale": "mean",
+        "errors": {
+          "raw": -15.879,
+          "constant": -26.688795,
+          "annual": -14.370653,
+          "annual_and_semiannual": -5.130859,
+          "same_term": -5.0505
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-02-18",
+        "term": "雨水",
+        "scale": "apparent",
+        "errors": {
+          "raw": -7.459,
+          "constant": -18.205318,
+          "annual": -4.352204,
+          "annual_and_semiannual": -4.116026,
+          "same_term": -4.104
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-03-05",
+        "term": "惊蛰",
+        "scale": "apparent",
+        "errors": {
+          "raw": -14.859,
+          "constant": -25.605318,
+          "annual": -11.057306,
+          "annual_and_semiannual": -11.044793,
+          "same_term": -13.1675
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-03-20",
+        "term": "春分",
+        "scale": "apparent",
+        "errors": {
+          "raw": -10.741,
+          "constant": -21.487318,
+          "annual": -7.232418,
+          "annual_and_semiannual": -7.446317,
+          "same_term": -6.825
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-04-05",
+        "term": "清明",
+        "scale": "apparent",
+        "errors": {
+          "raw": -14.977,
+          "constant": -25.723318,
+          "annual": -12.729565,
+          "annual_and_semiannual": -13.111718,
+          "same_term": -13.8295
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-04-20",
+        "term": "谷雨",
+        "scale": "apparent",
+        "errors": {
+          "raw": -8.487,
+          "constant": -19.233318,
+          "annual": -8.382801,
+          "annual_and_semiannual": -8.829855,
+          "same_term": -7.715
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-05-05",
+        "term": "立夏",
+        "scale": "apparent",
+        "errors": {
+          "raw": -9.159,
+          "constant": -19.905318,
+          "annual": -11.934069,
+          "annual_and_semiannual": -12.325294,
+          "same_term": -14.469
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-05-21",
+        "term": "小满",
+        "scale": "apparent",
+        "errors": {
+          "raw": -0.602,
+          "constant": -11.348318,
+          "annual": -6.796151,
+          "annual_and_semiannual": -7.025922,
+          "same_term": -5.4695
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-06-06",
+        "term": "芒种",
+        "scale": "apparent",
+        "errors": {
+          "raw": 0.138,
+          "constant": -10.608318,
+          "annual": -9.782042,
+          "annual_and_semiannual": -9.78826,
+          "same_term": -10.1
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-06-21",
+        "term": "夏至",
+        "scale": "apparent",
+        "errors": {
+          "raw": 8.646,
+          "constant": -2.100318,
+          "annual": -5.05283,
+          "annual_and_semiannual": -4.83366,
+          "same_term": -3.6305
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-07-07",
+        "term": "小暑",
+        "scale": "apparent",
+        "errors": {
+          "raw": 11.753,
+          "constant": 1.006682,
+          "annual": -5.519995,
+          "annual_and_semiannual": -5.13444,
+          "same_term": -10.657
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-07-23",
+        "term": "大暑",
+        "scale": "apparent",
+        "errors": {
+          "raw": 18.432,
+          "constant": 7.685682,
+          "annual": -1.966966,
+          "annual_and_semiannual": -1.519095,
+          "same_term": -0.5155
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-08-07",
+        "term": "立秋",
+        "scale": "apparent",
+        "errors": {
+          "raw": 22.848,
+          "constant": 12.101682,
+          "annual": -0.01571,
+          "annual_and_semiannual": 0.373205,
+          "same_term": 0.2915
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-08-23",
+        "term": "处暑",
+        "scale": "apparent",
+        "errors": {
+          "raw": 23.985,
+          "constant": 13.238682,
+          "annual": -0.514262,
+          "annual_and_semiannual": -0.290254,
+          "same_term": -0.4625
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-09-08",
+        "term": "白露",
+        "scale": "apparent",
+        "errors": {
+          "raw": 27.355,
+          "constant": 16.608682,
+          "annual": 2.16084,
+          "annual_and_semiannual": 2.157749,
+          "same_term": 2.644
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-09-23",
+        "term": "秋分",
+        "scale": "apparent",
+        "errors": {
+          "raw": 26.344,
+          "constant": 15.597682,
+          "annual": 1.442952,
+          "annual_and_semiannual": 1.211078,
+          "same_term": 0.5735
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-10-08",
+        "term": "寒露",
+        "scale": "apparent",
+        "errors": {
+          "raw": 27.863,
+          "constant": 17.116682,
+          "annual": 4.223099,
+          "annual_and_semiannual": 3.821823,
+          "same_term": 7.967
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-10-23",
+        "term": "霜降",
+        "scale": "apparent",
+        "errors": {
+          "raw": 23.455,
+          "constant": 12.708682,
+          "annual": 1.958335,
+          "annual_and_semiannual": 1.492316,
+          "same_term": 0.1005
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-11-22",
+        "term": "小雪",
+        "scale": "apparent",
+        "errors": {
+          "raw": 16.215,
+          "constant": 5.468682,
+          "annual": 1.016685,
+          "annual_and_semiannual": 0.772041,
+          "same_term": -0.0985
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-12-07",
+        "term": "大雪",
+        "scale": "apparent",
+        "errors": {
+          "raw": 15.293,
+          "constant": 4.546682,
+          "annual": 3.820577,
+          "annual_and_semiannual": 3.803143,
+          "same_term": 4.1345
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1774-12-22",
+        "term": "冬至",
+        "scale": "apparent",
+        "errors": {
+          "raw": 6.182,
+          "constant": -4.564318,
+          "annual": -1.511635,
+          "annual_and_semiannual": -1.299262,
+          "same_term": -1.5625
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1775-01-05",
+        "term": "小寒",
+        "scale": "apparent",
+        "errors": {
+          "raw": 3.731,
+          "constant": -7.015318,
+          "annual": -0.38847,
+          "annual_and_semiannual": -0.004826,
+          "same_term": 0.17
+        }
+      },
+      {
+        "year": 1774,
+        "date": "1775-01-20",
+        "term": "大寒",
+        "scale": "apparent",
+        "errors": {
+          "raw": -4.432,
+          "constant": -15.178318,
+          "annual": -5.4255,
+          "annual_and_semiannual": -4.974527,
+          "same_term": -5.0615
+        }
+      }
+    ],
+    "units": "minutes; signed prediction errors = print minus projected time minus correction learned in the other almanac years",
+    "review_type": "retrospective sensitivity analysis, not preregistered or independent predictive validation"
+  },
+  "review": {
+    "script": "scripts/audit-seasonal-identifiability-b1153.py",
+    "checks": {
+      "labels": true,
+      "folds": true,
+      "one_per_clock": true,
+      "raw": true,
+      "reproduce": true,
+      "bound": true,
+      "invariant": true,
+      "forward": true
+    },
+    "new_page_coverage": 0,
+    "new_cases": 0,
+    "new_predictive_validation": 0,
+    "software_changed": false
+  },
+  "next": "B1154：Q0066/0064，奎中3500清刊本PDF已定位，实核卷首顺天府与省表朝鲜吉林并列栏、朝鲜印历和卢氏历表，以1772小满与大寒对照日界。再用奎中3498/3499做跨年反证。1759双本、B0939/B0940及N26/40/94保留，四P0开放，软件冻结。"
+}
