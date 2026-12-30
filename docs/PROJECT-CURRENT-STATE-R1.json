@@ -2713,9 +2713,12 @@
     "docs/research/B1149-Month-heads-and-cross-year-partial.md",
     "docs/CALENDAR-DIARY-MONTHS-B1149.json",
     "docs/batches/B1149-CALENDAR-DIARY-MONTHS.md",
-    "scripts/audit-diary-months-b1149.py"
+    "scripts/audit-diary-months-b1149.py",
+    "docs/CALENDAR-GYESA-TERMS-B1150.json",
+    "docs/batches/B1150-CALENDAR-GYESA-TERMS.md",
+    "scripts/audit-solar-labels-b1150.py"
   ],
-  "next": "B1149 甲午年十二月首均得日记汉文，月大小同全年表及清历基线，共354日。英祖实录支持1775正月己酉。七至九月汉韩可配88日标同，汉文页面七月初六缺项，九月十至十三同存干支异常。日食与跨年只锚定日期。 B1150：Q0066/0064，核1773六月十九立秋与夏至、大雪异文，用卢记逐日、清与朝鲜平行记载、现代黄经交叉区分。续核1774甲午曆23节气的刻分及八月日食预报。保留1772/73官历原页、1759双本与B0939/B0940、N26/40/94。四P0开放，软件冻结。",
+  "next": "B1150 藏书阁K3-389册12年表和逐日栏、奎章阁承政院日记原页、清诗注及卢记逐日互校，1773立秋取六月十九丁未，保留卢氏年表十九丙午异文。夏至五月初二庚申、大雪十月廿四己酉均有原历支持。原历闰三月小，现代附表闰二月不取。 B1151：Q0064/0066，用藏书阁K3-389册6、12、10年表和卢氏甲午曆23项复核刻分、初初刻与冬至时支缺字，比较真/平太阳时及地域残差，转八月日食预报。保留顺天府同项刻分、1759双本、B0939/B0940和N26/40/94。四P0开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2801,25 +2804,25 @@
     }
   },
   "last_batch": {
-    "id": "B1149",
-    "kind": "calendar_diary_months",
-    "public_audit": "docs/CALENDAR-DIARY-MONTHS-B1149.json",
-    "new_sources": 24,
+    "id": "B1150",
+    "kind": "calendar_gyesa_terms",
+    "public_audit": "docs/CALENDAR-GYESA-TERMS-B1150.json",
+    "new_sources": 19,
     "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 0,
-    "new_independent_physical_items": 0,
+    "new_page_coverage": 10,
+    "new_independent_physical_items": 2,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2920,
+    "source_count_after": 2939,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 12,
+    "validation_checks": 8,
     "ci": "Pending exact push. See Actions on the published commit."
   },
   "execution_policy": {
@@ -5042,6 +5045,12 @@
         "audit": "docs/CALENDAR-DIARY-MONTHS-B1149.json",
         "active_sha256": "e5d23220f27f459b8f9db3017dafe8168af6053b2d07d541d5ccbd4525dbe5b5",
         "audit_sha256": "b34e7c1f81e754fa7775149b7881f7336ac3f7cd36193e90f214359c9d195f27"
+      },
+      {
+        "batch": "B1150",
+        "audit": "docs/CALENDAR-GYESA-TERMS-B1150.json",
+        "active_sha256": "7cc7eb938c559c39335bdf6702da17638e1f109495ba6663b456e42d4b4b9c59",
+        "audit_sha256": "dfd5a4c3089f3304f75b3db134613dec473e9cff09cf3ce5b94faf2f91b0e100"
       }
     ]
   },
@@ -5155,5 +5164,6 @@
   "progress_B1146": "B1146取得1772奎中3500馆方单历张局部缩图1（细格及后半年未核）；新获《卢尚枢日记》壬辰历原文录本、现代译注和二月逐日录文。卷首二月小致353日而自记354日，日记二月三十乙未且二三月朔相距30日；保留原字、校读二月大后12月大小与清本馆解全合354日，11月首间隔及24节气日干支均合。日记证实际使用30日标签，不锁定具体历本、地方独立定朔或时基。新增4来源、更新2问题、实图1，不增规则、案例、效验，四P0开放、软件冻结。",
   "progress_B1147": "B1147取得1773奎中3498单历张前后馆方缩图2，馆解四月小致383日却称384日，图首栏四月大、后幅总384日；卢尚枢日记同13月大小及闰三月，四月三十戊午实际记事支持四月大。保留馆解原字，校读384日；12处年内月首与1772→1773→1774两个跨年边界相合。25节气日干支内检24合1异：六月十九丙午立秋依月首应丁未，丙午为十八，保留原录不择改日数或干支。闰三月仅列立夏节，历月与节气月分离。1774初四占卜仅候选。新增5来源、更新2问题、实图2同一物件，四P0开放、软件冻结。",
   "progress_B1148": "B1148对读1773卢尚枢日记25节气汉文与同源韩译，日数23同2异：夏至初二庚申译初三、大雪廿四己酉译廿三；原录日干支支持原日数。六月十九丙午立秋为共同矛盾，保留十九丁未或十八丙午候选，未见底本。取得1774奎中3499前后实图2同一物件，馆解12月354日；依正月乙卯及清历月序递推，日记六月29日、十月29日实际干支全合，1775己酉仅候选。十月廿五乙巳渐之涣差二三爻，非单爻可达；不推断具体术法、时基或效验。新增5来源、更新2问题，四P0开放、软件冻结。",
-  "progress_B1149": "B1149 甲午年十二月首均得日记汉文，月大小同全年表及清历基线，共354日。英祖实录支持1775正月己酉。七至九月汉韩可配88日标同，汉文页面七月初六缺项，九月十至十三同存干支异常。日食与跨年只锚定日期。"
+  "progress_B1149": "B1149 甲午年十二月首均得日记汉文，月大小同全年表及清历基线，共354日。英祖实录支持1775正月己酉。七至九月汉韩可配88日标同，汉文页面七月初六缺项，九月十至十三同存干支异常。日食与跨年只锚定日期。",
+  "progress_B1150": "B1150 藏书阁K3-389册12年表和逐日栏、奎章阁承政院日记原页、清诗注及卢记逐日互校，1773立秋取六月十九丁未，保留卢氏年表十九丙午异文。夏至五月初二庚申、大雪十月廿四己酉均有原历支持。原历闰三月小，现代附表闰二月不取。"
 }
