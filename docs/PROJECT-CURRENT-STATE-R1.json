@@ -2731,9 +2731,12 @@
     "scripts/audit-shuntian-joseon-b1154.py",
     "docs/THREE-CALENDARS-B1155.json",
     "docs/batches/B1155-THREE-CALENDARS.md",
-    "scripts/audit-three-calendars-b1155.py"
+    "scripts/audit-three-calendars-b1155.py",
+    "docs/GYEONGSIN-MEMORIAL-B1156.json",
+    "docs/batches/B1156-GYEONGSIN-MEMORIAL.md",
+    "scripts/audit-gyeongsin-memorial-b1156.py"
   ],
-  "next": "B1155｜清刊顺天府、清刊朝鲜吉林栏与朝鲜印历三年72项。56项明分且无所列残损，全部相差42分，13项有省分，3项有损另列。清刊地区栏与本地印历72项日期及刻分标记相合。更正B1151甲午清明十一分，重算B1153。31项变时支、另2项只变日次。 B1156：Q0066/0064，复核庚申年正月十二观象监清乡书奏文。以《日省录》图0122–0123对《正祖实录》字正、夜子時及各省朝鲜栏，检验一分与四十二分是否同一比较层。1759双本、B0939/B0940、N26/40/94仍待，四P0开放、软件冻结。",
+  "next": "B1156｜1800正月十二观象监启，《日省录》书影作夜子初、子正，奎12743《正祖实录》作夜子時、子正。复算小暑、立春各差1分，霜降差42分并跨日。都城与朝鲜栏混用可以解释，需同年三栏实页判定。 B1157：Q0066/0064，用《日省录》五月十六、九月初六初七及十二月廿一日标核日干支，双算法检查庚申三气，区分按地改时与历算残差，优先检查霜降平真时能否改变日数。保留1759双本、B0939/B0940及N26/40/94。四P0开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2819,25 +2822,25 @@
     }
   },
   "last_batch": {
-    "id": "B1155",
-    "kind": "three_calendars",
-    "public_audit": "docs/THREE-CALENDARS-B1155.json",
-    "new_sources": 15,
+    "id": "B1156",
+    "kind": "gyeongsin_memorial",
+    "public_audit": "docs/GYEONGSIN-MEMORIAL-B1156.json",
+    "new_sources": 5,
     "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 15,
+    "new_page_coverage": 3,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2963,
+    "source_count_after": 2968,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 16,
+    "validation_checks": 12,
     "ci": "Pending exact push. See Actions on the published commit."
   },
   "execution_policy": {
@@ -5096,6 +5099,12 @@
         "audit": "docs/THREE-CALENDARS-B1155.json",
         "active_sha256": "a21e43b311163a94281c417bb5cbba2a65fbf9d417388a71b925063aa59d20ee",
         "audit_sha256": "08f1a3c86ef569ebab112835ec84b0c179b469e93ae15839b489fa30eb08f9bb"
+      },
+      {
+        "batch": "B1156",
+        "audit": "docs/GYEONGSIN-MEMORIAL-B1156.json",
+        "active_sha256": "6260e48ef268fe76185ca4322b9fcbf69fec89fee21b7f99089559a9ea638b6d",
+        "audit_sha256": "cf75a18076b9467490498c069bf5f2e0de664333713101feb5321933cc5e5e37"
       }
     ]
   },
@@ -5215,5 +5224,6 @@
   "progress_B1152": "B1152 甲午八月朔：分离前日预报、当地日食、世界食甚、黄经合朔和事后问答。两套算法支持汉阳食甚约09:06地方平时，北京约08:13。两种地点与两种钟面交叉，辰初辰正一组粗标签无法反推地点和时制。",
   "progress_B1153": "B1153 逐历年留出66项。无季节校正时汉阳真时更接近印历。另两年同一节气校正后平、真时平均绝对差4.846、4.856分，差受均时差年际变化约束。原材料能辨标签差，不能单独判钟制。",
   "progress_B1154": "B1154 清刊奎中3500顺天府对观象监壬辰册6，1772全24节气，两边明列分的20项均相差42分钟，4项省分另记。十一处时支变，十二月大寒顺天府廿七夜子、朝鲜廿八子正。月首一致可与交节跨日并存。",
-  "progress_B1155": "B1155｜清刊顺天府、清刊朝鲜吉林栏与朝鲜印历三年72项。56项明分且无所列残损，全部相差42分，13项有省分，3项有损另列。清刊地区栏与本地印历72项日期及刻分标记相合。更正B1151甲午清明十一分，重算B1153。31项变时支、另2项只变日次。"
+  "progress_B1155": "B1155｜清刊顺天府、清刊朝鲜吉林栏与朝鲜印历三年72项。56项明分且无所列残损，全部相差42分，13项有省分，3项有损另列。清刊地区栏与本地印历72项日期及刻分标记相合。更正B1151甲午清明十一分，重算B1153。31项变时支、另2项只变日次。",
+  "progress_B1156": "B1156｜1800正月十二观象监启，《日省录》书影作夜子初、子正，奎12743《正祖实录》作夜子時、子正。复算小暑、立春各差1分，霜降差42分并跨日。都城与朝鲜栏混用可以解释，需同年三栏实页判定。"
 }

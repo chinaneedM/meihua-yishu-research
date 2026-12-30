@@ -1,0 +1,289 @@
+{
+  "schema": "MH-GYEONGSIN-MEMORIAL-V1",
+  "batch": "B1156",
+  "parent_batch": "B1155",
+  "date": "2026-12-30",
+  "title": "庚申清乡书考准的三处时差与两处异文",
+  "baseline": {
+    "head": "e8b28810c436683588f8aa529b5801b5dd568c32",
+    "tree": "cba6e34a59aa305a3c2553c5e368ade6742bab21",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52680384902
+  },
+  "summary": "B1156｜1800正月十二观象监启，《日省录》书影作夜子初、子正，奎12743《正祖实录》作夜子時、子正。复算小暑、立春各差1分，霜降差42分并跨日。都城与朝鲜栏混用可以解释，需同年三栏实页判定。",
+  "scope": "B1110与B1155后续。同一奏文的版本、语法和可辨识范围，不把候选栏位当成1800原表。",
+  "prior_notes": {},
+  "sources": [
+    "MH-S-2964",
+    "MH-S-2965",
+    "MH-S-2966",
+    "MH-S-2967",
+    "MH-S-2968"
+  ],
+  "existing_sources": [
+    "MH-S-2801",
+    "MH-S-2921",
+    "MH-S-1149",
+    "MH-S-2951",
+    "MH-S-2956",
+    "MH-S-2961"
+  ],
+  "questions": [
+    "MH-Q-0064",
+    "MH-Q-0066"
+  ],
+  "data": {
+    "images": [
+      {
+        "id": "MH-S-2964",
+        "frame": "0122",
+        "bytes": 109034,
+        "sha256": "dbeced0db54314bf9e5e5cbf7b7513419caf8744b75b906b4af8d66ced47c286"
+      },
+      {
+        "id": "MH-S-2965",
+        "frame": "0123",
+        "bytes": 113102,
+        "sha256": "6454890ce7ee688e1d4dd0784ae3498ac6b9b386edc628809de292f787130a77"
+      },
+      {
+        "id": "MH-S-2966",
+        "frame": "005a",
+        "bytes": 553141,
+        "sha256": "d5670805487b5f181f23b971bb34971b4b66fa6d43584bad16d557b8de41557f"
+      }
+    ],
+    "records": [
+      [
+        "小暑",
+        5,
+        [
+          16,
+          "戌正初",
+          7
+        ],
+        [
+          16,
+          "戌正初",
+          8
+        ]
+      ],
+      [
+        "立春",
+        12,
+        [
+          21,
+          "未初二",
+          10
+        ],
+        [
+          21,
+          "未初二",
+          11
+        ]
+      ],
+      [
+        "霜降",
+        9,
+        [
+          6,
+          "夜子初三",
+          6
+        ],
+        [
+          7,
+          "子正二",
+          3
+        ]
+      ]
+    ],
+    "page_count_by_source": {
+      "MH-S-2964": 1,
+      "MH-S-2965": 1,
+      "MH-S-2966": 1
+    },
+    "variants": {
+      "ILS": [
+        "夜子初",
+        "子正"
+      ],
+      "JWS": [
+        "夜子時",
+        "子正"
+      ],
+      "web": [
+        "夜子時",
+        "字正"
+      ]
+    },
+    "source_order": [
+      "MH-S-2964+2965",
+      "MH-S-2966",
+      "MH-S-2801"
+    ],
+    "records_key": "据日省录，依奏序。每项为节气、月、清三元组、乡三元组。三元组依次为月内日、时支和初正刻序、分。清字暂不指定表栏。以初刻0、三刻45复算。",
+    "analysis": {
+      "pairs": [
+        {
+          "term": "小暑",
+          "qing": 1207,
+          "hyang": 1208,
+          "day_delta": 0,
+          "delta": 1,
+          "date_only": false
+        },
+        {
+          "term": "立春",
+          "qing": 820,
+          "hyang": 821,
+          "day_delta": 0,
+          "delta": 1,
+          "date_only": false
+        },
+        {
+          "term": "霜降",
+          "qing": 1431,
+          "hyang": 33,
+          "day_delta": 1,
+          "delta": 42,
+          "date_only": true
+        }
+      ],
+      "assignments": [
+        {
+          "qing": "SSS",
+          "KC": [
+            -41,
+            -41,
+            0
+          ],
+          "max_abs": 41
+        },
+        {
+          "qing": "SSC",
+          "KC": [
+            -41,
+            -41,
+            42
+          ],
+          "max_abs": 42
+        },
+        {
+          "qing": "SCS",
+          "KC": [
+            -41,
+            1,
+            0
+          ],
+          "max_abs": 41
+        },
+        {
+          "qing": "SCC",
+          "KC": [
+            -41,
+            1,
+            42
+          ],
+          "max_abs": 42
+        },
+        {
+          "qing": "CSS",
+          "KC": [
+            1,
+            -41,
+            0
+          ],
+          "max_abs": 41
+        },
+        {
+          "qing": "CSC",
+          "KC": [
+            1,
+            -41,
+            42
+          ],
+          "max_abs": 42
+        },
+        {
+          "qing": "CCS",
+          "KC": [
+            1,
+            1,
+            0
+          ],
+          "max_abs": 1
+        },
+        {
+          "qing": "CCC",
+          "KC": [
+            1,
+            1,
+            42
+          ],
+          "max_abs": 42
+        }
+      ],
+      "conditional": [
+        "CCS"
+      ]
+    },
+    "model": "S=清刊都城，C=清刊朝鲜，K=本地。假定C−S=42，穷举清字三处指S或C，逐项计算使数据成立所需K−C。1分阈值据本启自述，属于事后条件分析，未测概率。",
+    "limits": [
+      "同一启文的平行记录，不能把三种文本作三次独立实测。",
+      "馆录指向太白山本卷53第5张A面，但并未核其原影。奎12743图005a须分开记。",
+      "清与乡两种庚申年印历未获三栏同项，K3-389止1796，K3-399所列嘉庆元年后接八年。"
+    ]
+  },
+  "review": {
+    "script": "scripts/audit-gyeongsin-memorial-b1156.py",
+    "checks": {
+      "all_fields": true,
+      "ordered": true,
+      "one_group": true,
+      "frost": true,
+      "hour": true,
+      "samples": true,
+      "no_constant": true,
+      "scope": true,
+      "sensitivity": true,
+      "no_exact": true,
+      "number": true,
+      "distinct_scans": true
+    },
+    "new_page_coverage": 3,
+    "new_cases": 0,
+    "new_predictive_validation": 0,
+    "software_changed": false
+  },
+  "next": "B1157：Q0066/0064，用《日省录》五月十六、九月初六初七及十二月廿一日标核日干支，双算法检查庚申三气，区分按地改时与历算残差，优先检查霜降平真时能否改变日数。保留1759双本、B0939/B0940及N26/40/94。四P0开放，软件冻结。",
+  "entries": [
+    {
+      "id": "MH-LEX-0122",
+      "term": "清乡书考准／子时初正交换",
+      "system": "梅花易数",
+      "work": "庚申正月十二观象监启",
+      "anchors": [
+        "日省录0657图0122–0123",
+        "正祖实录卷53第5张a及国史馆第六条"
+      ],
+      "context": "同一启文对小暑、立春言各差一分，对霜降另言差一日与加四十二分。",
+      "grammar": "各承前两项，九月中气霜降另起一项。初正交换指子时两个分段的交界。清、乡首先标书别，单字不保证指定同一表栏。",
+      "preferred": "依日省录初、正计算，实录時与网上字正分录。",
+      "alternatives": [
+        "三气各差一分",
+        "凡写清一概指北京栏"
+      ],
+      "impact": "子时数不变，采用两书所系日期可改变日数。",
+      "support": [
+        "MH-S-2964",
+        "MH-S-2965",
+        "MH-S-2966",
+        "MH-S-2967",
+        "MH-S-2801"
+      ],
+      "status": "witness_limited",
+      "limit": "只及本启。庚申年实际栏位待对同年印本。"
+    }
+  ]
+}
