@@ -1,0 +1,167 @@
+{
+  "schema": "MH-FIVE-CASE-INVERSE-V1",
+  "batch": "B1168",
+  "parent_batch": "B1167",
+  "date": "2026-12-30",
+  "title": "从五个动爻能反推出哪一套卦数",
+  "baseline": {
+    "head": "e76609b2802b2d02c87f2e2b62c391599775464f",
+    "tree": "e18c5f7cad3f20a2b851c1b831d329e4e761515a",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52686296215
+  },
+  "summary": "B1168 五例遮去加数，限定一至八各用一次及加时零、一、二次。120960种设定中仅凭动爻余96种，读回总数余4种，均加时一次。再看乾或巽一项及坎或坤一项即唯一。两种算法交叉复核候选集合。",
+  "scope": "只许给八卦各配1到8的不同整数，在两卦数之和上加0、1、2次时支序。卦名、时支、卦序上下和动爻读数均先固定。",
+  "prior_notes": {},
+  "sources": [],
+  "existing_sources": [
+    "MH-S-2835"
+  ],
+  "questions": [
+    "MH-Q-0001",
+    "MH-Q-0064"
+  ],
+  "data": {
+    "computed": {
+      "order": "乾兑离震巽坎艮坤",
+      "permutations": 40320,
+      "tested": 120960,
+      "multipliers": [
+        0,
+        1,
+        2
+      ],
+      "by_lines": [
+        32,
+        32,
+        32
+      ],
+      "by_totals": [
+        0,
+        4,
+        0
+      ],
+      "residue_maps": [
+        8,
+        8,
+        8
+      ],
+      "survivor_maps": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          8,
+          7,
+          6
+        ],
+        [
+          5,
+          2,
+          3,
+          4,
+          1,
+          6,
+          7,
+          8
+        ],
+        [
+          5,
+          2,
+          3,
+          4,
+          1,
+          8,
+          7,
+          6
+        ]
+      ],
+      "written_operands": "乾兑离巽坎艮坤",
+      "minimal_labels_lines": [
+        "乾兑坎",
+        "乾兑坤",
+        "乾离坤",
+        "乾艮坤",
+        "巽艮坤"
+      ],
+      "minimal_labels_totals": [
+        "乾坎",
+        "乾坤",
+        "巽坎",
+        "巽坤"
+      ],
+      "minimal_totals": [
+        [
+          35,
+          38
+        ]
+      ],
+      "sum_discriminators": [
+        "乾坎",
+        "乾坤",
+        "巽坎",
+        "巽坤"
+      ],
+      "line_discriminators_for_reference": [
+        "乾坤",
+        "巽坎"
+      ],
+      "synthetic_kun_qian_wu": [
+        [
+          16,
+          4
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          20,
+          2
+        ],
+        [
+          18,
+          6
+        ]
+      ],
+      "independent_construction": true
+    },
+    "scope": "只许给八卦各配1到8的不同整数，在两卦数之和上加0、1、2次时支序。卦名、时支、卦序上下和动爻读数均先固定。",
+    "page_count_by_source": {},
+    "locator_append": "复用物理33、35–38五式，形式遮蔽试验。",
+    "assessment_append": "只按五爻位有96种试算，同总数余4种。一对卦各取一个原文加数可辨两组换位。没有新增传承证据。"
+  },
+  "review": {
+    "script": "scripts/audit-five-case-inverse-b1168.py",
+    "checks": {
+      "replay": true,
+      "domain": true,
+      "line_filters": true,
+      "total_filters": true,
+      "swaps": true,
+      "label_minimality": true,
+      "two_pages": true,
+      "controls": true,
+      "example": true,
+      "no_images": true
+    },
+    "new_page_coverage": 0,
+    "new_cases": 0,
+    "new_predictive_validation": 0,
+    "software_changed": false
+  },
+  "next": "B1169：Q0001/0064，核物理27–32叩门、声音及西林。检验跨题能否用独立的数与卦对应解除两对换位，区分卦数、声次、字画和时数，不把不同输入法预设为同一套。四P0开放，软件冻结。"
+}

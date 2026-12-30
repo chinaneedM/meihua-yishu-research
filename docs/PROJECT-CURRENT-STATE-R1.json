@@ -2767,9 +2767,12 @@
     "scripts/audit-five-topic-orders-b1166.py",
     "docs/HOUR-NUMBER-COLLISION-B1167.json",
     "docs/batches/B1167-HOUR-NUMBER-COLLISION.md",
-    "scripts/audit-hour-number-collision-b1167.py"
+    "scripts/audit-hour-number-collision-b1167.py",
+    "docs/FIVE-CASE-INVERSE-B1168.json",
+    "docs/batches/B1168-FIVE-CASE-INVERSE.md",
+    "scripts/audit-five-case-inverse-b1168.py"
   ],
-  "next": "B1167 老人、少年、牛、鸡、枯枝五例，按乾一序加时，或改取坎一序不加时，动爻全同。牛例明写21非3，枯枝10非16。回到原式可排除后一反设。遍查768种组合，同爻128种，其中同总数30种。 B1168：Q0001/0064，在一至八各用一次的有限模型中查五例能否反推卦数。分开动爻、和数、加数三层，找能消除余歧的最小原文信息及合成对照。四P0开放，软件冻结。",
+  "next": "B1168 五例遮去加数，限定一至八各用一次及加时零、一、二次。120960种设定中仅凭动爻余96种，读回总数余4种，均加时一次。再看乾或巽一项及坎或坤一项即唯一。两种算法交叉复核候选集合。 B1169：Q0001/0064，核物理27–32叩门、声音及西林。检验跨题能否用独立的数与卦对应解除两对换位，区分卦数、声次、字画和时数，不把不同输入法预设为同一套。四P0开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2855,9 +2858,9 @@
     }
   },
   "last_batch": {
-    "id": "B1167",
-    "kind": "hour_number_collision",
-    "public_audit": "docs/HOUR-NUMBER-COLLISION-B1167.json",
+    "id": "B1168",
+    "kind": "five_case_inverse",
+    "public_audit": "docs/FIVE-CASE-INVERSE-B1168.json",
     "new_sources": 0,
     "updated_sources": 1,
     "new_questions": 0,
@@ -2873,7 +2876,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 17,
+    "validation_checks": 10,
     "ci": "Pending exact push. See Actions on the published commit."
   },
   "execution_policy": {
@@ -5204,6 +5207,12 @@
         "audit": "docs/HOUR-NUMBER-COLLISION-B1167.json",
         "active_sha256": "04b0be0bc1bdfdd2dfb71ecdc293e9804fc9d9608aa84980ac27fe4e53cd1e2a",
         "audit_sha256": "23e217052ae7d9076c0f6b8bbd3d4f3cac67c59ddd583f0ac6bc46d4d14dcd2b"
+      },
+      {
+        "batch": "B1168",
+        "audit": "docs/FIVE-CASE-INVERSE-B1168.json",
+        "active_sha256": "bcc8220de16b9dc76bc6d33f2da7b3cbf3f7149f0778fc1cfb2b649768848e8f",
+        "audit_sha256": "a874787bb326d4e7e95c42d79540629d1611e8034db2a1d6f08cc4e67eb1e598"
       }
     ]
   },
@@ -5335,5 +5344,6 @@
   "progress_B1164": "B1164｜实获MH-S-2835全PDF，补物理26、40、94，累计47面。牡丹占年数六，25取乾、29取巽，五动变鼎，互乾。风觉南来家人、东来益符合来向。目录1642未升作抄记。",
   "progress_B1165": "B1165 补看《心易梅花數》物理44–92，全册96面均有定位。十八占末题后见寛永十八辛巳（1641）仲秋廿四日，夹写段后又有十九壬午（1642）九月上旬及校合。目录年可与第二款互核，初成、现本抄成与校合时间仍须分开。",
   "progress_B1166": "B1166 韩国藏写本十八题定位至物理59–82。入学五、生产六、行人十三与庆应同位。第四题婚相／婚姻两存，第七题食旁写。剔除三处争读，主行同位同题同号与庆应合14/15，计入旁食后文明也合14/15。不能据总数或相合率定谱系。",
-  "progress_B1167": "B1167 老人、少年、牛、鸡、枯枝五例，按乾一序加时，或改取坎一序不加时，动爻全同。牛例明写21非3，枯枝10非16。回到原式可排除后一反设。遍查768种组合，同爻128种，其中同总数30种。"
+  "progress_B1167": "B1167 老人、少年、牛、鸡、枯枝五例，按乾一序加时，或改取坎一序不加时，动爻全同。牛例明写21非3，枯枝10非16。回到原式可排除后一反设。遍查768种组合，同爻128种，其中同总数30种。",
+  "progress_B1168": "B1168 五例遮去加数，限定一至八各用一次及加时零、一、二次。120960种设定中仅凭动爻余96种，读回总数余4种，均加时一次。再看乾或巽一项及坎或坤一项即唯一。两种算法交叉复核候选集合。"
 }
