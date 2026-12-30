@@ -1,0 +1,177 @@
+{
+  "schema": "MH-HOEI-BELL-ANCHORS-V1",
+  "batch": "B1181",
+  "parent_batch": "B1180",
+  "date": "2026-12-30",
+  "title": "明六、暮六：报刻与时段的分界",
+  "baseline": {
+    "head": "d0f83c58d2c2aa4a5e0f73d7430308ef9901ceca",
+    "tree": "b0c02d7985145745ed464ef2879e700308e3332c",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52693150427
+  },
+  "summary": "B1181 核宝永1707年12月16日民用时现代重建图2-2，明六06:12、暮六17:13（追算明石标准时），昼夜各六分复得十二报刻。图以钟声为支段起点；正文昼八指随后约一小时。1688双天符藏品照片及1707吉原注进未校录文只作相邻时代旁证。支段起点与报刻居中竞争假设可改变时数、下卦及动爻，未定古市本边界。",
+  "scope": "时代邻近器物图、1707民用时现代重建和未校录文；只检验取数候选区分力，不确立古市本实际时界。",
+  "sources": [
+    "MH-S-3011",
+    "MH-S-3012",
+    "MH-S-3013"
+  ],
+  "existing_sources": [
+    "MH-S-2599",
+    "MH-S-2600",
+    "MH-S-2653",
+    "MH-S-3010"
+  ],
+  "questions": [
+    "MH-Q-0001",
+    "MH-Q-0064",
+    "MH-Q-0065"
+  ],
+  "data": {
+    "report": {
+      "source": "MH-S-3012",
+      "url": "https://www.bousai.go.jp/kyoiku/kyokun/kyoukunnokeishou/rep/1707_houei_fujisan_funka/pdf/1707-houei-fujisanFUNKA_06_chap2.pdf",
+      "physical_pages": [
+        21,
+        22
+      ],
+      "printed_pages": [
+        49,
+        50
+      ],
+      "date": "1707-12-16",
+      "region": "富士山周边（现代报告未给图2-2精确观测点）",
+      "reference": "现代明石标准时的历史追算，非当日钟面",
+      "dawn_local_label": "06:24",
+      "dusk_local_label": "17:26",
+      "dawn_standard_minute": 372,
+      "dusk_standard_minute": 1033,
+      "day_minutes": 661,
+      "night_minutes": 779,
+      "branch_order": [
+        "卯",
+        "辰",
+        "巳",
+        "午",
+        "未",
+        "申",
+        "酉",
+        "戌",
+        "亥",
+        "子",
+        "丑",
+        "寅"
+      ],
+      "printed_bell_standard_minutes": [
+        372,
+        482,
+        592,
+        703,
+        813,
+        923,
+        1033,
+        1163,
+        1293,
+        1423,
+        112,
+        242
+      ],
+      "rounding": "按锚点间隔六等分，分钟半入；保留原图精度，不反推出精确太阳位置",
+      "diagram_phase": "外环支段以报刻作起点；正文昼八举例为八声后约一小时，不概括所有用语",
+      "caution": "报告关于春秋分昼夜等长的概括与含晨昏各36分的昼夜定义不严格等同；本批只复算实际图值。地方时与明石时换算未独立复原。"
+    },
+    "clock": {
+      "source": "MH-S-3011",
+      "catalogue_year": 1688,
+      "attribution": "馆方推测津田助左卫门（三代）",
+      "photo_url": "https://museum.seiko.co.jp/uploads/ca5c6be0cac8f928e2f67b482c3cc004c35c8efc.jpg",
+      "photo_viewed": true,
+      "inscription_verified": false,
+      "calibration_record": false
+    },
+    "dispatch": {
+      "source": "MH-S-3013",
+      "event_date": "宝永四年十一月廿三日",
+      "site": "吉原宿",
+      "term": "暮六ツ時より",
+      "status": "未校订录文",
+      "original_page_verified": false,
+      "iiif_attempt": "viewer and manifest unavailable",
+      "independent_clock_observation": false
+    },
+    "candidate_probe": {
+      "status": "纯形式反事实，不是历史占例",
+      "same_date_sum": 12,
+      "reference": "同一追算明石时轴",
+      "models": [
+        "图中报刻为支段始界",
+        "假设报刻为相邻支段的中心标志（最近报刻归属）"
+      ],
+      "cases": [
+        {
+          "minute": 360,
+          "branch": [
+            "寅",
+            "卯"
+          ],
+          "operands": [
+            3,
+            4
+          ],
+          "lower": [
+            7,
+            8
+          ],
+          "moving": [
+            3,
+            4
+          ]
+        },
+        {
+          "minute": 450,
+          "branch": [
+            "卯",
+            "辰"
+          ],
+          "operands": [
+            4,
+            5
+          ],
+          "lower": [
+            8,
+            1
+          ],
+          "moving": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "old_edition_boundary": null
+  },
+  "review": {
+    "script": "scripts/audit-hoei-bell-anchors-b1181.py",
+    "checks": {
+      "twelve_anchors": true,
+      "day_night_sum": true,
+      "day_night_distinct": true,
+      "printed_rounding": true,
+      "branch_index": true,
+      "day_six_and_night_six": true,
+      "phase_probe_one": true,
+      "phase_probe_two": true,
+      "not_actual_cast": true,
+      "old_edition_boundary_unresolved": true
+    },
+    "new_page_coverage": 0,
+    "new_modern_report_pages_viewed": 2,
+    "new_object_photos_viewed": 1,
+    "new_cases": 0,
+    "new_predictive_validation": 0,
+    "software_changed": false
+  },
+  "next": "B1182：Q0001/0064/0065，追查元禄前后同地可定位的时计图、日用书或双重纪时原记录，重点区分钟点、支段始界与正刻。以B1181为现代重建对照，不把1707追算钟点移植到古市本。若无原页或独立双记，保留候选并转查具有区分力的实测锚；四P0开放，软件冻结。"
+}
