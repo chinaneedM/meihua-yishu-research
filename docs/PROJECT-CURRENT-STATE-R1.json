@@ -2737,9 +2737,12 @@
     "scripts/audit-gyeongsin-memorial-b1156.py",
     "docs/GYEONGSIN-CLOCKS-B1157.json",
     "docs/batches/B1157-GYEONGSIN-CLOCKS.md",
-    "scripts/audit-gyeongsin-clocks-b1157.py"
+    "scripts/audit-gyeongsin-clocks-b1157.py",
+    "docs/LICHUN-RECAP-B1158.json",
+    "docs/batches/B1158-LICHUN-RECAP.md",
+    "scripts/audit-lichun-recap-b1158.py"
   ],
-  "next": "B1157｜核庚申四个日标。霜降按汉阳平时约初六23:48、真时约初七00:03，乡书记初七00:33，三者皆子。现代钟面直接比和用早期同气偏差再比，竟使清方霜降更近的地点反转，不能仅据分钟近似认定表栏。 B1158：Q0066/0064，回到历书本身。实核癸巳末立春清刊月页及甲午正月回载、朝鲜印本月日页，检查正月节是否即改历月，并核各省表排序所说经纬与刻分。1759双本、B0939/B0940、N26/40/94保留。四P0开放，软件冻结。",
+  "next": "B1158｜癸巳末立春，清、朝鲜两套历书各有年表、日栏、次年回载三处。顺天府年前十二月廿三，朝鲜年前十二月廿四，同称正月节。回载止刻相差45分，年表补足明分后差42分。节名不能直接替换起卦月数。 B1159：Q0066/0064，回到《心易梅花數》年月日时取数，检验同卦能否反推日界、换年或节月。用癸巳末立春与三年真值对照建立最少区分条件，复核全包并列仍待的1759双本、B0939/B0940及N26/40/94。四P0开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2825,25 +2828,25 @@
     }
   },
   "last_batch": {
-    "id": "B1157",
-    "kind": "gyeongsin_clocks",
-    "public_audit": "docs/GYEONGSIN-CLOCKS-B1157.json",
-    "new_sources": 4,
+    "id": "B1158",
+    "kind": "lichun_recap",
+    "public_audit": "docs/LICHUN-RECAP-B1158.json",
+    "new_sources": 9,
     "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 0,
+    "new_page_coverage": 12,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2972,
+    "source_count_after": 2981,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 14,
+    "validation_checks": 13,
     "ci": "Pending exact push. See Actions on the published commit."
   },
   "execution_policy": {
@@ -5114,6 +5117,12 @@
         "audit": "docs/GYEONGSIN-CLOCKS-B1157.json",
         "active_sha256": "e0b7cd46f2f667730881daad4cdce235c70aa8e550fbc226cf5c35910c81e2cd",
         "audit_sha256": "d6e4f43d52696992c2be363e57dcb898b6aff47aad253dc65e6440eb46dc69af"
+      },
+      {
+        "batch": "B1158",
+        "audit": "docs/LICHUN-RECAP-B1158.json",
+        "active_sha256": "0dfa3d1c1ef3ff76f7c7e35b91b1d0f11ce6f08fbb1e1a3bfa20ce808134783c",
+        "audit_sha256": "2b72fb1dcd614660cc6c66e59ce41aca3abdb580180319ff9f2dbd92d7d6c0b1"
       }
     ]
   },
@@ -5235,5 +5244,6 @@
   "progress_B1154": "B1154 清刊奎中3500顺天府对观象监壬辰册6，1772全24节气，两边明列分的20项均相差42分钟，4项省分另记。十一处时支变，十二月大寒顺天府廿七夜子、朝鲜廿八子正。月首一致可与交节跨日并存。",
   "progress_B1155": "B1155｜清刊顺天府、清刊朝鲜吉林栏与朝鲜印历三年72项。56项明分且无所列残损，全部相差42分，13项有省分，3项有损另列。清刊地区栏与本地印历72项日期及刻分标记相合。更正B1151甲午清明十一分，重算B1153。31项变时支、另2项只变日次。",
   "progress_B1156": "B1156｜1800正月十二观象监启，《日省录》书影作夜子初、子正，奎12743《正祖实录》作夜子時、子正。复算小暑、立春各差1分，霜降差42分并跨日。都城与朝鲜栏混用可以解释，需同年三栏实页判定。",
-  "progress_B1157": "B1157｜核庚申四个日标。霜降按汉阳平时约初六23:48、真时约初七00:03，乡书记初七00:33，三者皆子。现代钟面直接比和用早期同气偏差再比，竟使清方霜降更近的地点反转，不能仅据分钟近似认定表栏。"
+  "progress_B1157": "B1157｜核庚申四个日标。霜降按汉阳平时约初六23:48、真时约初七00:03，乡书记初七00:33，三者皆子。现代钟面直接比和用早期同气偏差再比，竟使清方霜降更近的地点反转，不能仅据分钟近似认定表栏。",
+  "progress_B1158": "B1158｜癸巳末立春，清、朝鲜两套历书各有年表、日栏、次年回载三处。顺天府年前十二月廿三，朝鲜年前十二月廿四，同称正月节。回载止刻相差45分，年表补足明分后差42分。节名不能直接替换起卦月数。"
 }
