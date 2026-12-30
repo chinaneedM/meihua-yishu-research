@@ -1,0 +1,238 @@
+{
+  "schema": "MH-LUNAR-DATE-TRANSITION-IDENTIFIABILITY-V1",
+  "batch": "B1185",
+  "parent_batch": "B1184",
+  "date": "2026-12-31",
+  "title": "年月日时取数的相邻历日转换与时数补偿",
+  "baseline": {
+    "head": "bb8922060a83eb5cb430f745faf5aab1b5e6c02e",
+    "tree": "c635f3354981acaee13c11c0cff857565473b718",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52791065539
+  },
+  "summary": "B1185 复读卷一年月日时起例与季本十例，区分年支数、月序、月内日序与后天占例干支日标签；B1037/B1133/B965/B851/B1159既有证据去重，未获同次直接梅花占事的独立历日地点锚。沿B851同盘同余式，按普通月、闰月沿本月数及年支循环列九类相邻历日边界，JS穷举8784个合成日期转换、1264896组时数配对，Python差值直方图独立复算一致；全盘同为0，上卦均异，但94766组下卦和动爻相同。限定月长29/30与约定取数模型，不代表历史历日发生频数，不认定实际时制或历法，不新增图验和预测效验。",
+  "scope": "既有文本定向复核、数学条件模型和反例；非新历书实物、实际历日重建或占验统计",
+  "sources": [],
+  "existing_sources": [
+    "MH-S-0006",
+    "MH-S-1693",
+    "MH-S-0308"
+  ],
+  "questions": [
+    "MH-Q-0001",
+    "MH-Q-0064",
+    "MH-Q-0066"
+  ],
+  "data": {
+    "text_witnesses": [
+      {
+        "url": "https://zh.wikisource.org/wiki/梅花易數/卷一",
+        "locator": "年月日時起例，网页261–265行",
+        "role": "年支1–12、月序1–12、月内日1–30及计算规则"
+      },
+      {
+        "url": "https://www.shidianguji.com/zh/book/7398438943139561524/chapter/1kcwz9a73rea2",
+        "locator": "梅花數所载邵康節占驗，网页485–556行",
+        "role": "十例直接文本；两例年月日数，五例后天日支/干支标签未入余数；其余不是明确年月日法"
+      }
+    ],
+    "prior_audits": [
+      "B851",
+      "B965",
+      "B1037",
+      "B1133",
+      "B1159",
+      "B1184"
+    ],
+    "boundary_model": {
+      "year_number": [
+        1,
+        12
+      ],
+      "month_number": [
+        1,
+        12
+      ],
+      "month_lengths": [
+        29,
+        30
+      ],
+      "repeat_month_number_on_leap": true,
+      "ordinary_year_boundary": "month 12 to month 1, year branch y to y%12+1",
+      "nonclaim": "synthetic edges, not actual historical calendars; no claim of all possible legal intercalations, historical day boundaries or frequency"
+    },
+    "formula": {
+      "base": "S=y+m+d",
+      "cast": "r8(S), r8(S+h), r6(S+h)",
+      "full_collision": "delta_S mod 8=0 and (delta_S+delta_h) mod 24=0",
+      "partial_collision": "(delta_S+delta_h) mod 24=0"
+    },
+    "rows": [
+      {
+        "kind": "month_internal",
+        "delta": 1,
+        "mod8": 1,
+        "mod24": 1,
+        "hour_compensation": [
+          -1
+        ],
+        "pair_count": 11
+      },
+      {
+        "kind": "month_29",
+        "delta": -27,
+        "mod8": 5,
+        "mod24": 21,
+        "hour_compensation": [
+          3
+        ],
+        "pair_count": 9
+      },
+      {
+        "kind": "month_30",
+        "delta": -28,
+        "mod8": 4,
+        "mod24": 20,
+        "hour_compensation": [
+          4
+        ],
+        "pair_count": 8
+      },
+      {
+        "kind": "leap_entry_29",
+        "delta": -28,
+        "mod8": 4,
+        "mod24": 20,
+        "hour_compensation": [
+          4
+        ],
+        "pair_count": 8
+      },
+      {
+        "kind": "leap_entry_30",
+        "delta": -29,
+        "mod8": 3,
+        "mod24": 19,
+        "hour_compensation": [
+          5
+        ],
+        "pair_count": 7
+      },
+      {
+        "kind": "year_29",
+        "delta": -38,
+        "mod8": 2,
+        "mod24": 10,
+        "hour_compensation": [
+          -10
+        ],
+        "pair_count": 2
+      },
+      {
+        "kind": "year_30",
+        "delta": -39,
+        "mod8": 1,
+        "mod24": 9,
+        "hour_compensation": [
+          -9
+        ],
+        "pair_count": 3
+      },
+      {
+        "kind": "year_branch_wrap_29",
+        "delta": -50,
+        "mod8": 6,
+        "mod24": 22,
+        "hour_compensation": [
+          2
+        ],
+        "pair_count": 10
+      },
+      {
+        "kind": "year_branch_wrap_30",
+        "delta": -51,
+        "mod8": 5,
+        "mod24": 21,
+        "hour_compensation": [
+          3
+        ],
+        "pair_count": 9
+      }
+    ],
+    "counts": {
+      "transitions": 8784,
+      "pairs": 1264896,
+      "upper_equal": 0,
+      "full_equal": 0,
+      "lower_and_line_equal": 94766,
+      "delta_histogram": {
+        "1": 8208,
+        "-28": 276,
+        "-27": 132,
+        "-29": 144,
+        "-38": 11,
+        "-39": 11,
+        "-50": 1,
+        "-51": 1
+      }
+    },
+    "example": {
+      "source": "观梅占",
+      "observed_input": [
+        34,
+        9
+      ],
+      "observed": [
+        2,
+        3,
+        1
+      ],
+      "synthetic_input": [
+        35,
+        8
+      ],
+      "counterfactual": [
+        3,
+        3,
+        1
+      ]
+    },
+    "minimum_record_fields": [
+      "event role and same-event identifier",
+      "raw year/month/day wording and day stem/branch if present",
+      "calendar provenance, year numbering and leap flag",
+      "raw location and observer/reference person",
+      "absolute time or independent bound with uncertainty and clock reference",
+      "explicit date boundary and branch boundary alternatives",
+      "original recorded casting output and rule version",
+      "independent outcome, separately timed, only for efficacy"
+    ],
+    "independent_event_date_anchor_new": false
+  },
+  "review": {
+    "script": "scripts/audit-lunar-date-transition-b1185.py",
+    "checks": 10,
+    "check_results": {
+      "date_edges": true,
+      "pair_count": true,
+      "upper_always_changes": true,
+      "full_tuple_never_equal": true,
+      "partial_collision_count": true,
+      "all_deltas_nonzero_mod8": true,
+      "crosscheck_hist": true,
+      "observed_tuple": true,
+      "counterfactual_tuple": true,
+      "all_compensations_match": true
+    },
+    "local_recompute": true,
+    "execution": "JS direct enumeration; independent local Python Counter difference-distribution recomputation (same model, not original calendar); no local full repository R5",
+    "new_page_coverage": 0,
+    "new_modern_report_pages_viewed": 0,
+    "new_object_photos_viewed": 0,
+    "new_cases": 0,
+    "new_predictive_validation": 0,
+    "software_changed": false
+  },
+  "next": "B1186：Q0064/0066/0001，沿B1185日期标签与时间锚分离，定向检验同一物理朔时在不同地点/历法下可能形成的日期差：先核B1101、B1110、B1155等已有实际历书对照，选择未覆盖的同年同朔明分/历日见证或直接梅花记录；必须区分官历日期、地方日边界和闰月编号，若无新见证则仅做独立可证伪记录条件与候选对照，不重复B1159组合搜索。四P0开放，软件冻结。"
+}
