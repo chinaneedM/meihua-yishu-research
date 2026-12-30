@@ -1,0 +1,166 @@
+{
+  "schema": "MH-GIMYO-OBSERVANCE-V1",
+  "batch": "B1162",
+  "parent_batch": "B1161",
+  "date": "2026-12-30",
+  "title": "改历后的第二次通知与寒食亲祭",
+  "baseline": {
+    "head": "61c72a368b64a4b6a77f1dd9ace547b260750167",
+    "tree": "85b3c8781b78e6beed62107a886ee0278961b0aa",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52683177067
+  },
+  "summary": "B1162｜官档原页现已直证己卯二、三月大小相换，寒食、清明日期调整。另见三月初十孝昭殿亲祭。初九传香、世子入对、初十亲祭不是同一时点。谷雨与改前历页仍待，不能把现代合朔回算当成历史成因。",
+  "scope": "补核祭期调整与实施，不推断失佚的历书版次。纠正后续参考编号。",
+  "prior_notes": {},
+  "sources": [
+    "MH-S-2998",
+    "MH-S-2999",
+    "MH-S-3000",
+    "MH-S-3001",
+    "MH-S-3002"
+  ],
+  "existing_sources": [
+    "MH-S-0939",
+    "MH-S-0940",
+    "MH-S-2982",
+    "MH-S-2983",
+    "MH-S-2984",
+    "MH-S-2995",
+    "MH-S-2835"
+  ],
+  "questions": [
+    "MH-Q-0064",
+    "MH-Q-0066"
+  ],
+  "data": {
+    "images": [
+      {
+        "id": "MH-S-2998",
+        "page": "016a",
+        "vol": 1164,
+        "bytes": 464187,
+        "sha256": "c80a0f6db890a323044e432b8553f00cda54fdf3d178d0ba4bc7dcd0751b87bb"
+      },
+      {
+        "id": "MH-S-2999",
+        "page": "016b",
+        "vol": 1164,
+        "bytes": 550107,
+        "sha256": "25c95fa7cae468027ccc98e74f95fa7f25d68f0744e9962d77e1f5d0cc4626c7"
+      },
+      {
+        "id": "MH-S-3000",
+        "page": "059a",
+        "vol": 1166,
+        "bytes": 288104,
+        "sha256": "3641379d74ca7f0feba719448d8732e17234dae218c8eeb5ac87879d7d30b84d"
+      }
+    ],
+    "page_count_by_source": {
+      "MH-S-2998": 1,
+      "MH-S-2999": 1,
+      "MH-S-3000": 1
+    },
+    "months": [
+      2,
+      3
+    ],
+    "rituals_in_order": [
+      "寒食",
+      "清明"
+    ],
+    "events": [
+      [
+        9,
+        "王",
+        "涵仁亭庭",
+        "辰时",
+        null,
+        "亲传香",
+        "MH-S-3002",
+        null
+      ],
+      [
+        9,
+        "世子",
+        "徽宁殿",
+        "三更二点",
+        "四更一点",
+        "入对、候时行礼",
+        "MH-S-3002",
+        null
+      ],
+      [
+        10,
+        "王",
+        "孝昭殿",
+        "四更",
+        null,
+        "亲祭行礼讫",
+        "MH-S-3000",
+        null
+      ]
+    ],
+    "events_key": "三月题日、人物、地点、入条时、正文另见时、动作、依据、现代物理时刻。三更二点不径换算为某个时支。",
+    "old_page": null,
+    "cause": null,
+    "ref_fix": {
+      "MH-S-0939": "《明季南略》卷十五·乡城异岁",
+      "MH-S-0940": "钱海岳《南明史稿》卷六·历志"
+    },
+    "prior_check": "B1158提交f993701beb8d53692f072909b21a9eba73539da8 的结构工作流52681759503后续成功，最终同SHA 12/12，R5恢复52681759515。保留B1159发布时的11/12快照。",
+    "evidence": "先有颁改令，后据礼曹陈明月份、调整节日并要求再通知，宫中另有祭祀行动。通知到达、民户实领、改前后印本及成因各待证。"
+  },
+  "review": {
+    "script": "scripts/audit-gimyo-observance-b1162.py",
+    "checks": {
+      "frames": true,
+      "corrected_scope": true,
+      "headings": true,
+      "actors": true,
+      "titles": true,
+      "locations": true,
+      "time_layer": true,
+      "not_converted": true,
+      "mappings": true,
+      "chen": true,
+      "unresolved": true,
+      "refs": true
+    },
+    "new_page_coverage": 3,
+    "new_cases": 0,
+    "new_predictive_validation": 0,
+    "software_changed": false
+  },
+  "next": "B1163：Q0066/0064，收束己卯纠历，转核明末清初并用历法的具体朔闰差。旧称B0939/B0940的实指是来源MH-S-0939/0940，先核B485、B486、B510已有内容，不重复计乡城异岁。优先新同年历表与日记纪日对照。另核MH-S-2835 N26/40/94，四P0开放、软件冻结。",
+  "entries": [
+    {
+      "id": "MH-LEX-0125",
+      "term": "大小相换／差退／更为知委",
+      "system": "梅花易数",
+      "work": "承政院日记英祖三十五年正月初四礼曹条",
+      "anchors": [
+        "奎12788册1164 016a–016b"
+      ],
+      "context": "原祭期已告京外，今据观象监草记调整，又请知委。",
+      "grammar": "大小是相换之项，寒食清明日子为差退的主语。“更”承“曾已”表示再行通知。",
+      "preferred": "二月与三月月长互换，相关日期推后，再作通知。",
+      "alternatives": [
+        "两个历月次序倒置",
+        "差退必指天文瞬间推迟",
+        "通知即保证各户已改历"
+      ],
+      "impact": "需核事时实际使用的版次和日序，不能拿现行通书径填私人记录。",
+      "support": [
+        "MH-S-2998",
+        "MH-S-2999",
+        "MH-S-3001",
+        "MH-S-2983"
+      ],
+      "status": "witness_limited",
+      "limit": "增补MH-LEX-0124中月份证据。谷雨仍待原录，正文无致错算法。"
+    }
+  ]
+}
