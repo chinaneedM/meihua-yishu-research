@@ -2797,9 +2797,12 @@
     "scripts/audit-season-readings-b1176.py",
     "docs/CASE-SEASON-SCREEN-B1177.json",
     "docs/batches/B1177-CASE-SEASON-SCREEN.md",
-    "scripts/audit-case-season-screen-b1177.py"
+    "scripts/audit-case-season-screen-b1177.py",
+    "docs/AGE-AND-PERSON-YEAR-B1178.json",
+    "docs/batches/B1178-AGE-AND-PERSON-YEAR.md",
+    "scripts/audit-age-and-person-year-b1178.py"
   ],
-  "next": "B1177 五册同组十题，49处可定位例首，观梅4处、牡丹5处有月日与体。文明本观梅“气盛”说克体之卦，牡丹“盛”先说花。9处均未获据月令明判体旺衰的句子，不能据此选定换月法。 B1178：Q0001/0064，转回为人占的年项。把B1025明写二十九岁的例题与B1173置人年、当年不置及普通年月日时法分开，核人、时、卦位和加数。控制同年同日同一人，求只看成卦或动爻时会误认的条件，标明哪些参数依然无据。四P0开放，软件冻结。",
+  "next": "B1178 复核古市二十九岁题与庆应置人年。若出生当年计一、两法同人同日同一时数，年龄定内卦与生年支序替换当年的两式，动爻必一奇一偶。起算差一岁即可失效，不能据此断定古人年龄口径。 B1179：Q0001/0064，回到《卜筮指南大全》第一册34右“占法精义”。核来客与亭主、动静、人物及取数先后。与同书31–35的算法及传本为人占对读，区分辨人、辨事与改换钟时。找能使几种解释分开的原文或反例。四P0开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2885,13 +2888,13 @@
     }
   },
   "last_batch": {
-    "id": "B1177",
-    "kind": "case_season_screen",
-    "public_audit": "docs/CASE-SEASON-SCREEN-B1177.json",
+    "id": "B1178",
+    "kind": "age_and_person_year",
+    "public_audit": "docs/AGE-AND-PERSON-YEAR-B1178.json",
     "new_sources": 0,
-    "updated_sources": 5,
+    "updated_sources": 2,
     "new_questions": 0,
-    "updated_questions": 5,
+    "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
@@ -2903,7 +2906,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 15,
+    "validation_checks": 13,
     "ci": "Pending exact push. See Actions on the published commit."
   },
   "execution_policy": {
@@ -5294,6 +5297,12 @@
         "audit": "docs/CASE-SEASON-SCREEN-B1177.json",
         "active_sha256": "198c20d03994705180e64be6cccc14d24d34d616063ac50d92e74863dca0355c",
         "audit_sha256": "ec807573eeeba662fd71de097421613dad2712002ab7cb0dc097239c91f77d82"
+      },
+      {
+        "batch": "B1178",
+        "audit": "docs/AGE-AND-PERSON-YEAR-B1178.json",
+        "active_sha256": "9d6d25dc82a6e7020b6d66f392df3f7d9342c7b6b1f6d33a0a63d8010a200666",
+        "audit_sha256": "23df65de25c9988c549df20797bf57da8e212d5ca169a2ba2b772d97a253fbde"
       }
     ]
   },
@@ -5435,5 +5444,6 @@
   "progress_B1174": "B1174 夹写末句复校。庆应36左用克体、吉，37右体克用、吉。韩国藏86用在前、体在后，末字比56等处倾向凶。两册家宅占均体克用吉、用克体凶。保留异读，不预改主宾或末字。",
   "progress_B1175": "B1175 庆应37与38是同一卦图的两张拍摄。韩国藏本87同列八卦数及五行，88见土用，回读57盛句亦有土用。分类与交界日期分开。源津抄本两个目录入口只算一物，仍无同段原图。",
   "progress_B1176": "B1176 同一总诀五本对读，盛句见土用、用、月，衰句另录。勘正B1175词条例证至元禄十年MH-S-2648。闰二月廿六与廿八，按月名、节月、土用时段或日支取值时，四种假设分别为木木、土土、木土、土木。可分辨，未裁优劣。",
-  "progress_B1177": "B1177 五册同组十题，49处可定位例首，观梅4处、牡丹5处有月日与体。文明本观梅“气盛”说克体之卦，牡丹“盛”先说花。9处均未获据月令明判体旺衰的句子，不能据此选定换月法。"
+  "progress_B1177": "B1177 五册同组十题，49处可定位例首，观梅4处、牡丹5处有月日与体。文明本观梅“气盛”说克体之卦，牡丹“盛”先说花。9处均未获据月令明判体旺衰的句子，不能据此选定换月法。",
+  "progress_B1178": "B1178 复核古市二十九岁题与庆应置人年。若出生当年计一、两法同人同日同一时数，年龄定内卦与生年支序替换当年的两式，动爻必一奇一偶。起算差一岁即可失效，不能据此断定古人年龄口径。"
 }

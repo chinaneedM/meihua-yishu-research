@@ -1,0 +1,180 @@
+{
+  "schema": "MH-AGE-AND-PERSON-YEAR-V1",
+  "batch": "B1178",
+  "parent_batch": "B1177",
+  "date": "2026-12-30",
+  "title": "年龄定内卦和人年替当年，什么时候能分清",
+  "baseline": {
+    "head": "8b95cbaac95fb46830826aa7c4a52408bde333e9",
+    "tree": "1496f750196ab6b2e30e203dea4a89930928cf84",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52691731909
+  },
+  "summary": "B1178 复核古市二十九岁题与庆应置人年。若出生当年计一、两法同人同日同一时数，年龄定内卦与生年支序替换当年的两式，动爻必一奇一偶。起算差一岁即可失效，不能据此断定古人年龄口径。",
+  "scope": "固定同一人、同一月日与时数，比较三种起卦式。古市原题与两组构造对照逐一分开。",
+  "prior_notes": {},
+  "sources": [],
+  "existing_sources": [
+    "MH-S-2653",
+    "MH-S-0036"
+  ],
+  "questions": [
+    "MH-Q-0001",
+    "MH-Q-0064"
+  ],
+  "data": {
+    "files": {
+      "furu.pdf": {
+        "source": "MH-S-2653",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/WUL-bunko31_e1379_%E5%8D%9C%E7%AD%AE%E6%8C%87%E5%8D%97%E5%A4%A7%E5%85%A8_1.pdf",
+        "bytes": 34410090,
+        "sha256": "fc1a175738b02d28b064d4a365ab34862a59e31ac498b51ef092c6635022bb30",
+        "pages": 40,
+        "viewed": [
+          1,
+          2,
+          3,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ]
+      },
+      "k36.jpg": {
+        "physical": 36,
+        "url": "https://iiif.lib.keio.ac.jp/iipsrv/KAN/132X-32_4-1/tif/036.tif/full/full/0/default.jpg",
+        "bytes": 3794966,
+        "sha256": "b1749188ef73e527c1463b3955970f6b5df15f618e8d88f23e76f2c40f4060fa"
+      }
+    },
+    "grid": {
+      "1": {
+        "size": 1244160,
+        "FK_primary": 21600,
+        "FK_moving": 0,
+        "FK_full": 0,
+        "all_primary": 21600,
+        "all_moving": 0,
+        "all_full": 0,
+        "FT_full": 26478,
+        "KT_full": 103680,
+        "FK_same_parity": 0
+      },
+      "0": {
+        "size": 1244160,
+        "FK_primary": 21600,
+        "FK_moving": 414720,
+        "FK_full": 7665,
+        "all_primary": 21600,
+        "all_moving": 70176,
+        "all_full": 4630,
+        "FT_full": 26478,
+        "KT_full": 103680,
+        "FK_same_parity": 1244160
+      },
+      "-1": {
+        "size": 1244160,
+        "FK_primary": 21600,
+        "FK_moving": 0,
+        "FK_full": 0,
+        "all_primary": 21600,
+        "all_moving": 0,
+        "all_full": 0,
+        "FT_full": 26478,
+        "KT_full": 103680,
+        "FK_same_parity": 0
+      }
+    },
+    "examples": [
+      [
+        [
+          8,
+          5,
+          4
+        ],
+        [
+          4,
+          5,
+          5
+        ],
+        [
+          8,
+          1,
+          3
+        ]
+      ],
+      [
+        [
+          8,
+          1,
+          6
+        ],
+        [
+          8,
+          1,
+          3
+        ],
+        [
+          8,
+          1,
+          3
+        ]
+      ],
+      [
+        [
+          8,
+          4,
+          4
+        ],
+        [
+          8,
+          4,
+          4
+        ],
+        [
+          8,
+          4,
+          4
+        ]
+      ]
+    ],
+    "example_order": "F K T，三元组为上卦数、下卦数、动爻。首组古市原题仅F有见证，后两组全为构造。",
+    "inputs": [
+      "Y=5,A=29,M=3,D=16,H=9,e=1",
+      "Y=5,A=25,M=3,D=16,H=9,e=1",
+      "Y=5,A=36,M=3,D=16,H=4,e=0"
+    ],
+    "domain": "年支1–12，年龄1–24代表余类，月1–12，日1–30，时1–12。每组为标签笛卡尔积，不赋予历史日期或概率。",
+    "rechecks": {
+      "MH-S-2653": "复取第一册，回查31、33–35。内取年龄，外取当前年月日，两卦数加时。",
+      "MH-S-0036": "物理36左，人年数与不置当年合看。表中的人年按生年支序置换仅为可检验候选。"
+    },
+    "page_count_by_source": {}
+  },
+  "review": {
+    "script": "scripts/audit-age-and-person-year-b1178.py",
+    "checks": {
+      "same_witnesses": true,
+      "printed": true,
+      "year_input": true,
+      "ordinary": true,
+      "match_saved": true,
+      "same_primary": true,
+      "counterexample": true,
+      "size": true,
+      "odd_offsets": true,
+      "zero_offset": true,
+      "ties": true,
+      "year_match": true,
+      "period": true
+    },
+    "new_page_coverage": 0,
+    "new_cases": 0,
+    "new_predictive_validation": 0,
+    "software_changed": false
+  },
+  "next": "B1179：Q0001/0064，回到《卜筮指南大全》第一册34右“占法精义”。核来客与亭主、动静、人物及取数先后。与同书31–35的算法及传本为人占对读，区分辨人、辨事与改换钟时。找能使几种解释分开的原文或反例。四P0开放，软件冻结。"
+}
