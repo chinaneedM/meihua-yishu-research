@@ -1,0 +1,208 @@
+{
+  "schema": "MH-PERSON-YEAR-V1",
+  "batch": "B1173",
+  "parent_batch": "B1172",
+  "date": "2026-12-30",
+  "title": "置人年时，是否还要加上当年的数",
+  "baseline": {
+    "head": "fc480ed84b51d6757fc3f6e7b0b19b03c25a160a",
+    "tree": "36cef0242cb737af5805c5d5b25563397ea1e29b",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52688585586
+  },
+  "summary": "B1173 庆应36左明确置人年时不置当年。韩国藏写本84有相近文字，當字未定。反向看85的取体列举，一与四在该写本可见，庆应缺列。人年优先保留年支替换候选，不认定一律用出生年或直接加年龄。",
+  "scope": "两册对照。年龄和生年支换算仅在合成试验内采用。",
+  "prior_notes": {},
+  "sources": [],
+  "existing_sources": [
+    "MH-S-2835",
+    "MH-S-0036"
+  ],
+  "questions": [
+    "MH-Q-0001",
+    "MH-Q-0064"
+  ],
+  "data": {
+    "keio": [
+      {
+        "physical": 3,
+        "url": "https://iiif.lib.keio.ac.jp/iipsrv/KAN/132X-32_4-1/tif/003.tif/full/full/0/default.jpg",
+        "bytes": 4052622,
+        "sha256": "9f932f5151599a4644264530d02888f139fde9e321ec67000edfb89a3f778224"
+      },
+      {
+        "physical": 30,
+        "url": "https://iiif.lib.keio.ac.jp/iipsrv/KAN/132X-32_4-1/tif/030.tif/full/full/0/default.jpg",
+        "bytes": 3627730,
+        "sha256": "ca8a87a2e64d6f8023332413744378e97202cb0a2b0a71fcf029f476e55ac970"
+      },
+      {
+        "physical": 36,
+        "url": "https://iiif.lib.keio.ac.jp/iipsrv/KAN/132X-32_4-1/tif/036.tif/full/full/0/default.jpg",
+        "bytes": 3794966,
+        "sha256": "b1749188ef73e527c1463b3955970f6b5df15f618e8d88f23e76f2c40f4060fa"
+      },
+      {
+        "physical": 37,
+        "url": "https://iiif.lib.keio.ac.jp/iipsrv/KAN/132X-32_4-1/tif/037-1.tif/full/full/0/default.jpg",
+        "bytes": 3332074,
+        "sha256": "e2934d9219700a908b29702f2011dc15246e86015ddc233cd7bb34bbbeadc320"
+      }
+    ],
+    "parallels": [
+      {
+        "topic": "放数",
+        "N": "84右起第1，三后未定",
+        "K": "36左1a，三重",
+        "choice": "三位分置的说明相近。N不径填重。"
+      },
+      {
+        "topic": "人年",
+        "N": "84右2末至右4，亦人ノ年、子年一丑年二，年ノカス与不置间的字及年上字待核。",
+        "K": "36左1b至2a，亦人年、其人ノ支干；其當年ノカスヲハ不置也。",
+        "choice": "置人年时不再放当年数有K明文。N仍留异读。"
+      },
+      {
+        "topic": "添数",
+        "N": "84右2、5，添前字候时。",
+        "K": "36左1a、2b，中至下添字，添前字亦待核。",
+        "choice": "两册的疑字不能互相作独立的确训。"
+      },
+      {
+        "topic": "取体",
+        "N": "85右4–5，或一或二或三，或四或五或六。",
+        "K": "36左5b至6a字面见或二或三、或五或六。",
+        "choice": "一与四在N有据，不向K增字。"
+      },
+      {
+        "topic": "层位",
+        "N": "83题记后接84–86，另有87–88和89–94。",
+        "K": "36终题后细行，37图侧另有取数文字。",
+        "choice": "保留先后顺序，不预设共同抄者或共同终点。"
+      }
+    ],
+    "negative_controls": [
+      "N17列年月日時等不同入口，未据此规定生年。",
+      "N88人年一岁及年月日等字待连读，单凭一岁不确立按岁数相加。",
+      "N89树图及90–94枝生人、寿数等记录，与取年条之间未见明示的加数步骤。"
+    ],
+    "models": {
+      "year_age_pairs": 288,
+      "core_classes": [
+        1,
+        45,
+        242
+      ],
+      "all_five_distinct": 230,
+      "equal_pairs": {
+        "01": 24,
+        "02": 12,
+        "03": 0,
+        "04": 0,
+        "12": 12,
+        "13": 0,
+        "14": 0,
+        "23": 12,
+        "24": 0,
+        "34": 2
+      },
+      "values": [
+        6,
+        1,
+        18,
+        0,
+        7
+      ],
+      "example": [
+        [
+          1,
+          5,
+          5
+        ],
+        [
+          4,
+          8,
+          6
+        ],
+        [
+          5,
+          1,
+          5
+        ],
+        [
+          3,
+          7,
+          5
+        ],
+        [
+          2,
+          6,
+          6
+        ]
+      ]
+    },
+    "input_order": [
+      "当年支序",
+      "人年取生年支序的假设",
+      "年龄数对照",
+      "去掉年项的对照",
+      "当年与生年数相加的对照"
+    ],
+    "default_when_missing": null,
+    "page_count_by_source": {},
+    "locator_append": "重核84人年条、85取体两组与88附记，和庆应36左并读。",
+    "assessment_append": "庆应见当年不置，N人年条有并行文字，不从庆应补疑字。N85有一四，K36相应处未见。",
+    "keio_note": "实取物理3、30、36、37原图，摘要与B954相符。36左当年不置及体位列表与N84–85对照。不同层的范围未确。"
+  },
+  "review": {
+    "script": "scripts/audit-person-year-b1173.py",
+    "checks": {
+      "assets": true,
+      "recovered": true,
+      "readings": true,
+      "gap": true,
+      "interval": true,
+      "analogies": true,
+      "core": true,
+      "other": true,
+      "equality": true,
+      "example": true,
+      "cycle": true,
+      "age_pair": true,
+      "null": true
+    },
+    "new_page_coverage": 0,
+    "new_cases": 0,
+    "new_predictive_validation": 0,
+    "software_changed": false
+  },
+  "next": "B1174：Q0001/0064，紧接两本尾句“用尅体”“体尅用”的主宾顺序，查庆应36左、37右、韩国藏写本86与各自体用总诀、分类正文，分开正文、附记、旁批及墨改。四P0开放，软件冻结。",
+  "entries": [
+    {
+      "id": "MH-LEX-0133",
+      "term": "人年／當年／不置",
+      "system": "梅花易数",
+      "work": "庆应MH-S-0036附记、韩国藏MH-S-2835夹写",
+      "anchors": [
+        "K3左、30右、36左1b–2a",
+        "N84右2–4"
+      ],
+      "context": "置人年与子丑支序相接，后及当年之数。",
+      "grammar": "庆应将当年之数置于不置前作其对象。条件由前引置人年时带入。",
+      "preferred": "取人年时不再置当年之数。",
+      "alternatives": [
+        "缺生年记零",
+        "当年与人年都加",
+        "年龄直接当作年数"
+      ],
+      "impact": "占问日期与所取之年、所指之人分别存。",
+      "support": [
+        "MH-S-0036",
+        "MH-S-2835"
+      ],
+      "status": "witness_limited",
+      "limit": "N当字不明，所指人、生年或岁次及适用题类仍须证。"
+    }
+  ]
+}

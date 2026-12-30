@@ -2782,9 +2782,12 @@
     "scripts/audit-guangyun-six-b1171.py",
     "docs/THREE-POSITIONS-B1172.json",
     "docs/batches/B1172-THREE-POSITIONS.md",
-    "scripts/audit-three-positions-b1172.py"
+    "scripts/audit-three-positions-b1172.py",
+    "docs/PERSON-YEAR-B1173.json",
+    "docs/batches/B1173-PERSON-YEAR.md",
+    "scripts/audit-person-year-b1173.py"
   ],
-  "next": "B1172 写本两款之间的夹写说明把上、中两位用于取卦，下位用于取动。两处添前字疑时。观梅、牡丹按同一年月日和独立取余，在限定的384组时数系数组合中共同只容上不加、中下一份时数的余类。不能据此补原字。 B1173：Q0001/0064，专题核对物理84夹写的“人ノ年”候读、子年一丑年二和不置的指代，并联看88、89–94及为人占。分别检验占年、所占者生年、年龄输入，缺失不自动作零。四P0开放，软件冻结。",
+  "next": "B1173 庆应36左明确置人年时不置当年。韩国藏写本84有相近文字，當字未定。反向看85的取体列举，一与四在该写本可见，庆应缺列。人年优先保留年支替换候选，不认定一律用出生年或直接加年龄。 B1174：Q0001/0064，紧接两本尾句“用尅体”“体尅用”的主宾顺序，查庆应36左、37右、韩国藏写本86与各自体用总诀、分类正文，分开正文、附记、旁批及墨改。四P0开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2870,11 +2873,11 @@
     }
   },
   "last_batch": {
-    "id": "B1172",
-    "kind": "three_positions",
-    "public_audit": "docs/THREE-POSITIONS-B1172.json",
+    "id": "B1173",
+    "kind": "person_year",
+    "public_audit": "docs/PERSON-YEAR-B1173.json",
     "new_sources": 0,
-    "updated_sources": 1,
+    "updated_sources": 2,
     "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
@@ -2888,7 +2891,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 14,
+    "validation_checks": 13,
     "ci": "Pending exact push. See Actions on the published commit."
   },
   "execution_policy": {
@@ -5249,6 +5252,12 @@
         "audit": "docs/THREE-POSITIONS-B1172.json",
         "active_sha256": "c007465cb216f8845ad9c88ffd16edc733e710eaf030060a18a505e9f3a77179",
         "audit_sha256": "2a8d4b52c8031377005db268158668c49208726e2c9094333a464cf1a80eacb5"
+      },
+      {
+        "batch": "B1173",
+        "audit": "docs/PERSON-YEAR-B1173.json",
+        "active_sha256": "0a07468e6aac7f5dadacf71b9a57d77ba0df94a904bad3e3f8bbc9403084b9ec",
+        "audit_sha256": "3986c0348c8985f36c3a2d7283986089baec978b5089887894ca788d9412bc42"
       }
     ]
   },
@@ -5385,5 +5394,6 @@
   "progress_B1169": "B1169 写本今日动静如何例，日下清楚见入声，未确见单写四。物理13入四与29合八分别约束。八坤、五巽在共用卦数表假设下足以排除前批其余三套。西林改字后“变中”下有墨，损五之中孚只列复算。",
   "progress_B1170": "B1170 重获明刻《中原音韵》第一册，原图核六字及序文共17面，去重增9面。物理18的日列在入声作去声栏。保留入类为四得升初，按派到的去声为三得蛊上。两种读取仅此一字不同。",
   "progress_B1171": "B1171 静嘉堂藏《廣韻》复核17面。靜的目录在131，字头在172，動在132。按此书六字得颐五，明刻曲韵按归派得蛊上，保留日入而动静取去才在三项中复现升初。相同卦爻不证年代或口音。",
-  "progress_B1172": "B1172 写本两款之间的夹写说明把上、中两位用于取卦，下位用于取动。两处添前字疑时。观梅、牡丹按同一年月日和独立取余，在限定的384组时数系数组合中共同只容上不加、中下一份时数的余类。不能据此补原字。"
+  "progress_B1172": "B1172 写本两款之间的夹写说明把上、中两位用于取卦，下位用于取动。两处添前字疑时。观梅、牡丹按同一年月日和独立取余，在限定的384组时数系数组合中共同只容上不加、中下一份时数的余类。不能据此补原字。",
+  "progress_B1173": "B1173 庆应36左明确置人年时不置当年。韩国藏写本84有相近文字，當字未定。反向看85的取体列举，一与四在该写本可见，庆应缺列。人年优先保留年支替换候选，不认定一律用出生年或直接加年龄。"
 }
