@@ -2743,9 +2743,12 @@
     "scripts/audit-lichun-recap-b1158.py",
     "docs/CALENDAR-FINGERPRINTS-B1159.json",
     "docs/batches/B1159-CALENDAR-FINGERPRINTS.md",
-    "scripts/audit-calendar-fingerprints-b1159.py"
+    "scripts/audit-calendar-fingerprints-b1159.py",
+    "docs/GIMYO-CORRECTION-B1160.json",
+    "docs/batches/B1160-GIMYO-CORRECTION.md",
+    "scripts/audit-gimyo-correction-b1160.py"
   ],
-  "next": "B1159｜三年72个节气位置、16套限定取数规则。遍查59640组三条组合，仅壬辰小满、壬辰大寒、癸巳末立春合用可分开16套。单条末立春的兑上离下初爻动，至少三条输入路径重合。只确定区分条件，未判定历史实际采用哪套规则。 B1160：Q0066/0064，回查B1143英祖三十四年十二月廿九申时纠历。定点找原册、当年其他记载、受影响月序和1759 NCL-06348，区分更刊指令、印本、实领。未见旧本不捏造前后对照。若检索收益止，转B0939/B0940。N26/40/94保持，四P0开放、软件冻结。",
+  "next": "B1160｜取得1759 NCL-06348历书及戊寅改历原档。清刊二月小三月大，朝鲜官档日序同。日目录91条归88日，二月廿九原书庚戌与馆校庚辰分存。金乐洙日记所指二三月据论文转述，未得朝鲜改前后双本。 B1161：Q0066/0064，核己卯三月合朔的地方日期。用两个算法及公开月相表复算相邻三朔，检验两月大小互换的可行性，并回到梅花月日数。旧版、实际纠历原因、B0939/B0940与N26/40/94保持未决，四P0开放、软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2831,20 +2834,20 @@
     }
   },
   "last_batch": {
-    "id": "B1159",
-    "kind": "calendar_fingerprints",
-    "public_audit": "docs/CALENDAR-FINGERPRINTS-B1159.json",
-    "new_sources": 0,
+    "id": "B1160",
+    "kind": "gimyo_correction",
+    "public_audit": "docs/GIMYO-CORRECTION-B1160.json",
+    "new_sources": 15,
     "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 0,
-    "new_independent_physical_items": 0,
+    "new_page_coverage": 19,
+    "new_independent_physical_items": 1,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2981,
+    "source_count_after": 2996,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
@@ -5132,6 +5135,12 @@
         "audit": "docs/CALENDAR-FINGERPRINTS-B1159.json",
         "active_sha256": "918a2e164b7e5b281e536624ff10f0885f40946778ebf907f2dfce4ca6253aee",
         "audit_sha256": "04c95d4e26e80f5e7e7a1051aa60996f9475b95a05b3b84d6d508083eed45ac4"
+      },
+      {
+        "batch": "B1160",
+        "audit": "docs/GIMYO-CORRECTION-B1160.json",
+        "active_sha256": "32247b7703343736e43557f07d2aaaace27e2df106e59da1e470ac871c5e125d",
+        "audit_sha256": "7a65e2902d467f7fbaf905079d318cdafa674ad52799c198770ee887c9680c53"
       }
     ]
   },
@@ -5255,5 +5264,6 @@
   "progress_B1156": "B1156｜1800正月十二观象监启，《日省录》书影作夜子初、子正，奎12743《正祖实录》作夜子時、子正。复算小暑、立春各差1分，霜降差42分并跨日。都城与朝鲜栏混用可以解释，需同年三栏实页判定。",
   "progress_B1157": "B1157｜核庚申四个日标。霜降按汉阳平时约初六23:48、真时约初七00:03，乡书记初七00:33，三者皆子。现代钟面直接比和用早期同气偏差再比，竟使清方霜降更近的地点反转，不能仅据分钟近似认定表栏。",
   "progress_B1158": "B1158｜癸巳末立春，清、朝鲜两套历书各有年表、日栏、次年回载三处。顺天府年前十二月廿三，朝鲜年前十二月廿四，同称正月节。回载止刻相差45分，年表补足明分后差42分。节名不能直接替换起卦月数。",
-  "progress_B1159": "B1159｜三年72个节气位置、16套限定取数规则。遍查59640组三条组合，仅壬辰小满、壬辰大寒、癸巳末立春合用可分开16套。单条末立春的兑上离下初爻动，至少三条输入路径重合。只确定区分条件，未判定历史实际采用哪套规则。"
+  "progress_B1159": "B1159｜三年72个节气位置、16套限定取数规则。遍查59640组三条组合，仅壬辰小满、壬辰大寒、癸巳末立春合用可分开16套。单条末立春的兑上离下初爻动，至少三条输入路径重合。只确定区分条件，未判定历史实际采用哪套规则。",
+  "progress_B1160": "B1160｜取得1759 NCL-06348历书及戊寅改历原档。清刊二月小三月大，朝鲜官档日序同。日目录91条归88日，二月廿九原书庚戌与馆校庚辰分存。金乐洙日记所指二三月据论文转述，未得朝鲜改前后双本。"
 }
