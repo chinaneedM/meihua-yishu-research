@@ -1,0 +1,315 @@
+{
+  "schema": "MH-GYEONGSIN-CLOCKS-V1",
+  "batch": "B1157",
+  "parent_batch": "B1156",
+  "date": "2026-12-30",
+  "title": "庚申霜降的三个钟面与日数分歧",
+  "baseline": {
+    "head": "caa823c44190d9a26ad9158c3a3fed2086a5869e",
+    "tree": "46a01eb0ba24911b44be968fb23e875fcd499614",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52680959588
+  },
+  "summary": "B1157｜核庚申四个日标。霜降按汉阳平时约初六23:48、真时约初七00:03，乡书记初七00:33，三者皆子。现代钟面直接比和用早期同气偏差再比，竟使清方霜降更近的地点反转，不能仅据分钟近似认定表栏。",
+  "scope": "核B1156条件解释在现代回算和早年偏差参照下是否稳定。目标为辨认日数、时数与历史参照层，三项不外推总体。",
+  "prior_notes": {},
+  "sources": [
+    "MH-S-2969",
+    "MH-S-2970",
+    "MH-S-2971",
+    "MH-S-2972"
+  ],
+  "existing_sources": [
+    "MH-S-2964",
+    "MH-S-2965",
+    "MH-S-2966",
+    "MH-S-2938",
+    "MH-S-2939",
+    "MH-S-2940",
+    "MH-S-2922",
+    "MH-S-2941"
+  ],
+  "questions": [
+    "MH-Q-0064",
+    "MH-Q-0066"
+  ],
+  "data": {
+    "labels": [
+      {
+        "month": 5,
+        "day": 16,
+        "kr": "정유",
+        "volume": "0672",
+        "catalog": "GK12811_00",
+        "seq": "1821257",
+        "header": "정조24 (1800) 년 5월 16일 ( 정유 )"
+      },
+      {
+        "month": 9,
+        "day": 6,
+        "kr": "을유",
+        "volume": "0007",
+        "catalog": "GK12813_00",
+        "seq": "1821950",
+        "header": "순조00 (1800) 년 9월 6일 ( 을유 )"
+      },
+      {
+        "month": 9,
+        "day": 7,
+        "kr": "병술",
+        "volume": "0007",
+        "catalog": "GK12813_00",
+        "seq": "1821955",
+        "header": "순조00 (1800) 년 9월 7일 ( 병술 )"
+      },
+      {
+        "month": 12,
+        "day": 21,
+        "kr": "기사",
+        "volume": "0014",
+        "catalog": "GK12813_00",
+        "seq": "1822467",
+        "header": "순조00 (1800) 년 12월 21일 ( 기사 )"
+      }
+    ],
+    "matches": [
+      [
+        "丁酉",
+        "1800-07-07"
+      ],
+      [
+        "乙酉",
+        "1800-10-23"
+      ],
+      [
+        "丙戌",
+        "1800-10-24"
+      ],
+      [
+        "己巳",
+        "1801-02-04"
+      ]
+    ],
+    "physical": {
+      "小暑": {
+        "ut_jd": 2378683.97769825,
+        "deltaT_s": 18.37,
+        "ae_minus_swe_s": -3.82,
+        "equation_min": -4.39,
+        "minutes_from_local_midnight": {
+          "Beijing": {
+            "mean": 1153.485,
+            "apparent": 1149.096
+          },
+          "Hanyang": {
+            "mean": 1195.765,
+            "apparent": 1191.376
+          }
+        }
+      },
+      "霜降": {
+        "ut_jd": 2378792.13873547,
+        "deltaT_s": 18.24,
+        "ae_minus_swe_s": 22.76,
+        "equation_min": 15.557,
+        "minutes_from_local_midnight": {
+          "Beijing": {
+            "mean": 1385.379,
+            "apparent": 1400.936
+          },
+          "Hanyang": {
+            "mean": 1427.659,
+            "apparent": 1443.216
+          }
+        }
+      },
+      "立春": {
+        "ut_jd": 2378895.72791376,
+        "deltaT_s": 18.1,
+        "ae_minus_swe_s": -4.55,
+        "equation_min": -14.289,
+        "minutes_from_local_midnight": {
+          "Beijing": {
+            "mean": 793.796,
+            "apparent": 779.507
+          },
+          "Hanyang": {
+            "mean": 836.076,
+            "apparent": 821.787
+          }
+        }
+      }
+    },
+    "results": [
+      {
+        "term": "小暑",
+        "scale": "mean",
+        "years": [
+          1772,
+          1774
+        ],
+        "bias": 12.7515,
+        "raw": [
+          53.515,
+          11.235,
+          12.235
+        ],
+        "corrected": [
+          40.7635,
+          -1.5165,
+          -0.5165
+        ],
+        "closer_raw": "C",
+        "closer_corrected": "C",
+        "projected_day": 0,
+        "branch": 11
+      },
+      {
+        "term": "小暑",
+        "scale": "apparent",
+        "years": [
+          1772,
+          1774
+        ],
+        "bias": 17.0815,
+        "raw": [
+          57.904,
+          15.624,
+          16.624
+        ],
+        "corrected": [
+          40.8225,
+          -1.4575,
+          -0.4575
+        ],
+        "closer_raw": "C",
+        "closer_corrected": "C",
+        "projected_day": 0,
+        "branch": 11
+      },
+      {
+        "term": "霜降",
+        "scale": "mean",
+        "years": [
+          1772,
+          1773,
+          1774
+        ],
+        "bias": 38.92967,
+        "raw": [
+          45.621,
+          3.341,
+          45.341
+        ],
+        "corrected": [
+          6.69133,
+          -35.58867,
+          6.41133
+        ],
+        "closer_raw": "C",
+        "closer_corrected": "S",
+        "projected_day": 0,
+        "branch": 1
+      },
+      {
+        "term": "霜降",
+        "scale": "apparent",
+        "years": [
+          1772,
+          1773,
+          1774
+        ],
+        "bias": 23.388,
+        "raw": [
+          30.064,
+          -12.216,
+          29.784
+        ],
+        "corrected": [
+          6.676,
+          -35.604,
+          6.396
+        ],
+        "closer_raw": "C",
+        "closer_corrected": "S",
+        "projected_day": 1,
+        "branch": 1
+      },
+      {
+        "term": "立春",
+        "scale": "mean",
+        "years": [
+          1772,
+          1773
+        ],
+        "bias": -17.924,
+        "raw": [
+          26.204,
+          -16.076,
+          -15.076
+        ],
+        "corrected": [
+          44.128,
+          1.848,
+          2.848
+        ],
+        "closer_raw": "C",
+        "closer_corrected": "C",
+        "projected_day": 0,
+        "branch": 8
+      },
+      {
+        "term": "立春",
+        "scale": "apparent",
+        "years": [
+          1772,
+          1773
+        ],
+        "bias": -3.584,
+        "raw": [
+          40.493,
+          -1.787,
+          -0.787
+        ],
+        "corrected": [
+          44.077,
+          1.797,
+          2.797
+        ],
+        "closer_raw": "C",
+        "closer_corrected": "C",
+        "projected_day": 0,
+        "branch": 8
+      }
+    ],
+    "units": "分钟。以清方日期午夜起算，保留跨日，霜降乡时为1473分。results 中 raw 依次为清减北京、清减汉阳、乡减汉阳。corrected 为三者同时扣去1772–1774汉阳明分样本同气平均残差。closer 仅比较前两者绝对值。",
+    "date_rule": "取《日省录》馆录干支。以节气所在公历季节为约束，在各中心前后15日分别寻找同干支日，非独立重建朔闰。九月和十二月查询沿同一检索入口，实返纯祖卷、日标另记。",
+    "model": "复用B1150的视黄经和两种数值算法，参考经度北京116.40、汉阳126.97，亦沿用B1155的本地印历校读。将早期汉阳同气偏差跨年、跨地搬用只作敏感性试验，不能由拟合断定原表地点。",
+    "limit": "同一份奏文引出的三个异常条目，无随机性。两个现代算法之差不覆盖历史用时、地点、日期、模型的全部误差，现代回算不能覆盖当年印历。"
+  },
+  "review": {
+    "script": "scripts/audit-gyeongsin-clocks-b1157.py",
+    "checks": {
+      "labels": true,
+      "dates": true,
+      "minute_cap": true,
+      "records": true,
+      "no_leak": true,
+      "clock_changed": true,
+      "branches": true,
+      "raw": true,
+      "calibrated": true,
+      "robustness": true,
+      "transfer": true,
+      "frost": true,
+      "midnight": true,
+      "crossing": true
+    },
+    "new_page_coverage": 0,
+    "new_cases": 0,
+    "new_predictive_validation": 0,
+    "software_changed": false
+  },
+  "next": "B1158：Q0066/0064，回到历书本身。实核癸巳末立春清刊月页及甲午正月回载、朝鲜印本月日页，检查正月节是否即改历月，并核各省表排序所说经纬与刻分。1759双本、B0939/B0940、N26/40/94保留。四P0开放，软件冻结。"
+}
