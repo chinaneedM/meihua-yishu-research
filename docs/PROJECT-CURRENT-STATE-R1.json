@@ -2728,9 +2728,12 @@
     "scripts/audit-seasonal-identifiability-b1153.py",
     "docs/SHUNTIAN-JOSEON-DATES-B1154.json",
     "docs/batches/B1154-SHUNTIAN-JOSEON-DATES.md",
-    "scripts/audit-shuntian-joseon-b1154.py"
+    "scripts/audit-shuntian-joseon-b1154.py",
+    "docs/THREE-CALENDARS-B1155.json",
+    "docs/batches/B1155-THREE-CALENDARS.md",
+    "scripts/audit-three-calendars-b1155.py"
   ],
-  "next": "B1154 清刊奎中3500顺天府对观象监壬辰册6，1772全24节气，两边明列分的20项均相差42分钟，4项省分另记。十一处时支变，十二月大寒顺天府廿七夜子、朝鲜廿八子正。月首一致可与交节跨日并存。 B1155：Q0066/0064，固定B1154差42分预期，优先核奎中3498、3499两年顺天府表与朝鲜原历，查是否仍成立及大暑、立春、白露跨日。对清刊设朝鲜栏与当地独立改算保持竞争解释。1759双本、B0939/B0940、N26/40/94保留，四P0开放、软件不改。",
+  "next": "B1155｜清刊顺天府、清刊朝鲜吉林栏与朝鲜印历三年72项。56项明分且无所列残损，全部相差42分，13项有省分，3项有损另列。清刊地区栏与本地印历72项日期及刻分标记相合。更正B1151甲午清明十一分，重算B1153。31项变时支、另2项只变日次。 B1156：Q0066/0064，复核庚申年正月十二观象监清乡书奏文。以《日省录》图0122–0123对《正祖实录》字正、夜子時及各省朝鲜栏，检验一分与四十二分是否同一比较层。1759双本、B0939/B0940、N26/40/94仍待，四P0开放、软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2816,25 +2819,25 @@
     }
   },
   "last_batch": {
-    "id": "B1154",
-    "kind": "shuntian_joseon_dates",
-    "public_audit": "docs/SHUNTIAN-JOSEON-DATES-B1154.json",
-    "new_sources": 1,
+    "id": "B1155",
+    "kind": "three_calendars",
+    "public_audit": "docs/THREE-CALENDARS-B1155.json",
+    "new_sources": 15,
     "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 4,
+    "new_page_coverage": 15,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2948,
+    "source_count_after": 2963,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 11,
+    "validation_checks": 16,
     "ci": "Pending exact push. See Actions on the published commit."
   },
   "execution_policy": {
@@ -5087,6 +5090,12 @@
         "audit": "docs/SHUNTIAN-JOSEON-DATES-B1154.json",
         "active_sha256": "e0f847ee4ed0fbf6beba592e95e8adf3611c4917e2fcc6e63fab2633ffd237c5",
         "audit_sha256": "b431b575ca5c2477566c40d820ef6e3d974317f50cb766a7342488318f13ace8"
+      },
+      {
+        "batch": "B1155",
+        "audit": "docs/THREE-CALENDARS-B1155.json",
+        "active_sha256": "a21e43b311163a94281c417bb5cbba2a65fbf9d417388a71b925063aa59d20ee",
+        "audit_sha256": "08f1a3c86ef569ebab112835ec84b0c179b469e93ae15839b489fa30eb08f9bb"
       }
     ]
   },
@@ -5205,5 +5214,6 @@
   "progress_B1151": "B1151 藏书阁《內用三書》三年72节气对卢记，日次72同、干支71同、时刻至刻70同。甲午冬至印历丑初与韩译巳时分叉。66个分字可读候选中汉阳真时平均绝对差12.59分、平时17.38分，仍有季节性残差。壬辰小满分离时支与日界，未判梅花唯一时基。",
   "progress_B1152": "B1152 甲午八月朔：分离前日预报、当地日食、世界食甚、黄经合朔和事后问答。两套算法支持汉阳食甚约09:06地方平时，北京约08:13。两种地点与两种钟面交叉，辰初辰正一组粗标签无法反推地点和时制。",
   "progress_B1153": "B1153 逐历年留出66项。无季节校正时汉阳真时更接近印历。另两年同一节气校正后平、真时平均绝对差4.846、4.856分，差受均时差年际变化约束。原材料能辨标签差，不能单独判钟制。",
-  "progress_B1154": "B1154 清刊奎中3500顺天府对观象监壬辰册6，1772全24节气，两边明列分的20项均相差42分钟，4项省分另记。十一处时支变，十二月大寒顺天府廿七夜子、朝鲜廿八子正。月首一致可与交节跨日并存。"
+  "progress_B1154": "B1154 清刊奎中3500顺天府对观象监壬辰册6，1772全24节气，两边明列分的20项均相差42分钟，4项省分另记。十一处时支变，十二月大寒顺天府廿七夜子、朝鲜廿八子正。月首一致可与交节跨日并存。",
+  "progress_B1155": "B1155｜清刊顺天府、清刊朝鲜吉林栏与朝鲜印历三年72项。56项明分且无所列残损，全部相差42分，13项有省分，3项有损另列。清刊地区栏与本地印历72项日期及刻分标记相合。更正B1151甲午清明十一分，重算B1153。31项变时支、另2项只变日次。"
 }
