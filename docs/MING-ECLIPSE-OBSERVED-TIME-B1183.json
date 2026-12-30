@@ -1,0 +1,203 @@
+{
+  "schema": "MH-HOEI-BELL-ANCHORS-V1",
+  "batch": "B1183",
+  "parent_batch": "B1182",
+  "date": "2026-12-30",
+  "title": "崇祯四年北京日食：实测高度、见食时刻与参照候选",
+  "baseline": {
+    "head": "9fda8858f3ac169695595d497e34a7cb2b08eaaf",
+    "tree": "3de431fc7f7ee680c13d5617d6e1c75bcc9a449a",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52784914637
+  },
+  "summary": "B1183 核《新法算书》卷二崇祯四年十月辛丑朔（1631-10-25）北京日食两录文，区分事前推算、日晷/壶漏校准、目见初亏食甚复圆与刘有庆实测日高。Moshier反算地方真太阳时12:21/12:56/13:30，平太阳时12:06/12:40/13:14；假定96刻序号区间时前者名义吻合，复圆边界对地点敏感，且真太阳时与回算UTC+8仅差约1.22分钟。实报35°40′与现代几何食甚约36°28′差48′；高度反演晚约13分钟，保留观测、单位、钟校与录文不确定性。非直接占例，不锁定梅花时制。",
+  "scope": "晚明官方测候实务旁证与现代天文模型对比；不是梅花直接占例，不建立唯一历史时制。",
+  "sources": [
+    "MH-S-3018",
+    "MH-S-3019",
+    "MH-S-3020",
+    "MH-S-3021"
+  ],
+  "existing_sources": [
+    "MH-S-1748",
+    "MH-S-2678"
+  ],
+  "questions": [
+    "MH-Q-0001",
+    "MH-Q-0064",
+    "MH-Q-0065"
+  ],
+  "data": {
+    "date_lunar": "崇祯四年十月初一日辛丑朔",
+    "date_gregorian": "1631-10-25",
+    "location_text": "京师顺天府，历局；观测点精确坐标未确认",
+    "prediction_labels": [
+      "午正一刻内九十四分四十一秒",
+      "未初二刻内一十三分三十三秒",
+      "未初四刻内五十一分三十三秒"
+    ],
+    "observed_labels": [
+      "午正二刻内",
+      "正四刻",
+      "未初三刻内"
+    ],
+    "inferred_omitted_branch": "正四刻据初亏与复圆顺序暂补午；原文不补字",
+    "instruments": [
+      "日晷",
+      "壶漏",
+      "测高仪器",
+      "密室窥筒",
+      "食分图板"
+    ],
+    "reported_alt_deg": 35.666666666666664,
+    "altitude_unit_assumption": "按360度周角及60角分暂释；待核同卷/器制，未作无条件换算",
+    "prediction_and_observed_height_same_report": true,
+    "prediction_calibrated_instruments": true,
+    "reported_observed_magnitude": "未及二分（所见，不是现代几何精确定义）",
+    "source_image_verified": false,
+    "original_scan_attempt": "《徐光启集》下册p392候选扫描页，web截图工具报URL不可访问；未审页、未计覆盖",
+    "direct_divination_case": false,
+    "historical_clock_offset_minutes": null,
+    "model": {
+      "engine": "Swiss Ephemeris 2.10.03 / FLG_MOSEPH",
+      "calendar": "proleptic Gregorian",
+      "jd0": 2317067.5,
+      "geo_lon_lat_m": [
+        116.4,
+        39.9,
+        0
+      ],
+      "geo_status": "近似现代坐标，非经考证历局位置；另两组敏感性点不构成置信区间",
+      "delta_t_seconds": 56.523045,
+      "nasa_delta_t_seconds": 76.5,
+      "minutes": {
+        "LAT": [
+          741.438916,
+          775.921758,
+          810.048543
+        ],
+        "LMT": [
+          725.81799,
+          760.298305,
+          794.422596
+        ],
+        "UTC_plus_8": [
+          740.21799,
+          774.698305,
+          808.822596
+        ]
+      },
+      "equation_minutes": [
+        15.620925,
+        15.623453,
+        15.625947
+      ],
+      "true_alt_deg": 36.467667,
+      "apparent_alt_deg": 36.4896,
+      "magnitude": 0.109345,
+      "height_inversion_minutes_after_max": 12.83187,
+      "height_inversion_LAT_minute": 788.754567,
+      "sensitivity_points": [
+        {
+          "geo": [
+            116.3,
+            39.8,
+            0
+          ],
+          "LAT": [
+            741.44659,
+            775.533148,
+            809.272621
+          ],
+          "true_alt_deg": 36.585134
+        },
+        {
+          "geo": [
+            116.5,
+            40,
+            0
+          ],
+          "LAT": [
+            741.439223,
+            776.310201,
+            810.816317
+          ],
+          "true_alt_deg": 36.350173
+        }
+      ],
+      "sensitivity_LAT_C4": [
+        809.272621,
+        810.816317
+      ],
+      "ordinal_96_ke_hypothesis": {
+        "ranges_minutes": [
+          [
+            735,
+            750
+          ],
+          [
+            765,
+            780
+          ],
+          [
+            810,
+            825
+          ]
+        ],
+        "interpretation": "暂以午正12:00、未初13:00、每刻15分钟、一刻内为首段；正四刻暂按段而非点，未证成历史单位或边界。",
+        "LAT_match": [
+          true,
+          true,
+          true
+        ],
+        "LMT_match": [
+          false,
+          false,
+          false
+        ],
+        "UTC_plus_8_match": [
+          true,
+          true,
+          false
+        ],
+        "all_branch_results": [
+          "午",
+          "午",
+          "未"
+        ]
+      },
+      "limitations": [
+        "现代几何接触与目见初亏复圆不必相同",
+        "历局精确坐标未知；地球自转模型、仪器读数与高度单位未定",
+        "天文实测与预推同奏不算两份独立观测；明史及两录文非独立观测谱系",
+        "观测刻名与实际时间之差不能据单例归因钟漂或时制",
+        "高度不匹配须保留；原文预测食甚未初二刻与实报正四刻不能合并",
+        "真太阳时与回算UTC+8近合是该日经度与均时差抵消；UTC+8并非明代民用标准时"
+      ]
+    }
+  },
+  "review": {
+    "script": "scripts/audit-ming-eclipse-b1183.py",
+    "checks": {
+      "sexagenary_date": true,
+      "order": true,
+      "apparent_minus_mean": true,
+      "fixed_zone_conversion": true,
+      "conditional_ordinal_match": true,
+      "no_robust_C4_discrimination": true,
+      "same_branches": true,
+      "height_discrepancy": true,
+      "height_inversion_not_maximum": true,
+      "scope": true
+    },
+    "local_recompute": "已在本地Python执行10项断言及Swiss Ephemeris 2.10.03/Moshier重算，均通过；未本地执行仓库完整CI或context-startup",
+    "new_page_coverage": 0,
+    "new_modern_report_pages_viewed": 0,
+    "new_object_photos_viewed": 0,
+    "new_cases": 0,
+    "new_predictive_validation": 0,
+    "software_changed": false
+  },
+  "next": "B1184：Q0001/0064/0065，沿B1183仅作定向核证：优先回查卷二崇祯四年日食奏疏原页、同卷历法刻分单位及独立观测簿，核事前食甚未初二刻与实报正四刻之间差异；若无原页/独立记录，转直接梅花占例的日期、地点、时支同记，不扩展泛天文旁证。四P0开放，软件冻结。"
+}
