@@ -2809,9 +2809,12 @@
     "scripts/audit-hour-names-and-operands-b1180.py",
     "docs/HOEI-BELL-ANCHORS-B1181.json",
     "docs/batches/B1181-HOEI-BELL-ANCHORS.md",
-    "scripts/audit-hoei-bell-anchors-b1181.py"
+    "scripts/audit-hoei-bell-anchors-b1181.py",
+    "docs/TAKADA-BELL-DRIFT-B1182.json",
+    "docs/batches/B1182-TAKADA-BELL-DRIFT.md",
+    "scripts/audit-takada-bell-drift-b1182.py"
   ],
-  "next": "B1181 核宝永1707年12月16日民用时现代重建图2-2，明六06:12、暮六17:13（追算明石标准时），昼夜各六分复得十二报刻。图以钟声为支段起点；正文昼八指随后约一小时。1688双天符藏品照片及1707吉原注进未校录文只作相邻时代旁证。支段起点与报刻居中竞争假设可改变时数、下卦及动爻，未定古市本边界。 B1182：Q0001/0064/0065，追查元禄前后同地可定位的时计图、日用书或双重纪时原记录，重点区分钟点、支段始界与正刻。以B1181为现代重建对照，不把1707追算钟点移植到古市本。若无原页或独立双记，保留候选并转查具有区分力的实测锚；四P0开放，软件冻结。",
+  "next": "B1182 核高田《記録便覧》卷廿六鐘楼原页，享和二戌年五月十五日（1802）记实际报时早迟、夜分尤多、旅人依夜八七钟声出立；纠正机器录文三年/1803及漏七。1838/1857西洋時計手册馆藏及节录另示明暮可见性、正午日晷校准，江户后期同名双天符藏品不等于1688器。区分天文参照、规范分界、实际信号、观察取数；无元禄同地双记和误差量，保留候选。 B1183：Q0001/0064/0065，转回中国梅花底层时间史与直接占例定位，优先找可独立双记的日期、地点、日晷或漏刻观测与时支；以B1181/1182区分规范边界和实际信号，不将江户证据普遍化。无独立实测锚则保留不确定区间，避免重复扩张旁证；四P0开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2897,25 +2900,25 @@
     }
   },
   "last_batch": {
-    "id": "B1181",
-    "kind": "hoei_bell_anchors",
-    "public_audit": "docs/HOEI-BELL-ANCHORS-B1181.json",
-    "new_sources": 3,
+    "id": "B1182",
+    "kind": "takada_bell_drift",
+    "public_audit": "docs/TAKADA-BELL-DRIFT-B1182.json",
+    "new_sources": 4,
     "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 3,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 0,
+    "new_page_coverage": 1,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 3013,
+    "source_count_after": 3017,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 10,
+    "validation_checks": 8,
     "ci": "Pending exact push. See Actions on the published commit."
   },
   "execution_policy": {
@@ -5330,6 +5333,12 @@
         "audit": "docs/HOEI-BELL-ANCHORS-B1181.json",
         "active_sha256": "ae9439412bb15cfeb5b0b12f31f10caa570464cb64145973668ed15fffd0dd6e",
         "audit_sha256": "dd86332f0696acda1b2f9af2d841cec4fa33c5929e07c31f946716726eda9b3d"
+      },
+      {
+        "batch": "B1182",
+        "audit": "docs/TAKADA-BELL-DRIFT-B1182.json",
+        "active_sha256": "77d1a7eda435f0af4d6ec8ab3fef9a607b68e90847c98da0f1181dd4f24a0571",
+        "audit_sha256": "ea6f8c1b1d667d4a67d6cebb90288dc571ac9a3d33e483744d480b21186407e2"
       }
     ]
   },
@@ -5475,5 +5484,6 @@
   "progress_B1178": "B1178 复核古市二十九岁题与庆应置人年。若出生当年计一、两法同人同日同一时数，年龄定内卦与生年支序替换当年的两式，动爻必一奇一偶。起算差一岁即可失效，不能据此断定古人年龄口径。",
   "progress_B1179": "B1179 古市本34右以客来、主静说明同用年月日时可能得同卦。其法另取人年数定内卦，未见按主客另改时支。年龄相差八仍可同盘。勘正B1173为人占多入口所在至韩国藏本物理16。",
   "progress_B1180": "B1180 古市本时数图并列时支、昼夜数称和支序。午渐加七、申升加九可排除直接加报时数，辰丰加五不能区分。六对昼夜同名支序都差六，时数只取动时同爻，兼取下卦时可分。未定分界钟点。",
-  "progress_B1181": "B1181 核宝永1707年12月16日民用时现代重建图2-2，明六06:12、暮六17:13（追算明石标准时），昼夜各六分复得十二报刻。图以钟声为支段起点；正文昼八指随后约一小时。1688双天符藏品照片及1707吉原注进未校录文只作相邻时代旁证。支段起点与报刻居中竞争假设可改变时数、下卦及动爻，未定古市本边界。"
+  "progress_B1181": "B1181 核宝永1707年12月16日民用时现代重建图2-2，明六06:12、暮六17:13（追算明石标准时），昼夜各六分复得十二报刻。图以钟声为支段起点；正文昼八指随后约一小时。1688双天符藏品照片及1707吉原注进未校录文只作相邻时代旁证。支段起点与报刻居中竞争假设可改变时数、下卦及动爻，未定古市本边界。",
+  "progress_B1182": "B1182 核高田《記録便覧》卷廿六鐘楼原页，享和二戌年五月十五日（1802）记实际报时早迟、夜分尤多、旅人依夜八七钟声出立；纠正机器录文三年/1803及漏七。1838/1857西洋時計手册馆藏及节录另示明暮可见性、正午日晷校准，江户后期同名双天符藏品不等于1688器。区分天文参照、规范分界、实际信号、观察取数；无元禄同地双记和误差量，保留候选。"
 }

@@ -1,0 +1,113 @@
+{
+  "schema": "MH-HOEI-BELL-ANCHORS-V1",
+  "batch": "B1182",
+  "parent_batch": "B1181",
+  "date": "2026-12-30",
+  "title": "高田钟楼报时误差与正午、明暮校准的证据层级",
+  "baseline": {
+    "head": "36fb323e8524d7ddf33ca48d6392e6af7ad2cd89",
+    "tree": "bbf81cc6ea36d37228ae6c359f7905d3ce6f04f0",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52782690995
+  },
+  "summary": "B1182 核高田《記録便覧》卷廿六鐘楼原页，享和二戌年五月十五日（1802）记实际报时早迟、夜分尤多、旅人依夜八七钟声出立；纠正机器录文三年/1803及漏七。1838/1857西洋時計手册馆藏及节录另示明暮可见性、正午日晷校准，江户后期同名双天符藏品不等于1688器。区分天文参照、规范分界、实际信号、观察取数；无元禄同地双记和误差量，保留候选。",
+  "scope": "历史实务旁证；仅证明报时信号可能偏离规范，未推定元禄古市本占时。",
+  "sources": [
+    "MH-S-3014",
+    "MH-S-3015",
+    "MH-S-3016",
+    "MH-S-3017"
+  ],
+  "existing_sources": [
+    "MH-S-3011",
+    "MH-S-3012",
+    "MH-S-3013",
+    "MH-S-2653"
+  ],
+  "questions": [
+    "MH-Q-0001",
+    "MH-Q-0064",
+    "MH-Q-0065"
+  ],
+  "data": {
+    "takada": {
+      "date_original": "享和二戌年五月十五日",
+      "year": 1802,
+      "calendar": "日本旧历，不擅换算公历日",
+      "location": "高田藩（今上越市）",
+      "document": "記録便覧 巻之廿六 鐘楼",
+      "source": "MH-S-3014",
+      "direct_image": true,
+      "selected_text": "時之鐘刻限遅速有之、別而夜分ハ多く遅速有之候間",
+      "time_labels": "夜八ツ七ツ時",
+      "machine_variants": [
+        "享和三戌年（1803）",
+        "夜八ツ時"
+      ],
+      "editorial_basis": "PDF第1页右栏原件照片与中栏馆方排印对校；戌年与1802相符，1803为亥。",
+      "observed_offset_minutes": null,
+      "event_time_pair": null,
+      "original_divination_record": false
+    },
+    "manual": {
+      "first_publication": 1838,
+      "revised_edition": 1857,
+      "source_catalogue": "MH-S-3015",
+      "source_transcription": "MH-S-3016",
+      "full_original_chapter_collation": false,
+      "methods": [
+        "明暮：大星及手背较粗筋可见性",
+        "正午：日晷校准钟表"
+      ],
+      "fixed_altitude_inferred": false
+    },
+    "object_control": {
+      "earlier_source": "MH-S-3011",
+      "later_source": "MH-S-3017",
+      "same_object_established": false,
+      "photo_features": [
+        "整机外形",
+        "表盘",
+        "底座"
+      ]
+    },
+    "model": {
+      "normative_boundary": 0,
+      "actual_boundary_examples": [
+        -5,
+        5
+      ],
+      "units": "minutes relative to normative boundary",
+      "synthetic_only": true,
+      "disagreement_early": "[-5,0)",
+      "disagreement_late": "[0,5)",
+      "historical_error_bound": null
+    },
+    "recovery_limits": [
+      "神户大学书目与国书数据库可定位线索，IIIF清单或正文加载未成功；精工藏品照片可见但相关章未核全文。",
+      "未获得元禄同地域同期且能独立互证的钟点、支段、天文观测原记。",
+      "高田记录为1802年地方行政文献，不能反推1700古市本边界、确定误差大小或证明整个江户通行。"
+    ]
+  },
+  "review": {
+    "script": "scripts/audit-takada-bell-drift-b1182.py",
+    "checks": {
+      "era_branch_1802": true,
+      "era_branch_1803": true,
+      "late_comparator_not_contemporaneous": true,
+      "early_manual_later_revision": true,
+      "delayed_boundary_counterexample": true,
+      "early_boundary_counterexample": true,
+      "no_observed_offset": true,
+      "no_early_direct_calibration": true
+    },
+    "new_page_coverage": 1,
+    "new_modern_report_pages_viewed": 0,
+    "new_object_photos_viewed": 2,
+    "new_cases": 0,
+    "new_predictive_validation": 0,
+    "software_changed": false
+  },
+  "next": "B1183：Q0001/0064/0065，转回中国梅花底层时间史与直接占例定位，优先找可独立双记的日期、地点、日晷或漏刻观测与时支；以B1181/1182区分规范边界和实际信号，不将江户证据普遍化。无独立实测锚则保留不确定区间，避免重复扩张旁证；四P0开放，软件冻结。"
+}
