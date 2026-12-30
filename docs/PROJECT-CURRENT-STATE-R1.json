@@ -2746,9 +2746,12 @@
     "scripts/audit-calendar-fingerprints-b1159.py",
     "docs/GIMYO-CORRECTION-B1160.json",
     "docs/batches/B1160-GIMYO-CORRECTION.md",
-    "scripts/audit-gimyo-correction-b1160.py"
+    "scripts/audit-gimyo-correction-b1160.py",
+    "docs/GIMYO-NEW-MOONS-B1161.json",
+    "docs/batches/B1161-GIMYO-NEW-MOONS.md",
+    "scripts/audit-gimyo-new-moons-b1161.py"
   ],
-  "next": "B1160｜取得1759 NCL-06348历书及戊寅改历原档。清刊二月小三月大，朝鲜官档日序同。日目录91条归88日，二月廿九原书庚戌与馆校庚辰分存。金乐洙日记所指二三月据论文转述，未得朝鲜改前后双本。 B1161：Q0066/0064，核己卯三月合朔的地方日期。用两个算法及公开月相表复算相邻三朔，检验两月大小互换的可行性，并回到梅花月日数。旧版、实际纠历原因、B0939/B0940与N26/40/94保持未决，四P0开放、软件冻结。",
+  "next": "B1161｜己卯三月合朔两算法同落1759-03-28约16:13 UT。按午夜北京落公历3月28日、汉阳3月29日，前后两朔同日。可生成二小三大与二大三小两种日序。若以23时换日两地同时后移，不能只凭大小月锁定平真时或历史成因。 B1162：Q0066/0064，回读英祖三十五年正月初四礼曹“大小相换”、三月初九至十寒食行祭，分开日序调整、通知、实办与旧印证据。再查原历二三月、旧算法等可区分见证。B0939/B0940、N26/40/94保留，四P0开放、软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2834,25 +2837,25 @@
     }
   },
   "last_batch": {
-    "id": "B1160",
-    "kind": "gimyo_correction",
-    "public_audit": "docs/GIMYO-CORRECTION-B1160.json",
-    "new_sources": 15,
+    "id": "B1161",
+    "kind": "gimyo_new_moons",
+    "public_audit": "docs/GIMYO-NEW-MOONS-B1161.json",
+    "new_sources": 1,
     "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 19,
-    "new_independent_physical_items": 1,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 2996,
+    "source_count_after": 2997,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 13,
+    "validation_checks": 16,
     "ci": "Pending exact push. See Actions on the published commit."
   },
   "execution_policy": {
@@ -5141,6 +5144,12 @@
         "audit": "docs/GIMYO-CORRECTION-B1160.json",
         "active_sha256": "32247b7703343736e43557f07d2aaaace27e2df106e59da1e470ac871c5e125d",
         "audit_sha256": "7a65e2902d467f7fbaf905079d318cdafa674ad52799c198770ee887c9680c53"
+      },
+      {
+        "batch": "B1161",
+        "audit": "docs/GIMYO-NEW-MOONS-B1161.json",
+        "active_sha256": "c3d2e720c6fa2f82133f3058c17d28a2aebd6ba2adfd365e3b50d7063576743e",
+        "audit_sha256": "405af823e8c02e895e02f498da0f2dd0c9a29e3bde58857b3f6fe4169dd5f53e"
       }
     ]
   },
@@ -5265,5 +5274,6 @@
   "progress_B1157": "B1157｜核庚申四个日标。霜降按汉阳平时约初六23:48、真时约初七00:03，乡书记初七00:33，三者皆子。现代钟面直接比和用早期同气偏差再比，竟使清方霜降更近的地点反转，不能仅据分钟近似认定表栏。",
   "progress_B1158": "B1158｜癸巳末立春，清、朝鲜两套历书各有年表、日栏、次年回载三处。顺天府年前十二月廿三，朝鲜年前十二月廿四，同称正月节。回载止刻相差45分，年表补足明分后差42分。节名不能直接替换起卦月数。",
   "progress_B1159": "B1159｜三年72个节气位置、16套限定取数规则。遍查59640组三条组合，仅壬辰小满、壬辰大寒、癸巳末立春合用可分开16套。单条末立春的兑上离下初爻动，至少三条输入路径重合。只确定区分条件，未判定历史实际采用哪套规则。",
-  "progress_B1160": "B1160｜取得1759 NCL-06348历书及戊寅改历原档。清刊二月小三月大，朝鲜官档日序同。日目录91条归88日，二月廿九原书庚戌与馆校庚辰分存。金乐洙日记所指二三月据论文转述，未得朝鲜改前后双本。"
+  "progress_B1160": "B1160｜取得1759 NCL-06348历书及戊寅改历原档。清刊二月小三月大，朝鲜官档日序同。日目录91条归88日，二月廿九原书庚戌与馆校庚辰分存。金乐洙日记所指二三月据论文转述，未得朝鲜改前后双本。",
+  "progress_B1161": "B1161｜己卯三月合朔两算法同落1759-03-28约16:13 UT。按午夜北京落公历3月28日、汉阳3月29日，前后两朔同日。可生成二小三大与二大三小两种日序。若以23时换日两地同时后移，不能只凭大小月锁定平真时或历史成因。"
 }
