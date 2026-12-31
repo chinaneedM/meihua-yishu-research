@@ -1,0 +1,125 @@
+{
+  "schema": "MH-REGIONAL-TIME-OBSERVATION-AND-REPORTING-V1",
+  "batch": "B1204",
+  "parent_batch": "B1203",
+  "date": "2026-12-31",
+  "summary": "B1204新增三个录文证位：孟元老《东京梦华录》卷10大庆殿刻漏报时（MH-S-3043）、《元史》卷48四海测验（MH-S-3044）、卷164郭守敬传（MH-S-3045）；元史两卷互补而非独立传本。前者补强北宋宫廷实际报时的叙述证据；后者明载异地交食时刻、昼夜及星体高度差异与跨地测验组织。卷48七组昼夜刻数均合百刻，不能推出各地钟表同步或实测经差；交食比较须区分日食地方接触现象与月食同相事件及记录时基。未获同一事件异地成对原始读数、地方校钟链或梅花实际取时直接见证，阶段封存0064/0065的这一窄支线，问题保持开放。原页/独立传本/独立原始实测/效验新增均0，软件/Schema冻结。",
+  "baseline": {
+    "head": "f09e3822c605764b6a24dcd557799eac58278f30",
+    "tree": "c4568139941b08c9457e8f7a799f9c402704a0a3",
+    "ci_run": 52956708025,
+    "ci_conclusion": "success",
+    "r5_startup": "PASS",
+    "sources": 3042,
+    "open_questions": 89
+  },
+  "scope": "宋元公共录文定向复核、制度与叙述层分离、成对事件识别条件；非实测及预测效验。",
+  "sources": [
+    {
+      "id": "MH-S-3043",
+      "url": "https://zh.wikisource.org/zh-hans/東京夢華錄_(四庫全書本)/卷10",
+      "kind": "new_text_only",
+      "evidence": "车驾宿大庆殿；2026-12-31检索 turn372163search1，中华文库同本录文 turn674489search1 互核；原页未取"
+    },
+    {
+      "id": "MH-S-3044",
+      "url": "https://zh.wikisource.org/zh-hans/元史_(維基文庫點校本)/卷048",
+      "kind": "new_text_only",
+      "evidence": "四海测验，turn522815view0 L202–246；另见识典同卷录文 turn645010search2；2026-12-31"
+    },
+    {
+      "id": "MH-S-3045",
+      "url": "https://zh.wikisource.org/wiki/元史_(維基文庫點校本)/卷164",
+      "kind": "new_text_only",
+      "evidence": "至元十六年太史院及分道测验段；turn674489search2，四库本录文 turn674489search3 及识典 turn522815search0 互核；2026-12-31"
+    },
+    {
+      "id": "MH-S-0919",
+      "kind": "existing_text_only",
+      "evidence": "东京梦华录卷三天晓诸人入市，旧证位；寺院报晓与朝市活动，不重复计数。"
+    },
+    {
+      "id": "MH-S-2663",
+      "kind": "existing_text_only",
+      "evidence": "宋史卷70漏刻制度旧证位；不重复计数。"
+    }
+  ],
+  "findings": [
+    {
+      "id": "reporting",
+      "result": "大庆殿是特定宫廷仪典场景；测验刻漏、奏刻与奏时正构成操作及发布的叙述证据。报晓网络和宫廷报刻是不同场域，不推出民间普遍精确时标。四库本数字化录文未核原页，暂不校定争议断句。"
+    },
+    {
+      "id": "survey",
+      "result": "元史卷164记十四监候官、二十七所与地域差异之认识，卷48保存七组完整昼夜刻数。组织、目标和所载结果是不同层，卷48并未列各地同一事件绝对时标；同部史书两卷不得计为两套独立来源谱系。"
+    },
+    {
+      "id": "counts",
+      "result": "七组昼夜刻和均100（54/46、56/44、60/40、64/36、70/30、82/18、62/38）。恒等式只验证录文内部尺度，不保证数字历史测量精度。"
+    },
+    {
+      "id": "identification",
+      "result": "地心近似下同一次月食同一相位可提供近似共同事件；必须先确认相位、地点、日期、记录钟面与误差，才能由地方钟面差讨论经差。日食接触时刻本就随观测地变化，不可直接把时差全归经度。同纬度不等于同经度；理想平太阳时30度经差=120分钟，11:30与13:30的合成钟面在常用两小时时支映射为午/未。仅可识别性反例，不是历史时支判定。"
+    },
+    {
+      "id": "dedup",
+      "result": "先筛3042条标题/定位及精确URL/ID；卷三及宋史卷70已有编号。新收录三个不同证位，不计新独立传本；别名筛查不保证史料全集无重。"
+    },
+    {
+      "id": "stop",
+      "result": "限定本轮搜索后无可核成对异地同一事件原始时间、地方校钟链或术数直接取时证据；封存这一窄支线，非关闭P0。重开条件见NEXT。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "daynight_0",
+      "pass": true
+    },
+    {
+      "id": "daynight_1",
+      "pass": true
+    },
+    {
+      "id": "daynight_2",
+      "pass": true
+    },
+    {
+      "id": "daynight_3",
+      "pass": true
+    },
+    {
+      "id": "daynight_4",
+      "pass": true
+    },
+    {
+      "id": "daynight_5",
+      "pass": true
+    },
+    {
+      "id": "daynight_6",
+      "pass": true
+    },
+    {
+      "id": "longitude_30deg_minutes",
+      "pass": true
+    },
+    {
+      "id": "same_phase_different_label_counterexample",
+      "pass": true
+    }
+  ],
+  "limits": {
+    "new_sources": 3,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_independent_historical_measurements": 0,
+    "new_predictive_validation": 0,
+    "q0001": "OPEN",
+    "q0064": "OPEN",
+    "q0065": "OPEN",
+    "q0066": "OPEN",
+    "execution": "连接器精确HEAD CI R5回执；本轮回传有宽schema/日志/文献片段，累计包装及旧历史负荷U，未精确量测，不声称R6平台根因或CHAT稳定验收。后续只做本批提交、读回、CI核验，不扩展检索。"
+  },
+  "next": "B1205：转MH-Q-0066，定向核对官历颁行、地方查历、历日生效与天文合朔的制度性文本，区分中央编历基准、民间采用、当地报时及地方合朔日期；优先未收录的直接条文，不重复既有清代地方节气表或现代日期算例。0064/0065地方测时支线仅有新合法原页、同一可比事件异地配对读数或明确地方校钟/取时制度证位才重开；B1202以前早期见证缺口仍仅新合法入口才重开。四P0开放，软件/Schema冻结，完整NEXT历史保留。"
+}
