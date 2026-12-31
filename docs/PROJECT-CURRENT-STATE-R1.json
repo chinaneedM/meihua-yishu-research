@@ -2859,9 +2859,11 @@
     "docs/batches/B1195-SAMOA-DATELINE-SOLAR-DATE-IDENTIFIABILITY.md",
     "docs/SOLAR-PHASE-AND-CALENDAR-BINDING-B1196.json",
     "docs/batches/B1196-SOLAR-PHASE-AND-CALENDAR-BINDING.md",
-    "scripts/audit-solar-phase-calendar-binding-b1196.js"
+    "scripts/audit-solar-phase-calendar-binding-b1196.js",
+    "docs/MEIJI-1888-HOUR-RECKONING-WITNESS-B1197.json",
+    "docs/batches/B1197-MEIJI-1888-HOUR-RECKONING-WITNESS.md"
   ],
-  "next": "B1196复核B1034及B1038/1040–1042已有日期、历书、换日与锚点角色，新增研究侧车明确太阳相位、规范经度、算术日期展开和独立历书绑定。B1195既验行30投影、24经度表示不变量、6日展开、6固定历日控制及20负例（14拒绝/6待证）通过。仅研究语义及有界夹具，不重算天文时区、不推真实采用、不改生产Schema。 B1197：回归Q0064/Q0066直接梅花历史证据，先定向核B1037、B966、B1040、B1097、B1134、B1185–1187及既有案例/源表，选尚未核且有地点、原时间标签、独立日期/时制资料与起卦输入的一项具体案例或可断代规则实例。以实际原页/可定位录文及独立外证为先，仅比较可区分候选的字段，不把现代太阳计算倒填历史占事。无合格新增外证则明确缺口和停止条件，转Q0065或Q0001可核支线；不重复萨摩亚、普通午夜及B1047/1048算例。四P0、软件/生产Schema冻结、B1188/B1189合法原页缺口及完整历史NEXT保留。",
+  "next": "B1197取得既登记MH-S-0244日本1888文魁堂增补本卷一两幅目标原图（Commons物理25/28，左叶版心19/22），实核昼夜钟数及取时口诀：日出至五つ为卯、日中至八つ为午等；与1872改历等时法令及NAOJ旧报时解释分层。明确刊本保留旧式时名/区间不等于1888实际采用，缺独立占事时标；不裁真时/平时或普遍子界。新增两原页证位、升级一旧源，不增实物/谱系/效验。 B1198：沿B1197实际原页，优先定向核1697/1751/1805《聚類参考梅花心易掌中指南》既登记见证及1888增补本物理25–28邻页，先按章节和页位去重，重点对照昼夜钟数、时数口诀是否同文及酉段/初夜接缝。取合法实际图或可定位录文，区分祖文沿袭、增补者改写、生活报时、历面时间与具体起卦所取时段；仅有旧口诀不能证明1888采用不等时、标准时或真太阳时。若有条件再用明确日出/日中/暮界做有界反例，勿把假设日当历史占事；不重跑B966/1099等既有小时边界算例。无新可达证据则封存此支线并回Q0065具体漏刻原文或Q0001可核见证。四P0、生产Schema/软件冻结、B1188/B1189合法原页缺口及完整历史NEXT保留。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2947,16 +2949,16 @@
     }
   },
   "last_batch": {
-    "id": "B1196",
-    "kind": "solar_phase_and_calendar_binding",
-    "public_audit": "docs/SOLAR-PHASE-AND-CALENDAR-BINDING-B1196.json",
+    "id": "B1197",
+    "kind": "meiji_1888_hour_reckoning_witness",
+    "public_audit": "docs/MEIJI-1888-HOUR-RECKONING-WITNESS-B1197.json",
     "new_sources": 0,
-    "updated_sources": 0,
+    "updated_sources": 1,
     "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 0,
+    "new_page_coverage": 2,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
@@ -2965,7 +2967,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 9,
+    "validation_checks": 8,
     "ci": "Pending exact push. See Actions on the published commit."
   },
   "execution_policy": {
@@ -5470,6 +5472,12 @@
         "audit": "docs/SOLAR-PHASE-AND-CALENDAR-BINDING-B1196.json",
         "active_sha256": "08821e6c58c2f5850ec5281151cde604a0ae2f7090414abc72f63b0df2eb8e90",
         "audit_sha256": "2f65fb785328c6de3d204c2f263ceed62ce5ddb97c46c444dd48adffcb90608b"
+      },
+      {
+        "batch": "B1197",
+        "audit": "docs/MEIJI-1888-HOUR-RECKONING-WITNESS-B1197.json",
+        "active_sha256": "94ed191662e0f56577c6b5d2882f74905b7ca5fa264120aae3dd729e9d505a60",
+        "audit_sha256": "6389682a9f841abf232502f8d9ea1a58f99b9f16e7f3d06d45ad1ba36f909500"
       }
     ]
   },
