@@ -1,0 +1,118 @@
+{
+  "schema": "MH-CALENDAR-DELIVERY-AND-ACTUAL-ADOPTION-V1",
+  "batch": "B1206",
+  "parent_batch": "B1205",
+  "date": "2027-01-01",
+  "summary": "B1206定向核1133岭南历书迟到：会要职官一八与三一同诏奏，历样春深抵达、岁初晦朔难辨，十月上旬颁降并分两次入递；章杰/章佶及岭山/岭外等录文差异未核原页。重核1650—1651城乡异岁既有MH-S-0939/0940/0941及B1163，不重复计史事；新获瞿式耜《阅北历有感》同时代个人文献证位、《小腆纪年》同事件追叙及考语，后者二月乙卯朔仍与B1163己卯冲突。新登记3个录文证位，原页、独立历史事件、独立文本谱系、实测、预测效验均0；制度供给、实际接触、历日采用与术者编码分离。",
+  "baseline": {
+    "head": "c1c5f0c58d7c7b9075070548b4dde789bb11115c",
+    "tree": "3a77c1da901b2abf773f57f1738b0a1667cbd06c",
+    "ci_run": 52963159311,
+    "ci_conclusion": "success",
+    "r5_startup": "PASS",
+    "sources": 3048,
+    "open_questions": 89
+  },
+  "scope": "官历供给与实际采用；补直接文献录文并校重。非占验或规则裁定。",
+  "sources": [
+    {
+      "id": "MH-S-3049",
+      "url": "https://simplelits.com/books/classical/classical-09142-%E5%AE%8B%E4%BC%9A%E8%A6%81%E8%BE%91%E7%A8%BF/304",
+      "kind": "new_text_only",
+      "evidence": "岭南邮传迟滞，赐历及历样常春深抵达，岁初晦朔难辨；朝廷令十月上旬颁降、分两次入递。职官一八与三一为同诏奏复录，不计两个事件；前者岭山、郡臣（附校疑群臣），后者岭外、群臣；二者录章杰，现代二手转引另作章佶。未核原页，不定字形。 绍兴三年正月二十三日诏及转运判官奏；turn969407search1；同MH-S-3046职官三一"
+    },
+    {
+      "id": "MH-S-3050",
+      "url": "https://www.shidianguji.com/mid-page/7721498154978574387",
+      "kind": "new_text_only",
+      "evidence": "同时代个人诗作明确述阅北历、新旧置闰差别；独立作品证位，支持个人接触并辨识新旧历书，不证明具体日号、私人择历、城乡采用比例或梅花术者所用历本。未核原页、版本谱系；非新独立历史实测。 《忆圣跸》后、《自叹示别山》前；turn969407search0"
+    },
+    {
+      "id": "MH-S-3051",
+      "url": "https://ctext.org/wiki.pl?chapter=937885&if=en&remap=gb",
+      "kind": "new_text_only",
+      "evidence": "追叙清、南明历年置闰差别及两广城乡异岁；考语列前述史料，并对黄宗羲行朝录相关叙述有异议。记二月乙卯朔，与既有B1163逐朔校核的己卯冲突；保留异文，不计独立目验或独立事件。 卷十七第141段；turn155966search3"
+    },
+    {
+      "id": "MH-S-3046",
+      "kind": "existing_work_chapter_comparison",
+      "evidence": "职官三一同诏奏，新读绍兴三年条（turn969407search2），不另登记。"
+    },
+    {
+      "id": "MH-S-0939",
+      "kind": "existing_text_only",
+      "evidence": "城乡异岁旧证，复读及查重，不重复登记。"
+    },
+    {
+      "id": "MH-S-0940",
+      "kind": "existing_text_only",
+      "evidence": "城乡异岁旧证，复读及查重，不重复登记。"
+    },
+    {
+      "id": "MH-S-0941",
+      "kind": "existing_text_only",
+      "evidence": "城乡异岁旧证，复读及查重，不重复登记。"
+    }
+  ],
+  "findings": [
+    {
+      "id": "S1",
+      "evidence": "1133职官一八与三一同诏奏；岭南历样邮递迟滞，岁初晦朔不辨。",
+      "interpretation": "制度存在不保证历本到达。地方没有及时获取官历，属于采用的可识别前提缺失。",
+      "boundary": "奏言所报告的情况，不外推全部岭南居民，也不推出其自行计算朔望或以其他历书替代。两卷复录非两独立事件。原页及元丰月份异文仍未解决。"
+    },
+    {
+      "id": "S2",
+      "evidence": "1650–1651明季南略、南明史稿旧证；小腆纪年转述及瞿式耜个人诗作。",
+      "interpretation": "旧城乡采用证据与同时代个人阅历、辨识置闰互补，具体日历输入仍须以事件所据历书与日期相绑定。",
+      "boundary": "B1163校核己酉至己卯30日、至乙卯6日；小腆纪年二月乙卯朔仅保留为文本异文，不能凭复录多数改动朔表。诗作不是具体历日记录或梅花占事。"
+    },
+    {
+      "id": "M1",
+      "evidence": "B1205制度与B1206传播/采用对照；B1185/B1187与B1163既有证据。",
+      "interpretation": "同一地方太阳时刻可对应不同历书标签；取得历书不等于实际使用，实际使用不等于术者选取。官历候选有历史支持但非排他。",
+      "boundary": "不新增梅花输入规则，不将形式差异或历史颁历当作效验；一般历史支线有限封存，需直接证据再重开。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "prior_audit_and_active_sha256",
+      "pass": true
+    },
+    {
+      "id": "registry_id_unique",
+      "pass": true
+    },
+    {
+      "id": "question_links_unique",
+      "pass": true
+    },
+    {
+      "id": "all_new_ids_registered",
+      "pass": true
+    },
+    {
+      "id": "four_p0_open",
+      "pass": true
+    },
+    {
+      "id": "open_question_count_unchanged",
+      "pass": true
+    }
+  ],
+  "limits": {
+    "new_sources": 3,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_independent_historical_events": 0,
+    "new_independent_historical_measurements": 0,
+    "new_predictive_validation": 0,
+    "q0001": "OPEN",
+    "q0064": "OPEN",
+    "q0065": "OPEN",
+    "q0066": "OPEN",
+    "execution": "用户自报单轮触限；历史负荷U；本轮一次状态字段过宽筛选导致截断，未达到R6低负荷合格样本。已改为精确字段；仅完成B1206及验收，不作平台稳定声明。"
+  },
+  "next": "B1207：续MH-Q-0066，有限封存官历发行与一般城乡采用支线（B1205/B1206，除非取得直接占事历书绑定、可核同年实历/使用记录、或能解决既有异文的原页/校记）；返回梅花年月日输入原文与可辨别真实案例，先对照B1036/B1037/B1185/B1187已有证据矩阵和B1163历日辨别，不重复旧算。仅在新见证给出可独立定位地点、历年、所据历书或日号冲突时展开；否则记录不可识别性并推进下一个底层候选。0064/0065及早期见证依B1204重开门槛。四P0开放，软件/Schema冻结，完整NEXT历史保留。"
+}
