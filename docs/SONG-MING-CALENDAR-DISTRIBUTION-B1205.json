@@ -1,0 +1,113 @@
+{
+  "schema": "MH-SONG-MING-CALENDAR-DISTRIBUTION-V1",
+  "batch": "B1205",
+  "parent_batch": "B1204",
+  "date": "2026-12-31",
+  "summary": "B1205核北宋官历供给制度：熙宁四年禁私印与官印卖；元丰三年中央降大小历本，指定诸路转运司印卖、不得抑配，其余路商人分路售卖。会要职官三一录二月十一日、运历一录三月十一日，长编卷303编年在三月甲戌，保留二月/三月录文差异，原页未核。明会典四库本卷95对照旧万历会典卷103，中央编历、历本及印下授布政司、府县颁民间；地方刊印不等地方独立算朔。制度供给≠实际采用≠地方日界≠梅花术者取数。新增3个录文证位，无新增原页、独立原始诏本、真实占验或软件规则；四P0开放。",
+  "baseline": {
+    "head": "11374e542ad5d731da866699ad7fc681ba356672",
+    "tree": "26f98c49d8d7d18814b1f65fcc8ea4688365b2da",
+    "ci_run": 52958007607,
+    "ci_conclusion": "success",
+    "r5_startup": "PASS",
+    "sources": 3045,
+    "open_questions": 89
+  },
+  "scope": "官历颁行、地方印卖及采用证据的分层。仅录文与制度解释，非占验。",
+  "sources": [
+    {
+      "id": "MH-S-3046",
+      "url": "https://simplelits.com/books/classical/classical-09142-%E5%AE%8B%E4%BC%9A%E8%A6%81%E8%BE%91%E7%A8%BF/317",
+      "kind": "new_text_only",
+      "evidence": "熙宁四年二月二十三日禁民间私印及元丰三年二月十一日条；turn978876search2；载官署控制印历收入及地方印卖渠道。元丰三年月份与运历一及长编有异；不以录文认定原刻、执行率或个人查历。"
+    },
+    {
+      "id": "MH-S-3047",
+      "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷303",
+      "kind": "new_text_only",
+      "evidence": "卷首与三月甲戌段，turn681941view0 L120–138；中央发放大小历本，川广福建江浙荆湖路转运司印卖，不许强制摊配，其他路允许商人按指定路分售卖。与会要为同诏互证，不作独立事件或独立原始诏本。"
+    },
+    {
+      "id": "MH-S-3048",
+      "url": "https://zh.wikisource.org/zh-hans/明㑹典_(四庫全書本)/卷095",
+      "kind": "new_text_only",
+      "evidence": "诸司职掌及洪武六年、十三年事例；turn408726search0；对照旧MH-S-2875；钦天监编历，直隶等直接获颁，其他地区依式刊印；洪武十三年历本及印授十二布政司，再由府县发给民间。正德会典系统与万历会典同制度材料，不增独立事件或原页数。"
+    },
+    {
+      "id": "MH-S-3032",
+      "kind": "existing_work_chapter_comparison",
+      "evidence": "已有运历一证位；本轮同章三月十一日条 turn978876search1；不重复建源。与职官三一月份有异。https://simplelits.com/books/classical/classical-09142-%E5%AE%8B%E4%BC%9A%E8%A6%81%E8%BE%91%E7%A8%BF/285"
+    },
+    {
+      "id": "MH-S-2875",
+      "kind": "existing_text_only",
+      "evidence": "万历会典卷103，同洪武十三年制度材料；turn408726search1；不重复计数。"
+    }
+  ],
+  "findings": [
+    {
+      "id": "S1",
+      "evidence": "熙宁四年官印卖禁私印；元丰三年地方印卖制度",
+      "interpretation": "统一历本供应和区域发行机制；并非各地自主编算朔望。不能推出每户实有历本。",
+      "boundary": "禁私印不等无私历，不得抑配不等所有人实际购买。"
+    },
+    {
+      "id": "S2",
+      "evidence": "元丰三年职官三一二月十一日、运历一三月十一日、长编三月甲戌",
+      "interpretation": "制度核心叙述相符；月份存在录文异文；三月有两处文字支持但不以计票定原文。",
+      "boundary": "未校原页、底本和朔日干支，甲戌不擅换算为十一日。"
+    },
+    {
+      "id": "S3",
+      "evidence": "明会典卷95洪武六年、十三年及旧卷103",
+      "interpretation": "中央历本与地方物质复制、颁给分属两环节。",
+      "boundary": "不直接证明地方实际日界、术者选历或所有时期同规。"
+    },
+    {
+      "id": "M1",
+      "evidence": "证据层级对照",
+      "interpretation": "编算/颁本/地方刊售/个体采用/当日查历/术者编码逐层记录。太阳地方时不同与共用历书相容；同一历本不推出各地绝对时刻同步换日。",
+      "boundary": "官历候选有制度支持，梅花具体取日无直接新增见证，不能排除私人历书或地方另算。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "prior_audit_sha256",
+      "pass": true
+    },
+    {
+      "id": "registry_id_unique",
+      "pass": true
+    },
+    {
+      "id": "question_links_unique",
+      "pass": true
+    },
+    {
+      "id": "all_new_ids_registered",
+      "pass": true
+    },
+    {
+      "id": "four_p0_open",
+      "pass": true
+    },
+    {
+      "id": "open_question_count_unchanged",
+      "pass": true
+    }
+  ],
+  "limits": {
+    "new_sources": 3,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_independent_historical_measurements": 0,
+    "new_predictive_validation": 0,
+    "q0001": "OPEN",
+    "q0064": "OPEN",
+    "q0065": "OPEN",
+    "q0066": "OPEN",
+    "execution": "远端CI已验收基线；前轮宽回传累计未知，继续研究中本轮也未完整预量测。非R6合格低负荷样本；只提交本批、读回、验收，不扩展研究。"
+  },
+  "next": "B1206：续MH-Q-0066，优先定向查官历漏发、私历、迟到、改历颁行或地方实际使用的直接记录，寻找规范与实际采用之间可区分的证据；同一法令复录不重复计独立事件，元丰三年月份异文仅得合法原页或有明确校记才定。若缺直接证据，封存官历发行窄支线，返回梅花历日输入原文和可辨别案例，不把官历制度推为唯一取数。0064/0065地方测时及B1202前早期见证缺口沿B1204重开门槛。四P0开放，软件/Schema冻结，完整NEXT历史保留。"
+}

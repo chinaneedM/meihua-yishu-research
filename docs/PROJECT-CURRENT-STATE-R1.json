@@ -2876,9 +2876,11 @@
     "docs/SONG-FIXED-CHEN-AND-REGIONAL-TIME-IDENTIFIABILITY-B1203.json",
     "docs/batches/B1203-SONG-FIXED-CHEN-AND-REGIONAL-TIME-IDENTIFIABILITY.md",
     "docs/REGIONAL-TIME-OBSERVATION-AND-REPORTING-B1204.json",
-    "docs/batches/B1204-REGIONAL-TIME-OBSERVATION-AND-REPORTING.md"
+    "docs/batches/B1204-REGIONAL-TIME-OBSERVATION-AND-REPORTING.md",
+    "docs/SONG-MING-CALENDAR-DISTRIBUTION-B1205.json",
+    "docs/batches/B1205-SONG-MING-CALENDAR-DISTRIBUTION.md"
   ],
-  "next": "B1204新增三个录文证位：孟元老《东京梦华录》卷10大庆殿刻漏报时（MH-S-3043）、《元史》卷48四海测验（MH-S-3044）、卷164郭守敬传（MH-S-3045）；元史两卷互补而非独立传本。前者补强北宋宫廷实际报时的叙述证据；后者明载异地交食时刻、昼夜及星体高度差异与跨地测验组织。卷48七组昼夜刻数均合百刻，不能推出各地钟表同步或实测经差；交食比较须区分日食地方接触现象与月食同相事件及记录时基。未获同一事件异地成对原始读数、地方校钟链或梅花实际取时直接见证，阶段封存0064/0065的这一窄支线，问题保持开放。原页/独立传本/独立原始实测/效验新增均0，软件/Schema冻结。 B1205：转MH-Q-0066，定向核对官历颁行、地方查历、历日生效与天文合朔的制度性文本，区分中央编历基准、民间采用、当地报时及地方合朔日期；优先未收录的直接条文，不重复既有清代地方节气表或现代日期算例。0064/0065地方测时支线仅有新合法原页、同一可比事件异地配对读数或明确地方校钟/取时制度证位才重开；B1202以前早期见证缺口仍仅新合法入口才重开。四P0开放，软件/Schema冻结，完整NEXT历史保留。",
+  "next": "B1205核北宋官历供给制度：熙宁四年禁私印与官印卖；元丰三年中央降大小历本，指定诸路转运司印卖、不得抑配，其余路商人分路售卖。会要职官三一录二月十一日、运历一录三月十一日，长编卷303编年在三月甲戌，保留二月/三月录文差异，原页未核。明会典四库本卷95对照旧万历会典卷103，中央编历、历本及印下授布政司、府县颁民间；地方刊印不等地方独立算朔。制度供给≠实际采用≠地方日界≠梅花术者取数。新增3个录文证位，无新增原页、独立原始诏本、真实占验或软件规则；四P0开放。 B1206：续MH-Q-0066，优先定向查官历漏发、私历、迟到、改历颁行或地方实际使用的直接记录，寻找规范与实际采用之间可区分的证据；同一法令复录不重复计独立事件，元丰三年月份异文仅得合法原页或有明确校记才定。若缺直接证据，封存官历发行窄支线，返回梅花历日输入原文和可辨别案例，不把官历制度推为唯一取数。0064/0065地方测时及B1202前早期见证缺口沿B1204重开门槛。四P0开放，软件/Schema冻结，完整NEXT历史保留。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2964,25 +2966,25 @@
     }
   },
   "last_batch": {
-    "id": "B1204",
-    "kind": "regional_time_observation_and_reporting",
-    "public_audit": "docs/REGIONAL-TIME-OBSERVATION-AND-REPORTING-B1204.json",
+    "id": "B1205",
+    "kind": "song_ming_calendar_distribution",
+    "public_audit": "docs/SONG-MING-CALENDAR-DISTRIBUTION-B1205.json",
     "new_sources": 3,
     "updated_sources": 0,
     "new_questions": 0,
-    "updated_questions": 2,
+    "updated_questions": 1,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 3045,
+    "source_count_after": 3048,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 9,
+    "validation_checks": 6,
     "ci": "Pending exact push. See Actions on the published commit."
   },
   "execution_policy": {
@@ -5535,6 +5537,12 @@
         "audit": "docs/REGIONAL-TIME-OBSERVATION-AND-REPORTING-B1204.json",
         "active_sha256": "a3924ebacfc68fc74079a366a91369dd7309e7714abf9823578552438da582e7",
         "audit_sha256": "ee39b5cdb204ebf55449fc913e15ecad0a519ed7550e2136ba0bb6a38276be1d"
+      },
+      {
+        "batch": "B1205",
+        "audit": "docs/SONG-MING-CALENDAR-DISTRIBUTION-B1205.json",
+        "active_sha256": "1171f274398d232045220fa868bc3fcc138a35cd152a0c11780c724f2916c6a5",
+        "audit_sha256": "f565cc9967926d2192c2f084ec9b6a8d9b97dd0bbddd886848d8c3ab7f2ea66c"
       }
     ]
   },
