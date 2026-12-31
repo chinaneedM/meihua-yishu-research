@@ -235,3 +235,7 @@ B1187研究提交19f8553296c74ebde6eaab489006cad563fc9a0e及随后NEXT修复d4b2
 - `08591a00abea4735603beb27c307f7d1a63c0ac3`：B1190 审计与历史链已追加，现行 `state.next` 遗留 B1189。精确恢复 run 52906865518 失败于 `current NEXT must equal latest audit summary plus task`。
 - `71714486c31a976523b5cc32d50ca5ccfb6c5111`：按 B1190 不可变 audit 的 `summary + " " + next` 恢复，仅改现行 `next`，远端读回一致；旧审计与历史链不改。run 52907531120 已越过原恢复失败点，58 项单测通过，后在 transition 的 `validate(before, read_before)` 正确拒绝旧失效父提交；不改弱门禁、不重写历史。
 - 本勘误仅追加治理日志，下一提交以已修复状态为父；精确 HEAD 的最终 CI 以实际回执为准，不预报 PASS。当前研究仍 B1191/Q0001 早期见证；四 P0 不关闭，软件冻结，新增研究证据为 0。连接器执行，未本地运行；本轮早期工具发现与回传未完整量测，按有界保全交接，不宣称平台触限已解决。
+
+
+## 2026-12-31｜B1204缺失摘要修复与单轮触限自报
+用户再次明确自报单轮触限；研究未重新暂停。原HEAD c9b63995667fb1d7a7c750e8f26538c786f3cd97 的精确恢复CI报 invalid audit chain entry：B1204末项缺 active_sha256/audit_sha256。修复547b0f2db628342ea8c46ae18f50786fba46b9bd 仅补两字段；用已登记B1203两摘要交叉核对SHA-256实现，前255项完全相同、B1204 NEXT等于原审计summary+next，修复读回一致。修复提交CI 52957868993 的恢复回执通过，后续transition因validate(before)读取已知损坏的c9b6399而失败；不改校验器、不重写旧提交。此追加记录使后续CI按有效修复HEAD检查正常转移，尚待实际CI验收。当前工作仍B1205/MH-Q-0066。执行偏差：本轮曾宽工具发现、状态键名误回显，累计T/N未完整预量测，U保留；不能当作R6低负荷合格样本，不能据仓库故障推断平台触限根因。仅保全修复，软件/Schema及研究内容不动。
