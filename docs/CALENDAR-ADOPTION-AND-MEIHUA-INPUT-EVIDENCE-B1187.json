@@ -1,0 +1,178 @@
+{
+  "schema": "MH-CALENDAR-ADOPTION-AND-MEIHUA-INPUT-EVIDENCE-V1",
+  "batch": "B1187",
+  "parent_batch": "B1186",
+  "date": "2026-12-31",
+  "title": "同期历日使用与梅花历书采用证据可辨别性",
+  "baseline": {
+    "head": "d1f481092c540dd76e3e4f293038a4dbc1a909e3",
+    "tree": "ceb12819cf09311b4b7dadb79419759fde921636",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52896662284,
+    "recovery_job": 163761354118
+  },
+  "summary": "B1187 实际重获1968-01-30《纽约时报》第1版影像，西贡电讯明确当日为农历新年首日；复核越南国家图书馆《人民报》馆目1月28、29、31日条目未链接全文。新增2登记来源（1同期报页、1馆目），不计古籍或官历原页。B593/B594/B1036/B1037/B1185/B1186定向去重，重读卷一年月日時起例及季本观梅、牡丹、后天例，区分历日标签、实际历书采用与起卦编码；日支可仅为叙述标签，节令另层。建立证据可辨别矩阵与记录要求，任何同标签/同盘不能反推历书来源。未取得北方同期报页、南北当年官历及具体术者采用的独立见证，有限封存越南旁证，回归梅花直接证据；四P0开放、软件冻结。",
+  "scope": "有限历法旁证回流梅花原典；非历史术者历书归属裁定或预测效验",
+  "sources": [
+    "MH-S-3026",
+    "MH-S-3027"
+  ],
+  "existing_sources": [
+    "MH-S-0006",
+    "MH-S-1693",
+    "MH-S-0308",
+    "MH-S-3022",
+    "MH-S-3023",
+    "MH-S-3024",
+    "MH-S-3025",
+    "MH-S-1454"
+  ],
+  "questions": [
+    "MH-Q-0001",
+    "MH-Q-0064",
+    "MH-Q-0066"
+  ],
+  "data": {
+    "prior_audits": [
+      "B593",
+      "B594",
+      "B1036",
+      "B1037",
+      "B1185",
+      "B1186"
+    ],
+    "partial": {
+      "path": "docs/research/B1187-VIETNAM-CALENDAR-CONTEMPORARY-USE-PARTIAL.md",
+      "blob": "84d57aadf00da0d986aeda3f32dc0159c94f335c"
+    },
+    "contemporary": {
+      "south": {
+        "civil_date": "1968-01-30",
+        "context": "Saigon, South Vietnam",
+        "date_label": "lunar new year first day",
+        "scan_verified": true,
+        "month_length_explicit": false
+      },
+      "north": {
+        "catalog_dates": [
+          "1968-01-28",
+          "1968-01-29",
+          "1968-01-31"
+        ],
+        "catalog_read": true,
+        "linked_target_pages": false,
+        "target_image_verified": false
+      },
+      "official_almanac_verified": false
+    },
+    "direct_text_recheck": [
+      {
+        "source": "MH-S-1693",
+        "locator": "turn431617view0 L193–203,261–265,321–368",
+        "scope": "电子录文；不计新版本或古籍图验"
+      },
+      {
+        "source": "MH-S-0308",
+        "locator": "turn942816view0 L485–556",
+        "scope": "电子录文；牡丹句中十日十六数保留，不凭此改原书"
+      }
+    ],
+    "matrix": [
+      {
+        "claim": "1968年南方场景中的新年日标签",
+        "evidence": "MH-S-3026",
+        "grade": "contemporary_press_scan",
+        "supports": "1968-01-30被同期记者称为新年首日",
+        "not_supports": "具体官历、所有居民或术者采用，腊月大小"
+      },
+      {
+        "claim": "北越同期报刊位置",
+        "evidence": "MH-S-3027",
+        "grade": "catalog_only",
+        "supports": "1月28/29/31馆目存在",
+        "not_supports": "报页正文、北方新年日期和月长"
+      },
+      {
+        "claim": "现代历法编算制度与合朔投影",
+        "evidence": "B1186及其来源",
+        "grade": "existing_audit_not_recounted",
+        "supports": "编历基准可以改变民用日期标签；条件下两表月首不同",
+        "not_supports": "1968每一居民实际采用或宋代制度"
+      },
+      {
+        "claim": "年月日时数值语义",
+        "evidence": "MH-S-0006/1693; 卷一L261–265",
+        "grade": "electronic_transcription",
+        "supports": "年支、正月至十二月的月序、初一至三十的月内日序、时支入式",
+        "not_supports": "直接明确所用历书版本、独立定朔、闰月、日界或真太阳时"
+      },
+      {
+        "claim": "观梅和牡丹的记录日期与入式",
+        "evidence": "MH-S-0308; L485–499",
+        "grade": "electronic_transcription",
+        "supports": "辰年十二月十七日申时及巳年三月十六日卯时；日期数字实际进入算式，牡丹场景洛中",
+        "not_supports": "绝对历年、案头历书、独立事件时地锚、结果验证"
+      },
+      {
+        "claim": "后天法日标签不必参加数值编码",
+        "evidence": "MH-S-0308; L518–554",
+        "grade": "electronic_transcription",
+        "supports": "老人、少年、牛、鸡、枯枝例记日支/干支，动爻式用物、方位及时数；不可把所有日期当作输入",
+        "not_supports": "任何一种时钟或历日政策优越性"
+      },
+      {
+        "claim": "月序与节令须分开",
+        "evidence": "MH-S-1693; L193–203,261–265",
+        "grade": "electronic_transcription",
+        "supports": "卦气旺衰及辰戌丑未月与年月日时起例分列",
+        "not_supports": "仅凭条目分列裁定节令边界或农历月对应"
+      }
+    ],
+    "record_fields": [
+      "同一事件身份与时间角色",
+      "原始日期/时支/干支及文本版本原页定位",
+      "独立时地锚及不确定度",
+      "实际历书或日期信息来源/版本/制历与颁行政策",
+      "时钟参照/换日/置闰/年界/月界候选",
+      "原始取数方法及输入值",
+      "原盘和候选盘、等价/不等价标记",
+      "独立结果与预先定义评价"
+    ],
+    "decision_rules": [
+      "先分清日期标签、日期生产算法及术者信息来源三层；当地民用标签可能来自官历或私历，不把它与地方独立定朔等同。",
+      "有独立同次时地锚且候选日期/卦不同才有区分机会；多个来源同标签或同输出时不可区分，不能凭结果倒推。",
+      "不符任何候选时保留冲突及异文，不能事后择盘；形式验证与独立预测效验分开。"
+    ],
+    "limits": [
+      "北越目标报页与南北当年官颁历书未得，不能证腊月大小实际刊载。",
+      "阶段稿另列现代文章、编年转载和书目候选，本轮未重获原件，未正式登记为新增来源。",
+      "旧原页回执只作已有证据；本轮新增的是同期报纸影像，非古籍或历书。",
+      "直接梅花所见录文段落不裁全谱所有传本，未得独立同次占事锚，不推宋代规则或效验。",
+      "网页工具实际返回较长列表及原文、图像未逐字节计量；未知不作零，不声明平台上下文稳定。"
+    ]
+  },
+  "review": {
+    "checks": 9,
+    "check_results": {
+      "base_head_state_and_checkpoint": true,
+      "source_id_url_unique": true,
+      "existing_ids_present": true,
+      "question_ids_open": true,
+      "evidence_grades_split": true,
+      "matrix_complete": true,
+      "record_requirements": true,
+      "prior_stage_note_bound": true,
+      "prior_case_scope_preserved": true
+    },
+    "execution": "连接器数据层JS逐项检查，未运行本地全仓脚本；新精确HEAD Actions另核。实际web重开PDF并截图目标页，重获馆目定位及两组古籍电子录文。",
+    "new_page_coverage": 0,
+    "new_contemporary_newspaper_pages_viewed": 1,
+    "new_modern_report_pages_viewed": 0,
+    "new_object_photos_viewed": 0,
+    "new_cases": 0,
+    "new_predictive_validation": 0,
+    "software_changed": false
+  },
+  "next": "B1188：Q0001/0064/0066，回归直接梅花传本中的历日来源词与节月用法。先核B1036/B1037/B1185及B959/B1092等既有专题，优先定位已识别早期见证的曆/歷/通書、正月/朔/節、時的具体规则语境（录文搜索仅作索引，定向原页复核），区分历书名称、经过时间、月序、节令和物理计时，不以词频或缺词证明制度。若未获新增直接文献证据，记录具体见证覆盖与缺口，转Q0065历史时辰边界或Q0001底本定位，不重启越南现代旁证；四P0保持开放、软件冻结。"
+}
