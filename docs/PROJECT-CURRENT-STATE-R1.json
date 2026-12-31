@@ -2861,9 +2861,11 @@
     "docs/batches/B1196-SOLAR-PHASE-AND-CALENDAR-BINDING.md",
     "scripts/audit-solar-phase-calendar-binding-b1196.js",
     "docs/MEIJI-1888-HOUR-RECKONING-WITNESS-B1197.json",
-    "docs/batches/B1197-MEIJI-1888-HOUR-RECKONING-WITNESS.md"
+    "docs/batches/B1197-MEIJI-1888-HOUR-RECKONING-WITNESS.md",
+    "docs/JAPANESE-HOUR-RECKONING-COLLATION-ACCESS-B1198.json",
+    "docs/batches/B1198-JAPANESE-HOUR-RECKONING-COLLATION-ACCESS.md"
   ],
-  "next": "B1197取得既登记MH-S-0244日本1888文魁堂增补本卷一两幅目标原图（Commons物理25/28，左叶版心19/22），实核昼夜钟数及取时口诀：日出至五つ为卯、日中至八つ为午等；与1872改历等时法令及NAOJ旧报时解释分层。明确刊本保留旧式时名/区间不等于1888实际采用，缺独立占事时标；不裁真时/平时或普遍子界。新增两原页证位、升级一旧源，不增实物/谱系/效验。 B1198：沿B1197实际原页，优先定向核1697/1751/1805《聚類参考梅花心易掌中指南》既登记见证及1888增补本物理25–28邻页，先按章节和页位去重，重点对照昼夜钟数、时数口诀是否同文及酉段/初夜接缝。取合法实际图或可定位录文，区分祖文沿袭、增补者改写、生活报时、历面时间与具体起卦所取时段；仅有旧口诀不能证明1888采用不等时、标准时或真太阳时。若有条件再用明确日出/日中/暮界做有界反例，勿把假设日当历史占事；不重跑B966/1099等既有小时边界算例。无新可达证据则封存此支线并回Q0065具体漏刻原文或Q0001可核见证。四P0、生产Schema/软件冻结、B1188/B1189合法原页缺口及完整历史NEXT保留。",
+  "next": "B1198完成日本早刊取时口诀的限定访问复核：1751早稻田合五册及国会图书馆刊记、1805京都府藏本均属既登记资料；1697早稻田见证仅卷五，不充当卷一证据。目标页访问受限，未取得新的口诀原文，不裁同文/异文或酉段接缝。依据B1197预设停止条件暂封存此支线，保留原页缺口，不增来源、原页、谱系或效验。 B1199：回MH-Q-0065中国历代具体漏刻原文；先定向复核该问题既有证据及五代时正误作时始、宋皇祐漏刻纠偏的既登记来源和覆盖页位，避免重做。选一处尚缺实核原文，核版本、卷篇/页、制度实施年代、刻制、报时与时辰边界；并列制度文本、观测/报时实践、术书取数三层，不把制度纠偏直接等同梅花换时。能取得合法原页或可定位录文则更新证位；不能则保存明确缺口，转Q0001可核见证。四P0、生产软件/Schema冻结、B1188/B1189合法原页缺口、日本早刊未完成对校及完整NEXT历史保留。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2949,16 +2951,16 @@
     }
   },
   "last_batch": {
-    "id": "B1197",
-    "kind": "meiji_1888_hour_reckoning_witness",
-    "public_audit": "docs/MEIJI-1888-HOUR-RECKONING-WITNESS-B1197.json",
+    "id": "B1198",
+    "kind": "japanese_hour_reckoning_collation_access",
+    "public_audit": "docs/JAPANESE-HOUR-RECKONING-COLLATION-ACCESS-B1198.json",
     "new_sources": 0,
-    "updated_sources": 1,
+    "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 2,
+    "new_page_coverage": 0,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
@@ -5478,6 +5480,12 @@
         "audit": "docs/MEIJI-1888-HOUR-RECKONING-WITNESS-B1197.json",
         "active_sha256": "94ed191662e0f56577c6b5d2882f74905b7ca5fa264120aae3dd729e9d505a60",
         "audit_sha256": "6389682a9f841abf232502f8d9ea1a58f99b9f16e7f3d06d45ad1ba36f909500"
+      },
+      {
+        "batch": "B1198",
+        "audit": "docs/JAPANESE-HOUR-RECKONING-COLLATION-ACCESS-B1198.json",
+        "active_sha256": "d2a9200f18d47589a5c6ccee3edeb2abe50a6504c898cdf45437773434bfc5aa",
+        "audit_sha256": "d91c27dafd303183c63b806d31536c97db5956cb11e4833c7304c69b24e5d052"
       }
     ]
   },

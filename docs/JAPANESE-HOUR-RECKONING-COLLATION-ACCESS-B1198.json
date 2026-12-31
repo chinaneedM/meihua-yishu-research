@@ -1,0 +1,112 @@
+{
+  "schema": "MH-JAPANESE-HOUR-RECKONING-COLLATION-ACCESS-V1",
+  "batch": "B1198",
+  "parent_batch": "B1197",
+  "date": "2026-12-31",
+  "summary": "B1198完成日本早刊取时口诀的限定访问复核：1751早稻田合五册及国会图书馆刊记、1805京都府藏本均属既登记资料；1697早稻田见证仅卷五，不充当卷一证据。目标页访问受限，未取得新的口诀原文，不裁同文/异文或酉段接缝。依据B1197预设停止条件暂封存此支线，保留原页缺口，不增来源、原页、谱系或效验。",
+  "baseline": {
+    "head": "4c33e7e3111daa999bbb791ec363e2dfae09d6ba",
+    "tree": "d9b89be2dc3714ad431d75ef8fd18fc19e473b7e",
+    "recovery_run": 52937568463,
+    "ci": "12/12 success and exact-head R5 PASS inherited from preceding turn; current main identity rechecked; no local R5 execution"
+  },
+  "scope": {
+    "questions": [
+      "MH-Q-0064",
+      "MH-Q-0065"
+    ],
+    "new_sources": 0,
+    "updated_sources": 0,
+    "new_page_coverage": 0,
+    "current_target_original_images_read": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "production_software_changed": false,
+    "production_schema_changed": false,
+    "status": "BOUNDED_ACCESS_REVIEW_COMPLETED_TARGET_COLLATION_DEFERRED"
+  },
+  "evidence": [
+    {
+      "id": "MH-S-0226",
+      "identity": "Waseda E1376, 1751, vols 1–5 bound together, 167 scan frames",
+      "url": "https://commons.wikimedia.org/wiki/File:WUL-bunko31_e1376_聚類参考梅花心易掌中指南.pdf",
+      "receipts": [
+        "turn630253view0",
+        "turn590307view0",
+        "turn219330view0",
+        "turn261509view0"
+      ],
+      "result": "Metadata and cover frame 1 displayed. Estimated physical frame 25 and page selector request failed; target section position unconfirmed, no target text read."
+    },
+    {
+      "id": "MH-S-0225",
+      "identity": "Tohoku 2/25902/5, 1751, five books, 178 images, NIJL 100445316",
+      "url": "https://touda.tohoku.ac.jp/collection/database/library/10010000005179",
+      "receipts": [
+        "turn261509view1",
+        "turn582518search0",
+        "turn582518search1"
+      ],
+      "result": "Direct catalogue access refused, search metadata recovered. No target image; metadata advertises manifest but it was not independently accessed this turn."
+    },
+    {
+      "id": "MH-S-0227",
+      "identity": "NDL VF7-N210, 1751",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000007475707",
+      "receipts": [
+        "turn582518search6"
+      ],
+      "result": "Catalogue reports imprint text with Genroku 10 (1697) and Kan'en 4 (1751) new printing. Already present in registry; not a new colophon image or proof of identical text."
+    },
+    {
+      "ids": [
+        "MH-S-0230",
+        "MH-S-0282",
+        "MH-S-0288"
+      ],
+      "result": "1697 Nara and Nagoya catalogue identities selected from registry; Waseda E1375 registry explicitly volume 5. Volume 1 target not verified; no assertion that all original copies were exhausted."
+    },
+    {
+      "id": "MH-S-1161",
+      "identity": "NIJL BID 100436408, Kyoto Prefectural Library and Archives, Bunka 2 (1805) new printing, 5 books, 178 frames, 和/148/B12/1–5, DIG-KYFU-00294",
+      "url": "https://kokusho.nijl.ac.jp/biblio/100436408?ln=en",
+      "receipts": [
+        "turn582518search4",
+        "turn364890view0"
+      ],
+      "result": "Search catalogue detail recovered; IIIF manifest inaccessible. Exact identity already in MH-S-1161 including earlier B1013 specific non-target image work. No new entity or target page."
+    },
+    {
+      "id": "MH-S-0231",
+      "identity": "NAJ 194-0043, 1851",
+      "url": "https://commons.wikimedia.org/wiki/File:NAJDA-194-0043_聚類参考梅花心易掌中指南1.pdf",
+      "receipts": [
+        "turn630253view1",
+        "turn660917view0",
+        "turn860840view0"
+      ],
+      "result": "Existing comparator; metadata and cover only. Original PDF inaccessible. No target section."
+    },
+    {
+      "id": "MH-S-0244",
+      "identity": "NDL760709, 1888",
+      "receipts": [
+        "turn817288view0",
+        "turn462110view0"
+      ],
+      "result": "Requests for physical frame 26 and re-reading 28 failed. B1197 prior physical 25/28 observations retained without recertifying them as current image reads. Frame 27 not attempted."
+    }
+  ],
+  "findings": [
+    "1751 dual-date catalogue and 1805 new printing make a textual transmission hypothesis plausible, but the records are already known and cannot establish wording or actual time practice.",
+    "Target images/locatable transcription unavailable on attempted routes. No new evening transition reading; no synthetic reconstruction or repeated time-boundary counterexample.",
+    "Defer this branch under B1197's explicit no-new-accessible-evidence stopping condition; preserve early edition collation and 1888 neighboring page gaps as unresolved, not a negative historical finding."
+  ],
+  "limits": [
+    "No exhaustive search of all libraries, no claim that access is permanently impossible. 1697 volume 1, 1805 target and 1888 neighboring pages remain open.",
+    "Previous source registry and B1013 other-page coverage are not counted as this turn's target page observations.",
+    "Web result wrappers and images not fully byte-metered; several returned results were broad. Switch to preservation, no claim of full R5 operational-budget compliance or platform context capacity. No local test execution."
+  ],
+  "next": "B1199：回MH-Q-0065中国历代具体漏刻原文；先定向复核该问题既有证据及五代时正误作时始、宋皇祐漏刻纠偏的既登记来源和覆盖页位，避免重做。选一处尚缺实核原文，核版本、卷篇/页、制度实施年代、刻制、报时与时辰边界；并列制度文本、观测/报时实践、术书取数三层，不把制度纠偏直接等同梅花换时。能取得合法原页或可定位录文则更新证位；不能则保存明确缺口，转Q0001可核见证。四P0、生产软件/Schema冻结、B1188/B1189合法原页缺口、日本早刊未完成对校及完整NEXT历史保留。"
+}
