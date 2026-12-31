@@ -1,0 +1,675 @@
+{
+  "schema": "MH-SOLAR-PHASE-CALENDAR-BINDING-RESEARCH-V1",
+  "batch": "B1196",
+  "parent_batch": "B1195",
+  "date": "2026-12-31",
+  "summary": "B1196复核B1034及B1038/1040–1042已有日期、历书、换日与锚点角色，新增研究侧车明确太阳相位、规范经度、算术日期展开和独立历书绑定。B1195既验行30投影、24经度表示不变量、6日展开、6固定历日控制及20负例（14拒绝/6待证）通过。仅研究语义及有界夹具，不重算天文时区、不推真实采用、不改生产Schema。",
+  "baseline": {
+    "head": "79a590322261a40bec29465115880d13284a19a8",
+    "tree": "a200682e29b70c30aa22c535ec422e7ad32be08f",
+    "recovery_run": 52932621329,
+    "ci": "12/12 PASS; exact-head R5 PASS from connector, not local R5",
+    "dependencies": [
+      {
+        "path": "docs/SAMOA-DATELINE-SOLAR-DATE-IDENTIFIABILITY-B1195.json",
+        "blob": "dc65ffeca2267833958fce7481e1d0a8ce42cbb4",
+        "scope": "model and rows; all 30 projections used in executable check"
+      },
+      {
+        "path": "docs/PROSPECTIVE-CASE-RECORD-SCHEMA-B1034.json",
+        "blob": "b8f21cf281875ae9d46524bafca7488c0998730e",
+        "scope": "calendarRepresentation and related selected fields"
+      },
+      {
+        "path": "docs/PROSPECTIVE-TIME-ANCHOR-EXTENSION-B1038.json",
+        "blob": "cdecda50019f5b1280ab662234fe684d0cbefd7f",
+        "scope": "anchor definition, cross-field pairing, semantics"
+      },
+      {
+        "path": "docs/MEIHUA-TIME-ANCHOR-METHOD-CROSSWALK-B1040.json",
+        "blob": "3f9121d248906fb961b68f0e9a8059fd779332d0",
+        "scope": "summary"
+      },
+      {
+        "path": "docs/MEIHUA-TIME-ANCHOR-RECORD-SEMANTICS-B1041.json",
+        "blob": "873fabdff158ad7e096003c7b94e76be07d08850",
+        "scope": "summary and design keys"
+      },
+      {
+        "path": "docs/MEIHUA-TIME-ANCHOR-CANDIDATE-AUDIT-B1042.json",
+        "blob": "e97e090057d3a0069084cdd6b1760bad747058cc",
+        "scope": "summary"
+      },
+      {
+        "path": "docs/PROSPECTIVE-TIME-ANCHOR-CANDIDATE-B1042.json",
+        "blob": "1cbdb032aa7bdc6bf72fc5b1f2f9c8969dcdddd7",
+        "scope": "properties and definitions"
+      },
+      {
+        "path": "scripts/time_anchor_candidate_b1042.py",
+        "blob": "fb774f33eb7cbaf32b8eb9a4c4a9c9fd7fa15f5",
+        "scope": "targeted field-name scan only"
+      },
+      {
+        "path": "docs/CLOCK-SAMPLING-B1047.json",
+        "blob": "7ee40e07264317963eadb41505e05c0de31ef9c3",
+        "scope": "summary"
+      },
+      {
+        "path": "docs/APPARENT-CLOCK-B1048.json",
+        "blob": "a1e8299d3fa6f1f350f712bd9657d48901cdc75e",
+        "scope": "summary"
+      }
+    ]
+  },
+  "scope": {
+    "questions": [
+      "MH-Q-0064",
+      "MH-Q-0066"
+    ],
+    "new_sources": 0,
+    "new_page_coverage": 0,
+    "new_original_images_read": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "production_software_changed": false,
+    "production_schema_changed": false
+  },
+  "existing_coverage": [
+    {
+      "source": "B1034",
+      "present": "calendarRepresentation already includes civil_datetime, timezone, offset, DST, civil_date, lunar_date, calendar_source, calendar_system, day_boundary_policy, reference_person, location_precision and timezone_database_version.",
+      "gap": "Closed representation lacks explicit longitude and solar projection/date-lift bindings. Existing date and calendar-source fields are not missing; one can already describe independent choices in prose."
+    },
+    {
+      "source": "B1038/B1040–1042",
+      "present": "Raw expression, normalized local wall-clock, reference roles, evidence, selected input anchor IDs, interpretation/response horizon and observation selection are already separated.",
+      "gap": "Anchor selection does not explicitly bind numerical hour versus selected date to separately derived clock projections or distinguish solar phase from arithmetic date lift; B1042 candidate is only a fragment, not complete record."
+    },
+    {
+      "source": "B1047/B1048",
+      "present": "Same-clock versus separately selected clocks and temporal discrimination already tested.",
+      "gap": "Do not count independent selection itself as new arithmetic; increment here is provenance and explicit lift invariance/negative controls."
+    }
+  ],
+  "proposal": {
+    "status": "research sidecar, not schema migration",
+    "fields": [
+      "anchor and UTC instant (unknown stays unresolved)",
+      "projections: type, common anchor, raw and canonical longitude or evidenced civil offset; equation/model source for apparent time",
+      "hour_binding: selected projection, branch policy, hour number",
+      "date_binding: independent projection, civil or arithmetic solar date, explicit integer day lift for solar, boundary",
+      "calendar_binding: date ID, table source, lookup date, lunar numbers, adoption status"
+    ],
+    "normalization": "[-180,180) representative. Changing raw longitude by 360 degrees with explicit date lift fixed cannot change phase, date or chart. Changing declared lift alters arithmetic date, not physical phase; neither implies adoption.",
+    "rejection_boundary": "REJECT means contradicted pinned fixture or unsupported actual-adoption claim. UNRESOLVED means missing evidence or unsupported model/policy. This is not a general historical record validator."
+  },
+  "results": {
+    "positive": 30,
+    "alias": 24,
+    "lift": 6,
+    "fixed": 6,
+    "negative": 20,
+    "rejected": 14,
+    "unresolved": 6,
+    "tests": [
+      {
+        "name": "missing_date_binding",
+        "expected": "UNRESOLVED",
+        "actual": "UNRESOLVED",
+        "reason": "missing binding"
+      },
+      {
+        "name": "missing_calendar_source",
+        "expected": "UNRESOLVED",
+        "actual": "UNRESOLVED",
+        "reason": "calendar source"
+      },
+      {
+        "name": "unverified_calendar",
+        "expected": "UNRESOLVED",
+        "actual": "UNRESOLVED",
+        "reason": "calendar source"
+      },
+      {
+        "name": "missing_solar_lift",
+        "expected": "UNRESOLVED",
+        "actual": "UNRESOLVED",
+        "reason": "explicit date lift"
+      },
+      {
+        "name": "missing_equation_evidence",
+        "expected": "UNRESOLVED",
+        "actual": "UNRESOLVED",
+        "reason": "equation evidence"
+      },
+      {
+        "name": "unsupported_boundary",
+        "expected": "UNRESOLVED",
+        "actual": "UNRESOLVED",
+        "reason": "unsupported policy"
+      },
+      {
+        "name": "invalid_projection_link",
+        "expected": "REJECT",
+        "actual": "REJECT",
+        "reason": "projection reference"
+      },
+      {
+        "name": "longitude_mismatch",
+        "expected": "REJECT",
+        "actual": "REJECT",
+        "reason": "longitude normalization"
+      },
+      {
+        "name": "equation_mismatch",
+        "expected": "REJECT",
+        "actual": "REJECT",
+        "reason": "pinned equation"
+      },
+      {
+        "name": "solar_as_civil",
+        "expected": "REJECT",
+        "actual": "REJECT",
+        "reason": "civil date type"
+      },
+      {
+        "name": "civil_as_solar",
+        "expected": "REJECT",
+        "actual": "REJECT",
+        "reason": "solar date type"
+      },
+      {
+        "name": "changed_lift_wrong_date",
+        "expected": "REJECT",
+        "actual": "REJECT",
+        "reason": "date mismatch"
+      },
+      {
+        "name": "unbound_calendar_date",
+        "expected": "REJECT",
+        "actual": "REJECT",
+        "reason": "calendar/date binding"
+      },
+      {
+        "name": "unbound_calendar_id",
+        "expected": "REJECT",
+        "actual": "REJECT",
+        "reason": "calendar/date binding"
+      },
+      {
+        "name": "wrong_calendar_numbers",
+        "expected": "REJECT",
+        "actual": "REJECT",
+        "reason": "calendar numbers"
+      },
+      {
+        "name": "unsupported_actual_adoption",
+        "expected": "REJECT",
+        "actual": "REJECT",
+        "reason": "adoption not established"
+      },
+      {
+        "name": "wrong_hour",
+        "expected": "REJECT",
+        "actual": "REJECT",
+        "reason": "hour mismatch"
+      },
+      {
+        "name": "wrong_cast",
+        "expected": "REJECT",
+        "actual": "REJECT",
+        "reason": "cast mismatch"
+      },
+      {
+        "name": "false_civil_offset",
+        "expected": "REJECT",
+        "actual": "REJECT",
+        "reason": "pinned offset"
+      },
+      {
+        "name": "skipped_civil_date",
+        "expected": "REJECT",
+        "actual": "REJECT",
+        "reason": "date mismatch"
+      }
+    ],
+    "matrix": [
+      [
+        {
+          "projection": "civil",
+          "date_selection": "same_clock",
+          "date": "2011-12-29",
+          "h": 1,
+          "cast": [
+            5,
+            6,
+            4
+          ]
+        },
+        {
+          "projection": "civil",
+          "date_selection": "fixed_HK",
+          "date": "2011-12-30",
+          "h": 1,
+          "cast": [
+            6,
+            7,
+            5
+          ]
+        },
+        {
+          "projection": "mean_west",
+          "date_selection": "same_clock",
+          "date": "2011-12-29",
+          "h": 12,
+          "cast": [
+            5,
+            1,
+            3
+          ]
+        },
+        {
+          "projection": "mean_west",
+          "date_selection": "fixed_HK",
+          "date": "2011-12-30",
+          "h": 12,
+          "cast": [
+            6,
+            2,
+            4
+          ]
+        },
+        {
+          "projection": "apparent_west",
+          "date_selection": "same_clock",
+          "date": "2011-12-29",
+          "h": 12,
+          "cast": [
+            5,
+            1,
+            3
+          ]
+        },
+        {
+          "projection": "apparent_west",
+          "date_selection": "fixed_HK",
+          "date": "2011-12-30",
+          "h": 12,
+          "cast": [
+            6,
+            2,
+            4
+          ]
+        },
+        {
+          "projection": "mean_east",
+          "date_selection": "same_clock",
+          "date": "2011-12-30",
+          "h": 12,
+          "cast": [
+            6,
+            2,
+            4
+          ]
+        },
+        {
+          "projection": "mean_east",
+          "date_selection": "fixed_HK",
+          "date": "2011-12-30",
+          "h": 12,
+          "cast": [
+            6,
+            2,
+            4
+          ]
+        },
+        {
+          "projection": "apparent_east",
+          "date_selection": "same_clock",
+          "date": "2011-12-30",
+          "h": 12,
+          "cast": [
+            6,
+            2,
+            4
+          ]
+        },
+        {
+          "projection": "apparent_east",
+          "date_selection": "fixed_HK",
+          "date": "2011-12-30",
+          "h": 12,
+          "cast": [
+            6,
+            2,
+            4
+          ]
+        }
+      ],
+      [
+        {
+          "projection": "civil",
+          "date_selection": "same_clock",
+          "date": "2011-12-31",
+          "h": 1,
+          "cast": [
+            7,
+            8,
+            6
+          ]
+        },
+        {
+          "projection": "civil",
+          "date_selection": "fixed_HK",
+          "date": "2011-12-30",
+          "h": 1,
+          "cast": [
+            6,
+            7,
+            5
+          ]
+        },
+        {
+          "projection": "mean_west",
+          "date_selection": "same_clock",
+          "date": "2011-12-29",
+          "h": 12,
+          "cast": [
+            5,
+            1,
+            3
+          ]
+        },
+        {
+          "projection": "mean_west",
+          "date_selection": "fixed_HK",
+          "date": "2011-12-30",
+          "h": 12,
+          "cast": [
+            6,
+            2,
+            4
+          ]
+        },
+        {
+          "projection": "apparent_west",
+          "date_selection": "same_clock",
+          "date": "2011-12-29",
+          "h": 12,
+          "cast": [
+            5,
+            1,
+            3
+          ]
+        },
+        {
+          "projection": "apparent_west",
+          "date_selection": "fixed_HK",
+          "date": "2011-12-30",
+          "h": 12,
+          "cast": [
+            6,
+            2,
+            4
+          ]
+        },
+        {
+          "projection": "mean_east",
+          "date_selection": "same_clock",
+          "date": "2011-12-30",
+          "h": 12,
+          "cast": [
+            6,
+            2,
+            4
+          ]
+        },
+        {
+          "projection": "mean_east",
+          "date_selection": "fixed_HK",
+          "date": "2011-12-30",
+          "h": 12,
+          "cast": [
+            6,
+            2,
+            4
+          ]
+        },
+        {
+          "projection": "apparent_east",
+          "date_selection": "same_clock",
+          "date": "2011-12-30",
+          "h": 12,
+          "cast": [
+            6,
+            2,
+            4
+          ]
+        },
+        {
+          "projection": "apparent_east",
+          "date_selection": "fixed_HK",
+          "date": "2011-12-30",
+          "h": 12,
+          "cast": [
+            6,
+            2,
+            4
+          ]
+        }
+      ],
+      [
+        {
+          "projection": "civil",
+          "date_selection": "same_clock",
+          "date": "2011-12-31",
+          "h": 1,
+          "cast": [
+            7,
+            8,
+            6
+          ]
+        },
+        {
+          "projection": "civil",
+          "date_selection": "fixed_HK",
+          "date": "2011-12-30",
+          "h": 1,
+          "cast": [
+            6,
+            7,
+            5
+          ]
+        },
+        {
+          "projection": "mean_west",
+          "date_selection": "same_clock",
+          "date": "2011-12-29",
+          "h": 1,
+          "cast": [
+            5,
+            6,
+            4
+          ]
+        },
+        {
+          "projection": "mean_west",
+          "date_selection": "fixed_HK",
+          "date": "2011-12-30",
+          "h": 1,
+          "cast": [
+            6,
+            7,
+            5
+          ]
+        },
+        {
+          "projection": "apparent_west",
+          "date_selection": "same_clock",
+          "date": "2011-12-29",
+          "h": 12,
+          "cast": [
+            5,
+            1,
+            3
+          ]
+        },
+        {
+          "projection": "apparent_west",
+          "date_selection": "fixed_HK",
+          "date": "2011-12-30",
+          "h": 12,
+          "cast": [
+            6,
+            2,
+            4
+          ]
+        },
+        {
+          "projection": "mean_east",
+          "date_selection": "same_clock",
+          "date": "2011-12-30",
+          "h": 1,
+          "cast": [
+            6,
+            7,
+            5
+          ]
+        },
+        {
+          "projection": "mean_east",
+          "date_selection": "fixed_HK",
+          "date": "2011-12-30",
+          "h": 1,
+          "cast": [
+            6,
+            7,
+            5
+          ]
+        },
+        {
+          "projection": "apparent_east",
+          "date_selection": "same_clock",
+          "date": "2011-12-30",
+          "h": 12,
+          "cast": [
+            6,
+            2,
+            4
+          ]
+        },
+        {
+          "projection": "apparent_east",
+          "date_selection": "fixed_HK",
+          "date": "2011-12-30",
+          "h": 12,
+          "cast": [
+            6,
+            2,
+            4
+          ]
+        }
+      ]
+    ],
+    "example": {
+      "anchor": "B1195-synthetic-2",
+      "utc": "2011-12-30T10:28:00Z",
+      "projections": [
+        {
+          "anchor": "B1195-synthetic-2",
+          "id": "civil",
+          "kind": "civil",
+          "reference": "Apia",
+          "offset": 14,
+          "offset_source": "B1195/MH-S-3034"
+        },
+        {
+          "anchor": "B1195-synthetic-2",
+          "id": "mean_west",
+          "kind": "mean",
+          "raw_lon": -171.7812,
+          "canonical_lon": -171.7812,
+          "longitude_source": "MH-S-3035"
+        },
+        {
+          "anchor": "B1195-synthetic-2",
+          "id": "apparent_west",
+          "kind": "apparent",
+          "raw_lon": -171.7812,
+          "canonical_lon": -171.7812,
+          "longitude_source": "MH-S-3035",
+          "eot_seconds": -139.49,
+          "eot_source": "B1195/Swiss-Ephemeris"
+        },
+        {
+          "anchor": "B1195-synthetic-2",
+          "id": "mean_east",
+          "kind": "mean",
+          "raw_lon": 188.2188,
+          "canonical_lon": -171.7812,
+          "longitude_source": "MH-S-3035"
+        },
+        {
+          "anchor": "B1195-synthetic-2",
+          "id": "apparent_east",
+          "kind": "apparent",
+          "raw_lon": 188.2188,
+          "canonical_lon": -171.7812,
+          "longitude_source": "MH-S-3035",
+          "eot_seconds": -139.49,
+          "eot_source": "B1195/Swiss-Ephemeris"
+        },
+        {
+          "anchor": "B1195-synthetic-2",
+          "id": "hk",
+          "kind": "civil",
+          "reference": "Hong_Kong",
+          "offset": 8,
+          "offset_source": "B1195/HK-reference"
+        }
+      ],
+      "hour_binding": {
+        "projection": "apparent_west",
+        "policy": "zi_23_01_control",
+        "h": 12
+      },
+      "date_binding": {
+        "id": "D",
+        "projection": "hk",
+        "mode": "civil_date",
+        "boundary": "midnight_control",
+        "date": "2011-12-30"
+      },
+      "calendar_binding": {
+        "date_binding_id": "D",
+        "source": "MH-S-3036",
+        "lookup_date": "2011-12-30",
+        "numbers": [
+          4,
+          12,
+          6
+        ],
+        "adoption": "hypothetical_lookup_not_adoption"
+      },
+      "cast": [
+        6,
+        2,
+        4
+      ]
+    }
+  },
+  "script": {
+    "path": "scripts/audit-solar-phase-calendar-binding-b1196.js",
+    "sha256": "d0bd5fd078a27306e4735095ac404b0b81649acbe355ce8534ea9d7d15c9abbb",
+    "execution": "audit(prior) actually executed in JS against pinned B1195 rows; no fresh ephemeris/tzdata calculation and no standalone Node process claimed."
+  },
+  "limits": [
+    "No new ancient evidence or actual casting/prediction; B1195 modern evidence inherited without reopening images.",
+    "Three fixed instants, one HKO table, two civil references, one meridian and controlled midnight/23–01 rule; not a generic astronomical or calendar engine.",
+    "No production Schema/validator rewrite. No evidence that historical practitioners adopted this clock or calendar. Missing evidence stays unresolved.",
+    "First formalization attempt reached connector call-count limit; main unchanged on inspection. Earlier oversized projections rejected. No full cumulative byte count claimed."
+  ],
+  "next": "B1197：回归Q0064/Q0066直接梅花历史证据，先定向核B1037、B966、B1040、B1097、B1134、B1185–1187及既有案例/源表，选尚未核且有地点、原时间标签、独立日期/时制资料与起卦输入的一项具体案例或可断代规则实例。以实际原页/可定位录文及独立外证为先，仅比较可区分候选的字段，不把现代太阳计算倒填历史占事。无合格新增外证则明确缺口和停止条件，转Q0065或Q0001可核支线；不重复萨摩亚、普通午夜及B1047/1048算例。四P0、软件/生产Schema冻结、B1188/B1189合法原页缺口及完整历史NEXT保留。"
+}

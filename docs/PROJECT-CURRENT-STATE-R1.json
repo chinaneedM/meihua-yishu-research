@@ -2856,9 +2856,12 @@
     "docs/research/B1195-SAMOA-DATELINE-SOLAR-DATE-PARTIAL.md",
     "scripts/audit-samoa-dateline-b1195.py",
     "docs/SAMOA-DATELINE-SOLAR-DATE-IDENTIFIABILITY-B1195.json",
-    "docs/batches/B1195-SAMOA-DATELINE-SOLAR-DATE-IDENTIFIABILITY.md"
+    "docs/batches/B1195-SAMOA-DATELINE-SOLAR-DATE-IDENTIFIABILITY.md",
+    "docs/SOLAR-PHASE-AND-CALENDAR-BINDING-B1196.json",
+    "docs/batches/B1196-SOLAR-PHASE-AND-CALENDAR-BINDING.md",
+    "scripts/audit-solar-phase-calendar-binding-b1196.js"
   ],
-  "next": "B1195正式化萨摩亚2011日期线变更：政府法令两页、时区规则、API坐标、HKO历表一页重核，登记MH-S-3033–3036。按远端blob及SHA256复跑Python：UTC 12月30日10:00民用从29日23:59:59跳31日00:00，平/真太阳时连续；同一经线±360°表示仅使算术日期差1天，时支不变。两个明示历日查表假设、30组盘投影一致；10:28平时子、真时亥。真实制度反例非真实占事，不裁唯一时基。 B1196：回流Q0064/Q0066，优先核B1038/B1040/B1041/B1042时间锚点和候选记录是否明确区分经度规范、太阳钟面相位、算术日展开及独立历书日期来源。仅做研究层语义与反例夹具增量；已有等价覆盖不重写，明确缺失字段或已有表达，避免把±360°反例误作实际地方历法。随后转有独立直接梅花证据条件的具体事件/历日边界，不重复日期线法例。Q0001篇序支线、B1188/B1189原页缺口、Q0065及四P0保持开放，软件/生产Schema冻结、完整历史NEXT保留。",
+  "next": "B1196复核B1034及B1038/1040–1042已有日期、历书、换日与锚点角色，新增研究侧车明确太阳相位、规范经度、算术日期展开和独立历书绑定。B1195既验行30投影、24经度表示不变量、6日展开、6固定历日控制及20负例（14拒绝/6待证）通过。仅研究语义及有界夹具，不重算天文时区、不推真实采用、不改生产Schema。 B1197：回归Q0064/Q0066直接梅花历史证据，先定向核B1037、B966、B1040、B1097、B1134、B1185–1187及既有案例/源表，选尚未核且有地点、原时间标签、独立日期/时制资料与起卦输入的一项具体案例或可断代规则实例。以实际原页/可定位录文及独立外证为先，仅比较可区分候选的字段，不把现代太阳计算倒填历史占事。无合格新增外证则明确缺口和停止条件，转Q0065或Q0001可核支线；不重复萨摩亚、普通午夜及B1047/1048算例。四P0、软件/生产Schema冻结、B1188/B1189合法原页缺口及完整历史NEXT保留。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2944,10 +2947,10 @@
     }
   },
   "last_batch": {
-    "id": "B1195",
-    "kind": "samoa_dateline_solar_date_identifiability",
-    "public_audit": "docs/SAMOA-DATELINE-SOLAR-DATE-IDENTIFIABILITY-B1195.json",
-    "new_sources": 4,
+    "id": "B1196",
+    "kind": "solar_phase_and_calendar_binding",
+    "public_audit": "docs/SOLAR-PHASE-AND-CALENDAR-BINDING-B1196.json",
+    "new_sources": 0,
     "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 2,
@@ -5461,6 +5464,12 @@
         "audit": "docs/SAMOA-DATELINE-SOLAR-DATE-IDENTIFIABILITY-B1195.json",
         "active_sha256": "418eecf9bd38f1f19fecf959752bebf43c815bdc295490eb14fed45b6027854a",
         "audit_sha256": "dca15e568cabb8d91c0f8b4102b5fc9c0ceba90ffcbd2d4813e219d274d67ab3"
+      },
+      {
+        "batch": "B1196",
+        "audit": "docs/SOLAR-PHASE-AND-CALENDAR-BINDING-B1196.json",
+        "active_sha256": "08821e6c58c2f5850ec5281151cde604a0ae2f7090414abc72f63b0df2eb8e90",
+        "audit_sha256": "2f65fb785328c6de3d204c2f263ceed62ce5ddb97c46c444dd48adffcb90608b"
       }
     ]
   },
