@@ -1,0 +1,338 @@
+{
+  "schema": "MH-SAMOA-DATELINE-SOLAR-DATE-IDENTIFIABILITY-V1",
+  "batch": "B1195",
+  "parent_batch": "B1194",
+  "date": "2026-12-31",
+  "summary": "B1195正式化萨摩亚2011日期线变更：政府法令两页、时区规则、API坐标、HKO历表一页重核，登记MH-S-3033–3036。按远端blob及SHA256复跑Python：UTC 12月30日10:00民用从29日23:59:59跳31日00:00，平/真太阳时连续；同一经线±360°表示仅使算术日期差1天，时支不变。两个明示历日查表假设、30组盘投影一致；10:28平时子、真时亥。真实制度反例非真实占事，不裁唯一时基。",
+  "baseline": {
+    "head": "3ecb2e654dc2e81079e9ba239dd9dc1033fae1aa",
+    "tree": "293d48fe6008f7409ba0e156f4fa19e02d19df13",
+    "prior_partial": "docs/research/B1195-SAMOA-DATELINE-SOLAR-DATE-PARTIAL.md",
+    "partial_blob": "2030a2c039caca2c00aff40e57c45c2c41df4ca7",
+    "recovery_run": 52931720340,
+    "recovery": "12/12 exact-head CI success; unique connector R5 receipt PASS; not run locally",
+    "old_state_blob": "f2cffb1f409b47d1e7182090e4bab4fb8845bdc7"
+  },
+  "sources": [
+    {
+      "id": "MH-S-3033",
+      "url": "https://www.ag.gov.ws/wp-content/uploads/2024/02/International-Date-Line-Act-2011.pdf",
+      "current_receipts": [
+        "turn829867view1",
+        "turn829867view2"
+      ],
+      "scope": "official revised law, actual PDF pages 1–2; §§1,3–5. Assent 2011-06-28; main provisions effective midnight following Dec 29; standard UTC+13, DST preserved. Not original 2011 printing."
+    },
+    {
+      "id": "MH-S-3034",
+      "url": "https://sources.debian.org/src/tzdata/2015c-1/australasia",
+      "current_receipt": "turn829867view0",
+      "scope": "actual targeted lines 2372–2410, 2011 Samoa DST and Pacific/Apia rule. Old standard −11, new +13, +1 DST. The legal text and this implementation have distinct evidence roles."
+    },
+    {
+      "id": "MH-S-3035",
+      "url": "https://wdc.bgs.ac.uk/obsinfo?code=api",
+      "current_receipts": [
+        "turn829867search0",
+        "turn829867search1",
+        "turn829867search2",
+        "turn829867search3"
+      ],
+      "scope": "BGS search-rendered metadata WGS84 −13.8155,−171.7812; direct page dynamic fields not visible; ISGI rounded 188.219E and INTERMAGNET list support. Fixed illustrative site, not historical solar measurement."
+    },
+    {
+      "id": "MH-S-3036",
+      "url": "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2011e.pdf",
+      "current_receipt": "turn829867view3",
+      "scope": "actual PDF page 1, Xin-mao, December 29/30/31 lunar month 12 days 5/6/7; external table hypothesis only."
+    }
+  ],
+  "dedup": {
+    "prior_partial": "B071/B844/B862/B1040/B1042/B1047/B1097/B1153/B1185/B1187 selected summaries; Samoa/Apia/date-line source identifiers previously checked, no matches. Not complete semantic reread.",
+    "old_USNO": "MH-S-0073 equation of time definition retained, no duplicate",
+    "current_scope": "reuse original B1195 evidence, renewed visual/technical check; no additional classical witnesses"
+  },
+  "scope": {
+    "questions": [
+      "MH-Q-0064",
+      "MH-Q-0066"
+    ],
+    "new_sources": 4,
+    "new_page_coverage": 0,
+    "current_modern_document_pages_read": 3,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "production_software_changed": false
+  },
+  "model": {
+    "longitude": -171.7812,
+    "equivalent_longitude": 188.2188,
+    "mean": "UT1+lambda/15 hours, UTC≈UT1 for numerical control",
+    "apparent": "mean+E(T), Swiss Ephemeris time_equ 2.10.03",
+    "calendar": "HKO table used in two alternative lookup hypotheses: each clock's arithmetic date, or the actual Hong Kong date at the same UTC instant (Dec30 in all three rows). Neither asserts Apia calendar adoption.",
+    "year_number": 4,
+    "month_number": 12,
+    "branch": "Zi 23–01, Hai 21–23; midnight date convention for this example, not settle late-Zi",
+    "cast": "A=y+m+d,T=A+h; R8(A),R8(T),R6(T); remainder 0→modulus",
+    "columns": [
+      "civil",
+      "mean_west",
+      "apparent_west",
+      "mean_east",
+      "apparent_east"
+    ],
+    "precision": "Decimal seconds are reproducible computational display, not subsecond historical truth; UTC≈UT1. East representative clocks are west + 1 arithmetic day."
+  },
+  "rows": [
+    {
+      "utc": "2011-12-30T09:59:59Z",
+      "eot_seconds": -138.925,
+      "civil": "2011-12-29 23:59:59 -10:00",
+      "mean_west": "2011-12-29 22:32:51.512",
+      "apparent_west": "2011-12-29 22:30:32.587",
+      "offset": -10,
+      "h": [
+        1,
+        12,
+        12,
+        12,
+        12
+      ],
+      "date_lookup_cast": [
+        [
+          5,
+          6,
+          4
+        ],
+        [
+          5,
+          1,
+          3
+        ],
+        [
+          5,
+          1,
+          3
+        ],
+        [
+          6,
+          2,
+          4
+        ],
+        [
+          6,
+          2,
+          4
+        ]
+      ],
+      "fixed_hk_cast": [
+        [
+          6,
+          7,
+          5
+        ],
+        [
+          6,
+          2,
+          4
+        ],
+        [
+          6,
+          2,
+          4
+        ],
+        [
+          6,
+          2,
+          4
+        ],
+        [
+          6,
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "utc": "2011-12-30T10:00:00Z",
+      "eot_seconds": -138.925,
+      "civil": "2011-12-31 00:00:00 +14:00",
+      "mean_west": "2011-12-29 22:32:52.512",
+      "apparent_west": "2011-12-29 22:30:33.586",
+      "offset": 14,
+      "h": [
+        1,
+        12,
+        12,
+        12,
+        12
+      ],
+      "date_lookup_cast": [
+        [
+          7,
+          8,
+          6
+        ],
+        [
+          5,
+          1,
+          3
+        ],
+        [
+          5,
+          1,
+          3
+        ],
+        [
+          6,
+          2,
+          4
+        ],
+        [
+          6,
+          2,
+          4
+        ]
+      ],
+      "fixed_hk_cast": [
+        [
+          6,
+          7,
+          5
+        ],
+        [
+          6,
+          2,
+          4
+        ],
+        [
+          6,
+          2,
+          4
+        ],
+        [
+          6,
+          2,
+          4
+        ],
+        [
+          6,
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "utc": "2011-12-30T10:28:00Z",
+      "eot_seconds": -139.49,
+      "civil": "2011-12-31 00:28:00 +14:00",
+      "mean_west": "2011-12-29 23:00:52.512",
+      "apparent_west": "2011-12-29 22:58:33.022",
+      "offset": 14,
+      "h": [
+        1,
+        1,
+        12,
+        1,
+        12
+      ],
+      "date_lookup_cast": [
+        [
+          7,
+          8,
+          6
+        ],
+        [
+          5,
+          6,
+          4
+        ],
+        [
+          5,
+          1,
+          3
+        ],
+        [
+          6,
+          7,
+          5
+        ],
+        [
+          6,
+          2,
+          4
+        ]
+      ],
+      "fixed_hk_cast": [
+        [
+          6,
+          7,
+          5
+        ],
+        [
+          6,
+          7,
+          5
+        ],
+        [
+          6,
+          2,
+          4
+        ],
+        [
+          6,
+          7,
+          5
+        ],
+        [
+          6,
+          2,
+          4
+        ]
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "claim": "At 2011-12-30 10:00 UTC the civil offset changed −10→+14 (base −11→+13 and DST +1), while local solar phase remained continuous.",
+      "limit": "Both civil clock readings are Zi; both solar readings Hai. +24h date-label jump does not add elapsed physical time."
+    },
+    {
+      "claim": "Same meridian lambda and lambda+360 has identical modulo-24 solar phase; unwrapped arithmetic date differs by one day.",
+      "limit": "Not ambiguity of geographic location or physical instant. Fixing an explicit calendar anchor removes representational difference; adoption still unresolved."
+    },
+    {
+      "claim": "At 10:28 UTC the west-reference per-clock lookup gives three distinct triples: civil [7,8,6], mean [5,6,4], apparent [5,1,3]; fixed Hong Kong calendar date instead gives civil and mean [6,7,5], apparent [6,2,4].",
+      "limit": "Different model outputs are not evidence that an ancient or modern practitioner used any of them; no real cast or outcome."
+    }
+  ],
+  "script": {
+    "path": "scripts/audit-samoa-dateline-b1195.py",
+    "blob": "5046b1aa12777b20683cb5187c5381b47fb6ca50",
+    "sha256": "e9b9e9b25875a722e4814ba518f700d0daf8f8bd99750d4632ba8818d3293caf",
+    "execution": "This formalization turn recreated exact script bytes, verified Git blob and SHA256, ran with Python zoneinfo Pacific/Apia and swisseph 2.10.03; all assertions PASS. Independent JS recomputed 30 chart projections."
+  },
+  "corrections": [
+    {
+      "field": "10:00 UTC apparent_west display",
+      "prior_note": "22:30:33.587",
+      "reexecuted": "22:30:33.586",
+      "effect": "1ms display correction, no branch/chart change; prior PARTIAL preserved verbatim"
+    }
+  ],
+  "validation": {
+    "source_registry_new_blob": "36be04607a8073bdc778124ad0407cec241d3aa6",
+    "question_registry_new_blob": "18a59fa144ef167de4eb424f77540468937ea9f8",
+    "source_count_after": 3036,
+    "open_questions": 89,
+    "p0": 4,
+    "transfer_strategy": "separate create_blob for large ledgers, then atomic tree/commit/ref lease; no overwrite of PARTIAL"
+  },
+  "limits": [
+    "No actual practitioner or casting record; not historical Meihua time-basis evidence or prediction validation.",
+    "No classical original-page addition, new independent ancient witness, or production schema change.",
+    "Original prior PARTIAL remains unchanged. Some external/image and tool wrapper bytes unmetered; CI on final commit not yet observed."
+  ],
+  "next": "B1196：回流Q0064/Q0066，优先核B1038/B1040/B1041/B1042时间锚点和候选记录是否明确区分经度规范、太阳钟面相位、算术日展开及独立历书日期来源。仅做研究层语义与反例夹具增量；已有等价覆盖不重写，明确缺失字段或已有表达，避免把±360°反例误作实际地方历法。随后转有独立直接梅花证据条件的具体事件/历日边界，不重复日期线法例。Q0001篇序支线、B1188/B1189原页缺口、Q0065及四P0保持开放，软件/生产Schema冻结、完整历史NEXT保留。"
+}
