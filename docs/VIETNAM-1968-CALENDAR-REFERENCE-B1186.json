@@ -1,0 +1,171 @@
+{
+  "schema": "MH-VIETNAM-1968-CALENDAR-REFERENCE-V1",
+  "batch": "B1186",
+  "parent_batch": "B1185",
+  "date": "2026-12-31",
+  "title": "越南历法编算基准及连续三朔日期差",
+  "baseline": {
+    "head": "598d8f9b1b7ae9bff28042c7eabc805c1d40c378",
+    "tree": "c1c1072a2cebdcc38e0946b36244aac772e111a5",
+    "actions_total": 12,
+    "actions_success": 12,
+    "recovery_run": 52795078783
+  },
+  "summary": "B1186 核越南1967年第121-CP号历法决定与国家档案说明，区分原有东七区民用时钟与1968年起农历编算改据官方时间。复用NASA月相表，实际本地Moshier星历复算1967-12-31、1968-01-29、02-28三朔；中间一次UT 16:29:09.57跨两区午夜，前后两朔当地历日一致。HKO现代历日表原页目验、越南科学技术院现代录文相符。固定同一地点的民用日期与时支、只切换两套日期对照表，条件模型1月29至2月27共30个民用日期、360组时数完整卦均异；1月29戌时(3,6,4)/(2,5,1)。新增4来源、现代对照表1页；未获1968同期越南历书原件或直接占事，制度、自然时刻、历书采用与效验保持分离。",
+  "scope": "现代制度与历日旁证；不把现代规则回填宋代或当作真实占事",
+  "sources": [
+    "MH-S-3022",
+    "MH-S-3023",
+    "MH-S-3024",
+    "MH-S-3025"
+  ],
+  "existing_sources": [
+    "MH-S-1454"
+  ],
+  "questions": [
+    "MH-Q-0001",
+    "MH-Q-0064",
+    "MH-Q-0066"
+  ],
+  "data": {
+    "prior_audits": [
+      "B593",
+      "B594",
+      "B1095",
+      "B1098",
+      "B1101",
+      "B1110",
+      "B1155",
+      "B1161",
+      "B1185"
+    ],
+    "partial": {
+      "path": "docs/research/B1186-VIETNAM-1968-CALENDAR-REFERENCE-PARTIAL.md",
+      "blob": "384ee000a1f3cc829737521f296b475f40a8c807"
+    },
+    "decree": {
+      "number": "121-CP",
+      "issued": "1967-08-08",
+      "effective": "1968-01-01",
+      "official_zone": 7,
+      "calendar_zone": 7,
+      "article_roles": "1官方时区；2公历正式用途；3传统节日农历按官方时间；4编算职责；5生效；6执行职责",
+      "prior_civil_clock_unchanged": "2022国家档案机构如此说明，不推广到当时全部地区",
+      "original_scan_verified": false
+    },
+    "astronomy": {
+      "version": "2.10.03",
+      "flags": 4,
+      "solver": "SciPy brentq geocentric apparent ecliptic longitude difference",
+      "conjunctions": [
+        {
+          "utc": "1967-12-31T03:38:23.860085",
+          "jd_ut": 2439855.6516650473,
+          "residual_deg": -4.9965365178650245e-11,
+          "nasa": "1967-12-31T03:38",
+          "east7": "1967-12-31T10:38:23.860085",
+          "east8": "1967-12-31T11:38:23.860085"
+        },
+        {
+          "utc": "1968-01-29T16:29:09.569575",
+          "jd_ut": 2439885.1869163145,
+          "residual_deg": 1.561545559525257e-9,
+          "nasa": "1968-01-29T16:29",
+          "east7": "1968-01-29T23:29:09.569575",
+          "east8": "1968-01-30T00:29:09.569575"
+        },
+        {
+          "utc": "1968-02-28T06:55:29.993807",
+          "jd_ut": 2439914.788541595,
+          "residual_deg": 2.5437998374400195e-9,
+          "nasa": "1968-02-28T06:56",
+          "east7": "1968-02-28T13:55:29.993807",
+          "east8": "1968-02-28T14:55:29.993807"
+        }
+      ]
+    },
+    "calendar": {
+      "old_month_start": "1967-12-31",
+      "east7_new_year": "1968-01-29",
+      "east8_new_year": "1968-01-30",
+      "next_month_start": "1968-02-28",
+      "old_month_lengths": [
+        29,
+        30
+      ],
+      "modern_hko_page_viewed": true,
+      "vast_text_read": true,
+      "vast_page_viewed": false,
+      "contemporaneous_almanac_verified": false
+    },
+    "controlled_examples": {
+      "same_physical_time": "1968-01-29T12:00 UT; local 19:00/20:00 both 戌 if using modern civil hour mapping",
+      "same_location_table_choice": "hypothetical lookup using one fixed local civil date; do not retain source zone midnight in this model",
+      "assumptions": [
+        "year changes at lunar first month",
+        "month labels align from Feb28",
+        "hour number held fixed",
+        "year branch+month ordinal+day ordinal"
+      ],
+      "first_date": "1968-01-29",
+      "last_date": "1968-02-27",
+      "date_count": 30,
+      "hour_pairs": 360,
+      "full_equal": 0,
+      "east7": {
+        "year": 9,
+        "month": 1,
+        "day": 1,
+        "hour": 11,
+        "cast": [
+          3,
+          6,
+          4
+        ]
+      },
+      "east8": {
+        "year": 8,
+        "month": 12,
+        "day": 30,
+        "hour": 11,
+        "cast": [
+          2,
+          5,
+          1
+        ]
+      }
+    },
+    "limits": [
+      "未取得同期越南历书原页与法令原件；法规录文和档案说明非两份独立制度来源",
+      "VAST现代录文目标页截图失败；HKO只计现代对照页",
+      "UT月相计算非历史观测，历法编算经线不是个人真太阳时",
+      "30日固定民用历日对照不是两个时区间的连续物理差异区间；若保留来源时区日界须另算",
+      "同地点选择两表为反事实，无实际术者采用和效验证据"
+    ]
+  },
+  "review": {
+    "script": "scripts/audit-vietnam-1968-calendar-b1186.py",
+    "checks": 10,
+    "check_results": {
+      "three_roots": true,
+      "all_residuals": true,
+      "nasa_minutes": true,
+      "middle_day_split": true,
+      "other_days_match": true,
+      "month_lengths": true,
+      "table_diff_days": true,
+      "same_clock_fixed_hour_all_differ": true,
+      "cast7": true,
+      "cast8": true
+    },
+    "local_recompute": true,
+    "execution": "本地容器真实执行Swiss Ephemeris 2.10.03+SciPy三朔求根及Python日期/卦数独立复算；JS断言；未本地运行全仓脚本",
+    "new_page_coverage": 0,
+    "new_modern_report_pages_viewed": 1,
+    "new_object_photos_viewed": 0,
+    "new_cases": 0,
+    "new_predictive_validation": 0,
+    "software_changed": false
+  },
+  "next": "B1187：Q0064/0066/0001，沿B1186制度与实际采用分离，限域查1968同期越南历书、民用历日记录或官方对照原件，核是否确载新旧腊月大小及正月日期；若无可定位独立同期记录，收敛到直接梅花文献的历书采用证据与可判别记录要求，不无限扩展现代历法旁证。先核B593/B594等旧审计去重，不用后出解释回填宋代，不据排卦差推效验。四P0开放，软件冻结。"
+}
