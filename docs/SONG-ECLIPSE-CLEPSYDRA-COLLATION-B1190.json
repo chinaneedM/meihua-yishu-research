@@ -1,0 +1,187 @@
+{
+  "schema": "MH-SONG-ECLIPSE-CLEPSYDRA-COLLATION-V1",
+  "batch": "B1190",
+  "parent_batch": "B1189",
+  "date": "2026-12-31",
+  "title": "皇祐月食官测报告、漏刻误差与三种传承录文有界对照",
+  "baseline": {
+    "head": "44b5f6c43daff5e3325af489c9f89757ed6b6c74",
+    "tree": "8df76b7279845b89e9eb8ec87918326ad7d561d3",
+    "recovery": "52905853705 success; R5 STARTUP PASS、四P0、PARTIAL绑定",
+    "ci": "12项适用CI，观察时10通过、0失败、2未结束",
+    "partial_path": "docs/research/B1190-SONG-HUIYAO-YUNLI-COLLATION-PARTIAL.md",
+    "partial_blob": "c113ef8395a72a10a1e88c40d55a60ea6a8d115a"
+  },
+  "summary": "完成有界电子录文与校记对照并正式登记三个具体文本证位。既有阶段稿、治理修复和原始blob分别保留；不计新增独立历史观测、原页或预测效验。",
+  "scope": {
+    "questions": [
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0001"
+    ],
+    "prior_batches": [
+      "B519",
+      "B1188",
+      "B1189"
+    ],
+    "actual_page_images_research_stage": 0,
+    "actual_page_images_formalization_turn": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0
+  },
+  "sources": [
+    {
+      "id": "MH-S-3030",
+      "url": "https://zh.wikisource.org/zh-hant/續資治通鑑長編/卷173",
+      "locator": "L294–295、383–389，oldid=14094056；本轮 turn667836view0、turn806968view0",
+      "evidence": "通行标点录文与校记25、26、31；崇天寅初二刻、大衍景福寅初三刻；校记26引会要并列崇天寅初一刻后。校记是异文报告，并非证明补入。无原页，不算独立观测。",
+      "image_verified": false
+    },
+    {
+      "id": "MH-S-3031",
+      "url": "https://zh.wikisource.org/zh/宋朝事實/卷14",
+      "locator": "L151，turn806968view1及阶段稿所列诸录文",
+      "evidence": "同一王洙奏议，起亏寅初四刻、复圆在昼，未单列崇天预测，大衍景福寅初二刻。目标原页未得；同事件非第二独立观测。",
+      "image_verified": false
+    },
+    {
+      "id": "MH-S-3032",
+      "url": "https://higrid.net/show/ancient/121-63.html",
+      "locator": "L537–539，turn667836view1；运历一之七定位来自长编校记25–26",
+      "evidence": "直接取得目标电子录文；仪天丑三刻、应天乾元崇玄寅初一刻后、大衍景福寅初二刻；崇玄与校记崇天异，网页有缺字，原页、刊本待证。所记观测同一奏议。",
+      "image_verified": false
+    }
+  ],
+  "existing_sources": [
+    {
+      "id": "MH-S-0075",
+      "work": "宋史卷76皇祐漏刻"
+    },
+    {
+      "id": "MH-S-2664",
+      "work": "玉海卷十一"
+    },
+    {
+      "id": "MH-S-2815",
+      "work": "诸家历象集卷四"
+    }
+  ],
+  "questions": [
+    {
+      "id": "MH-Q-0001",
+      "status": "open"
+    },
+    {
+      "id": "MH-Q-0064",
+      "status": "open",
+      "updated": true
+    },
+    {
+      "id": "MH-Q-0065",
+      "status": "open",
+      "updated": true
+    },
+    {
+      "id": "MH-Q-0066",
+      "status": "open"
+    }
+  ],
+  "data": {
+    "event": "皇祐四年十一月（1052）月食，次年王洙奏；一份官测比较报告的三个文本证位，非三次独立观测。实际观测设备、确切地点、报时制度和精度尚不能由本条独立确定。",
+    "matrix": {
+      "columns": [
+        "历法",
+        "长编通行录文",
+        "宋朝事实录文",
+        "会要网页录文"
+      ],
+      "rows": [
+        [
+          "宣明",
+          "丑正二刻",
+          "丑正二刻",
+          "丑正二刻"
+        ],
+        [
+          "仪天",
+          "丑正三刻",
+          "丑正三刻",
+          "丑三刻"
+        ],
+        [
+          "应天/乾元",
+          "寅初一刻",
+          "寅初一刻",
+          "寅初一刻后"
+        ],
+        [
+          "崇天",
+          "寅初二刻",
+          "未单列",
+          "与应天乾元并列，作崇玄；长编校记作崇天"
+        ],
+        [
+          "大衍/景福",
+          "寅初三刻",
+          "寅初二刻",
+          "寅初二刻"
+        ],
+        [
+          "报告起亏",
+          "寅初四刻",
+          "寅初四刻",
+          "寅初四刻"
+        ],
+        [
+          "候食宽度",
+          "十三刻半",
+          "待对应原页",
+          "十二刻半"
+        ]
+      ]
+    },
+    "findings": [
+      "三文本共同记昼间复圆不可辨及漏刻迟速可能影响时刻差；会要/长编保留历法选择审慎的叙述。不能用最接近单次观测反推最优历法。",
+      "长编校记26仅记会要异文，不证明正文崇天条为后补；会要网页字形与缺正不可据网页数裁定。未得目标原页，异文继续开放。",
+      "长编卷171浑仪完成纪年不等同漏刻启用日期；玉海引历志、纪事本末重述等不得算独立事件。"
+    ],
+    "inference": [
+      "O−P=历算偏差+测时/报时偏差+观测识别和标签量化等项（符号依定义）；单一差值不能分别估计多个未知偏差。",
+      "官测时间标签不等于民间占时；缺事件地点、取时者、仪器、物理时刻与对应卦法独立锚，不能裁决地方真太阳时、地方平太阳时或民用标准时。",
+      "不做事后择盘或现代星历拟合；缺原页不冒称实见。"
+    ],
+    "remaining": [
+      "会要运历一之七影印原页、宋朝事实卷十四目标页、长编对应底本；见已保全阶段稿中的合法影像定位。",
+      "四库困学纪闻十六/六十、旧史六十一及B1188未核版本仍保留原问题。"
+    ]
+  },
+  "review": {
+    "prior_partial_retained": true,
+    "partial_notes": [
+      {
+        "path": "docs/research/B1190-SONG-ECLIPSE-AND-CLEPSYDRA-ERROR-PARTIAL-ORIGINAL-027261c6.md",
+        "blob": "d9ffb76b6d7608f9558c8e629ea0f80ac9551e29"
+      },
+      {
+        "path": "docs/research/B1190-SONG-ECLIPSE-AND-CLEPSYDRA-ERROR-PARTIAL.md",
+        "blob": "6921cf0d745115519e08caeb4bde63bbe76af4d1"
+      },
+      {
+        "path": "docs/research/B1190-CHECKPOINT-RECOVERY-74f2de17.md",
+        "blob": "c43c9c32bc7f9c4d9625620794febb4578907a0f"
+      },
+      {
+        "path": "docs/research/B1190-SONG-HUIYAO-YUNLI-COLLATION-PARTIAL.md",
+        "blob": "c113ef8395a72a10a1e88c40d55a60ea6a8d115a"
+      }
+    ],
+    "source_rows_added": 3,
+    "question_updates": 2,
+    "production_software_changed": false,
+    "local_R5_run": false,
+    "limits": "电子录文与校记层级；正式化本轮再核会要目标条与长编校记、宋朝事实命中；前轮相邻页不是目标页，新增目标原图0。R5回传曾因问题字段目录过宽，不再扩取；完成登记后保留访问缺口。首轮写前摘要校验未过，查明active_text定义为summary+空格+next，按既有规则复核旧摘要通过；未改旧链。"
+  },
+  "next": "B1191：回Q0001直接早期见证底本定位。优先从已登记版本证位中选可持续合法访问的单卷、多卷及拆字关系的实际原页，先核目录、卷首、卷末、刊记与现有版本矩阵去重，再查是否有独立见证及可定位的起卦规则文本。B1190皇祐奏议三录文有界审计结束：会要/长编/宋朝事实同事件、原页与刻数异文仍待，未识别梅花实际时基；无新增独立锚不再扩展泛漏刻或星历回算。四P0开放，软件冻结，B1188/B1189未核各本仍待合法原页。"
+}
