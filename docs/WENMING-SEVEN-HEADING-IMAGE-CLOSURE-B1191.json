@@ -1,0 +1,156 @@
+{
+  "schema": "MH-WENMING-SEVEN-HEADING-IMAGE-CLOSURE-V1",
+  "batch": "B1191",
+  "parent_batch": "B1190",
+  "date": "2026-12-31",
+  "summary": "B1191有界访问与补证包完成：文明书局本卷二印11/15/16（PDF零基64/68/69）三张原页实际渲染，补齐B944保留七个正文标题缺口；庆应零基5/6两旧图复验。文明此前已有全书初读，历史新增页覆盖0、正式新增来源0。早期新增独立实物、谱系、规则、真实效验均0，Q0001未关闭。",
+  "baseline": {
+    "head": "a60a0de8831e05f25c2a5a83f3e1d5b9a35524b3",
+    "tree": "da83601226ca72b92c60ea6387dc5bf95de74c40",
+    "recovery_run": 52925172910,
+    "recovery": "PASS via connector unique R5 startup receipt; 12/12 applicable CI successful; local R5 not run",
+    "partial_notes": [
+      {
+        "path": "docs/research/B1191-EARLY-WITNESS-ACCESS-AND-DEDUP-PARTIAL.md",
+        "blob": "753af46957910b7153c7926f2bbd87131ccbbe14"
+      },
+      {
+        "path": "docs/research/B1191-EARLY-WITNESS-IMAGE-ACCESS-PARTIAL.md",
+        "blob": "dd412057302ae5467b7e8b9221b73dfaa1b0aeee"
+      }
+    ]
+  },
+  "scope": {
+    "question": "MH-Q-0001",
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_sources": 0,
+    "new_predictive_validation": 0,
+    "current_target_page_images": 3,
+    "current_old_control_page_images": 2
+  },
+  "sources": [
+    {
+      "id": "MH-S-0004",
+      "file_page": "https://commons.wikimedia.org/wiki/File:NLC416-12jh005426-44577_梅花易數.pdf",
+      "pdf": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC416-12jh005426-44577_%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8.pdf",
+      "pages": 232,
+      "catalogue_receipt": "turn845489view0",
+      "pdf_receipt": "turn347368view0",
+      "image_receipts": [
+        "turn539444view0",
+        "turn539444view1",
+        "turn539444view2"
+      ],
+      "identity": "1925文明书局本，NLC416-12jh005426-44577；已有来源，本轮核正文，不作新实物"
+    },
+    {
+      "id": "MH-S-0036",
+      "pdf": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "page_zero": [
+        5,
+        6
+      ],
+      "image_receipts": [
+        "turn528961view0",
+        "turn528961view1"
+      ],
+      "identity": "132X@32/4@1；旧B886目标页，重读序末/周易卦数/卦数起例，不增加覆盖"
+    }
+  ],
+  "rows": [
+    {
+      "n": 2,
+      "raw": "人事占第二",
+      "zero": 64,
+      "printed": 11,
+      "position": "右侧天时篇末后，居中另起题，下接人事正文",
+      "physical": 65,
+      "receipt": "turn539444view0"
+    },
+    {
+      "n": 10,
+      "raw": "求財占第十",
+      "zero": 68,
+      "printed": 15,
+      "position": "右侧前题末后，另起题及正文",
+      "physical": 69,
+      "receipt": "turn539444view1"
+    },
+    {
+      "n": 11,
+      "raw": "交易占第十一",
+      "zero": 68,
+      "printed": 15,
+      "position": "求财正文结束后另起题",
+      "physical": 69,
+      "receipt": "turn539444view1"
+    },
+    {
+      "n": 12,
+      "raw": "出行占第十二",
+      "zero": 68,
+      "printed": 15,
+      "position": "交易正文结束后另起题，正文续印16",
+      "physical": 69,
+      "receipt": "turn539444view1"
+    },
+    {
+      "n": 13,
+      "raw": "行人占第十三",
+      "zero": 69,
+      "printed": 16,
+      "position": "出行正文结束后另起题",
+      "physical": 70,
+      "receipt": "turn539444view2"
+    },
+    {
+      "n": 14,
+      "raw": "謁見占第十四",
+      "zero": 69,
+      "printed": 16,
+      "position": "行人正文结束后另起题",
+      "physical": 70,
+      "receipt": "turn539444view2"
+    },
+    {
+      "n": 15,
+      "raw": "失物占第十五",
+      "zero": 69,
+      "printed": 16,
+      "position": "最左另起题，正文未在本页核读",
+      "physical": 70,
+      "receipt": "turn539444view2"
+    }
+  ],
+  "findings": [
+    "正文实见七题及印刷页码与B944待核页相符；直接消除该七题的专项图验缺口。B944历史记录不改，后续索引以本增量为证。",
+    "失物题独立可见但正文跨页，未作逐字全段验收；不由目录推填其他未见字。",
+    "B945–947明确保留文明七标题缺口；B950失物三册对校不含文明。早包全书初读不重计，需下一批核后续四册合表。",
+    "本轮未获得新的早期刊抄本原页。单卷/多卷、拆字并合时间及谱系仍未识别。"
+  ],
+  "access_limits": [
+    {
+      "source": "MH-S-2418",
+      "route": "NDL 14488297数字入口及书目",
+      "result": "本轮web直开失败；容器DNS失败；不推断馆藏缺失"
+    },
+    {
+      "source": "MH-S-2416",
+      "route": "九州IIIF 7390498",
+      "result": "web及容器入口失败；不再重试"
+    },
+    {
+      "source": "MH-S-0049/MH-S-1155",
+      "route": "龙谷190536；NDL检索及CiNii馆目可见，官方viewer和manifest失败",
+      "result": "同一1645实物，0新增图"
+    }
+  ],
+  "limits": [
+    "新实质证据仅为旧实物七个标题专项图验，不是七个新页、独立版本或规则。",
+    "没有完成Q0001整体底本考据，不用晚本证明早本。",
+    "外部工具回传未完整计量；本轮达到R5保全区，停止新取证。未本地跑CI，最终push结果另核。"
+  ],
+  "next": "B1192：以B944四册继承题序合表和B1191七条正文图验作定向增量，先核B945–953等后续原页对校，完成文明目录—正文题名/题号18位置交叉索引，逐条标明各册原页证位及题名与语义是否可比，区分晚本扩编、局部重号、待人/行人异名和装订分册；不把晚本倒推早期祖本。不重复已全读页面，只有必要新证才重取图；K3-430、韩国第三册、九州/NDL及龙谷失败入口遇明确新可访问条件才重开。若无独立版本判别力，转下一有独立证据条件的核心问题，不循环访问。B1191仅结束本有界补证包，不表示主线底本确定；四P0开放、软件冻结，B1188/B1189各本合法原页缺口与完整历史NEXT保留。"
+}
