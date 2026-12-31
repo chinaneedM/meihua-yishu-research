@@ -1,0 +1,96 @@
+{
+  "schema": "MH-DONG-DIARY-ACCESS-BOUNDARY-V1",
+  "batch": "B1208",
+  "parent_batch": "B1207",
+  "date": "2027-01-01",
+  "summary": "B1208完成董文涣日记有限取证及入账：复核现代书目介绍与牙牌数转引，新增2条文本线索，不新增梅花原页、案例或历日锚。岘/砚/研樵异题及存期不改定；馆目受访问验证限制，125起不得视作梅花样本。未取得可复核梅花占条目，日记支线有限封存，MH-Q-0066保持开放。",
+  "baseline": {
+    "head": "949db8bdbfd6c11f73bbafee252900f1957f4b0e",
+    "tree": "1ad2d52d810d37c80966870f601eb4a16af01b15",
+    "ci_run": 53012405986,
+    "ci_conclusion": "12/12 success",
+    "sources": 3053,
+    "open_questions": 89
+  },
+  "scope": "仅对既有访问回执定向复核与正式入账，不泛检、不计重复原图。",
+  "access_note": {
+    "path": "docs/B1208-DONG-DIARY-ACCESS-NOTE.md",
+    "blob": "b0aa8a62db5740a8c9c33163b1b1abaa86a580cf"
+  },
+  "sources": [
+    {
+      "id": "MH-S-3054",
+      "url": "https://www.zhsxts.cn/sublib.jspx?cid=982&libId=123",
+      "kind": "modern_research",
+      "locator": "网页L269；turn458506view0",
+      "evidence": "现代史料介绍著录《岘樵山房日记》（1862—1877）收入1997年北京图书馆出版社《清季洪洞董氏日记六种》。不是整理本原页，题名与存期不据此改定。"
+    },
+    {
+      "id": "MH-S-3055",
+      "url": "https://www.aisixiang.com/data/47242.html?page=5",
+      "kind": "modern_research",
+      "locator": "网页L460—467；turn128477view0；转引整理本第二册195页",
+      "evidence": "文章将三月二十九日牙牌数占官运定位到整理本第二册195页，题作《砚樵山房日记》；二手转述，非梅花数实例，历日未独立校核。"
+    }
+  ],
+  "findings": [
+    {
+      "id": "D1",
+      "evidence": "MH-S-3054现代书目介绍；MH-S-3055二手转引；与B1207馆目和研究转述分层。",
+      "interpretation": "多个题名及存期著录提示待校；牙牌数须排除在梅花样本之外。",
+      "boundary": "未获具体梅花占条目的原页、事件日/记录日独立锚、历本或取数过程。"
+    },
+    {
+      "id": "D2",
+      "evidence": "国学大师馆目入口本次遇真人访问验证，前次回执所述内容未重新核实。",
+      "interpretation": "仅为访问限制，不说明日记不存在或没有其他入口。",
+      "boundary": "不登记为新核实来源；馆目转录和旧图验不重计。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "exact_head_ci",
+      "pass": true
+    },
+    {
+      "id": "source_url_deduplication",
+      "pass": true
+    },
+    {
+      "id": "two_textual_sources_rechecked",
+      "pass": true
+    },
+    {
+      "id": "excluded_other_divination",
+      "pass": true
+    },
+    {
+      "id": "no_new_primary_image_or_case",
+      "pass": true
+    },
+    {
+      "id": "four_p0_retained",
+      "pass": true
+    },
+    {
+      "id": "append_only_history",
+      "pass": true
+    }
+  ],
+  "limits": {
+    "new_sources": 2,
+    "new_catalog_pages_viewed": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_independent_historical_events": 0,
+    "new_independent_historical_measurements": 0,
+    "new_predictive_validation": 0,
+    "q0001": "open",
+    "q0064": "open",
+    "q0065": "open",
+    "q0066": "open; diary sub-branch bounded closure only",
+    "execution": "旧回执中的受限馆目不作新核实；不声称穷尽访问入口。"
+  },
+  "next": "B1209：转入卦气旺衰与月令、历月/节月边界研究。先定向核旧证据与跨术数共同基础索引，区分起卦年月日取数、旺衰季节参照及月建映射；建立候选及分歧边界，不预设农历月或节月唯一正确，不重复旧算。董文涣日记仅获具体梅花条目可定位原页时重开；0064/0065/0066/0001依既有重开门槛，四P0开放，软件/Schema冻结，完整NEXT历史保留。"
+}
