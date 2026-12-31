@@ -1,0 +1,151 @@
+{
+  "schema": "MH-MEIHUA-CALENDAR-LEXEMES-AND-RULE-CONTEXT-V1",
+  "batch": "B1188",
+  "parent_batch": "B1187",
+  "date": "2026-12-31",
+  "title": "直接梅花传本的历日词、节令与规则功能",
+  "baseline": {
+    "head": "e0eafab329a41c8ab5adfe7cd6c2b5bc55fb4685",
+    "tree": "1a126b7acdf04642115a71280c2e2141d740eba8",
+    "ci": "12/12 success; exact recovery 52901978166",
+    "partial_path": "docs/research/B1188-MEIHUA-CALENDAR-LEXEMES-PARTIAL.md",
+    "partial_blob": "9dd30cd01fbc5816c978b2b64015f7f7bf3c36cb"
+  },
+  "summary": "B1188完成直接梅花传本历日来源词的有界复核：庆应正文起数标签、立春季段、曆家選時批评及四季之用分读；本轮再次实见物理22、27页，文明/NDL/九州新原图访问受阻，明确既有证据与未核异文，未得到唯一历日或时支参照的直接证据。",
+  "scope": {
+    "questions": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0066"
+    ],
+    "bounded_result": "完成现有可达证据的定向复核；非全部传本校勘完成",
+    "new_independent_witnesses": 0,
+    "new_page_coverage": 0,
+    "new_predictive_validation": 0
+  },
+  "existing_sources": [
+    {
+      "title": "庆应藏家傳邵康節先生心易卦數",
+      "url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+      "current_receipts": [
+        {
+          "physical_page": 22,
+          "zero_index": 21,
+          "ref": "turn941889view0"
+        },
+        {
+          "physical_page": 27,
+          "zero_index": 26,
+          "ref": "turn941889view1"
+        }
+      ],
+      "prior_partial_pages": [
+        4,
+        7,
+        21,
+        22,
+        27,
+        37,
+        38
+      ],
+      "note": "先前阶段稿的图验记录原样保留；本次仅计上述两张实际重新显示的原图；37/38同附纸，不累计独立证据"
+    },
+    {
+      "id": "MH-S-0004",
+      "title": "文明书局1925本",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC416-12jh005426-44577_梅花易數.pdf",
+      "prior_evidence": "B440, zero 57 / print 4；旧核历象选时、时方之魁；本轮目录入口可见 turn535438view0，PDF入口 turn946136view0，截图失败 turn597126view0，本地下载亦失败"
+    },
+    {
+      "id": "MH-S-2416",
+      "url": "https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/7390498.json",
+      "status": "本轮访问失败 turn323141view0；未核同段原图"
+    },
+    {
+      "id": "MH-S-2418",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000007566482",
+      "status": "本轮访问失败 turn323141view1；未核同段原图"
+    }
+  ],
+  "data": {
+    "reviewed_batches": [
+      "B959",
+      "B1036",
+      "B1037",
+      "B1092",
+      "B1185",
+      "B440"
+    ],
+    "findings": [
+      {
+        "locator": "庆应物理22右2-3",
+        "reading": "時方…此乃〔曆/暦〕家選時之法",
+        "evidence": "turn941889view0，按规范化字形检索曆家；历字细形保留候选",
+        "function": "后天卦额外择时助断的批评，不能推出拒绝民用历日或采用地方朔/真太阳时",
+        "comparison": "B440文明旧图记录曆象選時与時方；维基录文對方之魁，不是本轮直接见证；家/象是有定位的异文候选，不定祖字"
+      },
+      {
+        "locator": "庆应物理27左3-4",
+        "reading": "四季之用；次行之下圈形",
+        "evidence": "turn941889view1，正文用字中竖贯穿两横，旁小字与圈形不强释",
+        "function": "旺衰规则，不证明月界或季末天数",
+        "correction": "B1092把庆应该段概述为四季之月及四季之坎，作为直接读文须依B959和本轮勘误；晚本月字仅用于晚本。保留历史记录，不改旧audit"
+      },
+      {
+        "locator": "庆应物理7、4、37/38",
+        "reading": "月序映射；立春与45日",
+        "evidence": "本包先前阶段稿；本轮未重新显示此四页",
+        "function": "月号的赋数与月号的生成机制不同；季段锚点不能直接移植至起卦月界"
+      }
+    ],
+    "candidate_test": {
+      "H1": "官颁/习用历日",
+      "H2": "地方重算朔日",
+      "H3": "节月与明确的日序来源",
+      "H4": "不同功能规则采用不同时间标签",
+      "conclusion": "H1-H3未被现有证据单独确定；H4为分层候选，不是已证唯一历史实践。需要明示界线或同一可定位时刻下候选分叉且取数可读的独立记录"
+    },
+    "access_limits": "文明书局PDF截图及下载失败，九州IIIF和NDL入口失败；德聚堂/韩藏同段未定位原页；未执行全书逐字检索，不能把局部缺词当制度证据。"
+  },
+  "questions": [
+    {
+      "id": "MH-Q-0001",
+      "status": "OPEN",
+      "note": "同段各见证定位继续待证"
+    },
+    {
+      "id": "MH-Q-0064",
+      "status": "OPEN",
+      "note": "曆家選時批评不确定时支参照"
+    },
+    {
+      "id": "MH-Q-0066",
+      "status": "OPEN",
+      "note": "月份映射不确定日历来源及月界"
+    },
+    {
+      "id": "MH-Q-0065",
+      "status": "OPEN",
+      "note": "转下一批历史时辰边界"
+    }
+  ],
+  "review": {
+    "actual_current_page_images": 2,
+    "prior_partial_retained": true,
+    "source_registry_changed": false,
+    "questions_registry_changed": false,
+    "software_changed": false,
+    "case_registry_changed": false,
+    "checks": [
+      "SHA-256 known vector",
+      "old chain and previous audit digest",
+      "partial pointer exact blob",
+      "only one new chain entry",
+      "all old work paths preserved",
+      "same exact head and nonforce ref update"
+    ],
+    "local_R5_run": false,
+    "tool_output_limits": "本轮两次过宽拟回传被预量测拒绝，另有源记录预量测拒绝；网页目录及图像、工具包装不可完整计量，均不据此声称平台容量；转最小保全，不再扩大取证"
+  },
+  "next": "B1189：转Q0001/0065/0064，集中历史时辰边界与直接传本文本的可辨识对应；先定向检索既有Q0065阶段审计，列明已核五代时正误作时始、宋皇祐漏刻纠偏的具体书/卷/页、旧/新制度与民间使用缺口，只对尚未核实且有独立区分力的原文继续，区分时始、时正、漏刻制度与实际报时，不以朝代制度直接代替梅花输入，不重做已验收算例或越南现代旁证。四P0开放，软件冻结。B1188未核的文明、NDL、九州、德聚堂/韩藏同段原页待合法可达影像再续，不用电子录文冒充原页。"
+}
