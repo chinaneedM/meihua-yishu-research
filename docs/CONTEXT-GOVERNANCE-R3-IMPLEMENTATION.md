@@ -228,3 +228,10 @@ B951证据正文、逐列稿和资产凭据单独保存在审计JSON，R5入口�
 B1187研究提交19f8553296c74ebde6eaab489006cad563fc9a0e及随后NEXT修复d4b2973931e42c591efdbd1e2becec52d03e2d4c遗漏audit_chain追加，精确HEAD恢复run 52897799096失败（latest audit missing from history chain）。修复提交b2d4aca66cc5fc44f001d54e91e5d897b19a337b仅增加B1187引用、核对B1186已知摘要并读回。其12个工作流11成功，恢复run 52900009572的入口、字节预算与入口历史检查通过，后续R5 transition对直接父提交validate(before)仍因该父提交缺B1187引用失败；保留失败，不修改验证器或屏蔽失败。
 
 连接器复核最后通过恢复CI的前置PARTIAL提交d1f481092c540dd76e3e4f293038a4dbc1a909e3（run 52896662284）至b2d4aca66cc5fc44f001d54e91e5d897b19a337b：三提交、六变更路径，旧B1186至新B1187链恰增一项且旧前缀完全相同，冻结归档manifest不变，GitHub compare所列变更未涉及归档、B948基线audit或旧链audit；B1187 PARTIAL定位删除、原阶段稿路径未改。此为连接器差异及结构核查，不冒充本地R5 --check-transition --base执行。前轮宽查询截断是执行缺陷；本轮一次5602B拟回传在输出前被门禁拒绝，后续限域查询。当前仅追加此治理记录，令新HEAD以已修复状态为直接父提交正常接受原有全套CI；不改研究台账、NEXT、历史审计、脚本、测试、软件，不计新考据。新HEAD精确R5及适用CI需实际成功后再恢复实质研究；不宣称平台单轮稳定已验收。
+
+
+## 2026-12-31｜B1190 正式化 NEXT 勘误与父提交保护
+
+- `08591a00abea4735603beb27c307f7d1a63c0ac3`：B1190 审计与历史链已追加，现行 `state.next` 遗留 B1189。精确恢复 run 52906865518 失败于 `current NEXT must equal latest audit summary plus task`。
+- `71714486c31a976523b5cc32d50ca5ccfb6c5111`：按 B1190 不可变 audit 的 `summary + " " + next` 恢复，仅改现行 `next`，远端读回一致；旧审计与历史链不改。run 52907531120 已越过原恢复失败点，58 项单测通过，后在 transition 的 `validate(before, read_before)` 正确拒绝旧失效父提交；不改弱门禁、不重写历史。
+- 本勘误仅追加治理日志，下一提交以已修复状态为父；精确 HEAD 的最终 CI 以实际回执为准，不预报 PASS。当前研究仍 B1191/Q0001 早期见证；四 P0 不关闭，软件冻结，新增研究证据为 0。连接器执行，未本地运行；本轮早期工具发现与回传未完整量测，按有界保全交接，不宣称平台触限已解决。
