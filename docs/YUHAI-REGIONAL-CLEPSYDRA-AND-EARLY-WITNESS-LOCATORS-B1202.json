@@ -1,0 +1,82 @@
+{
+  "schema": "MH-YUHAI-REGIONAL-CLEPSYDRA-AND-EARLY-WITNESS-LOCATORS-V1",
+  "batch": "B1202",
+  "parent_batch": "B1201",
+  "date": "2026-12-31",
+  "summary": "B1202核B1087/B161/B162/B1193旧证位：庆应尺寸未明写加时，德聚堂、韩国、文明明写；屋舍与三要序接缝应分证，不由单一篇目判清鈔本谱系。未得新增早期目标正文，转Q0064/0065。新增《玉海》CADAL录文MH-S-3041，对照旧MH-S-2664，王普绍兴初《官历刻漏图》见岳台基准、各地昼夜刻数及易箭日期可能不同；马重绩句疑脱八刻，原页待核。新增录文1，原页、独立谱系、独立实测、效验均0；四P0开放，软件/Schema冻结。",
+  "baseline": {
+    "head": "74af7126da12a44857b28030661b7e4e2df9f457",
+    "tree": "a5adb74d880bffd47464f7d57c9f273fb35aa431",
+    "ci_run": 52945766223,
+    "ci_conclusion": "success",
+    "r5_startup": "PASS",
+    "sources": 3040,
+    "open_questions": 89
+  },
+  "scope": "Prior witness locator deduplication and historical-time fallback; text-only collation and conditional arithmetic.",
+  "sources": [
+    {
+      "id": "MH-S-2664",
+      "url": "https://zh.wikisource.org/zh-hant/玉海_(四庫全書本)/卷011",
+      "kind": "existing_text_only",
+      "evidence": "turn505544view1 L149–155"
+    },
+    {
+      "id": "MH-S-3041",
+      "url": "https://www.shidianguji.com/zh/book/CADAL01022443/chapter/1lmssocm2momm",
+      "kind": "new_text_only",
+      "evidence": "turn505544view0 L86–105; CADAL01022443; underlying image unverified"
+    },
+    {
+      "kind": "existing_page_locators",
+      "paths": [
+        "docs/KEIO-WITNESS-PAGE-INDEX-B100.json",
+        "docs/batches/B1087-PHILOLOGY-LENGTH-HOUR-AND-DEJUTANG.md",
+        "docs/KOREAN-VOLUME-TWO-CLASSIFICATION-COLLATION-B161.json",
+        "docs/KOREAN-VOLUME-TWO-EIGHTEEN-CLOSURE-B162.json",
+        "docs/batches/B1193-DWELLING-LEARNING-CHAPTER-BOUNDARY.md"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "length_and_seams",
+      "result": "B1087庆应K9尺寸条未明写加时，德聚堂D8–9、韩H1第37页、文明W18–19明写；不把未写作禁止，不重跑四候选既验模型。B161韩二册物理15/16见屋舍题（16仅250px），B1193文明印12–13见家宅—屋舍—婚姻—生产接缝；B162韩物理25印24/文明印20总跋接三要序，庆应分类末有终题，B100另有早段三要灵应。旧图验不作当轮新增；清鈔本目标原页0，尺寸、屋舍、序与合刊位置分别核证。"
+    },
+    {
+      "id": "regional_baseline",
+      "result": "CADAL L105与旧四库L155同引王普绍兴初《官历刻漏图》，以岳台定昼夜长短，九服冬夏至昼夜刻数、易箭日可能不同。是同一古代编纂转引，非两份独立实测；不能据此推出时辰长短随季节变化、民间采用同一基准或梅花指定真太阳时。"
+    },
+    {
+      "id": "missing_eight",
+      "result": "CADAL L90百刻后直接接六十分刻之二十，旧四库L149有八刻；两录文前文均列每时八刻二十分。百刻、60分/刻条件：6000/12=500分=8刻20分，半时250分=4刻10分。若仅二十分为一时，12时仅4刻，不能满足百刻。疑录文脱漏或底本异文，不校改原录、不裁五代史六十/六十一分原字。",
+      "checks": {
+        "fen_per_hour": 500,
+        "fen_per_half_hour": 250,
+        "literal_twelve_hours_ke": 4
+      }
+    },
+    {
+      "id": "equipment_rule",
+      "result": "CADAL L98、旧四库L151皆载元丰五年回顾至道、皇祐器差，制度与实际器用分层，非新增独立测量或误差量。"
+    },
+    {
+      "id": "access",
+      "result": "通行电子本及书目不能新增早期正文。谚解PDF turn945186view0、玉海NCL PDF/Commons turn573331view0/turn106093view0、CADAL书级入口turn810436view0均直开失败；未获原图。CADAL卷级录文可读，OCR疑误较多。"
+    }
+  ],
+  "limits": {
+    "new_sources": 1,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_independent_historical_measurements": 0,
+    "new_predictive_validation": 0,
+    "q0001": "OPEN",
+    "q0064": "OPEN",
+    "q0065": "OPEN",
+    "q0066": "OPEN",
+    "execution": "R5精确HEAD连接器回执，未本地执行；一次手工字段清单过宽回显，后续预算拒绝，停止新取证并保全。外部web与连接器包装未完整计量，不能报告实际平台容量或CHAT稳定验收。"
+  },
+  "next": "B1203：续Q0064/Q0065，优先沿《玉海》卷十一所引王普绍兴初《官历刻漏图》及其他宋代书目、制度文本追查岳台基准、九服昼夜刻数与易箭日差的适用范围及独立证据，区分地方昼夜长度、时辰边界、报时和术者取数。只在明确新增合法入口时核原页；同源复录无独立判别力即封存，转可证底层P0。清鈔本特2-1427、1659关西、1625/1633/1643、1937/1967、1668及B1188–1190/B1198–1199缺口仅新可用入口才重开；不循环失败入口。四P0、软件/Schema冻结、完整NEXT历史保留。"
+}
