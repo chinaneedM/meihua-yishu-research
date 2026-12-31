@@ -1,0 +1,376 @@
+{
+  "schema": "MH-DATE-HOUR-HEXAGRAM-DIRECTED-TRANSITIONS-V1",
+  "batch": "B1194",
+  "parent_batch": "B1193",
+  "date": "2026-12-31",
+  "summary": "B1194核共同基础3034/3035梅花相关内容，独立JS及Python复算51840形式输入、192/384可达盘，继承同总数奇偶约束而不重报。新证固定乾一至坤八及初爻高位编码的六维单变有向图：80双向、32单向、80均不可达；单向全第三爻阳至阴。强连通分量8×4及4×8，缩点为8源至4汇的完全二部有向图；独立动爻与70平衡标签分配反控制。仅方法结构，不推宇宙机制、时间真实参照或效验。",
+  "baseline": {
+    "head": "a77c3f71a3aed058570aae81f733f81382f4735b",
+    "tree": "9b7229d47fd8bf340eca1f3b8c56ce5a43512e69",
+    "recovery_run": 52929088947,
+    "recovery": "12/12 applicable push CI success; exact-head connector R5 STARTUP PASS; not locally executed",
+    "local_dependencies": [
+      {
+        "path": "docs/CROSS-SYSTEM-FOUNDATION-REFERENCE-R1.md",
+        "blob": "b80fe57118ad826ead96d22a483621a8c16084b0",
+        "reading_boundary": "fixed reference known from previous batch"
+      },
+      {
+        "path": "docs/CASTING-FULL-MONTH-DAY-ALIAS-B844.json",
+        "blob": "79458e1a511ff1a47c8adb8d4917481d4f310be6",
+        "reading_boundary": "targeted summary and prior scope, not whole historical reread"
+      },
+      {
+        "path": "docs/CROSS-CAST-TIME-RESIDUE-RECOVERY-B862.json",
+        "blob": "a60ad824a870eb78611cf64517dab89e19d963d5",
+        "reading_boundary": "targeted summary and prior scope, not whole historical reread"
+      },
+      {
+        "path": "docs/EIGHTH-ORDER-MAGIC-CIRCLE-AND-NINE-PALACE-AUDIT-B1039.json",
+        "blob": "a3db8837af11d3bb76565a50d8611383d242b85a",
+        "reading_boundary": "targeted summary and prior scope, not whole historical reread"
+      },
+      {
+        "path": "docs/TRIGRAM-CUBE-ANTIPODAL-ADJACENCY-B693.json",
+        "blob": "b61ce3b8d2bd095841435bb9f23e3469f8d66182",
+        "reading_boundary": "targeted summary and prior scope, not whole historical reread"
+      },
+      {
+        "path": "docs/HEXAGRAM-BALANCED-ANCHORS-AND-REVERSAL-OBSTRUCTION-B697.json",
+        "blob": "5a24b5f8030dcd3aabe032b688a3765641d4a957",
+        "reading_boundary": "targeted summary and prior scope, not whole historical reread"
+      },
+      {
+        "path": "docs/RESIDUE-AND-EVIDENCE-AUDIT-B051.json",
+        "blob": "8bd9d0f58acd79982886cef0414bb8bd137ab30c",
+        "reading_boundary": "identifier/summary projection only; no full semantic reread"
+      },
+      {
+        "path": "docs/MEIHUA-TIME-ANCHOR-CANDIDATE-AUDIT-B1042.json",
+        "blob": "e97e090057d3a0069084cdd6b1760bad747058cc",
+        "reading_boundary": "targeted summary and prior scope, not whole historical reread"
+      },
+      {
+        "path": "docs/HOUR-NUMBER-COLLISION-B1167.json",
+        "blob": "26d3f5e2fcb52c57a31264a74c315d6cda48d36e",
+        "reading_boundary": "targeted summary and prior scope, not whole historical reread"
+      }
+    ],
+    "shared_repository": "chinaneedM/daliuren-research",
+    "shared_ref": "9891ffb2c08cff83685021e3319c2042bc547e12",
+    "shared_inputs": [
+      {
+        "path": "study/SESSION-3034-D8-ODD-MAGIC-SQUARE-TORUS-AND-LIUREN-CONTROL-R1.md",
+        "blob": "084a280e3241b3c04c8e2d98adc3157fde5b5b74",
+        "read_scope": "lines 1–37, odd magic square/torus and limits"
+      },
+      {
+        "path": "study/SESSION-3035-D8-CROSS-SYSTEM-CYCLIC-ENCODING-AND-COUNTEREXAMPLES-R1.md",
+        "blob": "d20feb3530e082bf038491cbbb0ee58aa3733b37",
+        "read_scope": "lines 1–24, nominal month controls and Meihua section; remaining cross-system material not re-read"
+      },
+      {
+        "path": "study/research/cross-system-cyclic-3035-r1.js",
+        "blob": "65d4945ea8b0bac92921ae52dd47ba1bdd3b16bb",
+        "read_scope": "all 63 lines; independently implemented Meihua subproblem only"
+      }
+    ]
+  },
+  "scope": {
+    "questions": [
+      "MH-Q-0032",
+      "MH-Q-0082"
+    ],
+    "new_sources": 0,
+    "new_page_coverage": 0,
+    "current_original_images_read": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "production_software_changed": false
+  },
+  "model": {
+    "input_domain": "y,m,h=1..12; d=1..30; nominal rectangle, not actual calendar dates or probabilities",
+    "formula": "A=y+m+d; T=A+h; U=R8(A); L=R8(T); k=R6(T); Rn(x)=((x-1) mod n)+1",
+    "numbering": "乾1 兑2 离3 震4 巽5 坎6 艮7 坤8; lower-to-upper line order 1..6; yang1 yin0; initial line highest bit",
+    "trigram_bits_bottom_to_top": [
+      "111",
+      "110",
+      "101",
+      "100",
+      "011",
+      "010",
+      "001",
+      "000"
+    ],
+    "edge_definition": "one directed edge from base b to changed b xor bit(6-k), for a reachable (U,L,k). The graph is a collection of admissible formal cast/changed pairs, not a time-development model or successive divinations."
+  },
+  "dedup": [
+    "3035 already established 51840, 192/384 parity, period 24 and preimage range; reproduce only, no new-discovery claim.",
+    "B844 fixed y/h month-day sum alias, B862 cross-method residue recovery, B1167 alternative-numbering collisions, B1042 candidate anchoring and B1039 magic circle invariants not rerun as new research.",
+    "B693 and B697 concerned cube adjacency, antipodal and circle-layout obstructions; current model instead constrains directed one-line changes via a specific casting formula."
+  ],
+  "proofs": [
+    {
+      "id": "P1",
+      "claim": "L and k have equal parity, necessary and sufficient in the fixed nominal rectangle.",
+      "argument": "Both derive from T with even moduli. Given U,L,k with parity agreement, generalized CRT solves T mod24. Choose h in 1..8 with h congruent T-U mod8, choose A congruent T-h mod24 in attainable interval 3..54; every integer there is sum of two 1..12 values and a 1..30 value. Then the three required residues hold. Repeated from 3035 and independently checked."
+    },
+    {
+      "id": "P2",
+      "claim": "The parity constraint is equivalent to third line yang iff odd k.",
+      "argument": "In the fixed trigram enumeration lower trigram bit value is 8-L; its lowest bit is line 3, so parity(L)=bit3. For k≠3, flipping k preserves bit3: among 32 undirected k-edges, 16 have eligible endpoint bit3 and both directions, 16 have neither. For k=3 the two endpoints differ in bit3: precisely the yang endpoint permits odd k=3, making all 32 edges one-way yang→yin."
+    },
+    {
+      "id": "P3",
+      "claim": "The allowed directed graph is not a cyclic permutation; SCC quotient is complete directed bipartite K(8,4).",
+      "argument": "In bit3=1 layer, reciprocal flips 1 and 5 leave the three even bits fixed, giving eight components of size four. In bit3=0 layer, reciprocal flips 2,4,6 leave bits1,5 fixed, giving four components of size eight. No edge returns from yin layer to yang layer. Each combination of even-bit triple and odd-bit pair determines exactly one line3 edge, so all 8×4 component arcs exist. Concatenations are only graph reachability, not actual repeated casting."
+    },
+    {
+      "id": "P4",
+      "claim": "The graph depends on the chosen code and formula, not solely on the number 64.",
+      "argument": "Independent moving-line choice yields all 384 directed edges and one SCC. Assigning any four of eight lower-trigram vertices to odd labels gives C(8,4)=70 parity partitions. For lower-cube cut size c, one-way edges=8c, reciprocal pairs=96−4c (total directed 192). Exact cut histogram c=4:6,6:32,8:30,12:2; hence one-way count 32/48/64/96. Only six minimum-cut partitions (coordinate planes, both signs), including the traditional parity split. Complement parity reverses line3 orientation without changing edge counts. Neither arbitrary relabeling nor complementary parity asserted historically legal."
+    }
+  ],
+  "results": {
+    "inputs": 51840,
+    "states": 192,
+    "preimageRange": [
+      153,
+      384
+    ],
+    "fixed": {
+      "directed": 192,
+      "reciprocal": 80,
+      "single": 32,
+      "absent": 80,
+      "byLine": [
+        [
+          1,
+          16,
+          0,
+          16
+        ],
+        [
+          2,
+          16,
+          0,
+          16
+        ],
+        [
+          3,
+          0,
+          32,
+          0
+        ],
+        [
+          4,
+          16,
+          0,
+          16
+        ],
+        [
+          5,
+          16,
+          0,
+          16
+        ],
+        [
+          6,
+          16,
+          0,
+          16
+        ]
+      ],
+      "components": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        8,
+        8,
+        8,
+        8
+      ],
+      "quotientArcs": 32,
+      "sourceComponents": 8,
+      "sinkComponents": 4,
+      "completeSourceSink": true
+    },
+    "independent": {
+      "directed": 384,
+      "reciprocal": 192,
+      "single": 0,
+      "absent": 0,
+      "byLine": [
+        [
+          1,
+          32,
+          0,
+          0
+        ],
+        [
+          2,
+          32,
+          0,
+          0
+        ],
+        [
+          3,
+          32,
+          0,
+          0
+        ],
+        [
+          4,
+          32,
+          0,
+          0
+        ],
+        [
+          5,
+          32,
+          0,
+          0
+        ],
+        [
+          6,
+          32,
+          0,
+          0
+        ]
+      ],
+      "components": [
+        64
+      ],
+      "quotientArcs": 0,
+      "sourceComponents": 1,
+      "sinkComponents": 1,
+      "completeSourceSink": false
+    },
+    "oppositeParity": {
+      "directed": 192,
+      "reciprocal": 80,
+      "single": 32,
+      "absent": 80,
+      "byLine": [
+        [
+          1,
+          16,
+          0,
+          16
+        ],
+        [
+          2,
+          16,
+          0,
+          16
+        ],
+        [
+          3,
+          0,
+          32,
+          0
+        ],
+        [
+          4,
+          16,
+          0,
+          16
+        ],
+        [
+          5,
+          16,
+          0,
+          16
+        ],
+        [
+          6,
+          16,
+          0,
+          16
+        ]
+      ],
+      "components": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        8,
+        8,
+        8,
+        8
+      ],
+      "quotientArcs": 32,
+      "sourceComponents": 8,
+      "sinkComponents": 4,
+      "completeSourceSink": true
+    },
+    "thirdYangToYin": 32,
+    "balancedLabelControls": {
+      "32,80": 6,
+      "48,72": 32,
+      "64,64": 30,
+      "96,48": 2
+    },
+    "example": {
+      "yearNumber": 1,
+      "monthNumber": 1,
+      "dayNumber": 23,
+      "A": 25,
+      "h": 8,
+      "upper": 1,
+      "lower": 1,
+      "moving": 3,
+      "base": 63,
+      "changed": 55,
+      "reverseAllowed": false
+    }
+  },
+  "independent_python_check": {
+    "method": "executed Python itertools over actual 51840 tuples and explicit six-line tuple flips; separate lower cube cut enumeration over 70 four-element subsets",
+    "inputs": 51840,
+    "states": 192,
+    "preimageRange": [
+      153,
+      384
+    ],
+    "edges": 192,
+    "reciprocal_pairs": 80,
+    "one_way_pairs": 32,
+    "absent_pairs": 80,
+    "all_one_way_third_yang_to_yin": 32,
+    "balanced_label_partitions_by_one_way_pairs": {
+      "32": 6,
+      "48": 32,
+      "64": 30,
+      "96": 2
+    },
+    "limit": "Python checked counts, direction and cut distribution; SCC and quotient checked by JS reachability plus analytic proof, not claimed independently enumerated in Python"
+  },
+  "script": {
+    "path": "scripts/audit-date-hour-hexagram-directed-transitions-b1194.js",
+    "sha256": "fe577aea8c178929c042d85d3fadd004115414b5f4b5e44fae0a5595633779bf",
+    "execution": "the saved audit() function was actually executed in JS execution environment; standalone Node invocation not run; final repository CI independent"
+  },
+  "findings": [
+    "A record explicitly claiming this exact date-hour casting method but violating L/k parity or one-way direction is inconsistent with that formula, subject to accurate transcription and cast/changed identification. A satisfying record does not establish that method, timing anchor, or prediction validity.",
+    "The third line special role is induced jointly by fixed traditional numbering and lower/moving common T. It is not a universal dynamical law of yin-yang, a new divination rule, or evidence of a physical six-dimensional space.",
+    "The torus magic-square traversal and twelve-branch cyclic translations have different operation laws; count/form similarity is insufficient for cross-system algorithm equivalence. No new historical attribution."
+  ],
+  "limits": [
+    "No new ancient image, source registration, forecast case or software change; no claim of exhaustive all-repository semantic dedup.",
+    "Fixed nominal input rectangle does not model actual month lengths, leap months, time zones, midnight, or solar-time observations. Parity cannot identify physical time reference: every candidate h substituted in this same formula preserves it.",
+    "No use of user private materials in public records. External research references used at pinned commits; original images not reopened.",
+    "Some earlier field projections exceeded the single-packet limit and were rejected; wrapper and accumulated bytes not fully measured. Stop after preserving and readback at conservative boundary; CI final status not predicted."
+  ],
+  "next": "B1195：结束本轮有向图形式支线，回归Q0064/Q0066的时间参照可辨识性。先定向核B844、B862、B1040/B1042、B1185–1187及既有前瞻时间候选/边界夹具，按法别分离年月日和A、时数h、历书标签及实际测时。B1194奇偶约束对任何合法同总数取时均成立，只是法别必要条件而非真太阳时/平太阳时/标准时的判据。优先寻找一个未覆盖的具体历史事件或可复核物理时间边界，要求地点、时间标签来源、起卦输入和可区分候选；若已有同构验证则不重跑，不造占验，明确哪一缺失外证导致不可辨。共同底层形式研究仅有新可判别问题时重开。Q0001篇序支线、B1188/B1189各本原页待合法访问，四P0开放、软件冻结、完整历史NEXT保留。"
+}
