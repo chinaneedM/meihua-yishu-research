@@ -1,0 +1,77 @@
+{
+  "schema": "MH-SONG-FIXED-CHEN-AND-REGIONAL-TIME-IDENTIFIABILITY-V1",
+  "batch": "B1203",
+  "parent_batch": "B1202",
+  "date": "2026-12-31",
+  "summary": "B1203定向复核《宋史》卷75明天历（新增录文MH-S-3042）与既有卷77观天历、玉海：两部历法同用岳台二至差刻20进行地方昼夜校准，辰/刻比例均25/3，子正/辰初为起算参照转换；不能以季节昼夜变化推出时辰长度变化。固定赤纬球面反例区分昼长与经度、中天绝对时刻；合成测试非古代实测。王普书目及重修线索不计独立新谱系。新增原页/独立谱系/实测/效验均0，四P0开放，软件/Schema冻结。",
+  "baseline": {
+    "head": "d6a18c83d0d47d21e1677a5eeeebedb11f309014",
+    "tree": "8a0ee6f36bc6cf204e01e3d0473bbcec339a854b",
+    "ci_run": 52956166359,
+    "ci_conclusion": "success",
+    "r5_startup": "PASS",
+    "sources": 3041,
+    "open_questions": 89
+  },
+  "scope": "录文复核、已有来源去重与现代合成反例；不裁术数时基。",
+  "sources": [
+    {
+      "id": "MH-S-3042",
+      "url": "https://zh.wikisource.org/zh-hant/宋史/卷075",
+      "kind": "new_text_only",
+      "evidence": "卷75步晷漏术；turn226215view0 L138–142、L166–169、L173–176；2026-12-31录文复核"
+    },
+    {
+      "id": "MH-S-0143",
+      "url": "https://zh.wikisource.org/zh-hans/宋史/卷077",
+      "kind": "existing_text_only",
+      "evidence": "步晷漏，辰刻、刻法、九服漏刻；turn226215view1及工作稿复核"
+    },
+    {
+      "id": "MH-S-0152",
+      "kind": "existing_text_only",
+      "evidence": "四库本卷77既有入口，不新增原页"
+    },
+    {
+      "id": "MH-S-3041",
+      "kind": "existing_text_only",
+      "evidence": "B1202玉海王普条，固定父审计"
+    }
+  ],
+  "findings": [
+    {
+      "id": "fixed_chen",
+      "result": "3250*12=390*100；(8*1203+401)*12=1203*100；半辰法1625为3250之半。两历时辰尺度一致，日出入及更点可随季节、地域变化。"
+    },
+    {
+      "id": "regional_duration",
+      "result": "两历岳台20刻为地方消息定数缩放基准；局部比例式不等于现代均时差修正，后续单位及进位参数须各历分别复原。"
+    },
+    {
+      "id": "identifiability",
+      "result": "固定赤纬理想模型 L=24/pi*acos(-tan(phi)*tan(delta))；北纬35度、赤纬±23.44度，昼长14.35643/9.64357小时。经差30度在平太阳旋转基准下对应中天时刻差120分钟，昼长相同。不足识别经度或梅花取时。"
+    },
+    {
+      "id": "dedup",
+      "result": "文献通考卷219已有MH-S-1256/1257/2862；王普书目线索不另计。卷77及玉海原有编号不重复新增。未命中别名不等于完全无重复；新增卷75为录文入口而非独立谱系。"
+    },
+    {
+      "id": "prior_work",
+      "result": "工作稿 docs/B1203-CLEPSYDRA-REGIONAL-CALIBRATION-WORKNOTE.md 固定blob 5bf5903e35dbabcc287ed9ffa48c45ac33de121f，保存前几轮5/5与4/4合成/恒等式检查；本批重新核对父链SHA与原文定位。"
+    }
+  ],
+  "limits": {
+    "new_sources": 1,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_independent_historical_measurements": 0,
+    "new_predictive_validation": 0,
+    "q0001": "OPEN",
+    "q0064": "OPEN",
+    "q0065": "OPEN",
+    "q0066": "OPEN",
+    "execution": "前轮曾有宽字段回传；本轮精确HEAD R5 CI回执，非本地运行。外部web及连接器包装累计量未完全计量；不宣称平台触限根因或CHAT稳定。"
+  },
+  "next": "B1204：续MH-Q-0064/0065，优先定向核查宋代及相邻时期地方午中测量、不同地点历法时刻互校、实际报时的直接制度证据，区分地方晷景/昼夜长度与经度或同一绝对时刻同步；旧同源复录不重复计入。若无新增可核独立证位，封存此支线，转MH-Q-0066官历日期与地方天文时刻的可证问题。B1202及以前早期见证缺口仅新合法可用入口才重开（详固定B1202审计），不循环失败入口。四P0保持开放，软件/Schema冻结，完整NEXT历史保留。"
+}

@@ -2871,9 +2871,12 @@
     "docs/EARLY-WITNESS-TRANSPOSED-SECTIONS-AND-1659-CATALOGUE-B1201.json",
     "docs/batches/B1201-EARLY-WITNESS-TRANSPOSED-SECTIONS-AND-1659-CATALOGUE.md",
     "docs/YUHAI-REGIONAL-CLEPSYDRA-AND-EARLY-WITNESS-LOCATORS-B1202.json",
-    "docs/batches/B1202-YUHAI-REGIONAL-CLEPSYDRA-AND-EARLY-WITNESS-LOCATORS.md"
+    "docs/batches/B1202-YUHAI-REGIONAL-CLEPSYDRA-AND-EARLY-WITNESS-LOCATORS.md",
+    "docs/B1203-CLEPSYDRA-REGIONAL-CALIBRATION-WORKNOTE.md",
+    "docs/SONG-FIXED-CHEN-AND-REGIONAL-TIME-IDENTIFIABILITY-B1203.json",
+    "docs/batches/B1203-SONG-FIXED-CHEN-AND-REGIONAL-TIME-IDENTIFIABILITY.md"
   ],
-  "next": "B1202核B1087/B161/B162/B1193旧证位：庆应尺寸未明写加时，德聚堂、韩国、文明明写；屋舍与三要序接缝应分证，不由单一篇目判清鈔本谱系。未得新增早期目标正文，转Q0064/0065。新增《玉海》CADAL录文MH-S-3041，对照旧MH-S-2664，王普绍兴初《官历刻漏图》见岳台基准、各地昼夜刻数及易箭日期可能不同；马重绩句疑脱八刻，原页待核。新增录文1，原页、独立谱系、独立实测、效验均0；四P0开放，软件/Schema冻结。 B1203：续Q0064/Q0065，优先沿《玉海》卷十一所引王普绍兴初《官历刻漏图》及其他宋代书目、制度文本追查岳台基准、九服昼夜刻数与易箭日差的适用范围及独立证据，区分地方昼夜长度、时辰边界、报时和术者取数。只在明确新增合法入口时核原页；同源复录无独立判别力即封存，转可证底层P0。清鈔本特2-1427、1659关西、1625/1633/1643、1937/1967、1668及B1188–1190/B1198–1199缺口仅新可用入口才重开；不循环失败入口。四P0、软件/Schema冻结、完整NEXT历史保留。",
+  "next": "B1203定向复核《宋史》卷75明天历（新增录文MH-S-3042）与既有卷77观天历、玉海：两部历法同用岳台二至差刻20进行地方昼夜校准，辰/刻比例均25/3，子正/辰初为起算参照转换；不能以季节昼夜变化推出时辰长度变化。固定赤纬球面反例区分昼长与经度、中天绝对时刻；合成测试非古代实测。王普书目及重修线索不计独立新谱系。新增原页/独立谱系/实测/效验均0，四P0开放，软件/Schema冻结。 B1204：续MH-Q-0064/0065，优先定向核查宋代及相邻时期地方午中测量、不同地点历法时刻互校、实际报时的直接制度证据，区分地方晷景/昼夜长度与经度或同一绝对时刻同步；旧同源复录不重复计入。若无新增可核独立证位，封存此支线，转MH-Q-0066官历日期与地方天文时刻的可证问题。B1202及以前早期见证缺口仅新合法可用入口才重开（详固定B1202审计），不循环失败入口。四P0保持开放，软件/Schema冻结，完整NEXT历史保留。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2959,25 +2962,25 @@
     }
   },
   "last_batch": {
-    "id": "B1202",
-    "kind": "yuhai_regional_clepsydra_and_early_witness_locators",
-    "public_audit": "docs/YUHAI-REGIONAL-CLEPSYDRA-AND-EARLY-WITNESS-LOCATORS-B1202.json",
+    "id": "B1203",
+    "kind": "song_fixed_chen_and_regional_time_identifiability",
+    "public_audit": "docs/SONG-FIXED-CHEN-AND-REGIONAL-TIME-IDENTIFIABILITY-B1203.json",
     "new_sources": 1,
     "updated_sources": 0,
     "new_questions": 0,
-    "updated_questions": 3,
+    "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 3041,
+    "source_count_after": 3042,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 3,
+    "validation_checks": 9,
     "ci": "Pending exact push. See Actions on the published commit."
   },
   "execution_policy": {
@@ -5518,6 +5521,12 @@
         "audit": "docs/YUHAI-REGIONAL-CLEPSYDRA-AND-EARLY-WITNESS-LOCATORS-B1202.json",
         "active_sha256": "ad7a746dc1bea4f7e154132369fad9c8f77360ebc48363c9f3c5db86864629da",
         "audit_sha256": "e6eb6f5b6577b6ecd1f8898c2b249b9fc39e962ad7dca048f79b045f1eca688c"
+      },
+      {
+        "batch": "B1203",
+        "audit": "docs/SONG-FIXED-CHEN-AND-REGIONAL-TIME-IDENTIFIABILITY-B1203.json",
+        "active_sha256": "6691aa9f810aba6447207c55be860b6a295869c612b43db848b7e02bb71bd226",
+        "audit_sha256": "37c67d3c4ed7f39cfc203295def409237d92c2ca07b409b8a0a38a6025d49473"
       }
     ]
   },
