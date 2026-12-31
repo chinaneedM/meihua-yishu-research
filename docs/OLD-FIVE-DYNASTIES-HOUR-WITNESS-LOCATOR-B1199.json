@@ -1,0 +1,81 @@
+{
+  "schema": "MH-OLD-FIVE-DYNASTIES-HOUR-WITNESS-LOCATOR-V1",
+  "batch": "B1199",
+  "parent_batch": "B1198",
+  "date": "2026-12-31",
+  "summary": "B1199回Q0065五代漏刻：阶段稿新定位《旧五代史》四库卷九十六电子录文六十分，与既登记识典六十一分并列；新定位国图乾隆四十七年抄本第16册，阶段实读物理第1图卷九十六卷首，马重绩传目标页未得。正式登记2来源（录文、抄本影像入口），目标原页0、阶段卷首身份核读1、独立历史事件0；未裁定原字或新计时制度。B1189/1190原页缺口保留，暂回主线Q0001。",
+  "baseline": {
+    "head": "4038404c3af14235d6c33d09b0f1ec2bfe2cb60f",
+    "tree": "c66052d3799c0db94f7eaa15eece8d3917dbfe27",
+    "recovery_run": 52940591647,
+    "ci": "12/12 success; exact-head R5 startup PASS; no local R5 execution"
+  },
+  "partial": {
+    "path": "docs/research/B1199-OLD-FIVE-DYNASTIES-HOUR-WITNESS-PARTIAL.md",
+    "blob": "8697d7a6995fbc786f4468c41e6b7caa3a5c24a0",
+    "head": "4038404c3af14235d6c33d09b0f1ec2bfe2cb60f",
+    "status": "formalized; original note preserved; stage evidence not recounted as current image read"
+  },
+  "scope": {
+    "questions": [
+      "MH-Q-0064",
+      "MH-Q-0065"
+    ],
+    "new_sources": 2,
+    "updated_sources": 0,
+    "new_page_coverage": 0,
+    "current_target_original_images_read": 0,
+    "stage_identity_images_read": 1,
+    "current_identity_images_read": 0,
+    "newly_identified_contextual_physical_witness": 1,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0,
+    "production_software_changed": false,
+    "production_schema_changed": false
+  },
+  "sources": [
+    {
+      "id": "MH-S-3037",
+      "url": "https://zh.wikisource.org/wiki/舊五代史_(四庫全書本)/卷096",
+      "locator": "卷九十六、全览4检索摘录马重绩传六十分；阶段稿A"
+    },
+    {
+      "id": "MH-S-3038",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-411999012041-382043_舊五代史_一百五十卷目錄二卷_第16冊.pdf",
+      "locator": "NLC411999012041，05922，第16册，物理第1图；阶段稿B"
+    }
+  ],
+  "dedup": {
+    "existing": [
+      "MH-S-0074",
+      "MH-S-0075",
+      "MH-S-0091",
+      "MH-S-0092",
+      "MH-S-0901",
+      "MH-S-1044",
+      "MH-S-3028",
+      "MH-S-3029",
+      "MH-S-3030",
+      "MH-S-3032"
+    ],
+    "prior_batches": [
+      "B1189",
+      "B1190",
+      "B1197",
+      "B1198"
+    ],
+    "result": "two new registry locators, same historical issue; no new independent lineage, event or target page"
+  },
+  "findings": [
+    "The recorded Siku transcription 六十分 and Shidian transcription 六十一分 require manuscript-level collation; neither online frequency nor arithmetic proves a particular original character.",
+    "The stage NLC opening image identifies the correct volume, not the disputed passage. No current-turn new original image; detailed receipts and failed routes retained verbatim in the partial note.",
+    "Distinguish official system, actual clock/reporting practice and divination input. No selection of sole solar-time candidate, no production changes.",
+    "Remaining target original page unavailable in tried routes; defer bounded subtask and return to Q0001."
+  ],
+  "limits": [
+    "Formalization inherits prior stage evidence, not new source access. Target passage still unverified; no exhaustive library search.",
+    "Prior turn connector h2 transport failure; this turn uploads large registry, questions and state as separate blobs, atomically assembles tree. R5 local execution unavailable; CI on exact new head to check."
+  ],
+  "next": "B1200：回MH-Q-0001早期梅花文本主线。先从既登记见证及最近Q0001进展中精准去重，选择一项尚未取得的合法原页或可定位录文，优先可明确卷次、实物、题名/篇目关系的早期见证；核是否同一影像、重刊、同源抄本或独立传承证据，实得才计页，缺页不虚补。时间底层Q0064–0066保持开放；B1188、B1189旧史六十一/四库困学原字、B1190皇祐月食异文、B1198日本早本目标页及B1199国图目标页缺口仅在有新增可达证据时续核。保留四P0、生产软件/Schema冻结及完整NEXT历史，不重跑已验算例。"
+}

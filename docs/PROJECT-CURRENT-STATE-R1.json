@@ -2863,9 +2863,11 @@
     "docs/MEIJI-1888-HOUR-RECKONING-WITNESS-B1197.json",
     "docs/batches/B1197-MEIJI-1888-HOUR-RECKONING-WITNESS.md",
     "docs/JAPANESE-HOUR-RECKONING-COLLATION-ACCESS-B1198.json",
-    "docs/batches/B1198-JAPANESE-HOUR-RECKONING-COLLATION-ACCESS.md"
+    "docs/batches/B1198-JAPANESE-HOUR-RECKONING-COLLATION-ACCESS.md",
+    "docs/OLD-FIVE-DYNASTIES-HOUR-WITNESS-LOCATOR-B1199.json",
+    "docs/batches/B1199-OLD-FIVE-DYNASTIES-HOUR-WITNESS-LOCATOR.md"
   ],
-  "next": "B1198完成日本早刊取时口诀的限定访问复核：1751早稻田合五册及国会图书馆刊记、1805京都府藏本均属既登记资料；1697早稻田见证仅卷五，不充当卷一证据。目标页访问受限，未取得新的口诀原文，不裁同文/异文或酉段接缝。依据B1197预设停止条件暂封存此支线，保留原页缺口，不增来源、原页、谱系或效验。 B1199：回MH-Q-0065中国历代具体漏刻原文；先定向复核该问题既有证据及五代时正误作时始、宋皇祐漏刻纠偏的既登记来源和覆盖页位，避免重做。选一处尚缺实核原文，核版本、卷篇/页、制度实施年代、刻制、报时与时辰边界；并列制度文本、观测/报时实践、术书取数三层，不把制度纠偏直接等同梅花换时。能取得合法原页或可定位录文则更新证位；不能则保存明确缺口，转Q0001可核见证。四P0、生产软件/Schema冻结、B1188/B1189合法原页缺口、日本早刊未完成对校及完整NEXT历史保留。",
+  "next": "B1199回Q0065五代漏刻：阶段稿新定位《旧五代史》四库卷九十六电子录文六十分，与既登记识典六十一分并列；新定位国图乾隆四十七年抄本第16册，阶段实读物理第1图卷九十六卷首，马重绩传目标页未得。正式登记2来源（录文、抄本影像入口），目标原页0、阶段卷首身份核读1、独立历史事件0；未裁定原字或新计时制度。B1189/1190原页缺口保留，暂回主线Q0001。 B1200：回MH-Q-0001早期梅花文本主线。先从既登记见证及最近Q0001进展中精准去重，选择一项尚未取得的合法原页或可定位录文，优先可明确卷次、实物、题名/篇目关系的早期见证；核是否同一影像、重刊、同源抄本或独立传承证据，实得才计页，缺页不虚补。时间底层Q0064–0066保持开放；B1188、B1189旧史六十一/四库困学原字、B1190皇祐月食异文、B1198日本早本目标页及B1199国图目标页缺口仅在有新增可达证据时续核。保留四P0、生产软件/Schema冻结及完整NEXT历史，不重跑已验算例。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2951,10 +2953,10 @@
     }
   },
   "last_batch": {
-    "id": "B1198",
-    "kind": "japanese_hour_reckoning_collation_access",
-    "public_audit": "docs/JAPANESE-HOUR-RECKONING-COLLATION-ACCESS-B1198.json",
-    "new_sources": 0,
+    "id": "B1199",
+    "kind": "old_five_dynasties_hour_witness_locator",
+    "public_audit": "docs/OLD-FIVE-DYNASTIES-HOUR-WITNESS-LOCATOR-B1199.json",
+    "new_sources": 2,
     "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 2,
@@ -2964,7 +2966,7 @@
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 3036,
+    "source_count_after": 3038,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
@@ -5486,6 +5488,12 @@
         "audit": "docs/JAPANESE-HOUR-RECKONING-COLLATION-ACCESS-B1198.json",
         "active_sha256": "d2a9200f18d47589a5c6ccee3edeb2abe50a6504c898cdf45437773434bfc5aa",
         "audit_sha256": "d91c27dafd303183c63b806d31536c97db5956cb11e4833c7304c69b24e5d052"
+      },
+      {
+        "batch": "B1199",
+        "audit": "docs/OLD-FIVE-DYNASTIES-HOUR-WITNESS-LOCATOR-B1199.json",
+        "active_sha256": "bfe0e846cbcccb2d326a50dd96ac754df784af6f7e41f0f3d220b1833d018812",
+        "audit_sha256": "dcce914c9b44b5de616e43e067069f423652d3b42325eed819cda6e6ceda8c00"
       }
     ]
   },
