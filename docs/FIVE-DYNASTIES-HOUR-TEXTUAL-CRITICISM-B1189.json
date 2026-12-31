@@ -1,0 +1,151 @@
+{
+  "schema": "MH-FIVE-DYNASTIES-HOUR-TEXTUAL-CRITICISM-V1",
+  "batch": "B1189",
+  "parent_batch": "B1188",
+  "date": "2026-12-31",
+  "title": "五代漏刻史料的古代校勘与时辰边界",
+  "baseline": {
+    "head": "1a62157d3401fd16d0cf39be805f81b210642d3e",
+    "tree": "dd0d56e90202542f59158f5e4b9332ad13b7fad6",
+    "recovery": "52903718406 success; 实际取得完整R5及四P0、B1189 PARTIAL",
+    "ci": "启动检查12项，11通过、0失败、1未结束",
+    "partial_path": "docs/research/B1189-FIVE-DYNASTIES-HOUR-TEXTUAL-CRITICISM-PARTIAL.md",
+    "partial_blob": "e751ef63e094d4f44272e3681a8203956569e74d"
+  },
+  "summary": "B1189复核五代与宋代漏刻史料，阶段稿实见《困學記聞》四部丛刊三编本卷九第25图：王应麟据《五代会要》指出《新五代史》脱八刻。四库录文十六/原图六十、旧史六十一仍待相应原页。区分古籍讹脱、报时相侵、名义制度和术者取时；百刻等分下半时为60分钟，不据此确定梅花唯一时基。",
+  "scope": {
+    "questions": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065"
+    ],
+    "prior_batches": [
+      "B072",
+      "B1036",
+      "B1051",
+      "B1123",
+      "B1132",
+      "B1188"
+    ],
+    "actual_page_images_research_stage": 1,
+    "actual_page_images_formalization_turn": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_predictive_validation": 0
+  },
+  "sources": [
+    {
+      "id": "MH-S-3028",
+      "url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan_Sanbian228-王應麟-困學記聞-6-4.djvu/25",
+      "locator": "卷九天道，DjVu一基25图右3–9栏",
+      "evidence": "阶段稿turn143034view0实见图；未取得原图文件SHA；本轮继承非新图",
+      "image_verified": true
+    },
+    {
+      "id": "MH-S-3029",
+      "url": "https://www.shidianguji.com/zh/book/SK1811/chapter/1llqr0zrd63hw",
+      "locator": "卷九天道马重绩传条",
+      "evidence": "阶段稿turn205492search0电子录文；未核四库原页",
+      "image_verified": false
+    }
+  ],
+  "existing_sources": [
+    {
+      "id": "MH-S-0091",
+      "work": "五代会要卷十漏刻",
+      "locator": "晋天福三年二月司天台奏；B072与B1189阶段录文"
+    },
+    {
+      "id": "MH-S-0074",
+      "work": "新五代史卷57马重绩传",
+      "locator": "点校录文有八刻、识典录文无八刻；保留原页问题"
+    },
+    {
+      "id": "MH-S-0092",
+      "work": "旧五代史马重绩传",
+      "locator": "识典录文六十一分，未见原页"
+    },
+    {
+      "id": "MH-S-0075",
+      "work": "宋史卷76皇祐漏刻",
+      "locator": "景祐三年旧法、皇祐初更造；本包电子录文"
+    },
+    {
+      "id": "MH-S-2661",
+      "locator": "B1051四库影像一基11末至17右6栏；旧图不计本轮"
+    },
+    {
+      "id": "MH-S-2662",
+      "locator": "B1051明刊修本物理37左、38/39两半；旧图不计本轮"
+    }
+  ],
+  "questions": [
+    {
+      "id": "MH-Q-0001",
+      "status": "open"
+    },
+    {
+      "id": "MH-Q-0064",
+      "status": "open"
+    },
+    {
+      "id": "MH-Q-0065",
+      "status": "open",
+      "updated": true
+    },
+    {
+      "id": "MH-Q-0066",
+      "status": "open"
+    }
+  ],
+  "data": {
+    "findings": [
+      {
+        "reading": "六十分為一刻；每時八刻二十分；闕八刻二字",
+        "source": "MH-S-3028",
+        "meaning": "王应麟的后出校勘，依赖五代会要与新五代史，非938年独立观测；不判现代文本补字年代"
+      },
+      {
+        "reading": "十六分",
+        "source": "MH-S-3029",
+        "meaning": "电子录文待四库原页；不判版本差异或录入错误"
+      },
+      {
+        "reading": "六十一分",
+        "source": "MH-S-0092",
+        "meaning": "旧史录文旧疑，未见原页"
+      }
+    ],
+    "arithmetic": {
+      "assumptions": "理想化昼夜百刻、现代24小时、60分/刻",
+      "ke_seconds": 864,
+      "fen_seconds": 14.4,
+      "shichen_seconds": 7200,
+      "half_shichen_seconds": 3600,
+      "full_shichen_fen": 500,
+      "half_shichen_fen": 250,
+      "checks": [
+        "12×(8×60+20)=6000",
+        "2×(4×60+10)=500",
+        "8刻20分与宋8刻六分之二同值"
+      ],
+      "limitation": "十六、六十一在同一单位关系下不能同时满足算式，仅内证，非未见原页定字"
+    },
+    "inference": [
+      "五代奏述日出至日入报刻相侵；不外推夜间和其他地区。",
+      "固定时长与同物理锚点的条件模型中误以时正作时始会使标签边界相对平移半时；不等实际地方钟差或全朝代通行制度。",
+      "宋皇祐漏刻纠偏与B1123、B1132地方/域外报时分别处理。",
+      "B1036/B1188规则映射已知时支，不指明采用五代/皇祐旧新报时或真太阳时。"
+    ]
+  },
+  "review": {
+    "prior_partial_retained": true,
+    "source_rows_added": 2,
+    "question_updates": 1,
+    "production_software_changed": false,
+    "local_R5_run": false,
+    "limits": "正式化本轮没有新取证；仅保全此前已实际取得一图与录文。古代校勘不是预测效验。正式大请求上一轮h2失败，本轮分开创建blob再原子合树，未降低门禁。"
+  },
+  "next": "B1190：沿Q0065/0064有界检查《宋会要辑稿》《续资治通鉴长编》皇祐漏刻的既有证位与独立颁行/实际报时记录。先去重；同文传抄不重复登记、已验收算例不重跑。四库《困學紀聞》十六/六十、旧史六十一仅有新可达原页才追。回流梅花须有具体方法、事件地点、时支标签来源和可判别边界；若无新增区分力，转Q0001直接早期见证底本定位。四P0开放，软件冻结；B1188未核各本待合法影像可达。"
+}
