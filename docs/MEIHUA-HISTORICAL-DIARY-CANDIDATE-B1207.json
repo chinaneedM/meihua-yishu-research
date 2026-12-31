@@ -1,0 +1,95 @@
+{
+  "schema": "MH-MEIHUA-HISTORICAL-DIARY-CANDIDATE-V1",
+  "batch": "B1207",
+  "parent_batch": "B1206",
+  "date": "2027-01-01",
+  "summary": "B1207定向对照B1036/B1037/B1185/B1187/B1163，观梅、牡丹的历日入式而绝对历年、所据历本及独立时地锚不足；后天例的日标签不可直接入式，旧算不重计。新定位熊月之《近代中国读书人的命理世界》董文涣日记线索及其注19《清季洪洞董氏日记六种》（1997），国图公开第三批珍贵古籍名录印96/PDF98目验07881研樵山房日记山西省图书馆稿本。125起为全部相关活动非梅花样本；未获具体梅花占日记原页、历书来源或独立绝对时地锚。新增2来源（研究转述、馆目影像），不增古籍原页、案例、独立史事或效验；官历一般支线维持封存。",
+  "baseline": {
+    "head": "c7a921ba1b394c7fbeccc63c9754ba00ab06ceba",
+    "tree": "40ef5ff7425df92f43230d4613e6e95f494f141c",
+    "ci_run": 53009577616,
+    "ci_conclusion": "success",
+    "r5_startup": "PASS",
+    "sources": 3051,
+    "open_questions": 89
+  },
+  "scope": "返回直接梅花历日证据；旧矩阵定向对照与新私人日记候选的文献定位。",
+  "sources": [
+    {
+      "id": "MH-S-3052",
+      "url": "https://www.aisixiang.com/data/133142.html",
+      "kind": "modern_research",
+      "locator": "L57、235；turn435407view0、turn467175view0",
+      "evidence": "研究报告同治元年至光绪元年存世日记共125起占卜等活动，梅花数为所列多种方法之一；注19定位1997年整理本。没有具体梅花条目、日期、地点、历书或算式。"
+    },
+    {
+      "id": "MH-S-3053",
+      "url": "https://www.nlc.cn/migrated/pcab.nlc.cn/gjml/gjzggj/201412/U020141217513656781431.pdf",
+      "kind": "institutional_catalog",
+      "locator": "PDF98/印96，07881；turn662445view0",
+      "evidence": "官方馆目实见研樵山房日记稿本山西省图书馆藏。原录末端同治十四年十一月三十日与研究纪年表达差异保留；仅目验名录，不是日记原页。"
+    }
+  ],
+  "findings": [
+    {
+      "id": "M1",
+      "evidence": "B1036/B1037/B1185/B1187/B1163既有定向对照；观梅辰年十二月十七日申时、牡丹巳年三月十六日卯时。",
+      "interpretation": "日期数字入式不推出历书来源。B1163同月数重复时同卦仍不能反推同历本；后天占例日支可以仅作叙述标签。",
+      "boundary": "未重新目验这些古籍原页；旧算不重计，不拟定唯一历日政策。"
+    },
+    {
+      "id": "D1",
+      "evidence": "MH-S-3052 L57及注19；MH-S-3053印96。",
+      "interpretation": "具连续纪年、私人记载、可能含梅花活动的真实史料候选；研究转述与馆藏确认各支持不同事实。",
+      "boundary": "未得具体条目、版本卷页或历书绑定，125起不是125个梅花占例；不得以日记日期直接视为占时。题名与纪年异写待原稿校核。"
+    },
+    {
+      "id": "D2",
+      "evidence": "定向检索日记题名、整理本及合法公开阅览；已见书目和引用，未获目标正文。",
+      "interpretation": "下一次只按可定位日记版本取证；若无法取得合法免费文本即封存。",
+      "boundary": "并未穷尽所有馆藏或访问方式，不判永久不可获取。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "prior_audit_and_active_projection",
+      "pass": true
+    },
+    {
+      "id": "registry_id_unique",
+      "pass": true
+    },
+    {
+      "id": "question_links_unique",
+      "pass": true
+    },
+    {
+      "id": "four_p0_open",
+      "pass": true
+    },
+    {
+      "id": "open_question_count_unchanged",
+      "pass": true
+    },
+    {
+      "id": "new_audit_paths_unique",
+      "pass": true
+    }
+  ],
+  "limits": {
+    "new_sources": 2,
+    "new_catalog_pages_viewed": 1,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_textual_lineages": 0,
+    "new_independent_historical_events": 0,
+    "new_independent_historical_measurements": 0,
+    "new_predictive_validation": 0,
+    "q0001": "OPEN",
+    "q0064": "OPEN",
+    "q0065": "OPEN",
+    "q0066": "OPEN",
+    "execution": "用户再次自报单轮触限；历史负荷U。本轮已取精确HEAD R5包；工具回传累积未完整计量，宽字段回传有截断，不声明R6低负荷合格或平台稳定。首次合并提交传输错误，复核main仍为B1206，改为分blob后原子更新分支。"
+  },
+  "next": "B1208：续MH-Q-0066，限一次定向取证董文涣《研樵山房日记》/《清季洪洞董氏日记六种》1997（MH-S-3052/3053），优先免费合法馆藏及影印入口；仅在取得具体梅花条目、卷页与日期时展开，明确事件日/记录日、历书来源与取数法；若仅馆目或转述、无全文则登记访问阻塞并有限封存，不循环泛检，不将125起混作梅花样本。随后转入卦气月令与历月/节月边界的底层候选，先核旧证据及交叉总索引，不重复旧算。0064/0065/0001依既有重开门槛；四P0开放，软件/Schema冻结，完整NEXT历史保留。"
+}
