@@ -1,0 +1,142 @@
+{
+  "schema": "MH-JINGZHE-SUNRISE-MAO-OR-YIN-B1387",
+  "batch": "B1387",
+  "parent_batch": "B1386",
+  "date": "2027-01-01",
+  "summary": "万历本惊蛰作卯正初，四库与集成录文作寅正初。按相邻日入、日出的刻段估算，夜五十一刻容卯而不容寅。立春仍有五小刻未合。",
+  "baseline": {
+    "head": "2aad93bb0c3c4ba6328e7bb4e40e2fa7e7129f19",
+    "tree": "6c600b4ba3eaf0326889f4de4431936f67f0b145",
+    "sources": 3143,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/HALF-A-MARK-AND-THE-SIXTH-DIVISION-B1383.json",
+      "docs/WANLI-PRINT-REPEATS-THE-MARK-B1385.json",
+      "docs/MIDNIGHT-IN-THE-MIDDLE-OF-ZI-B1386.json"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": true,
+    "reviewed": {
+      "MH-S-3143": {
+        "pages": [
+          134
+        ],
+        "scope": "万历本惊蛰卯正初、立春至春分夜刻核读",
+        "receipt": "turn295585124view0 / turn371835602view0"
+      },
+      "MH-S-0887": {
+        "scope": "四库录文寅正初及相邻日入日出",
+        "receipt": "turn980283819view0 L811–823",
+        "image_verified": false
+      },
+      "MH-S-3141": {
+        "scope": "集成所引论时刻惊蛰条同见寅",
+        "receipt": "turn641362057view0 L161–166",
+        "image_verified": false
+      }
+    }
+  },
+  "data": {
+    "blobs": {
+      "docs/HALF-A-MARK-AND-THE-SIXTH-DIVISION-B1383.json": "a9c579c62cfaebc3e75a15a0dc97f521dd0cae2a",
+      "docs/WANLI-PRINT-REPEATS-THE-MARK-B1385.json": "bb3f7e831c9d9d6ff0b14c7770e2674534186ba2",
+      "docs/MIDNIGHT-IN-THE-MIDDLE-OF-ZI-B1386.json": "6a835551c418249cc60f3611b8d1b6754b17d0c8"
+    },
+    "columns": [
+      "条名",
+      "入的日偏移",
+      "出的日偏移",
+      "日入",
+      "日出",
+      "夜刻",
+      "小刻下界",
+      "小刻上界",
+      "夜折小刻",
+      "至界最小差"
+    ],
+    "rows": [
+      [
+        "立春",
+        12,
+        13,
+        "酉初三",
+        "卯正二",
+        55,
+        313,
+        325,
+        330,
+        5
+      ],
+      [
+        "雨水",
+        12,
+        13,
+        "酉初三",
+        "卯正一",
+        53,
+        307,
+        319,
+        318,
+        0
+      ],
+      [
+        "惊蛰万历",
+        12,
+        13,
+        "酉初四",
+        "卯正初",
+        51,
+        300,
+        307,
+        306,
+        0
+      ],
+      [
+        "惊蛰录文",
+        12,
+        13,
+        "酉初四",
+        "寅正初",
+        51,
+        250,
+        257,
+        306,
+        49
+      ],
+      [
+        "春分",
+        13,
+        14,
+        "酉正一",
+        "卯初三",
+        49,
+        281,
+        293,
+        294,
+        1
+      ]
+    ],
+    "assumptions": [
+      "后十二日和十三日同以该节气为起点，春分十三转十四",
+      "各标签解释成区间，保守使用闭包",
+      "另加半大刻为敏感性试算，非原书明载舍入法"
+    ]
+  },
+  "checks": [
+    "实际日序偏移核对",
+    "单独处理初四小刻",
+    "五行比较边界与残差",
+    "半大刻放宽后复核"
+  ],
+  "limits": [
+    "未确定所记夜刻是否指这一夜，也未定位表的观测地与历元。",
+    "仅校录文与一件书影，不能断言寅字始于哪一次传抄。"
+  ],
+  "next": "B1388：用同卷的秋季反向排列作独立检验，保留不在相邻日和缺初正的行，查寅卯差异能否由表内对称解释。四 P0 继续开放，软件冻结。",
+  "question_updates": {
+    "MH-Q-0065": "万历惊蛰卯正初与两录文寅正初相差一时辰。用隔夜刻段容卯不容寅，立春存在残差，表内不能全按同夜等式强配。"
+  }
+}
