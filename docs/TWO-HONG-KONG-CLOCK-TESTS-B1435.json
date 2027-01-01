@@ -1,0 +1,242 @@
+{
+  "schema": "MH-TWO-HONG-KONG-CLOCK-TESTS-B1435",
+  "batch": "B1435",
+  "parent_batch": "B1434",
+  "date": "2027-01-01",
+  "summary": "甲辰正月初二与十九在真实历日均能出现两法同变同互。香港时间19:30与09:30，平太阳时仍同支，视太阳时各退一支，原重合消失。",
+  "baseline": {
+    "head": "f1dfe15f2fbc54ddb967c03f56b0d10ba8db71bd",
+    "tree": "e71c37cde0e642b1c3b2ed59f5f8ee44ddc89dc0",
+    "sources": 3170,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/CALENDAR-WITNESSES-FOR-THE-TWELVE-PAIRS-B1405.json",
+      "docs/WHICH-COMES-FIRST-AT-SPRING-B1407.json",
+      "docs/WHEN-THE-TWO-HEXAGRAMS-TRADE-PLACES-B1408.json",
+      "docs/ONE-NUCLEAR-TRIGRAM-OR-TWO-PHASES-B1434.json",
+      "scripts/check-hong-kong-solar-order-b1407.py"
+    ],
+    "new": 1,
+    "new_page_coverage": 0,
+    "current_image_read": true,
+    "reviewed": {
+      "MH-S-3155": {
+        "receipt": "turn177681736view0",
+        "pages": [
+          1
+        ],
+        "scope": "年度表二月行，甲辰正月初一、初二、十九"
+      }
+    }
+  },
+  "data": {
+    "blobs": {
+      "docs/CALENDAR-WITNESSES-FOR-THE-TWELVE-PAIRS-B1405.json": "e7741149193c173f814b6f55fd5a4a7dd0be6e27",
+      "docs/WHICH-COMES-FIRST-AT-SPRING-B1407.json": "4e2d13dc7ea590582f0f8b305a9574cea9f69a87",
+      "docs/WHEN-THE-TWO-HEXAGRAMS-TRADE-PLACES-B1408.json": "1acb8eccbff990203226132fb04e68ba4ee8de67",
+      "docs/ONE-NUCLEAR-TRIGRAM-OR-TWO-PHASES-B1434.json": "9de5a50e9b4c45fdfa16063f778c7a89f829f715",
+      "scripts/check-hong-kong-solar-order-b1407.py": "187ab4363d9120fe8b48ae296ce1fb78df1986ab"
+    },
+    "location": "香港天文台，东经114°10′27.6″",
+    "matrix": [
+      {
+        "day": "2024-02-11",
+        "q": 8,
+        "object_and_bearing": 8,
+        "almanac_noon": 45480,
+        "noon_residual": 29.855999999999767,
+        "grid": [
+          [
+            15,
+            [
+              69300,
+              67901.84,
+              67049.735
+            ],
+            [
+              11,
+              10,
+              10
+            ]
+          ],
+          [
+            30,
+            [
+              70200,
+              68801.84,
+              67949.732
+            ],
+            [
+              11,
+              11,
+              10
+            ]
+          ],
+          [
+            45,
+            [
+              71100,
+              69701.84,
+              68849.729
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ]
+        ],
+        "earlier": [
+          10,
+          [
+            "临",
+            6
+          ],
+          "损",
+          [
+            "坤",
+            2
+          ],
+          "师"
+        ],
+        "later": [
+          11,
+          [
+            "明夷",
+            1
+          ],
+          "谦",
+          [
+            "坤",
+            3
+          ],
+          "谦"
+        ]
+      },
+      {
+        "day": "2024-02-28",
+        "q": 25,
+        "object_and_bearing": 1,
+        "almanac_noon": 45360,
+        "noon_residual": 2.4130000000004657,
+        "grid": [
+          [
+            15,
+            [
+              33300,
+              31901.84,
+              31140.916
+            ],
+            [
+              6,
+              5,
+              5
+            ]
+          ],
+          [
+            30,
+            [
+              34200,
+              32801.84,
+              32041.028
+            ],
+            [
+              6,
+              6,
+              5
+            ]
+          ],
+          [
+            45,
+            [
+              35100,
+              33701.84,
+              32941.139
+            ],
+            [
+              6,
+              6,
+              6
+            ]
+          ]
+        ],
+        "earlier": [
+          5,
+          [
+            "讼",
+            6
+          ],
+          "困",
+          [
+            "乾",
+            1
+          ],
+          "姤"
+        ],
+        "later": [
+          6,
+          [
+            "遁",
+            1
+          ],
+          "同人",
+          [
+            "乾",
+            2
+          ],
+          "同人"
+        ]
+      }
+    ],
+    "grid_cols": [
+      "民用分",
+      "三种时钟当日秒数",
+      "三种时序"
+    ],
+    "order": [
+      "民用",
+      "平太阳",
+      "视太阳"
+    ],
+    "cast_cols": [
+      "时序",
+      "日期原",
+      "日期变",
+      "物方原",
+      "物方变"
+    ],
+    "noon_residual": "日中天表列分钟代入视太阳钟减12时，单位秒，仅核与分钟表相容。",
+    "calculation": "B1407 clocks 输入距2019-02-04香港零时总秒数，结果各减整日期间秒数。时区UTC+8。"
+  },
+  "checks": [
+    "年表月历日期互核",
+    "日中天表列分钟反代",
+    "两法正推",
+    "六个时刻三钟读数",
+    "两组原互与变互核对"
+  ],
+  "limits": [
+    "两组均为构造题，没有对应的实占或寻回结果。",
+    "视太阳时为近似值。仅用所取地点，未把民用日期替换为另一套朔日。"
+  ],
+  "next": "B1436：扩大到甲辰正月全月，区别只换时支、只换起法与两项同时改动。检验时间误差与起法是否能互相遮蔽。四 P0 继续开放，软件冻结。",
+  "added_sources": [
+    {
+      "id": "MH-S-3171",
+      "title": "香港天文台二零二四年二月月曆",
+      "url": "https://www.hko.gov.hk/tc/gts/astron2024/files/2024cal02.pdf",
+      "kind": "official_astronomical_reference",
+      "access_checked": "2027-01-01",
+      "locator": "turn716024640view0 p1，右上月标、11日及28日日期格、日中天行",
+      "assessment": "甲辰正月初二、十九。日中天12:38及12:36，分钟核对。",
+      "image_verified": true,
+      "access_level": "image",
+      "redistribution": "link_only"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0064": "甲辰两日民用与地方平太阳同支，改视太阳后两法原有同变消失。保留日期、时支与起法三项。"
+  }
+}
