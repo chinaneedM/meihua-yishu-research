@@ -3276,9 +3276,12 @@
     "docs/batches/B1378-INVERTING-A-BODY-AND-A-CHANGED-TRIGRAM.md",
     "scripts/check-inverse-changed-use-b1378.py",
     "docs/FIVE-PAIRS-WITHOUT-THE-BODY-SIDE-B1379.json",
-    "docs/batches/B1379-FIVE-PAIRS-WITHOUT-THE-BODY-SIDE.md"
+    "docs/batches/B1379-FIVE-PAIRS-WITHOUT-THE-BODY-SIDE.md",
+    "docs/RECOVERING-THE-CHART-FROM-THREE-LABELS-B1380.json",
+    "docs/batches/B1380-RECOVERING-THE-CHART-FROM-THREE-LABELS.md",
+    "scripts/check-body-changed-hour-b1380.py"
   ],
-  "next": "体、变用、体互、用互四项俱存但上下遗失，年月日时法尚有五对重合，体必坎或离。加本用仍有三对，保留体位则任一互足够。 B1380：五对之中每对时支都不相交。检验只保留体、变用与时支而删去两互及体位，能否唯一取回年月日时盘，给出不依靠枚举的解释。四 P0 继续开放，软件冻结。",
+  "next": "按年月日时法，体卦、变用和时支序数除四的余数足以唯一反推单动盘，无须体位与两互。任意固定的时支分类至少需要四组。 B1381：检验四组时支的划分是否唯一。穷尽等大与不等大分组，复核与三合支组的形式关系和文献界限。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3364,11 +3367,11 @@
     }
   },
   "last_batch": {
-    "id": "B1379",
-    "kind": "five_pairs_without_the_body_side",
-    "public_audit": "docs/FIVE-PAIRS-WITHOUT-THE-BODY-SIDE-B1379.json",
+    "id": "B1380",
+    "kind": "recovering_the_chart_from_three_labels",
+    "public_audit": "docs/RECOVERING-THE-CHART-FROM-THREE-LABELS-B1380.json",
     "new_sources": 0,
-    "updated_sources": 0,
+    "updated_sources": 1,
     "new_questions": 0,
     "updated_questions": 1,
     "new_rules": 0,
@@ -6985,6 +6988,12 @@
         "audit": "docs/FIVE-PAIRS-WITHOUT-THE-BODY-SIDE-B1379.json",
         "active_sha256": "75df6cc6d070cf42dd8257b7be2499050042051dc95b7d3eb9c4cf399855c393",
         "audit_sha256": "9edfa89aa02313edd6d1bb699e949625766d37eea6442577e38ee558e45ff147"
+      },
+      {
+        "batch": "B1380",
+        "audit": "docs/RECOVERING-THE-CHART-FROM-THREE-LABELS-B1380.json",
+        "active_sha256": "e4b6c658227411aa34ad6e7bb10eb7d8092a2a895f6df8c0ae8f468c000dbc39",
+        "audit_sha256": "aca482e52e1bc08992a53cab98f014e93d819043ae557c6cdf54b85bd3e801d9"
       }
     ]
   },

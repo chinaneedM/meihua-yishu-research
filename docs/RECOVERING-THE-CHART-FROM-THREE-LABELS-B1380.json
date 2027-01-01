@@ -1,0 +1,125 @@
+{
+  "schema": "MH-RECOVERING-THE-CHART-FROM-THREE-LABELS-B1380",
+  "batch": "B1380",
+  "parent_batch": "B1379",
+  "date": "2027-01-01",
+  "summary": "按年月日时法，体卦、变用和时支序数除四的余数足以唯一反推单动盘，无须体位与两互。任意固定的时支分类至少需要四组。",
+  "baseline": {
+    "head": "df35deccc3c9d3bc5a34940c1b23d34a7a2e5b96",
+    "tree": "54814a50fe855a9f74be3899fb0dd14a600e81c3",
+    "sources": 3137,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/DATE-HOUR-HEXAGRAM-DIRECTED-TRANSITIONS-B1194.json",
+      "docs/HENG-CANNOT-PRESERVE-THE-CHANGED-MOUNTAIN-B1377.json",
+      "docs/INVERTING-A-BODY-AND-A-CHANGED-TRIGRAM-B1378.json",
+      "docs/FIVE-PAIRS-WITHOUT-THE-BODY-SIDE-B1379.json",
+      "scripts/check-body-changed-hour-b1380.py",
+      "scripts/check-inverse-changed-use-b1378.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false,
+    "reviewed": {
+      "MH-S-1693": {
+        "scope": "卷一年月日时上下卦与动爻同源的式子",
+        "receipt": "turn764068942view0 L265、398",
+        "image_verified": false
+      }
+    }
+  },
+  "data": {
+    "full": 288,
+    "compressed": 192,
+    "absent": 64,
+    "example": {
+      "9": [
+        [
+          "噬嗑",
+          6
+        ]
+      ],
+      "1": [
+        [
+          "噬嗑",
+          6
+        ]
+      ],
+      "12": [
+        [
+          "复",
+          4
+        ]
+      ],
+      "6": [
+        [
+          "归妹",
+          2
+        ]
+      ],
+      "7": [
+        [
+          "丰",
+          3
+        ]
+      ],
+      "4": [
+        [
+          "复",
+          4
+        ]
+      ]
+    },
+    "blobs": {
+      "docs/DATE-HOUR-HEXAGRAM-DIRECTED-TRANSITIONS-B1194.json": "4493743118be9ef712f48da82e8412340aa83012",
+      "docs/HENG-CANNOT-PRESERVE-THE-CHANGED-MOUNTAIN-B1377.json": "e90922591f3b09b2ee59b6e6f2170777359db634",
+      "docs/INVERTING-A-BODY-AND-A-CHANGED-TRIGRAM-B1378.json": "60af2e5766e11713bc9c95b4589810cf8aff9dd3",
+      "docs/FIVE-PAIRS-WITHOUT-THE-BODY-SIDE-B1379.json": "550a2ee302198fcb7093f18d0e52534ebc23a66c",
+      "scripts/check-body-changed-hour-b1380.py": "16fe483b0e1d667a33c655118cd1125bc58f5a2b",
+      "scripts/check-inverse-changed-use-b1378.py": "83292ae42e5f30aacc606af126411260183e1bc4"
+    },
+    "lookup": {
+      "11": [
+        1,
+        null,
+        5,
+        null
+      ],
+      "01": [
+        1,
+        6,
+        4,
+        null
+      ],
+      "10": [
+        5,
+        null,
+        2,
+        3
+      ],
+      "00": [
+        4,
+        6,
+        2,
+        3
+      ]
+    },
+    "legend": "键为体和变用的卦序奇偶，1奇0偶。列为时序加体序减变用序除四所得余数0至3。例为体震变用震，按时序列盘。"
+  },
+  "checks": [
+    "独立翻爻对照51840项正推",
+    "逐一查256种压缩记录及64空位",
+    "与旧目录192盘逐时一致",
+    "两组观梅条件与四解下界"
+  ],
+  "limits": [
+    "缺的是卦和动爻，不是实际年月日。这里只反推卦盘。",
+    "同余条件适用于书内同总数法。任意时支不一定都能配某一盘。"
+  ],
+  "next": "B1381：检验四组时支的划分是否唯一。穷尽等大与不等大分组，复核与三合支组的形式关系和文献界限。四 P0 继续开放，软件冻结。",
+  "question_updates": {
+    "MH-Q-0037": "仅用体、变用、时支余类可反推年月日时盘。申时兑艮得革初，申时震艮得噬嗑四，无法兼得上震。"
+  }
+}
