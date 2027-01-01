@@ -3279,9 +3279,12 @@
     "docs/batches/B1379-FIVE-PAIRS-WITHOUT-THE-BODY-SIDE.md",
     "docs/RECOVERING-THE-CHART-FROM-THREE-LABELS-B1380.json",
     "docs/batches/B1380-RECOVERING-THE-CHART-FROM-THREE-LABELS.md",
-    "scripts/check-body-changed-hour-b1380.py"
+    "scripts/check-body-changed-hour-b1380.py",
+    "docs/ONLY-ONE-BALANCED-PARTITION-B1381.json",
+    "docs/batches/B1381-ONLY-ONE-BALANCED-PARTITION.md",
+    "scripts/check-hour-partitions-b1381.mjs"
   ],
-  "next": "按年月日时法，体卦、变用和时支序数除四的余数足以唯一反推单动盘，无须体位与两互。任意固定的时支分类至少需要四组。 B1381：检验四组时支的划分是否唯一。穷尽等大与不等大分组，复核与三合支组的形式关系和文献界限。四 P0 继续开放，软件冻结。",
+  "next": "十二时支任分四个非空组，611501种仅两种可配合体和变用还原年月日时盘。限定每组三支，15400种中唯一可行者与三合分组相同。 B1382：核《三命通会》四库录文初之气四刻和《素问》对应文字，区分年支四年轮转、时支分组及刻数端点。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3367,13 +3370,13 @@
     }
   },
   "last_batch": {
-    "id": "B1380",
-    "kind": "recovering_the_chart_from_three_labels",
-    "public_audit": "docs/RECOVERING-THE-CHART-FROM-THREE-LABELS-B1380.json",
+    "id": "B1381",
+    "kind": "only_one_balanced_partition",
+    "public_audit": "docs/ONLY-ONE-BALANCED-PARTITION-B1381.json",
     "new_sources": 0,
-    "updated_sources": 1,
+    "updated_sources": 3,
     "new_questions": 0,
-    "updated_questions": 1,
+    "updated_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
@@ -6994,6 +6997,12 @@
         "audit": "docs/RECOVERING-THE-CHART-FROM-THREE-LABELS-B1380.json",
         "active_sha256": "e4b6c658227411aa34ad6e7bb10eb7d8092a2a895f6df8c0ae8f468c000dbc39",
         "audit_sha256": "aca482e52e1bc08992a53cab98f014e93d819043ae557c6cdf54b85bd3e801d9"
+      },
+      {
+        "batch": "B1381",
+        "audit": "docs/ONLY-ONE-BALANCED-PARTITION-B1381.json",
+        "active_sha256": "a3adf9ea63265865d85cce7dce9cb4d1853021628fd5c3007e4e0e74abaa9ee0",
+        "audit_sha256": "41b1b50367f8a2fa98d04762e8b5cd141608292df3434bb9dda207ef587441cb"
       }
     ]
   },
