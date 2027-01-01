@@ -3036,9 +3036,11 @@
     "scripts/check-same-hour-methods-b1272.py",
     "docs/SAME-HOUR-DIFFERENT-LINES-SAME-DAY-SETS-B1273.json",
     "docs/batches/B1273-SAME-HOUR-DIFFERENT-LINES-SAME-DAY-SETS.md",
-    "scripts/check-ambiguous-hour-targets-b1273.py"
+    "scripts/check-ambiguous-hour-targets-b1273.py",
+    "docs/DAY-AND-DIRECTION-DIFFERENTIATION-B1274.json",
+    "docs/batches/B1274-DAY-AND-DIRECTION-DIFFERENTIATION.md"
   ],
-  "next": "11个日期法目标按时支展开18项，同动3项。异动15项中4项的生、克候选日支在六表内分别相同，节与噬嗑各一、旅两项。解上酉时不在其中。 B1274：检查四组同支异动能否靠原文已有的阶段或结果字段区分。先看体互、用互、变用位置与体用方向，另用本书失物变卦定所在做对照，区分支日、方位和是否寻回。四 P0 继续开放，软件冻结。",
+  "next": "四组同日支异动都保持原体、用、体互、用互相同，变用关系不同。若只按变后动侧定所在，四组方向全异。若任取两侧，四组都剩一个共同方向。 B1275：在同书中校“变卦之方”与“变卦为所在”的用词。查求名职任、失物方位及有明确变卦取象的实例，寻找非重卦且能辨动静侧的方位证据，若无则保留缺口。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3124,11 +3126,11 @@
     }
   },
   "last_batch": {
-    "id": "B1273",
-    "kind": "same_hour_different_lines_same_day_sets",
-    "public_audit": "docs/SAME-HOUR-DIFFERENT-LINES-SAME-DAY-SETS-B1273.json",
+    "id": "B1274",
+    "kind": "day_and_direction_differentiation",
+    "public_audit": "docs/DAY-AND-DIRECTION-DIFFERENTIATION-B1274.json",
     "new_sources": 0,
-    "updated_sources": 0,
+    "updated_sources": 1,
     "new_questions": 0,
     "updated_questions": 1,
     "new_rules": 0,
@@ -3142,7 +3144,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 3,
+    "validation_checks": 4,
     "ci": "Pending verification for this commit."
   },
   "execution_policy": {
@@ -6109,6 +6111,12 @@
         "audit": "docs/SAME-HOUR-DIFFERENT-LINES-SAME-DAY-SETS-B1273.json",
         "active_sha256": "b1bde8112b5560f6d510ac479147fd2678e497a1b54aec65099ae5a0a10b35c5",
         "audit_sha256": "eab3c191da8f5361338213d454a928d360d574a3b621766b1fe87b445ef508ea"
+      },
+      {
+        "batch": "B1274",
+        "audit": "docs/DAY-AND-DIRECTION-DIFFERENTIATION-B1274.json",
+        "active_sha256": "a3507b7b82c358ee8c86da37be8aad325dda34191a4a2a0b05e374a1de2f1afa",
+        "audit_sha256": "f3186b954a8d06b69790f027b035445672cc3fdd314507f6a79728dc3b81d627"
       }
     ]
   },
