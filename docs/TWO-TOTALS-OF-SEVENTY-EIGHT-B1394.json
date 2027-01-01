@@ -1,0 +1,110 @@
+{
+  "schema": "MH-TWO-TOTALS-OF-SEVENTY-EIGHT-B1394",
+  "batch": "B1394",
+  "parent_batch": "B1393",
+  "date": "2027-01-01",
+  "summary": "太玄支数和梅花时序同得七十八，但按六律六吕分开恰好互换。只留律吕两和与三合四和，六对配数仍有108种解。",
+  "baseline": {
+    "head": "09121eed5b4bd2b5f20ad84f0993aae1ada29049",
+    "tree": "411dc98af9836bff44146b8e5b8e2a69ea492fb3",
+    "sources": 3145,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/NAYIN-FOUR-ALGORITHM-CROSSCHECK-B746.json",
+      "docs/ONLY-ONE-BALANCED-PARTITION-B1381.json",
+      "docs/WHEN-THE-WRONG-HOUR-NUMBER-STILL-FITS-B1393.json"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false,
+    "reviewed": {
+      "MH-S-1724": {
+        "scope": "玄数十一中的律、吕分总及干支赋数",
+        "receipt": "turn821688993view0 L14–17",
+        "image_verified": false
+      },
+      "MH-S-1263": {
+        "scope": "律呂名称与支位，子位另核三正",
+        "receipt": "turn715212177view0 L120、123",
+        "image_verified": false
+      },
+      "MH-S-1693": {
+        "scope": "子一至亥十二及声音占例的闻声计数",
+        "receipt": "turn764068942view0 L265、277",
+        "image_verified": false
+      }
+    }
+  },
+  "data": {
+    "blobs": {
+      "docs/NAYIN-FOUR-ALGORITHM-CROSSCHECK-B746.json": "59b909d52aedfddbba0de479ef1c84b0a2133a4c",
+      "docs/ONLY-ONE-BALANCED-PARTITION-B1381.json": "216d3ccf4902ead6bce88ddf701185d73742b07d",
+      "docs/WHEN-THE-WRONG-HOUR-NUMBER-STILL-FITS-B1393.json": "ba18b107c2cb1560c9c6e885e66fd3f66149d54d"
+    },
+    "names": [
+      "总",
+      "子寅辰午申戌",
+      "丑卯巳未酉亥",
+      "子辰申",
+      "丑巳酉",
+      "寅午戌",
+      "卯未亥"
+    ],
+    "ordinal": [
+      78,
+      36,
+      42,
+      15,
+      18,
+      21,
+      24
+    ],
+    "taixuan": [
+      78,
+      42,
+      36,
+      21,
+      18,
+      21,
+      18
+    ],
+    "permutation_counts": [
+      720,
+      108,
+      108,
+      36,
+      1
+    ],
+    "odd_index_sets": [
+      [
+        4,
+        8,
+        9
+      ],
+      [
+        5,
+        7,
+        9
+      ],
+      [
+        6,
+        7,
+        8
+      ]
+    ],
+    "controls": "每对对冲支同数，4至9不重复分配给六对。交错奇偶及顺序递减为附加条件。"
+  },
+  "checks": [
+    "十二数总和",
+    "汉志六律六吕支位分算",
+    "模四四组和",
+    "六对720种赋值逐一验算"
+  ],
+  "limits": [
+    "只比较数值信息，不把时序数认作音高、律长或音频。",
+    "分组、奇偶和单调条件分列，不用于推定起源。"
+  ],
+  "next": "B1395：回读梅花声音占例、听声音占和一声五声原例，核“数声”是计次数、辨声类还是取字音，追查是否明用律吕配数。四 P0 继续开放，软件冻结。"
+}
