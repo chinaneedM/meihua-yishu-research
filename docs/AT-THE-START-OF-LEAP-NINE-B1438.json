@@ -1,0 +1,180 @@
+{
+  "schema": "MH-AT-THE-START-OF-LEAP-NINE-B1438",
+  "batch": "B1438",
+  "parent_batch": "B1437",
+  "date": "2027-01-01",
+  "summary": "甲午九月三十入闰九月，亥取节四，子初递日、闰仍取九则履上，二者同变兑。子不递日得蹇五。香港23:15民用与真太阳同为子，平太阳尚亥。",
+  "baseline": {
+    "head": "183678c6e7b9ee194e31d364d07696952dd00fe9",
+    "tree": "7d0eebc0aeb672160a51f580954e6967512fc7b5",
+    "sources": 3171,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/LEAP-MONTH-AND-SEASON-COMMENTARIES-B965.json",
+      "docs/THE-NEW-MOON-DAY-AND-THE-INSTANT-OF-CONJUNCTION-B1110.json",
+      "docs/MIDNIGHT-IN-THE-MIDDLE-OF-ZI-B1386.json",
+      "docs/TWO-HONG-KONG-CLOCK-TESTS-B1435.json",
+      "docs/ADJACENT-HOURS-AND-A-COMMON-CHANGE-B1437.json",
+      "scripts/check-hong-kong-solar-order-b1407.py"
+    ],
+    "new": 1,
+    "new_page_coverage": 0,
+    "current_image_read": true,
+    "reviewed": {
+      "MH-S-3146": {
+        "receipt": "turn659174767view0 P0 L335–364、448",
+        "image_verified": false,
+        "scope": "甲午九月三十接闰九月初一，交叉月历"
+      }
+    }
+  },
+  "data": {
+    "blobs": {
+      "docs/LEAP-MONTH-AND-SEASON-COMMENTARIES-B965.json": "40f8214e06c88489ef09ea5070fafc00d9d4798a",
+      "docs/THE-NEW-MOON-DAY-AND-THE-INSTANT-OF-CONJUNCTION-B1110.json": "b87a500cb9baa59e60b716695fe56e5d27155540",
+      "docs/MIDNIGHT-IN-THE-MIDDLE-OF-ZI-B1386.json": "6a835551c418249cc60f3611b8d1b6754b17d0c8",
+      "docs/TWO-HONG-KONG-CLOCK-TESTS-B1435.json": "01d0c7fb5448c0ef2ee351bfb031505827267f6c",
+      "docs/ADJACENT-HOURS-AND-A-COMMON-CHANGE-B1437.json": "ff28a1fceeb6da82df29eccf31fc16669955156c",
+      "scripts/check-hong-kong-solar-order-b1407.py": "187ab4363d9120fe8b48ae296ce1fb78df1986ab"
+    },
+    "date": "2014-10-23",
+    "grid": [
+      [
+        3,
+        [
+          82980,
+          81581.84,
+          82522.645
+        ],
+        [
+          1,
+          12,
+          12
+        ]
+      ],
+      [
+        15,
+        [
+          83700,
+          82301.84,
+          83242.714
+        ],
+        [
+          1,
+          12,
+          1
+        ]
+      ],
+      [
+        30,
+        [
+          84600,
+          83201.84,
+          84142.799
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    ],
+    "grid_cols": [
+      "23时后分钟",
+      "民用平太阳视太阳秒数",
+      "各自时数"
+    ],
+    "cases": [
+      [
+        9,
+        30,
+        12,
+        46,
+        58,
+        "节",
+        4,
+        "兑"
+      ],
+      [
+        9,
+        30,
+        1,
+        46,
+        47,
+        "蹇",
+        5,
+        "谦"
+      ],
+      [
+        9,
+        1,
+        1,
+        17,
+        18,
+        "履",
+        6,
+        "兑"
+      ],
+      [
+        10,
+        1,
+        1,
+        18,
+        19,
+        "革",
+        1,
+        "咸"
+      ]
+    ],
+    "cols": [
+      "月数",
+      "日数",
+      "时数",
+      "年月日",
+      "全总",
+      "本",
+      "动",
+      "变"
+    ],
+    "events": {
+      "日中天": "23日 12:08",
+      "霜降": "23日 19:57",
+      "朔": "24日 05:57",
+      "月首": "24日闰九月初一"
+    },
+    "location": "香港天文台，东经114°10′27.6″",
+    "warning": "子初换日与闰月取数为独立假设。年表只给日期对照，不授权改写时辰。"
+  },
+  "checks": [
+    "甲午年表与十月月历",
+    "日期差负二十九回代",
+    "四盘可逆核验",
+    "三钟各三时刻",
+    "日中天分钟反核"
+  ],
+  "limits": [
+    "三种读时均在同一地点同一瞬间比较。三分钟样点作近似模型演示，不作秒级校定。",
+    "不把日本注本的闰月读法推定为所有梅花传本定例，也不从官方历表推导子初换日。"
+  ],
+  "next": "B1439：固定同一闰月交界，把子正换历日、子初换取数日、实际合朔三者分开。测试同为子时但各钟未同时过零的情形。四 P0 继续开放，软件冻结。",
+  "added_sources": [
+    {
+      "id": "MH-S-3172",
+      "title": "香港天文台二零一四年十月月历",
+      "url": "https://www.hko.gov.hk/tc/gts/astron2014/files/2014cal10.pdf",
+      "kind": "official_astronomical_reference",
+      "access_checked": "2027-01-01",
+      "locator": "turn942427798view0 p1，10月23与24日格、右栏月相节气、右上甲午年月",
+      "assessment": "九月大与闰九月小。霜降、新月分日，日期格与天文时刻分别抄记。",
+      "image_verified": true,
+      "access_level": "image",
+      "redistribution": "link_only"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0064": "甲午闰九月交界的同变不同日条件。",
+    "MH-Q-0066": "月历明确九月三十、闰九月初一及合朔时刻。取数提前一日仅是假设。"
+  }
+}

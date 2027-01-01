@@ -3401,9 +3401,11 @@
     "docs/batches/B1436-WHEN-METHOD-AND-CLOCK-OFFSET-EACH-OTHER.md",
     "scripts/check-lunar-month-clocks-b1436.py",
     "docs/ADJACENT-HOURS-AND-A-COMMON-CHANGE-B1437.json",
-    "docs/batches/B1437-ADJACENT-HOURS-AND-A-COMMON-CHANGE.md"
+    "docs/batches/B1437-ADJACENT-HOURS-AND-A-COMMON-CHANGE.md",
+    "docs/AT-THE-START-OF-LEAP-NINE-B1438.json",
+    "docs/batches/B1438-AT-THE-START-OF-LEAP-NINE.md"
   ],
-  "next": "同日时数增一，变卦相同当且仅当新总数除十二余三。甲辰正月319个时刻有27例。亥入子需另算，同日与换日结果不同。 B1438：核2014年甲午闰九月前一夜，查闰从本月、子初或子正换日、地方两种太阳钟交互影响。四 P0 继续开放，软件冻结。",
+  "next": "甲午九月三十入闰九月，亥取节四，子初递日、闰仍取九则履上，二者同变兑。子不递日得蹇五。香港23:15民用与真太阳同为子，平太阳尚亥。 B1439：固定同一闰月交界，把子正换历日、子初换取数日、实际合朔三者分开。测试同为子时但各钟未同时过零的情形。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3489,25 +3491,25 @@
     }
   },
   "last_batch": {
-    "id": "B1437",
-    "kind": "adjacent_hours_and_a_common_change",
-    "public_audit": "docs/ADJACENT-HOURS-AND-A-COMMON-CHANGE-B1437.json",
-    "new_sources": 0,
-    "updated_sources": 0,
+    "id": "B1438",
+    "kind": "at_the_start_of_leap_nine",
+    "public_audit": "docs/AT-THE-START-OF-LEAP-NINE-B1438.json",
+    "new_sources": 1,
+    "updated_sources": 1,
     "new_questions": 0,
-    "updated_questions": 1,
+    "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 3171,
+    "source_count_after": 3172,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 4,
+    "validation_checks": 5,
     "ci": "Pending verification for this commit."
   },
   "execution_policy": {
@@ -7458,6 +7460,12 @@
         "audit": "docs/ADJACENT-HOURS-AND-A-COMMON-CHANGE-B1437.json",
         "active_sha256": "73ad4a46f25a3c2aa7b588f02bd0da1360f14b239da420ad8daa2d7fec8d5fff",
         "audit_sha256": "ee94cbdde0c25f1e69dfdbe1344c8a4251fed7fa124a6caaec471527c1c241a1"
+      },
+      {
+        "batch": "B1438",
+        "audit": "docs/AT-THE-START-OF-LEAP-NINE-B1438.json",
+        "active_sha256": "5224cd396546d48380ed993667a4f1e62e38090cecc4d69d6b361998568245bd",
+        "audit_sha256": "7e8c7986e040a93f4a009a120f9e57055aa08269db76e7aaed2f8872c44ae67f"
       }
     ]
   },
