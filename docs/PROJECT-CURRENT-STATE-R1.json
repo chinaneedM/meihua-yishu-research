@@ -3390,9 +3390,11 @@
     "docs/batches/B1431-SAME-DESTINATION-DIFFERENT-RECOVERY-WORDS.md",
     "docs/WHEN-THE-HOUR-CANNOT-RECOVER-THE-RELATION-B1432.json",
     "docs/batches/B1432-WHEN-THE-HOUR-CANNOT-RECOVER-THE-RELATION.md",
-    "scripts/check-recovery-relations-b1432.py"
+    "scripts/check-recovery-relations-b1432.py",
+    "docs/UNRECORDED-METHOD-AND-RECOVERY-B1433.json",
+    "docs/batches/B1433-UNRECORDED-METHOD-AND-RECOVERY.md"
   ],
-  "next": "物方起卦的704种变卦、动侧、时支记录有64种二解，原关系全部异类。16组难见对易寻。年月日时法288种记录均可定盘。 B1433：若起法也漏记，核对两法合并会不会有同一条记录留下三个答案，给出不靠穷举的检验。四 P0 继续开放，软件冻结。",
+  "next": "起法未知时863种记录中145种二解。新增81种两法单独可定、合并分歧。五关系两两均能相遇，无三解。 B1434：复查上互、下互哪一项足以消掉145组二解。试验互的五行、互序和乾坤取变互的影响，找出更省笔墨的记法。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3478,9 +3480,9 @@
     }
   },
   "last_batch": {
-    "id": "B1432",
-    "kind": "when_the_hour_cannot_recover_the_relation",
-    "public_audit": "docs/WHEN-THE-HOUR-CANNOT-RECOVER-THE-RELATION-B1432.json",
+    "id": "B1433",
+    "kind": "unrecorded_method_and_recovery",
+    "public_audit": "docs/UNRECORDED-METHOD-AND-RECOVERY-B1433.json",
     "new_sources": 0,
     "updated_sources": 0,
     "new_questions": 0,
@@ -7417,6 +7419,12 @@
         "audit": "docs/WHEN-THE-HOUR-CANNOT-RECOVER-THE-RELATION-B1432.json",
         "active_sha256": "a2b3ba9d346c41bfc9d8db3d5ccef46e006f1bc71b73dd908a824eda3d7956c3",
         "audit_sha256": "9a65fe8eb2a194af1fde8366fe1b60a9ed5450f17900ccc0782d10172a6ba187"
+      },
+      {
+        "batch": "B1433",
+        "audit": "docs/UNRECORDED-METHOD-AND-RECOVERY-B1433.json",
+        "active_sha256": "71657a4ae04ef7b75e4f83f494de35e02bbddda7ae2aa805a9c0253becf8044b",
+        "audit_sha256": "8b0a5ce23ece664a0b49c66921b14d1375f7390eeede22324ce7b1e0b833f78a"
       }
     ]
   },
