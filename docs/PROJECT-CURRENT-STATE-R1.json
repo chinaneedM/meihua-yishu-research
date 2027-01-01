@@ -3396,9 +3396,12 @@
     "docs/ONE-NUCLEAR-TRIGRAM-OR-TWO-PHASES-B1434.json",
     "docs/batches/B1434-ONE-NUCLEAR-TRIGRAM-OR-TWO-PHASES.md",
     "docs/TWO-HONG-KONG-CLOCK-TESTS-B1435.json",
-    "docs/batches/B1435-TWO-HONG-KONG-CLOCK-TESTS.md"
+    "docs/batches/B1435-TWO-HONG-KONG-CLOCK-TESTS.md",
+    "docs/WHEN-METHOD-AND-CLOCK-OFFSET-EACH-OTHER-B1436.json",
+    "docs/batches/B1436-WHEN-METHOD-AND-CLOCK-OFFSET-EACH-OTHER.md",
+    "scripts/check-lunar-month-clocks-b1436.py"
   ],
-  "next": "甲辰正月初二与十九在真实历日均能出现两法同变同互。香港时间19:30与09:30，平太阳时仍同支，视太阳时各退一支，原重合消失。 B1436：扩大到甲辰正月全月，区别只换时支、只换起法与两项同时改动。检验时间误差与起法是否能互相遮蔽。四 P0 继续开放，软件冻结。",
+  "next": "甲辰正月香港319个指定时刻各配64组物方。起法与时钟同时换有105组仍同本同动，其中14组连原总都一样。 B1437：解释只改时支、年月日不变时，何以下卦与动爻都改了，变卦却能相同。去掉64次物方重复，再查亥子交界。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3484,11 +3487,11 @@
     }
   },
   "last_batch": {
-    "id": "B1435",
-    "kind": "two_hong_kong_clock_tests",
-    "public_audit": "docs/TWO-HONG-KONG-CLOCK-TESTS-B1435.json",
-    "new_sources": 1,
-    "updated_sources": 1,
+    "id": "B1436",
+    "kind": "when_method_and_clock_offset_each_other",
+    "public_audit": "docs/WHEN-METHOD-AND-CLOCK-OFFSET-EACH-OTHER-B1436.json",
+    "new_sources": 0,
+    "updated_sources": 2,
     "new_questions": 0,
     "updated_questions": 1,
     "new_rules": 0,
@@ -7441,6 +7444,12 @@
         "audit": "docs/TWO-HONG-KONG-CLOCK-TESTS-B1435.json",
         "active_sha256": "9749856ab700644030832fad23b68e3a004a669d82a39350b8e607b0449b2566",
         "audit_sha256": "d30eaa202c06ac231bfb24302f4ee7d631b484b87e56250615db995f2dd1f144"
+      },
+      {
+        "batch": "B1436",
+        "audit": "docs/WHEN-METHOD-AND-CLOCK-OFFSET-EACH-OTHER-B1436.json",
+        "active_sha256": "6d83a44f06ad10ced08ffcbcbdd130e7123ff20699ec223dc0685adc38c55d9b",
+        "audit_sha256": "de9fe450544e1db79ef558537e3d6e1a06c7ea8d39b75e23460072742517d762"
       }
     ]
   },
