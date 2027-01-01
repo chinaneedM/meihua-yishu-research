@@ -1,0 +1,107 @@
+{
+  "schema": "MH-LOST-OBJECT-RULING-DAY-B1239",
+  "batch": "B1239",
+  "parent_batch": "B1238",
+  "date": "2027-01-01",
+  "summary": "谚解失物注指用卦，出行注另指变卦。兑时序支栏取酉，兑应期例取申酉。即使另定甲子起向前顺数，首次符合也相差一天。",
+  "baseline": {
+    "head": "d5c636d50f92f96c55e128a849227a4773c96f21",
+    "tree": "e54fb08ce134964146e8b2401e1b9d249ee50934",
+    "sources": 3067,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/LOST-OBJECT-SEARCH-DAY-AND-PLACE-B985.json",
+      "docs/LOST-OBJECT-DAY-DIRECTION-AND-REVERSIBILITY-B987.json",
+      "docs/SUBJECTS-AND-LETTER-INQUIRY-B1065.json",
+      "docs/WAITING-TRAVELLER-AND-MULTIPLICITY-B1066.json",
+      "docs/SEARCH-DAY-KANA-AND-WITNESS-CORRECTION-B1238.json"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false
+  },
+  "data": {
+    "source_blobs": {
+      "docs/LOST-OBJECT-SEARCH-DAY-AND-PLACE-B985.json": "d8fc6a56e5c5ecefa997d88c122ec54a9b9fd8c3",
+      "docs/LOST-OBJECT-DAY-DIRECTION-AND-REVERSIBILITY-B987.json": "a3258ec5a3879444c12c079bd08600aa19e3c0fc",
+      "docs/SUBJECTS-AND-LETTER-INQUIRY-B1065.json": "9e8ac78d4dd3305812e684c4300704e4969b104f",
+      "docs/WAITING-TRAVELLER-AND-MULTIPLICITY-B1066.json": "c644af6724a4458c9b2856554c54102c56d9977d",
+      "docs/SEARCH-DAY-KANA-AND-WITNESS-CORRECTION-B1238.json": "27b8d549b36f76689c43d36b8bc822d22232111c"
+    },
+    "T": "MH-S-0280 东北大学谚解，T为既有图序，R右L左",
+    "target": [
+      "又コヽニ其失タル日ヲ不問",
+      "又尋子出ス日ヲ考ルコト",
+      "用卦ノ主ドル日ト",
+      "知ル也故アル哉"
+    ],
+    "comparisons": {
+      "T124R": "兌應於申酉月日時",
+      "T124L": "兌ハ金ナリ申酉モ金ナリ",
+      "T153R": [
+        "秋八月",
+        "酉年月日時",
+        "金年月日時",
+        "二四九數月日"
+      ],
+      "T180L–181R": "即看何卦為用相前章八卦類占時序決之",
+      "T201R": "用卦ノ主ドル日ト"
+    },
+    "controls": {
+      "T181L": "B1065旧校读概述为乾举戌亥日与子刻。",
+      "T192L–193L": "B1066出行注，出发日吉凶看变卦时序。"
+    },
+    "model": "仅截支名作日支过滤，不合并时、月、季、数、天干。六十日自甲子逐次进一干一支。",
+    "candidates": {
+      "T181L乾例": [
+        "甲戌",
+        "乙亥",
+        "丙戌",
+        "丁亥",
+        "戊戌",
+        "己亥",
+        "庚戌",
+        "辛亥",
+        "壬戌",
+        "癸亥"
+      ],
+      "T124R兑应期": [
+        "壬申",
+        "癸酉",
+        "甲申",
+        "乙酉",
+        "丙申",
+        "丁酉",
+        "戊申",
+        "己酉",
+        "庚申",
+        "辛酉"
+      ],
+      "T153R兑时序支栏": [
+        "癸酉",
+        "乙酉",
+        "丁酉",
+        "己酉",
+        "辛酉"
+      ]
+    },
+    "first_from_jiazi_inclusive": {
+      "T181L乾例": "甲戌",
+      "T124R兑应期": "壬申",
+      "T153R兑时序支栏": "癸酉"
+    }
+  },
+  "checks": [
+    "逐项核T201R与B987所引同串。",
+    "核T180–181用卦和T192–193变卦的题别。",
+    "六十干支互异，戌亥、申酉、酉分别留10、10、5日。",
+    "固定起点与首日规则，仅换所据条文，兑得壬申或癸酉。"
+  ],
+  "limits": [
+    "仅复核已有释读，未重验201右及同版假名。",
+    "干支轮为检验选择是否唯一的构造例，不复原历史求占或裁定预测效果。"
+  ],
+  "next": "B1240：将B968评注八卦时序的支名与B959各册逐卦核对，区分栏目、举例及异文。检验“先取时序即可唯一”在哪些卦失败，尤其核巽的午未。四 P0 继续开放，软件冻结。"
+}
