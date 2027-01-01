@@ -1,0 +1,120 @@
+{
+  "schema": "MH-STEM-DAYS-AND-BEARINGS-ARE-DIFFERENT-LOOKUPS-B1471",
+  "batch": "B1471",
+  "parent_batch": "B1470",
+  "date": "2027-01-01",
+  "summary": "胡氏以干日配卦，四个端点若按二十四方给干名定位，均与相应卦位不同。梅花卷一同方向配两干，单有东西也选不出甲庚。",
+  "baseline": {
+    "head": "a638de4424fb5ff4526522db7025bceeebba9039",
+    "tree": "04698717db74b61ef326d37aa19dead4d914b877",
+    "sources": 3194,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/DIRECTION-PARTITION-SCOPE-B117.json",
+      "docs/WHICH-DAY-IS-THREE-DAYS-AWAY-B1467.json",
+      "docs/READING-HU-BINGWEN-ON-TWO-TRIGRAM-CIRCLES-B1470.json"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false,
+    "reviewed": {
+      "MH-S-0021": {
+        "locator": "天文训124、132–133行，五方和斗指次序",
+        "view": "turn935998645view0",
+        "image_verified": false
+      },
+      "MH-S-0186": {
+        "locator": "二十四方位第8行，八组三位",
+        "view": "turn931238274view0",
+        "image_verified": false
+      },
+      "MH-S-1693": {
+        "locator": "卷一209、392、549、582、727、764行",
+        "view": "turn764068942view0",
+        "image_verified": false
+      },
+      "MH-S-0007": {
+        "locator": "定应期，卦气与后天之位第31行，已巳另核",
+        "view": "turn270131327view0",
+        "image_verified": false
+      }
+    }
+  },
+  "data": {
+    "stems": "甲乙丙丁戊己庚辛壬癸",
+    "bands": [
+      "壬子癸",
+      "丑艮寅",
+      "甲卯乙",
+      "辰巽巳",
+      "丙午丁",
+      "未坤申",
+      "庚酉辛",
+      "戌乾亥"
+    ],
+    "order": "先甲、后甲、先庚、后庚",
+    "days": "辛丁丁癸",
+    "group_by_stem": [
+      "西",
+      "南",
+      "南",
+      "北"
+    ],
+    "group_by_diagram": [
+      "西北",
+      "西南",
+      "东南",
+      "东北"
+    ],
+    "three_slots_in_24": "丑辰未戌",
+    "if_only_east_west": [
+      [
+        "甲",
+        "庚",
+        "辛丁",
+        "丁癸"
+      ],
+      [
+        "甲",
+        "辛",
+        "辛丁",
+        "戊甲"
+      ],
+      [
+        "乙",
+        "庚",
+        "壬戊",
+        "丁癸"
+      ],
+      [
+        "乙",
+        "辛",
+        "壬戊",
+        "戊甲"
+      ]
+    ],
+    "distinction": "淮南子用四维，星历考原分隅列卦。未把两书相同次序视为直接传承。",
+    "blobs": {
+      "docs/DIRECTION-PARTITION-SCOPE-B117.json": "b1cf9bd3901ec815068a516ca869c7f660809cc9",
+      "docs/WHICH-DAY-IS-THREE-DAYS-AWAY-B1467.json": "88e0df2455ce3993bde85c59f73251db86f539aa",
+      "docs/READING-HU-BINGWEN-ON-TWO-TRIGRAM-CIRCLES-B1470.json": "c9f6c5f30d93e7f5ba68d237b6d0daf0b813164f"
+    }
+  },
+  "checks": [
+    "对读五方配干与斗指列次",
+    "核二十四位分组",
+    "枚举东西两干各二",
+    "重算十干与二十四位的前后三步",
+    "四处对比方道与日名"
+  ],
+  "limits": [
+    "用另一套定位规则作检验。未认定《星历考原》是胡氏所据，未给八方划现代角界。"
+  ],
+  "next": "B1472：回季本《梅花数》“乾兑庚辛申酉，乾又戌亥”和“震巽甲乙寅卯，巽又辰巳”。先核书影中又、位、巳字，再与万物属类时序和方道逐项对读。四 P0 继续开放，软件冻结。",
+  "question_updates": {
+    "MH-Q-0019": "以十干、卦图、二十四位分别验四端。干日与卦象配合不保证同方。",
+    "MH-Q-0067": "季本应期段首组庚辛申酉与乾又戌亥跨三个方位组，不宜一律据方道释时序。"
+  }
+}
