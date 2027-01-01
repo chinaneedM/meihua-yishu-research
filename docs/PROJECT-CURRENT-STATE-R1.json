@@ -3403,9 +3403,11 @@
     "docs/ADJACENT-HOURS-AND-A-COMMON-CHANGE-B1437.json",
     "docs/batches/B1437-ADJACENT-HOURS-AND-A-COMMON-CHANGE.md",
     "docs/AT-THE-START-OF-LEAP-NINE-B1438.json",
-    "docs/batches/B1438-AT-THE-START-OF-LEAP-NINE.md"
+    "docs/batches/B1438-AT-THE-START-OF-LEAP-NINE.md",
+    "docs/MIDNIGHT-BEFORE-THE-NEW-MOON-B1439.json",
+    "docs/batches/B1439-MIDNIGHT-BEFORE-THE-NEW-MOON.md"
   ],
-  "next": "甲午九月三十入闰九月，亥取节四，子初递日、闰仍取九则履上，二者同变兑。子不递日得蹇五。香港23:15民用与真太阳同为子，平太阳尚亥。 B1439：固定同一闰月交界，把子正换历日、子初换取数日、实际合朔三者分开。测试同为子时但各钟未同时过零的情形。四 P0 继续开放，软件冻结。",
+  "next": "闰九月初一香港00:15三钟均子。各自过零才递日，地方平太阳用三十日得蹇五，另两钟取初一得履上。固定香港日期则三者同盘。 B1440：把亥子、零点及子丑前后的九个时刻做成可核的对照题。计算至少保留哪几条记录能区分各套钟表与递日读法。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3491,13 +3493,13 @@
     }
   },
   "last_batch": {
-    "id": "B1438",
-    "kind": "at_the_start_of_leap_nine",
-    "public_audit": "docs/AT-THE-START-OF-LEAP-NINE-B1438.json",
-    "new_sources": 1,
-    "updated_sources": 1,
+    "id": "B1439",
+    "kind": "midnight_before_the_new_moon",
+    "public_audit": "docs/MIDNIGHT-BEFORE-THE-NEW-MOON-B1439.json",
+    "new_sources": 0,
+    "updated_sources": 0,
     "new_questions": 0,
-    "updated_questions": 2,
+    "updated_questions": 1,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
@@ -3509,7 +3511,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 5,
+    "validation_checks": 4,
     "ci": "Pending verification for this commit."
   },
   "execution_policy": {
@@ -7466,6 +7468,12 @@
         "audit": "docs/AT-THE-START-OF-LEAP-NINE-B1438.json",
         "active_sha256": "5224cd396546d48380ed993667a4f1e62e38090cecc4d69d6b361998568245bd",
         "audit_sha256": "7e8c7986e040a93f4a009a120f9e57055aa08269db76e7aaed2f8872c44ae67f"
+      },
+      {
+        "batch": "B1439",
+        "audit": "docs/MIDNIGHT-BEFORE-THE-NEW-MOON-B1439.json",
+        "active_sha256": "c09126151e5a5edf7b462d489da1933c1c7f4d0cfc1fc7cb1de2cad7d88267de",
+        "audit_sha256": "55c57de5905b0ed0fb930812dc6b93aa8df909336410021488d2fdddef34cc1e"
       }
     ]
   },
