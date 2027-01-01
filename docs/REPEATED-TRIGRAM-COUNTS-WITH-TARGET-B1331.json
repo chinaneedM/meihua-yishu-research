@@ -1,0 +1,236 @@
+{
+  "schema": "MH-REPEATED-TRIGRAM-COUNTS-WITH-TARGET-B1331",
+  "batch": "B1331",
+  "parent_batch": "B1330",
+  "date": "2027-01-01",
+  "summary": "384盘留六卦计数、变卦上下、静体仍有四对同记，分别变乾、坤、坎、离。只去静体共八对。逐列统计证明，同变卦而计数相同的两动位只能是三和四。",
+  "baseline": {
+    "head": "383f8ea20a3c86ff6221fdae25610537fea0960c",
+    "tree": "9ac65d97061e28410d43db440ff621c1c512ed64",
+    "sources": 3098,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/QIAN-STATIC-SIDE-COUNTS-B1282.json",
+      "docs/HOUSE-SUM-INVERSE-B1291.json",
+      "docs/REVERSED-TRIGRAM-POSITIONS-B1306.json",
+      "docs/PAIR-IDENTIFICATION-AND-NEGATIVE-CONTROLS-B1317.json",
+      "docs/CHICKEN-AND-LU-MATCHED-DIAGRAMS-B1330.json",
+      "scripts/check-matched-positions-b1331.py",
+      "scripts/check-house-conditions-b1286.py",
+      "scripts/check-qian-static-b1282.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false
+  },
+  "data": {
+    "blobs": {
+      "docs/QIAN-STATIC-SIDE-COUNTS-B1282.json": "48be83d74bac1a2d094dab0cc350ac0c4e3e4738",
+      "docs/HOUSE-SUM-INVERSE-B1291.json": "416d6cfa73b75eb1972f82279f8f655243a10270",
+      "docs/REVERSED-TRIGRAM-POSITIONS-B1306.json": "a7433010ac8360bc28a9fbd38d6f444104c3c21c",
+      "docs/PAIR-IDENTIFICATION-AND-NEGATIVE-CONTROLS-B1317.json": "b9f5c756e13eddd5aa07e3e379e846b838c49378",
+      "docs/CHICKEN-AND-LU-MATCHED-DIAGRAMS-B1330.json": "785cf0a50032d18ba490306935c8bd935743e372",
+      "scripts/check-matched-positions-b1331.py": "f38d01d0dba643fc324a31dcaf713c64fa5b8f35",
+      "scripts/check-house-conditions-b1286.py": "ea05a18aba283f81defd694d20b25290e5b47740",
+      "scripts/check-qian-static-b1282.py": "2817c6a252fa4b74be9fcb3556af5912aa1eed61"
+    },
+    "results": {
+      "hist": {
+        "00": {
+          "1": 184,
+          "2": 52,
+          "3": 24,
+          "4": 6
+        },
+        "01": {
+          "1": 368,
+          "2": 8
+        },
+        "10": {
+          "1": 196,
+          "2": 46,
+          "3": 24,
+          "4": 6
+        },
+        "11": {
+          "1": 376,
+          "2": 4
+        }
+      },
+      "reverse_checks": 960,
+      "signature": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "pairs": [
+        [
+          "坤",
+          "000000",
+          [
+            [
+              "谦",
+              3
+            ],
+            [
+              "豫",
+              4
+            ]
+          ],
+          true
+        ],
+        [
+          "小过",
+          "001100",
+          [
+            [
+              "谦",
+              4
+            ],
+            [
+              "豫",
+              3
+            ]
+          ],
+          false
+        ],
+        [
+          "坎",
+          "010010",
+          [
+            [
+              "井",
+              3
+            ],
+            [
+              "困",
+              4
+            ]
+          ],
+          true
+        ],
+        [
+          "大过",
+          "011110",
+          [
+            [
+              "井",
+              4
+            ],
+            [
+              "困",
+              3
+            ]
+          ],
+          false
+        ],
+        [
+          "颐",
+          "100001",
+          [
+            [
+              "噬嗑",
+              4
+            ],
+            [
+              "贲",
+              3
+            ]
+          ],
+          false
+        ],
+        [
+          "离",
+          "101101",
+          [
+            [
+              "噬嗑",
+              3
+            ],
+            [
+              "贲",
+              4
+            ]
+          ],
+          true
+        ],
+        [
+          "中孚",
+          "110011",
+          [
+            [
+              "小畜",
+              3
+            ],
+            [
+              "履",
+              4
+            ]
+          ],
+          false
+        ],
+        [
+          "乾",
+          "111111",
+          [
+            [
+              "小畜",
+              4
+            ],
+            [
+              "履",
+              3
+            ]
+          ],
+          true
+        ]
+      ]
+    },
+    "fields": "hist首位是否留静体，次位是否留有序变卦。键为每组盘数、值为组数。pairs为变卦、初到上、两原卦与动位、同体与否。",
+    "limit": "从目标反查是另一路算法，共用卦名表，不是另一个历史见证。"
+  },
+  "checks": [
+    "正向分组四种字段组合。",
+    "由64个终点反查960对。",
+    "按各爻落入三画哪一列核增减。",
+    "正反两种算法逐对核身份。"
+  ],
+  "limits": [
+    "变卦保留上下顺序。",
+    "只计普通单动，两互不再递取。",
+    "对称终点的充要性此处先作穷举观察。"
+  ],
+  "next": "B1332：证明保留变卦时，两个反查结果六卦计数相同当且仅当终点六画反读不变且动位为三与四。用两列同阳的计数证明必要性，用连续三画正反计数核充分性，再核为何保留体只余乾坤坎离。交叉核对384盘。四 P0 继续开放，软件冻结。",
+  "question_updates": {
+    "MH-Q-0032": "保留卦名次数、静体和有序变卦仍有四对不能区分。计数没有保存巽究竟在本上或互上的信息。"
+  }
+}

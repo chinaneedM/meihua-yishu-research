@@ -3161,9 +3161,12 @@
     "docs/CHICKEN-WITHOUT-BLOOD-CUE-B1329.json",
     "docs/batches/B1329-CHICKEN-WITHOUT-BLOOD-CUE.md",
     "docs/CHICKEN-AND-LU-MATCHED-DIAGRAMS-B1330.json",
-    "docs/batches/B1330-CHICKEN-AND-LU-MATCHED-DIAGRAMS.md"
+    "docs/batches/B1330-CHICKEN-AND-LU-MATCHED-DIAGRAMS.md",
+    "docs/REPEATED-TRIGRAM-COUNTS-WITH-TARGET-B1331.json",
+    "docs/batches/B1331-REPEATED-TRIGRAM-COUNTS-WITH-TARGET.md",
+    "scripts/check-matched-positions-b1331.py"
   ],
-  "next": "三乾加巽离兑在384盘中只得小畜四、履三。二者同为乾体变乾、六数合13。鸡取上巽、乾方作下，或卯时配合三四动位，均能区分。 B1331：穷举保留变卦上下、静体及六卦各自次数后仍分不开的全部单动盘，分别去掉静体、去掉变卦作比较。用四组三爻窗口的每列阳爻数解释为何同变卦的重合只可能在三四爻，检验所有例外。四 P0 继续开放，软件冻结。",
+  "next": "384盘留六卦计数、变卦上下、静体仍有四对同记，分别变乾、坤、坎、离。只去静体共八对。逐列统计证明，同变卦而计数相同的两动位只能是三和四。 B1332：证明保留变卦时，两个反查结果六卦计数相同当且仅当终点六画反读不变且动位为三与四。用两列同阳的计数证明必要性，用连续三画正反计数核充分性，再核为何保留体只余乾坤坎离。交叉核对384盘。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3249,11 +3252,11 @@
     }
   },
   "last_batch": {
-    "id": "B1330",
-    "kind": "chicken_and_lu_matched_diagrams",
-    "public_audit": "docs/CHICKEN-AND-LU-MATCHED-DIAGRAMS-B1330.json",
+    "id": "B1331",
+    "kind": "repeated_trigram_counts_with_target",
+    "public_audit": "docs/REPEATED-TRIGRAM-COUNTS-WITH-TARGET-B1331.json",
     "new_sources": 0,
-    "updated_sources": 1,
+    "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 1,
     "new_rules": 0,
@@ -6576,6 +6579,12 @@
         "audit": "docs/CHICKEN-AND-LU-MATCHED-DIAGRAMS-B1330.json",
         "active_sha256": "e8e4b51071ae3557c70e271ee4029686c9d4b429c3dfd4e66f4b56413632959e",
         "audit_sha256": "653c4f63f77ca70126fef614d1720a4c4f2a750b4caaed982d3855e9f4ca368e"
+      },
+      {
+        "batch": "B1331",
+        "audit": "docs/REPEATED-TRIGRAM-COUNTS-WITH-TARGET-B1331.json",
+        "active_sha256": "1bae1fe38b541425a3e16c59615b6bab8eee05c6ad6909b8a19e8fbc1af20726",
+        "audit_sha256": "0ca7e1471e82c301a278f9d9ba2f681214d2cc37109805512f9631c24d0a3362"
       }
     ]
   },
