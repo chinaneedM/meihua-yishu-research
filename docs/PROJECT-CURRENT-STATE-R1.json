@@ -3328,9 +3328,11 @@
     "docs/WHEN-THE-HOUR-SEPARATES-TWO-ANSWERS-B1402.json",
     "docs/batches/B1402-WHEN-THE-HOUR-SEPARATES-TWO-ANSWERS.md",
     "docs/ONE-DAY-APART-AT-THE-YEAR-BOUNDARY-B1403.json",
-    "docs/batches/B1403-ONE-DAY-APART-AT-THE-YEAR-BOUNDARY.md"
+    "docs/batches/B1403-ONE-DAY-APART-AT-THE-YEAR-BOUNDARY.md",
+    "docs/TWELVE-MATCHES-ACROSS-NEW-YEAR-B1404.json",
+    "docs/batches/B1404-TWELVE-MATCHES-ACROSS-NEW-YEAR.md"
   ],
-  "next": "按正月初一换年，2015年2月18、19日同在未时，一得乾三，一得兑上。若乾取变互，两次都留下履和巽离。只改立春换年，重合消失。 B1404：把同支相邻日的检验扩到全部十二时，分开普通互、乾坤变互和只记变卦，找出误判为同盘所缺的字段。四 P0 继续开放，软件冻结。",
+  "next": "57024 个相邻日同支输入中仅 12 组变卦相同，均是奇序年腊月三十接正月初一，三动接上动。保留普通两互即全分开。 B1405：按香港天文台历表找六种年支各一真实月长作对照，保留腊月廿九反例，再核十二组究竟哪些有日历实例。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3416,16 +3418,16 @@
     }
   },
   "last_batch": {
-    "id": "B1403",
-    "kind": "one_day_apart_at_the_year_boundary",
-    "public_audit": "docs/ONE-DAY-APART-AT-THE-YEAR-BOUNDARY-B1403.json",
-    "new_sources": 2,
+    "id": "B1404",
+    "kind": "twelve_matches_across_new_year",
+    "public_audit": "docs/TWELVE-MATCHES-ACROSS-NEW-YEAR-B1404.json",
+    "new_sources": 0,
     "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 1,
+    "new_page_coverage": 0,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
@@ -7181,6 +7183,12 @@
         "audit": "docs/ONE-DAY-APART-AT-THE-YEAR-BOUNDARY-B1403.json",
         "active_sha256": "2e6dc0a910afb77b707c8579efc6ec6e3a99dfd6c18a36fda1f5b162cb263650",
         "audit_sha256": "aa7341ed667cd00d7ca718c1ec262ce1f2552316730644872504d0495e8f4a16"
+      },
+      {
+        "batch": "B1404",
+        "audit": "docs/TWELVE-MATCHES-ACROSS-NEW-YEAR-B1404.json",
+        "active_sha256": "792cd8426025f62a637da0f4a3a6c58c64a3c461003ffd6e86cf484502d3593e",
+        "audit_sha256": "38f592b59a923db4fd38c7e9f504262a6247e2999a3f5fdcbc96d132728473d5"
       }
     ]
   },
