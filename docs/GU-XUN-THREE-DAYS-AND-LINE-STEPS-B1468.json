@@ -1,0 +1,153 @@
+{
+  "schema": "MH-GU-XUN-THREE-DAYS-AND-LINE-STEPS-B1468",
+  "batch": "B1468",
+  "parent_batch": "B1467",
+  "date": "2027-01-01",
+  "summary": "虞翻两注所举贲、无妄、益、震可在逐次累变中定位。巽累变到第五步得噬嗑，回巽单变九五才得蛊。蛊第六步仅作对照。",
+  "baseline": {
+    "head": "46c19df0a2d1f3c78cc99a08cf33dedf2be1c51a",
+    "tree": "61f9eeaf5fe80881e3db0f8ee61d069399701cde",
+    "sources": 3193,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/YU-FAN-ZHONGFU-WIND-CRANE-AND-VOICE-B1352.json",
+      "docs/THE-FIVE-LINES-OF-GUIMEI-B1453.json",
+      "docs/WHICH-DAY-IS-THREE-DAYS-AWAY-B1467.json",
+      "scripts/check-zhongfu-steps-b1352.py",
+      "scripts/check-qian-static-b1282.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false,
+    "reviewed": {
+      "MH-S-3181": {
+        "locator": "卷五蛊彖237行",
+        "view": "turn982404496view0",
+        "image_verified": false
+      },
+      "MH-S-3178": {
+        "locator": "卷十一巽九五628行",
+        "view": "turn446777014view0",
+        "image_verified": false
+      }
+    }
+  },
+  "data": {
+    "paths": {
+      "蛊": {
+        "successive": [
+          "蛊",
+          "大畜",
+          "贲",
+          "颐",
+          "噬嗑",
+          "无妄",
+          "随"
+        ],
+        "single": [
+          "大畜",
+          "艮",
+          "蒙",
+          "鼎",
+          "巽",
+          "升"
+        ],
+        "bits": [
+          "011001",
+          "111001",
+          "101001",
+          "100001",
+          "100101",
+          "100111",
+          "100110"
+        ],
+        "windows": [
+          "巽兑震艮",
+          "乾兑震艮",
+          "离坎震艮",
+          "震坤坤艮",
+          "震艮坎离",
+          "震艮巽乾",
+          "震艮巽兑"
+        ]
+      },
+      "巽": {
+        "successive": [
+          "巽",
+          "小畜",
+          "家人",
+          "益",
+          "无妄",
+          "噬嗑",
+          "震"
+        ],
+        "single": [
+          "小畜",
+          "渐",
+          "涣",
+          "姤",
+          "蛊",
+          "井"
+        ],
+        "bits": [
+          "011011",
+          "111011",
+          "101011",
+          "100011",
+          "100111",
+          "100101",
+          "100100"
+        ],
+        "windows": [
+          "巽兑离巽",
+          "乾兑离巽",
+          "离坎离巽",
+          "震坤艮巽",
+          "震艮巽乾",
+          "震艮坎离",
+          "震艮坎震"
+        ]
+      }
+    },
+    "order": "初至上，逐步保留先前之变。windows 依次为初二三、二三四、三四五、四五上。single 每次回本卦。",
+    "stops": {
+      "蛊": 5,
+      "巽": 6
+    },
+    "named": {
+      "蛊": {
+        "2": "贲",
+        "5": "无妄"
+      },
+      "巽": {
+        "3": "益",
+        "6": "震"
+      }
+    },
+    "supplement": "蛊第六步为延伸。巽五动成蛊以本卦单变复核。",
+    "blobs": {
+      "docs/YU-FAN-ZHONGFU-WIND-CRANE-AND-VOICE-B1352.json": "1f62a3397f1fe2dc97d7ab083bbdd6debd97bae4",
+      "docs/THE-FIVE-LINES-OF-GUIMEI-B1453.json": "69952eb1018fd6f8fa110294508c4266b28683e3",
+      "docs/WHICH-DAY-IS-THREE-DAYS-AWAY-B1467.json": "88e0df2455ce3993bde85c59f73251db86f539aa",
+      "scripts/check-zhongfu-steps-b1352.py": "ee271b31ced91c1a46e4b2d0db567f1f46acfa15",
+      "scripts/check-qian-static-b1282.py": "2817c6a252fa4b74be9fcb3556af5912aa1eed61",
+      "scripts/check-gu-xun-steps-b1468.py": "d4dc64209204bfff1b4ced7daeab3d7ff840ebfc"
+    }
+  },
+  "checks": [
+    "逐步列六画和四个三画位",
+    "核乾离、离乾及两次离震",
+    "对照回原卦单变十二项",
+    "验同一步只差第五爻",
+    "区分引文和延伸"
+  ],
+  "limits": [
+    "本批检验一条能复现的路径，未断定唯一，也未证明三爻在实际占例中等于三天。"
+  ],
+  "next": "B1469：穷举每爻各变一次的720种顺序，分别检验只看所举卦名、加下上卦约束、两注共用一序三种条件。检验有几步真的由结果锁定。四 P0 继续开放，软件冻结。",
+  "question_updates": {
+    "MH-Q-0021": "蛊巽两条累变与回本卦单动五爻分开复算，明确区分卦名、三画及推演补步。"
+  }
+}

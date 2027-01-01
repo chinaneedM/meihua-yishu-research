@@ -3464,9 +3464,12 @@
     "docs/WHAT-A-CASE-CAN-AND-CANNOT-DATE-B1466.json",
     "docs/batches/B1466-WHAT-A-CASE-CAN-AND-CANNOT-DATE.md",
     "docs/WHICH-DAY-IS-THREE-DAYS-AWAY-B1467.json",
-    "docs/batches/B1467-WHICH-DAY-IS-THREE-DAYS-AWAY.md"
+    "docs/batches/B1467-WHICH-DAY-IS-THREE-DAYS-AWAY.md",
+    "docs/GU-XUN-THREE-DAYS-AND-LINE-STEPS-B1468.json",
+    "docs/batches/B1468-GU-XUN-THREE-DAYS-AND-LINE-STEPS.md",
+    "scripts/check-gu-xun-steps-b1468.py"
   ],
-  "next": "以甲、庚作干日，注解所列辛丁、丁癸四个位置都排除当日。王注另以施令为参照。梅花五例缺少同类双向定位，不能据此统一起算。 B1468：沿集解虞翻两注逐爻复算。标出何时出现离、乾、震，以及贲、无妄、益各占哪一步。分开单爻重算、累变和注外延伸。四 P0 继续开放，软件冻结。",
+  "next": "虞翻两注所举贲、无妄、益、震可在逐次累变中定位。巽累变到第五步得噬嗑，回巽单变九五才得蛊。蛊第六步仅作对照。 B1469：穷举每爻各变一次的720种顺序，分别检验只看所举卦名、加下上卦约束、两注共用一序三种条件。检验有几步真的由结果锁定。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3552,16 +3555,16 @@
     }
   },
   "last_batch": {
-    "id": "B1467",
-    "kind": "which_day_is_three_days_away",
-    "public_audit": "docs/WHICH-DAY-IS-THREE-DAYS-AWAY-B1467.json",
-    "new_sources": 3,
-    "updated_sources": 6,
+    "id": "B1468",
+    "kind": "gu_xun_three_days_and_line_steps",
+    "public_audit": "docs/GU-XUN-THREE-DAYS-AND-LINE-STEPS-B1468.json",
+    "new_sources": 0,
+    "updated_sources": 2,
     "new_questions": 0,
     "updated_questions": 1,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 1,
+    "new_page_coverage": 0,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
@@ -3570,7 +3573,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 6,
+    "validation_checks": 5,
     "ci": "Pending verification for this commit."
   },
   "execution_policy": {
@@ -7701,6 +7704,12 @@
         "audit": "docs/WHICH-DAY-IS-THREE-DAYS-AWAY-B1467.json",
         "active_sha256": "c258ee2761d880fb0b68bf4c1f880858717183de2a5297fff6ae17255aed5588",
         "audit_sha256": "8accf916ffc80a7595deec9097f48dea18d1f73db233c35d0e146daf37435b8c"
+      },
+      {
+        "batch": "B1468",
+        "audit": "docs/GU-XUN-THREE-DAYS-AND-LINE-STEPS-B1468.json",
+        "active_sha256": "5d3f0e2bf0629a4fb32781bdfcf47d85b92a93a96f80c5c0dad92822e1c1d9b9",
+        "audit_sha256": "1ccb9fa8fb4f4a9d8657c8b8a42db7a495b69589a54946a8d2a7dcd8b407d415"
       }
     ]
   },
