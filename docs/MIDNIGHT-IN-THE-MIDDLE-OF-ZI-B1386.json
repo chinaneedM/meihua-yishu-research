@@ -1,0 +1,162 @@
+{
+  "schema": "MH-MIDNIGHT-IN-THE-MIDDLE-OF-ZI-B1386",
+  "batch": "B1386",
+  "parent_batch": "B1385",
+  "date": "2027-01-01",
+  "summary": "万历本论时刻明分子时两半，一属昨日一属今日。初四正四为小刻，每半合二十五小刻。同一子时数不保证同一日数。",
+  "baseline": {
+    "head": "cd3422bb3b8f294a866dc0ea8b1b09b4915f2473",
+    "tree": "5688880693d3fe0eff1d3eaad85ce768c81a3085",
+    "sources": 3143,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/TERM-ELAPSED-DAYS-AND-CALENDAR-LABELS-B845.json",
+      "docs/CAN-TOMORROW-REPEAT-TODAY-B1375.json",
+      "docs/WANLI-PRINT-REPEATS-THE-MARK-B1385.json",
+      "scripts/check-zhongfu-steps-b1352.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 1,
+    "current_image_read": true,
+    "reviewed": {
+      "MH-S-3143": {
+        "pages": [
+          133,
+          134
+        ],
+        "scope": "论时刻大小刻、两半分属两日及古今排刻之异",
+        "receipt": "turn877673966view0 / turn295585124view0"
+      },
+      "MH-S-0887": {
+        "scope": "四库录文论时刻子时分属及初正四小刻",
+        "receipt": "turn980283819view0 L793–802",
+        "image_verified": false
+      },
+      "MH-S-1693": {
+        "scope": "卷一子时一数与年月日时算式",
+        "receipt": "turn764068942view0 L265",
+        "image_verified": false
+      }
+    }
+  },
+  "data": {
+    "blobs": {
+      "docs/TERM-ELAPSED-DAYS-AND-CALENDAR-LABELS-B845.json": "9322a722c8782a981a80d00aa4f889e5671db9c6",
+      "docs/CAN-TOMORROW-REPEAT-TODAY-B1375.json": "308fdf558d030335e302c5d3d7574ad50b9107f7",
+      "docs/WANLI-PRINT-REPEATS-THE-MARK-B1385.json": "bb3f7e831c9d9d6ff0b14c7770e2674534186ba2",
+      "scripts/check-zhongfu-steps-b1352.py": "ee271b31ced91c1a46e4b2d0db567f1f46acfa15"
+    },
+    "unit": "从子初初起累计小刻，区间左闭右开作复算约定。",
+    "parts": [
+      [
+        "初初",
+        0,
+        6
+      ],
+      [
+        "初一",
+        6,
+        12
+      ],
+      [
+        "初二",
+        12,
+        18
+      ],
+      [
+        "初三",
+        18,
+        24
+      ],
+      [
+        "初四",
+        24,
+        25
+      ],
+      [
+        "正初",
+        25,
+        31
+      ],
+      [
+        "正一",
+        31,
+        37
+      ],
+      [
+        "正二",
+        37,
+        43
+      ],
+      [
+        "正三",
+        43,
+        49
+      ],
+      [
+        "正四",
+        49,
+        50
+      ]
+    ],
+    "normalized_seconds": {
+      "small": 144,
+      "large": 864,
+      "half": 3600
+    },
+    "example_columns": [
+      "日数",
+      "上数",
+      "总数",
+      "卦",
+      "动爻",
+      "变卦"
+    ],
+    "example": [
+      [
+        17,
+        34,
+        35,
+        "革",
+        5,
+        "丰"
+      ],
+      [
+        18,
+        35,
+        36,
+        "噬嗑",
+        6,
+        "震"
+      ]
+    ],
+    "alternatives": {
+      "half_split": [
+        17,
+        18
+      ],
+      "advance_at_zi": [
+        18,
+        18
+      ]
+    },
+    "historical_occurrence": false
+  },
+  "checks": [
+    "两半十段与96大24小复算",
+    "非等时辰方案也能凑百刻",
+    "初四正初交接",
+    "同子支换日的两组卦独立核变"
+  ],
+  "limits": [
+    "万历命书有明文，不能据此指定梅花作者的日界。",
+    "未绑定真实地点、历书、漏壶或钟表制，未选择日界默认。"
+  ],
+  "next": "B1387：接读万历本论时刻的节气出入表，辨同一行的节日、后若干日、昼夜刻数及两种计时精度能否直接相减。四 P0 继续开放，软件冻结。",
+  "question_updates": {
+    "MH-Q-0027": "万历本133–134帧明分子时两半属昨日今日。换日与时支数分层，两候选仅前半时有辨别力。",
+    "MH-Q-0065": "晚明命书初四、正四各一小刻，初正各25小刻。书中也记小刻在前、四正各九刻，保留制度及实际使用之别。"
+  }
+}
