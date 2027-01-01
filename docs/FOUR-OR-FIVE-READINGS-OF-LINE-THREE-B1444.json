@@ -1,0 +1,280 @@
+{
+  "schema": "MH-FOUR-OR-FIVE-READINGS-OF-LINE-THREE-B1444",
+  "batch": "B1444",
+  "parent_batch": "B1443",
+  "date": "2027-01-01",
+  "summary": "只抄第三爻阴阳，固定查五条足够且必要。先读大暑再选小满或大寒，只用四条。两种办法均能区分十六套假设。",
+  "baseline": {
+    "head": "b0587c81117c9c02bf3848ac7523c9518eb88f69",
+    "tree": "b7af7f11a904f63beaf3deebe0fede6f51cee338",
+    "sources": 3172,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/SHUNTIAN-JOSEON-DATES-B1154.json",
+      "docs/THREE-CALENDARS-B1155.json",
+      "docs/LICHUN-RECAP-B1158.json",
+      "docs/CALENDAR-FINGERPRINTS-B1159.json",
+      "docs/THREE-INDISPENSABLE-SOLAR-TERMS-B1441.json",
+      "docs/WHEN-THE-BODY-ERASES-THE-YEAR-B1442.json",
+      "docs/ONE-TOTAL-VERSUS-THREE-LOWER-TRIGRAMS-B1443.json",
+      "scripts/audit-calendar-fingerprints-b1159.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false
+  },
+  "data": {
+    "order": [
+      [
+        "S",
+        0,
+        0,
+        0
+      ],
+      [
+        "S",
+        0,
+        0,
+        1
+      ],
+      [
+        "S",
+        0,
+        1,
+        0
+      ],
+      [
+        "S",
+        0,
+        1,
+        1
+      ],
+      [
+        "S",
+        1,
+        0,
+        0
+      ],
+      [
+        "S",
+        1,
+        0,
+        1
+      ],
+      [
+        "S",
+        1,
+        1,
+        0
+      ],
+      [
+        "S",
+        1,
+        1,
+        1
+      ],
+      [
+        "K",
+        0,
+        0,
+        0
+      ],
+      [
+        "K",
+        0,
+        0,
+        1
+      ],
+      [
+        "K",
+        0,
+        1,
+        0
+      ],
+      [
+        "K",
+        0,
+        1,
+        1
+      ],
+      [
+        "K",
+        1,
+        0,
+        0
+      ],
+      [
+        "K",
+        1,
+        0,
+        1
+      ],
+      [
+        "K",
+        1,
+        1,
+        0
+      ],
+      [
+        "K",
+        1,
+        1,
+        1
+      ]
+    ],
+    "mandatory": [
+      8,
+      24,
+      49
+    ],
+    "classes_after_removal": [
+      12,
+      12,
+      8
+    ],
+    "fixed_min": 5,
+    "adaptive_min": 4,
+    "solutions": [
+      384,
+      260
+    ],
+    "rows": [
+      {
+        "term": "小满",
+        "id": 8,
+        "date": "1772-05-20",
+        "yang": 12,
+        "bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "term": "大暑",
+        "id": 12,
+        "date": "1772-07-22",
+        "yang": 8,
+        "bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "大寒",
+        "id": 24,
+        "date": "1773-01-20",
+        "yang": 4,
+        "bits": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "芒种",
+        "id": 33,
+        "date": "1773-06-05",
+        "yang": 8,
+        "bits": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "term": "立春",
+        "id": 49,
+        "date": "1774-02-04",
+        "yang": 8,
+        "bits": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "checks": [
+    "全表核对第三爻与原总奇偶",
+    "逐行删去求必查项",
+    "按方案对穷举五条组合",
+    "仅保留分刻明载行复算",
+    "依次反推四个条件"
+  ],
+  "limits": [
+    "只比较 B1159 的十六套条件，假定每次沿用同一套，记录无误。查阅顺序可以不同于节气发生顺序。"
+  ],
+  "next": "B1445：若第三爻可能抄错一次，全查七十二条能否察觉、纠正？给出最难区分的一对以及可补查的字段。四 P0 继续开放，软件冻结。",
+  "question_updates": {
+    "MH-Q-0066": "下卦只留最高一爻，按上一次结果改变查阅顺序能省一笔。"
+  }
+}
