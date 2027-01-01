@@ -3467,9 +3467,12 @@
     "docs/batches/B1467-WHICH-DAY-IS-THREE-DAYS-AWAY.md",
     "docs/GU-XUN-THREE-DAYS-AND-LINE-STEPS-B1468.json",
     "docs/batches/B1468-GU-XUN-THREE-DAYS-AND-LINE-STEPS.md",
-    "scripts/check-gu-xun-steps-b1468.py"
+    "scripts/check-gu-xun-steps-b1468.py",
+    "docs/TESTING-THE-ORDER-OF-SIX-CHANGES-B1469.json",
+    "docs/batches/B1469-TESTING-THE-ORDER-OF-SIX-CHANGES.md",
+    "scripts/check-gu-xun-order-b1469.py"
   ],
-  "next": "虞翻两注所举贲、无妄、益、震可在逐次累变中定位。巽累变到第五步得噬嗑，回巽单变九五才得蛊。蛊第六步仅作对照。 B1469：穷举每爻各变一次的720种顺序，分别检验只看所举卦名、加下上卦约束、两注共用一序三种条件。检验有几步真的由结果锁定。四 P0 继续开放，软件冻结。",
+  "next": "六画各改一次且保留步次。只据四个全卦名有四个共同顺序，补查蛊第一步之乾及第四步之离，才只余初至上。分别考察两注仍有多解。 B1470：比对《传义大全》巽九五所载云峰胡氏以先后天方位释甲庚的说法。复原方位、起点和计数方向，核艮巽两端是否唯一。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3555,11 +3558,11 @@
     }
   },
   "last_batch": {
-    "id": "B1468",
-    "kind": "gu_xun_three_days_and_line_steps",
-    "public_audit": "docs/GU-XUN-THREE-DAYS-AND-LINE-STEPS-B1468.json",
+    "id": "B1469",
+    "kind": "testing_the_order_of_six_changes",
+    "public_audit": "docs/TESTING-THE-ORDER-OF-SIX-CHANGES-B1469.json",
     "new_sources": 0,
-    "updated_sources": 2,
+    "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 1,
     "new_rules": 0,
@@ -3573,7 +3576,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 5,
+    "validation_checks": 6,
     "ci": "Pending verification for this commit."
   },
   "execution_policy": {
@@ -7710,6 +7713,12 @@
         "audit": "docs/GU-XUN-THREE-DAYS-AND-LINE-STEPS-B1468.json",
         "active_sha256": "5d3f0e2bf0629a4fb32781bdfcf47d85b92a93a96f80c5c0dad92822e1c1d9b9",
         "audit_sha256": "1ccb9fa8fb4f4a9d8657c8b8a42db7a495b69589a54946a8d2a7dcd8b407d415"
+      },
+      {
+        "batch": "B1469",
+        "audit": "docs/TESTING-THE-ORDER-OF-SIX-CHANGES-B1469.json",
+        "active_sha256": "f1d223bae134b7ca6f2fbf67f4c77f3625b222afa25f79b8fa01c8144619a79b",
+        "audit_sha256": "5448fc5a61e78c7f59ff8fa6b6800eb5a66bf7423cd560288341c430c289890b"
       }
     ]
   },
