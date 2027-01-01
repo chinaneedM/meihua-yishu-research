@@ -1,0 +1,137 @@
+{
+  "schema": "MH-XIAOXU-SECOND-AND-TOP-LINE-PATHS-B1327",
+  "batch": "B1327",
+  "parent_batch": "B1326",
+  "date": "2027-01-01",
+  "summary": "小畜只动二得家人，需动二才得既济。小畜与既济差二、上两位，先二出现家人互坎，先上则需本坎。终点相同不能独定次序。",
+  "baseline": {
+    "head": "4ac3f59f833f7e5d8aa64ecfbd1ff58a2e7650a9",
+    "tree": "c1c4af108f0078f16a4c4ad761fbcf9e7213b171",
+    "sources": 3095,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/BLOOD-DEPARTURE-AND-DISTANCE-B1313.json",
+      "docs/PAIR-IDENTIFICATION-AND-NEGATIVE-CONTROLS-B1317.json",
+      "docs/HUAN-DI-AND-TI-AS-ALTERNATE-READINGS-B1324.json",
+      "docs/YUFAN-KAN-DISAPPEARANCE-B1326.json",
+      "scripts/check-yufan-images-b1326.py",
+      "scripts/check-qian-static-b1282.py"
+    ],
+    "new": 1,
+    "new_page_coverage": 2,
+    "current_image_read": true,
+    "reviewed": {
+      "MH-S-3094": {
+        "scope": "九五至上九二变、上已正",
+        "receipt": "turn415394503view0 L546 / turn537780539view0 L553–557",
+        "image_verified": false
+      },
+      "MH-S-3096": {
+        "pages": [
+          57,
+          58
+        ],
+        "new_pages": [
+          57,
+          58
+        ],
+        "scope": "小畜六四马说，九五与上九前段解栏"
+      }
+    }
+  },
+  "data": {
+    "blobs": {
+      "docs/BLOOD-DEPARTURE-AND-DISTANCE-B1313.json": "7c7cb7c3abb2fb69759fc602cf990edbdaa30ac3",
+      "docs/PAIR-IDENTIFICATION-AND-NEGATIVE-CONTROLS-B1317.json": "b9f5c756e13eddd5aa07e3e379e846b838c49378",
+      "docs/HUAN-DI-AND-TI-AS-ALTERNATE-READINGS-B1324.json": "c85abb6a0ae2d55ca2f4eb8e4f8e2623176b2692",
+      "docs/YUFAN-KAN-DISAPPEARANCE-B1326.json": "4671c9ffa918a33bf44fc1f319c1852014fc0e3a",
+      "scripts/check-yufan-images-b1326.py": "b3a2becf15f249c26338a630034ee5a2cc396422",
+      "scripts/check-qian-static-b1282.py": "2817c6a252fa4b74be9fcb3556af5912aa1eed61"
+    },
+    "columns": [
+      "初至上",
+      "本上下互上下",
+      "与奇阳偶阴不同的位置"
+    ],
+    "nodes": {
+      "小畜": [
+        "111011",
+        "巽乾离兑",
+        [
+          2,
+          6
+        ]
+      ],
+      "家人": [
+        "101011",
+        "巽离离坎",
+        [
+          6
+        ]
+      ],
+      "需": [
+        "111010",
+        "坎乾离兑",
+        [
+          2
+        ]
+      ],
+      "既济": [
+        "101010",
+        "坎离离坎",
+        []
+      ]
+    },
+    "paths": [
+      [
+        "小畜",
+        "家人",
+        "既济"
+      ],
+      [
+        "小畜",
+        "需",
+        "既济"
+      ]
+    ],
+    "unique_predecessor_flipping_second": "需",
+    "source_layers": {
+      "二变为既济": "第58幅及网络卷三",
+      "二已变": "第58幅上九前段及网络卷三",
+      "上已正": "据网络卷三，次幅未取到"
+    },
+    "uncertain": "未见九五在二变之前明说从需起算。"
+  },
+  "checks": [
+    "对到影印卷二第58幅九五及上九前段。",
+    "查网络卷三二已变、上已正。",
+    "穷举只翻二得既济的起卦。",
+    "分列两条路线本互与失位。"
+  ],
+  "limits": [
+    "卷次不同依卦爻定位，不强并版本。",
+    "第59幅未取得，不称影页核到上已正。",
+    "复原路线不替代作者明说，也不据此推定占例有二次动爻。"
+  ],
+  "next": "B1328：核影印卷二第57幅引马融血当作恤与《经典释文》周易音义上下经。分开小畜血恤、涣逖惕两条校读，反查虞、荀、王、朱和鸡占能各自支持到何处。查清影本题名与编排线索。四 P0 继续开放，软件冻结。",
+  "added_sources": [
+    {
+      "id": "MH-S-3096",
+      "title": "《周易集解》二 NLC511-023031404018048-27279 影印文件",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/NLC511-023031404018048-27279_周易集解_二.pdf",
+      "kind": "digital_witness",
+      "locator": "PDF第57、58幅，页边一一五、一一六，版心题卷二。",
+      "receipt": "turn196206561view0 turn155029697view0",
+      "assessment": "分解、注、集解等栏目。与卷三网络录文按卦爻对位，未定版年，不以机器转写补字。",
+      "image_verified": true,
+      "access_checked": "2027-01-01",
+      "access_level": "image",
+      "redistribution": "定位与局部校读。"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0032": "小畜二变到家人，坎在互下。另变上才见本上坎。以中间卦画核注语，区别单次占例与注释变位。"
+  }
+}
