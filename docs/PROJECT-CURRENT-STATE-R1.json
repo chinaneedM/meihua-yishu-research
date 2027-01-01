@@ -3076,9 +3076,12 @@
     "scripts/check-five-phase-roles-b1290.py",
     "docs/HOUSE-SUM-INVERSE-B1291.json",
     "docs/batches/B1291-HOUSE-SUM-INVERSE.md",
-    "scripts/check-house-sum-inverse-b1291.py"
+    "scripts/check-house-sum-inverse-b1291.py",
+    "docs/HOUSE-NUMBERINGS-B1292.json",
+    "docs/batches/B1292-HOUSE-NUMBERINGS.md",
+    "scripts/check-house-numberings-b1292.py"
   ],
-  "next": "给定本卦，六数合可把动爻缩到至多两处。96组同合全是上下同位同阴阳。按同数取下卦及动爻，192盘均可凭本卦和六数合唯一反查动位。 B1292：在固定三宅卦画及年数的条件下，检验六数合能否单独认定先天数序。对照卷二先后天论所列另一数序，再用起卦加数例王姓四震三离的明算独立缩小范围。四 P0 继续开放，软件冻结。",
+  "next": "固定三宅卦画，29、22、31相合的八数排列有11种。另取王宅四震、三离并假设起卦合数同表，只剩乾一至坤八。王年改试27则仍有两种异表。 B1293：解除固定卦画的前提，按原日期与姓数重起三宅。分仅看年数、只看变卦、加入互卦和体用，交叉检验王宅22与27、韩姓21与31各能容哪些数表。核哪些证据独立于数表。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3164,11 +3167,11 @@
     }
   },
   "last_batch": {
-    "id": "B1291",
-    "kind": "house_sum_inverse",
-    "public_audit": "docs/HOUSE-SUM-INVERSE-B1291.json",
+    "id": "B1292",
+    "kind": "house_numberings",
+    "public_audit": "docs/HOUSE-NUMBERINGS-B1292.json",
     "new_sources": 0,
-    "updated_sources": 0,
+    "updated_sources": 1,
     "new_questions": 0,
     "updated_questions": 1,
     "new_rules": 0,
@@ -6257,6 +6260,12 @@
         "audit": "docs/HOUSE-SUM-INVERSE-B1291.json",
         "active_sha256": "bcbf3ed379eca8564a4593f99d187b07ce450476048cb104d8fa67785405a277",
         "audit_sha256": "cb2f04186f6c0c6f0d864fcf4d46312f4599f2e65121954fb0b593a8d945f062"
+      },
+      {
+        "batch": "B1292",
+        "audit": "docs/HOUSE-NUMBERINGS-B1292.json",
+        "active_sha256": "bf7c8aee3a86b25b1414bd33d7ea6a4dfe554842869ccb4ed9f08195cb55cae0",
+        "audit_sha256": "c1e9eb6a2b7bfeb9ce08671f79db08afeaa9ae0ffc3aca5b24b585893e980494"
       }
     ]
   },
