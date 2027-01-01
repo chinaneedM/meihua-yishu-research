@@ -3164,9 +3164,12 @@
     "docs/batches/B1330-CHICKEN-AND-LU-MATCHED-DIAGRAMS.md",
     "docs/REPEATED-TRIGRAM-COUNTS-WITH-TARGET-B1331.json",
     "docs/batches/B1331-REPEATED-TRIGRAM-COUNTS-WITH-TARGET.md",
-    "scripts/check-matched-positions-b1331.py"
+    "scripts/check-matched-positions-b1331.py",
+    "docs/PALINDROMIC-TARGET-EQUIVALENCE-B1332.json",
+    "docs/batches/B1332-PALINDROMIC-TARGET-EQUIVALENCE.md",
+    "scripts/check-target-symmetry-b1332.mjs"
   ],
-  "next": "384盘留六卦计数、变卦上下、静体仍有四对同记，分别变乾、坤、坎、离。只去静体共八对。逐列统计证明，同变卦而计数相同的两动位只能是三和四。 B1332：证明保留变卦时，两个反查结果六卦计数相同当且仅当终点六画反读不变且动位为三与四。用两列同阳的计数证明必要性，用连续三画正反计数核充分性，再核为何保留体只余乾坤坎离。交叉核对384盘。四 P0 继续开放，软件冻结。",
+  "next": "给定有序变卦，六处卦名计数相同的两个不同起点，恰为反读不变的变卦分别反翻三与四。再限静体相同只余乾、坤、坎、离。独立JS复核960对。 B1333：回到起卦输入，查这八对在物方加时法中能否同一时支并存。以乾一至坤八的三画权重证明两原卦数和的差，核时支模六、奇偶、六数合及省静侧能否区分。再控制年月日与加时法的适用差别。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3252,9 +3255,9 @@
     }
   },
   "last_batch": {
-    "id": "B1331",
-    "kind": "repeated_trigram_counts_with_target",
-    "public_audit": "docs/REPEATED-TRIGRAM-COUNTS-WITH-TARGET-B1331.json",
+    "id": "B1332",
+    "kind": "palindromic_target_equivalence",
+    "public_audit": "docs/PALINDROMIC-TARGET-EQUIVALENCE-B1332.json",
     "new_sources": 0,
     "updated_sources": 0,
     "new_questions": 0,
@@ -6585,6 +6588,12 @@
         "audit": "docs/REPEATED-TRIGRAM-COUNTS-WITH-TARGET-B1331.json",
         "active_sha256": "1bae1fe38b541425a3e16c59615b6bab8eee05c6ad6909b8a19e8fbc1af20726",
         "audit_sha256": "0ca7e1471e82c301a278f9d9ba2f681214d2cc37109805512f9631c24d0a3362"
+      },
+      {
+        "batch": "B1332",
+        "audit": "docs/PALINDROMIC-TARGET-EQUIVALENCE-B1332.json",
+        "active_sha256": "c600bc8f1db084dc9370dd6d16cbb36518eec8d6f62734bb0b666acadac394f0",
+        "audit_sha256": "9c192ed414d91dc1fff079ee41765c4e0e261fba6f285c1b9ab8c43c4402a038"
       }
     ]
   },

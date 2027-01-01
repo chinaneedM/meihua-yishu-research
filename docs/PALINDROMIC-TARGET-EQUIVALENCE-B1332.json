@@ -1,0 +1,81 @@
+{
+  "schema": "MH-PALINDROMIC-TARGET-EQUIVALENCE-B1332",
+  "batch": "B1332",
+  "parent_batch": "B1331",
+  "date": "2027-01-01",
+  "summary": "给定有序变卦，六处卦名计数相同的两个不同起点，恰为反读不变的变卦分别反翻三与四。再限静体相同只余乾、坤、坎、离。独立JS复核960对。",
+  "baseline": {
+    "head": "6c7ecf8f08723aad8f6bf726489e8372c8262bc0",
+    "tree": "cad802bd0b5be9991893d9543c53bb1aeddce58d",
+    "sources": 3098,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/HOUSE-SUM-INVERSE-B1291.json",
+      "docs/REVERSED-TRIGRAM-POSITIONS-B1306.json",
+      "docs/CHICKEN-AND-LU-MATCHED-DIAGRAMS-B1330.json",
+      "docs/REPEATED-TRIGRAM-COUNTS-WITH-TARGET-B1331.json",
+      "scripts/check-target-symmetry-b1332.mjs",
+      "scripts/check-matched-positions-b1331.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false
+  },
+  "data": {
+    "blobs": {
+      "docs/HOUSE-SUM-INVERSE-B1291.json": "416d6cfa73b75eb1972f82279f8f655243a10270",
+      "docs/REVERSED-TRIGRAM-POSITIONS-B1306.json": "a7433010ac8360bc28a9fbd38d6f444104c3c21c",
+      "docs/CHICKEN-AND-LU-MATCHED-DIAGRAMS-B1330.json": "785cf0a50032d18ba490306935c8bd935743e372",
+      "docs/REPEATED-TRIGRAM-COUNTS-WITH-TARGET-B1331.json": "6c9732952a23a5eb238b879e502d8eb7cb2f0bd4",
+      "scripts/check-target-symmetry-b1332.mjs": "9371d1bcbf1f371133f1d7ba72435f78eb7e100f",
+      "scripts/check-matched-positions-b1331.py": "f38d01d0dba643fc324a31dcaf713c64fa5b8f35"
+    },
+    "independent": {
+      "sameColumns": 32,
+      "sameAdjacent": 16,
+      "sameOuter": 8,
+      "pairs": 960,
+      "symmetric": [
+        "000000",
+        "001100",
+        "010010",
+        "011110",
+        "100001",
+        "101101",
+        "110011",
+        "111111"
+      ],
+      "sameBody": [
+        "000000",
+        "010010",
+        "101101",
+        "111111"
+      ]
+    },
+    "proof_steps": [
+      "逐列阳爻数筛三四同值",
+      "底中同时为阳筛二五同值",
+      "底顶同时为阳筛初上同值",
+      "同首尾二画反排，001与100、110与011次数相等",
+      "同体再限上下相同"
+    ],
+    "encoding": "零阴一阳，字符串从初到上，JS最低位为初。"
+  },
+  "checks": [
+    "以列和与两列同时为阳的计数证明必要性。",
+    "以进出00、11的次数证明充分性。",
+    "不读卦名表的JS枚举960对。",
+    "与B1331按终点逐条比对。"
+  ],
+  "limits": [
+    "只适用于一爻变、标准两互、变卦上下有序。",
+    "反读指六画次序颠倒，不指阴阳互换。",
+    "结论只解释记录信息的丢失，不推断历史上如何选象。"
+  ],
+  "next": "B1333：回到起卦输入，查这八对在物方加时法中能否同一时支并存。以乾一至坤八的三画权重证明两原卦数和的差，核时支模六、奇偶、六数合及省静侧能否区分。再控制年月日与加时法的适用差别。四 P0 继续开放，软件冻结。",
+  "question_updates": {
+    "MH-Q-0032": "丢掉原位后八对重合的条件得到双向证明。同体余四对是静体分居两侧且终点上下相同的结果。"
+  }
+}
