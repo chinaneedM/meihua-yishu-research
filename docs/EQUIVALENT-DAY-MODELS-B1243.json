@@ -1,0 +1,142 @@
+{
+  "schema": "MH-EQUIVALENT-DAY-MODELS-B1243",
+  "batch": "B1243",
+  "parent_batch": "B1242",
+  "date": "2027-01-01",
+  "summary": "固定偏移与四正配同五行、四隅配近支，八卦十二支96项逐项相同。另六份时序栏只合艮坤两组；问日例所用午子均在竞争读法交集。仅凭支表不能选定历史来源。",
+  "baseline": {
+    "head": "30df3a5f5a69581ef2667e0eb07905a53cb498e5",
+    "tree": "25392fffd9d2e2b2aa16e447e7c98c47852219e3",
+    "sources": 3067,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/NAME-WEALTH-TIMING-LABEL-TYPE-AND-GATE-B379.json",
+      "docs/CASTING-SEASON-AND-RESPONSE-GLYPHS-B959.json",
+      "docs/KOREAN-CASTING-SEASON-AND-TIMING-B964.json",
+      "docs/HOUR-INPUT-DUE-DATE-AND-KETTLE-B971.json",
+      "docs/MERIT-TIMING-AND-PACKAGE-REVIEW-B981.json",
+      "docs/DIRECTIONAL-BRANCH-GROUPS-B1218.json",
+      "docs/TRIGRAM-DAY-BRANCH-OVERLAP-B1240.json",
+      "docs/TIMING-EXAMPLES-AND-ELEMENTS-B1241.json",
+      "docs/BRANCH-OFFSETS-AND-EXAMPLES-B1242.json"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false
+  },
+  "data": {
+    "inputs": {
+      "docs/NAME-WEALTH-TIMING-LABEL-TYPE-AND-GATE-B379.json": "ea8c1e9a14e44438f8c550b11dbfeef1eb667e19",
+      "docs/CASTING-SEASON-AND-RESPONSE-GLYPHS-B959.json": "98fb22ef0e53f30de29dbb3142f64d791695dc7e",
+      "docs/KOREAN-CASTING-SEASON-AND-TIMING-B964.json": "f9d2ee6d3a9a1c763a146aacc04cc944952b53b2",
+      "docs/HOUR-INPUT-DUE-DATE-AND-KETTLE-B971.json": "a1c4b441dc5e704e05c5c5e4babbbba7a56df692",
+      "docs/MERIT-TIMING-AND-PACKAGE-REVIEW-B981.json": "387d577dc6c2b273f9c1fc1e9113bb03946d73c5",
+      "docs/DIRECTIONAL-BRANCH-GROUPS-B1218.json": "caceba2d2a807c77115ba1da1058fac3a9864459",
+      "docs/TRIGRAM-DAY-BRANCH-OVERLAP-B1240.json": "0aa2a868d67f3daadafd6b5ca065445dbcfd42e6",
+      "docs/TIMING-EXAMPLES-AND-ELEMENTS-B1241.json": "e4dd4ad909ebc981cb9e3e694ce386ea9535e703",
+      "docs/BRANCH-OFFSETS-AND-EXAMPLES-B1242.json": "3054c6f0ef7b82fe6f317ac51922979047aba177"
+    },
+    "signed": {
+      "坎": "子亥",
+      "艮": "丑寅",
+      "震": "寅卯",
+      "巽": "辰巳",
+      "離": "巳午",
+      "坤": "未申",
+      "兌": "申酉",
+      "乾": "戌亥"
+    },
+    "mixed": {
+      "坎": "亥子",
+      "艮": "丑寅",
+      "震": "寅卯",
+      "巽": "辰巳",
+      "離": "巳午",
+      "坤": "未申",
+      "兌": "申酉",
+      "乾": "戌亥"
+    },
+    "domain": "8卦×12支，逐项判断属于或不属于，不比书写顺序。",
+    "same_memberships": 96,
+    "comparison": {
+      "n": {
+        "坎": "子",
+        "離": "午",
+        "艮": "丑寅",
+        "坤": "未申"
+      },
+      "q": {
+        "坎": "子",
+        "離": "午",
+        "艮": "丑寅",
+        "坤": "未申"
+      },
+      "w": {
+        "坎": "子",
+        "離": "午",
+        "艮": "丑寅",
+        "坤": "未申"
+      },
+      "f": {
+        "坎": "子",
+        "離": "午",
+        "艮": "丑寅",
+        "坤": "未申"
+      },
+      "a": {
+        "坎": "子",
+        "離": "午",
+        "艮": "丑寅",
+        "坤": "未申"
+      },
+      "d": {
+        "坎": "子",
+        "離": "午",
+        "艮": "丑寅",
+        "坤": "未申"
+      }
+    },
+    "other_manual": [
+      [
+        "蒙初",
+        "艮土",
+        "離火",
+        "生",
+        "午"
+      ],
+      [
+        "无妄五",
+        "震木",
+        "坎水",
+        "生",
+        "子"
+      ],
+      [
+        "革四",
+        "離火",
+        "坎水",
+        "克",
+        "子"
+      ]
+    ],
+    "earth": {
+      "explicit": "辰戌丑未",
+      "per_trigram_union": "丑寅未申",
+      "shared": "丑未"
+    },
+    "same_passage": "B959、B964所界定的四卦先天例没有逐卦列举其余四组。不是断言全书失载。"
+  },
+  "checks": [
+    "独立由B1218四隅和B959月日五行生成第二套集合。",
+    "八卦十二支96个隶属判断无差异。",
+    "六份表各核坎离艮坤。",
+    "三处实际选支均在交集，复核土月日与艮坤近支之差。"
+  ],
+  "limits": [
+    "仅在八卦配地支的定义域内等价，不含日期顺序、月界、五行强弱或占类。",
+    "没有新增影像与案例。暂止用同一表辨源。"
+  ],
+  "next": "B1244：补核B981谚解188左右求名“用卦中時序類”与201右失物“用卦ノ主ドル日”。按主体、谓语、前提和大小字分栏，核是否真能跨题移用，特别检查无生不成以后所定何日。四 P0 继续开放，软件冻结。"
+}

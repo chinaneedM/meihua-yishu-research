@@ -2962,9 +2962,11 @@
     "docs/batches/B1241-TIMING-EXAMPLES-AND-ELEMENTS.md",
     "docs/BRANCH-OFFSETS-AND-EXAMPLES-B1242.json",
     "docs/batches/B1242-BRANCH-OFFSETS-AND-EXAMPLES.md",
-    "scripts/check-branch-offsets-b1242.py"
+    "scripts/check-branch-offsets-b1242.py",
+    "docs/EQUIVALENT-DAY-MODELS-B1243.json",
+    "docs/batches/B1243-EQUIVALENT-DAY-MODELS.md"
   ],
-  "next": "统一放宽八方范围无法只让巽多出午未。三册先天例可由同一组有向偏移重现，但未举的四卦只是待检预测。文明先天例不全合。 B1243：核未用于拟合的坎离艮坤。先区分同层先天举例、时序栏和旺衰条，再核四卦是否有可判模型的明文。将有向偏移与“四正取同五行支，四隅取近方”比较，若全域等价则停止靠同一表择因。四 P0 继续开放，软件冻结。",
+  "next": "固定偏移与四正配同五行、四隅配近支，八卦十二支96项逐项相同。另六份时序栏只合艮坤两组；问日例所用午子均在竞争读法交集。仅凭支表不能选定历史来源。 B1244：补核B981谚解188左右求名“用卦中時序類”与201右失物“用卦ノ主ドル日”。按主体、谓语、前提和大小字分栏，核是否真能跨题移用，特别检查无生不成以后所定何日。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3050,9 +3052,9 @@
     }
   },
   "last_batch": {
-    "id": "B1242",
-    "kind": "branch_offsets_and_examples",
-    "public_audit": "docs/BRANCH-OFFSETS-AND-EXAMPLES-B1242.json",
+    "id": "B1243",
+    "kind": "equivalent_day_models",
+    "public_audit": "docs/EQUIVALENT-DAY-MODELS-B1243.json",
     "new_sources": 0,
     "updated_sources": 0,
     "new_questions": 0,
@@ -5849,6 +5851,12 @@
         "audit": "docs/BRANCH-OFFSETS-AND-EXAMPLES-B1242.json",
         "active_sha256": "ce4b4008a080c661800de6ce6532d9229aa43f93a56708e9fbb5fbf6f689a4aa",
         "audit_sha256": "ffdaf10ce9600baac751e797499ea913233396cc10f70c8f2be7da627cd53a9c"
+      },
+      {
+        "batch": "B1243",
+        "audit": "docs/EQUIVALENT-DAY-MODELS-B1243.json",
+        "active_sha256": "3783d2c8f38c2eb6caa78426b189b100774a1e4366720fa53b7e1082c2645361",
+        "audit_sha256": "facff7b715eb84c3f9dedc204326527cb3e228d31d8f6810600640578029e3ea"
       }
     ]
   },
