@@ -1,0 +1,116 @@
+{
+  "schema": "MH-QIAN-STATIC-SIDE-COUNTS-B1282",
+  "batch": "B1282",
+  "parent_batch": "B1281",
+  "date": "2027-01-01",
+  "summary": "384种单爻变中六位恰三乾共20种，省去变卦静侧后12种降为二乾，含鸡鸣。牡丹、借物在其余8种，仍有三乾。",
+  "baseline": {
+    "head": "4076ba5e07e2c13237441f4cce1dc8a892ed06b5",
+    "tree": "fce3fc41a4dad5779636b301fa2740f5af019cee",
+    "sources": 3081,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/CLASSICAL-INDICATOR-PROVENANCE-B270.json",
+      "docs/READING-KUN-ALONE-WITHOUT-THE-CASTING-LABELS-B1115.json",
+      "docs/BORROWING-AND-CHICKEN-COUNT-SCOPES-B1279.json",
+      "docs/WASEDA-BORROWING-LABELS-AND-CHICKEN-GLOSS-B1280.json",
+      "docs/PEONY-HORSES-AND-CHICKEN-AGENTS-B1281.json",
+      "scripts/audit-month-body-b973.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false
+  },
+  "data": {
+    "blobs": {
+      "docs/CLASSICAL-INDICATOR-PROVENANCE-B270.json": "40bac08b7479cbe57ea88230dba60422a30d40db",
+      "docs/READING-KUN-ALONE-WITHOUT-THE-CASTING-LABELS-B1115.json": "03f0d5586ba4f060752cf0caecf2dd295aef2437",
+      "docs/BORROWING-AND-CHICKEN-COUNT-SCOPES-B1279.json": "289fbe99eac8a89eb518a7ce2f35aede71490006",
+      "docs/WASEDA-BORROWING-LABELS-AND-CHICKEN-GLOSS-B1280.json": "5e1d4bb2ed5118e2fe8855990cf757f5cfe45bc6",
+      "docs/PEONY-HORSES-AND-CHICKEN-AGENTS-B1281.json": "c96247c0f1a4b2fc0ba791e97dc092ab1c2db824",
+      "scripts/audit-month-body-b973.py": "650e7d754f3d9ac6606c9d54c3f79b9773194eb9",
+      "scripts/check-qian-static-b1282.py": "2817c6a252fa4b74be9fcb3556af5912aa1eed61"
+    },
+    "results": {
+      "cases": {
+        "小畜4": {
+          "full": "巽乾离兑乾乾",
+          "once": "巽乾离兑乾",
+          "static": "乾"
+        },
+        "姤4": {
+          "full": "乾巽乾乾巽巽",
+          "once": "乾巽乾乾巽",
+          "static": "巽"
+        },
+        "姤5": {
+          "full": "乾巽乾乾离巽",
+          "once": "乾巽乾乾离",
+          "static": "巽"
+        }
+      },
+      "full_over_once": {
+        "乾": {
+          "5/4": 8,
+          "3/3": 8,
+          "4/3": 6,
+          "2/2": 22,
+          "3/2": 12,
+          "1/1": 76,
+          "2/1": 22,
+          "0/0": 230
+        },
+        "乾兑": {
+          "5/4": 12,
+          "6/5": 4,
+          "3/3": 20,
+          "4/4": 4,
+          "4/3": 16,
+          "2/2": 48,
+          "3/2": 36,
+          "1/1": 92,
+          "2/1": 28,
+          "0/0": 124
+        }
+      },
+      "qian_three_to_two": [
+        "同人1",
+        "同人3",
+        "大壮4",
+        "大壮5",
+        "大壮6",
+        "大有4",
+        "大有6",
+        "小畜4",
+        "履3",
+        "遁1",
+        "遁2",
+        "遁3"
+      ]
+    },
+    "order": [
+      "本上",
+      "本下",
+      "上互",
+      "下互",
+      "变上",
+      "变下"
+    ],
+    "equivalence": "卦段在原六爻的起位和三位阴阳相同才合并。动侧翻一爻后须保留。互卦即使同名也因起位不同而分计。",
+    "universe": "64卦各六爻，包含纯乾坤，纯为结构复算。",
+    "run": "python3 scripts/check-qian-static-b1282.py"
+  },
+  "checks": [
+    "重算64卦逐爻翻转。",
+    "逐例核只取变动侧与按原起位和卦形去重同值。",
+    "分乾、乾兑两组交叉表。",
+    "核三题及原爻重复关系。"
+  ],
+  "limits": [
+    "逐位只数本、互、变，无方位和外应另加权。",
+    "结构数不代替起卦频率，仍未证明评者通行算法。"
+  ],
+  "next": "B1283：取早稻田《评注》今日动静升初的坤独立，和同册鸡鸣三乾交叉检验。核图画了什么、评语说了什么，检验一套固定取位能否同时满足，另保留独立非数词的解释。四 P0 继续开放，软件冻结。"
+}
