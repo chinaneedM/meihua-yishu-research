@@ -3167,9 +3167,11 @@
     "scripts/check-matched-positions-b1331.py",
     "docs/PALINDROMIC-TARGET-EQUIVALENCE-B1332.json",
     "docs/batches/B1332-PALINDROMIC-TARGET-EQUIVALENCE.md",
-    "scripts/check-target-symmetry-b1332.mjs"
+    "scripts/check-target-symmetry-b1332.mjs",
+    "docs/HOUR-RESIDUES-FOR-MATCHED-TARGETS-B1333.json",
+    "docs/batches/B1333-HOUR-RESIDUES-FOR-MATCHED-TARGETS.md"
   ],
-  "next": "给定有序变卦，六处卦名计数相同的两个不同起点，恰为反读不变的变卦分别反翻三与四。再限静体相同只余乾、坤、坎、离。独立JS复核960对。 B1333：回到起卦输入，查这八对在物方加时法中能否同一时支并存。以乾一至坤八的三画权重证明两原卦数和的差，核时支模六、奇偶、六数合及省静侧能否区分。再控制年月日与加时法的适用差别。四 P0 继续开放，软件冻结。",
+  "next": "八对在物方加时法中原卦数和都差三，时支奇偶完全相同，余三可分。年月日加时法仅四对两盘都能起出，同一对两盘所需时支仍不交。 B1334：取消同一方法假设，枚举物方加时与日期加时跨法同一时支的交集。逐项列出可重算的年月日标签，区分同变同体与同变异体。检验是否能靠时支和六数合单独查出原盘。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3255,9 +3257,9 @@
     }
   },
   "last_batch": {
-    "id": "B1332",
-    "kind": "palindromic_target_equivalence",
-    "public_audit": "docs/PALINDROMIC-TARGET-EQUIVALENCE-B1332.json",
+    "id": "B1333",
+    "kind": "hour_residues_for_matched_targets",
+    "public_audit": "docs/HOUR-RESIDUES-FOR-MATCHED-TARGETS-B1333.json",
     "new_sources": 0,
     "updated_sources": 0,
     "new_questions": 0,
@@ -6594,6 +6596,12 @@
         "audit": "docs/PALINDROMIC-TARGET-EQUIVALENCE-B1332.json",
         "active_sha256": "c600bc8f1db084dc9370dd6d16cbb36518eec8d6f62734bb0b666acadac394f0",
         "audit_sha256": "9c192ed414d91dc1fff079ee41765c4e0e261fba6f285c1b9ab8c43c4402a038"
+      },
+      {
+        "batch": "B1333",
+        "audit": "docs/HOUR-RESIDUES-FOR-MATCHED-TARGETS-B1333.json",
+        "active_sha256": "82ee62e3cdf3dfc0d2df65fdb80fb5abfef7306c19f7129a8f446703ac36d811",
+        "audit_sha256": "cf3093cad0ad143f21c32e7e481c059e3f1fe16f9faf48c51038b223a9318700"
       }
     ]
   },
