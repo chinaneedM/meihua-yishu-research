@@ -3079,9 +3079,12 @@
     "scripts/check-house-sum-inverse-b1291.py",
     "docs/HOUSE-NUMBERINGS-B1292.json",
     "docs/batches/B1292-HOUSE-NUMBERINGS.md",
-    "scripts/check-house-numberings-b1292.py"
+    "scripts/check-house-numberings-b1292.py",
+    "docs/RECAST-THREE-HOUSES-B1293.json",
+    "docs/batches/B1293-RECAST-THREE-HOUSES.md",
+    "scripts/check-three-houses-recast-b1293.py"
   ],
-  "next": "固定三宅卦画，29、22、31相合的八数排列有11种。另取王宅四震、三离并假设起卦合数同表，只剩乾一至坤八。王年改试27则仍有两种异表。 B1293：解除固定卦画的前提，按原日期与姓数重起三宅。分仅看年数、只看变卦、加入互卦和体用，交叉检验王宅22与27、韩姓21与31各能容哪些数表。核哪些证据独立于数表。四 P0 继续开放，软件冻结。",
+  "next": "不固定卦画，按原数重起。韩21王22分支只看年数或只看变卦各余24表，二者相交唯一。韩31令余六既须坎又须兑，不待年数即排除同表兼容。 B1294：放开日期余类和时序，检查三宅变卦与年数的唯一性还能否保留。对照只撤一项与同时撤两项，优先按变卦反翻缩小数表，不把卦象和由它导出的互卦重复计证。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3167,11 +3170,11 @@
     }
   },
   "last_batch": {
-    "id": "B1292",
-    "kind": "house_numberings",
-    "public_audit": "docs/HOUSE-NUMBERINGS-B1292.json",
+    "id": "B1293",
+    "kind": "recast_three_houses",
+    "public_audit": "docs/RECAST-THREE-HOUSES-B1293.json",
     "new_sources": 0,
-    "updated_sources": 1,
+    "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 1,
     "new_rules": 0,
@@ -6266,6 +6269,12 @@
         "audit": "docs/HOUSE-NUMBERINGS-B1292.json",
         "active_sha256": "bf7c8aee3a86b25b1414bd33d7ea6a4dfe554842869ccb4ed9f08195cb55cae0",
         "audit_sha256": "c1e9eb6a2b7bfeb9ce08671f79db08afeaa9ae0ffc3aca5b24b585893e980494"
+      },
+      {
+        "batch": "B1293",
+        "audit": "docs/RECAST-THREE-HOUSES-B1293.json",
+        "active_sha256": "93fa5c9a2c51cf1a4a4efb93f4bfee0576f2f6624030c9566d4cf843fa28ea56",
+        "audit_sha256": "8bd024039c09477dc0cb610250ba819c4618cc91ed4dc2f8c56b3747f3c6761e"
       }
     ]
   },
