@@ -3326,9 +3326,11 @@
     "docs/batches/B1401-READING-BACK-FROM-THE-CHANGED-FIGURE.md",
     "scripts/check-nuclear-inversion-b1401.py",
     "docs/WHEN-THE-HOUR-SEPARATES-TWO-ANSWERS-B1402.json",
-    "docs/batches/B1402-WHEN-THE-HOUR-SEPARATES-TWO-ANSWERS.md"
+    "docs/batches/B1402-WHEN-THE-HOUR-SEPARATES-TWO-ANSWERS.md",
+    "docs/ONE-DAY-APART-AT-THE-YEAR-BOUNDARY-B1403.json",
+    "docs/batches/B1403-ONE-DAY-APART-AT-THE-YEAR-BOUNDARY.md"
   ],
-  "next": "已知年月日时法且用普通互，变卦和两互就能独定原盘。物方加时再给时支仍有16对。乾坤改取变互后，年月日时同支也有一对例外。 B1403：回代乾三兑上同在未时变履的唯一例外，检查同年同月、日序差、时支、闰月与归日边界究竟能排掉什么。四 P0 继续开放，软件冻结。",
+  "next": "按正月初一换年，2015年2月18、19日同在未时，一得乾三，一得兑上。若乾取变互，两次都留下履和巽离。只改立春换年，重合消失。 B1404：把同支相邻日的检验扩到全部十二时，分开普通互、乾坤变互和只记变卦，找出误判为同盘所缺的字段。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3414,20 +3416,20 @@
     }
   },
   "last_batch": {
-    "id": "B1402",
-    "kind": "when_the_hour_separates_two_answers",
-    "public_audit": "docs/WHEN-THE-HOUR-SEPARATES-TWO-ANSWERS-B1402.json",
-    "new_sources": 0,
-    "updated_sources": 1,
+    "id": "B1403",
+    "kind": "one_day_apart_at_the_year_boundary",
+    "public_audit": "docs/ONE-DAY-APART-AT-THE-YEAR-BOUNDARY-B1403.json",
+    "new_sources": 2,
+    "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
-    "new_page_coverage": 0,
+    "new_page_coverage": 1,
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 3145,
+    "source_count_after": 3147,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
@@ -7173,6 +7175,12 @@
         "audit": "docs/WHEN-THE-HOUR-SEPARATES-TWO-ANSWERS-B1402.json",
         "active_sha256": "fe6f2bceaf76f455e03f2296dbfc0e71ab882ccaab0a379a0791e5001718d22e",
         "audit_sha256": "6cdb655607e2d5674170f511d0048aa01238da045c8189aaf00d7ba7b36da322"
+      },
+      {
+        "batch": "B1403",
+        "audit": "docs/ONE-DAY-APART-AT-THE-YEAR-BOUNDARY-B1403.json",
+        "active_sha256": "2e6dc0a910afb77b707c8579efc6ec6e3a99dfd6c18a36fda1f5b162cb263650",
+        "audit_sha256": "aa7341ed667cd00d7ca718c1ec262ce1f2552316730644872504d0495e8f4a16"
       }
     ]
   },
