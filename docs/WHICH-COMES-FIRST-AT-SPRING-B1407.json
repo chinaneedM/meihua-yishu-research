@@ -1,0 +1,253 @@
+{
+  "schema": "MH-WHICH-COMES-FIRST-AT-SPRING-B1407",
+  "batch": "B1407",
+  "parent_batch": "B1406",
+  "date": "2027-01-01",
+  "summary": "香港2019年立春先后次序会随钟表基准改变。民用先入午再过立春，平太阳与真太阳先过立春再入午。三套钟各有明确对照时段。",
+  "baseline": {
+    "head": "8486d27fffbe62764ece521172338bbf5a637999",
+    "tree": "d5b40b67a8d6e613acf6996fc267bd962995edd7",
+    "sources": 3157,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/MEIHUA-TIME-MAPPING-PRESSURE-TEST-B1136.json",
+      "docs/CALENDAR-WITNESSES-FOR-THE-TWELVE-PAIRS-B1405.json",
+      "docs/WHEN-SPRING-CUTS-THROUGH-NEW-YEARS-EVE-B1406.json",
+      "scripts/audit-equation-of-time.py",
+      "scripts/check-hong-kong-solar-order-b1407.py"
+    ],
+    "new": 1,
+    "new_page_coverage": 0,
+    "current_image_read": true,
+    "reviewed": {
+      "MH-S-0083": {
+        "scope": "美海军天文台低精度太阳赤经与均时差",
+        "receipt": "turn964813406view0 L50–78",
+        "image_verified": false
+      },
+      "MH-S-3156": {
+        "scope": "2019年2月4日立春与太阳中天",
+        "receipt": "turn987727949view0",
+        "pages": [
+          1
+        ]
+      },
+      "MH-S-3157": {
+        "scope": "时区基准",
+        "receipt": "turn912903104view0 L9",
+        "image_verified": false
+      }
+    }
+  },
+  "data": {
+    "term": 40440,
+    "offset": -1398.1599999999992,
+    "equation": -830.4330346154529,
+    "solar_noon": 45428.9366295573,
+    "hour_boundaries": [
+      39600.000000000815,
+      40998.1600000001,
+      41828.6889473472
+    ],
+    "readings_at_term": [
+      40440,
+      39041.840000000004,
+      38211.40696538455
+    ],
+    "blobs": {
+      "docs/MEIHUA-TIME-MAPPING-PRESSURE-TEST-B1136.json": "08597e371ed763f8fb3edf60c79bd904b690734a",
+      "docs/CALENDAR-WITNESSES-FOR-THE-TWELVE-PAIRS-B1405.json": "e7741149193c173f814b6f55fd5a4a7dd0be6e27",
+      "docs/WHEN-SPRING-CUTS-THROUGH-NEW-YEARS-EVE-B1406.json": "6f17597736d55ab8e97d91af80e4d667f387b90e",
+      "scripts/audit-equation-of-time.py": "31e0633d3754409bc799c051c7b02ab871704c0a",
+      "scripts/check-hong-kong-solar-order-b1407.py": "187ab4363d9120fe8b48ae296ce1fb78df1986ab"
+    },
+    "matrix": [
+      [
+        39300,
+        53,
+        [
+          [
+            6,
+            [
+              "家人",
+              5
+            ],
+            "贲"
+          ],
+          [
+            6,
+            [
+              "家人",
+              5
+            ],
+            "贲"
+          ],
+          [
+            6,
+            [
+              "家人",
+              5
+            ],
+            "贲"
+          ]
+        ]
+      ],
+      [
+        39900,
+        53,
+        [
+          [
+            7,
+            [
+              "益",
+              6
+            ],
+            "屯"
+          ],
+          [
+            6,
+            [
+              "家人",
+              5
+            ],
+            "贲"
+          ],
+          [
+            6,
+            [
+              "家人",
+              5
+            ],
+            "贲"
+          ]
+        ]
+      ],
+      [
+        40800,
+        54,
+        [
+          [
+            7,
+            [
+              "井",
+              1
+            ],
+            "需"
+          ],
+          [
+            6,
+            [
+              "屯",
+              6
+            ],
+            "益"
+          ],
+          [
+            6,
+            [
+              "屯",
+              6
+            ],
+            "益"
+          ]
+        ]
+      ],
+      [
+        41400,
+        54,
+        [
+          [
+            7,
+            [
+              "井",
+              1
+            ],
+            "需"
+          ],
+          [
+            7,
+            [
+              "井",
+              1
+            ],
+            "需"
+          ],
+          [
+            6,
+            [
+              "屯",
+              6
+            ],
+            "益"
+          ]
+        ]
+      ],
+      [
+        42300,
+        54,
+        [
+          [
+            7,
+            [
+              "井",
+              1
+            ],
+            "需"
+          ],
+          [
+            7,
+            [
+              "井",
+              1
+            ],
+            "需"
+          ],
+          [
+            7,
+            [
+              "井",
+              1
+            ],
+            "需"
+          ]
+        ]
+      ]
+    ],
+    "units": "各钟示数用当日起算秒，时界和太阳中天用香港时间当日起算秒。小数只作复算。",
+    "cols": [
+      "民用秒",
+      "年月日和",
+      "民用、地方平太阳、地方视太阳各列时数、盘、之卦"
+    ],
+    "location": "香港天文台，东经114°10′27.6″",
+    "term_basis": "香港天文台月历分钟，样本远离该分。不据近似模型定节气。"
+  },
+  "checks": [
+    "官方时区地点",
+    "独立均时差与中天复核",
+    "三个时界反求",
+    "五个样本三列回代",
+    "年切与时切分开"
+  ],
+  "limits": [
+    "按立春瞬间换年、农历月日不动、当地十一点入午。三条均为实验条件。",
+    "近似公式以UTC近似代入。月历精确到分，未作秒级定界。"
+  ],
+  "next": "B1408：追查益上变屯与屯上变益为何互换。逐盘核年月日和进一、时数退一时，什么条件能使原卦变卦恰好对调。四 P0 继续开放，软件冻结。",
+  "added_sources": [
+    {
+      "id": "MH-S-3158",
+      "title": "Hong Kong Observatory: Weather Information for Astronomical Observation",
+      "url": "https://www.hko.gov.hk/en/gts/astronomy/astro_portal.html",
+      "kind": "official_astronomical_reference",
+      "access_checked": "2027-01-01",
+      "locator": "turn999778043view0 L73 note 2",
+      "assessment": "香港天文台位置及天文数据参考位置。复算选取该点，不外推全港。",
+      "image_verified": false,
+      "access_level": "text",
+      "redistribution": "link_only"
+    }
+  ]
+}
