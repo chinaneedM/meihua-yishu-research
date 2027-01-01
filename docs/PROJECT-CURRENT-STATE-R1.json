@@ -3169,9 +3169,11 @@
     "docs/batches/B1332-PALINDROMIC-TARGET-EQUIVALENCE.md",
     "scripts/check-target-symmetry-b1332.mjs",
     "docs/HOUR-RESIDUES-FOR-MATCHED-TARGETS-B1333.json",
-    "docs/batches/B1333-HOUR-RESIDUES-FOR-MATCHED-TARGETS.md"
+    "docs/batches/B1333-HOUR-RESIDUES-FOR-MATCHED-TARGETS.md",
+    "docs/CROSS-METHOD-SAME-HOUR-WITNESSES-B1334.json",
+    "docs/batches/B1334-CROSS-METHOD-SAME-HOUR-WITNESSES.md"
   ],
-  "next": "八对在物方加时法中原卦数和都差三，时支奇偶完全相同，余三可分。年月日加时法仅四对两盘都能起出，同一对两盘所需时支仍不交。 B1334：取消同一方法假设，枚举物方加时与日期加时跨法同一时支的交集。逐项列出可重算的年月日标签，区分同变同体与同变异体。检验是否能靠时支和六数合单独查出原盘。四 P0 继续开放，软件冻结。",
+  "next": "固定六处卦名计数、变卦和时支，跨法有三组同记。亥时谦三与豫四、卯时井三与困四连静体也相同，申时小畜三与履四静体有别。 B1335：退到只知变卦上下及六数合，暂去各卦次数，遍查384盘。由反翻一爻对四个连续三画权重的改变量，证明所有同合位置，查为何保留静体后与卦名次数结果相同，区分这种反查与B1291的给定本卦。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3257,9 +3259,9 @@
     }
   },
   "last_batch": {
-    "id": "B1333",
-    "kind": "hour_residues_for_matched_targets",
-    "public_audit": "docs/HOUR-RESIDUES-FOR-MATCHED-TARGETS-B1333.json",
+    "id": "B1334",
+    "kind": "cross_method_same_hour_witnesses",
+    "public_audit": "docs/CROSS-METHOD-SAME-HOUR-WITNESSES-B1334.json",
     "new_sources": 0,
     "updated_sources": 0,
     "new_questions": 0,
@@ -6602,6 +6604,12 @@
         "audit": "docs/HOUR-RESIDUES-FOR-MATCHED-TARGETS-B1333.json",
         "active_sha256": "82ee62e3cdf3dfc0d2df65fdb80fb5abfef7306c19f7129a8f446703ac36d811",
         "audit_sha256": "cf3093cad0ad143f21c32e7e481c059e3f1fe16f9faf48c51038b223a9318700"
+      },
+      {
+        "batch": "B1334",
+        "audit": "docs/CROSS-METHOD-SAME-HOUR-WITNESSES-B1334.json",
+        "active_sha256": "78d879facc0921c2577599abeb92309d7eec65fdba9f0e8c8d33fcb461f204d1",
+        "audit_sha256": "c0d79f3a80c6a011460fc9d58cd687f56d60b94a0909d8eb53bc26b326f5d563"
       }
     ]
   },
