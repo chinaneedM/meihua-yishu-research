@@ -3324,9 +3324,11 @@
     "docs/batches/B1400-TWO-PLUCKING-LINES-AND-TWO-CHANGED-HEXAGRAMS.md",
     "docs/READING-BACK-FROM-THE-CHANGED-FIGURE-B1401.json",
     "docs/batches/B1401-READING-BACK-FROM-THE-CHANGED-FIGURE.md",
-    "scripts/check-nuclear-inversion-b1401.py"
+    "scripts/check-nuclear-inversion-b1401.py",
+    "docs/WHEN-THE-HOUR-SEPARATES-TWO-ANSWERS-B1402.json",
+    "docs/batches/B1402-WHEN-THE-HOUR-SEPARATES-TWO-ANSWERS.md"
   ],
-  "next": "一般一爻变与普通互法下，给出变卦和不记顺序的两互，256 盘可唯一还原，其余 128 盘恰成 64 对初上二解。再补互序对这 64 对均无用。 B1402：加入年月日时和物方加时两种原例约束，复查普通互二解，再单测乾坤改取变互对唯一性的影响。四 P0 继续开放，软件冻结。",
+  "next": "已知年月日时法且用普通互，变卦和两互就能独定原盘。物方加时再给时支仍有16对。乾坤改取变互后，年月日时同支也有一对例外。 B1403：回代乾三兑上同在未时变履的唯一例外，检查同年同月、日序差、时支、闰月与归日边界究竟能排掉什么。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3412,11 +3414,11 @@
     }
   },
   "last_batch": {
-    "id": "B1401",
-    "kind": "reading_back_from_the_changed_figure",
-    "public_audit": "docs/READING-BACK-FROM-THE-CHANGED-FIGURE-B1401.json",
+    "id": "B1402",
+    "kind": "when_the_hour_separates_two_answers",
+    "public_audit": "docs/WHEN-THE-HOUR-SEPARATES-TWO-ANSWERS-B1402.json",
     "new_sources": 0,
-    "updated_sources": 0,
+    "updated_sources": 1,
     "new_questions": 0,
     "updated_questions": 0,
     "new_rules": 0,
@@ -7165,6 +7167,12 @@
         "audit": "docs/READING-BACK-FROM-THE-CHANGED-FIGURE-B1401.json",
         "active_sha256": "4c0c6bf9334ae9cc36557116f0eb3ea09630511eb20db28602ce7afbac234bfb",
         "audit_sha256": "d674e5efa7e21337b4dc002a6f641730842edd6accb6ecd075a4593da863463e"
+      },
+      {
+        "batch": "B1402",
+        "audit": "docs/WHEN-THE-HOUR-SEPARATES-TWO-ANSWERS-B1402.json",
+        "active_sha256": "fe6f2bceaf76f455e03f2296dbfc0e71ab882ccaab0a379a0791e5001718d22e",
+        "audit_sha256": "6cdb655607e2d5674170f511d0048aa01238da045c8189aaf00d7ba7b36da322"
       }
     ]
   },

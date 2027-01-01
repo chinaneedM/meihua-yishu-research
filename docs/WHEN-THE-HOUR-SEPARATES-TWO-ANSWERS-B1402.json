@@ -1,0 +1,269 @@
+{
+  "schema": "MH-WHEN-THE-HOUR-SEPARATES-TWO-ANSWERS-B1402",
+  "batch": "B1402",
+  "parent_batch": "B1401",
+  "date": "2027-01-01",
+  "summary": "已知年月日时法且用普通互，变卦和两互就能独定原盘。物方加时再给时支仍有16对。乾坤改取变互后，年月日时同支也有一对例外。",
+  "baseline": {
+    "head": "3d44065de33fb41ef4366e0613f7960ddf7a0a39",
+    "tree": "21d62f01a88c4bbb4ec783d8fcd9124357343f1d",
+    "sources": 3145,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/WHY-TWO-MUTUALS-CANNOT-BOTH-GENERATE-B1373.json",
+      "docs/HENG-CANNOT-PRESERVE-THE-CHANGED-MOUNTAIN-B1377.json",
+      "docs/ONLY-ONE-BALANCED-PARTITION-B1381.json",
+      "docs/READING-BACK-FROM-THE-CHANGED-FIGURE-B1401.json"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false,
+    "reviewed": {
+      "MH-S-1693": {
+        "scope": "两互与乾坤又云、年月日时、后天端法",
+        "receipt": "turn764068942view0 L258、260、265、352、368",
+        "image_verified": false
+      }
+    }
+  },
+  "data": {
+    "blobs": {
+      "docs/WHY-TWO-MUTUALS-CANNOT-BOTH-GENERATE-B1373.json": "363b98b1835d17d34549efa14695ae014d24eadf",
+      "docs/HENG-CANNOT-PRESERVE-THE-CHANGED-MOUNTAIN-B1377.json": "e90922591f3b09b2ee59b6e6f2170777359db634",
+      "docs/ONLY-ONE-BALANCED-PARTITION-B1381.json": "216d3ccf4902ead6bce88ddf701185d73742b07d",
+      "docs/READING-BACK-FROM-THE-CHANGED-FIGURE-B1401.json": "f5b404ac3b93578ad7919a2dcb53df7b88b46af5"
+    },
+    "columns": [
+      "互法",
+      "起卦法",
+      "附时支",
+      "一解记录",
+      "二解记录",
+      "三解记录"
+    ],
+    "matrix": [
+      [
+        "ordinary",
+        "date",
+        false,
+        192,
+        0,
+        0
+      ],
+      [
+        "ordinary",
+        "date",
+        true,
+        288,
+        0,
+        0
+      ],
+      [
+        "ordinary",
+        "direction",
+        false,
+        256,
+        64,
+        0
+      ],
+      [
+        "ordinary",
+        "direction",
+        true,
+        704,
+        32,
+        0
+      ],
+      [
+        "replacement",
+        "date",
+        false,
+        184,
+        4,
+        0
+      ],
+      [
+        "replacement",
+        "date",
+        true,
+        286,
+        1,
+        0
+      ],
+      [
+        "replacement",
+        "direction",
+        false,
+        248,
+        56,
+        8
+      ],
+      [
+        "replacement",
+        "direction",
+        true,
+        704,
+        32,
+        0
+      ],
+      [
+        "union",
+        "date",
+        false,
+        188,
+        4,
+        0
+      ],
+      [
+        "union",
+        "date",
+        true,
+        290,
+        1,
+        0
+      ],
+      [
+        "union",
+        "direction",
+        false,
+        256,
+        56,
+        8
+      ],
+      [
+        "union",
+        "direction",
+        true,
+        720,
+        32,
+        0
+      ]
+    ],
+    "dates_double": [
+      [
+        "履",
+        "巽离",
+        0,
+        [
+          [
+            "乾",
+            3
+          ],
+          [
+            "兑",
+            6
+          ]
+        ]
+      ],
+      [
+        "大有",
+        "乾兑",
+        0,
+        [
+          [
+            "乾",
+            5
+          ],
+          [
+            "鼎",
+            1
+          ]
+        ]
+      ],
+      [
+        "师",
+        "坤震",
+        0,
+        [
+          [
+            "坤",
+            2
+          ],
+          [
+            "蒙",
+            6
+          ]
+        ]
+      ],
+      [
+        "豫",
+        "坎艮",
+        0,
+        [
+          [
+            "坤",
+            4
+          ],
+          [
+            "晋",
+            6
+          ]
+        ]
+      ]
+    ],
+    "date_hour_double": [
+      [
+        "履",
+        "巽离",
+        8,
+        [
+          [
+            "乾",
+            3
+          ],
+          [
+            "兑",
+            6
+          ]
+        ]
+      ]
+    ],
+    "delta": [
+      [
+        -1,
+        4,
+        false,
+        16
+      ],
+      [
+        1,
+        4,
+        false,
+        16
+      ],
+      [
+        1,
+        -4,
+        false,
+        16
+      ],
+      [
+        -1,
+        -4,
+        true,
+        16
+      ]
+    ],
+    "delta_fields": [
+      "初案减上案的上卦序差",
+      "下卦序差",
+      "时支集合相等",
+      "对数"
+    ],
+    "input": "日期序数1–12、1–12、1–30，物方各1–8，时1–12。仅计算数值可达性，未过滤具体历年。"
+  },
+  "checks": [
+    "三种互法口径",
+    "两种起卦法",
+    "时支给定与隐藏",
+    "64对差值分类",
+    "乾坤改法残对逐项查"
+  ],
+  "limits": [
+    "已知方法是前提。不能用反查筛去原例明载的盘，再把剩余者当成原法。",
+    "合并两种互法时同盘可有两份不同记录，一条记录内部按本卦动爻去重。"
+  ],
+  "next": "B1403：回代乾三兑上同在未时变履的唯一例外，检查同年同月、日序差、时支、闰月与归日边界究竟能排掉什么。四 P0 继续开放，软件冻结。"
+}
