@@ -3038,9 +3038,11 @@
     "docs/batches/B1273-SAME-HOUR-DIFFERENT-LINES-SAME-DAY-SETS.md",
     "scripts/check-ambiguous-hour-targets-b1273.py",
     "docs/DAY-AND-DIRECTION-DIFFERENTIATION-B1274.json",
-    "docs/batches/B1274-DAY-AND-DIRECTION-DIFFERENTIATION.md"
+    "docs/batches/B1274-DAY-AND-DIRECTION-DIFFERENTIATION.md",
+    "docs/DIRECTION-AND-STATIC-SELF-COMPARISON-B1275.json",
+    "docs/batches/B1275-DIRECTION-AND-STATIC-SELF-COMPARISON.md"
   ],
-  "next": "四组同日支异动都保持原体、用、体互、用互相同，变用关系不同。若只按变后动侧定所在，四组方向全异。若任取两侧，四组都剩一个共同方向。 B1275：在同书中校“变卦之方”与“变卦为所在”的用词。查求名职任、失物方位及有明确变卦取象的实例，寻找非重卦且能辨动静侧的方位证据，若无则保留缺口。四 P0 继续开放，软件冻结。",
+  "next": "求名、失物都以变定处，未明写取上或下。卷三末应若把静侧与原体自比也计比和，372项全触发，含74项同时变克体。不能据此反推方位条文已定侧。 B1276：把末后生体、比和有吉的条文放回同卷下文与相邻例。重点核讼初至履变兑比和却有消耗，革初至咸变艮生体仍有伤。查“末后”“临终”有没有明示具体事件界限。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3126,11 +3128,11 @@
     }
   },
   "last_batch": {
-    "id": "B1274",
-    "kind": "day_and_direction_differentiation",
-    "public_audit": "docs/DAY-AND-DIRECTION-DIFFERENTIATION-B1274.json",
+    "id": "B1275",
+    "kind": "direction_and_static_self_comparison",
+    "public_audit": "docs/DIRECTION-AND-STATIC-SELF-COMPARISON-B1275.json",
     "new_sources": 0,
-    "updated_sources": 1,
+    "updated_sources": 2,
     "new_questions": 0,
     "updated_questions": 1,
     "new_rules": 0,
@@ -3144,7 +3146,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 4,
+    "validation_checks": 3,
     "ci": "Pending verification for this commit."
   },
   "execution_policy": {
@@ -6117,6 +6119,12 @@
         "audit": "docs/DAY-AND-DIRECTION-DIFFERENTIATION-B1274.json",
         "active_sha256": "a3507b7b82c358ee8c86da37be8aad325dda34191a4a2a0b05e374a1de2f1afa",
         "audit_sha256": "f3186b954a8d06b69790f027b035445672cc3fdd314507f6a79728dc3b81d627"
+      },
+      {
+        "batch": "B1275",
+        "audit": "docs/DIRECTION-AND-STATIC-SELF-COMPARISON-B1275.json",
+        "active_sha256": "4b2bf3d491c9248ca5ce7722d8296d619676a19e45c09b38aca9bdc47238aa0e",
+        "audit_sha256": "be9af25dfc2dc39cd2cfec3a6e31bf625c0de402233b9fb235130469242ceef4"
       }
     ]
   },
