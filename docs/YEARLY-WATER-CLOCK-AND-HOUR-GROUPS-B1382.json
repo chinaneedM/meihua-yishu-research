@@ -1,0 +1,132 @@
+{
+  "schema": "MH-YEARLY-WATER-CLOCK-AND-HOUR-GROUPS-B1382",
+  "batch": "B1382",
+  "parent_batch": "B1381",
+  "date": "2027-01-01",
+  "summary": "《素问》明列四支组岁气会同。六步各余八十七刻半，每岁余二十五刻，四岁复位。与时支除四分组同形，计数对象与起点不同。",
+  "baseline": {
+    "head": "c23c32f5ca72496d5b6e226ba33ea1dca246a5b6",
+    "tree": "ee8ccc5ca941d3fae160d2bb9fe359dcc5b06f41",
+    "sources": 3137,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/RECOVERING-THE-CHART-FROM-THREE-LABELS-B1380.json",
+      "docs/ONLY-ONE-BALANCED-PARTITION-B1381.json"
+    ],
+    "new": 2,
+    "new_page_coverage": 0,
+    "current_image_read": false,
+    "reviewed": {
+      "MH-S-0887": {
+        "scope": "论支元三合的历家段落与寅午戊字形",
+        "receipt": "turn980283819view0 L1718–1722",
+        "image_verified": false
+      },
+      "MH-S-0020": {
+        "scope": "论支元三合通行录文首段异同",
+        "receipt": "turn245738176view0 L405–409",
+        "image_verified": false
+      }
+    }
+  },
+  "data": {
+    "blobs": {
+      "docs/RECOVERING-THE-CHART-FROM-THREE-LABELS-B1380.json": "ecc5273f2e53451ac266016feafae4dc6b0878b7",
+      "docs/ONLY-ONE-BALANCED-PARTITION-B1381.json": "216d3ccf4902ead6bce88ddf701185d73742b07d"
+    },
+    "year_start": [
+      1,
+      26,
+      51,
+      76,
+      1
+    ],
+    "end_units": "为避免浮点以十分之一刻记数，暂不解释原书的分字。百刻不写零。",
+    "ends": [
+      [
+        875,
+        750,
+        625,
+        500,
+        375,
+        250
+      ],
+      [
+        125,
+        1000,
+        875,
+        750,
+        625,
+        500
+      ],
+      [
+        375,
+        250,
+        125,
+        1000,
+        875,
+        750
+      ],
+      [
+        625,
+        500,
+        375,
+        250,
+        125,
+        1000
+      ]
+    ],
+    "groups": {
+      "1": "子辰申",
+      "26": "丑巳酉",
+      "51": "寅午戌",
+      "76": "卯未亥"
+    },
+    "year_labels_checked": 60,
+    "leijing": {
+      "day": 6000,
+      "ke": 60,
+      "step": 365250,
+      "year": 2191500
+    }
+  },
+  "checks": [
+    "甲子到戊辰五个起刻",
+    "四岁二十四气末刻逐项验算",
+    "六十年序按四组核支",
+    "复算类经百刻六千分"
+  ],
+  "limits": [
+    "只核录文及算术，不推定成书年代或文本直接传承。",
+    "不据四分制换算真太阳时，不据此认定三合原始成因。"
+  ],
+  "next": "B1383：逐个检验半刻后六分与整刻后加一的写法，查注本如何分刻，分开序位、间隔和后代换算。四 P0 继续开放，软件冻结。",
+  "added_sources": [
+    {
+      "id": "MH-S-3138",
+      "title": "《素问》卷十九六微旨大论，维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/黃帝內經/素問第十九卷",
+      "locator": "turn257169589view0 L313–327",
+      "assessment": "六气始终、四年复位与岁气会同。未核刻本及注层。",
+      "kind": "primary_transcription",
+      "image_verified": false,
+      "access_checked": "2027-01-01",
+      "access_level": "text",
+      "redistribution": "链接和数值核查。"
+    },
+    {
+      "id": "MH-S-3139",
+      "title": "张介宾《类经图翼》卷一运气上，四库本，每日气数百刻六千分解",
+      "url": "https://zh.wikisource.org/zh-hant/類經_(四庫全書本)/全覽2",
+      "locator": "turn790182853view0 L1468–1471 / turn979554904view0 L1708–1718",
+      "assessment": "后出算解，独立列其分母，不作经文原注。",
+      "kind": "primary_transcription",
+      "image_verified": false,
+      "access_checked": "2027-01-01",
+      "access_level": "text",
+      "redistribution": "链接和数值核查。"
+    }
+  ]
+}

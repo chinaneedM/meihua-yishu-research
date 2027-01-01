@@ -3282,9 +3282,11 @@
     "scripts/check-body-changed-hour-b1380.py",
     "docs/ONLY-ONE-BALANCED-PARTITION-B1381.json",
     "docs/batches/B1381-ONLY-ONE-BALANCED-PARTITION.md",
-    "scripts/check-hour-partitions-b1381.mjs"
+    "scripts/check-hour-partitions-b1381.mjs",
+    "docs/YEARLY-WATER-CLOCK-AND-HOUR-GROUPS-B1382.json",
+    "docs/batches/B1382-YEARLY-WATER-CLOCK-AND-HOUR-GROUPS.md"
   ],
-  "next": "十二时支任分四个非空组，611501种仅两种可配合体和变用还原年月日时盘。限定每组三支，15400种中唯一可行者与三合分组相同。 B1382：核《三命通会》四库录文初之气四刻和《素问》对应文字，区分年支四年轮转、时支分组及刻数端点。四 P0 继续开放，软件冻结。",
+  "next": "《素问》明列四支组岁气会同。六步各余八十七刻半，每岁余二十五刻，四岁复位。与时支除四分组同形，计数对象与起点不同。 B1383：逐个检验半刻后六分与整刻后加一的写法，查注本如何分刻，分开序位、间隔和后代换算。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3370,11 +3372,11 @@
     }
   },
   "last_batch": {
-    "id": "B1381",
-    "kind": "only_one_balanced_partition",
-    "public_audit": "docs/ONLY-ONE-BALANCED-PARTITION-B1381.json",
-    "new_sources": 0,
-    "updated_sources": 3,
+    "id": "B1382",
+    "kind": "yearly_water_clock_and_hour_groups",
+    "public_audit": "docs/YEARLY-WATER-CLOCK-AND-HOUR-GROUPS-B1382.json",
+    "new_sources": 2,
+    "updated_sources": 2,
     "new_questions": 0,
     "updated_questions": 0,
     "new_rules": 0,
@@ -3383,7 +3385,7 @@
     "new_independent_physical_items": 0,
     "new_independent_textual_lineages": 0,
     "new_predictive_validation": 0,
-    "source_count_after": 3137,
+    "source_count_after": 3139,
     "open_questions_after": 89,
     "schema_modified": false,
     "private_manuscript_read": false,
@@ -7003,6 +7005,12 @@
         "audit": "docs/ONLY-ONE-BALANCED-PARTITION-B1381.json",
         "active_sha256": "a3adf9ea63265865d85cce7dce9cb4d1853021628fd5c3007e4e0e74abaa9ee0",
         "audit_sha256": "41b1b50367f8a2fa98d04762e8b5cd141608292df3434bb9dda207ef587441cb"
+      },
+      {
+        "batch": "B1382",
+        "audit": "docs/YEARLY-WATER-CLOCK-AND-HOUR-GROUPS-B1382.json",
+        "active_sha256": "104519132e83a0d9dcc88e8c9a32108fbb78581430728ecb7bcfea3acbb48e51",
+        "audit_sha256": "996652060a65df9b27a63fe3571cf2098f699865b32fe601e1227eefa697b06e"
       }
     ]
   },
