@@ -3064,9 +3064,11 @@
     "docs/batches/B1285-SIX-TRIGRAM-YEARS-AND-IMAGE-COUNTS.md",
     "docs/HOUSE-CONDITIONALS-AND-FIXED-YEARS-B1286.json",
     "docs/batches/B1286-HOUSE-CONDITIONALS-AND-FIXED-YEARS.md",
-    "scripts/check-house-conditions-b1286.py"
+    "scripts/check-house-conditions-b1286.py",
+    "docs/HOUSE-CONDITIONAL-INPUT-REACHABILITY-B1287.json",
+    "docs/batches/B1287-HOUSE-CONDITIONAL-INPUT-REACHABILITY.md"
   ],
-  "next": "井卦六动位都保留下互兑。益改上动可得一坎但合34。放开原卦保留巽体与31，恰一坎只余渐二，同时无兑。再见不宜直接解作改盘重算。 B1287：回到起卦加数例，核渐二、家人初、渐初能否由同一总数取下卦和动爻。再分别固定姓数、午时、同日及原体上下，检验替代盘的实现边界。四 P0 继续开放，软件冻结。",
+  "next": "韩宅替代渐二因下艮七与动二异奇偶而不能起出。田宅仅家人初、渐初可起，但都变为上巽体，原日期和与午时分别固定也均无解。 B1288：放开宅年，只保留巽体与一坎，查韩宅能否同时留变兑。分体居上、动爻、午时、原日期，比较田宅已经有坎有兑的结构，判别“有坎”是否足以推出无毁。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3152,9 +3154,9 @@
     }
   },
   "last_batch": {
-    "id": "B1286",
-    "kind": "house_conditionals_and_fixed_years",
-    "public_audit": "docs/HOUSE-CONDITIONALS-AND-FIXED-YEARS-B1286.json",
+    "id": "B1287",
+    "kind": "house_conditional_input_reachability",
+    "public_audit": "docs/HOUSE-CONDITIONAL-INPUT-REACHABILITY-B1287.json",
     "new_sources": 0,
     "updated_sources": 1,
     "new_questions": 0,
@@ -6215,6 +6217,12 @@
         "audit": "docs/HOUSE-CONDITIONALS-AND-FIXED-YEARS-B1286.json",
         "active_sha256": "051cfd9dbd0645935001cf8d6966f1ec5ff2a213773069535d9d211a7c43a9b5",
         "audit_sha256": "eddc4fd5da6ebeb8ff3ac66b651368641899b6d6f611100d38be254e2e0e06d8"
+      },
+      {
+        "batch": "B1287",
+        "audit": "docs/HOUSE-CONDITIONAL-INPUT-REACHABILITY-B1287.json",
+        "active_sha256": "db8d49c79047193e0d2b96acba6a5137aec285c25e25c9a89d35930add684fdd",
+        "audit_sha256": "03cb94e57285d065b204b6c0216a4ab6b2b80e12c908bdd494b7c49253a82eed"
       }
     ]
   },
