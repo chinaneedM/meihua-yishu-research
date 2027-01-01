@@ -1,0 +1,120 @@
+{
+  "schema": "MH-WANG-HOUSE-FIRE-AND-CONTROL-DIRECTION-B1302",
+  "batch": "B1302",
+  "parent_batch": "B1301",
+  "date": "2027-01-01",
+  "summary": "文明离条的克体主火灾与卷二失火之惊有离克体前提。王宅震木生离、互兑克震、离又制兑，不能反推离克木。木体、离用、体侧互兑只落丰下三动。",
+  "baseline": {
+    "head": "e06efef89f5ee441d60446606e9e221dbca0c4a3",
+    "tree": "52885b8d5e8b9aa6a9e389cb2489d103c9e31484",
+    "sources": 3081,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/EIGHT-TRIGRAM-TIMING-AND-NUMBER-COLUMNS-B958.json",
+      "docs/SEASON-AND-HOUR-IN-JAPANESE-ANNOTATIONS-B968.json",
+      "docs/ONE-FIRE-TWO-POSITIONS-AND-SPRING-PROXIMITY-B1108.json",
+      "docs/DWELLING-LEARNING-CHAPTER-BOUNDARY-B1193.json",
+      "docs/SIX-TRIGRAM-YEARS-AND-IMAGE-COUNTS-B1285.json",
+      "docs/FIRE-CONTROL-AND-WATER-SUPPORT-B1289.json",
+      "docs/FIRE-DATES-AND-BURNING-IN-WANG-HOUSE-B1301.json",
+      "scripts/check-house-conditions-b1286.py",
+      "scripts/check-qian-static-b1282.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 1,
+    "current_image_read": true,
+    "reviewed": {
+      "MH-S-0234": {
+        "pages": [
+          32
+        ],
+        "new_pages": [
+          32
+        ],
+        "scope": "右离卦时序、左屋舍及家宅。与东北大学评注本分册登记。"
+      },
+      "MH-S-0004": {
+        "pages": [
+          47,
+          63,
+          66
+        ],
+        "scope": "离类家宅、离克体各项、家宅占及屋舍占。"
+      }
+    }
+  },
+  "data": {
+    "blobs": {
+      "docs/EIGHT-TRIGRAM-TIMING-AND-NUMBER-COLUMNS-B958.json": "bfa4215da62d3d0ee67e600cf838b467aeb94550",
+      "docs/SEASON-AND-HOUR-IN-JAPANESE-ANNOTATIONS-B968.json": "3a60c9078c3b95ef9a4cab2f758f22dd8bb2f252",
+      "docs/ONE-FIRE-TWO-POSITIONS-AND-SPRING-PROXIMITY-B1108.json": "51ed7bcda0ba8fd0ba36f697ab74033d9535dd54",
+      "docs/DWELLING-LEARNING-CHAPTER-BOUNDARY-B1193.json": "a4350314c012888921496b6992f9b921f4667c53",
+      "docs/SIX-TRIGRAM-YEARS-AND-IMAGE-COUNTS-B1285.json": "081001f8f51b7f1cfab8e777485f4caeb43cc603",
+      "docs/FIRE-CONTROL-AND-WATER-SUPPORT-B1289.json": "e94c7af466f675f4ed8bb65bb18796fc885586f1",
+      "docs/FIRE-DATES-AND-BURNING-IN-WANG-HOUSE-B1301.json": "d2ee0f250337056ed237838bdb7a1e1e307c5cb4",
+      "scripts/check-house-conditions-b1286.py": "ea05a18aba283f81defd694d20b25290e5b47740",
+      "scripts/check-qian-static-b1282.py": "2817c6a252fa4b74be9fcb3556af5912aa1eed61"
+    },
+    "views": {
+      "W47": [
+        "turn487790142view0",
+        "家宅条克体主火灾"
+      ],
+      "W63": [
+        "turn750369738view0",
+        "离卦克体，列失火之惊等或然项"
+      ],
+      "W66": [
+        "turn286940674view0",
+        "家宅占和屋舍占体生用分别论耗散、资财冷退"
+      ],
+      "J32": [
+        "turn240976785view0 / 35,37",
+        "右离时序，左屋舍、家宅分属两栏。家宅冬占不安后有克體主，末字暂不据以定与文明同文。"
+      ]
+    },
+    "scopes": {
+      "乾兑": 49,
+      "震巽": 43
+    },
+    "matches": [
+      [
+        "丰",
+        1,
+        "震离兑巽震艮"
+      ],
+      [
+        "丰",
+        2,
+        "震离兑巽震乾"
+      ],
+      [
+        "丰",
+        3,
+        "震离兑巽震震"
+      ]
+    ],
+    "roles": {
+      "震→离": "体生用",
+      "兑→震": "体侧互克体",
+      "离→兑": "用制克体者"
+    },
+    "unavailable": [
+      "国会本31、九州32本次直链失败。B958仅作时序旧核。"
+    ]
+  },
+  "checks": [
+    "核文明47家宅和63离克体分项。",
+    "重读66家宅与屋舍体生用，保留冷退。",
+    "新取早稻田32右时序和左屋舍、家宅。",
+    "全384盘按体、用和体侧互分位筛选。"
+  ],
+  "limits": [
+    "克体主火灾不是一切火灾的必要条件。",
+    "离克体的或然事项不自动变成房屋全毁。",
+    "早稻田末二字暂不据此判同异。"
+  ],
+  "next": "B1303：以丰初、二、三动固定本互，对照变艮、乾、震的差别，再查原页有无把焚毁归给变震、离用或另项的明文。检验同用同互能否推出同一特定终局。四 P0 继续开放，软件冻结。"
+}
