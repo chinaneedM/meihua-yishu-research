@@ -1,0 +1,162 @@
+{
+  "schema": "MH-ONE-DAY-OFF-IN-THE-OX-STORY-B1464",
+  "batch": "B1464",
+  "parent_batch": "B1463",
+  "date": "2027-01-01",
+  "summary": "文明与即座考四个可比叙事数字之差为零、一、零、零。统一调整两书的起算日最多对齐三条。牛例的差异不能只靠整书计日方式解释。",
+  "baseline": {
+    "head": "64c303766f89f40886aab7f52c18c56259a9a8ca",
+    "tree": "8f5198d12eae1827ab6a328dc0ee5f47c023df05",
+    "sources": 3190,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/TIMING-POSTURE-STAGE-AND-UNIT-ELIGIBILITY-B374.json",
+      "docs/RESPONSE-WINDOWS-B1043.json",
+      "docs/DEADLINE-AND-ORDINAL-B1045.json",
+      "docs/DAY-BRANCH-AND-FUTURE-PERIODS-B1214.json",
+      "docs/WHEN-THREE-YEARS-BEGIN-B1462.json",
+      "docs/THREE-YEARS-BEFORE-AND-AFTER-RELEASE-B1463.json"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": true,
+    "reviewed": {
+      "MH-S-0004": {
+        "pages": [
+          27,
+          28,
+          29,
+          30
+        ],
+        "views": [
+          "turn125061182view0",
+          "turn737024097view0",
+          "turn774285958view0",
+          "turn178156353view0"
+        ],
+        "scope": "端法古例五题数字与叙事动作。"
+      }
+    }
+  },
+  "data": {
+    "cases": [
+      "old",
+      "boy",
+      "ox",
+      "chicken",
+      "branch"
+    ],
+    "numbers": [
+      [
+        1,
+        5,
+        4
+      ],
+      [
+        7,
+        3,
+        7
+      ],
+      [
+        8,
+        6,
+        7
+      ],
+      [
+        5,
+        1,
+        4
+      ],
+      [
+        3,
+        2,
+        5
+      ]
+    ],
+    "W_forecast_numbers": [
+      5,
+      17,
+      21,
+      10,
+      10
+    ],
+    "W_first_narrative_numbers": [
+      5,
+      null,
+      20,
+      10,
+      10
+    ],
+    "S_ordinals": [
+      5,
+      null,
+      21,
+      10,
+      10
+    ],
+    "legend": "依次文明扣减、即座考扣减、后者日期减前者日期、零差条数。当天算第一日扣一，按次日起算扣零。",
+    "days": [
+      [
+        0,
+        0,
+        {
+          "old": 0,
+          "ox": 1,
+          "chicken": 0,
+          "branch": 0
+        },
+        3
+      ],
+      [
+        0,
+        1,
+        {
+          "old": -1,
+          "ox": 0,
+          "chicken": -1,
+          "branch": -1
+        },
+        1
+      ],
+      [
+        1,
+        0,
+        {
+          "old": 1,
+          "ox": 2,
+          "chicken": 1,
+          "branch": 1
+        },
+        0
+      ],
+      [
+        1,
+        1,
+        {
+          "old": 0,
+          "ox": 1,
+          "chicken": 0,
+          "branch": 0
+        },
+        3
+      ]
+    ],
+    "evidence": "文明27至30重读。即座考按B1045五行，未重取日文原页。"
+  },
+  "checks": [
+    "逐笔核四页及五项起数",
+    "核即座考旧读五行",
+    "空日序不补",
+    "两书各取今日或次日共四种组合",
+    "逐对验牛与伐木差恒为一"
+  ],
+  "limits": [
+    "只比较两书第一件带日数的叙事，未假定两书报告同一历史观测。条件是假定各书内所有日数按同一口径解释。"
+  ],
+  "next": "B1465：回查同组见证中“果五日”“果至二十日”“果十日”等引时语。检验按句式而非按书分组能否解释差一天，并以不同例的同类句子反查。四 P0 继续开放，软件冻结。",
+  "question_updates": {
+    "MH-Q-0067": "同组四项不能以全书统一偏一日消除叙事差异。先识别有日期的动作，后算起点。"
+  }
+}
