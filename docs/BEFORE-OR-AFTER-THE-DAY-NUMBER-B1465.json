@@ -1,0 +1,184 @@
+{
+  "schema": "MH-BEFORE-OR-AFTER-THE-DAY-NUMBER-B1465",
+  "batch": "B1465",
+  "parent_batch": "B1464",
+  "date": "2027-01-01",
+  "summary": "早稻田的牛与枯枝都见后字，却分在数字前后。凡带后就加一天遇枯枝失败。只认数前有后能拟合，但各见证都在同一牛例，不能独立验证。",
+  "baseline": {
+    "head": "4ad18416373eaf2bb07cb2b85951ad0cf25ec55e",
+    "tree": "1ac2415ec1fbdae4c87cf892350af1aff2583e3e",
+    "sources": 3190,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/RESPONSE-WINDOWS-B1043.json",
+      "docs/DEADLINE-AND-ORDINAL-B1045.json",
+      "docs/THREE-YEARS-BEFORE-AND-AFTER-RELEASE-B1463.json",
+      "docs/ONE-DAY-OFF-IN-THE-OX-STORY-B1464.json"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": true,
+    "reviewed": {
+      "MH-S-0234": {
+        "pages": [
+          43,
+          44,
+          45,
+          46
+        ],
+        "scope": "老人、少年与牛断、买牛、客至与伐木标日，前后字位。",
+        "views": [
+          "turn333650289view0",
+          "turn971914597view0",
+          "turn255260056view0",
+          "turn581651607view0"
+        ]
+      },
+      "MH-S-0036": {
+        "pages": [
+          15
+        ],
+        "scope": "牛合二十一、限二十，果后二十日。",
+        "views": [
+          "turn898805559view0"
+        ]
+      }
+    }
+  },
+  "data": {
+    "order": [
+      "old",
+      "ox",
+      "chicken",
+      "branch"
+    ],
+    "date_numerals": [
+      5,
+      20,
+      10,
+      10
+    ],
+    "S": [
+      5,
+      21,
+      10,
+      10
+    ],
+    "observed": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "marker_position": {
+      "W": [
+        "none",
+        "before",
+        "none",
+        "none"
+      ],
+      "J": [
+        "none",
+        "before",
+        "none",
+        "after"
+      ]
+    },
+    "hypotheses": {
+      "W": {
+        "any": {
+          "delta": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "match_count": 4,
+          "errors": []
+        },
+        "before": {
+          "delta": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "match_count": 4,
+          "errors": []
+        },
+        "after": {
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "match_count": 3,
+          "errors": [
+            1
+          ]
+        }
+      },
+      "J": {
+        "any": {
+          "delta": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "match_count": 3,
+          "errors": [
+            3
+          ]
+        },
+        "before": {
+          "delta": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "match_count": 4,
+          "errors": []
+        },
+        "after": {
+          "delta": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "match_count": 2,
+          "errors": [
+            1,
+            3
+          ]
+        }
+      }
+    },
+    "other": "K15果後二十日，期限二十。J44–45期限二十一。",
+    "blobs": {
+      "docs/RESPONSE-WINDOWS-B1043.json": "658a0813a5149ee8966831da38d3ae39f921e714",
+      "docs/DEADLINE-AND-ORDINAL-B1045.json": "07c02c4759e764cbe03cbed6ca389510bd59f5f9",
+      "docs/THREE-YEARS-BEFORE-AND-AFTER-RELEASE-B1463.json": "f61f27e7da074d1c60c02e377759be5bee3bed8b",
+      "docs/ONE-DAY-OFF-IN-THE-OX-STORY-B1464.json": "237ae2adf501e6c53bc059f0709fafef79068e36"
+    }
+  },
+  "checks": [
+    "对齐四项带数字的叙事",
+    "复读评注四帧",
+    "核庆应牛的限与报",
+    "区分有后与数前后字",
+    "按故事去重"
+  ],
+  "limits": [
+    "比较表内数词及前后位置。没有将日汉句法等同，也没有证明不同版本报告同一个历日。“前”与“后”只说字的相对位置。"
+  ],
+  "next": "B1466：做B1429至B1465按问题编排的阶段导读。校验逐批引用、程序与下一步链条，列出可按手算复核的实例及尚不能合并的判断。四 P0 继续开放，软件冻结。",
+  "question_updates": {
+    "MH-Q-0067": "比较数前后字与数后后字。牛例独占前一形式，不能区分句式作用与故事改写。"
+  }
+}
