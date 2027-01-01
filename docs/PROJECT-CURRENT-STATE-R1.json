@@ -3030,9 +3030,12 @@
     "docs/batches/B1270-JIE-REACHABILITY-BY-CASTING-RULE.md",
     "scripts/check-jie-date-inputs-b1270.py",
     "docs/JIE-OBJECT-DIRECTION-AND-HOUR-B1271.json",
-    "docs/batches/B1271-JIE-OBJECT-DIRECTION-AND-HOUR.md"
+    "docs/batches/B1271-JIE-OBJECT-DIRECTION-AND-HOUR.md",
+    "docs/SAME-HOUR-CROSS-METHOD-TEST-B1272.json",
+    "docs/batches/B1272-SAME-HOUR-CROSS-METHOD-TEST.md",
+    "scripts/check-same-hour-methods-b1272.py"
   ],
-  "next": "端法先定上下卦再加时，解四对应巳亥，解五子午，解上丑未。五个原例验算成立。14个目标各有两个时支入口，但改变爻位必连带更换时支。 B1272：固定同一时支与上震下坎，比较年月日时、端法能否同卦同动。推导必要条件，先在14组查共同入口，再用实际原例的年月日信息核是否具备比较资格。四 P0 继续开放，软件冻结。",
+  "next": "先得卦加时与年月日时法若还要求同一时支，14个目标仅节上、噬嗑四、解上相合。卷一五个端法例都能在未知年月条件下排除同刻同卦同动。 B1273：把同刻同卦的候选按十二时支和变出结果再分。专查同一本卦与时支相同而动爻不同，能否仍给出生体、克体和日期上不可区分的结果，先用解卦做对照再决定是否扩展。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3118,11 +3121,11 @@
     }
   },
   "last_batch": {
-    "id": "B1271",
-    "kind": "jie_object_direction_and_hour",
-    "public_audit": "docs/JIE-OBJECT-DIRECTION-AND-HOUR-B1271.json",
+    "id": "B1272",
+    "kind": "same_hour_cross_method_test",
+    "public_audit": "docs/SAME-HOUR-CROSS-METHOD-TEST-B1272.json",
     "new_sources": 0,
-    "updated_sources": 1,
+    "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 1,
     "new_rules": 0,
@@ -3136,7 +3139,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 3,
+    "validation_checks": 4,
     "ci": "Pending verification for this commit."
   },
   "execution_policy": {
@@ -6091,6 +6094,12 @@
         "audit": "docs/JIE-OBJECT-DIRECTION-AND-HOUR-B1271.json",
         "active_sha256": "1448fd75e2117b4ee7863a0d87b0518750e1e2418f1a423b1900c6b7bbcf8eaf",
         "audit_sha256": "5e40081c053f0982d50f3ef535209e8eedbff572a7d5dfcc91cf4128f0720973"
+      },
+      {
+        "batch": "B1272",
+        "audit": "docs/SAME-HOUR-CROSS-METHOD-TEST-B1272.json",
+        "active_sha256": "5a7016b67f80e00e612cc2a96d33303a0cc207cf05e7ada4fab2648b8d6aab5f",
+        "audit_sha256": "5fe27bba281a5c795fcd5cda5f4a14a74c73d3583d0e35623cdd3df714e96865"
       }
     ]
   },
