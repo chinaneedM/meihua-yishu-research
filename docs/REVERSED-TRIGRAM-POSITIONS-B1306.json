@@ -1,0 +1,179 @@
+{
+  "schema": "MH-REVERSED-TRIGRAM-POSITIONS-B1306",
+  "batch": "B1306",
+  "parent_batch": "B1305",
+  "date": "2027-01-01",
+  "summary": "四栏反排仍成合法本互结构，当且仅当初同五、二同上。64卦里16卦满足，4自同、6对互换。同具乾兑离巽只革、小畜、履、鼎四卦。",
+  "baseline": {
+    "head": "f1f45f0d17c658f60393c6e4acd0caadb9d44f31",
+    "tree": "7344fcdb26a48498b450a60b7cd09be9fee2add9",
+    "sources": 3081,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/ANIMAL-CRY-CASE-ROLE-CONFLICT-B1031.json",
+      "docs/TWO-MATCHED-FOURTH-LINE-NARRATIVES-B1277.json",
+      "docs/WANG-HOUSE-WOMEN-AND-DISPUTES-B1304.json",
+      "docs/PLUM-AND-CHICKEN-ROLE-SELECTION-B1305.json",
+      "scripts/check-qian-static-b1282.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false
+  },
+  "data": {
+    "blobs": {
+      "docs/ANIMAL-CRY-CASE-ROLE-CONFLICT-B1031.json": "0e548b5f64b2fc93601a048c09649baf10a80d6e",
+      "docs/TWO-MATCHED-FOURTH-LINE-NARRATIVES-B1277.json": "26a8dbcc061e909d650a4066c7f2c6fc0bd72716",
+      "docs/WANG-HOUSE-WOMEN-AND-DISPUTES-B1304.json": "4747d64754efe03a81b3bd136bb8bf4f2a983014",
+      "docs/PLUM-AND-CHICKEN-ROLE-SELECTION-B1305.json": "42323b5e83240f5e551a7bbdece3b92b64eefb35",
+      "scripts/check-qian-static-b1282.py": "2817c6a252fa4b74be9fcb3556af5912aa1eed61",
+      "scripts/check-reversed-trigrams-b1306.py": "d43ed32b477e8248d223d96215e9546bdcf4ea31"
+    },
+    "results": {
+      "reversible": [
+        [
+          "乾",
+          "111111",
+          "乾乾乾乾",
+          "乾"
+        ],
+        [
+          "小畜",
+          "111011",
+          "巽乾离兑",
+          "革"
+        ],
+        [
+          "履",
+          "110111",
+          "乾兑巽离",
+          "鼎"
+        ],
+        [
+          "中孚",
+          "110011",
+          "巽兑艮震",
+          "小过"
+        ],
+        [
+          "革",
+          "101110",
+          "兑离乾巽",
+          "小畜"
+        ],
+        [
+          "既济",
+          "101010",
+          "坎离离坎",
+          "既济"
+        ],
+        [
+          "随",
+          "100110",
+          "兑震巽艮",
+          "蛊"
+        ],
+        [
+          "屯",
+          "100010",
+          "坎震艮坤",
+          "谦"
+        ],
+        [
+          "鼎",
+          "011101",
+          "离巽兑乾",
+          "履"
+        ],
+        [
+          "蛊",
+          "011001",
+          "艮巽震兑",
+          "随"
+        ],
+        [
+          "未济",
+          "010101",
+          "离坎坎离",
+          "未济"
+        ],
+        [
+          "蒙",
+          "010001",
+          "艮坎坤震",
+          "豫"
+        ],
+        [
+          "小过",
+          "001100",
+          "震艮兑巽",
+          "中孚"
+        ],
+        [
+          "谦",
+          "001000",
+          "坤艮震坎",
+          "屯"
+        ],
+        [
+          "豫",
+          "000100",
+          "震坤坎艮",
+          "蒙"
+        ],
+        [
+          "坤",
+          "000000",
+          "坤坤坤坤",
+          "坤"
+        ]
+      ],
+      "group": [
+        [
+          "小畜",
+          "巽乾离兑",
+          "革"
+        ],
+        [
+          "履",
+          "乾兑巽离",
+          "鼎"
+        ],
+        [
+          "革",
+          "兑离乾巽",
+          "小畜"
+        ],
+        [
+          "鼎",
+          "离巽兑乾",
+          "履"
+        ]
+      ]
+    },
+    "columns": [
+      "卦名",
+      "自初至上，1阳0阴",
+      "本上、本下、上互、下互",
+      "四栏倒序后对应的本卦"
+    ],
+    "definition": "只反转四栏顺序，不倒转单个经卦内的爻位，也不重排或指定动爻。",
+    "run": "python3 scripts/check-reversed-trigrams-b1306.py"
+  },
+  "checks": [
+    "64卦按本上下与两互生成四栏，直接逆查。",
+    "不借结果，按相互覆盖的三爻段推导首尾条件。",
+    "核反排两次回到本卦。",
+    "验四个名称相同而位置不同者及自同项。"
+  ],
+  "limits": [
+    "不是把六爻上下颠倒，也未立起动爻映射。",
+    "倒序只是找同组反例的方法，不能推出传承、吉凶或事件顺序。"
+  ],
+  "next": "B1307：在革、小畜、履、鼎的24个动位中遮住卦名，分层加入兑为体、离克体、巽为股或鸡及艮土生兑，检验哪条是真正的位置证据。再与观梅原文“兑为少女”所在的解释次序核对。四 P0 继续开放，软件冻结。",
+  "question_updates": {
+    "MH-Q-0032": "同一组乾兑离巽有四种合法本互布局，单独列类象不能辨卦。以反序查对照，不把反序当古法。"
+  }
+}
