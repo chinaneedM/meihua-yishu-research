@@ -3321,9 +3321,12 @@
     "docs/batches/B1399-DING-WITHOUT-THE-NAME.md",
     "scripts/check-ding-recovery-b1399.py",
     "docs/TWO-PLUCKING-LINES-AND-TWO-CHANGED-HEXAGRAMS-B1400.json",
-    "docs/batches/B1400-TWO-PLUCKING-LINES-AND-TWO-CHANGED-HEXAGRAMS.md"
+    "docs/batches/B1400-TWO-PLUCKING-LINES-AND-TWO-CHANGED-HEXAGRAMS.md",
+    "docs/READING-BACK-FROM-THE-CHANGED-FIGURE-B1401.json",
+    "docs/batches/B1401-READING-BACK-FROM-THE-CHANGED-FIGURE.md",
+    "scripts/check-nuclear-inversion-b1401.py"
   ],
-  "next": "泰与否初爻都有拔茅，以其彙之前的共同字句不足以定位。以升及下乾可独定泰初。两案的变卦升恒只差一画，却不能在单动条件下互换。 B1401：把两案共有的候选数规律扩到全部384盘，核变卦与互卦同给时到底还差哪一画，检查上下互次序能否破局。四 P0 继续开放，软件冻结。",
+  "next": "一般一爻变与普通互法下，给出变卦和不记顺序的两互，256 盘可唯一还原，其余 128 盘恰成 64 对初上二解。再补互序对这 64 对均无用。 B1402：加入年月日时和物方加时两种原例约束，复查普通互二解，再单测乾坤改取变互对唯一性的影响。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3409,13 +3412,13 @@
     }
   },
   "last_batch": {
-    "id": "B1400",
-    "kind": "two_plucking_lines_and_two_changed_hexagrams",
-    "public_audit": "docs/TWO-PLUCKING-LINES-AND-TWO-CHANGED-HEXAGRAMS-B1400.json",
+    "id": "B1401",
+    "kind": "reading_back_from_the_changed_figure",
+    "public_audit": "docs/READING-BACK-FROM-THE-CHANGED-FIGURE-B1401.json",
     "new_sources": 0,
-    "updated_sources": 4,
+    "updated_sources": 0,
     "new_questions": 0,
-    "updated_questions": 1,
+    "updated_questions": 0,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
@@ -7156,6 +7159,12 @@
         "audit": "docs/TWO-PLUCKING-LINES-AND-TWO-CHANGED-HEXAGRAMS-B1400.json",
         "active_sha256": "4cd264c4581c72215099748be0615cb8a1c59e504ceae7385f5d2bcb354f9a0f",
         "audit_sha256": "e4ba1ef605167b4a492dd7f93dcce2f923cedc3e10803a42a5dbef3915063aed"
+      },
+      {
+        "batch": "B1401",
+        "audit": "docs/READING-BACK-FROM-THE-CHANGED-FIGURE-B1401.json",
+        "active_sha256": "4c0c6bf9334ae9cc36557116f0eb3ea09630511eb20db28602ce7afbac234bfb",
+        "audit_sha256": "d674e5efa7e21337b4dc002a6f641730842edd6accb6ecd075a4593da863463e"
       }
     ]
   },
