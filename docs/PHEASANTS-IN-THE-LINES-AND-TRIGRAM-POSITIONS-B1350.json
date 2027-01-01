@@ -1,0 +1,165 @@
+{
+  "schema": "MH-PHEASANTS-IN-THE-LINES-AND-TRIGRAM-POSITIONS-B1350",
+  "batch": "B1350",
+  "parent_batch": "B1349",
+  "date": "2027-01-01",
+  "summary": "依B1314校验64页386条，雉两见均本上离，鼎九三在下巽，旅六五在上离。禽四见，鸡三字形零见。区分字面、说卦配对和注疏。",
+  "baseline": {
+    "head": "23855f5bc7ba8bdc31a20e105508d5b8e679a398",
+    "tree": "670474350af9962460ff6d7c530ae143c6407d57",
+    "sources": 3114,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/TASK-OBSERVATION-AND-GROUP-QUALIFICATION-B869.json",
+      "docs/BLOOD-IN-SIX-LINES-B1314.json",
+      "docs/BIRDS-PHEASANT-AND-OVERLAPPING-IMAGE-TABLES-B1349.json",
+      "scripts/check-matched-positions-b1331.py",
+      "scripts/check-pheasant-positions-b1350.py",
+      "scripts/check-blood-lines-b1314.py"
+    ],
+    "new": 2,
+    "new_page_coverage": 0,
+    "current_image_read": false,
+    "reviewed": {
+      "MH-S-0014": {
+        "scope": "说卦八动物，巽鸡、离雉相对。",
+        "receipt": "turn140771810view0 L194",
+        "image_verified": false
+      },
+      "MH-S-0384": {
+        "scope": "鼎九三雉膏不食",
+        "receipt": "turn253413676view0 L124",
+        "image_verified": false
+      },
+      "MH-S-0433": {
+        "scope": "旅六五射雉及上九鸟焚其巢",
+        "receipt": "turn955660040view0 L126 / turn835425760view0 L127",
+        "image_verified": false
+      }
+    }
+  },
+  "data": {
+    "blobs": {
+      "docs/TASK-OBSERVATION-AND-GROUP-QUALIFICATION-B869.json": "43daeaac6d360facadec6545d0fb02707651e27f",
+      "docs/BLOOD-IN-SIX-LINES-B1314.json": "f2c257794eb651b425332483b3986fa0ec4e45d5",
+      "docs/BIRDS-PHEASANT-AND-OVERLAPPING-IMAGE-TABLES-B1349.json": "590ec9173db66a6c65fb0e5881bfa7391163817c",
+      "scripts/check-matched-positions-b1331.py": "f38d01d0dba643fc324a31dcaf713c64fa5b8f35",
+      "scripts/check-pheasant-positions-b1350.py": "f88762d8fe3f057affb73e760541f7865216519d",
+      "scripts/check-blood-lines-b1314.py": "37b0edfd4e96c1aace509780c1a32dfa50d0722a"
+    },
+    "occurrences": [
+      [
+        "恒",
+        4,
+        "禽",
+        "MH-S-0378",
+        126,
+        "九四",
+        "震巽兑乾"
+      ],
+      [
+        "鼎",
+        3,
+        "雉",
+        "MH-S-0384",
+        124,
+        "九三",
+        "离巽兑乾"
+      ],
+      [
+        "师",
+        5,
+        "禽",
+        "MH-S-0386",
+        126,
+        "六五",
+        "坤坎坤震"
+      ],
+      [
+        "井",
+        1,
+        "禽",
+        "MH-S-0392",
+        122,
+        "初六",
+        "坎巽离兑"
+      ],
+      [
+        "比",
+        5,
+        "禽",
+        "MH-S-0419",
+        126,
+        "九五",
+        "坎坤艮坤"
+      ],
+      [
+        "旅",
+        5,
+        "雉",
+        "MH-S-0433",
+        126,
+        "六五",
+        "离艮兑巽"
+      ]
+    ],
+    "columns": [
+      "卦",
+      "自下序",
+      "字",
+      "来源",
+      "行",
+      "题",
+      "本上本下互上互下"
+    ],
+    "coverage": {
+      "standard": 384,
+      "extra": 2,
+      "characters": "雉禽雞鷄鸡",
+      "pin": "B1314各页爻题爻文逐项校哈希，复用原录，未重新下载64页。"
+    },
+    "upper_li": 48,
+    "own_li_hits": 1
+  },
+  "checks": [
+    "逐页校验后扫描五字",
+    "鼎旅原页重核",
+    "六处本互独立复算",
+    "说卦与注疏分层"
+  ],
+  "limits": [
+    "只查所列字形，未覆盖别称或通假，卦辞、象、彖、注文未混入。两处不足以认定成文机制。"
+  ],
+  "next": "B1351：查中孚上九“翰音”在《礼记》鸡名与《周易》注释中的差别。对读王弼、孔颖达及其他注本，核谁明取巽鸡，谁解为声高，尝试用同卦九二鸣鹤与贲六四翰如作反例。四 P0 继续开放，软件冻结。",
+  "added_sources": [
+    {
+      "id": "MH-S-3115",
+      "title": "《周易正义》鼎卦注疏录文",
+      "url": "https://zh.wikisource.org/wiki/周易正義/05鼎",
+      "locator": "turn107452072view0 L174、176",
+      "assessment": "鼎耳及膏不得食，注疏从器用、爻位等解释。",
+      "kind": "primary_transcription",
+      "image_verified": false,
+      "access_checked": "2027-01-01",
+      "access_level": "text",
+      "redistribution": "定位及释意。"
+    },
+    {
+      "id": "MH-S-3116",
+      "title": "《周易正义》旅卦注疏录文",
+      "url": "https://zh.wikisource.org/wiki/周易正義/06旅",
+      "locator": "turn474013601view0 L168、170",
+      "assessment": "旅六五注与疏，疏指失矢而不可得雉。",
+      "kind": "primary_transcription",
+      "image_verified": false,
+      "access_checked": "2027-01-01",
+      "access_level": "text",
+      "redistribution": "定位及释意。"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0032": "鼎九三反驳雉字总在离爻所在经卦的强说。"
+  }
+}
