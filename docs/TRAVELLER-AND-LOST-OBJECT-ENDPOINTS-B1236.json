@@ -1,0 +1,113 @@
+{
+  "schema": "MH-TRAVELLER-AND-LOST-OBJECT-ENDPOINTS-B1236",
+  "batch": "B1236",
+  "parent_batch": "B1235",
+  "date": "2027-01-01",
+  "summary": "三册同一体用关系下，行人即至与失物易寻分属时间和难易。迟归与迟得都写迟，动作仍不同。家畜饲养材料未补走失后归期。",
+  "baseline": {
+    "head": "ffe9164493f1bd6aaa4834c40a5022f357f33ff1",
+    "tree": "a522e7faf3564aeb835917ead9e8aa6edb923b5c",
+    "sources": 3064,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/WAITING-TRAVELLER-THREE-WITNESS-COLLATION-B945.json",
+      "docs/LOST-OBJECT-THREE-WITNESS-COLLATION-B950.json",
+      "docs/ANIMAL-CASTING-TIME-AND-RECOVERY-RECORD-B988.json",
+      "B658",
+      "B1235"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false
+  },
+  "data": {
+    "blobs": {
+      "docs/WAITING-TRAVELLER-THREE-WITNESS-COLLATION-B945.json": "81e5bcfc9abfd25bc5ca3c3061651241e129abf0",
+      "docs/LOST-OBJECT-THREE-WITNESS-COLLATION-B950.json": "ec4bbd9b72fc437841a7375fac9573bebbdbafe7",
+      "docs/ANIMAL-CASTING-TIME-AND-RECOVERY-RECORD-B988.json": "35f6e5ce2ccd3c28da68aca8606f6e6759930159"
+    },
+    "order": [
+      "体克用",
+      "用克体",
+      "体生用",
+      "用生体",
+      "体用比和"
+    ],
+    "rows": [
+      {
+        "source": "MH-S-2418",
+        "person": [
+          "行人遲歸",
+          "行人不歸",
+          "行人未至",
+          "行人即至",
+          "歸期不日至矣"
+        ],
+        "object": [
+          "可尋遲得",
+          "必不可〔N01〕",
+          "物必難見",
+          "物必易尋",
+          "物終不失"
+        ]
+      },
+      {
+        "source": "MH-S-2416",
+        "person": [
+          "行人遲歸",
+          "行人不歸",
+          "行人未至",
+          "行人即至",
+          "歸期不日至矣"
+        ],
+        "object": [
+          "可尋遲得",
+          "必不可尋",
+          "物必難見",
+          "物必易尋",
+          "物終不失"
+        ]
+      },
+      {
+        "source": "MH-S-0036",
+        "person": [
+          "行人遲歸",
+          "行人不歸",
+          "行人未至",
+          "行人即至",
+          "歸期不日至矣"
+        ],
+        "object": [
+          "可尋遲得",
+          "必不可尋",
+          "物必難見",
+          "必易尋",
+          "物終不失"
+        ]
+      }
+    ],
+    "extraction": "按同一source_id配对。裁至又以之前，仅匹配关系标记时折合体和尅，保留各自原录断语、疑槽及省字。",
+    "animal_comparison": {
+      "C20": "群物、单物、初生、置买。初生年月日時，亦可以初置買之時推之。",
+      "S57R": "第二十五章 家畜を飼ふ時の占法。牛馬犬猫雞。拟饲养，生时不详时以买入或受赠的年月日时。"
+    },
+    "constructed_test": [
+      "行人未至，后来才至，与不归不同。",
+      "容易找到但暂时无法取得，并不自相矛盾。",
+      "由人送回与自行归来均可使物归原主，不能凭最终归属选择一种过程。"
+    ]
+  },
+  "checks": [
+    "依三个来源编号配对，逐册核五组体用方向。",
+    "核国会折损与庆应省物字，不以多数补原文。",
+    "三册比和在行人句均明说归期，在失物句均未列时长。",
+    "核文明动物与即座考饲养的题名及取时对象。"
+  ],
+  "limits": [
+    "既有校读的配对复核，不新增图验、独立实例或预测评价。",
+    "不定义统一找回时限，不规定走失宠物一律归某门。"
+  ],
+  "next": "B1237：核卷二“易尋”“可尋遲得”及卷三“速可追尋”中的速究竟修饰行动、可寻还是得到。查书内“速可”平行用法和反例，先对照B658与B1227。四 P0 继续开放，软件冻结。"
+}
