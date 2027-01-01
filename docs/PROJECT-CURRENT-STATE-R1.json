@@ -2885,9 +2885,11 @@
     "docs/batches/B1207-MEIHUA-HISTORICAL-DIARY-CANDIDATE.md",
     "docs/B1208-DONG-DIARY-ACCESS-NOTE.md",
     "docs/DONG-DIARY-ACCESS-BOUNDARY-B1208.json",
-    "docs/batches/B1208-DONG-DIARY-ACCESS-BOUNDARY.md"
+    "docs/batches/B1208-DONG-DIARY-ACCESS-BOUNDARY.md",
+    "docs/MONTH-NUMBER-SEASON-AND-BRANCH-B1209.json",
+    "docs/batches/B1209-MONTH-NUMBER-SEASON-AND-BRANCH.md"
   ],
-  "next": "B1208完成董文涣日记有限取证及入账：复核现代书目介绍与牙牌数转引，新增2条文本线索，不新增梅花原页、案例或历日锚。岘/砚/研樵异题及存期不改定；馆目受访问验证限制，125起不得视作梅花样本。未取得可复核梅花占条目，日记支线有限封存，MH-Q-0066保持开放。 B1209：转入卦气旺衰与月令、历月/节月边界研究。先定向核旧证据与跨术数共同基础索引，区分起卦年月日取数、旺衰季节参照及月建映射；建立候选及分歧边界，不预设农历月或节月唯一正确，不重复旧算。董文涣日记仅获具体梅花条目可定位原页时重开；0064/0065/0066/0001依既有重开门槛，四P0开放，软件/Schema冻结，完整NEXT历史保留。",
+  "next": "B1209 复看文明书局本七页。起例给月名与数字，卦气表给土月与旺衰，时令篇并列月日。季名与土月重合时缺优先判据，月支的交接点仍无明文。 B1210：沿文明卷二30–31与36，检验同一个月日分歧能否因体、生体、克体三个主语而改变判读。先核旧实验覆盖，建立最小可复算的对照，严格区分宜忌、旺衰与预测结果。四P0按原条件重开，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2973,13 +2975,13 @@
     }
   },
   "last_batch": {
-    "id": "B1208",
-    "kind": "dong_diary_access_boundary",
-    "public_audit": "docs/DONG-DIARY-ACCESS-BOUNDARY-B1208.json",
-    "new_sources": 2,
-    "updated_sources": 0,
+    "id": "B1209",
+    "kind": "month_number_season_and_branch",
+    "public_audit": "docs/MONTH-NUMBER-SEASON-AND-BRANCH-B1209.json",
+    "new_sources": 0,
+    "updated_sources": 1,
     "new_questions": 0,
-    "updated_questions": 1,
+    "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
@@ -2992,7 +2994,7 @@
     "private_manuscript_read": false,
     "production_software_changed": false,
     "validation_checks": 7,
-    "ci": "Pending exact push. See Actions on the published commit."
+    "ci": "Pending verification for this commit."
   },
   "execution_policy": {
     "version": "R1",
@@ -5568,6 +5570,12 @@
         "audit": "docs/DONG-DIARY-ACCESS-BOUNDARY-B1208.json",
         "active_sha256": "3891f477c04a348417b313cb1807c51febed0bb9fede098c2a3b4463deb71d49",
         "audit_sha256": "709e631054ba629e77696fed6a769d5aa644a5440b5fbcf46af7fa036ccb7df0"
+      },
+      {
+        "batch": "B1209",
+        "audit": "docs/MONTH-NUMBER-SEASON-AND-BRANCH-B1209.json",
+        "active_sha256": "731f3357c5b18b2ca783cc8ccb73985e51cb7376401c1da8954cf5eae9fd00f4",
+        "audit_sha256": "00658da800f2a1bc2a1ece6be673568b58821c212bf2273c05b9ed85512e4f87"
       }
     ]
   },
