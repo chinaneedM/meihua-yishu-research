@@ -1,0 +1,151 @@
+{
+  "schema": "MH-RULING-DAY-AND-NAMED-EVENTS-B1244",
+  "batch": "B1244",
+  "parent_batch": "B1243",
+  "date": "2027-01-01",
+  "summary": "谚解188左有定日期之法，所定事件仍缺。201右失物小注另有动词。求名与失物都出现用卦，不足以互补事件、取用前提和选日法。",
+  "baseline": {
+    "head": "cafd8d9745a857655c9a06d106e10a09988bd80d",
+    "tree": "115e884d233f0ffc1eb01e5ef73938f26d479a1c",
+    "sources": 3067,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/NAME-GATE-ENDPOINT-AND-TIME-REFERENCE-B351.json",
+      "docs/PURSUIT-WEALTH-TRANSACTION-THREE-WITNESS-COLLATION-B947.json",
+      "docs/LEARNING-NAME-THREE-WITNESS-COLLATION-B948.json",
+      "docs/MERIT-TIMING-AND-PACKAGE-REVIEW-B981.json",
+      "docs/LOST-OBJECT-SEARCH-DAY-AND-PLACE-B985.json",
+      "docs/SEARCH-DAY-KANA-AND-WITNESS-CORRECTION-B1238.json",
+      "docs/LOST-OBJECT-RULING-DAY-B1239.json"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false
+  },
+  "data": {
+    "source_blobs": {
+      "docs/NAME-GATE-ENDPOINT-AND-TIME-REFERENCE-B351.json": "c9352fa403047883506caee56031f6d6a9485bc0",
+      "docs/PURSUIT-WEALTH-TRANSACTION-THREE-WITNESS-COLLATION-B947.json": "60d05dc73c5ba9123468e603fa288b145e64875f",
+      "docs/LEARNING-NAME-THREE-WITNESS-COLLATION-B948.json": "2c6a66c8e5de2751fc5b76c930d56f88dd00d329",
+      "docs/MERIT-TIMING-AND-PACKAGE-REVIEW-B981.json": "387d577dc6c2b273f9c1fc1e9113bb03946d73c5",
+      "docs/LOST-OBJECT-SEARCH-DAY-AND-PLACE-B985.json": "d8fc6a56e5c5ecefa997d88c122ec54a9b9fd8c3",
+      "docs/SEARCH-DAY-KANA-AND-WITNESS-CORRECTION-B1238.json": "27b8d549b36f76689c43d36b8bc822d22232111c",
+      "docs/LOST-OBJECT-RULING-DAY-B1239.json": "ede3cb17469de1321ffbf93e40acc04d52ee908e"
+    },
+    "fields": [
+      "题与定位",
+      "层次",
+      "主体或所问",
+      "条件或前提",
+      "取法",
+      "所定事项"
+    ],
+    "rows": [
+      [
+        "谚解188右",
+        "正文及小注分别据B981",
+        "求名者",
+        "欲知成名之日",
+        "生體之卦氣詳之",
+        "成名；小注另提名誉与改名"
+      ],
+      [
+        "谚解188左",
+        "正文",
+        "求名者",
+        "又如無生體之卦則名無成就",
+        "止看用卦中時序類以定日期",
+        null
+      ],
+      [
+        "谚解188左",
+        "小注据B981摘要",
+        "求名者",
+        "欲知日限",
+        null,
+        null
+      ],
+      [
+        "谚解188左至189右",
+        "另起在任段",
+        "在任者",
+        "已经在任",
+        "克体之卦气",
+        "见祸"
+      ],
+      [
+        "谚解201右",
+        "失物小字",
+        "所失之物，寻找者未明写",
+        "又コヽニ其失タル日ヲ不問",
+        "用卦ノ主ドル日ト",
+        "寻出为暂读"
+      ],
+      [
+        "国会九州41左10–11",
+        "求财正文",
+        "得财或破财",
+        "两次欲知分别点事",
+        "生体、克体分别取卦气",
+        "得财日、破财日"
+      ]
+    ],
+    "tests": [
+      [
+        "紧承无成就",
+        "所定即成名日",
+        "若同一求名同一时段且无成就取强义，事件不存在"
+      ],
+      [
+        "紧承无成就",
+        "所定即未成结果揭晓之日",
+        "可设想，但须补出揭晓事件"
+      ],
+      [
+        "回接成名之日",
+        "有成路径另取用卦",
+        "须证中间句不管止看，尚缺"
+      ],
+      [
+        "另起一般定期",
+        "只列办法，事项由占题补足",
+        "可保留未定，不能据此推所有事项同取用卦"
+      ]
+    ],
+    "parallel": {
+      "civil": [
+        {
+          "id": "C8",
+          "civil": "若無克體之卦，則名易就",
+          "keio": "又如無生體之卦，則名無成就",
+          "axis": "否定门槛，B190旧异文复核不重计"
+        },
+        {
+          "id": "C9",
+          "civil": "止看卦體時序之類，以定日期",
+          "keio": "止看用卦中時序類以定日期",
+          "axis": "体/用时序不同；庆应日期事件未明"
+        }
+      ],
+      "lost": [
+        "又コヽニ其失タル日ヲ不問",
+        "又尋子出ス日ヲ考ルコト",
+        "用卦ノ主ドル日ト",
+        "知ル也故アル哉"
+      ]
+    }
+  },
+  "checks": [
+    "对照B981、B948同序字串，文明异文另存。",
+    "区分求名与在任，日限与事件另记。",
+    "以同页求财两次欲知作语法对照。",
+    "四种断法列出须另补的成分。"
+  ],
+  "limits": [
+    "无独立标点或图验新增。求名不成与以后另一次求名不可混作同一事件。",
+    "201右寻出读法仍受B1238字形限制。"
+  ],
+  "next": "B1245：沿求财同页的“欲知得財之日”与“欲知破財之日”核B947、B352诸本。查长短本有没有给出换取体克用或体生用的适用条件，并用一组生体与体克用同时出现的结构检验取日分歧。四 P0 继续开放，软件冻结。"
+}
