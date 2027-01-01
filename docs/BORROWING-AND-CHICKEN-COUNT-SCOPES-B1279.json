@@ -1,0 +1,101 @@
+{
+  "schema": "MH-BORROWING-AND-CHICKEN-COUNT-SCOPES-B1279",
+  "batch": "B1279",
+  "parent_batch": "B1278",
+  "date": "2027-01-01",
+  "summary": "借物两种读数都只有二巽。鸡鸣评注若三乾逐位计，恰要用到借物三个巽所在的位置。六位置全部64种固定取舍均不能同时满足两题。",
+  "baseline": {
+    "head": "92ea0f74a4d6e29d4b3cca77369666ef7866b6f9",
+    "tree": "70aba7d5d5fd3553f38a6f8282079ef8a288e8d3",
+    "sources": 3081,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/SOUND-SEGMENTATION-AND-OBSERVATION-WINDOW-B224.json",
+      "docs/JIBEN-NEIGHBOUR-FEEDBACK-AND-COUNT-VARIANTS-B309.json",
+      "docs/NUCLEAR-POSITIONS-AND-DIAGRAM-LINES-B995.json",
+      "docs/DIRECTION-AND-STATIC-SELF-COMPARISON-B1275.json",
+      "docs/TWO-MATCHED-FOURTH-LINE-NARRATIVES-B1277.json",
+      "docs/MORNING-FOURTH-LINE-CONTROLS-B1278.json"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": true,
+    "reviewed": {
+      "MH-S-0036": {
+        "pages": [
+          12
+        ],
+        "scope": "夜扣门左叶，二乾金二巽木及其后断语。"
+      }
+    }
+  },
+  "data": {
+    "blobs": {
+      "docs/SOUND-SEGMENTATION-AND-OBSERVATION-WINDOW-B224.json": "b74528e77988d188c909ae3e5059809a7493d33d",
+      "docs/JIBEN-NEIGHBOUR-FEEDBACK-AND-COUNT-VARIANTS-B309.json": "a75544f8e052e20c70eb9fae15914e504da50af7",
+      "docs/NUCLEAR-POSITIONS-AND-DIAGRAM-LINES-B995.json": "4d97a5146b42a5fe4aa0fce06bcee0ca1100655d",
+      "docs/DIRECTION-AND-STATIC-SELF-COMPARISON-B1275.json": "b68b64997eb07cebf0c18bc2422ca3b0a8986ee4",
+      "docs/TWO-MATCHED-FOURTH-LINE-NARRATIVES-B1277.json": "26a8dbcc061e909d650a4066c7f2c6fc0bd72716",
+      "docs/MORNING-FOURTH-LINE-CONTROLS-B1278.json": "82035d37dab0f8c5866de528293e9abb05ad347f"
+    },
+    "order": [
+      "本上",
+      "本下",
+      "上互",
+      "下互",
+      "变上",
+      "变下"
+    ],
+    "borrow": "乾巽乾乾巽巽",
+    "chicken": "巽乾离兑乾乾",
+    "matches": {
+      "W": [
+        "101111",
+        "111101",
+        "111110"
+      ],
+      "K": [
+        "001111",
+        "011101",
+        "011110",
+        "100111",
+        "101011",
+        "110101",
+        "110110",
+        "111001",
+        "111010"
+      ],
+      "D": [
+        "010011",
+        "010111",
+        "011011",
+        "011111",
+        "110011",
+        "110111",
+        "111011",
+        "111111"
+      ],
+      "WD": [],
+      "KD": []
+    },
+    "model": "每个位置计一次或省去，1为取，0为舍，所有题用同一位置集合。按经卦名计，不合并五行。",
+    "readings": {
+      "W": "文明印十三三乾二巽，沿B309旧校；本轮已看页，后续调图失败，不声称本次独立定字。",
+      "K": "庆应12左复看二乾二巽。",
+      "D": "评注图45右三ツノ乾，复用B995旧核，直链本次失败。"
+    }
+  },
+  "checks": [
+    "复取庆应借物，文明与评注分别标明旧校依赖。",
+    "重建本上下、互上下、变上下。",
+    "64种取舍分开检验三条读数和两组交集。",
+    "核按名计乾不等于按金计兑。"
+  ],
+  "limits": [
+    "跨书反例不能证明同一作者自相矛盾。",
+    "不排除按任务更换口径、按重复卦名归并或把三乾用作修辞。"
+  ],
+  "next": "B1280：查东北大学藏评注本自身的邻夜借物，优先找与鸡占三乾同书的计数字样。若原图缺失，核已有评注或谚解的其他双计实例，分清资料缺口和已有反例。四 P0 继续开放，软件冻结。"
+}
