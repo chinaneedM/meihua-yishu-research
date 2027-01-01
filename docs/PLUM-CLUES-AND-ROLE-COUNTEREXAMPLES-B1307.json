@@ -1,0 +1,424 @@
+{
+  "schema": "MH-PLUM-CLUES-AND-ROLE-COUNTEREXAMPLES-B1307",
+  "batch": "B1307",
+  "parent_batch": "B1306",
+  "date": "2027-01-01",
+  "summary": "观梅题在四卦24盘中限兑体余6盘，加变艮只余革初。放开至384盘，五项位置条件中最少四项可唯一回查，共三种组合，每组都需兑体与变艮。",
+  "baseline": {
+    "head": "0739327f47160083b6a66e5c2cd05088509dd14f",
+    "tree": "6ac6482ab07f5bdb1167331d3b3fc9581fc2a2b0",
+    "sources": 3081,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/CONTEXTUAL-IMAGE-SELECTION-B110.json",
+      "docs/PLUM-FIRE-MANUSCRIPT-COLLATION-B1212.json",
+      "docs/TWO-MATCHED-FOURTH-LINE-NARRATIVES-B1277.json",
+      "docs/PLUM-AND-CHICKEN-ROLE-SELECTION-B1305.json",
+      "docs/REVERSED-TRIGRAM-POSITIONS-B1306.json",
+      "scripts/check-house-conditions-b1286.py",
+      "scripts/check-qian-static-b1282.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false
+  },
+  "data": {
+    "blobs": {
+      "docs/CONTEXTUAL-IMAGE-SELECTION-B110.json": "c9ec55265bfed7735cbcb26044efcf156418aff6",
+      "docs/PLUM-FIRE-MANUSCRIPT-COLLATION-B1212.json": "4172b139953c8e364ecafdac5bc75a4c1adae11c",
+      "docs/TWO-MATCHED-FOURTH-LINE-NARRATIVES-B1277.json": "26a8dbcc061e909d650a4066c7f2c6fc0bd72716",
+      "docs/PLUM-AND-CHICKEN-ROLE-SELECTION-B1305.json": "42323b5e83240f5e551a7bbdece3b92b64eefb35",
+      "docs/REVERSED-TRIGRAM-POSITIONS-B1306.json": "a7433010ac8360bc28a9fbd38d6f444104c3c21c",
+      "scripts/check-house-conditions-b1286.py": "ea05a18aba283f81defd694d20b25290e5b47740",
+      "scripts/check-qian-static-b1282.py": "2817c6a252fa4b74be9fcb3556af5912aa1eed61"
+    },
+    "fields": {
+      "A": "兑作静体",
+      "B": "本互四处有离，不先限定原用",
+      "C": "互中巽",
+      "D": "本互四处有乾",
+      "E": "变动侧为艮"
+    },
+    "group": {
+      "total": 24,
+      "metal_body": 12,
+      "dui_body": [
+        "履4",
+        "履5",
+        "履6",
+        "革1",
+        "革2",
+        "革3"
+      ],
+      "dui_body_change_gen": [
+        "革1"
+      ],
+      "xun_upper_qian_body": [
+        "小畜4",
+        "小畜5",
+        "小畜6"
+      ]
+    },
+    "all_subsets": {
+      "A": {
+        "count": 48,
+        "examples": [
+          "夬1",
+          "夬2",
+          "夬3",
+          "履4",
+          "履5",
+          "履6",
+          "兑1",
+          "兑2"
+        ]
+      },
+      "B": {
+        "count": 162,
+        "examples": [
+          "大有1",
+          "大有2",
+          "大有3",
+          "大有4",
+          "大有5",
+          "大有6",
+          "小畜1",
+          "小畜2"
+        ]
+      },
+      "C": {
+        "count": 96,
+        "examples": [
+          "履1",
+          "履2",
+          "履3",
+          "履4",
+          "履5",
+          "履6",
+          "兑1",
+          "兑2"
+        ]
+      },
+      "D": {
+        "count": 120,
+        "examples": [
+          "乾1",
+          "乾2",
+          "乾3",
+          "乾4",
+          "乾5",
+          "乾6",
+          "夬1",
+          "夬2"
+        ]
+      },
+      "E": {
+        "count": 48,
+        "examples": [
+          "大有4",
+          "小畜5",
+          "泰6",
+          "睽4",
+          "中孚5",
+          "临6",
+          "同人1",
+          "革1"
+        ]
+      },
+      "AB": {
+        "count": 21,
+        "examples": [
+          "履4",
+          "履5",
+          "履6",
+          "兑1",
+          "兑2",
+          "兑3",
+          "兑4",
+          "兑5"
+        ]
+      },
+      "AC": {
+        "count": 24,
+        "examples": [
+          "履4",
+          "履5",
+          "履6",
+          "兑1",
+          "兑2",
+          "兑3",
+          "兑4",
+          "兑5"
+        ]
+      },
+      "AD": {
+        "count": 15,
+        "examples": [
+          "夬1",
+          "夬2",
+          "夬3",
+          "履4",
+          "履5",
+          "履6",
+          "革1",
+          "革2"
+        ]
+      },
+      "AE": {
+        "count": 6,
+        "examples": [
+          "睽4",
+          "中孚5",
+          "临6",
+          "革1",
+          "大过2",
+          "萃3"
+        ]
+      },
+      "BC": {
+        "count": 54,
+        "examples": [
+          "履1",
+          "履2",
+          "履3",
+          "履4",
+          "履5",
+          "履6",
+          "兑1",
+          "兑2"
+        ]
+      },
+      "BD": {
+        "count": 48,
+        "examples": [
+          "大有1",
+          "大有2",
+          "大有3",
+          "大有4",
+          "大有5",
+          "大有6",
+          "小畜1",
+          "小畜2"
+        ]
+      },
+      "BE": {
+        "count": 25,
+        "examples": [
+          "大有4",
+          "小畜5",
+          "睽4",
+          "同人1",
+          "革1",
+          "离1",
+          "离4",
+          "丰1"
+        ]
+      },
+      "CD": {
+        "count": 48,
+        "examples": [
+          "履1",
+          "履2",
+          "履3",
+          "履4",
+          "履5",
+          "履6",
+          "同人1",
+          "同人2"
+        ]
+      },
+      "CE": {
+        "count": 8,
+        "examples": [
+          "同人1",
+          "革1",
+          "离1",
+          "离4",
+          "丰1",
+          "旅4",
+          "否3",
+          "萃3"
+        ]
+      },
+      "DE": {
+        "count": 11,
+        "examples": [
+          "大有4",
+          "小畜5",
+          "泰6",
+          "同人1",
+          "革1",
+          "姤2",
+          "大过2",
+          "鼎2"
+        ]
+      },
+      "ABC": {
+        "count": 15,
+        "examples": [
+          "履4",
+          "履5",
+          "履6",
+          "兑1",
+          "兑2",
+          "兑3",
+          "兑4",
+          "兑5"
+        ]
+      },
+      "ABD": {
+        "count": 6,
+        "examples": [
+          "履4",
+          "履5",
+          "履6",
+          "革1",
+          "革2",
+          "革3"
+        ]
+      },
+      "ABE": {
+        "count": 2,
+        "examples": [
+          "睽4",
+          "革1"
+        ]
+      },
+      "ACD": {
+        "count": 9,
+        "examples": [
+          "履4",
+          "履5",
+          "履6",
+          "革1",
+          "革2",
+          "革3",
+          "咸1",
+          "咸2"
+        ]
+      },
+      "ACE": {
+        "count": 2,
+        "examples": [
+          "革1",
+          "萃3"
+        ]
+      },
+      "ADE": {
+        "count": 2,
+        "examples": [
+          "革1",
+          "大过2"
+        ]
+      },
+      "BCD": {
+        "count": 24,
+        "examples": [
+          "履1",
+          "履2",
+          "履3",
+          "履4",
+          "履5",
+          "履6",
+          "同人1",
+          "同人2"
+        ]
+      },
+      "BCE": {
+        "count": 6,
+        "examples": [
+          "同人1",
+          "革1",
+          "离1",
+          "离4",
+          "丰1",
+          "旅4"
+        ]
+      },
+      "BDE": {
+        "count": 6,
+        "examples": [
+          "大有4",
+          "小畜5",
+          "同人1",
+          "革1",
+          "鼎2",
+          "鼎4"
+        ]
+      },
+      "CDE": {
+        "count": 3,
+        "examples": [
+          "同人1",
+          "革1",
+          "否3"
+        ]
+      },
+      "ABCD": {
+        "count": 6,
+        "examples": [
+          "履4",
+          "履5",
+          "履6",
+          "革1",
+          "革2",
+          "革3"
+        ]
+      },
+      "ABCE": {
+        "count": 1,
+        "examples": [
+          "革1"
+        ]
+      },
+      "ABDE": {
+        "count": 1,
+        "examples": [
+          "革1"
+        ]
+      },
+      "ACDE": {
+        "count": 1,
+        "examples": [
+          "革1"
+        ]
+      },
+      "BCDE": {
+        "count": 2,
+        "examples": [
+          "同人1",
+          "革1"
+        ]
+      },
+      "ABCDE": {
+        "count": 1,
+        "examples": [
+          "革1"
+        ]
+      }
+    },
+    "minimal": [
+      "ABCE",
+      "ABDE",
+      "ACDE"
+    ],
+    "observations": "文明23、29承B1305原图。以普通单动、两互为范围，不取日期和已有卦名。"
+  },
+  "checks": [
+    "复算24盘中体为金、体为兑两级。",
+    "独立查小畜上巽下乾且乾为体。",
+    "384盘逐一核五项非空子集31组。",
+    "保留每个条件移除后的反例。"
+  ],
+  "limits": [
+    "最少四项仅限本批定义的五个条件。",
+    "若把离限为本用，约束强度会变。",
+    "回查卦画不等于能事先推出人物和部位。"
+  ],
+  "next": "B1308：把“离火克之”的位置解释分为原用、任一本互及两互；再分“变为艮土”与“得生”两种强度。用睽四、萃三等反例检验最少条件，回读观梅和鸡鸣两段的离火克之是否同指原用。四 P0 继续开放，软件冻结。",
+  "question_updates": {
+    "MH-Q-0032": "兑为少女、巽为股的词典对应在四卦24盘都能查到。回查革初真正有限制作用的是兑体、变动侧艮等位置条件。"
+  }
+}
