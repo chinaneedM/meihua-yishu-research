@@ -1,0 +1,180 @@
+{
+  "schema": "MH-INVERTING-A-BODY-AND-A-CHANGED-TRIGRAM-B1378",
+  "batch": "B1378",
+  "parent_batch": "B1377",
+  "date": "2027-01-01",
+  "summary": "留体、变用及上下位置，年月日时法128种记录中64种唯一，64种二解。物方加时都为三解。上兑下变艮在前法唯一得革初。",
+  "baseline": {
+    "head": "325d8e4b4a2c1b5063398241d746d8a08d95fdc5",
+    "tree": "9ef0ea0888c8e0e91924b5d38636d35ba76f9d5f",
+    "sources": 3137,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/DATE-HOUR-HEXAGRAM-DIRECTED-TRANSITIONS-B1194.json",
+      "docs/REPEATED-TRIGRAM-COUNTS-WITH-TARGET-B1331.json",
+      "docs/HENG-CANNOT-PRESERVE-THE-CHANGED-MOUNTAIN-B1377.json",
+      "scripts/check-matched-positions-b1331.py",
+      "scripts/check-inverse-changed-use-b1378.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": true,
+    "reviewed": {
+      "MH-S-1693": {
+        "scope": "卷一年月日时取爻与后天端法加时",
+        "receipt": "turn764068942view0 L265、352、368",
+        "image_verified": false
+      },
+      "MH-S-0038": {
+        "pages": [
+          42,
+          43
+        ],
+        "scope": "观梅兑体、下卦动而变艮",
+        "receipt": "turn277769015view0 / turn477563152view0"
+      }
+    }
+  },
+  "data": {
+    "no_side": {
+      "2": 16,
+      "3": 32,
+      "4": 16
+    },
+    "examples": {
+      "兑艮": {
+        "lower": {
+          "date": [
+            [
+              "革",
+              1
+            ]
+          ],
+          "separate": [
+            [
+              "革",
+              1
+            ],
+            [
+              "大过",
+              2
+            ],
+            [
+              "萃",
+              3
+            ]
+          ]
+        },
+        "upper": {
+          "date": [
+            [
+              "睽",
+              4
+            ],
+            [
+              "临",
+              6
+            ]
+          ],
+          "separate": [
+            [
+              "睽",
+              4
+            ],
+            [
+              "中孚",
+              5
+            ],
+            [
+              "临",
+              6
+            ]
+          ]
+        }
+      },
+      "震艮": {
+        "lower": {
+          "date": [
+            [
+              "丰",
+              1
+            ]
+          ],
+          "separate": [
+            [
+              "丰",
+              1
+            ],
+            [
+              "恒",
+              2
+            ],
+            [
+              "豫",
+              3
+            ]
+          ]
+        },
+        "upper": {
+          "date": [
+            [
+              "噬嗑",
+              4
+            ],
+            [
+              "复",
+              6
+            ]
+          ],
+          "separate": [
+            [
+              "噬嗑",
+              4
+            ],
+            [
+              "益",
+              5
+            ],
+            [
+              "复",
+              6
+            ]
+          ]
+        }
+      }
+    },
+    "blobs": {
+      "docs/DATE-HOUR-HEXAGRAM-DIRECTED-TRANSITIONS-B1194.json": "4493743118be9ef712f48da82e8412340aa83012",
+      "docs/REPEATED-TRIGRAM-COUNTS-WITH-TARGET-B1331.json": "6c9732952a23a5eb238b879e502d8eb7cb2f0bd4",
+      "docs/HENG-CANNOT-PRESERVE-THE-CHANGED-MOUNTAIN-B1377.json": "e90922591f3b09b2ee59b6e6f2170777359db634",
+      "scripts/check-matched-positions-b1331.py": "f38d01d0dba643fc324a31dcaf713c64fa5b8f35",
+      "scripts/check-inverse-changed-use-b1378.py": "83292ae42e5f30aacc606af126411260183e1bc4"
+    },
+    "legend": "键为体、变用。lower下动，upper上动。date年月日时，separate物方加时。no_side为年月日时不保留上下位置时，候选数到组数。",
+    "totals": {
+      "side_known_date": {
+        "1": 64,
+        "2": 64
+      },
+      "side_known_separate": {
+        "3": 128
+      }
+    }
+  },
+  "checks": [
+    "翻回三种候选",
+    "两种起法分别正向枚举",
+    "逐一对齐128组有位记录",
+    "去位后复查64组并回代观梅"
+  ],
+  "limits": [
+    "体取未动经卦。时支未知并允许取全十二数。",
+    "按不同单动盘计数，未给具体历日或实物的发生概率。"
+  ],
+  "next": "B1379：再加一项或两项互卦，检验体位遗失时能否消歧，识别仍不可分的盘并说明共同原因。四 P0 继续开放，软件冻结。",
+  "question_updates": {
+    "MH-Q-0037": "体与变用已知且上体，年月日时法下变艮只留初动。体兑得革，体震得丰。端法另有两解。"
+  }
+}
