@@ -1,0 +1,128 @@
+{
+  "schema": "MH-CHICKEN-AND-LU-MATCHED-DIAGRAMS-B1330",
+  "batch": "B1330",
+  "parent_batch": "B1329",
+  "date": "2027-01-01",
+  "summary": "三乾加巽离兑在384盘中只得小畜四、履三。二者同为乾体变乾、六数合13。鸡取上巽、乾方作下，或卯时配合三四动位，均能区分。",
+  "baseline": {
+    "head": "dab33ccdf469a024916600f3a43a890929bb4513",
+    "tree": "d245990974ac540a45f52f52a1829aa725974cd0",
+    "sources": 3098,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/WASEDA-BORROWING-LABELS-AND-CHICKEN-GLOSS-B1280.json",
+      "docs/QIAN-STATIC-SIDE-COUNTS-B1282.json",
+      "docs/HOUSE-SUM-INVERSE-B1291.json",
+      "docs/REVERSED-TRIGRAM-POSITIONS-B1306.json",
+      "docs/PLUM-CLUES-AND-ROLE-COUNTEREXAMPLES-B1307.json",
+      "docs/BLOOD-IN-SIX-LINES-B1314.json",
+      "docs/CHICKEN-WITHOUT-BLOOD-CUE-B1329.json",
+      "scripts/check-house-conditions-b1286.py",
+      "scripts/check-qian-static-b1282.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false,
+    "reviewed": {
+      "MH-S-0387": {
+        "scope": "履六三及小象",
+        "receipt": "turn483806284view0 L124/135",
+        "image_verified": false
+      }
+    }
+  },
+  "data": {
+    "blobs": {
+      "docs/WASEDA-BORROWING-LABELS-AND-CHICKEN-GLOSS-B1280.json": "5e1d4bb2ed5118e2fe8855990cf757f5cfe45bc6",
+      "docs/QIAN-STATIC-SIDE-COUNTS-B1282.json": "48be83d74bac1a2d094dab0cc350ac0c4e3e4738",
+      "docs/HOUSE-SUM-INVERSE-B1291.json": "416d6cfa73b75eb1972f82279f8f655243a10270",
+      "docs/REVERSED-TRIGRAM-POSITIONS-B1306.json": "a7433010ac8360bc28a9fbd38d6f444104c3c21c",
+      "docs/PLUM-CLUES-AND-ROLE-COUNTEREXAMPLES-B1307.json": "0997d9c6ce55329e7986ab296ffeb08a3b2ad5e3",
+      "docs/BLOOD-IN-SIX-LINES-B1314.json": "f2c257794eb651b425332483b3986fa0ec4e45d5",
+      "docs/CHICKEN-WITHOUT-BLOOD-CUE-B1329.json": "ee0f338c2acbd824cd6dafc48603e167152eacf3",
+      "scripts/check-house-conditions-b1286.py": "ea05a18aba283f81defd694d20b25290e5b47740",
+      "scripts/check-qian-static-b1282.py": "2817c6a252fa4b74be9fcb3556af5912aa1eed61"
+    },
+    "positions": [
+      "本上",
+      "本下",
+      "互上",
+      "互下",
+      "变上",
+      "变下"
+    ],
+    "rows": [
+      [
+        "小畜",
+        4,
+        "巽乾离兑乾乾",
+        "乾",
+        13
+      ],
+      [
+        "履",
+        3,
+        "乾兑巽离乾乾",
+        "乾",
+        13
+      ]
+    ],
+    "tests": {
+      "全六位": [
+        "小畜4",
+        "履3"
+      ],
+      "上巽且三乾": [
+        "小畜4"
+      ],
+      "本上巽本下乾有离兑": [
+        "小畜1",
+        "小畜2",
+        "小畜3",
+        "小畜4",
+        "小畜5",
+        "小畜6"
+      ]
+    },
+    "by_hour": {
+      "小畜": [
+        [
+          4,
+          10
+        ],
+        [
+          10,
+          16
+        ]
+      ],
+      "履": [
+        [
+          6,
+          9
+        ],
+        [
+          12,
+          15
+        ]
+      ]
+    },
+    "scope": "以物作上、方作下，卯四。履只作形式反例，未把鸡改配乾。六位合数非物方时。"
+  },
+  "checks": [
+    "逐盘查六位同数同卦。",
+    "对两盘分别省去重复静侧。",
+    "按本卦数与十二时支穷举。",
+    "核履六三的实际对象。"
+  ],
+  "limits": [
+    "履三只作位置反例，不声称有第二条历史鸡占。",
+    "十数本身不自动给十日的单位或边界。",
+    "不能把宅占的六数合移作起卦总数。"
+  ],
+  "next": "B1331：穷举保留变卦上下、静体及六卦各自次数后仍分不开的全部单动盘，分别去掉静体、去掉变卦作比较。用四组三爻窗口的每列阳爻数解释为何同变卦的重合只可能在三四爻，检验所有例外。四 P0 继续开放，软件冻结。",
+  "question_updates": {
+    "MH-Q-0032": "小畜四和履三共享三乾、巽离兑、乾体与变乾。巽从上卦移至上互，已不能充当同一个占前输入。"
+  }
+}
