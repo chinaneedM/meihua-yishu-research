@@ -2903,9 +2903,12 @@
     "docs/batches/B1215-CHICKEN-BODY-AND-HARM.md",
     "scripts/check-chicken-roles-b1215.py",
     "docs/OBJECT-TRIGRAM-AND-BODY-B1216.json",
-    "docs/batches/B1216-OBJECT-TRIGRAM-AND-BODY.md"
+    "docs/batches/B1216-OBJECT-TRIGRAM-AND-BODY.md",
+    "docs/MONTH-ORDER-WITHOUT-BOUNDARY-B1217.json",
+    "docs/batches/B1217-MONTH-ORDER-WITHOUT-BOUNDARY.md",
+    "scripts/check-month-branch-order-b1217.py"
   ],
-  "next": "B1216 文明20重取得图，卷一指定物在上，卷二59从动静分主客。牛三动以坤为体，鸡与枯枝四动以下卦为体。三例均断所占物，故取象位置、体位和断语对象须分列。 B1217：结束物占支线，回归月令。梳理从支名到历月序号的关键缺口，优先查同一文明本有没有明确将寅卯等支与正二月、立春惊蛰等交界连用的句子。区分时序类象与指定换界的操作动词，核B1092、B1176后只做有增量的检验。四P0照旧，软件冻结。",
+  "next": "B1217 文明卷一八个时序栏复核。四个单月单支配对加三组较强读法，任意双射仍余48种；另限沿十二支逐位正逆行，仅正月寅顺行。次序可辨，交接时刻不可辨。 B1218：检验时序支组有无更直接的空间解释。用同版方位条的独立文本预先固定方位与四正四隅，再核八栏支组，特别是坤的未申和四土月。排除把同一表重述作独立证据。若成立，区分方位配支与时间边界。四P0不变。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2991,11 +2994,11 @@
     }
   },
   "last_batch": {
-    "id": "B1216",
-    "kind": "object_trigram_and_body",
-    "public_audit": "docs/OBJECT-TRIGRAM-AND-BODY-B1216.json",
+    "id": "B1217",
+    "kind": "month_order_without_boundary",
+    "public_audit": "docs/MONTH-ORDER-WITHOUT-BOUNDARY-B1217.json",
     "new_sources": 0,
-    "updated_sources": 3,
+    "updated_sources": 2,
     "new_questions": 0,
     "updated_questions": 2,
     "new_rules": 0,
@@ -3009,7 +3012,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 7,
+    "validation_checks": 6,
     "ci": "Pending verification for this commit."
   },
   "execution_policy": {
@@ -5634,6 +5637,12 @@
         "audit": "docs/OBJECT-TRIGRAM-AND-BODY-B1216.json",
         "active_sha256": "6d4661d474fee5972d89329140509e9dd72c415a6f2a364735ae362dfe038b92",
         "audit_sha256": "3d75e95c636692196e7b2377cecacc62bc7de135cdc683acbd5a194415ec4d35"
+      },
+      {
+        "batch": "B1217",
+        "audit": "docs/MONTH-ORDER-WITHOUT-BOUNDARY-B1217.json",
+        "active_sha256": "89b2b3a6eb68c5882e019d4b94c20839d804d7e951d58db46d4d65959a6bee08",
+        "audit_sha256": "9fbf6bb0101eb4acade24eb0a4ca17820e8ea251fdb10d5e3527e8b342bc975d"
       }
     ]
   },
