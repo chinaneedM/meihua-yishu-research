@@ -1,0 +1,761 @@
+{
+  "schema": "MH-WHAT-A-CASE-CAN-AND-CANNOT-DATE-B1466",
+  "batch": "B1466",
+  "parent_batch": "B1465",
+  "date": "2027-01-01",
+  "summary": "B1429至1465按失物、取象和应期编成导读。37批链、95个相对链接、174次文件引用核合。五份复算程序重跑。",
+  "baseline": {
+    "head": "8239f7a251539c5708d018a9284a11fc85c30b10",
+    "tree": "add8e4bdc7f0060a66fea240c6b2ebc3a206abae",
+    "sources": 3190,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/WHAT-TO-RECORD-BEFORE-THE-OUTCOME-B1428.json",
+      "docs/REEDS-OR-SPARROWS-IN-THE-ZHEN-LIST-B1429.json",
+      "docs/INSTRUMENT-MATERIAL-AND-SOUND-B1430.json",
+      "docs/SAME-DESTINATION-DIFFERENT-RECOVERY-WORDS-B1431.json",
+      "docs/WHEN-THE-HOUR-CANNOT-RECOVER-THE-RELATION-B1432.json",
+      "docs/UNRECORDED-METHOD-AND-RECOVERY-B1433.json",
+      "docs/ONE-NUCLEAR-TRIGRAM-OR-TWO-PHASES-B1434.json",
+      "docs/TWO-HONG-KONG-CLOCK-TESTS-B1435.json",
+      "docs/WHEN-METHOD-AND-CLOCK-OFFSET-EACH-OTHER-B1436.json",
+      "docs/ADJACENT-HOURS-AND-A-COMMON-CHANGE-B1437.json",
+      "docs/AT-THE-START-OF-LEAP-NINE-B1438.json",
+      "docs/MIDNIGHT-BEFORE-THE-NEW-MOON-B1439.json",
+      "docs/FOUR-READINGS-AT-LEAP-NINE-B1440.json",
+      "docs/THREE-INDISPENSABLE-SOLAR-TERMS-B1441.json",
+      "docs/WHEN-THE-BODY-ERASES-THE-YEAR-B1442.json",
+      "docs/ONE-TOTAL-VERSUS-THREE-LOWER-TRIGRAMS-B1443.json",
+      "docs/FOUR-OR-FIVE-READINGS-OF-LINE-THREE-B1444.json",
+      "docs/WHEN-ONE-COPIED-LINE-IS-WRONG-B1445.json",
+      "docs/WHO-CAME-AND-FROM-WHERE-B1446.json",
+      "docs/WHEN-REVERSING-THE-TRIGRAMS-GIVES-THE-SAME-CHANGE-B1447.json",
+      "docs/THE-GIRL-IN-TWO-IMAGE-LISTS-B1448.json",
+      "docs/DUI-PERSONS-AND-THE-SCOPE-OF-GLOSSES-B1449.json",
+      "docs/WHO-IS-YOUNG-IN-THE-GUIMEI-GLOSS-B1450.json",
+      "docs/GUIMEI-IN-THE-WEIJINGTANG-PRINT-B1451.json",
+      "docs/WAITING-OR-A-PERSON-IN-GUIMEI-B1452.json",
+      "docs/THE-FIVE-LINES-OF-GUIMEI-B1453.json",
+      "docs/FIVE-SHORT-SPANS-IN-YU-FAN-B1454.json",
+      "docs/AN-EXCEPTION-IN-THE-ROOF-OF-FENG-B1455.json",
+      "docs/WHY-A-HOUSE-SUGGESTS-DAZHUANG-B1456.json",
+      "docs/WHICH-CHANGE-LEADS-TO-SHIHE-B1457.json",
+      "docs/THREE-YEARS-OR-THREE-GRANTS-B1458.json",
+      "docs/THE-FIVE-SHARED-LINES-OF-KUN-AND-FENG-B1459.json",
+      "docs/THE-NUMBER-THREE-AND-ITS-UNIT-B1460.json",
+      "docs/SAME-XUN-POSITION-DIFFERENT-TIME-PHRASES-B1461.json",
+      "docs/WHEN-THREE-YEARS-BEGIN-B1462.json",
+      "docs/THREE-YEARS-BEFORE-AND-AFTER-RELEASE-B1463.json",
+      "docs/ONE-DAY-OFF-IN-THE-OX-STORY-B1464.json",
+      "docs/BEFORE-OR-AFTER-THE-DAY-NUMBER-B1465.json",
+      "scripts/check-recovery-relations-b1432.py",
+      "scripts/check-lunar-month-clocks-b1436.py",
+      "scripts/check-leap-night-records-b1440.py",
+      "scripts/check-third-line-calendar-b1444.py",
+      "scripts/check-yu-fan-spans-b1454.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false
+  },
+  "data": {
+    "guide": {
+      "1429": {
+        "note": "docs/batches/B1429-REEDS-OR-SPARROWS-IN-THE-ZHEN-LIST.md",
+        "title": "# B1429｜震卦表里是草，为什么评者要特别说到麻雀",
+        "audit": "docs/REEDS-OR-SPARROWS-IN-THE-ZHEN-LIST-B1429.json",
+        "commit": "7e027bd8aa59c39a4a2fb8751e0ad0f6e1c62ff8",
+        "baseline": "93223a310dc802d3f2ffef6d709b0267070cdc32"
+      },
+      "1430": {
+        "note": "docs/batches/B1430-INSTRUMENT-MATERIAL-AND-SOUND.md",
+        "title": "# B1430｜同一支竹笛，为什么查到震，也查到兑",
+        "audit": "docs/INSTRUMENT-MATERIAL-AND-SOUND-B1430.json",
+        "commit": "d4ce4e397aa64ff875b2b02355cfbdc86ba21b6a",
+        "baseline": "7e027bd8aa59c39a4a2fb8751e0ad0f6e1c62ff8"
+      },
+      "1431": {
+        "note": "docs/batches/B1431-SAME-DESTINATION-DIFFERENT-RECOVERY-WORDS.md",
+        "title": "# B1431｜知道变成屯，能不能说失物容易找到",
+        "audit": "docs/SAME-DESTINATION-DIFFERENT-RECOVERY-WORDS-B1431.json",
+        "commit": "8b8ce754cb6ce6acdd8fdcd21ea8662c99deff38",
+        "baseline": "d4ce4e397aa64ff875b2b02355cfbdc86ba21b6a"
+      },
+      "1432": {
+        "note": "docs/batches/B1432-WHEN-THE-HOUR-CANNOT-RECOVER-THE-RELATION.md",
+        "title": "# B1432｜变卦、动侧、时支都有了，还能把易寻读成难见吗",
+        "audit": "docs/WHEN-THE-HOUR-CANNOT-RECOVER-THE-RELATION-B1432.json",
+        "commit": "4130accfdabb0b3094f7330caa548414a9ffb4d4",
+        "baseline": "8b8ce754cb6ce6acdd8fdcd21ea8662c99deff38"
+      },
+      "1433": {
+        "note": "docs/batches/B1433-UNRECORDED-METHOD-AND-RECOVERY.md",
+        "title": "# B1433｜寅时，变随，上动，震为体。还缺什么",
+        "audit": "docs/UNRECORDED-METHOD-AND-RECOVERY-B1433.json",
+        "commit": "ce937ef45f0817db365697feb5b4f05df32434ae",
+        "baseline": "4130accfdabb0b3094f7330caa548414a9ffb4d4"
+      },
+      "1434": {
+        "note": "docs/batches/B1434-ONE-NUCLEAR-TRIGRAM-OR-TWO-PHASES.md",
+        "title": "# B1434｜记一卦比记两种五行更有用吗",
+        "audit": "docs/ONE-NUCLEAR-TRIGRAM-OR-TWO-PHASES-B1434.json",
+        "commit": "f1dfe15f2fbc54ddb967c03f56b0d10ba8db71bd",
+        "baseline": "ce937ef45f0817db365697feb5b4f05df32434ae"
+      },
+      "1435": {
+        "note": "docs/batches/B1435-TWO-HONG-KONG-CLOCK-TESTS.md",
+        "title": "# B1435｜同一个香港时刻，改看真太阳时会怎样",
+        "audit": "docs/TWO-HONG-KONG-CLOCK-TESTS-B1435.json",
+        "commit": "1eed15e44abd0deff8a41d79b25193705c6e9a14",
+        "baseline": "f1dfe15f2fbc54ddb967c03f56b0d10ba8db71bd"
+      },
+      "1436": {
+        "note": "docs/batches/B1436-WHEN-METHOD-AND-CLOCK-OFFSET-EACH-OTHER.md",
+        "title": "# B1436｜总数也抄全，怎么还分不清用了哪一种钟",
+        "audit": "docs/WHEN-METHOD-AND-CLOCK-OFFSET-EACH-OTHER-B1436.json",
+        "commit": "70c1a2a0bc1231f6f654b90efe3673423f8e6372",
+        "baseline": "1eed15e44abd0deff8a41d79b25193705c6e9a14"
+      },
+      "1437": {
+        "note": "docs/batches/B1437-ADJACENT-HOURS-AND-A-COMMON-CHANGE.md",
+        "title": "# B1437｜时辰变了，变卦怎么会没变",
+        "audit": "docs/ADJACENT-HOURS-AND-A-COMMON-CHANGE-B1437.json",
+        "commit": "183678c6e7b9ee194e31d364d07696952dd00fe9",
+        "baseline": "70c1a2a0bc1231f6f654b90efe3673423f8e6372"
+      },
+      "1438": {
+        "note": "docs/batches/B1438-AT-THE-START-OF-LEAP-NINE.md",
+        "title": "# B1438｜九月三十夜，时辰和日期都变了，为什么还是兑",
+        "audit": "docs/AT-THE-START-OF-LEAP-NINE-B1438.json",
+        "commit": "48eb12d24fabd8d7538b63b349a4a63fd4041f3e",
+        "baseline": "183678c6e7b9ee194e31d364d07696952dd00fe9"
+      },
+      "1439": {
+        "note": "docs/batches/B1439-MIDNIGHT-BEFORE-THE-NEW-MOON.md",
+        "title": "# B1439｜都说子时，为什么一人算三十，另一人算初一",
+        "audit": "docs/MIDNIGHT-BEFORE-THE-NEW-MOON-B1439.json",
+        "commit": "0a8cadfd523aa07e7aaeecc2567d0cd31f48c8ab",
+        "baseline": "48eb12d24fabd8d7538b63b349a4a63fd4041f3e"
+      },
+      "1440": {
+        "note": "docs/batches/B1440-FOUR-READINGS-AT-LEAP-NINE.md",
+        "title": "# B1440｜复核一套起卦记录，最少查这夜哪几笔",
+        "audit": "docs/FOUR-READINGS-AT-LEAP-NINE-B1440.json",
+        "commit": "61a23566e1e65492e582c9f81a6c4da2ef06ec91",
+        "baseline": "0a8cadfd523aa07e7aaeecc2567d0cd31f48c8ab"
+      },
+      "1441": {
+        "note": "docs/batches/B1441-THREE-INDISPENSABLE-SOLAR-TERMS.md",
+        "title": "# B1441｜只留下变卦，三条节气记录还够吗",
+        "audit": "docs/THREE-INDISPENSABLE-SOLAR-TERMS-B1441.json",
+        "commit": "4cda0faa0db7b09a5aeff5c1bada6372dac0f870",
+        "baseline": "61a23566e1e65492e582c9f81a6c4da2ef06ec91"
+      },
+      "1442": {
+        "note": "docs/batches/B1442-WHEN-THE-BODY-ERASES-THE-YEAR.md",
+        "title": "# B1442｜只记体卦，会永久漏掉哪一个差别",
+        "audit": "docs/WHEN-THE-BODY-ERASES-THE-YEAR-B1442.json",
+        "commit": "827833ef6dfe6ebec7e07329c4aa14764d3c40b8",
+        "baseline": "4cda0faa0db7b09a5aeff5c1bada6372dac0f870"
+      },
+      "1443": {
+        "note": "docs/batches/B1443-ONE-TOTAL-VERSUS-THREE-LOWER-TRIGRAMS.md",
+        "title": "# B1443｜一条原总与三条下卦，分别能认出什么",
+        "audit": "docs/ONE-TOTAL-VERSUS-THREE-LOWER-TRIGRAMS-B1443.json",
+        "commit": "b0587c81117c9c02bf3848ac7523c9518eb88f69",
+        "baseline": "827833ef6dfe6ebec7e07329c4aa14764d3c40b8"
+      },
+      "1444": {
+        "note": "docs/batches/B1444-FOUR-OR-FIVE-READINGS-OF-LINE-THREE.md",
+        "title": "# B1444｜查四笔还是五笔，取决于能否临时改查哪一页",
+        "audit": "docs/FOUR-OR-FIVE-READINGS-OF-LINE-THREE-B1444.json",
+        "commit": "e550f0f8b75b9e490b926aeb6bbfb6c302ed7db1",
+        "baseline": "b0587c81117c9c02bf3848ac7523c9518eb88f69"
+      },
+      "1445": {
+        "note": "docs/batches/B1445-WHEN-ONE-COPIED-LINE-IS-WRONG.md",
+        "title": "# B1445｜七十二条都吻合，为什么还可能认错换年办法",
+        "audit": "docs/WHEN-ONE-COPIED-LINE-IS-WRONG-B1445.json",
+        "commit": "00fea9ba2f33ff5bc9c0ad0a98637f53226d1b9f",
+        "baseline": "e550f0f8b75b9e490b926aeb6bbfb6c302ed7db1"
+      },
+      "1446": {
+        "note": "docs/batches/B1446-WHO-CAME-AND-FROM-WHERE.md",
+        "title": "# B1446｜同是十五动三，少女在上还是在下",
+        "audit": "docs/WHO-CAME-AND-FROM-WHERE-B1446.json",
+        "commit": "6f578ea4d45e194695867123ba7f17e579dab02e",
+        "baseline": "00fea9ba2f33ff5bc9c0ad0a98637f53226d1b9f"
+      },
+      "1447": {
+        "note": "docs/batches/B1447-WHEN-REVERSING-THE-TRIGRAMS-GIVES-THE-SAME-CHANGE.md",
+        "title": "# B1447｜人物与方位排反，另换时数能否碰巧同变",
+        "audit": "docs/WHEN-REVERSING-THE-TRIGRAMS-GIVES-THE-SAME-CHANGE-B1447.json",
+        "commit": "d083f4f3bfcab785c19481bf406fbc364e9353df",
+        "baseline": "6f578ea4d45e194695867123ba7f17e579dab02e"
+      },
+      "1448": {
+        "note": "docs/batches/B1448-THE-GIRL-IN-TWO-IMAGE-LISTS.md",
+        "title": "# B1448｜同一位少女，查两张表要走几步",
+        "audit": "docs/THE-GIRL-IN-TWO-IMAGE-LISTS-B1448.json",
+        "commit": "22a6caf2c14508e3bed2682d5d06ef07872a3905",
+        "baseline": "d083f4f3bfcab785c19481bf406fbc364e9353df"
+      },
+      "1449": {
+        "note": "docs/batches/B1449-DUI-PERSONS-AND-THE-SCOPE-OF-GLOSSES.md",
+        "title": "# B1449｜兑下的少女、巫、妾，是同一条理由吗",
+        "audit": "docs/DUI-PERSONS-AND-THE-SCOPE-OF-GLOSSES-B1449.json",
+        "commit": "00678ec9395aeb0c59b77e043fbdee80510ea8a0",
+        "baseline": "22a6caf2c14508e3bed2682d5d06ef07872a3905"
+      },
+      "1450": {
+        "note": "docs/batches/B1450-WHO-IS-YOUNG-IN-THE-GUIMEI-GLOSS.md",
+        "title": "# B1450｜《归妹》初九注中的“虽幼”，先说的是谁",
+        "audit": "docs/WHO-IS-YOUNG-IN-THE-GUIMEI-GLOSS-B1450.json",
+        "commit": "1055367e2d4666c13732740ba6492644417a03fe",
+        "baseline": "00678ec9395aeb0c59b77e043fbdee80510ea8a0"
+      },
+      "1451": {
+        "note": "docs/batches/B1451-GUIMEI-IN-THE-WEIJINGTANG-PRINT.md",
+        "title": "# B1451｜初九的“妹”和“娣”在同一页怎样分辨",
+        "audit": "docs/GUIMEI-IN-THE-WEIJINGTANG-PRINT-B1451.json",
+        "commit": "151b4edc9d66b311488efc7bb51fe2deb5245791",
+        "baseline": "1055367e2d4666c13732740ba6492644417a03fe"
+      },
+      "1452": {
+        "note": "docs/batches/B1452-WAITING-OR-A-PERSON-IN-GUIMEI.md",
+        "title": "# B1452｜一个须字，如何改变两句的关系",
+        "audit": "docs/WAITING-OR-A-PERSON-IN-GUIMEI-B1452.json",
+        "commit": "a35aa008dea05e3bcf638113f64e1cf117d95146",
+        "baseline": "151b4edc9d66b311488efc7bb51fe2deb5245791"
+      },
+      "1453": {
+        "note": "docs/batches/B1453-THE-FIVE-LINES-OF-GUIMEI.md",
+        "title": "# B1453｜归妹初至五，怎样才会读成需",
+        "audit": "docs/THE-FIVE-LINES-OF-GUIMEI-B1453.json",
+        "commit": "6500397839057229bdcc8ff2dcf9ae110594aa52",
+        "baseline": "a35aa008dea05e3bcf638113f64e1cf117d95146"
+      },
+      "1454": {
+        "note": "docs/batches/B1454-FIVE-SHORT-SPANS-IN-YU-FAN.md",
+        "title": "# B1454｜五处都能算对，遮住一处还能补出来吗",
+        "audit": "docs/FIVE-SHORT-SPANS-IN-YU-FAN-B1454.json",
+        "commit": "db11e63f8af80b4181cd652b67584b498ca952da",
+        "baseline": "6500397839057229bdcc8ff2dcf9ae110594aa52"
+      },
+      "1455": {
+        "note": "docs/batches/B1455-AN-EXCEPTION-IN-THE-ROOF-OF-FENG.md",
+        "title": "# B1455｜四画固定重用，遇到丰的屋就不通了",
+        "audit": "docs/AN-EXCEPTION-IN-THE-ROOF-OF-FENG-B1455.json",
+        "commit": "289d696bd35fa0f7eb4fe92ae2283c1a230cc80f",
+        "baseline": "db11e63f8af80b4181cd652b67584b498ca952da"
+      },
+      "1456": {
+        "note": "docs/batches/B1456-WHY-A-HOUSE-SUGGESTS-DAZHUANG.md",
+        "title": "# B1456｜把“大壮”遮起来，只留“屋”，还有线索吗",
+        "audit": "docs/WHY-A-HOUSE-SUGGESTS-DAZHUANG-B1456.json",
+        "commit": "66d6fc423d67d746038d26e492cf2f57da06e919",
+        "baseline": "289d696bd35fa0f7eb4fe92ae2283c1a230cc80f"
+      },
+      "1457": {
+        "note": "docs/batches/B1457-WHICH-CHANGE-LEADS-TO-SHIHE.md",
+        "title": "# B1457｜“四五易位”之后紧接噬嗑，能连成一个动作吗",
+        "audit": "docs/WHICH-CHANGE-LEADS-TO-SHIHE-B1457.json",
+        "commit": "3bbcfc0896d8d4cc0092f3c7b8536ecdfef9f723",
+        "baseline": "66d6fc423d67d746038d26e492cf2f57da06e919"
+      },
+      "1458": {
+        "note": "docs/batches/B1458-THREE-YEARS-OR-THREE-GRANTS.md",
+        "title": "# B1458｜震木取三，为什么一次是岁，一次是赐命",
+        "audit": "docs/THREE-YEARS-OR-THREE-GRANTS-B1458.json",
+        "commit": "f41a3dcb1bc0181992876001b797a96baef6a765",
+        "baseline": "3bbcfc0896d8d4cc0092f3c7b8536ecdfef9f723"
+      },
+      "1459": {
+        "note": "docs/batches/B1459-THE-FIVE-SHARED-LINES-OF-KUN-AND-FENG.md",
+        "title": "# B1459｜同一句“三岁不觌”，困和丰各藏了哪一爻",
+        "audit": "docs/THE-FIVE-SHARED-LINES-OF-KUN-AND-FENG-B1459.json",
+        "commit": "d776157cd8262f813b4d00df87d55e9dea4ba4e7",
+        "baseline": "f41a3dcb1bc0181992876001b797a96baef6a765"
+      },
+      "1460": {
+        "note": "docs/batches/B1460-THE-NUMBER-THREE-AND-ITS-UNIT.md",
+        "title": "# B1460｜“三”从哪来，“岁”又从哪来",
+        "audit": "docs/THE-NUMBER-THREE-AND-ITS-UNIT-B1460.json",
+        "commit": "80b84ed6bb654769a4d45c5fc2ada8ebd1c3b75a",
+        "baseline": "d776157cd8262f813b4d00df87d55e9dea4ba4e7"
+      },
+      "1461": {
+        "note": "docs/batches/B1461-SAME-XUN-POSITION-DIFFERENT-TIME-PHRASES.md",
+        "title": "# B1461｜巽出现的位置完全相同，能补出“三岁”吗",
+        "audit": "docs/SAME-XUN-POSITION-DIFFERENT-TIME-PHRASES-B1461.json",
+        "commit": "b59a64a806b9e0c5c9a210785547fe7634061990",
+        "baseline": "80b84ed6bb654769a4d45c5fc2ada8ebd1c3b75a"
+      },
+      "1462": {
+        "note": "docs/batches/B1462-WHEN-THREE-YEARS-BEGIN.md",
+        "title": "# B1462｜三岁不见，能译成第三年就见到了吗",
+        "audit": "docs/WHEN-THREE-YEARS-BEGIN-B1462.json",
+        "commit": "3b4546d60eb737f1789dcebf65862cff04f9882d",
+        "baseline": "b59a64a806b9e0c5c9a210785547fe7634061990"
+      },
+      "1463": {
+        "note": "docs/batches/B1463-THREE-YEARS-BEFORE-AND-AFTER-RELEASE.md",
+        "title": "# B1463｜同为三年，究竟从哪一步算",
+        "audit": "docs/THREE-YEARS-BEFORE-AND-AFTER-RELEASE-B1463.json",
+        "commit": "64c303766f89f40886aab7f52c18c56259a9a8ca",
+        "baseline": "3b4546d60eb737f1789dcebf65862cff04f9882d"
+      },
+      "1464": {
+        "note": "docs/batches/B1464-ONE-DAY-OFF-IN-THE-OX-STORY.md",
+        "title": "# B1464｜牛的二十日，能用两部书从不同日子起算来解释吗",
+        "audit": "docs/ONE-DAY-OFF-IN-THE-OX-STORY-B1464.json",
+        "commit": "4ad18416373eaf2bb07cb2b85951ad0cf25ec55e",
+        "baseline": "64c303766f89f40886aab7f52c18c56259a9a8ca"
+      },
+      "1465": {
+        "note": "docs/batches/B1465-BEFORE-OR-AFTER-THE-DAY-NUMBER.md",
+        "title": "# B1465｜“后”字放在日数前还是后，能解释牛例多出的一天吗",
+        "audit": "docs/BEFORE-OR-AFTER-THE-DAY-NUMBER-B1465.json",
+        "commit": "8239f7a251539c5708d018a9284a11fc85c30b10",
+        "baseline": "4ad18416373eaf2bb07cb2b85951ad0cf25ec55e"
+      }
+    },
+    "reference_count": 174,
+    "source_hashes": {
+      "docs/PHILOLOGY-IMAGE-CLASS-OBJECT-DIRECTION-NUMBER-B1137.json": "4131058b2adf1beefd8a81cd16c7e6b33342342d",
+      "docs/WIND-BIRD-TITLE-AND-PLUM-ANALOGY-B1339.json": "483e691ec3a5179facf1a928193cefb6e04f9d0f",
+      "docs/HAIR-IN-TWO-ZHEN-LISTS-B1423.json": "c9fabb87f707cad6f24eab2070a716493eb83283",
+      "docs/WHITE-FOREHEAD-AND-WHITE-HIND-FOOT-B1424.json": "bb2bab34e74691d318231b8d81afa62028c65bcd",
+      "docs/WHAT-TO-RECORD-BEFORE-THE-OUTCOME-B1428.json": "51d9447fc3abf1a01631e96d6921aa46037417c8",
+      "docs/OBJECT-MATERIAL-COMPONENT-AND-SELECTION-B220.json": "88e29001ce5ddd4e7405a573d3f8e717bb356e18",
+      "docs/LOST-OBJECT-THREE-WITNESS-COLLATION-B950.json": "ec4bbd9b72fc437841a7375fac9573bebbdbafe7",
+      "docs/LOST-OBJECT-SPATIAL-REFERENCE-B1232.json": "6e848dc274af5de89e419b5336e3ca15fa7724d3",
+      "docs/SIX-KNOCKS-AND-TWO-SOUND-CHAPTERS-B1395.json": "db5a23b3d2a0f0b9d38f420be9c4d71d89ae703b",
+      "docs/REEDS-OR-SPARROWS-IN-THE-ZHEN-LIST-B1429.json": "0a873de5bada64a384df95e615c04882aae42599",
+      "docs/CHANGED-TRIGRAM-MULTIROLE-AND-REFERENCE-B366.json": "2d02a15890d6245641e6982465cc8f0f31534476",
+      "docs/LOST-OBJECT-SEARCH-DAY-AND-PLACE-B985.json": "d8fc6a56e5c5ecefa997d88c122ec54a9b9fd8c3",
+      "docs/WHICH-NUMBERS-THE-LATER-METHOD-USES-B1419.json": "31d8e29cdf04d103bd9128c222c1583db7f29566",
+      "docs/INSTRUMENT-MATERIAL-AND-SOUND-B1430.json": "42e9067bb3fb2a5a3cab22a96d435a33fd78196a",
+      "docs/LOST-OBJECT-DAY-DIRECTION-AND-REVERSIBILITY-B987.json": "a3258ec5a3879444c12c079bd08600aa19e3c0fc",
+      "docs/TRAVELLER-AND-LOST-OBJECT-ENDPOINTS-B1236.json": "ca9c2e409415e840fbfdaaba5a05268b195a69f0",
+      "docs/RECOVERING-THE-CHART-FROM-THREE-LABELS-B1380.json": "ecc5273f2e53451ac266016feafae4dc6b0878b7",
+      "docs/WHEN-THE-HOUR-SEPARATES-TWO-ANSWERS-B1402.json": "6604daa906b4760e67c370b75feeea6dc1e3434f",
+      "docs/SAME-DESTINATION-DIFFERENT-RECOVERY-WORDS-B1431.json": "6fd66763b802ab6264099fda1be6d02a692bb425",
+      "scripts/check-recovery-relations-b1432.py": "19c3de9fbde76aa7ee24fb989ecd027d40081845",
+      "docs/WHEN-THE-HOUR-CAN-ORIENT-A-PAIR-B1411.json": "b78a04a762fd26519a49f09d29909d35439bf16c",
+      "docs/WHEN-THE-HOUR-CANNOT-RECOVER-THE-RELATION-B1432.json": "9a041723611233b2c667133468e0376872c37e72",
+      "docs/READING-BACK-FROM-THE-CHANGED-FIGURE-B1401.json": "f5b404ac3b93578ad7919a2dcb53df7b88b46af5",
+      "docs/ONE-DAY-APART-AT-THE-YEAR-BOUNDARY-B1403.json": "6df602a39d2c5d9d4cf9be275a1f9d4318495d35",
+      "docs/UNRECORDED-METHOD-AND-RECOVERY-B1433.json": "9d0a40319550cea0a10a399c00db1b4dcc32cf84",
+      "docs/CALENDAR-WITNESSES-FOR-THE-TWELVE-PAIRS-B1405.json": "e7741149193c173f814b6f55fd5a4a7dd0be6e27",
+      "docs/WHICH-COMES-FIRST-AT-SPRING-B1407.json": "4e2d13dc7ea590582f0f8b305a9574cea9f69a87",
+      "docs/WHEN-THE-TWO-HEXAGRAMS-TRADE-PLACES-B1408.json": "1acb8eccbff990203226132fb04e68ba4ee8de67",
+      "docs/ONE-NUCLEAR-TRIGRAM-OR-TWO-PHASES-B1434.json": "9de5a50e9b4c45fdfa16063f778c7a89f829f715",
+      "scripts/check-hong-kong-solar-order-b1407.py": "187ab4363d9120fe8b48ae296ce1fb78df1986ab",
+      "docs/ONE-HORSE-FOUR-DIFFERENT-QUESTIONS-B1425.json": "c54a453ce7239d0c2154ef607ce1ff26a63a3bb5",
+      "docs/TWO-HONG-KONG-CLOCK-TESTS-B1435.json": "01d0c7fb5448c0ef2ee351bfb031505827267f6c",
+      "scripts/check-lunar-month-clocks-b1436.py": "724fd805eea34e265c67a97c82b297a0cf30cc7c",
+      "docs/HOUR-AND-DEADLINE-B1044.json": "ae79f1e25483d46af0a89ec2484df532de19fb94",
+      "docs/DIRECT-CASE-TIME-IDENTIFIABILITY-B1184.json": "7e455bc755a8ce3ca6d43a18a0185c1708e91036",
+      "docs/MIDNIGHT-IN-THE-MIDDLE-OF-ZI-B1386.json": "6a835551c418249cc60f3611b8d1b6754b17d0c8",
+      "docs/WHEN-METHOD-AND-CLOCK-OFFSET-EACH-OTHER-B1436.json": "d0a6453fc6ac6d4417ff02ade530f9d5cf84eeea",
+      "docs/LEAP-MONTH-AND-SEASON-COMMENTARIES-B965.json": "40f8214e06c88489ef09ea5070fafc00d9d4798a",
+      "docs/THE-NEW-MOON-DAY-AND-THE-INSTANT-OF-CONJUNCTION-B1110.json": "b87a500cb9baa59e60b716695fe56e5d27155540",
+      "docs/ADJACENT-HOURS-AND-A-COMMON-CHANGE-B1437.json": "ff28a1fceeb6da82df29eccf31fc16669955156c",
+      "docs/SHUNTIAN-JOSEON-DATES-B1154.json": "6aa0fd0482101111026672ec8c1fe06ae4efe95e",
+      "docs/AT-THE-START-OF-LEAP-NINE-B1438.json": "9f972441611fa3d1bbf6de6b6dda4aabd77cf476",
+      "docs/CALENDAR-FINGERPRINTS-B1159.json": "f03b040ef7005151d6f4cb26633019dfc17fb841",
+      "docs/MIDNIGHT-BEFORE-THE-NEW-MOON-B1439.json": "4a2553985f23330e7edc590f743a07974ae54305",
+      "scripts/check-leap-night-records-b1440.py": "bbba7d3fea5ffa15e5159a4f2e73dc8caea94190",
+      "docs/THREE-CALENDARS-B1155.json": "3bdd3d4d94150d2cff28d8eaf9f82cff05f0fc16",
+      "docs/LICHUN-RECAP-B1158.json": "78aa964bdfcf96f0ac7ec71f67d1cfb2a525d4cb",
+      "docs/FOUR-READINGS-AT-LEAP-NINE-B1440.json": "b84cbd17b986f3265f385475540343cdd285cce1",
+      "scripts/audit-calendar-fingerprints-b1159.py": "252ff007c5993d6a1e6ef62ab471c7d928cc8ec9",
+      "docs/THREE-INDISPENSABLE-SOLAR-TERMS-B1441.json": "7e6f0d9b1053bf0fa865955fb65ad45aa4a4b9aa",
+      "docs/WHEN-THE-BODY-ERASES-THE-YEAR-B1442.json": "17341be425f91d2f6b90c25e38144f42c2a60630",
+      "docs/ONE-TOTAL-VERSUS-THREE-LOWER-TRIGRAMS-B1443.json": "20a00878a760ee3ebd0c5329ad1cdd7bcdf847bf",
+      "docs/FOUR-OR-FIVE-READINGS-OF-LINE-THREE-B1444.json": "a6fe63db006eaa499784a2675a5d84a9fcf703dc",
+      "scripts/check-third-line-calendar-b1444.py": "39afcacb2af7193a85b4ae9e6f2d556595bcf3cf",
+      "docs/SI-HOUR-AND-SEVEN-MINIMUM-B1004.json": "5431b6f559e6982f8dc1ef0134a6c3d68c1126e5",
+      "docs/ENGISHIKI-AND-HOUR-NAMES-B1059.json": "e0c14d6531a6d71eee75756cdf87a3ebcb2bfcae",
+      "docs/HOUR-ONLY-AND-HOUR-NAMES-B1060.json": "4895eac5b71b78f7c8e1cac6202da8e2ed2535e2",
+      "docs/WHEN-ONE-COPIED-LINE-IS-WRONG-B1445.json": "4e842f533e321b103baf44a7047e9c581cc62b98",
+      "scripts/check-zhongfu-steps-b1352.py": "ee271b31ced91c1a46e4b2d0db567f1f46acfa15",
+      "docs/WHO-CAME-AND-FROM-WHERE-B1446.json": "12b87605276c01420522cad20c88cd9b82cd9b17",
+      "docs/DIRECTIONAL-BRANCH-GROUPS-B1218.json": "caceba2d2a807c77115ba1da1058fac3a9864459",
+      "docs/BIRDS-PHEASANT-AND-OVERLAPPING-IMAGE-TABLES-B1349.json": "590ec9173db66a6c65fb0e5881bfa7391163817c",
+      "docs/WHEN-REVERSING-THE-TRIGRAMS-GIVES-THE-SAME-CHANGE-B1447.json": "7d640c517dac80a6039a2407634a606a394fac03",
+      "docs/THE-GIRL-IN-TWO-IMAGE-LISTS-B1448.json": "032c44946fe57e9a6cd87a307598f5ce370c020e",
+      "docs/DUI-PERSONS-AND-THE-SCOPE-OF-GLOSSES-B1449.json": "dab8333dcd3466e8921267ccff2811e1dcd4386f",
+      "docs/WHO-IS-YOUNG-IN-THE-GUIMEI-GLOSS-B1450.json": "839e0cffcda8e7319d1fc1e3c2eec63edc51c422",
+      "docs/GUIMEI-IN-THE-WEIJINGTANG-PRINT-B1451.json": "6c1f7e5d7f1db29b67fb25e7db996dc6ac5658eb",
+      "docs/HAN-MUTUAL-TRIGRAMS-AND-WANG-YINGLIN-B542.json": "fd7b4aad77030c9403786f64eb1c9ea1d5b408ee",
+      "docs/YU-FAN-ZHONGFU-WIND-CRANE-AND-VOICE-B1352.json": "1f62a3397f1fe2dc97d7ab083bbdd6debd97bae4",
+      "docs/WAITING-OR-A-PERSON-IN-GUIMEI-B1452.json": "c6dd0d183a2ede64380203a5dc63ae695fd853bd",
+      "docs/THE-FIVE-LINES-OF-GUIMEI-B1453.json": "69952eb1018fd6f8fa110294508c4266b28683e3",
+      "scripts/check-qian-static-b1282.py": "2817c6a252fa4b74be9fcb3556af5912aa1eed61",
+      "docs/FIVE-SHORT-SPANS-IN-YU-FAN-B1454.json": "c5cb6cdadb0e9332cb369ee84c84202ca8db4a23",
+      "scripts/check-yu-fan-spans-b1454.py": "6deb827284863de0c8fd059212ec1be4c17c0c1b",
+      "docs/AN-EXCEPTION-IN-THE-ROOF-OF-FENG-B1455.json": "938f273c91cfc2299ea9f0ffae79cb9de7099ad0",
+      "docs/WHY-A-HOUSE-SUGGESTS-DAZHUANG-B1456.json": "d7b3c2d7f9c9f1d7e8e4157c431ba1f180423708",
+      "docs/WHICH-CHANGE-LEADS-TO-SHIHE-B1457.json": "0537dcf504d5f1482082cdac4c9740918ce11133",
+      "docs/THREE-YEARS-OR-THREE-GRANTS-B1458.json": "033e624d1b4e29291702282a48f2bba7c5a8883f",
+      "docs/THE-FIVE-SHARED-LINES-OF-KUN-AND-FENG-B1459.json": "c4ae227b55c3f2ed6e0ecd71ad54d2c27b3e46d8",
+      "docs/THE-NUMBER-THREE-AND-ITS-UNIT-B1460.json": "835a7d4d9c9d23bd382dd209bc97ea3c07a1e817",
+      "docs/SAME-XUN-POSITION-DIFFERENT-TIME-PHRASES-B1461.json": "39c5984d0ccdc703e847b8f523440fd9d75d1434",
+      "docs/WHEN-THREE-YEARS-BEGIN-B1462.json": "26b2e249165fc36b082a9125d176cc557e8576bf",
+      "docs/TIMING-POSTURE-STAGE-AND-UNIT-ELIGIBILITY-B374.json": "cb45b3a49e6a477941cf7cc406aac25cb2bda0d3",
+      "docs/RESPONSE-WINDOWS-B1043.json": "658a0813a5149ee8966831da38d3ae39f921e714",
+      "docs/DEADLINE-AND-ORDINAL-B1045.json": "07c02c4759e764cbe03cbed6ca389510bd59f5f9",
+      "docs/DAY-BRANCH-AND-FUTURE-PERIODS-B1214.json": "31f52f3a38b091e13bee2f9f790ef1a874c28a2f",
+      "docs/THREE-YEARS-BEFORE-AND-AFTER-RELEASE-B1463.json": "f61f27e7da074d1c60c02e377759be5bee3bed8b",
+      "docs/ONE-DAY-OFF-IN-THE-OX-STORY-B1464.json": "237ae2adf501e6c53bc059f0709fafef79068e36"
+    },
+    "original_hash_count": 88,
+    "recovered_hash_count": 86,
+    "local_link_count": 95,
+    "script_hashes": {
+      "scripts/check-recovery-relations-b1432.py": "19c3de9fbde76aa7ee24fb989ecd027d40081845",
+      "scripts/check-lunar-month-clocks-b1436.py": "724fd805eea34e265c67a97c82b297a0cf30cc7c",
+      "scripts/check-leap-night-records-b1440.py": "bbba7d3fea5ffa15e5159a4f2e73dc8caea94190",
+      "scripts/check-third-line-calendar-b1444.py": "39afcacb2af7193a85b4ae9e6f2d556595bcf3cf",
+      "scripts/check-yu-fan-spans-b1454.py": "6deb827284863de0c8fd059212ec1be4c17c0c1b"
+    },
+    "reruns": {
+      "scripts/check-recovery-relations-b1432.py": {
+        "relations": {
+          "14": 16,
+          "03": 12,
+          "24": 12,
+          "13": 12,
+          "02": 12
+        },
+        "classes": [
+          [
+            4,
+            1,
+            5
+          ],
+          [
+            5,
+            2,
+            4
+          ],
+          [
+            0,
+            5,
+            1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            3
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            3,
+            4,
+            4
+          ]
+        ],
+        "calendar": 288,
+        "direct": 704
+      },
+      "scripts/check-lunar-month-clocks-b1436.py": {
+        "days": 29,
+        "times": 319,
+        "range_seconds": [
+          2020.659,
+          2250.336
+        ],
+        "same_cast": [
+          0,
+          52,
+          53,
+          52,
+          53,
+          0
+        ],
+        "same_raw": [
+          0,
+          11,
+          3,
+          11,
+          11,
+          0
+        ]
+      },
+      "scripts/check-leap-night-records-b1440.py": [
+        [
+          4,
+          [
+            [
+              -57,
+              -45,
+              -30,
+              3
+            ],
+            [
+              -57,
+              -30,
+              3,
+              75
+            ]
+          ]
+        ],
+        [
+          5,
+          [
+            [
+              -57,
+              -30,
+              3,
+              63,
+              75
+            ]
+          ]
+        ]
+      ],
+      "scripts/check-third-line-calendar-b1444.py": [
+        384,
+        260
+      ],
+      "scripts/check-yu-fan-spans-b1454.py": [
+        {
+          "case": [
+            "归妹",
+            1,
+            5,
+            "需"
+          ],
+          "lines": "11010",
+          "overlap": "节",
+          "fits": [
+            "112345",
+            "122345"
+          ],
+          "all": {
+            "123455": "归妹",
+            "123445": "兑",
+            "123345": "节",
+            "122345": "需",
+            "112345": "需"
+          },
+          "without": [
+            "节",
+            "需"
+          ],
+          "common": [
+            "122345"
+          ]
+        },
+        {
+          "case": [
+            "蒙",
+            2,
+            6,
+            "颐"
+          ],
+          "lines": "10001",
+          "overlap": "颐",
+          "fits": [
+            "122345",
+            "123345",
+            "123445"
+          ],
+          "all": {
+            "123455": "益",
+            "123445": "颐",
+            "123345": "颐",
+            "122345": "颐",
+            "112345": "损"
+          },
+          "without": [
+            "损",
+            "颐"
+          ],
+          "common": [
+            "122345"
+          ]
+        },
+        {
+          "case": [
+            "豫",
+            1,
+            5,
+            "比"
+          ],
+          "lines": "00010",
+          "overlap": "比",
+          "fits": [
+            "112345",
+            "122345",
+            "123345"
+          ],
+          "all": {
+            "123455": "豫",
+            "123445": "萃",
+            "123345": "比",
+            "122345": "比",
+            "112345": "比"
+          },
+          "without": [
+            "比"
+          ],
+          "common": [
+            "122345"
+          ]
+        },
+        {
+          "case": [
+            "豫",
+            3,
+            6,
+            "师"
+          ],
+          "lines": "0100",
+          "overlap": "解",
+          "fits": [
+            "123334",
+            "123344",
+            "123444"
+          ],
+          "all": {
+            "123444": "师",
+            "123344": "师",
+            "123334": "师",
+            "122344": "升",
+            "122334": "升",
+            "122234": "恒",
+            "112344": "谦",
+            "112334": "谦",
+            "112234": "小过",
+            "111234": "豫"
+          },
+          "without": [
+            "升",
+            "小过",
+            "师",
+            "恒",
+            "谦",
+            "豫"
+          ],
+          "common": [
+            "123334"
+          ]
+        },
+        {
+          "case": [
+            "小畜",
+            1,
+            4,
+            "夬"
+          ],
+          "lines": "1110",
+          "overlap": "夬",
+          "fits": [
+            "111234",
+            "112234",
+            "112334",
+            "122234",
+            "122334",
+            "123334"
+          ],
+          "all": {
+            "123444": "泰",
+            "123344": "大壮",
+            "123334": "夬",
+            "122344": "大壮",
+            "122334": "夬",
+            "122234": "夬",
+            "112344": "大壮",
+            "112334": "夬",
+            "112234": "夬",
+            "111234": "夬"
+          },
+          "without": [
+            "大壮",
+            "夬",
+            "泰"
+          ],
+          "common": [
+            "123334"
+          ]
+        }
+      ]
+    },
+    "scope": "各批审计来源按其基线取值，当批新增程序按当批提交取值。路径重复按引用次数计，散列按路径去重。未检查每一外链的当前可用性。",
+    "blobs": {
+      "docs/WHAT-TO-RECORD-BEFORE-THE-OUTCOME-B1428.json": "51d9447fc3abf1a01631e96d6921aa46037417c8",
+      "docs/REEDS-OR-SPARROWS-IN-THE-ZHEN-LIST-B1429.json": "0a873de5bada64a384df95e615c04882aae42599",
+      "docs/INSTRUMENT-MATERIAL-AND-SOUND-B1430.json": "42e9067bb3fb2a5a3cab22a96d435a33fd78196a",
+      "docs/SAME-DESTINATION-DIFFERENT-RECOVERY-WORDS-B1431.json": "6fd66763b802ab6264099fda1be6d02a692bb425",
+      "docs/WHEN-THE-HOUR-CANNOT-RECOVER-THE-RELATION-B1432.json": "9a041723611233b2c667133468e0376872c37e72",
+      "docs/UNRECORDED-METHOD-AND-RECOVERY-B1433.json": "9d0a40319550cea0a10a399c00db1b4dcc32cf84",
+      "docs/ONE-NUCLEAR-TRIGRAM-OR-TWO-PHASES-B1434.json": "9de5a50e9b4c45fdfa16063f778c7a89f829f715",
+      "docs/TWO-HONG-KONG-CLOCK-TESTS-B1435.json": "01d0c7fb5448c0ef2ee351bfb031505827267f6c",
+      "docs/WHEN-METHOD-AND-CLOCK-OFFSET-EACH-OTHER-B1436.json": "d0a6453fc6ac6d4417ff02ade530f9d5cf84eeea",
+      "docs/ADJACENT-HOURS-AND-A-COMMON-CHANGE-B1437.json": "ff28a1fceeb6da82df29eccf31fc16669955156c",
+      "docs/AT-THE-START-OF-LEAP-NINE-B1438.json": "9f972441611fa3d1bbf6de6b6dda4aabd77cf476",
+      "docs/MIDNIGHT-BEFORE-THE-NEW-MOON-B1439.json": "4a2553985f23330e7edc590f743a07974ae54305",
+      "docs/FOUR-READINGS-AT-LEAP-NINE-B1440.json": "b84cbd17b986f3265f385475540343cdd285cce1",
+      "docs/THREE-INDISPENSABLE-SOLAR-TERMS-B1441.json": "7e6f0d9b1053bf0fa865955fb65ad45aa4a4b9aa",
+      "docs/WHEN-THE-BODY-ERASES-THE-YEAR-B1442.json": "17341be425f91d2f6b90c25e38144f42c2a60630",
+      "docs/ONE-TOTAL-VERSUS-THREE-LOWER-TRIGRAMS-B1443.json": "20a00878a760ee3ebd0c5329ad1cdd7bcdf847bf",
+      "docs/FOUR-OR-FIVE-READINGS-OF-LINE-THREE-B1444.json": "a6fe63db006eaa499784a2675a5d84a9fcf703dc",
+      "docs/WHEN-ONE-COPIED-LINE-IS-WRONG-B1445.json": "4e842f533e321b103baf44a7047e9c581cc62b98",
+      "docs/WHO-CAME-AND-FROM-WHERE-B1446.json": "12b87605276c01420522cad20c88cd9b82cd9b17",
+      "docs/WHEN-REVERSING-THE-TRIGRAMS-GIVES-THE-SAME-CHANGE-B1447.json": "7d640c517dac80a6039a2407634a606a394fac03",
+      "docs/THE-GIRL-IN-TWO-IMAGE-LISTS-B1448.json": "032c44946fe57e9a6cd87a307598f5ce370c020e",
+      "docs/DUI-PERSONS-AND-THE-SCOPE-OF-GLOSSES-B1449.json": "dab8333dcd3466e8921267ccff2811e1dcd4386f",
+      "docs/WHO-IS-YOUNG-IN-THE-GUIMEI-GLOSS-B1450.json": "839e0cffcda8e7319d1fc1e3c2eec63edc51c422",
+      "docs/GUIMEI-IN-THE-WEIJINGTANG-PRINT-B1451.json": "6c1f7e5d7f1db29b67fb25e7db996dc6ac5658eb",
+      "docs/WAITING-OR-A-PERSON-IN-GUIMEI-B1452.json": "c6dd0d183a2ede64380203a5dc63ae695fd853bd",
+      "docs/THE-FIVE-LINES-OF-GUIMEI-B1453.json": "69952eb1018fd6f8fa110294508c4266b28683e3",
+      "docs/FIVE-SHORT-SPANS-IN-YU-FAN-B1454.json": "c5cb6cdadb0e9332cb369ee84c84202ca8db4a23",
+      "docs/AN-EXCEPTION-IN-THE-ROOF-OF-FENG-B1455.json": "938f273c91cfc2299ea9f0ffae79cb9de7099ad0",
+      "docs/WHY-A-HOUSE-SUGGESTS-DAZHUANG-B1456.json": "d7b3c2d7f9c9f1d7e8e4157c431ba1f180423708",
+      "docs/WHICH-CHANGE-LEADS-TO-SHIHE-B1457.json": "0537dcf504d5f1482082cdac4c9740918ce11133",
+      "docs/THREE-YEARS-OR-THREE-GRANTS-B1458.json": "033e624d1b4e29291702282a48f2bba7c5a8883f",
+      "docs/THE-FIVE-SHARED-LINES-OF-KUN-AND-FENG-B1459.json": "c4ae227b55c3f2ed6e0ecd71ad54d2c27b3e46d8",
+      "docs/THE-NUMBER-THREE-AND-ITS-UNIT-B1460.json": "835a7d4d9c9d23bd382dd209bc97ea3c07a1e817",
+      "docs/SAME-XUN-POSITION-DIFFERENT-TIME-PHRASES-B1461.json": "39c5984d0ccdc703e847b8f523440fd9d75d1434",
+      "docs/WHEN-THREE-YEARS-BEGIN-B1462.json": "26b2e249165fc36b082a9125d176cc557e8576bf",
+      "docs/THREE-YEARS-BEFORE-AND-AFTER-RELEASE-B1463.json": "f61f27e7da074d1c60c02e377759be5bee3bed8b",
+      "docs/ONE-DAY-OFF-IN-THE-OX-STORY-B1464.json": "237ae2adf501e6c53bc059f0709fafef79068e36",
+      "docs/BEFORE-OR-AFTER-THE-DAY-NUMBER-B1465.json": "0d4f850e52a8d50bc7390bd8497c1c4824979720",
+      "scripts/check-recovery-relations-b1432.py": "19c3de9fbde76aa7ee24fb989ecd027d40081845",
+      "scripts/check-lunar-month-clocks-b1436.py": "724fd805eea34e265c67a97c82b297a0cf30cc7c",
+      "scripts/check-leap-night-records-b1440.py": "bbba7d3fea5ffa15e5159a4f2e73dc8caea94190",
+      "scripts/check-third-line-calendar-b1444.py": "39afcacb2af7193a85b4ae9e6f2d556595bcf3cf",
+      "scripts/check-yu-fan-spans-b1454.py": "6deb827284863de0c8fd059212ec1be4c17c0c1b"
+    }
+  },
+  "checks": [
+    "父提交和基线树",
+    "前后NEXT编号与正文",
+    "相对链接实存",
+    "随批及回溯文件校验",
+    "五程序复算和37批链接覆盖"
+  ],
+  "limits": [
+    "汇总仅对所列记录负责，不作效验统计。未以链接可开替代原件复核。"
+  ],
+  "next": "B1467：接三日的参照点。核蛊先甲后甲、巽先庚后庚的不同解释，先用有干名的注解检验是否计入当天，再看能否移用于梅花五例。四 P0 继续开放，软件冻结。"
+}
