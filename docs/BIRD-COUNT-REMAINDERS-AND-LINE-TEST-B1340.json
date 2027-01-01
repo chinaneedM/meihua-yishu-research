@@ -1,0 +1,180 @@
+{
+  "schema": "MH-BIRD-COUNT-REMAINDERS-AND-LINE-TEST-B1340",
+  "batch": "B1340",
+  "parent_batch": "B1339",
+  "date": "2027-01-01",
+  "summary": "早稻田鸟占释文列八坤，十六须分本段与总例。相同时数、保留累计算式，换数差八倍同本卦，差二十四倍才连动爻也相同。检验62208组。",
+  "baseline": {
+    "head": "5740879d126141b327b3142ddde2f465ba5b41c0",
+    "tree": "281b239bf604d13c38cedd075ce8b31a5b03262a",
+    "sources": 3098,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/WIND-BIRD-SOUND-DIRECTION-B119.json",
+      "docs/CASTING-CLAUSE-FACSIMILE-RECHECK-AND-K3-ACCESS-B876.json",
+      "docs/BIRD-NORTH-VARIANTS-AND-PACKAGE-REVIEW-B989.json",
+      "docs/SIX-LEFT-AND-NO-REMAINDER-B1001.json",
+      "docs/OBJECT-COUNTS-MOVING-LINES-AND-LOST-HOURS-B1005.json",
+      "docs/WIND-BIRD-TITLE-AND-PLUM-ANALOGY-B1339.json",
+      "scripts/check-bird-residues-b1340.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 2,
+    "current_image_read": true,
+    "reviewed": {
+      "MH-S-0234": {
+        "pages": [
+          11,
+          12,
+          48,
+          49
+        ],
+        "new_pages": [
+          11,
+          49
+        ],
+        "scope": "卦数起例及三十无零、八坤、去八、跨页评、听声从前例。",
+        "receipt": "turn964672416view0 / turn473717903view0 / turn476948043view0 / turn888578758view0 id37。48的id38未获，不强释细字。"
+      },
+      "MH-S-0004": {
+        "pages": [
+          14,
+          31
+        ],
+        "scope": "得八数整、鸟占及听声音占",
+        "receipt": "turn761411336view0 / turn174183959view0"
+      },
+      "MH-S-0038": {
+        "pages": [
+          51,
+          52
+        ],
+        "scope": "鸟占隻数、坎北和声数",
+        "receipt": "turn232588640view0 / turn214840111view0 id35"
+      },
+      "MH-S-0036": {
+        "pages": [
+          17
+        ],
+        "scope": "鸟占群数及坎北、听声",
+        "receipt": "turn961278233view0"
+      }
+    }
+  },
+  "data": {
+    "blobs": {
+      "docs/WIND-BIRD-SOUND-DIRECTION-B119.json": "46733b590e55a7d0f558582072a9bfb99e6fa1b5",
+      "docs/CASTING-CLAUSE-FACSIMILE-RECHECK-AND-K3-ACCESS-B876.json": "71836fbe7b5e941feb1565bb667da1ea702f2742",
+      "docs/BIRD-NORTH-VARIANTS-AND-PACKAGE-REVIEW-B989.json": "581ec8c5699e2733d7e30d19573269c8444121a9",
+      "docs/SIX-LEFT-AND-NO-REMAINDER-B1001.json": "b6e3857c0e6e2e7c4d2c3f3658caca9ed23c589d",
+      "docs/OBJECT-COUNTS-MOVING-LINES-AND-LOST-HOURS-B1005.json": "f7a0e92ce0ab2d1fca704d186e39843291d13d62",
+      "docs/WIND-BIRD-TITLE-AND-PLUM-ANALOGY-B1339.json": "483e691ec3a5179facf1a928193cefb6e04f9d0f",
+      "scripts/check-bird-residues-b1340.py": "fac8acbf9438e5a518fefeb8446abbf2ea8212b9"
+    },
+    "test": {
+      "counts": {
+        "same": 2592,
+        "trigrams_diff": 54432,
+        "line_only_diff": 5184
+      },
+      "cases": [
+        [
+          2,
+          "兑离",
+          5
+        ],
+        [
+          10,
+          "兑离",
+          1
+        ],
+        [
+          18,
+          "兑离",
+          3
+        ],
+        [
+          26,
+          "兑离",
+          5
+        ],
+        [
+          34,
+          "兑离",
+          1
+        ],
+        [
+          42,
+          "兑离",
+          3
+        ],
+        [
+          50,
+          "兑离",
+          5
+        ],
+        [
+          58,
+          "兑离",
+          1
+        ],
+        [
+          66,
+          "兑离",
+          3
+        ]
+      ]
+    },
+    "domain": "两个独立正整数各取1至72，时相同取1至12。仅测保留年月日时算式而替换首项，不作样本概率。",
+    "critical": [
+      [
+        "J48",
+        "八隻",
+        "坤",
+        "本段释文"
+      ],
+      [
+        "J48",
+        "十六隻",
+        null,
+        "未见点名单算"
+      ],
+      [
+        "W14+W31",
+        "十六隻",
+        "坤",
+        "以全书卦以八除通例推算"
+      ]
+    ],
+    "direction": {
+      "W": [
+        "艮",
+        "坎"
+      ],
+      "K": [
+        "坎",
+        "坎"
+      ],
+      "H": [
+        "坎",
+        "坎"
+      ],
+      "J": [
+        "坎",
+        "坎"
+      ]
+    }
+  },
+  "checks": [
+    "四本鸟占及听声同页或跨页对照",
+    "八与十六分级",
+    "正数逐减法与同余式交叉",
+    "申时九个同本卦输入逐核"
+  ],
+  "limits": [
+    "不跨版本挪语句，不将同余域视作古人样本分布，缺席只限所读段。"
+  ],
+  "next": "B1341：回到《评注》物数占、声音占和年月日时占，核卦数与总数分别所指。以十只与三十四为对照，检查同卦同爻是否能分出物数加时、按所得卦数加时、按方向起下卦。四 P0 继续开放，软件冻结。"
+}
