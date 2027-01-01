@@ -1,0 +1,154 @@
+{
+  "schema": "MH-BRANCH-OFFSETS-AND-EXAMPLES-B1242",
+  "batch": "B1242",
+  "parent_batch": "B1241",
+  "date": "2027-01-01",
+  "summary": "统一放宽八方范围无法只让巽多出午未。三册先天例可由同一组有向偏移重现，但未举的四卦只是待检预测。文明先天例不全合。",
+  "baseline": {
+    "head": "1ccd7755e3aa8c7caed1c7d31514f146452ea054",
+    "tree": "f138847a9a14ab4db958b0a198f855b70eef2443",
+    "sources": 3067,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/DIRECTIONAL-BRANCH-GROUPS-B1218.json",
+      "docs/TRIGRAM-DAY-BRANCH-OVERLAP-B1240.json",
+      "docs/TIMING-EXAMPLES-AND-ELEMENTS-B1241.json"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false
+  },
+  "data": {
+    "source_blobs": {
+      "docs/DIRECTIONAL-BRANCH-GROUPS-B1218.json": "caceba2d2a807c77115ba1da1058fac3a9864459",
+      "docs/TRIGRAM-DAY-BRANCH-OVERLAP-B1240.json": "0aa2a868d67f3daadafd6b5ca065445dbcfd42e6",
+      "docs/TIMING-EXAMPLES-AND-ELEMENTS-B1241.json": "e4dd4ad909ebc981cb9e3e694ce386ea9535e703",
+      "scripts/check-direction-season-b1218.py": "de2fd1739aca5ef39c54d0d7658c5729e68edff8"
+    },
+    "script": "scripts/check-branch-offsets-b1242.py",
+    "units": "固定以北为零，顺向一格15度，支隔二格，卦隔三格，取支位减卦位，归入负12至正11。",
+    "fits": {
+      "table_n": {
+        "radii": [],
+        "conflicts": [
+          3,
+          5
+        ]
+      },
+      "table_q": {
+        "radii": [],
+        "conflicts": [
+          3,
+          5
+        ]
+      },
+      "table_w": {
+        "radii": [
+          1
+        ],
+        "conflicts": [],
+        "offsets": [
+          -1,
+          0,
+          1
+        ],
+        "unseen": {}
+      },
+      "table_f": {
+        "radii": [
+          1
+        ],
+        "conflicts": [],
+        "offsets": [
+          -1,
+          0,
+          1
+        ],
+        "unseen": {}
+      },
+      "table_a": {
+        "radii": [],
+        "conflicts": [
+          3,
+          5
+        ]
+      },
+      "table_d": {
+        "radii": [],
+        "conflicts": [
+          3,
+          5
+        ]
+      },
+      "example_n": {
+        "radii": [],
+        "conflicts": [],
+        "offsets": [
+          -2,
+          -1,
+          0,
+          1
+        ],
+        "unseen": {
+          "坎": "子亥",
+          "艮": "丑寅",
+          "離": "巳午",
+          "坤": "未申"
+        }
+      },
+      "example_q": {
+        "radii": [],
+        "conflicts": [],
+        "offsets": [
+          -2,
+          -1,
+          0,
+          1
+        ],
+        "unseen": {
+          "坎": "子亥",
+          "艮": "丑寅",
+          "離": "巳午",
+          "坤": "未申"
+        }
+      },
+      "example_w": {
+        "radii": [],
+        "conflicts": [
+          1
+        ]
+      },
+      "example_a": {
+        "radii": [],
+        "conflicts": [],
+        "offsets": [
+          -2,
+          -1,
+          0,
+          1
+        ],
+        "unseen": {
+          "坎": "子亥",
+          "艮": "丑寅",
+          "離": "巳午",
+          "坤": "未申"
+        }
+      }
+    },
+    "coding": "n国会 q九州 w文明 f华城 a藏书阁 d评注。unseen为纯推演，按子至亥顺序输出，不是缺文校补。",
+    "limits": "只问能否逐项重现列出的支组，未列视为模型需排除，不能反推古人禁止。"
+  },
+  "checks": [
+    "复跑B1218，核最近方等价于相距不超过一格。",
+    "对六表四组例各试0至12格，检查完整集合。",
+    "逐格核正反偏移，同一偏移若既需收又需排即冲突。",
+    "四卦覆盖全部24种偏移，列模型在其余四卦的推演。"
+  ],
+  "limits": [
+    "未见历史作者自述采用这个构造。",
+    "角度只是模型刻度，无现实测量或预测含义。"
+  ],
+  "next": "B1243：核未用于拟合的坎离艮坤。先区分同层先天举例、时序栏和旺衰条，再核四卦是否有可判模型的明文。将有向偏移与“四正取同五行支，四隅取近方”比较，若全域等价则停止靠同一表择因。四 P0 继续开放，软件冻结。"
+}
