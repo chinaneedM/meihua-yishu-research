@@ -1,0 +1,166 @@
+{
+  "schema": "MH-GUIMEI-KUI-SUN-SEPARATE-WITNESSES-B1260",
+  "batch": "B1260",
+  "parent_batch": "B1259",
+  "date": "2027-01-01",
+  "summary": "归妹之睽与睽四之损各有不同例证。枯枝明载兑二、离三、辰五，十取四。卷三断铁仅题归妹变睽，两段不能串成一次连续起变。",
+  "baseline": {
+    "head": "cb2a3814b9868635fd99a7de4adb78dca3920a5c",
+    "tree": "3225fae6a45e13015321c0d76861f447e9583a64",
+    "sources": 3067,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/PRE-QIN-DIVINATION-NARRATIVE-AND-EXEGESIS-B535.json",
+      "docs/NUCLEAR-POSITIONS-AND-DIAGRAM-LINES-B995.json",
+      "docs/TWO-ALMANACS-AND-INTERCALARY-DECEMBER-B999.json",
+      "docs/SIX-LEFT-AND-NO-REMAINDER-B1001.json",
+      "docs/HOUR-ONLY-AND-HOUR-NAMES-B1060.json",
+      "docs/GUIMEI-TWO-STEP-COUNTERMODEL-B1257.json",
+      "docs/MOVING-UP-TO-THE-FOURTH-LINE-B1259.json"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": true,
+    "reviewed": {
+      "MH-S-0004": {
+        "pages": [
+          29,
+          30
+        ],
+        "scope": "端法枯枝起数、所变、互、体与续断。"
+      },
+      "MH-S-1129": {
+        "scope": "电子录文僖公十五年史苏段第738行，仅复核卦名与上经卦，未读书影。",
+        "image_verified": false
+      }
+    }
+  },
+  "data": {
+    "blobs": {
+      "docs/PRE-QIN-DIVINATION-NARRATIVE-AND-EXEGESIS-B535.json": "dba65646fcc38fc29abffc0c579735bc7e58ab0e",
+      "docs/NUCLEAR-POSITIONS-AND-DIAGRAM-LINES-B995.json": "4d97a5146b42a5fe4aa0fce06bcee0ca1100655d",
+      "docs/TWO-ALMANACS-AND-INTERCALARY-DECEMBER-B999.json": "5518a3af133ea551cf51b8228b0a388d3f8125f2",
+      "docs/SIX-LEFT-AND-NO-REMAINDER-B1001.json": "b6e3857c0e6e2e7c4d2c3f3658caca9ed23c589d",
+      "docs/HOUR-ONLY-AND-HOUR-NAMES-B1060.json": "4895eac5b71b78f7c8e1cac6202da8e2ed2535e2",
+      "docs/GUIMEI-TWO-STEP-COUNTERMODEL-B1257.json": "b851923c017874e7320a399971051af2a5d6baaf",
+      "docs/MOVING-UP-TO-THE-FOURTH-LINE-B1259.json": "e62afc1ba2f40d77332d15334835afe25c6ca27b"
+    },
+    "field_order": [
+      "名",
+      "初起",
+      "上",
+      "下",
+      "上互",
+      "下互"
+    ],
+    "rows": [
+      [
+        "归妹",
+        "110100",
+        "震",
+        "兑",
+        "坎",
+        "离"
+      ],
+      [
+        "睽",
+        "110101",
+        "离",
+        "兑",
+        "坎",
+        "离"
+      ],
+      [
+        "临",
+        "110000",
+        "坤",
+        "兑",
+        "坤",
+        "震"
+      ],
+      [
+        "损",
+        "110001",
+        "艮",
+        "兑",
+        "坤",
+        "震"
+      ]
+    ],
+    "edges": [
+      [
+        "归妹",
+        "睽",
+        [
+          6
+        ]
+      ],
+      [
+        "睽",
+        "损",
+        [
+          4
+        ]
+      ],
+      [
+        "归妹",
+        "临",
+        [
+          4
+        ]
+      ],
+      [
+        "临",
+        "损",
+        [
+          6
+        ]
+      ],
+      [
+        "归妹",
+        "损",
+        [
+          4,
+          6
+        ]
+      ]
+    ],
+    "dry_branch": {
+      "source": "MH-S-0004 file 29–30",
+      "input": [
+        "兑二",
+        "离三",
+        "辰五"
+      ],
+      "sum": 10,
+      "line": 4,
+      "body": "兑金",
+      "original_use": "离火",
+      "target": "损",
+      "endpoint": "树伐，十日，叙事"
+    },
+    "control": {
+      "source": "MH-S-1129",
+      "locator": "僖公十五年，史苏占之，电子录文第738行",
+      "phrase": "歸妹之睽",
+      "trigram": "震之離，亦離之震",
+      "unsupported": "不见从睽转损的下一步，不是梅花占例。"
+    },
+    "exclusions": [
+      "B999、B1001、B1060含输入替换或计算对照，不升格为第二件原文占验。",
+      "卷三数目不足，不能借卷一辰时与总十。"
+    ]
+  },
+  "checks": [
+    "核文明印十七枯枝起变与印十八续断，分开数字和叙事。",
+    "查左传僖十五归妹之睽上下文，并排除三组现代换参结果。",
+    "复算四卦本互与五条不同爻集合。"
+  ],
+  "limits": [
+    "先秦材料按电子录文，未作底本校勘。",
+    "共用一段变化不证明文字从哪一则移来。"
+  ],
+  "next": "B1261：回查卷三第四革变噬嗑，按卦画、上用下体、用木体火及变后噬嗑分别反求。枚举单爻前身，检验与相邻睽题的关系，辨别究竟哪些条件不能共存。四 P0 继续开放，软件冻结。"
+}
