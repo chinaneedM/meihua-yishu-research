@@ -1,0 +1,237 @@
+{
+  "schema": "MH-FIVE-PAIRS-WITHOUT-THE-BODY-SIDE-B1379",
+  "batch": "B1379",
+  "parent_batch": "B1378",
+  "date": "2027-01-01",
+  "summary": "体、变用、体互、用互四项俱存但上下遗失，年月日时法尚有五对重合，体必坎或离。加本用仍有三对，保留体位则任一互足够。",
+  "baseline": {
+    "head": "c131c5d8129d1fa4251372ab19df0d3a9639c362",
+    "tree": "35d0dfccbe2bab8bc59a478c10d21489c9aa0b47",
+    "sources": 3137,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/DATE-HOUR-HEXAGRAM-DIRECTED-TRANSITIONS-B1194.json",
+      "docs/REPEATED-TRIGRAM-COUNTS-WITH-TARGET-B1331.json",
+      "docs/HENG-CANNOT-PRESERVE-THE-CHANGED-MOUNTAIN-B1377.json",
+      "docs/INVERTING-A-BODY-AND-A-CHANGED-TRIGRAM-B1378.json",
+      "scripts/check-inverse-changed-use-b1378.py",
+      "scripts/check-matched-positions-b1331.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false
+  },
+  "data": {
+    "blobs": {
+      "docs/DATE-HOUR-HEXAGRAM-DIRECTED-TRANSITIONS-B1194.json": "4493743118be9ef712f48da82e8412340aa83012",
+      "docs/REPEATED-TRIGRAM-COUNTS-WITH-TARGET-B1331.json": "6c9732952a23a5eb238b879e502d8eb7cb2f0bd4",
+      "docs/HENG-CANNOT-PRESERVE-THE-CHANGED-MOUNTAIN-B1377.json": "e90922591f3b09b2ee59b6e6f2170777359db634",
+      "docs/INVERTING-A-BODY-AND-A-CHANGED-TRIGRAM-B1378.json": "60af2e5766e11713bc9c95b4589810cf8aff9dd3",
+      "scripts/check-inverse-changed-use-b1378.py": "83292ae42e5f30aacc606af126411260183e1bc4",
+      "scripts/check-matched-positions-b1331.py": "f38d01d0dba643fc324a31dcaf713c64fa5b8f35"
+    },
+    "signature": "0体、1变用、2体互、3用互、4本用、5体的上下位置",
+    "counts": {
+      "012": [
+        {
+          "1": 156,
+          "2": 18
+        },
+        {
+          "3": 16,
+          "4": 8,
+          "1": 96,
+          "2": 104
+        }
+      ],
+      "013": [
+        {
+          "1": 156,
+          "2": 18
+        },
+        {
+          "2": 72,
+          "1": 240
+        }
+      ],
+      "0123": [
+        {
+          "1": 182,
+          "2": 5
+        },
+        {
+          "2": 20,
+          "1": 344
+        }
+      ],
+      "01234": [
+        {
+          "1": 186,
+          "2": 3
+        },
+        {
+          "2": 12,
+          "1": 360
+        }
+      ],
+      "0125": [
+        {
+          "1": 192
+        },
+        {
+          "1": 128,
+          "2": 128
+        }
+      ],
+      "0135": [
+        {
+          "1": 192
+        },
+        {
+          "1": 384
+        }
+      ],
+      "01235": [
+        {
+          "1": 192
+        },
+        {
+          "1": 384
+        }
+      ]
+    },
+    "legend": "每项先年月日时后物方加时，候选盘数到记录组数",
+    "ambiguous": {
+      "坎震离坎": [
+        [
+          "既济",
+          3,
+          "101010",
+          "离上",
+          [
+            5
+          ]
+        ],
+        [
+          "未济",
+          6,
+          "010101",
+          "离下",
+          [
+            3,
+            11
+          ]
+        ]
+      ],
+      "离坤坎离": [
+        [
+          "既济",
+          5,
+          "101010",
+          "坎下",
+          [
+            5
+          ]
+        ],
+        [
+          "未济",
+          2,
+          "010101",
+          "坎上",
+          [
+            3,
+            11
+          ]
+        ]
+      ],
+      "坎离离坎": [
+        [
+          "解",
+          6,
+          "010100",
+          "震下",
+          [
+            2,
+            10
+          ]
+        ],
+        [
+          "蹇",
+          1,
+          "001010",
+          "艮上",
+          [
+            1,
+            9
+          ]
+        ]
+      ],
+      "坎坤离坎": [
+        [
+          "解",
+          4,
+          "010100",
+          "震下",
+          [
+            2,
+            10
+          ]
+        ],
+        [
+          "蹇",
+          3,
+          "001010",
+          "艮上",
+          [
+            1,
+            9
+          ]
+        ]
+      ],
+      "坎艮离坎": [
+        [
+          "既济",
+          1,
+          "101010",
+          "离上",
+          [
+            5
+          ]
+        ],
+        [
+          "未济",
+          4,
+          "010101",
+          "离下",
+          [
+            3,
+            11
+          ]
+        ]
+      ]
+    },
+    "fields": [
+      "卦",
+      "爻",
+      "初至上",
+      "本用和体位",
+      "可用时序"
+    ]
+  },
+  "checks": [
+    "按角色分互与按上下分互区分",
+    "五对核本卦六位与时支",
+    "两种方法七种记录核守恒",
+    "补本用或补体位分检"
+  ],
+  "limits": [
+    "只用普通互，乾坤不另取变互。",
+    "用互和体互均为角色标签，未把它们自动还原为上下互。"
+  ],
+  "next": "B1380：五对之中每对时支都不相交。检验只保留体、变用与时支而删去两互及体位，能否唯一取回年月日时盘，给出不依靠枚举的解释。四 P0 继续开放，软件冻结。",
+  "question_updates": {
+    "MH-Q-0036": "四项按角色保留却失体位，日期法五对重合。补本用仍三对，保留体位加任一互即可唯一辨认。"
+  }
+}

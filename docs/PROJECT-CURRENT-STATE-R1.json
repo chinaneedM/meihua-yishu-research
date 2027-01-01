@@ -3274,9 +3274,11 @@
     "docs/batches/B1377-HENG-CANNOT-PRESERVE-THE-CHANGED-MOUNTAIN.md",
     "docs/INVERTING-A-BODY-AND-A-CHANGED-TRIGRAM-B1378.json",
     "docs/batches/B1378-INVERTING-A-BODY-AND-A-CHANGED-TRIGRAM.md",
-    "scripts/check-inverse-changed-use-b1378.py"
+    "scripts/check-inverse-changed-use-b1378.py",
+    "docs/FIVE-PAIRS-WITHOUT-THE-BODY-SIDE-B1379.json",
+    "docs/batches/B1379-FIVE-PAIRS-WITHOUT-THE-BODY-SIDE.md"
   ],
-  "next": "留体、变用及上下位置，年月日时法128种记录中64种唯一，64种二解。物方加时都为三解。上兑下变艮在前法唯一得革初。 B1379：再加一项或两项互卦，检验体位遗失时能否消歧，识别仍不可分的盘并说明共同原因。四 P0 继续开放，软件冻结。",
+  "next": "体、变用、体互、用互四项俱存但上下遗失，年月日时法尚有五对重合，体必坎或离。加本用仍有三对，保留体位则任一互足够。 B1380：五对之中每对时支都不相交。检验只保留体、变用与时支而删去两互及体位，能否唯一取回年月日时盘，给出不依靠枚举的解释。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3362,11 +3364,11 @@
     }
   },
   "last_batch": {
-    "id": "B1378",
-    "kind": "inverting_a_body_and_a_changed_trigram",
-    "public_audit": "docs/INVERTING-A-BODY-AND-A-CHANGED-TRIGRAM-B1378.json",
+    "id": "B1379",
+    "kind": "five_pairs_without_the_body_side",
+    "public_audit": "docs/FIVE-PAIRS-WITHOUT-THE-BODY-SIDE-B1379.json",
     "new_sources": 0,
-    "updated_sources": 2,
+    "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 1,
     "new_rules": 0,
@@ -6977,6 +6979,12 @@
         "audit": "docs/INVERTING-A-BODY-AND-A-CHANGED-TRIGRAM-B1378.json",
         "active_sha256": "10223fc6e376e803838e0bf87f4e51b9e02a4260399b50492f9ffbe495974f17",
         "audit_sha256": "ac3f76dbf62ad3b332bd83b0260184705980e7d66dbacddfe44d978400a1a889"
+      },
+      {
+        "batch": "B1379",
+        "audit": "docs/FIVE-PAIRS-WITHOUT-THE-BODY-SIDE-B1379.json",
+        "active_sha256": "75df6cc6d070cf42dd8257b7be2499050042051dc95b7d3eb9c4cf399855c393",
+        "audit_sha256": "9edfa89aa02313edd6d1bb699e949625766d37eea6442577e38ee558e45ff147"
       }
     ]
   },
