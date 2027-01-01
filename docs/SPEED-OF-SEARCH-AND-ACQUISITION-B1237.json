@@ -1,0 +1,149 @@
+{
+  "schema": "MH-SPEED-OF-SEARCH-AND-ACQUISITION-B1237",
+  "batch": "B1237",
+  "parent_batch": "B1236",
+  "date": "2027-01-01",
+  "summary": "“速可追尋”在既有批次中未检出独立的第二个同构句。早可行动、早见到均可能与迟得并存，只有把速迟都限定同一次取得且时间窗互斥才冲突。",
+  "baseline": {
+    "head": "ccf3aa711518a86c8e56f29481a9be211784e141",
+    "tree": "7a9cb8bd216ca7eee1c0ffd6bf526c13433fe458",
+    "sources": 3064,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/CLASSIFICATION-PROSE-VERSE-AND-OMISSION-B192.json",
+      "docs/RESPONSE-VERSE-AND-TASK-CLAUSE-COLLATION-B658.json",
+      "docs/AUDIENCE-LOSS-TRANSCRIPTION-AND-EDITORIAL-BOUNDARY-B674.json",
+      "docs/LOST-OBJECT-SEARCH-DAY-AND-PLACE-B985.json",
+      "docs/PHILOLOGY-DAY-COUNT-AND-EVENT-SCOPE-B1086.json",
+      "docs/RESPONSE-SONG-DIRECTION-B1227.json",
+      "docs/TRAVELLER-AND-LOST-OBJECT-ENDPOINTS-B1236.json"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false
+  },
+  "data": {
+    "scope": "在基线树内取 docs 直属、文件名以 -B数字.json 结尾、编号≤1236 的受控 JSON。递归检索字符串值，保留速可起最多六字符，按批号去重。",
+    "files": 1208,
+    "windows": {
+      "速可追尋依卦": [
+        "B1227",
+        "B192",
+        "B674",
+        "B985"
+      ],
+      "速可追寻之间": [
+        "B192"
+      ],
+      "速可追寻属于": [
+        "B192"
+      ],
+      "速可追寻与迟": [
+        "B1226"
+      ],
+      "速可追寻及谒": [
+        "B659"
+      ],
+      "速可追寻；相": [
+        "B212"
+      ],
+      "速可能并存；": [
+        "B212"
+      ],
+      "速可追寻": [
+        "B1227",
+        "B273",
+        "B354"
+      ],
+      "速可为不可久": [
+        "B1086"
+      ],
+      "速可追寻拼接": [
+        "B658"
+      ],
+      "速可追寻依卦": [
+        "B658"
+      ],
+      "速可追寻、相": [
+        "B273"
+      ],
+      "速可能影响时": [
+        "B1190"
+      ],
+      "速可追尋”中": [
+        "B1236"
+      ],
+      "速可”平行用": [
+        "B1236"
+      ]
+    },
+    "refs": {
+      "docs/CLASSIFICATION-PROSE-VERSE-AND-OMISSION-B192.json": "6cedd85c2872fef332ffd35a52570aa286a812c8",
+      "docs/RESPONSE-VERSE-AND-TASK-CLAUSE-COLLATION-B658.json": "b3e5ed927854d077c7fc9a38cca65d77b2f0c387",
+      "docs/AUDIENCE-LOSS-TRANSCRIPTION-AND-EDITORIAL-BOUNDARY-B674.json": "b9caf8c1634d6f2bf2d078f5ed9470eee094c05e",
+      "docs/LOST-OBJECT-SEARCH-DAY-AND-PLACE-B985.json": "d8fc6a56e5c5ecefa997d88c122ec54a9b9fd8c3",
+      "docs/PHILOLOGY-DAY-COUNT-AND-EVENT-SCOPE-B1086.json": "1fc45c898c49f3526a3bd3747ad3bc5e1a2da424",
+      "docs/RESPONSE-SONG-DIRECTION-B1227.json": "b81f5a98e0d2fe13583ce3682b41f4129faec92d",
+      "docs/TRAVELLER-AND-LOST-OBJECT-ENDPOINTS-B1236.json": "ca9c2e409415e840fbfdaaba5a05268b195a69f0"
+    },
+    "model": {
+      "assumptions": "构造一个人主动寻找、先可执行后见到再取得的路径。0早1晚，共用一个二分界。",
+      "columns": [
+        "可行动",
+        "首次见到",
+        "实际取得",
+        "早可行动且晚得",
+        "早见到且晚得",
+        "早得且晚得"
+      ],
+      "rows": [
+        [
+          0,
+          0,
+          0,
+          false,
+          false,
+          false
+        ],
+        [
+          0,
+          0,
+          1,
+          true,
+          true,
+          false
+        ],
+        [
+          0,
+          1,
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          1,
+          1,
+          false,
+          false,
+          false
+        ]
+      ],
+      "excluded": "他人送回、未见已获、未取得或时间未知均不套此模型。分界无古文授值。"
+    }
+  },
+  "checks": [
+    "核文明印本卷二、卷三及谚解注语分层。",
+    "复查脱接，排除谒见伪平行。",
+    "复核所有非追寻窗口，剔除现代说明的跨词命中。",
+    "枚举四个有序早晚组合，三种合取分别有二、一、零种。"
+  ],
+  "limits": [
+    "未遍检全部原书书影；字符串未命中不代表不存在。",
+    "形式反例不是训诂定论或效验。"
+  ],
+  "next": "B1238：转查B985谚解T201R的“尋子出ス日”与用卦主日。优先核原页、前后小注及同书假名用例，辨发起寻找与寻出之日；证据不足则保留两读，不定算法。四 P0 继续开放，软件冻结。"
+}
