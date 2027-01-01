@@ -1,0 +1,253 @@
+{
+  "schema": "MH-FIVE-SHORT-SPANS-IN-YU-FAN-B1454",
+  "batch": "B1454",
+  "parent_batch": "B1453",
+  "date": "2027-01-01",
+  "summary": "五处虞注按区间长度分别拟合同一套重用次序，各只剩一解。逐处拿掉重算，只有豫的比象能由另例唯一确定。",
+  "baseline": {
+    "head": "6500397839057229bdcc8ff2dcf9ae110594aa52",
+    "tree": "e8331d4f0dfbc0044cdb9a8c4821993af8d57786",
+    "sources": 3178,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/HAN-MUTUAL-TRIGRAMS-AND-WANG-YINGLIN-B542.json",
+      "docs/WAITING-OR-A-PERSON-IN-GUIMEI-B1452.json",
+      "docs/THE-FIVE-LINES-OF-GUIMEI-B1453.json",
+      "scripts/check-qian-static-b1282.py"
+    ],
+    "new": 2,
+    "new_page_coverage": 0,
+    "current_image_read": false,
+    "reviewed": {
+      "MH-S-3129": {
+        "locator": "蒙大象，592–595行",
+        "view": "turn304512523view0",
+        "image_verified": false
+      },
+      "MH-S-3094": {
+        "locator": "小畜大象，507–511行",
+        "view": "turn812874231view0",
+        "image_verified": false
+      },
+      "MH-S-1179": {
+        "locator": "豫卦，564–569行",
+        "view": "turn152992472view0",
+        "image_verified": false
+      },
+      "MH-S-3178": {
+        "locator": "归妹六三，278–282行",
+        "view": "turn446777014view0",
+        "image_verified": false
+      }
+    }
+  },
+  "data": {
+    "legend": "索引从所引区间底端的1起。overlap取首尾各三画，without只用同长度其他例约束再计算本行，all列出全部方案。",
+    "rows": [
+      {
+        "case": [
+          "归妹",
+          1,
+          5,
+          "需"
+        ],
+        "lines": "11010",
+        "overlap": "节",
+        "fits": [
+          "112345",
+          "122345"
+        ],
+        "all": {
+          "123455": "归妹",
+          "123445": "兑",
+          "123345": "节",
+          "122345": "需",
+          "112345": "需"
+        },
+        "without": [
+          "节",
+          "需"
+        ],
+        "common": [
+          "122345"
+        ]
+      },
+      {
+        "case": [
+          "蒙",
+          2,
+          6,
+          "颐"
+        ],
+        "lines": "10001",
+        "overlap": "颐",
+        "fits": [
+          "122345",
+          "123345",
+          "123445"
+        ],
+        "all": {
+          "123455": "益",
+          "123445": "颐",
+          "123345": "颐",
+          "122345": "颐",
+          "112345": "损"
+        },
+        "without": [
+          "损",
+          "颐"
+        ],
+        "common": [
+          "122345"
+        ]
+      },
+      {
+        "case": [
+          "豫",
+          1,
+          5,
+          "比"
+        ],
+        "lines": "00010",
+        "overlap": "比",
+        "fits": [
+          "112345",
+          "122345",
+          "123345"
+        ],
+        "all": {
+          "123455": "豫",
+          "123445": "萃",
+          "123345": "比",
+          "122345": "比",
+          "112345": "比"
+        },
+        "without": [
+          "比"
+        ],
+        "common": [
+          "122345"
+        ]
+      },
+      {
+        "case": [
+          "豫",
+          3,
+          6,
+          "师"
+        ],
+        "lines": "0100",
+        "overlap": "解",
+        "fits": [
+          "123334",
+          "123344",
+          "123444"
+        ],
+        "all": {
+          "123444": "师",
+          "123344": "师",
+          "123334": "师",
+          "122344": "升",
+          "122334": "升",
+          "122234": "恒",
+          "112344": "谦",
+          "112334": "谦",
+          "112234": "小过",
+          "111234": "豫"
+        },
+        "without": [
+          "升",
+          "小过",
+          "师",
+          "恒",
+          "谦",
+          "豫"
+        ],
+        "common": [
+          "123334"
+        ]
+      },
+      {
+        "case": [
+          "小畜",
+          1,
+          4,
+          "夬"
+        ],
+        "lines": "1110",
+        "overlap": "夬",
+        "fits": [
+          "111234",
+          "112234",
+          "112334",
+          "122234",
+          "122334",
+          "123334"
+        ],
+        "all": {
+          "123444": "泰",
+          "123344": "大壮",
+          "123334": "夬",
+          "122344": "大壮",
+          "122334": "夬",
+          "122234": "夬",
+          "112344": "大壮",
+          "112334": "夬",
+          "112234": "夬",
+          "111234": "夬"
+        },
+        "without": [
+          "大壮",
+          "夬",
+          "泰"
+        ],
+        "common": [
+          "123334"
+        ]
+      }
+    ],
+    "scope": "五处定向比较。留一复算非事前盲验。"
+  },
+  "checks": [
+    "逐条定位蒙、小畜、豫与归妹",
+    "两处与四库录文对读",
+    "四画十种五画五种全列",
+    "核同长交集",
+    "逐条留一并验首尾取画"
+  ],
+  "limits": [
+    "这里的重用次序为现代假设。文字已参与构造问题，不算事前预测。豫的两条出于同一条注，不能当成两本书的见证。"
+  ],
+  "next": "B1455：拿卷四泰、同人、卷五随及其他明指四画的虞注检验拟合出的规则。保留限制条件，区分原画、明说变爻和为迁就结果才改画。四 P0 继续开放，软件冻结。",
+  "added_sources": [
+    {
+      "id": "MH-S-3179",
+      "title": "《周易集解》卷四豫卦及泰、同人诸条",
+      "url": "https://zh.wikisource.org/wiki/周易集解/卷四",
+      "locator": "turn171831128view0 L623–627",
+      "assessment": "虞翻一条指初至五比、三至上师两象。",
+      "kind": "classical_text_transcription",
+      "access_checked": "2027-01-01",
+      "access_level": "text",
+      "image_verified": false,
+      "redistribution": "link_only"
+    },
+    {
+      "id": "MH-S-3180",
+      "title": "《周易集解》四库本卷十一归妹六三九四",
+      "url": "https://zh.wikisource.org/zh-hant/周易集解_(四庫全書本)/卷11",
+      "locator": "turn771338817view0 L260–267",
+      "assessment": "复见初至五体需象。六三小象此条无位字，未据此改他本。",
+      "kind": "classical_text_transcription",
+      "access_checked": "2027-01-01",
+      "access_level": "text",
+      "image_verified": false,
+      "redistribution": "link_only"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0021": "五例首尾各三画中三例。固定次序虽能拟合，五次留一只一例唯一。"
+  }
+}
