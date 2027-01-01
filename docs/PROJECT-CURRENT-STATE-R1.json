@@ -3408,9 +3408,11 @@
     "docs/batches/B1439-MIDNIGHT-BEFORE-THE-NEW-MOON.md",
     "docs/FOUR-READINGS-AT-LEAP-NINE-B1440.json",
     "docs/batches/B1440-FOUR-READINGS-AT-LEAP-NINE.md",
-    "scripts/check-leap-night-records-b1440.py"
+    "scripts/check-leap-night-records-b1440.py",
+    "docs/THREE-INDISPENSABLE-SOLAR-TERMS-B1441.json",
+    "docs/batches/B1441-THREE-INDISPENSABLE-SOLAR-TERMS.md"
   ],
-  "next": "同一闰月前后九个时刻，三钟四种换日组合共十种可辨结果。补四条本动记录或五条变卦记录可区分。 B1441：回查顺天、朝鲜三年节气表的十六套起数条件。若史料只剩变卦，原来三个节气还够不够，缺一条能否替补。四 P0 继续开放，软件冻结。",
+  "next": "三年72个节气按16种假设复算，只留变卦仍可用小满、大寒、末立春区分。分别删一条，即使保留余下71条也只剩12、14、8组。 B1442：把动爻、体卦、体用生克各自单独留下，查哪几种印历差别会彻底看不见。回到三条原表逐处说明原因。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3496,9 +3498,9 @@
     }
   },
   "last_batch": {
-    "id": "B1440",
-    "kind": "four_readings_at_leap_nine",
-    "public_audit": "docs/FOUR-READINGS-AT-LEAP-NINE-B1440.json",
+    "id": "B1441",
+    "kind": "three_indispensable_solar_terms",
+    "public_audit": "docs/THREE-INDISPENSABLE-SOLAR-TERMS-B1441.json",
     "new_sources": 0,
     "updated_sources": 0,
     "new_questions": 0,
@@ -3514,7 +3516,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 4,
+    "validation_checks": 5,
     "ci": "Pending verification for this commit."
   },
   "execution_policy": {
@@ -7483,6 +7485,12 @@
         "audit": "docs/FOUR-READINGS-AT-LEAP-NINE-B1440.json",
         "active_sha256": "6a02827c1141ee4c85395bd4f2e029a024e06a9e3369b4108375af85861f9fa5",
         "audit_sha256": "bbc60a4be7ee94a73349a81ae95bdd34b4a2741e92cdab7d4c0f4d6be5d32f8a"
+      },
+      {
+        "batch": "B1441",
+        "audit": "docs/THREE-INDISPENSABLE-SOLAR-TERMS-B1441.json",
+        "active_sha256": "f42043de3725269b77b98b598522c38f2b9b8bd14519617ba77892f1e1694ed6",
+        "audit_sha256": "916c90e3fed3a59238c039878747eb3d85de1c46479bf1c1eae99b881ee114db"
       }
     ]
   },
