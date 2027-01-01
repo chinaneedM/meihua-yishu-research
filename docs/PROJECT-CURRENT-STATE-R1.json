@@ -3399,9 +3399,11 @@
     "docs/batches/B1435-TWO-HONG-KONG-CLOCK-TESTS.md",
     "docs/WHEN-METHOD-AND-CLOCK-OFFSET-EACH-OTHER-B1436.json",
     "docs/batches/B1436-WHEN-METHOD-AND-CLOCK-OFFSET-EACH-OTHER.md",
-    "scripts/check-lunar-month-clocks-b1436.py"
+    "scripts/check-lunar-month-clocks-b1436.py",
+    "docs/ADJACENT-HOURS-AND-A-COMMON-CHANGE-B1437.json",
+    "docs/batches/B1437-ADJACENT-HOURS-AND-A-COMMON-CHANGE.md"
   ],
-  "next": "甲辰正月香港319个指定时刻各配64组物方。起法与时钟同时换有105组仍同本同动，其中14组连原总都一样。 B1437：解释只改时支、年月日不变时，何以下卦与动爻都改了，变卦却能相同。去掉64次物方重复，再查亥子交界。四 P0 继续开放，软件冻结。",
+  "next": "同日时数增一，变卦相同当且仅当新总数除十二余三。甲辰正月319个时刻有27例。亥入子需另算，同日与换日结果不同。 B1438：核2014年甲午闰九月前一夜，查闰从本月、子初或子正换日、地方两种太阳钟交互影响。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3487,11 +3489,11 @@
     }
   },
   "last_batch": {
-    "id": "B1436",
-    "kind": "when_method_and_clock_offset_each_other",
-    "public_audit": "docs/WHEN-METHOD-AND-CLOCK-OFFSET-EACH-OTHER-B1436.json",
+    "id": "B1437",
+    "kind": "adjacent_hours_and_a_common_change",
+    "public_audit": "docs/ADJACENT-HOURS-AND-A-COMMON-CHANGE-B1437.json",
     "new_sources": 0,
-    "updated_sources": 2,
+    "updated_sources": 0,
     "new_questions": 0,
     "updated_questions": 1,
     "new_rules": 0,
@@ -3505,7 +3507,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 5,
+    "validation_checks": 4,
     "ci": "Pending verification for this commit."
   },
   "execution_policy": {
@@ -7450,6 +7452,12 @@
         "audit": "docs/WHEN-METHOD-AND-CLOCK-OFFSET-EACH-OTHER-B1436.json",
         "active_sha256": "6d83a44f06ad10ced08ffcbcbdd130e7123ff20699ec223dc0685adc38c55d9b",
         "audit_sha256": "de9fe450544e1db79ef558537e3d6e1a06c7ea8d39b75e23460072742517d762"
+      },
+      {
+        "batch": "B1437",
+        "audit": "docs/ADJACENT-HOURS-AND-A-COMMON-CHANGE-B1437.json",
+        "active_sha256": "73ad4a46f25a3c2aa7b588f02bd0da1360f14b239da420ad8daa2d7fec8d5fff",
+        "audit_sha256": "ee94cbdde0c25f1e69dfdbe1344c8a4251fed7fa124a6caaec471527c1c241a1"
       }
     ]
   },
