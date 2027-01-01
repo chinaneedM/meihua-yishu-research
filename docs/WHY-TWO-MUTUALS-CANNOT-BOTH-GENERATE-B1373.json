@@ -1,0 +1,195 @@
+{
+  "schema": "MH-WHY-TWO-MUTUALS-CANNOT-BOTH-GENERATE-B1373",
+  "batch": "B1373",
+  "parent_batch": "B1372",
+  "date": "2027-01-01",
+  "summary": "上下互若同生本体，必同五行。中四爻仅四种排法满足前件所需的同五行条件，所生之行都不在本上、本下。普通静体384盘中双克有24盘。",
+  "baseline": {
+    "head": "d896aa0f9ab7e4682cbd9419e416f9e9e87b3873",
+    "tree": "364e9d4a64ac803834b7e9ea93a5f3a0745e6c95",
+    "sources": 3137,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/MUTUAL-SELECTION-CONDITION-COVERAGE-B487.json",
+      "docs/ABSENCE-OF-GENERATION-AND-ITS-DIRECTION-B1114.json",
+      "docs/LOWER-BODY-OR-STILL-BODY-B1364.json",
+      "docs/ONE-HOOK-BETWEEN-TWO-PLAQUES-B1372.json",
+      "scripts/check-body-position-b1364.py",
+      "scripts/check-double-generation-b1373.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": true,
+    "reviewed": {
+      "MH-S-0004": {
+        "pages": [
+          15,
+          27
+        ],
+        "scope": "中四爻、乾坤异法及改额句",
+        "receipt": "turn246338794view0 / turn515355654view0"
+      },
+      "MH-S-1693": {
+        "scope": "卷一互卦起例与改额句对校",
+        "receipt": "turn928024967view0 L258–260、430",
+        "image_verified": false
+      }
+    }
+  },
+  "data": {
+    "same_phase": {
+      "0000": [
+        "坤坤",
+        "金",
+        [
+          "坤",
+          "震"
+        ],
+        [
+          "坤",
+          "艮"
+        ]
+      ],
+      "0001": [
+        "坤艮",
+        "金",
+        [
+          "坤",
+          "震"
+        ],
+        [
+          "坎",
+          "巽"
+        ]
+      ],
+      "1110": [
+        "乾兑",
+        "水",
+        [
+          "巽",
+          "乾"
+        ],
+        [
+          "震",
+          "离"
+        ]
+      ],
+      "1111": [
+        "乾乾",
+        "水",
+        [
+          "巽",
+          "乾"
+        ],
+        [
+          "兑",
+          "乾"
+        ]
+      ]
+    },
+    "ordinary": {
+      "both_control": 24,
+      "single_generate": 84,
+      "neither_generate": 300
+    },
+    "alternate_mutuals": [
+      [
+        "乾",
+        1,
+        "乾乾"
+      ],
+      [
+        "乾",
+        2,
+        "巽乾"
+      ],
+      [
+        "乾",
+        3,
+        "离巽"
+      ],
+      [
+        "乾",
+        4,
+        "兑离"
+      ],
+      [
+        "乾",
+        5,
+        "乾兑"
+      ],
+      [
+        "乾",
+        6,
+        "乾乾"
+      ],
+      [
+        "坤",
+        1,
+        "坤坤"
+      ],
+      [
+        "坤",
+        2,
+        "震坤"
+      ],
+      [
+        "坤",
+        3,
+        "坎震"
+      ],
+      [
+        "坤",
+        4,
+        "艮坎"
+      ],
+      [
+        "坤",
+        5,
+        "坤艮"
+      ],
+      [
+        "坤",
+        6,
+        "坤坤"
+      ]
+    ],
+    "blobs": {
+      "docs/MUTUAL-SELECTION-CONDITION-COVERAGE-B487.json": "dcdf46dbae553f4c49e2ea5a3ff1dd053230f444",
+      "docs/ABSENCE-OF-GENERATION-AND-ITS-DIRECTION-B1114.json": "9cd687dee7fa4540350e4ccfdb5b3d820f7657b4",
+      "docs/LOWER-BODY-OR-STILL-BODY-B1364.json": "260f4d8c475c9f49c356f51a7d12a6c9ad23344c",
+      "docs/ONE-HOOK-BETWEEN-TWO-PLAQUES-B1372.json": "5ccd507143b246b90ec1ee49e6b259478569d4cd",
+      "scripts/check-body-position-b1364.py": "36aaa5aeb8972d7349201385ed2967f1e6a11e5f",
+      "scripts/check-double-generation-b1373.py": "99ad403e3c6f2f24c6fee43be4ea8d65843a6cde"
+    },
+    "bit_order": "初至上，阴0阳1",
+    "proof_columns": [
+      "下互上互",
+      "所生元素",
+      "本下候选",
+      "本上候选"
+    ],
+    "alternate_columns": [
+      "卦",
+      "动爻",
+      "变卦下互上互"
+    ],
+    "body": "普通统计取不动经卦，四行证明允许本上或本下"
+  },
+  "checks": [
+    "遍历中四爻16式",
+    "同五行四式各补首尾爻",
+    "64卦逐爻核84单生与24双克",
+    "乾坤另取变互12盘"
+  ],
+  "limits": [
+    "仅取二三四、三四五为普通两互，体限本卦一个经卦。",
+    "不能据此决定单取哪互，也不能推及别种取互和断法。"
+  ],
+  "next": "B1374：对读改额、少年、牛三例，区分俱所并列的对象与互的位置，另以双克例检验位置能否识别。四 P0 继续开放，软件冻结。",
+  "question_updates": {
+    "MH-Q-0036": "中四爻同五行仅四式，无一可双生本体。两互双克却有24盘，不能将生与克的可行范围等同。"
+  }
+}
