@@ -1,0 +1,268 @@
+{
+  "schema": "MH-WHEN-FOUR-CASTINGS-AGREE-B1427",
+  "batch": "B1427",
+  "parent_batch": "B1426",
+  "date": "2027-01-01",
+  "summary": "物方与三种声数读法四路全同，须物八方八未时、两段各整八、合计除二十四余十六。牛鸣、鸡鸣原例均能排掉两种合声法。",
+  "baseline": {
+    "head": "9f1a61448e6751ea29bc267acc0b27f173400d96",
+    "tree": "7eadccdf42300ac0cc55fab65bbf509209ab5cd3",
+    "sources": 3167,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/PHILOLOGY-SOUND-UNITS-AND-SPEECH-BOUNDARIES-B1088.json",
+      "docs/SIX-KNOCKS-AND-TWO-SOUND-CHAPTERS-B1395.json",
+      "docs/ONE-HORSE-FOUR-DIFFERENT-QUESTIONS-B1425.json",
+      "docs/WHEN-HEARING-A-CRY-IS-NOT-ENOUGH-B1426.json",
+      "scripts/check-sound-and-bearing-b1427.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false
+  },
+  "data": {
+    "blobs": {
+      "docs/PHILOLOGY-SOUND-UNITS-AND-SPEECH-BOUNDARIES-B1088.json": "71d1c430d0b02b3dcfae8cdc4250f577a1cb782f",
+      "docs/SIX-KNOCKS-AND-TWO-SOUND-CHAPTERS-B1395.json": "db5a23b3d2a0f0b9d38f420be9c4d71d89ae703b",
+      "docs/ONE-HORSE-FOUR-DIFFERENT-QUESTIONS-B1425.json": "c54a453ce7239d0c2154ef607ce1ff26a63a3bb5",
+      "docs/WHEN-HEARING-A-CRY-IS-NOT-ENOUGH-B1426.json": "95f89ba488d5da4ab686363296a8417a5669507c",
+      "scripts/check-sound-and-bearing-b1427.py": "3ac81be0fa9ca9a8f3ac8a362637dbfa442bca9f"
+    },
+    "results": {
+      "test_count": 442368,
+      "counts": [
+        2304,
+        1152,
+        1152,
+        36,
+        24,
+        144,
+        3
+      ],
+      "exact": [
+        [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        [
+          8,
+          8,
+          8,
+          16,
+          24
+        ],
+        [
+          8,
+          8,
+          8,
+          24,
+          16
+        ]
+      ],
+      "cases": {
+        "cow": [
+          [
+            [
+              8,
+              6
+            ],
+            [
+              16,
+              22
+            ],
+            [
+              24,
+              14
+            ]
+          ],
+          [],
+          []
+        ],
+        "hen": [
+          [
+            [
+              5,
+              1
+            ],
+            [
+              13,
+              17
+            ],
+            [
+              21,
+              9
+            ]
+          ],
+          [],
+          []
+        ]
+      }
+    },
+    "counts_order": [
+      "物分",
+      "物加",
+      "物配",
+      "物分加",
+      "物分配",
+      "物加配",
+      "四同"
+    ],
+    "units": "物为物方，分为两段，加为合声加时配下，配为合声直接配时。每行上值下值原总本动变。",
+    "examples": [
+      [
+        [
+          8,
+          8,
+          24,
+          "坤",
+          6,
+          "剥"
+        ],
+        [
+          8,
+          8,
+          24,
+          "坤",
+          6,
+          "剥"
+        ],
+        [
+          16,
+          24,
+          24,
+          "坤",
+          6,
+          "剥"
+        ],
+        [
+          16,
+          8,
+          24,
+          "坤",
+          6,
+          "剥"
+        ]
+      ],
+      [
+        [
+          8,
+          8,
+          24,
+          "坤",
+          6,
+          "剥"
+        ],
+        [
+          16,
+          24,
+          48,
+          "坤",
+          6,
+          "剥"
+        ],
+        [
+          40,
+          48,
+          48,
+          "坤",
+          6,
+          "剥"
+        ],
+        [
+          40,
+          8,
+          48,
+          "坤",
+          6,
+          "剥"
+        ]
+      ],
+      [
+        [
+          8,
+          8,
+          24,
+          "坤",
+          6,
+          "剥"
+        ],
+        [
+          24,
+          16,
+          48,
+          "坤",
+          6,
+          "剥"
+        ],
+        [
+          40,
+          48,
+          48,
+          "坤",
+          6,
+          "剥"
+        ],
+        [
+          40,
+          8,
+          48,
+          "坤",
+          6,
+          "剥"
+        ]
+      ]
+    ],
+    "negative": [
+      [
+        8,
+        8,
+        24,
+        "坤",
+        6,
+        "剥"
+      ],
+      [
+        8,
+        16,
+        32,
+        "坤",
+        2,
+        "师"
+      ],
+      [
+        24,
+        32,
+        32,
+        "坤",
+        2,
+        "师"
+      ],
+      [
+        24,
+        8,
+        32,
+        "坤",
+        2,
+        "师"
+      ]
+    ],
+    "synthetic": true
+  },
+  "checks": [
+    "四路直接取余与七个条件对照",
+    "两段各二十四种余类",
+    "牛鸡三对分段分别还原",
+    "同本异动反例",
+    "原总与卦爻分验"
+  ],
+  "limits": [
+    "声数取法沿前批假设。两段均取正整数，不处理未数、空段或跨时。",
+    "余类数是算式结果，不能当作实占频率。重现两例不意味着实际听到相应次数。"
+  ],
+  "next": "B1428：将B1391至本批的易混问题整理成按读者问题检索的导读，逐一核验文档链接、数据和复算入口。四 P0 继续开放，软件冻结。"
+}
