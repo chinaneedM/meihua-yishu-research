@@ -1,0 +1,120 @@
+{
+  "schema": "MH-SEARCH-DAY-KANA-AND-WITNESS-CORRECTION-B1238",
+  "batch": "B1238",
+  "parent_batch": "B1237",
+  "date": "2027-01-01",
+  "summary": "谚解201右若“子”记ね，辞书更支持寻出之日，尚不能定为开始寻找、领回或子日。追加勘误，B1231庆应物理34应指MH-S-0036，0280是谚解。",
+  "baseline": {
+    "head": "d0e10d1ba6b38ae8c57a758be5fc01e6e0b78e73",
+    "tree": "9e1b45bdc8068d78c312cf67c0635d67e2d8cbbc",
+    "sources": 3064,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/LOST-OBJECT-SEARCH-DAY-AND-PLACE-B985.json",
+      "docs/LOST-OBJECT-THREE-WITNESS-COLLATION-B950.json",
+      "docs/LOST-OBJECT-DIRECTION-LEXICAL-OVERLAP-B1231.json",
+      "MH-S-0036",
+      "MH-S-0280"
+    ],
+    "new": 3,
+    "new_page_coverage": 0,
+    "current_image_read": false
+  },
+  "data": {
+    "correction": {
+      "audit": "docs/LOST-OBJECT-DIRECTION-LEXICAL-OVERLAP-B1231.json",
+      "pointer": "/sources/reused/1",
+      "as_written": "MH-S-0280 庆应本物理34",
+      "read_as": "MH-S-0036 庆应本物理34",
+      "basis": [
+        "docs/LOST-OBJECT-THREE-WITNESS-COLLATION-B950.json",
+        "MH-S-0036",
+        "MH-S-0280",
+        "docs/LOST-OBJECT-SEARCH-DAY-AND-PLACE-B985.json"
+      ],
+      "limit": "仅校馆藏指向，不追认当时实际打开的文件。"
+    },
+    "target": {
+      "audit": "docs/LOST-OBJECT-SEARCH-DAY-AND-PLACE-B985.json",
+      "witness": "MH-S-0280",
+      "locator": "201R 3–6小栏",
+      "reading": [
+        "又コヽニ其失タル日ヲ不問",
+        "又尋子出ス日ヲ考ルコト",
+        "用卦ノ主ドル日ト",
+        "知ル也故アル哉"
+      ],
+      "access": "本次目录遇访问验证，manifest与201图未取回。沿用B985录文，未新增图验。"
+    },
+    "filter": {
+      "baseline": "d0e10d1ba6b38ae8c57a758be5fc01e6e0b78e73",
+      "scope": "docs直属编号批次JSON，含MH-S-0280或諺解字样，原串检索尋[子ネね]出、[タヅ]子、ネ出。含现代说明。",
+      "searched": 44,
+      "matched": [
+        [
+          "docs/LOST-OBJECT-SEARCH-DAY-AND-PLACE-B985.json",
+          [
+            "尋子出"
+          ]
+        ]
+      ]
+    },
+    "result": {
+      "preferred_if_kana": "尋ね出す日，寻出之日",
+      "alternate": "开始寻找之日，尚缺该处始动义旁证",
+      "date_selection": null,
+      "owner_receipt": null
+    }
+  },
+  "checks": [
+    "对回来源表、B950庆应34-L07与B985馆藏。",
+    "对读前后旧录文，检索既有注音线索。",
+    "核国语研字母及备注，保留多读。",
+    "核两辞条互见与年代例的证据层级。"
+  ],
+  "limits": [
+    "页图未重获，不将字母对应当成所刻字形的鉴定。",
+    "没有用卦主日的完整映射，不给出具体日期。"
+  ],
+  "next": "B1239：复核失物注“用卦ノ主ドル日”在本书其他占类中的主日用法。以可定位的主日、卦日、干支日实句检验能否唯一选日。201右原页及同版假名仍待复核，未取到前不升格。四 P0 继续开放，软件冻结。",
+  "added_sources": [
+    {
+      "id": "MH-S-3065",
+      "title": "国立国語研究所 学術情報交換用変体仮名 字母「子」",
+      "url": "https://cid.ninjal.ac.jp/kana/list/jibo/5b50/",
+      "locator": "字母表第1行，U+1B098，MJ090151，备注。",
+      "assessment": "子字母可记ね，另有こ用。只是字母表，不能替本页辨字。",
+      "kind": "lexical_reference",
+      "image_verified": false,
+      "access_checked": "2027-01-01",
+      "access_level": "text_only",
+      "redistribution": "仅列词头、定位和释义摘要。"
+    },
+    {
+      "id": "MH-S-3066",
+      "title": "コトバンク「尋ね出す」大辞泉及精選版日本国語大辞典",
+      "url": "https://kotobank.jp/word/%E5%B0%8B%E3%81%AD%E5%87%BA%E3%81%99-560581",
+      "locator": "大辞泉释文及精選版义项和天草本平家例，网页14、22–28行。",
+      "assessment": "两释义都含寻获结果。1592例据辞书转述，未独验原页。",
+      "kind": "lexical_reference",
+      "image_verified": false,
+      "access_checked": "2027-01-01",
+      "access_level": "text_only",
+      "redistribution": "仅列词头、定位和释义摘要。"
+    },
+    {
+      "id": "MH-S-3067",
+      "title": "コトバンク「尋ね出だす」精選版日本国語大辞典",
+      "url": "https://kotobank.jp/word/%E5%B0%8B%E3%81%AD%E5%87%BA%E3%81%A0%E3%81%99-3138092",
+      "locator": "释文与互见，网页10–18行。",
+      "assessment": "所列较长词形回指たずねだす，仅作同辞书互见，不添独立证人数。",
+      "kind": "lexical_reference",
+      "image_verified": false,
+      "access_checked": "2027-01-01",
+      "access_level": "text_only",
+      "redistribution": "仅列词头、定位和释义摘要。"
+    }
+  ]
+}
