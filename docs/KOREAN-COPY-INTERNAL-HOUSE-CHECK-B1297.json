@@ -1,0 +1,129 @@
+{
+  "schema": "MH-KOREAN-COPY-INTERNAL-HOUSE-CHECK-B1297",
+  "batch": "B1297",
+  "parent_batch": "B1296",
+  "date": "2027-01-01",
+  "summary": "韩藏第一册观梅与西林明算、第二册三变卦内校可回得韩加数余21、王合22。第二册54实写三十一画，按原日时则蒙上变师合39。56王年疑字保留。",
+  "baseline": {
+    "head": "2698f27099433220ef96c699a06dc1877e4861fc",
+    "tree": "90e2508b690aba347fd9867860f318d64fa4f3db",
+    "sources": 3081,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/WANG-HOUSE-YEARS-AND-INQUIRY-B1075.json",
+      "docs/PHILOLOGY-THREE-HOUSES-AND-CHANGED-HEXAGRAMS-B1090.json",
+      "docs/PLUM-FIRE-MANUSCRIPT-COLLATION-B1212.json",
+      "docs/HOUSE-ALL-ADDENDS-B1295.json",
+      "docs/WITHHELD-HOUSE-TERMS-AND-OTHER-EXAMPLES-B1296.json",
+      "scripts/check-house-forward-b1295.mjs",
+      "scripts/check-qian-static-b1282.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": true,
+    "reviewed": {
+      "MH-S-0038": {
+        "pages": [
+          42,
+          43,
+          46
+        ],
+        "scope": "观梅、牡丹、西林取数。"
+      },
+      "MH-S-0127": {
+        "pages": [
+          54,
+          55,
+          56,
+          57
+        ],
+        "scope": "起数、韩姓名数字跨栏、三变卦、三家年数。"
+      }
+    }
+  },
+  "data": {
+    "blobs": {
+      "docs/WANG-HOUSE-YEARS-AND-INQUIRY-B1075.json": "a3be1bb994f906f22f459501e5dd8a2f9d83da25",
+      "docs/PHILOLOGY-THREE-HOUSES-AND-CHANGED-HEXAGRAMS-B1090.json": "88e5aafb7b07a7a3c5aa988d8cd1d479ec70daa8",
+      "docs/PLUM-FIRE-MANUSCRIPT-COLLATION-B1212.json": "4172b139953c8e364ecafdac5bc75a4c1adae11c",
+      "docs/HOUSE-ALL-ADDENDS-B1295.json": "8a866013ed24b06e74a16940928ce40db1df85bf",
+      "docs/WITHHELD-HOUSE-TERMS-AND-OTHER-EXAMPLES-B1296.json": "1c35e139212a4272a957601e56a2399234c406c4",
+      "scripts/check-house-forward-b1295.mjs": "016923a7311962947edbad61a0f56666192ec581",
+      "scripts/check-qian-static-b1282.py": "2817c6a252fa4b74be9fcb3556af5912aa1eed61"
+    },
+    "h1": {
+      "42": [
+        "turn141047030view0",
+        "观梅，34取兑、43取离"
+      ],
+      "43": [
+        "turn564315870view0",
+        "牡丹，25取乾、29取巽"
+      ],
+      "46": [
+        "turn937598677view0",
+        "西林，西七艮、林八坤，改林取兑"
+      ]
+    },
+    "h2": {
+      "54": [
+        "turn553568158view0",
+        "韩姓三十换栏接一畫，得后另有一横，变中孚，互艮坤。王二十七是午七加入后。"
+      ],
+      "55": [
+        "turn134722232view0",
+        "田井变升，田宅二十九年"
+      ],
+      "56": [
+        "turn941673355view0",
+        "田六卦成数，王二十〔七？〕，韩变中孚。"
+      ],
+      "57": [
+        "turn532892819view0",
+        "三十一年及再见三十一年。"
+      ]
+    },
+    "no_year_inputs": {
+      "plum_temple": [
+        "21,16,7,12345678,29,22,31"
+      ],
+      "plum_peony": [
+        "21,16,7,12345678,29,22,31",
+        "21,16,7,12345687,28,22,31"
+      ]
+    },
+    "recast": {
+      "21": {
+        "top_number": 37,
+        "total": 44,
+        "hex": "益",
+        "line": 2,
+        "six": "巽震艮坤巽兑",
+        "sum": 31
+      },
+      "31": {
+        "top_number": 47,
+        "total": 54,
+        "hex": "蒙",
+        "line": 6,
+        "six": "艮坎坤震坤坎",
+        "sum": 39
+      }
+    },
+    "layout": "加韩数、日期余类、时序、数表、田王韩合数。韩藏两文件合为同馆藏编号内部对照，不假定两册同手。"
+  },
+  "checks": [
+    "核CNTS-00047981941两文件及页脚。",
+    "只读本藏观梅、牡丹、西林对应，另取三变卦。",
+    "遮三年数并放开日数、时序、韩加数。",
+    "回算韩31实得卦，分清加数与宅年。"
+  ],
+  "limits": [
+    "文件同号不证明同手、同版或互相独立。",
+    "王宅年数末字的辨认不由算式替代。",
+    "韩画数21是余数方案，不改写抄本。"
+  ],
+  "next": "B1298：检查韩藏韩姓三十一画与三十一年、王宅二十七起数与末字的对应，和德聚堂、文明分栏对照。辨别是可证的数位混用还是仅数字巧合，另找不依赖这些争字的检验。四 P0 继续开放，软件冻结。"
+}
