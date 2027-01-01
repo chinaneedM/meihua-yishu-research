@@ -1,0 +1,130 @@
+{
+  "schema": "MH-FOUR-INDEPENDENT-SUMS-B1420",
+  "batch": "B1420",
+  "parent_batch": "B1419",
+  "date": "2027-01-01",
+  "summary": "端法四条合数约束少任一条，去中五的数池都再有解。已知总数时四张同总表可再读两项定表，只知动爻时核准序数表至少读三项。",
+  "baseline": {
+    "head": "358a3724f00403def8c9d9c317b587c6f8604621",
+    "tree": "28e53f7bd8f81ffd1a58238af65fd764032c14c7",
+    "sources": 3165,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/HOUSE-ALL-ADDENDS-B1295.json",
+      "docs/WHICH-LINE-THE-FIVE-CASES-QUOTE-B1410.json",
+      "docs/WHICH-NUMBERS-THE-LATER-METHOD-USES-B1419.json",
+      "scripts/check-four-sums-b1420.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false
+  },
+  "data": {
+    "blobs": {
+      "docs/HOUSE-ALL-ADDENDS-B1295.json": "8a866013ed24b06e74a16940928ce40db1df85bf",
+      "docs/WHICH-LINE-THE-FIVE-CASES-QUOTE-B1410.json": "b0a6a388b32cd48fdcdf8b3c087833af6e393bf3",
+      "docs/WHICH-NUMBERS-THE-LATER-METHOD-USES-B1419.json": "31d8e29cdf04d103bd9128c222c1583db7f29566",
+      "scripts/check-four-sums-b1420.py": "f79664a46cfdd8443b1b008b46c1e860fced5fe1"
+    },
+    "results": {
+      "ordinal": [
+        156,
+        192,
+        192,
+        128
+      ],
+      "palace": [
+        240,
+        128,
+        120,
+        160
+      ],
+      "counterexamples": [
+        [
+          1,
+          2,
+          3,
+          4,
+          9,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          3,
+          8,
+          6,
+          4,
+          1,
+          9,
+          7
+        ],
+        [
+          2,
+          8,
+          3,
+          1,
+          4,
+          6,
+          7,
+          9
+        ],
+        [
+          2,
+          1,
+          3,
+          9,
+          4,
+          6,
+          7,
+          8
+        ]
+      ],
+      "match": [
+        "乾兑坎",
+        "乾兑坤",
+        "乾离坤",
+        "乾震坤",
+        "乾艮坤",
+        "巽艮坤"
+      ],
+      "identify": [
+        "乾兑震巽坎",
+        "乾兑震巽坤",
+        "乾兑巽坎坤",
+        "乾离巽坎坤",
+        "乾离坎艮坤",
+        "乾震巽坎坤",
+        "乾巽坎艮坤",
+        "离巽坎艮坤"
+      ],
+      "exact": [
+        "乾坎",
+        "乾坤",
+        "巽坎",
+        "巽坤"
+      ]
+    },
+    "order": "乾兑离震巽坎艮坤",
+    "deleted": [
+      "老人和鸡",
+      "少年",
+      "牛",
+      "枯枝"
+    ],
+    "definition": "match为指定乾一至坤八恰好唯一的最小组，identify为使所有32表不同的最小组，exact为区分四张同总表。"
+  },
+  "checks": [
+    "独立重建两组排列",
+    "四类删项反例逐个回代",
+    "最小读数项穷举",
+    "逐表对齐前批"
+  ],
+  "limits": [
+    "只作所给数池和单一共用表的检验。表的排列数不衡量历史可能性。"
+  ],
+  "next": "B1421：回查先天后天论的戌亥配卦。对读韩藏、文明、庆应与录文，再用同书乾坤两条的方位、时序核对。四 P0 继续开放，软件冻结。"
+}
