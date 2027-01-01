@@ -1,0 +1,100 @@
+{
+  "schema": "MH-WASEDA-BORROWING-LABELS-AND-CHICKEN-GLOSS-B1280",
+  "batch": "B1280",
+  "parent_batch": "B1279",
+  "date": "2027-01-01",
+  "summary": "早稻田同册39左的二乾、二金与二木各在分图，45右的三乾在鸡鸣评语。可同时成立，借物图没有明说全局只计二乾二巽。",
+  "baseline": {
+    "head": "2f6d47d98104534096071f4343b4381036cbc2ab",
+    "tree": "a9b6d3052283f3ca9e086a4734222bc2c7c72648",
+    "sources": 3081,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/JIBEN-NEIGHBOUR-FEEDBACK-AND-COUNT-VARIANTS-B309.json",
+      "docs/NUCLEAR-POSITIONS-AND-DIAGRAM-LINES-B995.json",
+      "docs/HOUR-ONLY-AND-HOUR-NAMES-B1060.json",
+      "docs/BORROWING-AND-CHICKEN-COUNT-SCOPES-B1279.json"
+    ],
+    "new": 0,
+    "new_page_coverage": 1,
+    "current_image_read": true,
+    "reviewed": {
+      "MH-S-0234": {
+        "pages": [
+          39,
+          45
+        ],
+        "new_pages": [
+          45
+        ],
+        "scope": "39左借物图复核，45右鸡鸣题及评语首次按本馆文件登记。"
+      }
+    }
+  },
+  "data": {
+    "blobs": {
+      "docs/JIBEN-NEIGHBOUR-FEEDBACK-AND-COUNT-VARIANTS-B309.json": "a75544f8e052e20c70eb9fae15914e504da50af7",
+      "docs/NUCLEAR-POSITIONS-AND-DIAGRAM-LINES-B995.json": "4d97a5146b42a5fe4aa0fce06bcee0ca1100655d",
+      "docs/HOUR-ONLY-AND-HOUR-NAMES-B1060.json": "4895eac5b71b78f7c8e1cac6202da8e2ed2535e2",
+      "docs/BORROWING-AND-CHICKEN-COUNT-SCOPES-B1279.json": "289fbe99eac8a89eb518a7ce2f35aede71490006"
+    },
+    "witness": "MH-S-0234",
+    "images": [
+      {
+        "page": 39,
+        "url": "https://commons.wikimedia.org/w/index.php?title=File:WUL-bunko31_e1378_梅花易評註.pdf&page=39",
+        "receipt": "turn584050851view0 / 37",
+        "location": "左图解",
+        "labels": [
+          "本卦 姤 乾金 巽木也長也柄也",
+          "互卦 二乾 二金",
+          "变 巽 二木"
+        ],
+        "groups": [
+          "乾巽",
+          "乾乾",
+          "巽巽"
+        ]
+      },
+      {
+        "page": 45,
+        "url": "https://commons.wikimedia.org/w/index.php?title=File:WUL-bunko31_e1378_梅花易評註.pdf&page=45",
+        "receipt": "turn786204473view0 / 35,37",
+        "location": "右 鸡悲鸣占 黑底評之后",
+        "phrase": "三ツノ乾",
+        "match": [
+          "本下",
+          "变上",
+          "变下"
+        ]
+      }
+    ],
+    "comparison": {
+      "global_counts_if_all_six": [
+        3,
+        3
+      ],
+      "derived_pair_only": [
+        2,
+        2
+      ],
+      "count_of_qian_in_chicken_derived_only": 2,
+      "same_mask_required_by_text": false
+    },
+    "unavailable": "MH-S-0281 THKK-22620 图39、40、45本次均未取得。B995的D45R只作旧核对照，不将两馆藏本拼作一册。"
+  },
+  "checks": [
+    "核同一文件号的39左与45右。",
+    "分本、互、变图与黑底评语。",
+    "重算借物三组与鸡鸣三个乾位。",
+    "按馆藏号区分旧核、新页和失败访问。"
+  ],
+  "limits": [
+    "不将二木直接转录为二巽。",
+    "三乾与逐位读法相容，评语没有列出三个位置。",
+    "不据同书另一藏本补写东北大学图39。"
+  ],
+  "next": "B1281：回看早稻田同册相邻图解，检验分图标数能否独立于本卦重现。再看鸡鸣三乾在语法上指什么，区分计位和取象。四 P0 继续开放，软件冻结。"
+}
