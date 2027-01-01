@@ -1,0 +1,248 @@
+{
+  "schema": "MH-HOUSE-SUM-INVERSE-B1291",
+  "batch": "B1291",
+  "parent_batch": "B1290",
+  "date": "2027-01-01",
+  "summary": "给定本卦，六数合可把动爻缩到至多两处。96组同合全是上下同位同阴阳。按同数取下卦及动爻，192盘均可凭本卦和六数合唯一反查动位。",
+  "baseline": {
+    "head": "969229c17e4414614685efad9ef7e3b5b7c8ae78",
+    "tree": "12391ee50eb5e4f8251633562347a5f19cf74d39",
+    "sources": 3081,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/HOUSEHOLD-MONTH-AND-STROKE-CONTROLS-B962.json",
+      "docs/WANG-HOUSE-YEARS-AND-INQUIRY-B1075.json",
+      "docs/PHILOLOGY-THREE-HOUSES-AND-CHANGED-HEXAGRAMS-B1090.json",
+      "docs/SIX-TRIGRAM-YEARS-AND-IMAGE-COUNTS-B1285.json",
+      "docs/HOUSE-CONDITIONAL-INPUT-REACHABILITY-B1287.json",
+      "docs/FOUR-RELATIONS-AND-FIVE-PHASES-B1290.json",
+      "scripts/check-house-conditions-b1286.py",
+      "scripts/check-qian-static-b1282.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false
+  },
+  "data": {
+    "blobs": {
+      "docs/HOUSEHOLD-MONTH-AND-STROKE-CONTROLS-B962.json": "2ecd3f410c8eced50f7402109183b27cf8f0fec9",
+      "docs/WANG-HOUSE-YEARS-AND-INQUIRY-B1075.json": "a3be1bb994f906f22f459501e5dd8a2f9d83da25",
+      "docs/PHILOLOGY-THREE-HOUSES-AND-CHANGED-HEXAGRAMS-B1090.json": "88e5aafb7b07a7a3c5aa988d8cd1d479ec70daa8",
+      "docs/SIX-TRIGRAM-YEARS-AND-IMAGE-COUNTS-B1285.json": "081001f8f51b7f1cfab8e777485f4caeb43cc603",
+      "docs/HOUSE-CONDITIONAL-INPUT-REACHABILITY-B1287.json": "fcf6e207f3ec46d28c09596bf7418b8e169b1431",
+      "docs/FOUR-RELATIONS-AND-FIVE-PHASES-B1290.json": "ea768bf655c25f56b945a0931a19cc972d2a5636",
+      "scripts/check-house-conditions-b1286.py": "ea05a18aba283f81defd694d20b25290e5b47740",
+      "scripts/check-qian-static-b1282.py": "2817c6a252fa4b74be9fcb3556af5912aa1eed61",
+      "scripts/check-house-sum-inverse-b1291.py": "539949eca25336909835a17cc41c7ac47f9f63d7"
+    },
+    "results": {
+      "by_size": {
+        "2": 96,
+        "1": 192
+      },
+      "distinct_totals": {
+        "3": 8,
+        "4": 24,
+        "5": 24,
+        "6": 8
+      },
+      "n_cast": 192,
+      "examples": {
+        "丰": {
+          "base": 21,
+          "options": [
+            [
+              19,
+              [
+                2,
+                5
+              ],
+              [
+                5
+              ]
+            ],
+            [
+              20,
+              [
+                6
+              ],
+              []
+            ],
+            [
+              22,
+              [
+                3
+              ],
+              [
+                3
+              ]
+            ],
+            [
+              25,
+              [
+                1,
+                4
+              ],
+              [
+                1
+              ]
+            ]
+          ]
+        },
+        "噬嗑": {
+          "base": 27,
+          "options": [
+            [
+              25,
+              [
+                2,
+                5
+              ],
+              [
+                2
+              ]
+            ],
+            [
+              26,
+              [
+                3
+              ],
+              []
+            ],
+            [
+              28,
+              [
+                6
+              ],
+              [
+                6
+              ]
+            ],
+            [
+              31,
+              [
+                1,
+                4
+              ],
+              [
+                4
+              ]
+            ]
+          ]
+        },
+        "益": {
+          "base": 33,
+          "options": [
+            [
+              29,
+              [
+                4
+              ],
+              [
+                4
+              ]
+            ],
+            [
+              31,
+              [
+                2
+              ],
+              [
+                2
+              ]
+            ],
+            [
+              32,
+              [
+                3
+              ],
+              []
+            ],
+            [
+              34,
+              [
+                6
+              ],
+              [
+                6
+              ]
+            ],
+            [
+              35,
+              [
+                5
+              ],
+              []
+            ],
+            [
+              37,
+              [
+                1
+              ],
+              []
+            ]
+          ]
+        },
+        "井": {
+          "base": 27,
+          "options": [
+            [
+              23,
+              [
+                1,
+                4
+              ],
+              [
+                1
+              ]
+            ],
+            [
+              26,
+              [
+                6
+              ],
+              []
+            ],
+            [
+              28,
+              [
+                3
+              ],
+              [
+                3
+              ]
+            ],
+            [
+              29,
+              [
+                2,
+                5
+              ],
+              [
+                5
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "guide": "examples的每项依次为六数合、全部动位、同数取下卦与动爻的可起动位。base是本上下各计两次加两互。",
+    "convention": "阳1阴0，从初到上书写。经卦数为8减三位二进制值。",
+    "negative_checks": "64卦各查0至48全部整数，反解与正向分组逐项一致。日期余类1至24和十二时另生192盘，不预先按奇偶筛。",
+    "run": "python3 scripts/check-house-sum-inverse-b1291.py"
+  },
+  "checks": [
+    "核八卦序数和自下而上三位编码。",
+    "64卦逐一回测0至48的反解及排除。",
+    "288组本卦合数分作192单解、96双解。",
+    "以日期余类和十二时独立生成192可起盘。"
+  ],
+  "limits": [
+    "以普通互、单爻变和先天六数合为前提。",
+    "端法等另取上下卦者不能默认有奇偶条件。",
+    "这是校勘检验，不证明作者如此反推。"
+  ],
+  "next": "B1292：在固定三宅卦画及年数的条件下，检验六数合能否单独认定先天数序。对照卷二先后天论所列另一数序，再用起卦加数例王姓四震三离的明算独立缩小范围。四 P0 继续开放，软件冻结。"
+}
