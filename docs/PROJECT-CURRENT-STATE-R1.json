@@ -3171,9 +3171,12 @@
     "docs/HOUR-RESIDUES-FOR-MATCHED-TARGETS-B1333.json",
     "docs/batches/B1333-HOUR-RESIDUES-FOR-MATCHED-TARGETS.md",
     "docs/CROSS-METHOD-SAME-HOUR-WITNESSES-B1334.json",
-    "docs/batches/B1334-CROSS-METHOD-SAME-HOUR-WITNESSES.md"
+    "docs/batches/B1334-CROSS-METHOD-SAME-HOUR-WITNESSES.md",
+    "docs/TARGET-AND-SUM-INVERSE-WEIGHTS-B1335.json",
+    "docs/batches/B1335-TARGET-AND-SUM-INVERSE-WEIGHTS.md",
+    "scripts/check-target-sums-b1335.py"
   ],
-  "next": "固定六处卦名计数、变卦和时支，跨法有三组同记。亥时谦三与豫四、卯时井三与困四连静体也相同，申时小畜三与履四静体有别。 B1335：退到只知变卦上下及六数合，暂去各卦次数，遍查384盘。由反翻一爻对四个连续三画权重的改变量，证明所有同合位置，查为何保留静体后与卦名次数结果相同，区分这种反查与B1291的给定本卦。四 P0 继续开放，软件冻结。",
+  "next": "给定有序变卦及六数合，384盘有32对同记。原位权重从初至上是4、6、7、7、3、1。加回各卦次数余八对，单加静体余四对。 B1336：将32对引入物方加时和日期加时的交叉检验。证明为什么同法内不混、跨法只剩九对且全是物方三动对日期四动。列出全部九对的时数、卦画、日期标签、共数、同体与同卦名次数。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3259,9 +3262,9 @@
     }
   },
   "last_batch": {
-    "id": "B1334",
-    "kind": "cross_method_same_hour_witnesses",
-    "public_audit": "docs/CROSS-METHOD-SAME-HOUR-WITNESSES-B1334.json",
+    "id": "B1335",
+    "kind": "target_and_sum_inverse_weights",
+    "public_audit": "docs/TARGET-AND-SUM-INVERSE-WEIGHTS-B1335.json",
     "new_sources": 0,
     "updated_sources": 0,
     "new_questions": 0,
@@ -6610,6 +6613,12 @@
         "audit": "docs/CROSS-METHOD-SAME-HOUR-WITNESSES-B1334.json",
         "active_sha256": "78d879facc0921c2577599abeb92309d7eec65fdba9f0e8c8d33fcb461f204d1",
         "audit_sha256": "c0d79f3a80c6a011460fc9d58cd687f56d60b94a0909d8eb53bc26b326f5d563"
+      },
+      {
+        "batch": "B1335",
+        "audit": "docs/TARGET-AND-SUM-INVERSE-WEIGHTS-B1335.json",
+        "active_sha256": "7521968b8fc66881dd699e4775aa0a5eb9b1e7109e49c743895488d429a10b08",
+        "audit_sha256": "f388680c1aa55c8f08f9eedd5e36be6f762662a06ed460bde99ff4b5b3bccece"
       }
     ]
   },
