@@ -50,6 +50,8 @@ jobs:
           PYTHONPATH=scripts python3 -m unittest discover -s tests -p 'test_context_*.py'
           python3 scripts/context-startup-r5.py --head "$VALIDATION_HEAD" --check-transition
           python3 scripts/context-startup-r5.py --head "$VALIDATION_HEAD"
+      - name: Verify retained month-input evidence checkpoint
+        run: python3 scripts/check-month-input-evidence.py
       - name: Verify exact-head lossless ledger selection and paging
         run: python3 scripts/context-query-r3.py --head "$VALIDATION_HEAD" --verify
       - name: Verify bounded active-task projection and exact history split
