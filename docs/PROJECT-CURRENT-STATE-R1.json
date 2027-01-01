@@ -2906,9 +2906,12 @@
     "docs/batches/B1216-OBJECT-TRIGRAM-AND-BODY.md",
     "docs/MONTH-ORDER-WITHOUT-BOUNDARY-B1217.json",
     "docs/batches/B1217-MONTH-ORDER-WITHOUT-BOUNDARY.md",
-    "scripts/check-month-branch-order-b1217.py"
+    "scripts/check-month-branch-order-b1217.py",
+    "docs/DIRECTIONAL-BRANCH-GROUPS-B1218.json",
+    "docs/batches/B1218-DIRECTIONAL-BRANCH-GROUPS.md",
+    "scripts/check-direction-season-b1218.py"
   ],
-  "next": "B1217 文明卷一八个时序栏复核。四个单月单支配对加三组较强读法，任意双射仍余48种；另限沿十二支逐位正逆行，仅正月寅顺行。次序可辨，交接时刻不可辨。 B1218：检验时序支组有无更直接的空间解释。用同版方位条的独立文本预先固定方位与四正四隅，再核八栏支组，特别是坤的未申和四土月。排除把同一表重述作独立证据。若成立，区分方位配支与时间边界。四P0不变。",
+  "next": "B1218 依文明卷二方卦段与《淮南子》二绳四钩，构造不输入月份的方位比较。八组年月日时支全合，坤未申与辰戌丑未只交未。空间解释可行，不能推交月时刻。 B1219：定向核《淮南子·天文训》两处指寅及四立与四隅的先后次序。区分正月指寅、指寅则雨水、立春在报德之维的语法对象；找可辨的平行录文或影像复核。检验能否据此断梅花在立春换寅月。只作共同基础，不改他仓。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2994,13 +2997,13 @@
     }
   },
   "last_batch": {
-    "id": "B1217",
-    "kind": "month_order_without_boundary",
-    "public_audit": "docs/MONTH-ORDER-WITHOUT-BOUNDARY-B1217.json",
+    "id": "B1218",
+    "kind": "directional_branch_groups",
+    "public_audit": "docs/DIRECTIONAL-BRANCH-GROUPS-B1218.json",
     "new_sources": 0,
-    "updated_sources": 2,
+    "updated_sources": 1,
     "new_questions": 0,
-    "updated_questions": 2,
+    "updated_questions": 1,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
@@ -3012,7 +3015,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 6,
+    "validation_checks": 7,
     "ci": "Pending verification for this commit."
   },
   "execution_policy": {
@@ -5643,6 +5646,12 @@
         "audit": "docs/MONTH-ORDER-WITHOUT-BOUNDARY-B1217.json",
         "active_sha256": "89b2b3a6eb68c5882e019d4b94c20839d804d7e951d58db46d4d65959a6bee08",
         "audit_sha256": "9fbf6bb0101eb4acade24eb0a4ca17820e8ea251fdb10d5e3527e8b342bc975d"
+      },
+      {
+        "batch": "B1218",
+        "audit": "docs/DIRECTIONAL-BRANCH-GROUPS-B1218.json",
+        "active_sha256": "411f34e9fb58f46b088b45a28153bc2fcadc70c2d6c13ef2e7c06e96d84d06a4",
+        "audit_sha256": "dbbba02b2e5fe73a4c4d1e11a3c589e57f9ef4870a61174afa15bec46b8f6530"
       }
     ]
   },
