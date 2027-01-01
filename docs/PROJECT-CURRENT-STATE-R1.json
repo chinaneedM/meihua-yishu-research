@@ -2890,9 +2890,11 @@
     "docs/batches/B1209-MONTH-NUMBER-SEASON-AND-BRANCH.md",
     "docs/MONTH-DAY-STRENGTH-ROLES-B1210.json",
     "docs/batches/B1210-MONTH-DAY-STRENGTH-ROLES.md",
-    "scripts/check-month-day-roles-b1210.py"
+    "scripts/check-month-day-roles-b1210.py",
+    "docs/SEASONAL-PREDICATES-IN-THREE-CASES-B1211.json",
+    "docs/batches/B1211-SEASONAL-PREDICATES-IN-THREE-CASES.md"
   ],
-  "next": "B1210 从月日分歧转到受判断的卦。固定辰月子日，水由衰转旺，坎为体或水生木体时日支一侧合宜，水克火体时月支一侧合宜。合宜只指该条条件。 B1211：把三个角色带回观梅、牡丹、田宅的原文，核对所涉卦是否真实出现、有没有可独立确定的日支、是否明说旺衰；禁止由占后叙事回填月日。若原例不能分辨，指出最小缺证并转独立见证。四P0维持既定重开条件，软件冻结。",
+  "next": "B1211 图验观梅、牡丹、田宅三例。观梅与田宅同书均标十二月，离火在两处各有作用，却分别见克体卦气盛与火无气。三个例子都缺独立日支。牡丹花盛、克体者多也不能读成克体者当令。 B1212：转入另一传本，优先核能独立定位的观梅“克体之卦气盛”与田宅“火无气”句。区分同名故事、句子有无、版本独立与可校图的层次；若不能配成同本，保留缺口，不用旧页冒充新读。四P0维持重开条件，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2978,13 +2980,13 @@
     }
   },
   "last_batch": {
-    "id": "B1210",
-    "kind": "month_day_strength_roles",
-    "public_audit": "docs/MONTH-DAY-STRENGTH-ROLES-B1210.json",
+    "id": "B1211",
+    "kind": "seasonal_predicates_in_three_cases",
+    "public_audit": "docs/SEASONAL-PREDICATES-IN-THREE-CASES-B1211.json",
     "new_sources": 0,
-    "updated_sources": 0,
+    "updated_sources": 1,
     "new_questions": 0,
-    "updated_questions": 1,
+    "updated_questions": 2,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
@@ -5585,6 +5587,12 @@
         "audit": "docs/MONTH-DAY-STRENGTH-ROLES-B1210.json",
         "active_sha256": "c235856a6a27554493d26bca200738ad57256db0de1b5c8250737ae0612eb090",
         "audit_sha256": "9d63c85c75e8ce3359bcb4952ec1b64a1e76b1b49516d3a14d87ff6f8bb095a1"
+      },
+      {
+        "batch": "B1211",
+        "audit": "docs/SEASONAL-PREDICATES-IN-THREE-CASES-B1211.json",
+        "active_sha256": "009fd9ab809d820a9edbe43fc71daacfcef1560eaa0a5d8526836a99c79eb0d4",
+        "audit_sha256": "6e9db585cff19a96c3fee4191b696ffd6d22d2351c2f7f525245488530d50f57"
       }
     ]
   },
