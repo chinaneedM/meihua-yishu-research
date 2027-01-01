@@ -2887,9 +2887,12 @@
     "docs/DONG-DIARY-ACCESS-BOUNDARY-B1208.json",
     "docs/batches/B1208-DONG-DIARY-ACCESS-BOUNDARY.md",
     "docs/MONTH-NUMBER-SEASON-AND-BRANCH-B1209.json",
-    "docs/batches/B1209-MONTH-NUMBER-SEASON-AND-BRANCH.md"
+    "docs/batches/B1209-MONTH-NUMBER-SEASON-AND-BRANCH.md",
+    "docs/MONTH-DAY-STRENGTH-ROLES-B1210.json",
+    "docs/batches/B1210-MONTH-DAY-STRENGTH-ROLES.md",
+    "scripts/check-month-day-roles-b1210.py"
   ],
-  "next": "B1209 复看文明书局本七页。起例给月名与数字，卦气表给土月与旺衰，时令篇并列月日。季名与土月重合时缺优先判据，月支的交接点仍无明文。 B1210：沿文明卷二30–31与36，检验同一个月日分歧能否因体、生体、克体三个主语而改变判读。先核旧实验覆盖，建立最小可复算的对照，严格区分宜忌、旺衰与预测结果。四P0按原条件重开，软件冻结。",
+  "next": "B1210 从月日分歧转到受判断的卦。固定辰月子日，水由衰转旺，坎为体或水生木体时日支一侧合宜，水克火体时月支一侧合宜。合宜只指该条条件。 B1211：把三个角色带回观梅、牡丹、田宅的原文，核对所涉卦是否真实出现、有没有可独立确定的日支、是否明说旺衰；禁止由占后叙事回填月日。若原例不能分辨，指出最小缺证并转独立见证。四P0维持既定重开条件，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -2975,13 +2978,13 @@
     }
   },
   "last_batch": {
-    "id": "B1209",
-    "kind": "month_number_season_and_branch",
-    "public_audit": "docs/MONTH-NUMBER-SEASON-AND-BRANCH-B1209.json",
+    "id": "B1210",
+    "kind": "month_day_strength_roles",
+    "public_audit": "docs/MONTH-DAY-STRENGTH-ROLES-B1210.json",
     "new_sources": 0,
-    "updated_sources": 1,
+    "updated_sources": 0,
     "new_questions": 0,
-    "updated_questions": 2,
+    "updated_questions": 1,
     "new_rules": 0,
     "new_cases": 0,
     "new_page_coverage": 0,
@@ -5576,6 +5579,12 @@
         "audit": "docs/MONTH-NUMBER-SEASON-AND-BRANCH-B1209.json",
         "active_sha256": "731f3357c5b18b2ca783cc8ccb73985e51cb7376401c1da8954cf5eae9fd00f4",
         "audit_sha256": "00658da800f2a1bc2a1ece6be673568b58821c212bf2273c05b9ed85512e4f87"
+      },
+      {
+        "batch": "B1210",
+        "audit": "docs/MONTH-DAY-STRENGTH-ROLES-B1210.json",
+        "active_sha256": "c235856a6a27554493d26bca200738ad57256db0de1b5c8250737ae0612eb090",
+        "audit_sha256": "9d63c85c75e8ce3359bcb4952ec1b64a1e76b1b49516d3a14d87ff6f8bb095a1"
       }
     ]
   },
