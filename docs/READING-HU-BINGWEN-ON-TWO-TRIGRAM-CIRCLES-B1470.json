@@ -1,0 +1,147 @@
+{
+  "schema": "MH-READING-HU-BINGWEN-ON-TWO-TRIGRAM-CIRCLES-B1470",
+  "batch": "B1470",
+  "parent_batch": "B1469",
+  "date": "2027-01-01",
+  "summary": "胡氏蛊注明列先天从离逆顺到艮巽。保持相同走向，后天西兑三步到巽艮。固定三步，起点各一。若只知艮巽，另一侧走一步也会到。",
+  "baseline": {
+    "head": "aa5c8982104f5430b9248bd5d5de9faf22c71037",
+    "tree": "36da0f2f920d9245c8da8361de03f3f207b2604c",
+    "sources": 3193,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/DIRECTION-PARTITION-SCOPE-B117.json",
+      "docs/WHICH-DAY-IS-THREE-DAYS-AWAY-B1467.json",
+      "docs/GU-XUN-THREE-DAYS-AND-LINE-STEPS-B1468.json",
+      "docs/TESTING-THE-ORDER-OF-SIX-CHANGES-B1469.json"
+    ],
+    "new": 1,
+    "new_page_coverage": 0,
+    "current_image_read": false,
+    "reviewed": {
+      "MH-S-3092": {
+        "locator": "卷一蛊卦1671–1677行，逆顺两路",
+        "view": "turn598794479view0",
+        "image_verified": false
+      },
+      "MH-S-3093": {
+        "locator": "卷二巽九五2069–2079行，通曰",
+        "view": "turn457016984view0",
+        "image_verified": false
+      },
+      "MH-S-3193": {
+        "locator": "卷二十巽九五283–286行",
+        "view": "turn369827048view0",
+        "image_verified": false
+      },
+      "MH-S-0165": {
+        "locator": "卷十说卦130–145行，两套卦位",
+        "view": "turn991761183view0",
+        "image_verified": false
+      },
+      "MH-S-0021": {
+        "locator": "天文训124、133行，方与分位",
+        "view": "turn935998645view0",
+        "image_verified": false
+      }
+    }
+  },
+  "data": {
+    "bearings": [
+      "北",
+      "东北",
+      "东",
+      "东南",
+      "南",
+      "西南",
+      "西",
+      "西北"
+    ],
+    "maps": [
+      "坤震离兑乾巽坎艮",
+      "坎艮震巽离坤兑乾"
+    ],
+    "paths": [
+      [
+        "离震坤艮",
+        "离兑乾巽"
+      ],
+      [
+        "兑坤离巽",
+        "兑乾坎艮"
+      ]
+    ],
+    "mode": [
+      "胡氏逐位列出",
+      "据同方向规则推得，原段未逐位列出"
+    ],
+    "check": [
+      [
+        [
+          "东",
+          3,
+          "艮巽"
+        ],
+        [
+          "西",
+          1,
+          "巽艮"
+        ]
+      ],
+      [
+        [
+          "东",
+          1,
+          "艮巽"
+        ],
+        [
+          "西",
+          3,
+          "巽艮"
+        ]
+      ]
+    ],
+    "count_if_including_start": [
+      "坤乾",
+      "离坎"
+    ],
+    "test": "每图8个起点，1到4步，两端先逆后顺。寻找无序对艮巽。",
+    "blobs": {
+      "docs/DIRECTION-PARTITION-SCOPE-B117.json": "b1cf9bd3901ec815068a516ca869c7f660809cc9",
+      "docs/WHICH-DAY-IS-THREE-DAYS-AWAY-B1467.json": "88e0df2455ce3993bde85c59f73251db86f539aa",
+      "docs/GU-XUN-THREE-DAYS-AND-LINE-STEPS-B1468.json": "c01e618bd5b1f3cad35ac486c54ad4e8ac5191d0",
+      "docs/TESTING-THE-ORDER-OF-SIX-CHANGES-B1469.json": "6840879beba9144dff9e255275093f99240ae8f5"
+    }
+  },
+  "checks": [
+    "通释两卷和大全两卷分读",
+    "独立排出八方两列",
+    "复核离起的两路",
+    "复原兑起并标明推定",
+    "枚举两图共64个中心步数配对",
+    "起点当第一项的反例"
+  ],
+  "limits": [
+    "检验所见胡氏解释与卦位是否相容，不据后注断言作经年代、文王周公分工或八方能精确标出二十四位。"
+  ],
+  "next": "B1471：分开八方、十干、二十四位。检验只给东、西能否选甲、庚，及辛丁、丁癸作为实际方位时能否落回艮巽。核何种解释得到原文支持。四 P0 继续开放，软件冻结。",
+  "added_sources": [
+    {
+      "id": "MH-S-3194",
+      "title": "《周易传义大全》卷七蛊卦所引云峰胡氏",
+      "url": "https://zh.wikisource.org/wiki/周易傳義大全_(四庫全書本)/卷七",
+      "locator": "turn827697373view0 L619–622、664–665",
+      "assessment": "先天离起顺逆各三位，另有临川吴氏逐干说明。",
+      "kind": "classical_text_transcription",
+      "access_checked": "2027-01-01",
+      "access_level": "text",
+      "image_verified": false,
+      "redistribution": "link_only"
+    }
+  ],
+  "question_updates": {
+    "MH-Q-0067": "胡氏离起两路有逐位文字，兑起两路依同向复原。核三次移动及一步同端的反例，未据此换算占例时长。"
+  }
+}
