@@ -1,0 +1,150 @@
+{
+  "schema": "MH-SOLITARY-KUN-PEERS-AND-SUPPORT-B1284",
+  "batch": "B1284",
+  "parent_batch": "B1283",
+  "date": "2027-01-01",
+  "summary": "庆应13左客少接坤土独立无同类，酒与品味另说。升初四种解释都相合，师三有别坤无火，井五有火无别土，不能把同类和生助互换。",
+  "baseline": {
+    "head": "9ea74659baaa395f1bd55a4ceed1242b39357689",
+    "tree": "8030c1915e0476ba4f48a376ebbd56dd06d42749",
+    "sources": 3081,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/OBJECT-QUANTITY-NUMBER-SYSTEMS-B108.json",
+      "docs/NUCLEAR-POSITIONS-AND-DIAGRAM-LINES-B995.json",
+      "docs/PHILOLOGY-THREE-HOUSES-AND-CHANGED-HEXAGRAMS-B1090.json",
+      "docs/ABSENCE-OF-GENERATION-AND-ITS-DIRECTION-B1114.json",
+      "docs/READING-KUN-ALONE-WITHOUT-THE-CASTING-LABELS-B1115.json",
+      "docs/RECIPROCAL-GIVING-FOOD-AND-NAME-VARIANTS-B1116.json",
+      "docs/SOLITARY-KUN-AND-THREE-QIAN-B1283.json",
+      "scripts/check-qian-static-b1282.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": true,
+    "reviewed": {
+      "MH-S-0036": {
+        "pages": [
+          13
+        ],
+        "scope": "今日左半叶客无多、坤土独立无同类及后两句。"
+      },
+      "MH-S-0234": {
+        "pages": [
+          41,
+          44
+        ],
+        "scope": "图解用语和牛占同为坤体的对照。"
+      }
+    }
+  },
+  "data": {
+    "blobs": {
+      "docs/OBJECT-QUANTITY-NUMBER-SYSTEMS-B108.json": "fd445576250b753a0f2f2727f86c4bc9ad7a683c",
+      "docs/NUCLEAR-POSITIONS-AND-DIAGRAM-LINES-B995.json": "4d97a5146b42a5fe4aa0fce06bcee0ca1100655d",
+      "docs/PHILOLOGY-THREE-HOUSES-AND-CHANGED-HEXAGRAMS-B1090.json": "88e5aafb7b07a7a3c5aa988d8cd1d479ec70daa8",
+      "docs/ABSENCE-OF-GENERATION-AND-ITS-DIRECTION-B1114.json": "9cd687dee7fa4540350e4ccfdb5b3d820f7657b4",
+      "docs/READING-KUN-ALONE-WITHOUT-THE-CASTING-LABELS-B1115.json": "03f0d5586ba4f060752cf0caecf2dd295aef2437",
+      "docs/RECIPROCAL-GIVING-FOOD-AND-NAME-VARIANTS-B1116.json": "0b4c28fa6c5952579335678374b63fb16c19fb05",
+      "docs/SOLITARY-KUN-AND-THREE-QIAN-B1283.json": "e0863660f29db2020e601887f6615e6a606c0c01",
+      "scripts/check-qian-static-b1282.py": "2817c6a252fa4b74be9fcb3556af5912aa1eed61"
+    },
+    "readings": {
+      "MH-S-0036": {
+        "frame": 13,
+        "receipt": "turn903462144view0",
+        "left": [
+          "客无多者",
+          "坤土獨立无同類之卦氣也",
+          "酒无醉者",
+          "卦中无坎",
+          "又卦无相生之義"
+        ],
+        "scope": "节录，异体无归并，跨栏。"
+      },
+      "MH-S-0234": {
+        "frames": [
+          41,
+          44
+        ],
+        "receipts": [
+          "turn418669301view0 / 37",
+          "turn481985289view0 / 35"
+        ],
+        "scope": "41右坤獨立后接酒醉和无坎，未见无同类四字。44左师三动、互震变巽之说。"
+      }
+    },
+    "order": "本上本下上互下互变动侧，核对B1114转换为体用顺序。以一坤为观察点，检查其余四位。",
+    "rows": [
+      {
+        "example": "今日",
+        "hex": "升",
+        "line": 1,
+        "slots": "坤巽震兑乾",
+        "role": "体",
+        "no_second_kun": true,
+        "no_other_earth": true,
+        "no_fire": true,
+        "neither_peer_nor_parent": true
+      },
+      {
+        "example": "遮字候选",
+        "hex": "蛊",
+        "line": 6,
+        "slots": "艮巽震兑坤",
+        "role": "变动侧",
+        "no_second_kun": true,
+        "no_other_earth": false,
+        "no_fire": true,
+        "neither_peer_nor_parent": false
+      },
+      {
+        "example": "牛",
+        "hex": "师",
+        "line": 3,
+        "slots": "坤坎坤震巽",
+        "role": "体",
+        "no_second_kun": false,
+        "no_other_earth": false,
+        "no_fire": true,
+        "neither_peer_nor_parent": false
+      },
+      {
+        "example": "田宅",
+        "hex": "井",
+        "line": 5,
+        "slots": "坎巽离兑坤",
+        "role": "变动侧",
+        "no_second_kun": true,
+        "no_other_earth": true,
+        "no_fire": false,
+        "neither_peer_nor_parent": false
+      },
+      {
+        "example": "韩宅",
+        "hex": "益",
+        "line": 2,
+        "slots": "巽震艮坤兑",
+        "role": "互",
+        "no_second_kun": true,
+        "no_other_earth": false,
+        "no_fire": true,
+        "neither_peer_nor_parent": false
+      }
+    ]
+  },
+  "checks": [
+    "复核庆应跨栏与早稻田图解的句界。",
+    "复算升初、蛊上、师三、井五、益二。",
+    "四条实际题回对B1114的体用次序。",
+    "分别核同名、同土、火生土及二者皆无。"
+  ],
+  "limits": [
+    "蛊上是逻辑候选。田、韩两宅的坤不是体，不能视作古书另断独立。",
+    "牛题无生意可指生命处境，不能单据这句话定五行术语。",
+    "韩宅采用B1090二十一画得益分支。"
+  ],
+  "next": "B1285：以田宅明言全卦六卦之成数为外部约束，核三宅合数、今日独立、鸡鸣三乾及借物读数之间能否通用取位。优先调田宅原页，比较算年与取象的任务差异。四 P0 继续开放，软件冻结。"
+}
