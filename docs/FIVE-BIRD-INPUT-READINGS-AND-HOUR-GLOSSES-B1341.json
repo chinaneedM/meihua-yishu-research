@@ -1,0 +1,197 @@
+{
+  "schema": "MH-FIVE-BIRD-INPUT-READINGS-AND-HOUR-GLOSSES-B1341",
+  "batch": "B1341",
+  "parent_batch": "B1340",
+  "date": "2027-01-01",
+  "summary": "早稻田物数占例跨幅复核。时数单独为下与累计加时，在年月日和物数两条中主说和夹注位置互换。十只申时设例可分五种组合，二只只分三种。",
+  "baseline": {
+    "head": "a7f11cf19617c95fb7533c19a4adf72fee35d285",
+    "tree": "dff7a50da27e853e008dd71eb4afadeabaad95ed",
+    "sources": 3098,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/BIRD-NORTH-VARIANTS-AND-PACKAGE-REVIEW-B989.json",
+      "docs/OBJECT-COUNTS-MOVING-LINES-AND-LOST-HOURS-B1005.json",
+      "docs/HOUR-ONLY-AND-HOUR-NAMES-B1060.json",
+      "docs/WIND-BIRD-TITLE-AND-PLUM-ANALOGY-B1339.json",
+      "docs/BIRD-COUNT-REMAINDERS-AND-LINE-TEST-B1340.json",
+      "scripts/check-matched-positions-b1331.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 1,
+    "current_image_read": true,
+    "reviewed": {
+      "MH-S-0234": {
+        "pages": [
+          11,
+          12,
+          14,
+          15,
+          16,
+          48
+        ],
+        "new_pages": [
+          14
+        ],
+        "scope": "年月日、物数、声音三段及一说夹注对读。物数占例跨14、15。",
+        "receipt": "turn964672416view0 / turn473717903view0 / turn659755476view0 / turn663785858view0 id37，turn270631808view0 id35，turn476948043view0 id37。东北同书15直开失败turn479150157view0。"
+      }
+    }
+  },
+  "data": {
+    "blobs": {
+      "docs/BIRD-NORTH-VARIANTS-AND-PACKAGE-REVIEW-B989.json": "581ec8c5699e2733d7e30d19573269c8444121a9",
+      "docs/OBJECT-COUNTS-MOVING-LINES-AND-LOST-HOURS-B1005.json": "f7a0e92ce0ab2d1fca704d186e39843291d13d62",
+      "docs/HOUR-ONLY-AND-HOUR-NAMES-B1060.json": "4895eac5b71b78f7c8e1cac6202da8e2ed2535e2",
+      "docs/WIND-BIRD-TITLE-AND-PLUM-ANALOGY-B1339.json": "483e691ec3a5179facf1a928193cefb6e04f9d0f",
+      "docs/BIRD-COUNT-REMAINDERS-AND-LINE-TEST-B1340.json": "94c3379e065071b306fa2f2bbaa782952c75c0e9",
+      "scripts/check-matched-positions-b1331.py": "f38d01d0dba643fc324a31dcaf713c64fa5b8f35"
+    },
+    "example": {
+      "hour": 9,
+      "direction": 3,
+      "columns": [
+        "下卦数",
+        "取爻总数",
+        "本",
+        "动爻",
+        "变上下"
+      ],
+      "inputs": {
+        "2": {
+          "累计原": [
+            3,
+            11,
+            "革",
+            5,
+            "震离"
+          ],
+          "累计缩": [
+            3,
+            11,
+            "革",
+            5,
+            "震离"
+          ],
+          "时下原": [
+            1,
+            11,
+            "夬",
+            5,
+            "震乾"
+          ],
+          "时下缩": [
+            1,
+            11,
+            "夬",
+            5,
+            "震乾"
+          ],
+          "方位": [
+            3,
+            14,
+            "革",
+            2,
+            "兑乾"
+          ]
+        },
+        "10": {
+          "累计原": [
+            3,
+            19,
+            "革",
+            1,
+            "兑艮"
+          ],
+          "累计缩": [
+            3,
+            11,
+            "革",
+            5,
+            "震离"
+          ],
+          "时下原": [
+            1,
+            19,
+            "夬",
+            1,
+            "兑巽"
+          ],
+          "时下缩": [
+            1,
+            11,
+            "夬",
+            5,
+            "震乾"
+          ],
+          "方位": [
+            3,
+            14,
+            "革",
+            2,
+            "兑乾"
+          ]
+        },
+        "34": {
+          "累计原": [
+            3,
+            43,
+            "革",
+            1,
+            "兑艮"
+          ],
+          "累计缩": [
+            3,
+            11,
+            "革",
+            5,
+            "震离"
+          ],
+          "时下原": [
+            1,
+            43,
+            "夬",
+            1,
+            "兑巽"
+          ],
+          "时下缩": [
+            1,
+            11,
+            "夬",
+            5,
+            "震乾"
+          ],
+          "方位": [
+            3,
+            14,
+            "革",
+            2,
+            "兑乾"
+          ]
+        }
+      }
+    },
+    "levels": {
+      "J12": "年月日时实算，时下为小注异说",
+      "J14–15": "物数释文以时下，夹注另报加上卦数。物数指原或缩遇超八无例决。",
+      "J16": "声音引总数，释文也有时下和加数两说。",
+      "B1005": "谚解物数所得卦数",
+      "B989": "即座考数与方配合加时，六、南、未为实算。"
+    }
+  },
+  "checks": [
+    "核物数占例跨页",
+    "区分底文、训解、夹注、评语",
+    "十与三十四逐项复算",
+    "二只对照及五种变卦复核"
+  ],
+  "limits": [
+    "五组为辨别试验，不等同于五种传承。观梅只取原载一组。"
+  ],
+  "next": "B1342：找最小能区别五种组合的只数、时序和方位。验证为何同为超过八有时也分不出，用《即座考》六、南、未一例检查哪些歧义仍保留，提出应优先找的古例条件。四 P0 继续开放，软件冻结。",
+  "question_updates": {
+    "MH-Q-0032": "物数占例和声音占与年月日例的时下、加时层次有别。"
+  }
+}
