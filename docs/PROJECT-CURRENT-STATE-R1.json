@@ -3082,9 +3082,12 @@
     "scripts/check-house-numberings-b1292.py",
     "docs/RECAST-THREE-HOUSES-B1293.json",
     "docs/batches/B1293-RECAST-THREE-HOUSES.md",
-    "scripts/check-three-houses-recast-b1293.py"
+    "scripts/check-three-houses-recast-b1293.py",
+    "docs/HOUSE-DATE-FREEDOM-B1294.json",
+    "docs/batches/B1294-HOUSE-DATE-FREEDOM.md",
+    "scripts/check-house-date-freedom-b1294.py"
   ],
-  "next": "不固定卦画，按原数重起。韩21王22分支只看年数或只看变卦各余24表，二者相交唯一。韩31令余六既须坎又须兑，不待年数即排除同表兼容。 B1294：放开日期余类和时序，检查三宅变卦与年数的唯一性还能否保留。对照只撤一项与同时撤两项，优先按变卦反翻缩小数表，不把卦象和由它导出的互卦重复计证。四 P0 继续开放，软件冻结。",
+  "next": "暂去日数和时序，固定三变卦。韩21仍只许午七，韩31可改时合变卦但排除午七。再合三年数四支只余日数16、时序7、韩21王22和乾一至坤八。 B1295：撤掉韩姓21或31的二选一，穷举24个加数余类。核三宅变卦、三年数是否能独立推出韩姓数，若有别解再用少量原文明示条件辨别。四 P0 继续开放，软件冻结。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3170,9 +3173,9 @@
     }
   },
   "last_batch": {
-    "id": "B1293",
-    "kind": "recast_three_houses",
-    "public_audit": "docs/RECAST-THREE-HOUSES-B1293.json",
+    "id": "B1294",
+    "kind": "house_date_freedom",
+    "public_audit": "docs/HOUSE-DATE-FREEDOM-B1294.json",
     "new_sources": 0,
     "updated_sources": 0,
     "new_questions": 0,
@@ -6275,6 +6278,12 @@
         "audit": "docs/RECAST-THREE-HOUSES-B1293.json",
         "active_sha256": "93fa5c9a2c51cf1a4a4efb93f4bfee0576f2f6624030c9566d4cf843fa28ea56",
         "audit_sha256": "8bd024039c09477dc0cb610250ba819c4618cc91ed4dc2f8c56b3747f3c6761e"
+      },
+      {
+        "batch": "B1294",
+        "audit": "docs/HOUSE-DATE-FREEDOM-B1294.json",
+        "active_sha256": "23361e4313d87e9ca2a68c0201c24690741b0cd5431f21603d580dca48a43bde",
+        "audit_sha256": "1ec6dad60008334f891adb367365d0faf3cda85da24d0e93a57afc4842cc2151"
       }
     ]
   },

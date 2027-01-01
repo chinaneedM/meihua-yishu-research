@@ -1,0 +1,332 @@
+{
+  "schema": "MH-HOUSE-DATE-FREEDOM-B1294",
+  "batch": "B1294",
+  "parent_batch": "B1293",
+  "date": "2027-01-01",
+  "summary": "暂去日数和时序，固定三变卦。韩21仍只许午七，韩31可改时合变卦但排除午七。再合三年数四支只余日数16、时序7、韩21王22和乾一至坤八。",
+  "baseline": {
+    "head": "56a6ec1947972d3dce0a74d2ac4ac1cadb1fc7ec",
+    "tree": "efa051686db9229cc292edb90dcebac5dee59623",
+    "sources": 3081,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/HOUSEHOLD-MONTH-AND-STROKE-CONTROLS-B962.json",
+      "docs/PHILOLOGY-THREE-HOUSES-AND-CHANGED-HEXAGRAMS-B1090.json",
+      "docs/SIX-TRIGRAM-YEARS-AND-IMAGE-COUNTS-B1285.json",
+      "docs/HOUSE-NUMBERINGS-B1292.json",
+      "docs/RECAST-THREE-HOUSES-B1293.json",
+      "scripts/check-three-houses-recast-b1293.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 0,
+    "current_image_read": false
+  },
+  "data": {
+    "blobs": {
+      "docs/HOUSEHOLD-MONTH-AND-STROKE-CONTROLS-B962.json": "2ecd3f410c8eced50f7402109183b27cf8f0fec9",
+      "docs/PHILOLOGY-THREE-HOUSES-AND-CHANGED-HEXAGRAMS-B1090.json": "88e5aafb7b07a7a3c5aa988d8cd1d479ec70daa8",
+      "docs/SIX-TRIGRAM-YEARS-AND-IMAGE-COUNTS-B1285.json": "081001f8f51b7f1cfab8e777485f4caeb43cc603",
+      "docs/HOUSE-NUMBERINGS-B1292.json": "b2b234c016449150b5b2274da8beb519a50cfc40",
+      "docs/RECAST-THREE-HOUSES-B1293.json": "439bca7718d563b1f3f7ba17c301010955a2f470",
+      "scripts/check-three-houses-recast-b1293.py": "43ed0a9b893cacb6449d070abffba05bc249de3a",
+      "scripts/check-house-date-freedom-b1294.py": "c391f06d010e1a1027129356e78268bad7644463"
+    },
+    "solved": {
+      "21": {
+        "changed": {
+          "fixed": [
+            24,
+            24,
+            1
+          ],
+          "fixedDate": [
+            24,
+            24,
+            1
+          ],
+          "fixedHour": [
+            192,
+            192,
+            8
+          ],
+          "free": [
+            192,
+            192,
+            8
+          ]
+        },
+        "22": {
+          "summary": {
+            "fixed": [
+              1,
+              1,
+              1
+            ],
+            "fixedDate": [
+              1,
+              1,
+              1
+            ],
+            "fixedHour": [
+              1,
+              1,
+              1
+            ],
+            "free": [
+              1,
+              1,
+              1
+            ]
+          },
+          "hits": [
+            {
+              "d": 16,
+              "w": 7,
+              "code": "12345678",
+              "rows": [
+                [
+                  5,
+                  "坎巽离兑坤巽"
+                ],
+                [
+                  3,
+                  "震离兑巽震震"
+                ],
+                [
+                  2,
+                  "巽震艮坤巽兑"
+                ]
+              ],
+              "totals": [
+                29,
+                22,
+                31
+              ]
+            }
+          ]
+        },
+        "27": {
+          "summary": {
+            "fixed": [
+              0,
+              0,
+              0
+            ],
+            "fixedDate": [
+              0,
+              0,
+              0
+            ],
+            "fixedHour": [
+              0,
+              0,
+              0
+            ],
+            "free": [
+              0,
+              0,
+              0
+            ]
+          },
+          "hits": []
+        }
+      },
+      "31": {
+        "changed": {
+          "fixed": [
+            0,
+            0,
+            0
+          ],
+          "fixedDate": [
+            2,
+            2,
+            1
+          ],
+          "fixedHour": [
+            0,
+            0,
+            0
+          ],
+          "free": [
+            112,
+            56,
+            24
+          ]
+        },
+        "22": {
+          "summary": {
+            "fixed": [
+              0,
+              0,
+              0
+            ],
+            "fixedDate": [
+              0,
+              0,
+              0
+            ],
+            "fixedHour": [
+              0,
+              0,
+              0
+            ],
+            "free": [
+              0,
+              0,
+              0
+            ]
+          },
+          "hits": []
+        },
+        "27": {
+          "summary": {
+            "fixed": [
+              0,
+              0,
+              0
+            ],
+            "fixedDate": [
+              0,
+              0,
+              0
+            ],
+            "fixedHour": [
+              0,
+              0,
+              0
+            ],
+            "free": [
+              0,
+              0,
+              0
+            ]
+          },
+          "hits": []
+        }
+      }
+    },
+    "changed_cases": {
+      "21": {
+        "hours": [
+          7
+        ],
+        "dates": [
+          4,
+          6,
+          10,
+          12,
+          16,
+          18,
+          22,
+          24
+        ],
+        "line_counts": {
+          "532": 96,
+          "154": 96
+        },
+        "example": {
+          "d": 16,
+          "w": 7,
+          "code": "12345678",
+          "rows": [
+            [
+              5,
+              "坎巽离兑坤巽"
+            ],
+            [
+              3,
+              "震离兑巽震震"
+            ],
+            [
+              2,
+              "巽震艮坤巽兑"
+            ]
+          ],
+          "totals": [
+            29,
+            22,
+            31
+          ]
+        }
+      },
+      "31": {
+        "hours": [
+          1,
+          2,
+          4,
+          9,
+          10,
+          12
+        ],
+        "dates": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "line_counts": {
+          "314": 48,
+          "263": 16,
+          "641": 48
+        },
+        "example": {
+          "d": 16,
+          "w": 4,
+          "code": "31487526",
+          "rows": [
+            [
+              2,
+              "坤艮震坎坤巽"
+            ],
+            [
+              6,
+              "离震坎艮震震"
+            ],
+            [
+              3,
+              "巽乾离兑巽兑"
+            ]
+          ],
+          "totals": [
+            34,
+            35,
+            23
+          ]
+        }
+      }
+    },
+    "guide": "每组依次为日期时序数表组合数、不同数表数、不同日期时序对数。fixed固定16与7，fixedDate仅定16，fixedHour仅定7，free两项均放开。田王韩依次，code依乾兑离震巽坎艮坤。",
+    "run": "python3 scripts/check-house-date-freedom-b1294.py"
+  },
+  "checks": [
+    "按变卦反翻，冲突数位淘汰，余位全排列。",
+    "所有候选逐个回代原式及三宅动爻。",
+    "分别撤日期、时序与两项。",
+    "区分表数、日期时序对数和组合数。"
+  ],
+  "limits": [
+    "只试两种有版本线索的韩姓数和两个王年数字。",
+    "同日起造、同数表和统一按六数合仍为计算条件。",
+    "日数模24余16不能定位历史日。"
+  ],
+  "next": "B1295：撤掉韩姓21或31的二选一，穷举24个加数余类。核三宅变卦、三年数是否能独立推出韩姓数，若有别解再用少量原文明示条件辨别。四 P0 继续开放，软件冻结。"
+}
