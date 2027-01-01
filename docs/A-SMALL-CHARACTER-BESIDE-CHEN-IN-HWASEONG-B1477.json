@@ -1,0 +1,196 @@
+{
+  "schema": "MH-A-SMALL-CHARACTER-BESIDE-CHEN-IN-HWASEONG-B1477",
+  "batch": "B1477",
+  "parent_batch": "B1476",
+  "date": "2027-01-01",
+  "summary": "华城第6帧辰旁小字的位置与本面日、另一面吉的补字写法相近，辰巳可作候读。查巽巳、兑申、兑酉三项，能区分上批六种模型。",
+  "baseline": {
+    "head": "de16c02feaafd7cfc29bdc0b5975704205e3bd57",
+    "tree": "e1775726aac93b5bc0aad222a7b476486aff3810",
+    "sources": 3194,
+    "open_questions": 89
+  },
+  "sources": {
+    "reused": [
+      "docs/KOREAN-CASTING-SEASON-AND-TIMING-B964.json",
+      "docs/A-SHARED-DATE-LIST-HIDES-TRIGRAM-DIFFERENCES-B1474.json",
+      "docs/TWO-QUESTIONS-FOR-THREE-READINGS-B1475.json",
+      "docs/CHECKING-A-SUSPECT-DUI-READING-IN-HWASEONG-B1476.json",
+      "scripts/check-ji-days-b1473.py"
+    ],
+    "new": 0,
+    "new_page_coverage": 5,
+    "current_image_read": true,
+    "reviewed": {
+      "MH-S-1768": {
+        "pages": [
+          6,
+          10,
+          29,
+          30,
+          32,
+          37,
+          42,
+          44,
+          45,
+          48
+        ],
+        "scope": "小字位置、时序、干支、己与已的同册对照。32只作低分辨率辅助。",
+        "views": [
+          "turn326933619view0",
+          "turn353872407view0",
+          "turn841170490view0",
+          "turn623341496view0",
+          "turn877294754view0",
+          "turn462909523view0",
+          "turn623134551view0",
+          "turn930601188view0",
+          "turn291552530view0",
+          "turn232225080view0"
+        ]
+      }
+    }
+  },
+  "data": {
+    "letters": {
+      "F6": "大字辰之類，辰下右侧近栏线有小字，疑巳。",
+      "F10": "吉兆則〔旁吉〕聞凶",
+      "F29": "人勝己",
+      "F30": "而已",
+      "F37": "辰巳年月日時",
+      "F42": "观梅申时",
+      "F44": "牡丹巳年",
+      "F45": "叩门酉时",
+      "F48": "老人己丑日"
+    },
+    "scope": "位置与语境支持旁补，笔画、书写先后及手别均不能据此定论。",
+    "extra_pages": [
+      10,
+      29,
+      30,
+      45,
+      48
+    ],
+    "order": "巽逢巳、兑逢申、兑逢酉。只用明列干支任中。",
+    "models": [
+      [
+        "",
+        "辰"
+      ],
+      [
+        "",
+        "辰巳"
+      ],
+      [
+        "酉",
+        "辰"
+      ],
+      [
+        "酉",
+        "辰巳"
+      ],
+      [
+        "申酉",
+        "辰"
+      ],
+      [
+        "申酉",
+        "辰巳"
+      ]
+    ],
+    "answers": [
+      [
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        true
+      ],
+      [
+        true,
+        false,
+        true
+      ],
+      [
+        false,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "counts": [
+      64,
+      27
+    ],
+    "ordinary": [
+      5,
+      [
+        [
+          "己巳",
+          "壬申",
+          "癸酉"
+        ],
+        [
+          "辛巳",
+          "甲申",
+          "乙酉"
+        ],
+        [
+          "癸巳",
+          "丙申",
+          "丁酉"
+        ]
+      ]
+    ],
+    "no_shared_stem": [
+      5,
+      [
+        [
+          "己巳",
+          "壬申",
+          "癸酉"
+        ],
+        [
+          "癸巳",
+          "丙申",
+          "丁酉"
+        ]
+      ]
+    ],
+    "short_window": "循环日序，首尾均计，三问各落一个日柱。",
+    "blobs": {
+      "docs/KOREAN-CASTING-SEASON-AND-TIMING-B964.json": "f9d2ee6d3a9a1c763a146aacc04cc944952b53b2",
+      "docs/A-SHARED-DATE-LIST-HIDES-TRIGRAM-DIFFERENCES-B1474.json": "b3afd2c76077cd7226bdfe3c09a774f43297b98a",
+      "docs/TWO-QUESTIONS-FOR-THREE-READINGS-B1475.json": "dad93f16128ca497cb5a298c99512d346c14775f",
+      "docs/CHECKING-A-SUSPECT-DUI-READING-IN-HWASEONG-B1476.json": "b50893493e34c0255bd5899ee01a4e988be22b01",
+      "scripts/check-ji-days-b1473.py": "533da100594d1290b9081ceaeb7ce45ccb51e4c3"
+    }
+  },
+  "checks": [
+    "核同页与异页旁字",
+    "分列己已巳所处词组",
+    "核申酉所处时辰",
+    "按旧页表去重",
+    "枚举64种三问及27种避开四干的组合",
+    "穷举短于五日的反例"
+  ],
+  "limits": [
+    "缩图可辨位置和字组，难靠接笔分巳已己。六种试读共用庚辛甲乙假设，能区分试读不能裁定原字。"
+  ],
+  "next": "B1478：查华城印二十五、二十六官讼十六、坟墓十七及结语。逐项比对文明本十八占目录，先定位编号何处开始偏移，再核是缺题、并题还是仅改编号。四 P0 继续开放，软件冻结。",
+  "question_updates": {
+    "MH-Q-0035": "华城辰旁疑巳据栏线、小字位置及同册时序，保留两读。己巳、壬申、癸酉可核六种读法。"
+  }
+}
