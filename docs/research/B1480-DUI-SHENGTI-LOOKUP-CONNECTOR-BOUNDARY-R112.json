@@ -1,0 +1,61 @@
+{
+  "schema": "MH-B1480-DUI-SHENGTI-LOOKUP-CONNECTOR-BOUNDARY-R112",
+  "batch": "B1480",
+  "date": "2027-01-02",
+  "source": "docs/research/B1480-FOUR-WITNESS-ITEM-BOUNDARY-AND-LEXICAL-DIFF-R109.json",
+  "source_blob": "cc8137f2f14eb696a1849773495a169a2d58318c",
+  "relation": "兌卦生體",
+  "connectors": {
+    "guohui": {
+      "source": "MH-S-2418",
+      "segment_start": "38右·2#1",
+      "segment_end": "38右·4#15",
+      "item_body_codepoints": 29,
+      "connector_text": "又看全卦中有尅體者是何卦尅體如",
+      "connector_codepoints": 15,
+      "connector_start_1based": 30,
+      "connector_end_1based": 44,
+      "segment_codepoints": 44
+    },
+    "jiuzhou": {
+      "source": "MH-S-2416",
+      "segment_start": "38右·2#1",
+      "segment_end": "38右·4#15",
+      "item_body_codepoints": 29,
+      "connector_text": "又看全卦中有尅體者是何卦尅體如",
+      "connector_codepoints": 15,
+      "connector_start_1based": 30,
+      "connector_end_1based": 44,
+      "segment_codepoints": 44
+    },
+    "keio": {
+      "source": "MH-S-0036",
+      "segment_start": "29右·10#1",
+      "segment_end": "29左·2#15",
+      "item_body_codepoints": 29,
+      "connector_text": "又看全卦中有尅体者是何卦克体如",
+      "connector_codepoints": 15,
+      "connector_start_1based": 30,
+      "connector_end_1based": 44,
+      "segment_codepoints": 44
+    },
+    "wenming_previous": {
+      "source": "MH-S-0004",
+      "segment_start": "62·3#1",
+      "segment_end": "62·5#18",
+      "item_body_codepoints": 54,
+      "connector_text": "又看卦中。有尅體之卦者。看是何卦。如",
+      "connector_codepoints": 18,
+      "connector_start_1based": 55,
+      "connector_end_1based": 72,
+      "segment_codepoints": 72
+    }
+  },
+  "finding": "All four B956-derived 兌卦生體 segments append a transition instruction that points forward to the 克體 search. The instruction is not part of the 兌生體 class-image text; it is a procedure connector at the section boundary.",
+  "correction": "Supersedes R111's null offset fields. R109 stores body length in witnesses[key].diff.witness_length; R112 derives connector start/end from that field and connector codepoint count.",
+  "limits": [
+    "Codepoint offsets are within the existing transcription segment, 1-based; they are not physical page-column character offsets.",
+    "Start/end locators identify the full existing segment, not the connector-only range.",
+    "No image reread, no new page coverage, no lineage conclusion."
+  ]
+}
