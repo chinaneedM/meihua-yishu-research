@@ -1,0 +1,93 @@
+{
+  "schema": "MH-B1481-K3-430-ACCESS-RECOVERY-R3",
+  "batch": "B1481-R3",
+  "parent_batch": "B1481",
+  "date": "2027-01-02",
+  "summary": "复核K3-430与PC9C-2藏书阁官方目录、PDF入口和图像定位元数据；确认当前工具无法交付可审读页图。K3-430 PDF为104页，PC9C-2目录给出起止图像ID。",
+  "next": "咨询藏书阁图像管理部门，确认个人学术研究使用下综合阅览器单页JPG的合法下载步骤；取得图像字节后定位人事篇/家宅篇。若仍无法取得，再查1645/1670日本刊本数字馆藏。不得将目录或PDF页数当作原页目验。",
+  "baseline": {
+    "head": "3048462d485138f2e7d9617c9e8c8865ee8d706c",
+    "sources": 3203,
+    "open_questions": 89,
+    "p0_open": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "candidates": [
+    {
+      "id": "MH-S-3200",
+      "call_number": "K3-430",
+      "catalogue_url": "https://jsg.aks.ac.kr/dir/view?catePath=%EC%9C%A0%ED%98%95%EB%B6%84%EB%A5%98&dataId=JSG_K3-430",
+      "pdf_url": "https://jsg.aks.ac.kr/data/serviceFiles/pdf/K3-430_001.pdf",
+      "pdf_pages": 104,
+      "access_level": "official_catalog_and_pdf_endpoint_confirmed",
+      "pdf_page_screenshot_attempts": [
+        0,
+        60
+      ],
+      "image_verified": false
+    },
+    {
+      "id": "MH-S-3201",
+      "call_number": "PC9C-2",
+      "catalogue_url": "https://jsg.aks.ac.kr/dir/view?dataId=ARC_kh2_je_a_vsu_C9C%5E2_000",
+      "pdf_url": "https://jsg.aks.ac.kr/data/serviceFiles/pdf/PC9C-2_001.pdf",
+      "image_id_start": "JE_A_C9C^2_001_000011",
+      "image_id_end": "JE_A_C9C^2_001_000642",
+      "access_level": "official_catalog_and_image_range_metadata_confirmed",
+      "pdf_pages": null,
+      "image_verified": false
+    }
+  ],
+  "official_use": {
+    "guide": "https://jsg.aks.ac.kr/etc/guide",
+    "guide_detail": "https://jsg.aks.ac.kr/etc/guide?type=02",
+    "image_service": "https://jsgimage.aks.ac.kr/",
+    "academic_research": "free personal academic/research use; image download condition consent form in integrated viewer; cite Academy of Korean Studies Jangseogak collection",
+    "publication_application_required": false,
+    "download_consent_submitted": false,
+    "contact": {
+      "phone": "031-730-8874, 8876",
+      "email": "jsg@aks.ac.kr",
+      "system_phone": "031-730-8819"
+    }
+  },
+  "evidence": {
+    "new_images": 0,
+    "new_pages": 0,
+    "new_sources": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_lineages": 0,
+    "transcriptions": 0,
+    "collations": 0,
+    "source_registry_updated": false
+  },
+  "checks": [
+    "打开K3-430官方目录并核馆藏号/版本/年代说明",
+    "确认K3-430官方PDF104页并尝试第0、60页截图",
+    "打开PC9C-2官方目录并核木刻本著录",
+    "读取PC9C-2图像起止ID字段",
+    "尝试PC9C-2官方PDF链接并记录工具不可访问",
+    "核对藏书阁官方个人学术研究图像使用流程"
+  ],
+  "new_sources": 0,
+  "updated_sources": 0,
+  "new_questions": 0,
+  "updated_questions": 0,
+  "new_rules": 0,
+  "new_cases": 0,
+  "new_page_coverage": 0,
+  "new_independent_physical_items": 0,
+  "new_independent_textual_lineages": 0,
+  "new_predictive_validation": 0,
+  "source_count_after": 3203,
+  "open_questions_after": 89,
+  "schema_modified": false,
+  "private_manuscript_read": false,
+  "production_software_changed": false,
+  "validation_checks": 6,
+  "ci": "Pending exact-head verification."
+}

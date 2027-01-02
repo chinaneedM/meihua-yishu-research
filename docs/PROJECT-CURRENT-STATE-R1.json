@@ -3553,9 +3553,12 @@
     "docs/B1481-K3-430-ACCESS-RECOVERY-R1.json",
     "docs/batches/B1481-K3-430-ACCESS-RECOVERY.md",
     "docs/research/B1481-K3-430-OFFICIAL-PDF-ACCESS-RECHECK-R2.md",
-    "docs/research/B1481-K3-430-ACCESS-RECOVERY-R2.md"
+    "docs/research/B1481-K3-430-ACCESS-RECOVERY-R2.md",
+    "docs/research/B1481-K3-430-AND-PC9C-2-OFFICIAL-IMAGE-ROUTE-RECHECK-R3.md",
+    "docs/research/B1481-K3-430-ACCESS-RECOVERY-R3.md",
+    "docs/B1481-K3-430-ACCESS-RECOVERY-R3.json"
   ],
-  "next": "B1480完成阶段验收：华城家宅回指、人事十六项、文明本关系层次、五见证证据等级及R142/R143附件均已整理；R5与12项Actions通过。 B1481：恢复韩国学中央研究院藏书阁K3-430抄本的合法官方图像访问，定位并核读人事篇、家宅篇原页；若不可访问，按R141顺序转查PC9C-2官方MF-PDF，再查1645/1670日本刊本数字馆藏。未取得原页前不提升见证等级。",
+  "next": "复核K3-430与PC9C-2藏书阁官方目录、PDF入口和图像定位元数据；确认当前工具无法交付可审读页图。K3-430 PDF为104页，PC9C-2目录给出起止图像ID。 咨询藏书阁图像管理部门，确认个人学术研究使用下综合阅览器单页JPG的合法下载步骤；取得图像字节后定位人事篇/家宅篇。若仍无法取得，再查1645/1670日本刊本数字馆藏。不得将目录或PDF页数当作原页目验。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3643,7 +3646,7 @@
   "last_batch": {
     "id": "B1481",
     "kind": "k3_430_access_recovery",
-    "public_audit": "docs/B1481-K3-430-ACCESS-RECOVERY-R1.json",
+    "public_audit": "docs/B1481-K3-430-ACCESS-RECOVERY-R3.json",
     "new_sources": 0,
     "updated_sources": 0,
     "new_questions": 0,
@@ -3659,8 +3662,8 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 5,
-    "ci": "Pending exact-head verification for B1481 start."
+    "validation_checks": 6,
+    "ci": "Pending exact-head verification."
   },
   "execution_policy": {
     "version": "R1",
@@ -7874,6 +7877,12 @@
         "audit": "docs/B1481-K3-430-ACCESS-RECOVERY-R1.json",
         "active_sha256": "cea50efa254102ae09f81178d860be41ac2936e65d85421c41b0703bbdbbfe1c",
         "audit_sha256": "48baf2cb278c40fdd39b89fb275b5b5e1cc43f2749c2afeb284892be200178ec"
+      },
+      {
+        "batch": "B1481-R3",
+        "audit": "docs/B1481-K3-430-ACCESS-RECOVERY-R3.json",
+        "active_sha256": "a9ce8d0693a7481c7a4e74d4e133e3a3a5675e93ed054ca0cbe1c344cc5a3f88",
+        "audit_sha256": "3972f9e5da4723081260f37bdfdbb88154bc19e1c084e31e2d39bec660e87273"
       }
     ]
   },
