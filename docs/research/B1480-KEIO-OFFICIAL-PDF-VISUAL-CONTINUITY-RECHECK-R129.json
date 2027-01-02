@@ -1,0 +1,71 @@
+{
+  "schema": "MH-B1480-KEIO-OFFICIAL-PDF-VISUAL-CONTINUITY-RECHECK-R129",
+  "batch": "B1480",
+  "date": "2027-01-02",
+  "official_pdf": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+  "total_pages": 41,
+  "visual_receipts": {
+    "index26": "turn526393view0",
+    "index27": "turn399998view0",
+    "index28": "turn394966view0",
+    "index29": "turn394966view1",
+    "index30": "turn394966view2"
+  },
+  "corrected_page_mapping": {
+    "index26": "Preceding chapter (心易八卦体用诀); not human-affairs target.",
+    "index27": "Opening spread where 人事占第二 heading is visible; establishes chapter start.",
+    "index28": "Principal human-affairs spread containing the sequence of 生體 and 克體 classifications, including the relevant cross-entry areas.",
+    "index29": "Following spread / section transition; must be used only for any continuation confirmed by the page text.",
+    "index30": "Later material including 婚姻占; not the primary locus for the three R127 spillover claims."
+  },
+  "direct_visual_observations": [
+    "The official PDF page index 27 directly shows the heading 人事占第二, establishing the opening of the target chapter.",
+    "The official PDF page index 28 directly shows the continued human-affairs classifications and the transition from 生體 to 克體; it is the key spread for checking the locator split hypotheses.",
+    "The official PDF page index 29 shows the subsequent spread; index 30 is later topic material. This confirms R128's correction and rejects R127's overbroad index-28/29/30 grouping.",
+    "The visual sequence is consistent with treating the strings 帛之喜, 人相殃, and 之相害 as continuations of preceding clauses rather than as the first words of the next hexagram heading; however, exact legacy character offsets still need image-coordinate mapping."
+  ],
+  "candidate_resegmentation_rows": [
+    {
+      "relation": "坤卦生體",
+      "start": "28左·8#4",
+      "end": "28左·9#21",
+      "existing_text": "坤卦生体主有田土之喜或於田土上進財或得鄉人進益或得陰人之利或有穀〔栗？〕之進或有布"
+    },
+    {
+      "relation": "震卦生體",
+      "start": "28左·9#22",
+      "end": "29右·1#22",
+      "existing_text": "帛之喜震卦生体則主山林之益或〔因？〕山林得財或進東方之財或〔因？〕動中有喜或有木貨交易之利或〔因？〕草木姓氏人而称心"
+    },
+    {
+      "relation": "坎卦尅體",
+      "start": "29左·9#9",
+      "end": "30右·1#6",
+      "existing_text": "坎卦克体主有險陷之事或防盗冦之憂或失意於水辺或生灾於酒後或有点水姓氏人相害或居〔北？〕方之"
+    },
+    {
+      "relation": "離卦尅體",
+      "start": "30右·1#7",
+      "end": "30右·2#13",
+      "existing_text": "人相殃离卦克体主有文〔書？〕之憂或失〔火？〕燭之驚或有南方之憂或〔火？〕土姓人"
+    },
+    {
+      "relation": "艮卦尅體",
+      "start": "30右·2#14",
+      "end": "30右·4#12",
+      "existing_text": "之相害艮卦克体諸事多〔比？〕百謀有阻或有山林田土之失或〔因？〕山林田土之憂忌〔帶？〕土人之相侵欺防東〔北？〕方之禍害"
+    }
+  ],
+  "updated_status": "OFFICIAL_PDF_VISUAL_SEQUENCE_RECHECKED; THREE_BOUNDARY_SPLITS STRONGLY SUPPORTED; EXACT_LEAF/COORDINATE_BINDING_PENDING",
+  "next": [
+    "Use PDF index 28 image and visible text-frame layout to map right/left leaf and column sequence against the legacy locators 29右/29左/30右.",
+    "Determine exact first/last character boundaries for the five affected rows, retaining red annotations and doubtful glyph markers separately.",
+    "If all three splits are visually confirmed, create a new Keio locator matrix revision; keep the original B956 matrix unchanged as a historical snapshot.",
+    "Recompute R109/R119/R120 match tables from the corrected matrix and mark previous Keio exact-match counts superseded."
+  ],
+  "limits": [
+    "The screenshot page is a two-leaf spread; this pass does not yet assign every visible column to an exact legacy locator number.",
+    "The direct PDF screenshot supports sequence and page mapping, but no OCR is treated as authoritative.",
+    "No new source, physical witness, historical page coverage, lineage conclusion, or software rule."
+  ]
+}
