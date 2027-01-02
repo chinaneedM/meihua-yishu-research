@@ -48,8 +48,8 @@ def load_checkpoint(last_batch, current_task, read, lookup):
     require(obj["schema"] == "MH-WORK-PACKAGE-CHECKPOINT-V1"
             and obj["status"] == "PARTIAL", "checkpoint is not a partial locator")
     require(obj["last_completed_batch"] == last_batch, "checkpoint completion anchor stale")
-    target = re.match(r"^\s*(B[1-9][0-9]*)(?![0-9])", current_task)
-    require(target is not None and obj["package"] == target.group(1), "checkpoint target mismatch")
+    targets = re.findall(r"(?<![A-Za-z0-9])(B[1-9][0-9]*)(?![0-9])", current_task)
+    require(len(targets) == 1 and obj["package"] == targets[0], "checkpoint target mismatch")
     require(re.fullmatch(r"B[1-9][0-9]*", last_batch) is not None
             and int(obj["package"][1:]) > int(last_batch[1:]), "checkpoint must remain unfinished")
     path = obj["note_path"]
