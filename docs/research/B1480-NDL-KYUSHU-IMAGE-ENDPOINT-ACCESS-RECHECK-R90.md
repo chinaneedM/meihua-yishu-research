@@ -39,3 +39,12 @@
 - 在可读取前，国会/九州双检索句维持B956图像配对工作录文等级，不将64/64 locator内部复验等同原页复核。
 
 本批无新增来源、物理见证、独立谱系、历史页覆盖、案例、规则、预测效验或软件变更。B1480继续PARTIAL。
+
+
+## 五、补充的公共网页访问尝试
+
+在本轮GitHub连接器未返回图像内容后，又尝试直接打开两个已登记IIIF manifest：
+- NDL manifest：https://dl.ndl.go.jp/api/iiif/14488297/manifest.json
+- 九州大学 manifest：https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/7390498.json
+
+公共网页读取均返回“URL is not accessible via this tool”。因此仍未取得manifest或canvas/image body；此结果只反映当前网页工具的可访问性，不证明端点本身失效。没有新增原页复核。
