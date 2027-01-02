@@ -1,0 +1,72 @@
+{
+  "schema": "MH-B1480-KAN-KE-TI-JU-WEI-FOUR-WITNESS-READING-STATUS-R135",
+  "batch": "B1480",
+  "date": "2027-01-02",
+  "relation": "坎卦尅體",
+  "readings": [
+    {
+      "witness": "MH-S-1768",
+      "name": "華城書局本",
+      "reading": "居北方之人相殃",
+      "status": "later working transcription; 北 not independently re-read at higher resolution",
+      "source_type": "1925 printed edition",
+      "locator": "PDF16–18 image set / page-column locator in R107"
+    },
+    {
+      "witness": "MH-S-0036",
+      "name": "慶應本",
+      "reading": "居〔北？〕方之人相殃",
+      "status": "Keio official PDF current transcription after R130 boundary resegmentation; 居 is unbracketed, 北 remains doubtful",
+      "source_type": "late-Muromachi manuscript",
+      "locator_start": "29左·9#9",
+      "locator_end": "30右·1#9",
+      "visual_context": "turn471036view2"
+    },
+    {
+      "witness": "MH-S-2418",
+      "name": "国会本",
+      "reading": "為北方之人相殃",
+      "status": "B956 working transcription; original image not re-read in this pass",
+      "source_type": "printed witness / NDL",
+      "locator_start": "38左·3#1",
+      "locator_end": "38左·5#5"
+    },
+    {
+      "witness": "MH-S-2416",
+      "name": "九州本",
+      "reading": "為北方之人相殃",
+      "status": "B956 working transcription; original image not re-read in this pass",
+      "source_type": "printed witness / Kyushu",
+      "locator_start": "38左·3#1",
+      "locator_end": "38左·5#5"
+    }
+  ],
+  "distribution": {
+    "current_transcription_readings": {
+      "居": 2,
+      "為": 2
+    },
+    "independent_physical_items": 4,
+    "verified_from_current_official_image_in_this_pass": 1,
+    "huacheng_reading_source_limit": "Commons page raster is 562×877; high-resolution/independent blind confirmation remains outstanding.",
+    "keio_reading_source_limit": "Official PDF page sequence was visually checked, but no per-glyph pixel crop or independent blind transcription was recorded in this pass.",
+    "ndl_kyushu_source_limit": "The two '為' readings are inherited from B956 transcriptions; they have not been independently checked against the original image bytes in this pass."
+  },
+  "interpretation": [
+    "The prior summary 'Huacheng 居 versus NDL/Kyushu 為' is incomplete: the Keio manuscript's corrected, continuous clause also reads 居〔北？〕方之人相殃.",
+    "The present transcriptional distribution is 2 readings of 居 and 2 readings of 為, not a simple one-versus-two contrast.",
+    "This is not a vote. The witnesses differ in date, textual relationship, and current image-verification status; NDL and Kyushu may not be independent lineages.",
+    "The Keio reading strengthens the case that 居 is not unique to Huacheng, but it does not establish the archetypal reading or prove Huacheng's correctness.",
+    "The uncertain 北 reading in Keio and the doubtful 災 reading in NDL/Kyushu must remain separately recorded; do not let one uncertainty contaminate the status of the other character."
+  ],
+  "next": [
+    "Obtain image-level blind readings for all four witnesses at this locus.",
+    "For Keio, crop the official PDF image around the complete phrase and record visible glyph structure for 居 and 北 separately.",
+    "For NDL and Kyushu, retrieve the exact stored IIIF assets by recorded hashes and independently inspect whether 為 is visually certain.",
+    "For Huacheng, seek a higher-resolution or independent scan of the 1925 edition; retain current 居 as a working reading only."
+  ],
+  "limits": [
+    "No new source, physical witness, historical page coverage, lineage or rule is added.",
+    "R130 segmentation overlay is used; original B956 matrix remains unchanged."
+  ]
+}
