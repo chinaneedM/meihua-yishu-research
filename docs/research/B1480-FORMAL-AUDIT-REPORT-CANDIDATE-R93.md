@@ -119,3 +119,20 @@ R90记录NDL、九州大学IIIF图像及manifest端点在当前连接器/网页�
 R85—R91的文献差异、定位、证据绑定和访问限制记录已整理；R92编辑门槛复核完成。最新精确HEAD Actions尚未完成，尤其Exact-head context recovery仍为queued；R5 exact-head startup未在本地实际运行，状态为U。因此本文件虽为定稿候选，**B1480仍为PARTIAL，不得标记COMPLETE**。
 
 四个P0保持开放；生产软件冻结；不启动B1481。无新增来源、物理见证、独立谱系、历史页覆盖、案例、占断规则、预测效验或软件变更。
+
+
+## 十、审计附件索引与证据绑定
+
+为避免报告正文与工作底稿混淆，最终审阅应按以下附件核对：
+
+1. 十六项选择性差异矩阵：docs/research/B1480-SIXTEEN-ITEM-FOUR-WITNESS-LEXICAL-DIFFERENCE-MATRIX-R85.md。
+2. 家宅回指“触发条件—回指对象—被调用程序”分层裁定：docs/research/B1480-HOUSEHOLD-REFERENCE-TRIGGER-VS-CALLED-PROCEDURE-ADJUDICATION-R84.md。
+3. 华城PDF15—18（印页11—14）图像复读：docs/research/B1480-HWASEONG-PAGES-15-18-DIRECT-IMAGE-REREAD-R81.md；五处关键字位对照：docs/research/B1480-HWASEONG-KEY-VARIANTS-FOUR-WITNESS-DIRECT-CROSSCHECK-R82.md；人物/方位句法：docs/research/B1480-HWASEONG-PERSON-AND-DIRECTION-LEXEME-DIRECT-CROSSCHECK-R83.md。
+4. 四个结构化定位窗口64项程序复验：docs/research/B1480-FOUR-WITNESS-LOCATOR-BINDING-REVALIDATION-R87.md；该文件不包含华城及文明人事篇正文。
+5. 五个文本对象、四列展示的计数口径：docs/research/B1480-WITNESS-COUNT-AND-MATRIX-LABEL-CORRECTION-R89.md。
+6. 国会、九州IIIF图像/manifest访问限制：docs/research/B1480-NDL-KYUSHU-IMAGE-ENDPOINT-ACCESS-RECHECK-R90.md。
+7. 主张—证据绑定矩阵：docs/research/B1480-CLAIM-TO-EVIDENCE-BINDING-MATRIX-R91.md。
+8. 编辑整合与验收门槛：docs/research/B1480-FINAL-AUDIT-EDITORIAL-CONSOLIDATION-R92.md。
+9. 本定稿候选的增量状态：docs/research/B1480-INTEGRATED-REVIEW-STATUS-R93.md。
+
+以上附件不是同一证据等级：R81—R83为同一华城扫描的500px复读；R42/R44为各自同一见证连续原页复核；B956为国会/九州等见证的结构化逐栏底稿；R87为定位程序内部复验；R90为工具访问审计。任何摘要引用均须保留该差别。
