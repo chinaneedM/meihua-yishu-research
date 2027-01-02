@@ -1,0 +1,187 @@
+{
+  "schema": "MH-B1480-KEIO-LOCATOR-MATRIX-REVISION-CANDIDATE-R130",
+  "batch": "B1480",
+  "date": "2027-01-02",
+  "status": "IMAGE-SUPPORTED-SEGMENTATION-CANDIDATE; FINAL CHARACTER-COORDINATE CHECK PENDING",
+  "base_matrix": "docs/B1480-HUMAN-AFFAIRS-LOCATOR-MATRIX-R1.json",
+  "base_blob": "6be2b76b7cefec4dff4598279b06fbc4d4ca1f09",
+  "witness_id": "MH-S-0036",
+  "official_pdf": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+  "visual_evidence": {
+    "index27": "turn399998view0",
+    "index28": "turn394966view0",
+    "index29": "turn394966view1",
+    "index30": "turn394966view2"
+  },
+  "method": "Non-destructive overlay preserving the B956 canonical locator matrix; revise five Keio item segments using adjacent character offsets and visible official-PDF sequence. No glyph emendation.",
+  "edits": [
+    {
+      "relation": "坤卦生體",
+      "end_locator": "28左·9#24",
+      "append": "帛之喜",
+      "reason": "Next locator begins with the continuation '帛之喜' before the 震 heading."
+    },
+    {
+      "relation": "震卦生體",
+      "start_locator": "28左·9#25",
+      "remove_prefix": "帛之喜",
+      "start_position_delta": 3,
+      "reason": "Move prior clause tail out of 震; heading begins after the spillover."
+    },
+    {
+      "relation": "坎卦尅體",
+      "end_locator": "30右·1#9",
+      "append": "人相殃",
+      "reason": "Next locator begins with the continuation '人相殃' before the 離 heading."
+    },
+    {
+      "relation": "離卦尅體",
+      "start_locator": "30右·1#10",
+      "end_locator": "30右·2#16",
+      "remove_prefix": "人相殃",
+      "append_suffix": "之相害",
+      "start_position_delta": 3,
+      "reason": "Remove prior 坎 tail and append final characters currently placed at the beginning of 艮."
+    },
+    {
+      "relation": "艮卦尅體",
+      "start_locator": "30右·2#17",
+      "remove_prefix": "之相害",
+      "start_position_delta": 3,
+      "reason": "Move continuation to the end of 離克體."
+    }
+  ],
+  "revised_entries": [
+    {
+      "hexagram_relation": "坤卦生體",
+      "start_locator": "28左·8#4",
+      "end_locator": "28左·9#24",
+      "start_position": 117,
+      "transcription": "坤卦生体主有田土之喜或於田土上進財或得鄉人進益或得陰人之利或有穀〔栗？〕之進或有布帛之喜"
+    },
+    {
+      "hexagram_relation": "震卦生體",
+      "start_locator": "28左·9#25",
+      "end_locator": "29右·1#22",
+      "start_position": 161,
+      "transcription": "震卦生体則主山林之益或〔因？〕山林得財或進東方之財或〔因？〕動中有喜或有木貨交易之利或〔因？〕草木姓氏人而称心"
+    },
+    {
+      "hexagram_relation": "坎卦尅體",
+      "start_locator": "29左·9#9",
+      "end_locator": "30右·1#9",
+      "start_position": 581,
+      "transcription": "坎卦克体主有險陷之事或防盗冦之憂或失意於水辺或生灾於酒後或有点水姓氏人相害或居〔北？〕方之人相殃"
+    },
+    {
+      "hexagram_relation": "離卦尅體",
+      "start_locator": "30右·1#10",
+      "end_locator": "30右·2#16",
+      "start_position": 629,
+      "transcription": "离卦克体主有文〔書？〕之憂或失〔火？〕燭之驚或有南方之憂或〔火？〕土姓人之相害"
+    },
+    {
+      "hexagram_relation": "艮卦尅體",
+      "start_locator": "30右·2#17",
+      "end_locator": "30右·4#12",
+      "start_position": 659,
+      "transcription": "艮卦克体諸事多〔比？〕百謀有阻或有山林田土之失或〔因？〕山林田土之憂忌〔帶？〕土人之相侵欺防東〔北？〕方之禍害"
+    }
+  ],
+  "unaffected_entries": [
+    {
+      "hexagram_relation": "乾卦生體",
+      "start_locator": "28左·6#2",
+      "end_locator": "28左·8#3",
+      "start_position": 67,
+      "transcription": "乾卦生体則主公门中有益或於功名上有喜或〔因？〕宮有財或〔因？〕訟得理或有金宝之利或有官貴之喜或老人進財或尊上惠送"
+    },
+    {
+      "hexagram_relation": "巽卦生體",
+      "start_locator": "29右·2#1",
+      "end_locator": "29右·4#4",
+      "start_position": 204,
+      "transcription": "巽卦生体亦有山林之利或於山林中得財或南東方而進財或〔因？〕草木而得利或以草木茶貨之属而得利或有草果蔬菜饋送之喜"
+    },
+    {
+      "hexagram_relation": "坎卦生體",
+      "start_locator": "29右·4#5",
+      "end_locator": "29右·6#10",
+      "start_position": 256,
+      "transcription": "坎卦生体有北方之財或更北方之利或〔因？〕水辺之人進入或〔因？〕點水姓氏人而称心或有魚塩酒貨交易之利或有饋送魚塩酒物之喜"
+    },
+    {
+      "hexagram_relation": "離卦生體",
+      "start_locator": "29右·6#11",
+      "end_locator": "29右·7#27",
+      "start_position": 309,
+      "transcription": "离卦生体主有南方之財或有文書之喜或有炉冶坑塲之利或〔因？〕〔火？〕土姓氏人而得財"
+    },
+    {
+      "hexagram_relation": "艮卦生體",
+      "start_locator": "29右·8#1",
+      "end_locator": "29右·9#17",
+      "start_position": 343,
+      "transcription": "艮卦生体主有東〔北？〕方之財或有山田之喜或〔因？〕山林田土得財或進宮音与〔帶？〕土傍姓氏人之財"
+    },
+    {
+      "hexagram_relation": "兌卦生體",
+      "start_locator": "29右·10#1",
+      "end_locator": "29左·2#15",
+      "start_position": 381,
+      "transcription": "兌卦生体主有西方之財或有喜悦之事或進飲食之物或五金貨利之流又看全卦中有尅体者是何卦克体如"
+    },
+    {
+      "hexagram_relation": "乾卦尅體",
+      "start_locator": "29左·2#16",
+      "end_locator": "29左·4#4",
+      "start_position": 425,
+      "transcription": "乾卦克体有官事之憂或有门户之憂或財宝之失或金穀之損或見怒於尊長或得罪於貴人"
+    },
+    {
+      "hexagram_relation": "坤卦尅體",
+      "start_locator": "29左·4#5",
+      "end_locator": "29左·5#23",
+      "start_position": 462,
+      "transcription": "坤卦克体主有田土之憂或於田土上有損或有小人之害或有陰人之侵或失布之財或喪穀〔栗？〕之利"
+    },
+    {
+      "hexagram_relation": "震卦尅體",
+      "start_locator": "29左·6#1",
+      "end_locator": "29左·7#19",
+      "start_position": 502,
+      "transcription": "震卦尅体主有虚驚常多恐懼或身心不〔自？〕安静或家宅〔間？〕見妖灾或有草木姓氏之人相侵或於山林上有損"
+    },
+    {
+      "hexagram_relation": "巽卦尅體",
+      "start_locator": "29左·7#20",
+      "end_locator": "29左·9#8",
+      "start_position": 545,
+      "transcription": "巽卦克体亦主草木姓氏人相害或於山林墓上生憂謀事則忌東南方処家則防陰人心厄"
+    },
+    {
+      "hexagram_relation": "兌卦尅體",
+      "start_locator": "30右·5#1",
+      "end_locator": "30右·7#3",
+      "start_position": 699,
+      "transcription": "兌卦克体不利西方主口舌之紛紜或〔帶？〕口傍姓字人之侵侮或有毀折之患或〔因？〕飲食之憂如生克之卦氣不〔逢？〕止須〔以？〕本卦而斷"
+    }
+  ],
+  "verification": [
+    "The concatenated text of the five affected rows is preserved exactly; only boundary allocation changes.",
+    "Three following heading starts advance by three codepoints; no text is added to or removed from the Keio transcription as a whole.",
+    "Doubtful glyphs 北、火、書、比、帶 remain unresolved.",
+    "Original B956 locator matrix remains immutable."
+  ],
+  "comparison_effect": {
+    "previous_keio_normalized_exact_items": 1,
+    "revised_keio_normalized_exact_items": 1,
+    "exact_item": "兌卦生體",
+    "changed_items_for_match_classification": [],
+    "note": "The three resegmented clauses remain non-identical under R119 normalization due to bracketed uncertainties and lexical variants."
+  },
+  "limits": [
+    "PDF screenshot is a two-leaf spread; exact pixel-to-legacy-column coordinates remain pending.",
+    "No new source, witness, historical page coverage, lineage, case, rule or software change."
+  ]
+}
