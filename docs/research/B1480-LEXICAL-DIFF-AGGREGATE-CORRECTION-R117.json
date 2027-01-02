@@ -1,0 +1,30 @@
+{
+  "schema": "MH-B1480-LEXICAL-DIFF-AGGREGATE-CORRECTION-R117",
+  "batch": "B1480",
+  "date": "2027-01-02",
+  "base_R115": "docs/research/B1480-CORRECTED-BOUNDARY-AWARE-LEXICAL-DIFF-R115.json",
+  "terminal_patch_R116": "docs/research/B1480-CORRECTED-HUACHENG-TERMINAL-ROW-R116.json",
+  "terminal_patch_blob": "0800b0d731ae4418f432c18667f4bd5c3ed1b3ad",
+  "corrected_aggregate": {
+    "raw_exact_body_matches": {
+      "guohui": 6,
+      "jiuzhou": 6,
+      "keio": 0,
+      "wenming_previous": 0
+    },
+    "normalized_exact_body_matches": {
+      "guohui": 9,
+      "jiuzhou": 9,
+      "keio": 0,
+      "wenming_previous": 0
+    },
+    "total_pairs": 64,
+    "items": 16
+  },
+  "reason": "R115 counted the Huacheng 兌卦尅體 terminal row as non-matching because its editorial placeholder ';末句接「...」' remained in the Huacheng body. R116 correctly removed that note. The corrected 36-codepoint Huacheng item body is exactly identical to both Guohui and Kyushu item bodies, so raw exact matches rise by one for each. The normalized exact-match count likewise rises by one. Keio and Wenming remain unchanged.",
+  "limits": [
+    "Counts are exact matches of working transcription strings, not original-page collation conclusions.",
+    "R115 remains as immutable history; use R116 terminal row patch plus R117 corrected aggregate.",
+    "No source, physical witness, page coverage, lineage or rule added."
+  ]
+}
