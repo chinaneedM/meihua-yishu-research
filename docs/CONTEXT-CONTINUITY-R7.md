@@ -22,3 +22,9 @@
 ## 复测
 
 运行 `PYTHONPATH=scripts python3 -m unittest discover -s tests -p 'test_context_r7.py'`。常规回放使用 2027-01-01 诊断实测的九个长度，核完整恢复、七字段、跨检查点继续、单包拒绝及手动停止。实际恢复另跑 R5 与 `scripts/check-month-input-evidence.py`。这些检查只验证本地控制，不代表外部平台已稳定。
+
+## 检查点绑定的原子提交（2027-01-02勘误）
+
+当工作包报告候选与 `docs/CURRENT-WORK-PACKAGE-CHECKPOINT-R1.json` 的 `note_blob` 绑定需要同时更新时，必须在**同一个 Git commit** 中原子提交报告文件与检查点文件。禁止先用 Contents API 单独更新报告、再单独更新检查点：两个提交之间会产生一个父提交中“路径存在但 blob 与 checkpoint 指针不一致”的中间状态；R5 的 transition 校验会读取父提交的旧 checkpoint，并因此报 `missing or changed checkpoint note`，即使最终 HEAD 的绑定正确。
+
+执行方式：以已核验 HEAD/tree 为基线，先创建新报告 blob，再用单次 Git tree 构建同时写入报告路径和 checkpoint 路径，创建一个以该 HEAD 为唯一父提交的 commit，最后用 `expected_sha` 非强制更新分支引用。提交前核对并发与最新 HEAD；若 HEAD 已变化，放弃旧 tree/commit 并重新读取、重建。提交后分别读回两文件，核报告 blob 与 `note_blob` 完全相等，并核精确新 HEAD 的 R5 transition 与 Actions。单文件变更且不影响指针时可继续使用普通文件更新。不得用无内容空提交掩盖已经发生的历史中间态；若父提交已不一致，只能从当前一致 HEAD 向前建立新的一致链，并保留旧 CI 失败记录。
