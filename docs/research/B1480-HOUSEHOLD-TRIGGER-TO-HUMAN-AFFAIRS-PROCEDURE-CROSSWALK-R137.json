@@ -1,0 +1,151 @@
+{
+  "schema": "MH-B1480-HOUSEHOLD-TRIGGER-TO-HUMAN-AFFAIRS-PROCEDURE-CROSSWALK-R137",
+  "batch": "B1480",
+  "date": "2027-01-02",
+  "question": "家宅回指句少明举“克体”二字，究竟改变了哪一层？",
+  "sources": {
+    "house_b1479": "docs/DOES-HWASEONG-COMBINE-HOUSEHOLD-AND-HOUSE-B1479.json",
+    "house_b949": "docs/HOUSEHOLD-MARRIAGE-THREE-WITNESS-COLLATION-B949.json",
+    "human_affairs_b956": "docs/AFFAIRS-CHAPTER-AND-REFERENCE-TO-PRIOR-TEXT-B956.json",
+    "human_affairs_locator": "docs/B1480-HUMAN-AFFAIRS-LOCATOR-MATRIX-R1.json",
+    "keio_overlay": "docs/research/B1480-KEIO-LOCATOR-MATRIX-REVISION-CANDIDATE-R130.json",
+    "prior_adjudications": [
+      "docs/research/B1480-HOUSEHOLD-REFERENCE-TRIGGER-VS-CALLED-PROCEDURE-ADJUDICATION-R84.md",
+      "docs/research/B1480-WENMING-IF-CLAUSE-SCOPE-VS-PROCEDURE-R98.md",
+      "docs/research/B1480-GENG-KE-TI-PRESENCE-AND-LOOKUP-DECISION-MATRIX-R101.md"
+    ]
+  },
+  "witness_crosswalk": {
+    "Huacheng": {
+      "household": {
+        "trigger": "如有生體尅體之卦，於前章人事占斷",
+        "evidence": "B1479: same Commons scan PDF19, direct image read",
+        "relation_rule": "用尅體則家宅凶"
+      },
+      "human_affairs_procedure": {
+        "entry": "人事占篇先有生体检索，后有克体检索；两组各八项",
+        "evidence": "R81–R83: same Commons scan pages15–18, 500px preview reread",
+        "quality": "same-witness page sequence directly reviewed; limited resolution"
+      }
+    },
+    "NDL": {
+      "household": {
+        "trigger": "如有生體尅體之卦，於前章人事占斷",
+        "evidence": "B949: NDL physical page39, full image and official region read",
+        "relation_rule": "用尅體則家宅凶"
+      },
+      "human_affairs_procedure": {
+        "entry": "生体、克体两次检索，十六项",
+        "evidence": "B956 structured column transcription; original human-affairs page not reread in this pass",
+        "quality": "transcribed locator evidence"
+      }
+    },
+    "Kyushu": {
+      "household": {
+        "trigger": "如有生體尅體之卦，於前章人事占斷",
+        "evidence": "B949: Kyushu physical page39, full image and official region read; damage excluded",
+        "relation_rule": "用尅體則家宅凶"
+      },
+      "human_affairs_procedure": {
+        "entry": "生体、克体两次检索，十六项",
+        "evidence": "B956 structured column transcription; original human-affairs page not reread in this pass",
+        "quality": "transcribed locator evidence"
+      }
+    },
+    "Keio": {
+      "household": {
+        "trigger": "如有生体克体之卦，於前章人事占斷",
+        "evidence": "B949: Keio physical page30, full page and local regions read",
+        "relation_rule": "用克体則家宅凶"
+      },
+      "human_affairs_procedure": {
+        "entry": "生体、克体两次检索，十六项",
+        "evidence": "R44 physical pages28–29; R130–R134 boundary audit",
+        "quality": "same-witness original page sequence reviewed; R130 resegmentation overlay"
+      }
+    },
+    "Wenming": {
+      "household": {
+        "trigger": "如有生體之卦，即以前章人事占斷之",
+        "evidence": "R42: same witness physical pages65–66 continuously read",
+        "relation_rule": "用克體則家宅多凶"
+      },
+      "human_affairs_procedure": {
+        "entry": "若有生体之卦，即看前章八卦中生体之卦有何吉；又看克体之卦有何凶；即看前章克体之卦；无生克止断本卦",
+        "evidence": "R42 same witness physical page65; R98–R101 scope analysis",
+        "quality": "same-witness original page directly read; clause scope unresolved"
+      }
+    }
+  },
+  "layer_matrix": [
+    {
+      "layer": "关系总则",
+      "Wenming": "仍明写用克体则家宅多凶",
+      "other_four": "同样保留用克体家宅凶断",
+      "effect_of_omission": "无改变；克体没有从家宅关系评价中消失"
+    },
+    {
+      "layer": "家宅回指触发句",
+      "Wenming": "只明举生体",
+      "other_four": "并举生体、克体",
+      "effect_of_omission": "差异明确发生在句面触发条件的表达范围；但“生体克体”是否表示任一类或两类并存，仍不能只凭无连词并列定案"
+    },
+    {
+      "layer": "回指对象",
+      "Wenming": "前章人事占",
+      "other_four": "前章人事占",
+      "effect_of_omission": "没有把宾语缩成生体条目；仍指向篇章标题/整篇"
+    },
+    {
+      "layer": "被回指程序",
+      "Wenming": "人事篇本身明列生体、克体两项检查",
+      "other_four": "两类检索均在程序内",
+      "effect_of_omission": "没有从人事篇程序中删除克体分支"
+    },
+    {
+      "layer": "单盘执行条件",
+      "Wenming": "若有生体的辖域及纯克体无生体时是否另有入口未定",
+      "other_four": "并列触发短语的逻辑连接仍未定",
+      "effect_of_omission": "不能推导每盘必跑双扫描，也不能推导纯克体必回查"
+    }
+  ],
+  "four_case_logic": [
+    {
+      "G": 0,
+      "K": 0,
+      "what_text_supports": "文明人事篇有“无生克，止断本卦”回退",
+      "unresolved": "无生克涵盖的卦集范围未定义"
+    },
+    {
+      "G": 1,
+      "K": 0,
+      "what_text_supports": "家宅触发明举生体；生体回查有明示依据",
+      "unresolved": "克体项是空扫描还是跳过，未定"
+    },
+    {
+      "G": 0,
+      "K": 1,
+      "what_text_supports": "关系总则仍有用克体家宅凶断",
+      "unresolved": "文明家宅回指句未明示纯克体入口；不得自动推定调用人事克体八项"
+    },
+    {
+      "G": 1,
+      "K": 1,
+      "what_text_supports": "生体触发成立；被调用人事程序列出两项检查",
+      "unresolved": "具体执行是扫描全部还是只取实际存在关系的类象，未定"
+    }
+  ],
+  "strongest_conclusion": "文明本家宅的克体省略，只能确定改变了家宅回指触发句的明示类别；没有改变关系总则中的克体凶断，没有改变回指对象“前章人事占”，也没有删除被回指人事篇中的克体程序。故“窄触发、宽程序”是目前最有文本支持的篇章层解释；纯克体无生体是否触发回查、三刊本“生体克体之卦”的逻辑连接，以及文明本人事篇“若有生体”的句法辖域均保持未决。",
+  "limits": [
+    "Five textual objects are compared, not four independent lineages; NDL and Kyushu are not counted as independent transmission lines.",
+    "Huacheng human-affairs evidence is same Commons scan low-resolution reread; NDL/Kyushu human-affairs dual-scan evidence remains B956 structured transcription; Keio uses reviewed PDF plus R130 segmentation overlay; Wenming human-affairs and household pages are same-witness continuous reads.",
+    "No original page is newly read in R137; this is a crosswalk and logical-layer audit.",
+    "No prediction, efficacy claim, software rule or execution algorithm is established."
+  ],
+  "next": [
+    "Keep the four-case G/K matrix as an interpretive boundary, not an algorithm.",
+    "Prioritize the unresolved P0 image collation for 居/为; do not infer the house trigger from the single lexeme alone.",
+    "When official images for NDL/Kyushu human-affairs pages are available, upgrade the two search-clause records from structured transcription to direct image review.",
+    "Do not reopen broad S1/S2/S3 examples unless a same-work, same-function original-page conditional clause can discriminate them."
+  ]
+}
