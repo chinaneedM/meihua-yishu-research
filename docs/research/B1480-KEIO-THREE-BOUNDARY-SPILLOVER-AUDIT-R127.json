@@ -1,0 +1,101 @@
+{
+  "schema": "MH-B1480-KEIO-THREE-BOUNDARY-SPILLOVER-AUDIT-R127",
+  "batch": "B1480",
+  "date": "2027-01-02",
+  "witness": "MH-S-0036",
+  "source_locator_blob": "6be2b76b7cefec4dff4598279b06fbc4d4ca1f09",
+  "observed_rows": [
+    {
+      "previous": "坤卦生體",
+      "previous_end": "28左·9#21",
+      "next": "震卦生體",
+      "next_start": "28左·9#22",
+      "leading_spillover": "帛之喜",
+      "heading_after": "28左·9#25"
+    },
+    {
+      "previous": "坎卦尅體",
+      "previous_end": "30右·1#6",
+      "next": "離卦尅體",
+      "next_start": "30右·1#7",
+      "leading_spillover": "人相殃",
+      "heading_after": "30右·1#10"
+    },
+    {
+      "previous": "離卦尅體",
+      "previous_end": "30右·2#13",
+      "next": "艮卦尅體",
+      "next_start": "30右·2#14",
+      "leading_spillover": "之相害",
+      "heading_after": "30右·2#17"
+    }
+  ],
+  "proposed_resegmentation": [
+    {
+      "relation": "坤卦生體",
+      "original": "坤卦生体主有田土之喜或於田土上進財或得鄉人進益或得陰人之利或有穀〔栗？〕之進或有布",
+      "proposed": "坤卦生体主有田土之喜或於田土上進財或得鄉人進益或得陰人之利或有穀〔栗？〕之進或有布帛之喜",
+      "start": "28左·8#4",
+      "end": "28左·9#24",
+      "change": "Append the three-character spillover '帛之喜' from the next locator segment."
+    },
+    {
+      "relation": "震卦生體",
+      "original": "帛之喜震卦生体則主山林之益或〔因？〕山林得財或進東方之財或〔因？〕動中有喜或有木貨交易之利或〔因？〕草木姓氏人而称心",
+      "proposed": "震卦生体則主山林之益或〔因？〕山林得財或進東方之財或〔因？〕動中有喜或有木貨交",
+      "start": "28左·9#25",
+      "end": "29右·1#22",
+      "change": "Remove leading '帛之喜'; heading begins after those three characters."
+    },
+    {
+      "relation": "坎卦尅體",
+      "original": "坎卦克体主有險陷之事或防盗冦之憂或失意於水辺或生灾於酒後或有点水姓氏人相害或居〔北？〕方之",
+      "proposed": "坎卦克体主有險陷之事或防盗冦之憂或失意於水辺或生灾於酒後或有点水姓氏人相害或居〔北？〕方之人相殃",
+      "start": "29左·9#9",
+      "end": "30右·1#9",
+      "change": "Append the three-character spillover '人相殃' from the next locator segment."
+    },
+    {
+      "relation": "離卦尅體",
+      "original": "人相殃离卦克体主有文〔書？〕之憂或失〔火？〕燭之驚或有南方之憂或〔火？〕土姓人",
+      "proposed": "离卦克体主有文〔書？〕之憂或失〔火？〕燭之驚或有南方之憂或〔火？〕土姓人之相害",
+      "start": "30右·1#10",
+      "end": "30右·2#16",
+      "change": "Remove leading '人相殃' and append trailing '之相害' from the next locator segment."
+    },
+    {
+      "relation": "艮卦尅體",
+      "original": "之相害艮卦克体諸事多〔比？〕百謀有阻或有山林田土之失或〔因？〕山林田土之憂忌〔帶？〕土人之相侵欺防東〔北？〕方之禍害",
+      "proposed": "艮卦克体諸事多〔比？〕百謀有阻或有山林田土之失或〔因？〕山林田土之憂忌〔帶？〕",
+      "start": "30右·2#17",
+      "end": "30右·4#12",
+      "change": "Remove leading '之相害'; heading begins after those three characters."
+    }
+  ],
+  "direct_image_access": {
+    "official_catalogue_url": "https://dcollections.lib.keio.ac.jp/ja/kanseki/132x-32_4-1",
+    "iiif_manifest_url": "https://dcollections.lib.keio.ac.jp/sites/default/files/iiif/KAN/132X-32_4-1/manifest.json",
+    "official_pdf_url": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+    "pdf_pages": 41,
+    "screen_receipts": {
+      "pdf_index_28": "turn321401view0",
+      "pdf_index_29": "turn819079view0",
+      "pdf_index_30": "turn825403view0"
+    },
+    "pdf_index_28_visually_opened": true,
+    "image_api_direct_endpoint_opened": false,
+    "exact_mapping_from_pdf_index_to_legacy_locator_not_yet_locked": true
+  },
+  "findings": [
+    "A full 41-page PDF is linked directly from the official Keio catalogue and can be opened in the current web reader; this is a better inspection route than relying only on the IIIF image endpoint.",
+    "The existing locator matrix contains three suspicious spillover prefixes in the Keio 16-item list: 帛之喜, 人相殃, and 之相害. In each case, the previous segment ends immediately before the next segment begins, and the next segment begins with text that grammatically completes the prior clause before its own heading.",
+    "The three cases form a systematic segmentation pattern rather than a single isolated typo. The five affected item rows should be resegmented together, not corrected piecemeal.",
+    "The exact physical correspondence of PDF screen indices 28–30 to the legacy locator labels 28/29/30 must be verified before claiming that the PDF screenshot itself confirms each character boundary."
+  ],
+  "status": "TEXTUAL_BOUNDARY_AUDIT_COMPLETE; OFFICIAL_PDF_ACCESS_CONFIRMED; IMAGE-TO-LOCATOR_ALIGNMENT_PENDING",
+  "limits": [
+    "No canonical locator matrix mutation is made in R127.",
+    "The proposed resegmentation is based on existing transcriptions and adjacent locators; it is not yet an image-confirmed diplomatic transcription.",
+    "No new source, physical witness, historical page coverage, independent lineage, or software change."
+  ]
+}
