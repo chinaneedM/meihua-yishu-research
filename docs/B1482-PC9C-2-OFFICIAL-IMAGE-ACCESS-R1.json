@@ -3,8 +3,8 @@
   "batch": "B1482",
   "parent_batch": "B1481",
   "date": "2027-01-02",
-  "summary": "B1481验收：K3-430官方104页PDF取得并核对SHA-256；PDF第82—90页直接目验，完成生体／克体十六项、家宅篇及五见证差异记录；新增历史页覆盖9页，更新既有馆藏记录2项，无新物理见证、独立谱系、规则或预测效验；四个P0仍开放，生产软件冻结。B1482继续PC9C-2官方图像访问核验，并新增追踪1670年京都藏本的国书数据库数字图像目录入口；该入口与既有MH-S-3203 NDL馆藏号相同，按同一实体交叉入口处理，不重复计件。",
-  "next": "B1482：并行推进两条合法数字图像路径。A) 1670年京都府立京都学・历彩馆本：国书数据库BID 100436417，数字资料号DIG-KYFU-00303，馆藏号和／148.4／Sh97；与既有MH-S-3203 NDL 1670年本馆藏号一致，按同一馆藏实体处理。通过官方详情页/manifest https://kokusho.nijl.ac.jp/biblio/100436417/manifest 或viewer页 https://kokusho.nijl.ac.jp/biblio/100436417/1 获取图像；当前工具无法读取动态端点，须由交互浏览器或馆方流程取得。B) PC9C-2继续通过韩国学中央研究院官方综合阅览器取得合法JPG/PDF。任何一路取得原页后先记录文件哈希、页数/图像数和物理页映射，再定位人事篇、家宅篇。未取得字节和实际目验前不升级为正文校勘见证，不增加历史页覆盖或谱系计数。",
+  "summary": "B1481验收：K3-430官方104页PDF取得并核对SHA-256；PDF第82—90页直接目验，完成生体／克体十六项、家宅篇及五见证差异记录；新增历史页覆盖9页，更新既有馆藏记录2项，无新物理见证、独立谱系、规则或预测效验；四个P0仍开放，生产软件冻结。B1482转入PC9C-2独立候选的官方图像访问核验。",
+  "next": "B1482：按韩国学中央研究院藏书阁PC9C-2馆藏记录与已知图像ID范围，恢复合法整册MF-PDF或单页图像访问；先核目录、PDF与图像服务记录的身份关系，再以实际字节建立文件哈希、页数和物理页映射，定位人事篇与家宅篇原页。未取得原页前只保留目录候选，不纳入文本校勘或独立谱系计数；若下载需要用户签署同意书，先交用户签署，不代签。",
   "baseline": {
     "head": "258dbc9781b45f4d46d9db08c2d5d2c58901878e",
     "sources": 3203,
@@ -45,7 +45,7 @@
   ],
   "evidence": {
     "new_sources": 0,
-    "updated_sources": 1,
+    "updated_sources": 0,
     "new_images": 0,
     "new_page_coverage": 0,
     "new_independent_physical_items": 0,
@@ -57,16 +57,5 @@
     "new_predictive_validation": 0,
     "production_software_changed": false
   },
-  "status": "PARTIAL",
-  "parallel_candidate": {
-    "id": "MH-S-3203",
-    "biblio_id": "100436417",
-    "digital_call_number": "DIG-KYFU-00303",
-    "holder": "京都府立京都学・历彩馆",
-    "holder_call_number": "和／148.4／Sh97",
-    "crosswalk": "matches existing NDL 1670 Maekawa record holder call number; treat as same item pending image identity",
-    "manifest_url": "https://kokusho.nijl.ac.jp/biblio/100436417/manifest",
-    "viewer_url": "https://kokusho.nijl.ac.jp/biblio/100436417/1",
-    "image_verified": false
-  }
+  "status": "PARTIAL"
 }
