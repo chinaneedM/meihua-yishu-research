@@ -1,0 +1,88 @@
+{
+  "schema": "MH-B1480-NEW-WITNESS-CANDIDATE-ACCESS-AND-COLLATION-PRIORITY-R141",
+  "batch": "B1480",
+  "date": "2027-01-02",
+  "source_registry_blob": "c326c3f3015dce2f0b8d5f0bcdf54a30273120b0",
+  "candidate_sources": [
+    {
+      "id": "MH-S-3200",
+      "title": "《邵康節先生心易卦數》藏书阁本 K3-430",
+      "kind": "facsimile_candidate",
+      "date": "1454年以后（馆方记录）；卷首含景泰五年序",
+      "locator": "韩国学中央研究院藏书阁；K3-430；MF35-157；官方PDF 104页",
+      "access_level": "catalog_and_pdf_metadata",
+      "image_verified": false,
+      "assessment": "馆方著录为线装抄本，27.8×18.2cm，记录时段1454年以后。卷首有1454年刘剡序及家传序。官方PDF入口可打开并返回104页文档，但当前网页截图及容器下载失败；尚未实际目验人事篇页面。与庆应本为不同馆藏物理对象候选，未判断文本谱系。"
+    },
+    {
+      "id": "MH-S-3201",
+      "title": "《家傳邵康節先生心易卦數》藏书阁木刻本 PC9C-2",
+      "kind": "facsimile_candidate",
+      "date": "1591年至壬乱以前（馆方著录）；序署景泰甲戌1454",
+      "locator": "韩国学中央研究院数字藏书阁；PC9C-2；MF16-1367；单册",
+      "access_level": "catalog_metadata_only",
+      "image_verified": false,
+      "assessment": "馆方著录为木版本、不分卷一册、四周双边、9行17字，年代栏为1591年至未详并标记壬乱以前。原文PDF链接当前不可访问；本轮只读到馆藏元数据，未目验任何原页。与K3-430为不同馆藏号和不同版式记录，不据此推定独立谱系。"
+    },
+    {
+      "id": "MH-S-3202",
+      "title": "《家傳邵康節先生心易卦數》丰兴堂刊本（正保二年）",
+      "kind": "printed_edition_candidate",
+      "date": "1645（正保二年）",
+      "locator": "日本国立国会图书馆NDL Search/CiNii书目；25.5×17.6cm；42丁",
+      "access_level": "bibliographic_metadata_only",
+      "image_verified": false,
+      "assessment": "NDL Search书目记丰兴堂正保二年刊本，序题、版心题、卷末题不同，记32/33丁错装及第42丁误刻为四十一，另有朱墨批注与少虫损。该记录是书目与馆藏线索，不是原页图像；尚未取得可直接审读的数字影像。"
+    },
+    {
+      "id": "MH-S-3203",
+      "title": "《家傳邵康節先生心易卦數》前川茂右卫门尉刊本",
+      "kind": "printed_edition_candidate",
+      "date": "1670",
+      "locator": "京都府立京都学·历彩馆藏；和||148.4||Sh97||；41丁；28cm",
+      "access_level": "bibliographic_metadata_only",
+      "image_verified": false,
+      "assessment": "NDL Search书目记1670年刊本，题签另题“新板□正大字梅花心易”，有朱笔批注与虫损，现为参考图书。尚未取得数字影像；只作为独立刊本实物候选登记。"
+    }
+  ],
+  "ranking": [
+    {
+      "rank": 1,
+      "id": "MH-S-3200",
+      "reason": "Manuscript candidate with a 104-page official PDF endpoint; catalogued record period begins 1454 and includes 1454 preface material. Highest potential chronological and textual value; first task is restoring page-image access and locating human-affairs section.",
+      "stop_condition": "If institution blocks page-image retrieval, request official reading access or file delivery; do not claim image inspection from PDF metadata."
+    },
+    {
+      "rank": 2,
+      "id": "MH-S-3201",
+      "reason": "Woodblock edition catalogued to 1591/pre-Imjin War with a different 9×17 layout. Could provide an early printed comparison independent of later Japanese printings.",
+      "stop_condition": "Need the actual MF-PDF or institution-provided scan before any collation; cataloguing date range alone is insufficient."
+    },
+    {
+      "rank": 3,
+      "id": "MH-S-3202",
+      "reason": "1645 Fengxing Hall edition, 42 leaves, 12×20 format, with recorded misbinding and end-leaf misnumbering. Its physical structure may reveal chapter order and textual variants.",
+      "stop_condition": "Find digital collection or request page copies; specifically account for leaves 32/33 misbinding before using linear page sequence."
+    },
+    {
+      "rank": 4,
+      "id": "MH-S-3203",
+      "reason": "1670 Maekawa edition, 41 leaves, title variant and red annotations/worm damage. Useful as a later Japanese print witness and for annotation history.",
+      "stop_condition": "Obtain the Kyoto archive's actual images or physical inspection; distinguish original text from red annotations and damaged areas."
+    }
+  ],
+  "cross_candidate_questions": [
+    "Does K3-430 contain the same human-affairs chapter with the same 16 trigram-relation headings?",
+    "Does PC9C-2 preserve the chapter in a pre-Imjin woodblock setting, and does its 9×17 layout correlate with any known edition?",
+    "Do the 1645 and 1670 Japanese editions share the same woodblock family, or are they separate re-carvings? Compare title page, line count, column count, misprints, and annotations only after image acquisition.",
+    "Do any of these candidates contain a household-to-human-affairs cross-reference that clarifies the B1479/B1480 trigger question?"
+  ],
+  "controls": [
+    "Do not count a catalogue record as a textual witness before identifying the physical item and reading its relevant pages.",
+    "Do not equate the 1454 preface date with the copy date of K3-430.",
+    "Do not equate a 1591/pre-Imjin catalogue range with an exact print year.",
+    "Do not infer independence of textual lineage from distinct call numbers or institutions.",
+    "Keep the five-object B956 comparison as the current baseline; new candidates remain outside the matrix until page-level verification."
+  ],
+  "next": "Recover K3-430 image access first; if unavailable, move to PC9C-2 official MF-PDF route, then 1645/1670 physical or digital image requests. Only page-level reading may promote a candidate into B956's comparative matrix."
+}
