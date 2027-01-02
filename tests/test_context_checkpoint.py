@@ -50,7 +50,7 @@ class CheckpointTests(unittest.TestCase):
             self.load()
 
     def test_task_prefix_may_include_a_single_summary(self):
-        value = self.load(task="继续核验B1480剩余事项：保留旧证据")
+        value = self.load(task="继续核验B952剩余事项：保留旧证据")
         self.assertEqual(value["package"], "B952")
 
     def test_task_with_multiple_batch_targets_is_rejected(self):
