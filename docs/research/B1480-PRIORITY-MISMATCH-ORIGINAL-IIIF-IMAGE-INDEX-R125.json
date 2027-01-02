@@ -1,0 +1,142 @@
+{
+  "schema": "MH-B1480-PRIORITY-MISMATCH-ORIGINAL-IIIF-IMAGE-INDEX-R125",
+  "batch": "B1480",
+  "date": "2027-01-02",
+  "source_locator_blob": "6be2b76b7cefec4dff4598279b06fbc4d4ca1f09",
+  "B956_asset_manifest_blob": "377cdf3658b41c1078ddc7ff9cd205ac280ed8f2",
+  "assets": {
+    "NDL": {
+      "physical37": {
+        "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000037/full/full/0/default.jpg",
+        "bytes": 2724670,
+        "sha256": "c06b539ac02570a8f5692baead083eece9369d7ccbe08f80cf1b0bc3c0ec2e21",
+        "width": 7321,
+        "height": 5381,
+        "canvas": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/37"
+      },
+      "physical38": {
+        "url": "https://dl.ndl.go.jp/api/iiif/14488297/R0000038/full/full/0/default.jpg",
+        "bytes": 2612915,
+        "sha256": "951ab17e5c66748b0d77631b952c97fd8a4bf018338872969b76985e61021724",
+        "width": 7321,
+        "height": 5381,
+        "canvas": "https://dl.ndl.go.jp/api/iiif/14488297/canvas/38"
+      }
+    },
+    "Kyushu": {
+      "physical37": {
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330445.tiff/full/full/0/default.jpg",
+        "bytes": 5921614,
+        "sha256": "9ada4da7a4972cb43008e766aa73e2fe8ac6249547e17269adf6d172d3285b34",
+        "width": 6592,
+        "height": 4672,
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p37"
+      },
+      "physical38": {
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/7390498/1330446.tiff/full/full/0/default.jpg",
+        "bytes": 6057935,
+        "sha256": "36e3ade5f12ae2f6b7381715137381d572ea8b70da4c7f25c6accdc50711bab6",
+        "width": 6592,
+        "height": 4672,
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/7390498/canvas/p38"
+      }
+    }
+  },
+  "priority_items": [
+    {
+      "relation": "乾卦生體",
+      "ndl": {
+        "start": "37右·8#2",
+        "end": "37右·10#11",
+        "source": "MH-S-2418"
+      },
+      "kyushu": {
+        "start": "37右·8#2",
+        "end": "37右·10#11",
+        "source": "MH-S-2416"
+      },
+      "image_pages": [
+        37
+      ]
+    },
+    {
+      "relation": "艮卦生體",
+      "ndl": {
+        "start": "37左·11#15",
+        "end": "38右·1#12",
+        "source": "MH-S-2418"
+      },
+      "kyushu": {
+        "start": "37左·11#15",
+        "end": "38右·1#12",
+        "source": "MH-S-2416"
+      },
+      "image_pages": [
+        37,
+        38
+      ]
+    },
+    {
+      "relation": "乾卦尅體",
+      "ndl": {
+        "start": "38右·4#16",
+        "end": "38右·6#13",
+        "source": "MH-S-2418"
+      },
+      "kyushu": {
+        "start": "38右·4#16",
+        "end": "38右·6#13",
+        "source": "MH-S-2416"
+      },
+      "image_pages": [
+        38
+      ]
+    },
+    {
+      "relation": "坎卦尅體",
+      "ndl": {
+        "start": "38左·3#1",
+        "end": "38左·5#5",
+        "source": "MH-S-2418"
+      },
+      "kyushu": {
+        "start": "38左·3#1",
+        "end": "38左·5#5",
+        "source": "MH-S-2416"
+      },
+      "image_pages": [
+        38
+      ]
+    },
+    {
+      "relation": "離卦尅體",
+      "ndl": {
+        "start": "38左·6#1",
+        "end": "38左·7#12",
+        "source": "MH-S-2418"
+      },
+      "kyushu": {
+        "start": "38左·6#1",
+        "end": "38左·7#9",
+        "source": "MH-S-2416"
+      },
+      "image_pages": [
+        38
+      ]
+    }
+  ],
+  "image_reading_status": "The source registry/B956 audit preserves the official IIIF URLs, downloaded byte counts, SHA-256 values, and pixel dimensions for these physical pages. This R125 pass only reconstructs the access/locator index from those stored records; it does not re-download or visually re-read the image pixels in the current runtime.",
+  "required_recheck": [
+    "Open the stored NDL and Kyushu IIIF page images independently, not by copying one transcription into the other.",
+    "Use blind transcription: reader A sees only NDL image, reader B sees only Kyushu image; neither sees the Huacheng or counterpart transcription before recording the glyph.",
+    "For each target, capture page side, right-to-left column number, exact vertical/character locus, visible glyph, uncertainty status, punctuation, and local context.",
+    "For the P0 坎卦尅體 item, separately judge the strokes/structure for 居 versus 為; do not let semantic plausibility decide the glyph.",
+    "For 艮生體 and 離克體, distinguish a real missing character from faint ink, bracketed uncertainty, and editor-supplied transcription notation.",
+    "Only after blind records are locked, compare the three images/transcriptions and classify agreement/disagreement."
+  ],
+  "limits": [
+    "The stored image metadata is inherited from B956; no new image fetch or historical page coverage is claimed.",
+    "Image dimensions and hashes identify exact prior image assets, but do not prove the current runtime can retrieve them.",
+    "No new source, witness, lineage, predictive case, rule or software change."
+  ]
+}
