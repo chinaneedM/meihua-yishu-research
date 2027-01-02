@@ -1,0 +1,64 @@
+{
+  "schema": "MH-B1480-THREE-PRIORITY-READING-RECLASSIFICATION-R136",
+  "batch": "B1480",
+  "date": "2027-01-02",
+  "source_matrix": "docs/B1480-HUMAN-AFFAIRS-LOCATOR-MATRIX-R1.json",
+  "keio_overlay": "docs/research/B1480-KEIO-LOCATOR-MATRIX-REVISION-CANDIDATE-R130.json",
+  "items": [
+    {
+      "relation": "艮卦生體",
+      "readings": {
+        "huacheng": "或有山田之喜",
+        "keio": "或有山田之喜",
+        "ndl": "或有〔山？〕〔由？〕之喜",
+        "kyushu": "或有山〔由？〕之喜",
+        "wenming_previous": "或山田之喜"
+      },
+      "status": "The current Keio resegmented transcription agrees with Huacheng on 山田; NDL and Kyushu preserve uncertain readings around the second graph. This is a stronger two-witness reading support for 山田, but image-level blind confirmation is still absent.",
+      "risk": "The uncertainty concerns a concrete lexical/image term, not merely punctuation. Do not normalize 由 to 田 without glyph inspection."
+    },
+    {
+      "relation": "乾卦尅體",
+      "readings": {
+        "huacheng": "或有金穀之損",
+        "keio": "或金穀之損",
+        "ndl": "或金穀之損",
+        "kyushu": "或金穀之損",
+        "wenming_previous": "或於金穀有損"
+      },
+      "status": "The actual Huacheng/three-witness difference is the presence of 有 immediately before 金穀之損. R124 incorrectly described this as '或有官貴之憂'; that phrase does not occur at this locus and is withdrawn.",
+      "risk": "A single-character insertion/omission candidate. The reading difference is textual, but its cause (source variant, copyist omission, or transcription error) is undetermined."
+    },
+    {
+      "relation": "離卦尅體",
+      "readings": {
+        "huacheng": "或火土姓人之相害",
+        "keio": "或〔火？〕土姓人之相害",
+        "ndl": "或火土〔人？〕之相害",
+        "kyushu": "或火土人之相害",
+        "wenming_previous": "或火人相害"
+      },
+      "status": "Huacheng and Keio current transcriptions both include 姓人; NDL has an uncertain 人 after 火土, Kyushu has 人 without 姓. Keio and Huacheng therefore support 姓 as a possible shared reading, while the NDL uncertainty must not be silently resolved.",
+      "risk": "The presence/absence of 姓 changes whether the phrase explicitly invokes a surname-based person-image. Keep 火 and 姓 as separate glyph questions."
+    }
+  ],
+  "correction_to_R124": {
+    "wrong_statement": "R124 said Huacheng had '或有官貴之憂' while NDL/Kyushu omitted 有.",
+    "corrected_statement": "The actual R124-relevant difference in 乾卦尅體 is Huacheng '或有金穀之損' versus Keio/NDL/Kyushu '或金穀之損'.",
+    "reason": "The cited phrase '官貴之憂' is not present in the Huacheng row at this locus; it was a mistaken paraphrase/locator attribution.",
+    "action": "Retain R124 as immutable history; use R136 as the corrected reading table."
+  },
+  "evidence_limits": [
+    "All readings in R136 are current working transcriptions; no new original image was read in this pass.",
+    "Keio readings use the R130 segmentation overlay; the original B956 matrix is unchanged.",
+    "Huacheng and Keio agreement does not establish common textual ancestry or correct archetypal reading.",
+    "NDL and Kyushu are not assumed independent witnesses.",
+    "No source, physical item, historical page coverage, lineage, predictive case, rule or software change."
+  ],
+  "next": [
+    "For 艮生體, inspect the second graph in 山田/山〔由？〕 on Huacheng, Keio, NDL and Kyushu images independently.",
+    "For 乾克體, inspect whether a visible 有 occurs before 金穀; record line/column and image coordinates.",
+    "For 離克體, inspect the character sequence 火土姓人/火土人, treating 火 and 姓 as separate questions.",
+    "Only after blind image readings, update the evidence-grade and mismatch table."
+  ]
+}
