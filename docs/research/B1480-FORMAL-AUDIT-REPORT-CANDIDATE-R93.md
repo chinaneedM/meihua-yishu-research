@@ -195,3 +195,8 @@ R103对既有docs/B1480-HUMAN-AFFAIRS-LOCATOR-MATRIX-R1.json执行结构检查�
 ## 二十、R5精确HEAD恢复验收（2027-01-02）
 
 精确HEAD `987ad4c36d206cba51b78cf3e076a7b4241e3c98` 的12项适用Actions全部成功。Exact-head context recovery完整通过：R3精确HEAD身份/路径账本回执、R5 transition PASS、归档与治理历史检查、月输入证据检查、R3无损分页核验、R4活动任务投影均通过。R5启动包确认当前任务仍为B1480、last_completed_batch仍为B1479、四项P0保持开放。该恢复验收仅证明上下文身份、检索、分页与状态投影，不等于B1480语义研究验收。
+
+
+## 二十一、R104华城第16—18页栏序基准复核
+
+R104重新打开华城本Commons扫描PDF第16—18页（印页12—14）图像，分别确认三页主文框各有十个竖排主栏，并统一规定每页自右向左编号C1—C10，C1为最右栏。页码与既有B1480转录范围一致。该步骤建立可复查的栏序坐标基准，但尚未逐项确定十六条的起讫栏和栏内字符位置；部分条目在同栏中途起讫，不能按页面均分推算。详见docs/research/B1480-HWASEONG-PAGE-COLUMN-GRID-RECHECK-R104.json。此为同一华城见证既有页面复核，不新增历史页覆盖或独立见证。B1480仍为PARTIAL。
