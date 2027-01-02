@@ -47,11 +47,22 @@ def load_checkpoint(last_batch, current_task, read, lookup):
     require(all(isinstance(v, str) for v in obj.values()), "checkpoint values must be strings")
     require(obj["schema"] == "MH-WORK-PACKAGE-CHECKPOINT-V1"
             and obj["status"] == "PARTIAL", "checkpoint is not a partial locator")
-    require(obj["last_completed_batch"] == last_batch, "checkpoint completion anchor stale")
     targets = re.findall(r"(?<![A-Za-z0-9])(B[1-9][0-9]*)(?![0-9])", current_task)
     require(len(targets) == 1 and obj["package"] == targets[0], "checkpoint target mismatch")
-    require(re.fullmatch(r"B[1-9][0-9]*", last_batch) is not None
-            and int(obj["package"][1:]) > int(last_batch[1:]), "checkpoint must remain unfinished")
+    valid_id = lambda value: re.fullmatch(r"B[1-9][0-9]*", value) is not None
+    require(valid_id(last_batch) and valid_id(obj["last_completed_batch"])
+            and valid_id(obj["package"]), "invalid checkpoint batch identity")
+    last_n, completed_n, package_n = (int(value[1:]) for value in
+                                      (last_batch, obj["last_completed_batch"], obj["package"]))
+    # Traditional NEXT locator: the last batch is complete and the package is later.
+    next_package = completed_n == last_n and package_n > last_n
+    # Active PARTIAL locator: the current state batch is the package being worked;
+    # last_completed_batch remains its immediate predecessor.
+    active_partial = package_n == last_n and completed_n + 1 == package_n
+    # Read-only compatibility for the short-lived R142 self-anchored pointer.
+    legacy_self_anchor = package_n == last_n == completed_n
+    require(next_package or active_partial or legacy_self_anchor,
+            "checkpoint completion anchor stale or package already complete")
     path = obj["note_path"]
     require(re.fullmatch(r"docs/research/" + obj["package"] + r"-[A-Za-z0-9_-]+\.md", path)
             is not None and len(path) <= 180, "invalid checkpoint note path")

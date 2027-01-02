@@ -36,7 +36,7 @@ class CheckpointTests(unittest.TestCase):
         self.assertEqual(value["note_blob"], "a" * 40)
 
     def test_invalid_manifest_fields(self):
-        for k, val in [("status", "DONE"), ("schema", "wrong"), ("package", "B951"),
+        for k, val in [("status", "DONE"), ("schema", "wrong"), ("package", "B950"), ("last_completed_batch", "B950"),
                        ("last_completed_batch", "B950"), ("note_path", "../x.md"),
                        ("note_blob", "c" * 40), ("note_blob", None)]:
             with self.subTest(k=k, val=val):
@@ -48,6 +48,18 @@ class CheckpointTests(unittest.TestCase):
         self.obj["extra"] = "x"
         with self.assertRaises(ValueError):
             self.load()
+
+    def test_active_partial_checkpoint_keeps_previous_completed_batch(self):
+        self.obj["last_completed_batch"] = "B951"
+        value = load_checkpoint("B952", "继续核验B952", lambda p: json.dumps(self.obj).encode(),
+                                self.blobs.get)
+        self.assertEqual(value["package"], "B952")
+
+    def test_legacy_self_anchored_partial_checkpoint_is_read_only_compatible(self):
+        self.obj["last_completed_batch"] = "B952"
+        value = load_checkpoint("B952", "继续核验B952", lambda p: json.dumps(self.obj).encode(),
+                                self.blobs.get)
+        self.assertEqual(value["package"], "B952")
 
     def test_task_prefix_may_include_a_single_summary(self):
         value = self.load(task="继续核验B952剩余事项：保留旧证据")
