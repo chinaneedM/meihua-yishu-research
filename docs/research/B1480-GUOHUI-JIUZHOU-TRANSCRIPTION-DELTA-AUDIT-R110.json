@@ -1,0 +1,68 @@
+{
+  "schema": "MH-B1480-GUOHUI-JIUZHOU-TRANSCRIPTION-DELTA-AUDIT-R110",
+  "batch": "B1480",
+  "date": "2027-01-02",
+  "input": "docs/B1480-HUMAN-AFFAIRS-LOCATOR-MATRIX-R1.json",
+  "input_blob": "6be2b76b7cefec4dff4598279b06fbc4d4ca1f09",
+  "method": "Exact codepoint string comparison of the existing B956 segmented transcriptions for corresponding relation headings; no normalization, no semantic adjudication, no image reread.",
+  "total_items": 16,
+  "exact_same_text": 13,
+  "different_items": 3,
+  "differences": [
+    {
+      "relation": "艮卦生體",
+      "identical": false,
+      "guohui": {
+        "source": "MH-S-2418",
+        "start": "37左·11#15",
+        "end": "38右·1#12",
+        "text": "艮卦生體主有東北方之財或有〔山？〕〔由？〕之喜或因山林田土得財或進宮音與帶土傍姓氏人之財"
+      },
+      "jiuzhou": {
+        "source": "MH-S-2416",
+        "start": "37左·11#15",
+        "end": "38右·1#12",
+        "text": "艮卦生體主有東北方之財或有山〔由？〕之喜或因山林田土得財或進宮音與帶土傍姓氏人之財"
+      }
+    },
+    {
+      "relation": "離卦尅體",
+      "identical": false,
+      "guohui": {
+        "source": "MH-S-2418",
+        "start": "38左·6#1",
+        "end": "38左·7#12",
+        "text": "离卦尅体主有文書之憂或失火燭之驚或有南方之憂或火土〔人？〕之相害"
+      },
+      "jiuzhou": {
+        "source": "MH-S-2416",
+        "start": "38左·6#1",
+        "end": "38左·7#9",
+        "text": "离卦尅体主有文書之憂或失火燭之驚或有南方之憂或火土人之相害"
+      }
+    },
+    {
+      "relation": "兌卦尅體",
+      "identical": false,
+      "guohui": {
+        "source": "MH-S-2418",
+        "start": "38左·11#1",
+        "end": "39右·1#14",
+        "text": "兌卦尅體不利西方主口舌之紛紜或帶口傍姓字人之侵侮或有毀折之患或因飲食之憂如生尅之卦氣不逢止須以〔本？〕卦而斷"
+      },
+      "jiuzhou": {
+        "source": "MH-S-2416",
+        "start": "38左·11#1",
+        "end": "39右·1#11",
+        "text": "兌卦尅體不利西方主口舌之紛紜或帶口傍姓字人之侵侮或有毀折之患或因飲食之憂如生尅之卦氣不逢止須以本卦而斷"
+      }
+    }
+  ],
+  "limits": [
+    "This compares derived transcriptions only; it does not establish which reading is correct.",
+    "Differences in uncertain brackets preserve each transcription's uncertainty; do not silently choose one.",
+    "Identical transcription strings do not establish independent lineage or prove identical source images.",
+    "No new source, witness, page coverage, or case is added."
+  ],
+  "result": "PASS"
+}
