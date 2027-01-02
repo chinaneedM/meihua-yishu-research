@@ -1,0 +1,72 @@
+{
+  "schema": "MH-B1480-KEIO-FIVE-COLUMN-TRANSITION-VISUAL-VERIFICATION-R134",
+  "batch": "B1480",
+  "date": "2027-01-02",
+  "witness": "MH-S-0036",
+  "official_pdf": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+  "page_images": {
+    "pdf_index28": {
+      "receipt": "turn506861view0",
+      "scope": "Spread containing the 29右 and 29左 human-affairs text leaves."
+    },
+    "pdf_index29": {
+      "receipt": "turn471036view2",
+      "scope": "Following spread; right leaf contains the end of the human-affairs list on 30右, facing leaf begins later topic material."
+    }
+  },
+  "transitions": [
+    {
+      "from": "震卦生體",
+      "to": "巽卦生體",
+      "previous_end": "29右·1#22",
+      "next_start": "29右·2#1",
+      "image_check": "The end of the 震生體 text is at the bottom of the first right-leaf column; 巽卦生體 begins at the top of the next column. No spillover prefix is visible before the heading.",
+      "result": "VISUALLY_CONSISTENT"
+    },
+    {
+      "from": "離卦生體",
+      "to": "艮卦生體",
+      "previous_end": "29右·7#27",
+      "next_start": "29右·8#1",
+      "image_check": "離生體 closes before the next column; 艮卦生體 heading begins the following column.",
+      "result": "VISUALLY_CONSISTENT"
+    },
+    {
+      "from": "艮卦生體",
+      "to": "兌卦生體",
+      "previous_end": "29右·9#17",
+      "next_start": "29右·10#1",
+      "image_check": "艮生體 clause ends in its column; 兌卦生體 heading begins the next column.",
+      "result": "VISUALLY_CONSISTENT"
+    },
+    {
+      "from": "坤卦尅體",
+      "to": "震卦尅體",
+      "previous_end": "29左·5#23",
+      "next_start": "29左·6#1",
+      "image_check": "坤克體 clause ends before the next column; 震卦尅體 heading starts the following column.",
+      "result": "VISUALLY_CONSISTENT"
+    },
+    {
+      "from": "艮卦尅體",
+      "to": "兌卦尅體",
+      "previous_end": "30右·4#12",
+      "next_start": "30右·5#1",
+      "image_check": "On the following spread's right leaf, 艮克體 closes before the next column; 兌卦尅體 heading begins that next column.",
+      "result": "VISUALLY_CONSISTENT"
+    }
+  ],
+  "outcome": {
+    "visually_consistent_transitions": 5,
+    "additional_spillover_detected": 0,
+    "same_column_adjacencies_from_R133": 10,
+    "total_boundaries_accounted_for": 15,
+    "resegmentation_R130_retained": true,
+    "canonical_B956_matrix_modified": false
+  },
+  "limits": [
+    "This is visual sequence/column-boundary verification from full-page PDF screenshots; no per-character pixel coordinates or new diplomatic transcription are claimed.",
+    "The three intra-column spillovers corrected in R130 remain supported by the official PDF sequence.",
+    "No new source, physical witness, historical page coverage, independent lineage, rule, case or software change."
+  ]
+}
