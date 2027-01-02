@@ -1,6 +1,6 @@
 {
   "schema": "meihua-project-state-r1",
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "phase": "foundation",
   "status": "topic_led_research_with_private_residual_review",
   "current_work_files": [
@@ -3547,9 +3547,13 @@
     "docs/research/B1480-FORMAL-AUDIT-REPORT-CANDIDATE-R142.md",
     "docs/batches/B1480-SAME-WORK-PARALLEL-LOOKUP-CONTROL.md",
     "docs/research/B1480-CLAIM-EVIDENCE-RECHECK-R143.md",
-    "docs/research/B1480-FORMAL-AUDIT-REPORT-CANDIDATE-R143.md"
+    "docs/research/B1480-FORMAL-AUDIT-REPORT-CANDIDATE-R143.md",
+    "docs/research/B1480-FORMAL-AUDIT-REPORT-FINAL-R144.md",
+    "docs/research/B1481-K3-430-ACCESS-RECOVERY-R1.md",
+    "docs/B1481-K3-430-ACCESS-RECOVERY-R1.json",
+    "docs/batches/B1481-K3-430-ACCESS-RECOVERY.md"
   ],
-  "next": "文明本《体用总诀》原页物理7—9页直接复核，确认生体与克体分别以“又看”引出独立检索，并以“生克不逢”回退；与人事占双检索结构相互印证，但不裁定“若有生体”的句法辖域。 继续核验B1480剩余任务：以文明本卷二物理65—66页为基准，对人事占双检索、家宅回指及五见证定位证据作最终主张—证据绑定；并按R5精确HEAD恢复流程核验当前状态。若无能区分S1/S2/S3的新证据，保留句法辖域未决，不再扩张泛例。四个P0开放，软件冻结。",
+  "next": "B1480完成阶段验收：华城家宅回指、人事十六项、文明本关系层次、五见证证据等级及R142/R143附件均已整理；R5与12项Actions通过。 B1481：恢复韩国学中央研究院藏书阁K3-430抄本的合法官方图像访问，定位并核读人事篇、家宅篇原页；若不可访问，按R141顺序转查PC9C-2官方MF-PDF，再查1645/1670日本刊本数字馆藏。未取得原页前不提升见证等级。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3635,9 +3639,9 @@
     }
   },
   "last_batch": {
-    "id": "B1480",
-    "kind": "same_work_parallel_lookup_control",
-    "public_audit": "docs/B1480-SAME-WORK-PARALLEL-LOOKUP-CONTROL-R142.json",
+    "id": "B1481",
+    "kind": "k3_430_access_recovery",
+    "public_audit": "docs/B1481-K3-430-ACCESS-RECOVERY-R1.json",
     "new_sources": 0,
     "updated_sources": 0,
     "new_questions": 0,
@@ -3653,8 +3657,8 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 6,
-    "ci": "Pending exact-head verification for this commit."
+    "validation_checks": 5,
+    "ci": "Pending exact-head verification for B1481 start."
   },
   "execution_policy": {
     "version": "R1",
@@ -7862,6 +7866,12 @@
         "audit": "docs/B1480-SAME-WORK-PARALLEL-LOOKUP-CONTROL-R142.json",
         "active_sha256": "cda3c351ddfa8e9339b9cc0daf1135454cbf8c1c6a77d8a07003373c8a411560",
         "audit_sha256": "3cc02cb43ba0734ba4f9316c31e21c6a97816afba880bafbc9f1b97963670c12"
+      },
+      {
+        "batch": "B1481",
+        "audit": "docs/B1481-K3-430-ACCESS-RECOVERY-R1.json",
+        "active_sha256": "cea50efa254102ae09f81178d860be41ac2936e65d85421c41b0703bbdbbfe1c",
+        "audit_sha256": "48baf2cb278c40fdd39b89fb275b5b5e1cc43f2749c2afeb284892be200178ec"
       }
     ]
   },
