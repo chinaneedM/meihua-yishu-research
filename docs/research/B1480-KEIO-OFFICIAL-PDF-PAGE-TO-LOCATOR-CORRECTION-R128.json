@@ -1,0 +1,141 @@
+{
+  "schema": "MH-B1480-KEIO-OFFICIAL-PDF-PAGE-TO-LOCATOR-CORRECTION-R128",
+  "batch": "B1480",
+  "date": "2027-01-02",
+  "official_pdf": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+  "total_pdf_pages": 41,
+  "direct_pdf_open_receipt": "turn534997view0",
+  "visual_pages": [
+    {
+      "zero_based_index": 27,
+      "receipt": "turn399998view0",
+      "visible_content": "Human-affairs section heading 人事占第二 is visible on the left leaf; this is the opening/preceding spread."
+    },
+    {
+      "zero_based_index": 28,
+      "receipt": "turn394966view0",
+      "visible_content": "Human-affairs material is visible, including 生體 entries and the transition into 克體 material; this is the principal spread relevant to the locator-boundary audit."
+    },
+    {
+      "zero_based_index": 29,
+      "receipt": "turn394966view1",
+      "visible_content": "Following spread; right leaf continues late human-affairs text while the facing leaf transitions into subsequent topic material. Requires closer leaf/page mapping."
+    },
+    {
+      "zero_based_index": 30,
+      "receipt": "turn394966view2",
+      "visible_content": "Subsequent material, including 婚姻占 and other topic headings; not the primary spread for the three R127 spillovers."
+    }
+  ],
+  "correction_of_R127": "R127 grouped PDF indices 28, 29, and 30 as though all three were the target pages for the three spillovers. This is too coarse and overstates the alignment. The current screen receipts show index 30 is already subsequent-topic material; index 28 is the principal spread for the human-affairs entries, and index 29 is the continuation/transition spread. R127's claim that PDF index 30 directly verified the spillover loci is withdrawn.",
+  "locator_entries": [
+    {
+      "index": 1,
+      "relation": "乾卦生體",
+      "start": "28左·6#2",
+      "end": "28左·8#3"
+    },
+    {
+      "index": 2,
+      "relation": "坤卦生體",
+      "start": "28左·8#4",
+      "end": "28左·9#21"
+    },
+    {
+      "index": 3,
+      "relation": "震卦生體",
+      "start": "28左·9#22",
+      "end": "29右·1#22"
+    },
+    {
+      "index": 4,
+      "relation": "巽卦生體",
+      "start": "29右·2#1",
+      "end": "29右·4#4"
+    },
+    {
+      "index": 5,
+      "relation": "坎卦生體",
+      "start": "29右·4#5",
+      "end": "29右·6#10"
+    },
+    {
+      "index": 6,
+      "relation": "離卦生體",
+      "start": "29右·6#11",
+      "end": "29右·7#27"
+    },
+    {
+      "index": 7,
+      "relation": "艮卦生體",
+      "start": "29右·8#1",
+      "end": "29右·9#17"
+    },
+    {
+      "index": 8,
+      "relation": "兌卦生體",
+      "start": "29右·10#1",
+      "end": "29左·2#15"
+    },
+    {
+      "index": 9,
+      "relation": "乾卦尅體",
+      "start": "29左·2#16",
+      "end": "29左·4#4"
+    },
+    {
+      "index": 10,
+      "relation": "坤卦尅體",
+      "start": "29左·4#5",
+      "end": "29左·5#23"
+    },
+    {
+      "index": 11,
+      "relation": "震卦尅體",
+      "start": "29左·6#1",
+      "end": "29左·7#19"
+    },
+    {
+      "index": 12,
+      "relation": "巽卦尅體",
+      "start": "29左·7#20",
+      "end": "29左·9#8"
+    },
+    {
+      "index": 13,
+      "relation": "坎卦尅體",
+      "start": "29左·9#9",
+      "end": "30右·1#6"
+    },
+    {
+      "index": 14,
+      "relation": "離卦尅體",
+      "start": "30右·1#7",
+      "end": "30右·2#13"
+    },
+    {
+      "index": 15,
+      "relation": "艮卦尅體",
+      "start": "30右·2#14",
+      "end": "30右·4#12"
+    },
+    {
+      "index": 16,
+      "relation": "兌卦尅體",
+      "start": "30右·5#1",
+      "end": "30右·7#3"
+    }
+  ],
+  "resegmentation_status": "The three spillover hypotheses remain textually plausible from adjacent locator offsets. This R128 pass establishes the official PDF is accessible and identifies relevant spreads, but does not yet bind each legacy 'page/right-left/column/character' locator to a specific leaf and exact PDF image coordinates. Do not mutate canonical matrix yet.",
+  "required_next": [
+    "Map the official PDF index 28 spread to the two physical leaves and legacy locator pages by matching visible headings and text sequence.",
+    "Map index 29 similarly and determine which leaf contains the end of the human-affairs section.",
+    "On the correct leaf, verify exact character sequence around 坤生體/震生體, 坎克體/離克體, and 離克體/艮克體.",
+    "Only after direct visual alignment, produce a new immutable Keio locator matrix revision and recompute all four-witness comparisons."
+  ],
+  "limits": [
+    "Screenshots are from the official PDF reader and were directly opened in this turn.",
+    "This is an audit correction and page-mapping pass; it does not add new source, witness, or historical page coverage.",
+    "No character-level diplomatic transcription is claimed from these page screenshots."
+  ]
+}
