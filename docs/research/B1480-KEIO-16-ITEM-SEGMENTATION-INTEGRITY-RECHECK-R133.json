@@ -1,0 +1,99 @@
+{
+  "schema": "MH-B1480-KEIO-16-ITEM-SEGMENTATION-INTEGRITY-RECHECK-R133",
+  "batch": "B1480",
+  "date": "2027-01-02",
+  "witness": "MH-S-0036",
+  "inputs": {
+    "base_matrix": "docs/B1480-HUMAN-AFFAIRS-LOCATOR-MATRIX-R1.json",
+    "base_blob": "6be2b76b7cefec4dff4598279b06fbc4d4ca1f09",
+    "overlay": "docs/research/B1480-KEIO-LOCATOR-MATRIX-REVISION-CANDIDATE-R130.json",
+    "overlay_blob": "29c91f0c8daf5d3f73ef0a2cf56a82b5b7b3bbcb"
+  },
+  "checks": {
+    "item_count_before": 16,
+    "item_count_after": 16,
+    "concatenated_codepoints_before": 770,
+    "concatenated_codepoints_after": 770,
+    "concatenated_text_preserved": true,
+    "all_items_begin_with_their_own_heading": true,
+    "heading_failures": [],
+    "start_positions_strictly_increasing": true,
+    "start_positions": [
+      67,
+      117,
+      161,
+      204,
+      256,
+      309,
+      343,
+      381,
+      425,
+      462,
+      502,
+      545,
+      581,
+      629,
+      659,
+      699
+    ],
+    "boundaries": {
+      "same_column_adjacent": 10,
+      "cross_column_or_page": 5,
+      "unexplained_gaps": 0,
+      "overlaps": 0,
+      "cross_column_boundaries": [
+        {
+          "from": "震卦生體",
+          "to": "巽卦生體",
+          "end": "29右·1#22",
+          "start": "29右·2#1"
+        },
+        {
+          "from": "離卦生體",
+          "to": "艮卦生體",
+          "end": "29右·7#27",
+          "start": "29右·8#1"
+        },
+        {
+          "from": "艮卦生體",
+          "to": "兌卦生體",
+          "end": "29右·9#17",
+          "start": "29右·10#1"
+        },
+        {
+          "from": "坤卦尅體",
+          "to": "震卦尅體",
+          "end": "29左·5#23",
+          "start": "29左·6#1"
+        },
+        {
+          "from": "艮卦尅體",
+          "to": "兌卦尅體",
+          "end": "30右·4#12",
+          "start": "30右·5#1"
+        }
+      ]
+    }
+  },
+  "visual_evidence": {
+    "official_pdf": "https://iiif.lib.keio.ac.jp/KAN/132X-32_4-1/pdf/132X-32_4-1.pdf",
+    "pdf_screenshots": {
+      "index27": "turn471036view0",
+      "index28": "turn506861view0",
+      "index29": "turn471036view2"
+    },
+    "direct_visual_claim": "The official PDF screenshots establish the chapter sequence and show the relevant vertical-column layout. They support that new headings begin in the next visible columns, but exact pixel coordinates for all five column transitions are not yet recorded."
+  },
+  "correction_to_R132": "R132 summary correctly states 10 same-column adjacent and 5 column/page transitions. One prose bullet incorrectly said eleven adjacent boundaries; that is a typographical error. R133 supersedes that prose count and confirms 10+5=15.",
+  "conclusions": [
+    "All 16 Keio item segments now begin with their own hexagram heading after R130.",
+    "The concatenated text of all 16 segments is preserved exactly (770 Unicode codepoints before and after); R130 only reallocates boundary spillovers.",
+    "All 15 adjacent boundaries are structurally accounted for: 10 same-column exact adjacencies and 5 column/page transitions.",
+    "No same-column gap, overlap, or reverse ordering is detected.",
+    "The five cross-column boundaries remain the only structural points needing explicit end-of-column/start-of-column visual sign-off."
+  ],
+  "limits": [
+    "This is a transcription/locator integrity check; it does not independently prove each glyph against the manuscript image.",
+    "No new source, physical witness, historical page coverage, lineage, divinatory rule, predictive case, or software change."
+  ]
+}
