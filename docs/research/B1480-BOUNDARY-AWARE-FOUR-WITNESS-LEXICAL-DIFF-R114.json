@@ -1,0 +1,2994 @@
+{
+  "schema": "MH-B1480-BOUNDARY-AWARE-FOUR-WITNESS-LEXICAL-DIFF-R114",
+  "batch": "B1480",
+  "date": "2027-01-02",
+  "inputs": {
+    "huacheng": "docs/research/B1480-HWASEONG-HUMAN-AFFAIRS-PARTIAL-R5.md",
+    "b956": "docs/B1480-HUMAN-AFFAIRS-LOCATOR-MATRIX-R1.json",
+    "b956_blob": "6be2b76b7cefec4dff4598279b06fbc4d4ca1f09"
+  },
+  "method": "Raw character-level LCS comparison after separately splitting the 兌卦生體 transition connector and 兌卦尅體 section-end fallback. No simplified/traditional normalization, no variant folding, no semantic adjudication.",
+  "items": [
+    {
+      "relation": "乾卦生體",
+      "huacheng": {
+        "raw": "乾卦生體主公門中有益或於功名上有喜或因官有財或因訟得理或有金寶之利或有官貴之喜或老人進財或尊上惠送",
+        "body": "乾卦生體主公門中有益或於功名上有喜或因官有財或因訟得理或有金寶之利或有官貴之喜或老人進財或尊上惠送",
+        "connector": null,
+        "closure": null
+      },
+      "witnesses": {
+        "guohui": {
+          "source": "MH-S-2418",
+          "start_locator": "37右·8#2",
+          "end_locator": "37右·10#11",
+          "raw": "乾卦生體則主公門中有益或於功名上有喜或因官有財或因訟得理或有金寶之利或有官貴之喜或老人進財或尊上惠送",
+          "body": "乾卦生體則主公門中有益或於功名上有喜或因官有財或因訟得理或有金寶之利或有官貴之喜或老人進財或尊上惠送",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 49,
+            "witness_length": 50,
+            "edit_segments": 1,
+            "edits": [
+              {
+                "huacheng_start": 4,
+                "witness_start": 4,
+                "huacheng": "",
+                "witness": "則"
+              }
+            ]
+          }
+        },
+        "jiuzhou": {
+          "source": "MH-S-2416",
+          "start_locator": "37右·8#2",
+          "end_locator": "37右·10#11",
+          "raw": "乾卦生體則主公門中有益或於功名上有喜或因官有財或因訟得理或有金寶之利或有官貴之喜或老人進財或尊上惠送",
+          "body": "乾卦生體則主公門中有益或於功名上有喜或因官有財或因訟得理或有金寶之利或有官貴之喜或老人進財或尊上惠送",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 49,
+            "witness_length": 50,
+            "edit_segments": 1,
+            "edits": [
+              {
+                "huacheng_start": 4,
+                "witness_start": 4,
+                "huacheng": "",
+                "witness": "則"
+              }
+            ]
+          }
+        },
+        "keio": {
+          "source": "MH-S-0036",
+          "start_locator": "28左·6#2",
+          "end_locator": "28左·8#3",
+          "raw": "乾卦生体則主公门中有益或於功名上有喜或〔因？〕宮有財或〔因？〕訟得理或有金宝之利或有官貴之喜或老人進財或尊上惠送",
+          "body": "乾卦生体則主公门中有益或於功名上有喜或〔因？〕宮有財或〔因？〕訟得理或有金宝之利或有官貴之喜或老人進財或尊上惠送",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 49,
+            "witness_length": 56,
+            "edit_segments": 7,
+            "edits": [
+              {
+                "huacheng_start": 3,
+                "witness_start": 3,
+                "huacheng": "體",
+                "witness": "体則"
+              },
+              {
+                "huacheng_start": 6,
+                "witness_start": 7,
+                "huacheng": "門",
+                "witness": "门"
+              },
+              {
+                "huacheng_start": 18,
+                "witness_start": 19,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 19,
+                "witness_start": 21,
+                "huacheng": "官",
+                "witness": "？〕宮"
+              },
+              {
+                "huacheng_start": 23,
+                "witness_start": 27,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 24,
+                "witness_start": 29,
+                "huacheng": "",
+                "witness": "？〕"
+              },
+              {
+                "huacheng_start": 30,
+                "witness_start": 37,
+                "huacheng": "寶",
+                "witness": "宝"
+              }
+            ]
+          }
+        },
+        "wenming_previous": {
+          "source": "MH-S-0004",
+          "start_locator": "61·2#1",
+          "end_locator": "61·3#22",
+          "raw": "乾卦生體。則主公門中有喜益。或功名上有喜。或因官有財。或問訟得理。或有金寶之利。或老人上進財。或尊長惠送。或有官貴之喜。",
+          "body": "乾卦生體。則主公門中有喜益。或功名上有喜。或因官有財。或問訟得理。或有金寶之利。或老人上進財。或尊長惠送。或有官貴之喜。",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 49,
+            "witness_length": 60,
+            "edit_segments": 13,
+            "edits": [
+              {
+                "huacheng_start": 4,
+                "witness_start": 4,
+                "huacheng": "",
+                "witness": "。則"
+              },
+              {
+                "huacheng_start": 9,
+                "witness_start": 11,
+                "huacheng": "",
+                "witness": "喜"
+              },
+              {
+                "huacheng_start": 10,
+                "witness_start": 13,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 11,
+                "witness_start": 15,
+                "huacheng": "於",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 17,
+                "witness_start": 20,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 22,
+                "witness_start": 26,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 23,
+                "witness_start": 28,
+                "huacheng": "因",
+                "witness": "問"
+              },
+              {
+                "huacheng_start": 27,
+                "witness_start": 32,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 33,
+                "witness_start": 39,
+                "huacheng": "或有官貴之喜",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 42,
+                "witness_start": 43,
+                "huacheng": "",
+                "witness": "上"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "relation": "坤卦生體",
+      "huacheng": {
+        "raw": "坤卦生體主有田土之喜或於田土上進財或得鄉人進益或得陰人之利或有穀粟之進或有布帛之喜",
+        "body": "坤卦生體主有田土之喜或於田土上進財或得鄉人進益或得陰人之利或有穀粟之進或有布帛之喜",
+        "connector": null,
+        "closure": null
+      },
+      "witnesses": {
+        "guohui": {
+          "source": "MH-S-2418",
+          "start_locator": "37右·10#12",
+          "end_locator": "37右·12#12",
+          "raw": "坤卦生體主有田土之喜或於田土上進財或得鄉人進益或得陰人之利或有穀粟之進或有布帛之喜",
+          "body": "坤卦生體主有田土之喜或於田土上進財或得鄉人進益或得陰人之利或有穀粟之進或有布帛之喜",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 41,
+            "witness_length": 41,
+            "edit_segments": 0,
+            "edits": []
+          }
+        },
+        "jiuzhou": {
+          "source": "MH-S-2416",
+          "start_locator": "37右·10#12",
+          "end_locator": "37右·12#12",
+          "raw": "坤卦生體主有田土之喜或於田土上進財或得鄉人進益或得陰人之利或有穀粟之進或有布帛之喜",
+          "body": "坤卦生體主有田土之喜或於田土上進財或得鄉人進益或得陰人之利或有穀粟之進或有布帛之喜",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 41,
+            "witness_length": 41,
+            "edit_segments": 0,
+            "edits": []
+          }
+        },
+        "keio": {
+          "source": "MH-S-0036",
+          "start_locator": "28左·8#4",
+          "end_locator": "28左·9#21",
+          "raw": "坤卦生体主有田土之喜或於田土上進財或得鄉人進益或得陰人之利或有穀〔栗？〕之進或有布",
+          "body": "坤卦生体主有田土之喜或於田土上進財或得鄉人進益或得陰人之利或有穀〔栗？〕之進或有布",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 41,
+            "witness_length": 41,
+            "edit_segments": 3,
+            "edits": [
+              {
+                "huacheng_start": 3,
+                "witness_start": 3,
+                "huacheng": "體",
+                "witness": "体"
+              },
+              {
+                "huacheng_start": 32,
+                "witness_start": 32,
+                "huacheng": "粟",
+                "witness": "〔栗？〕"
+              },
+              {
+                "huacheng_start": 38,
+                "witness_start": 41,
+                "huacheng": "帛之喜",
+                "witness": ""
+              }
+            ]
+          }
+        },
+        "wenming_previous": {
+          "source": "MH-S-0004",
+          "start_locator": "61·4#1",
+          "end_locator": "61·5#9",
+          "raw": "坤卦生體。主有田土之喜。或於田土進財。或得鄉人之益。或得陰人之利。或有果穀之進。或有布帛之喜。",
+          "body": "坤卦生體。主有田土之喜。或於田土進財。或得鄉人之益。或得陰人之利。或有果穀之進。或有布帛之喜。",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 41,
+            "witness_length": 47,
+            "edit_segments": 11,
+            "edits": [
+              {
+                "huacheng_start": 4,
+                "witness_start": 4,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 10,
+                "witness_start": 11,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 14,
+                "witness_start": 16,
+                "huacheng": "上",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 17,
+                "witness_start": 18,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 21,
+                "witness_start": 23,
+                "huacheng": "進",
+                "witness": "之"
+              },
+              {
+                "huacheng_start": 23,
+                "witness_start": 25,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 29,
+                "witness_start": 32,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 31,
+                "witness_start": 35,
+                "huacheng": "",
+                "witness": "果"
+              },
+              {
+                "huacheng_start": 32,
+                "witness_start": 37,
+                "huacheng": "粟",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 35,
+                "witness_start": 39,
+                "huacheng": "",
+                "witness": "。"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "relation": "震卦生體",
+      "huacheng": {
+        "raw": "震卦生體則主山林之益或因山林得財或進東方之財或因動中有喜或有木貨交易之利或因草木姓氏人而稱心",
+        "body": "震卦生體則主山林之益或因山林得財或進東方之財或因動中有喜或有木貨交易之利或因草木姓氏人而稱心",
+        "connector": null,
+        "closure": null
+      },
+      "witnesses": {
+        "guohui": {
+          "source": "MH-S-2418",
+          "start_locator": "37左·1#1",
+          "end_locator": "37左·3#6",
+          "raw": "震卦生體則主山林之益或因山林得財或進東方之財或因動中有喜或有木貨交易之利或因草木姓氏人而稱心",
+          "body": "震卦生體則主山林之益或因山林得財或進東方之財或因動中有喜或有木貨交易之利或因草木姓氏人而稱心",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 46,
+            "witness_length": 46,
+            "edit_segments": 0,
+            "edits": []
+          }
+        },
+        "jiuzhou": {
+          "source": "MH-S-2416",
+          "start_locator": "37左·1#1",
+          "end_locator": "37左·3#6",
+          "raw": "震卦生體則主山林之益或因山林得財或進東方之財或因動中有喜或有木貨交易之利或因草木姓氏人而稱心",
+          "body": "震卦生體則主山林之益或因山林得財或進東方之財或因動中有喜或有木貨交易之利或因草木姓氏人而稱心",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 46,
+            "witness_length": 46,
+            "edit_segments": 0,
+            "edits": []
+          }
+        },
+        "keio": {
+          "source": "MH-S-0036",
+          "start_locator": "28左·9#22",
+          "end_locator": "29右·1#22",
+          "raw": "帛之喜震卦生体則主山林之益或〔因？〕山林得財或進東方之財或〔因？〕動中有喜或有木貨交易之利或〔因？〕草木姓氏人而称心",
+          "body": "帛之喜震卦生体則主山林之益或〔因？〕山林得財或進東方之財或〔因？〕動中有喜或有木貨交易之利或〔因？〕草木姓氏人而称心",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 46,
+            "witness_length": 58,
+            "edit_segments": 9,
+            "edits": [
+              {
+                "huacheng_start": 0,
+                "witness_start": 0,
+                "huacheng": "",
+                "witness": "帛之喜"
+              },
+              {
+                "huacheng_start": 3,
+                "witness_start": 6,
+                "huacheng": "體",
+                "witness": "体"
+              },
+              {
+                "huacheng_start": 11,
+                "witness_start": 14,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 12,
+                "witness_start": 16,
+                "huacheng": "",
+                "witness": "？〕"
+              },
+              {
+                "huacheng_start": 23,
+                "witness_start": 29,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 24,
+                "witness_start": 31,
+                "huacheng": "",
+                "witness": "？〕"
+              },
+              {
+                "huacheng_start": 37,
+                "witness_start": 46,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 38,
+                "witness_start": 48,
+                "huacheng": "",
+                "witness": "？〕"
+              },
+              {
+                "huacheng_start": 44,
+                "witness_start": 56,
+                "huacheng": "稱",
+                "witness": "称"
+              }
+            ]
+          }
+        },
+        "wenming_previous": {
+          "source": "MH-S-0004",
+          "start_locator": "61·6#1",
+          "end_locator": "61·7#13",
+          "raw": "震卦生體。則主山林之益。或因山林得財。或進東方之財。或因動中有喜。或木貨交易之利。或因草木姓氏人稱心。",
+          "body": "震卦生體。則主山林之益。或因山林得財。或進東方之財。或因動中有喜。或木貨交易之利。或因草木姓氏人稱心。",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 46,
+            "witness_length": 51,
+            "edit_segments": 9,
+            "edits": [
+              {
+                "huacheng_start": 4,
+                "witness_start": 4,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 10,
+                "witness_start": 11,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 16,
+                "witness_start": 18,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 22,
+                "witness_start": 25,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 28,
+                "witness_start": 32,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 29,
+                "witness_start": 34,
+                "huacheng": "有",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 36,
+                "witness_start": 40,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 43,
+                "witness_start": 48,
+                "huacheng": "而",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 46,
+                "witness_start": 50,
+                "huacheng": "",
+                "witness": "。"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "relation": "巽卦生體",
+      "huacheng": {
+        "raw": "巽卦生體亦有山林之利或於山林中得財或東南方而進財或因草木而得利或以草木茶貨之屬而得利或有草菓蔬菜饋送之喜",
+        "body": "巽卦生體亦有山林之利或於山林中得財或東南方而進財或因草木而得利或以草木茶貨之屬而得利或有草菓蔬菜饋送之喜",
+        "connector": null,
+        "closure": null
+      },
+      "witnesses": {
+        "guohui": {
+          "source": "MH-S-2418",
+          "start_locator": "37左·4#1",
+          "end_locator": "37左·6#12",
+          "raw": "巽卦生體亦有山林之利或於山林中得財或東南方而進財或因草木而得利或以草木茶貨之屬而得利或有草菓蔬菜饋送之喜",
+          "body": "巽卦生體亦有山林之利或於山林中得財或東南方而進財或因草木而得利或以草木茶貨之屬而得利或有草菓蔬菜饋送之喜",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 52,
+            "witness_length": 52,
+            "edit_segments": 0,
+            "edits": []
+          }
+        },
+        "jiuzhou": {
+          "source": "MH-S-2416",
+          "start_locator": "37左·4#1",
+          "end_locator": "37左·6#12",
+          "raw": "巽卦生體亦有山林之利或於山林中得財或東南方而進財或因草木而得利或以草木茶貨之屬而得利或有草菓蔬菜饋送之喜",
+          "body": "巽卦生體亦有山林之利或於山林中得財或東南方而進財或因草木而得利或以草木茶貨之屬而得利或有草菓蔬菜饋送之喜",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 52,
+            "witness_length": 52,
+            "edit_segments": 0,
+            "edits": []
+          }
+        },
+        "keio": {
+          "source": "MH-S-0036",
+          "start_locator": "29右·2#1",
+          "end_locator": "29右·4#4",
+          "raw": "巽卦生体亦有山林之利或於山林中得財或南東方而進財或〔因？〕草木而得利或以草木茶貨之属而得利或有草果蔬菜饋送之喜",
+          "body": "巽卦生体亦有山林之利或於山林中得財或南東方而進財或〔因？〕草木而得利或以草木茶貨之属而得利或有草果蔬菜饋送之喜",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 52,
+            "witness_length": 55,
+            "edit_segments": 7,
+            "edits": [
+              {
+                "huacheng_start": 3,
+                "witness_start": 3,
+                "huacheng": "體",
+                "witness": "体"
+              },
+              {
+                "huacheng_start": 18,
+                "witness_start": 18,
+                "huacheng": "東",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 20,
+                "witness_start": 19,
+                "huacheng": "",
+                "witness": "東"
+              },
+              {
+                "huacheng_start": 25,
+                "witness_start": 25,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 26,
+                "witness_start": 27,
+                "huacheng": "",
+                "witness": "？〕"
+              },
+              {
+                "huacheng_start": 38,
+                "witness_start": 41,
+                "huacheng": "屬",
+                "witness": "属"
+              },
+              {
+                "huacheng_start": 45,
+                "witness_start": 48,
+                "huacheng": "菓",
+                "witness": "果"
+              }
+            ]
+          }
+        },
+        "wenming_previous": {
+          "source": "MH-S-0004",
+          "start_locator": "61·8#1",
+          "end_locator": "61·9#14",
+          "raw": "巽卦生體。亦主山林之益。或因山林得財。或於東南得財。或因草木人而進利。或以茶果得利。或茶果菜蔬饋送之喜。",
+          "body": "巽卦生體。亦主山林之益。或因山林得財。或於東南得財。或因草木人而進利。或以茶果得利。或茶果菜蔬饋送之喜。",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 52,
+            "witness_length": 52,
+            "edit_segments": 18,
+            "edits": [
+              {
+                "huacheng_start": 4,
+                "witness_start": 4,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 5,
+                "witness_start": 6,
+                "huacheng": "有",
+                "witness": "主"
+              },
+              {
+                "huacheng_start": 9,
+                "witness_start": 10,
+                "huacheng": "利",
+                "witness": "益。"
+              },
+              {
+                "huacheng_start": 11,
+                "witness_start": 13,
+                "huacheng": "於",
+                "witness": "因"
+              },
+              {
+                "huacheng_start": 14,
+                "witness_start": 16,
+                "huacheng": "中",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 17,
+                "witness_start": 18,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 18,
+                "witness_start": 20,
+                "huacheng": "",
+                "witness": "於"
+              },
+              {
+                "huacheng_start": 20,
+                "witness_start": 23,
+                "huacheng": "方而進",
+                "witness": "得"
+              },
+              {
+                "huacheng_start": 24,
+                "witness_start": 25,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 28,
+                "witness_start": 30,
+                "huacheng": "",
+                "witness": "人"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "relation": "坎卦生體",
+      "huacheng": {
+        "raw": "坎卦生體有北方之財或受北方之利或因水邊之人進入或因點水姓氏人而稱心或有魚鹽酒貨交易之利或有饋送魚鹽酒物之喜",
+        "body": "坎卦生體有北方之財或受北方之利或因水邊之人進入或因點水姓氏人而稱心或有魚鹽酒貨交易之利或有饋送魚鹽酒物之喜",
+        "connector": null,
+        "closure": null
+      },
+      "witnesses": {
+        "guohui": {
+          "source": "MH-S-2418",
+          "start_locator": "37左·7#1",
+          "end_locator": "37左·9#13",
+          "raw": "坎卦生體有北方之財或受北方之利或因水邊之人進入或因點水姓氏人而稱心或有魚塩酒貨交易之利或有饋送魚塩酒物之喜",
+          "body": "坎卦生體有北方之財或受北方之利或因水邊之人進入或因點水姓氏人而稱心或有魚塩酒貨交易之利或有饋送魚塩酒物之喜",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 53,
+            "witness_length": 53,
+            "edit_segments": 2,
+            "edits": [
+              {
+                "huacheng_start": 36,
+                "witness_start": 36,
+                "huacheng": "鹽",
+                "witness": "塩"
+              },
+              {
+                "huacheng_start": 48,
+                "witness_start": 48,
+                "huacheng": "鹽",
+                "witness": "塩"
+              }
+            ]
+          }
+        },
+        "jiuzhou": {
+          "source": "MH-S-2416",
+          "start_locator": "37左·7#1",
+          "end_locator": "37左·9#13",
+          "raw": "坎卦生體有北方之財或受北方之利或因水邊之人進入或因點水姓氏人而稱心或有魚塩酒貨交易之利或有饋送魚塩酒物之喜",
+          "body": "坎卦生體有北方之財或受北方之利或因水邊之人進入或因點水姓氏人而稱心或有魚塩酒貨交易之利或有饋送魚塩酒物之喜",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 53,
+            "witness_length": 53,
+            "edit_segments": 2,
+            "edits": [
+              {
+                "huacheng_start": 36,
+                "witness_start": 36,
+                "huacheng": "鹽",
+                "witness": "塩"
+              },
+              {
+                "huacheng_start": 48,
+                "witness_start": 48,
+                "huacheng": "鹽",
+                "witness": "塩"
+              }
+            ]
+          }
+        },
+        "keio": {
+          "source": "MH-S-0036",
+          "start_locator": "29右·4#5",
+          "end_locator": "29右·6#10",
+          "raw": "坎卦生体有北方之財或更北方之利或〔因？〕水辺之人進入或〔因？〕點水姓氏人而称心或有魚塩酒貨交易之利或有饋送魚塩酒物之喜",
+          "body": "坎卦生体有北方之財或更北方之利或〔因？〕水辺之人進入或〔因？〕點水姓氏人而称心或有魚塩酒貨交易之利或有饋送魚塩酒物之喜",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 53,
+            "witness_length": 59,
+            "edit_segments": 10,
+            "edits": [
+              {
+                "huacheng_start": 3,
+                "witness_start": 3,
+                "huacheng": "體",
+                "witness": "体"
+              },
+              {
+                "huacheng_start": 10,
+                "witness_start": 10,
+                "huacheng": "受",
+                "witness": "更"
+              },
+              {
+                "huacheng_start": 16,
+                "witness_start": 16,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 17,
+                "witness_start": 18,
+                "huacheng": "",
+                "witness": "？〕"
+              },
+              {
+                "huacheng_start": 18,
+                "witness_start": 21,
+                "huacheng": "邊",
+                "witness": "辺"
+              },
+              {
+                "huacheng_start": 24,
+                "witness_start": 27,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 25,
+                "witness_start": 29,
+                "huacheng": "",
+                "witness": "？〕"
+              },
+              {
+                "huacheng_start": 31,
+                "witness_start": 37,
+                "huacheng": "稱",
+                "witness": "称"
+              },
+              {
+                "huacheng_start": 36,
+                "witness_start": 42,
+                "huacheng": "鹽",
+                "witness": "塩"
+              },
+              {
+                "huacheng_start": 48,
+                "witness_start": 54,
+                "huacheng": "鹽",
+                "witness": "塩"
+              }
+            ]
+          }
+        },
+        "wenming_previous": {
+          "source": "MH-S-0004",
+          "start_locator": "61·10#1",
+          "end_locator": "61·11#19",
+          "raw": "坎卦生體。有北方之喜。或受北方之財。或水邊人進入。或因點水人稱心。或因魚鹽酒貨文書。交易之利。或有饋送魚鹽酒之喜。",
+          "body": "坎卦生體。有北方之喜。或受北方之財。或水邊人進入。或因點水人稱心。或因魚鹽酒貨文書。交易之利。或有饋送魚鹽酒之喜。",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 53,
+            "witness_length": 57,
+            "edit_segments": 14,
+            "edits": [
+              {
+                "huacheng_start": 4,
+                "witness_start": 4,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 8,
+                "witness_start": 9,
+                "huacheng": "財",
+                "witness": "喜。"
+              },
+              {
+                "huacheng_start": 14,
+                "witness_start": 16,
+                "huacheng": "利",
+                "witness": "財。"
+              },
+              {
+                "huacheng_start": 16,
+                "witness_start": 19,
+                "huacheng": "因",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 19,
+                "witness_start": 21,
+                "huacheng": "之",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 23,
+                "witness_start": 24,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 27,
+                "witness_start": 29,
+                "huacheng": "姓氏",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 30,
+                "witness_start": 30,
+                "huacheng": "而",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 33,
+                "witness_start": 32,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 34,
+                "witness_start": 34,
+                "huacheng": "有",
+                "witness": "因"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "relation": "離卦生體",
+      "huacheng": {
+        "raw": "離卦生體主有南方之財或有文書之喜或有爐冶坑場之利或因火土姓氏人而得財",
+        "body": "離卦生體主有南方之財或有文書之喜或有爐冶坑場之利或因火土姓氏人而得財",
+        "connector": null,
+        "closure": null
+      },
+      "witnesses": {
+        "guohui": {
+          "source": "MH-S-2418",
+          "start_locator": "37左·10#1",
+          "end_locator": "37左·11#14",
+          "raw": "离卦生體主有南方之財或有文書之喜或有爐冶坑場之利或因火土姓氏人而得財",
+          "body": "离卦生體主有南方之財或有文書之喜或有爐冶坑場之利或因火土姓氏人而得財",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 34,
+            "witness_length": 34,
+            "edit_segments": 1,
+            "edits": [
+              {
+                "huacheng_start": 0,
+                "witness_start": 0,
+                "huacheng": "離",
+                "witness": "离"
+              }
+            ]
+          }
+        },
+        "jiuzhou": {
+          "source": "MH-S-2416",
+          "start_locator": "37左·10#1",
+          "end_locator": "37左·11#14",
+          "raw": "离卦生體主有南方之財或有文書之喜或有爐冶坑場之利或因火土姓氏人而得財",
+          "body": "离卦生體主有南方之財或有文書之喜或有爐冶坑場之利或因火土姓氏人而得財",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 34,
+            "witness_length": 34,
+            "edit_segments": 1,
+            "edits": [
+              {
+                "huacheng_start": 0,
+                "witness_start": 0,
+                "huacheng": "離",
+                "witness": "离"
+              }
+            ]
+          }
+        },
+        "keio": {
+          "source": "MH-S-0036",
+          "start_locator": "29右·6#11",
+          "end_locator": "29右·7#27",
+          "raw": "离卦生体主有南方之財或有文書之喜或有炉冶坑塲之利或〔因？〕〔火？〕土姓氏人而得財",
+          "body": "离卦生体主有南方之財或有文書之喜或有炉冶坑塲之利或〔因？〕〔火？〕土姓氏人而得財",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 34,
+            "witness_length": 40,
+            "edit_segments": 7,
+            "edits": [
+              {
+                "huacheng_start": 0,
+                "witness_start": 0,
+                "huacheng": "離",
+                "witness": "离"
+              },
+              {
+                "huacheng_start": 3,
+                "witness_start": 3,
+                "huacheng": "體",
+                "witness": "体"
+              },
+              {
+                "huacheng_start": 18,
+                "witness_start": 18,
+                "huacheng": "爐",
+                "witness": "炉"
+              },
+              {
+                "huacheng_start": 21,
+                "witness_start": 21,
+                "huacheng": "場",
+                "witness": "塲"
+              },
+              {
+                "huacheng_start": 25,
+                "witness_start": 25,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 26,
+                "witness_start": 27,
+                "huacheng": "",
+                "witness": "？〕〔"
+              },
+              {
+                "huacheng_start": 27,
+                "witness_start": 31,
+                "huacheng": "",
+                "witness": "？〕"
+              }
+            ]
+          }
+        },
+        "wenming_previous": {
+          "source": "MH-S-0004",
+          "start_locator": "61·12#1",
+          "end_locator": "61·12#36",
+          "raw": "離卦生體。主有南方之財。或有文書之喜。或有爐冶場之利。或因火姓人而得財。",
+          "body": "離卦生體。主有南方之財。或有文書之喜。或有爐冶場之利。或因火姓人而得財。",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 34,
+            "witness_length": 36,
+            "edit_segments": 8,
+            "edits": [
+              {
+                "huacheng_start": 4,
+                "witness_start": 4,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 10,
+                "witness_start": 11,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 16,
+                "witness_start": 18,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 20,
+                "witness_start": 23,
+                "huacheng": "坑",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 24,
+                "witness_start": 26,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 27,
+                "witness_start": 30,
+                "huacheng": "土",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 29,
+                "witness_start": 31,
+                "huacheng": "氏",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 34,
+                "witness_start": 35,
+                "huacheng": "",
+                "witness": "。"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "relation": "艮卦生體",
+      "huacheng": {
+        "raw": "艮卦生體主有東北方之財或有山田之喜或因山林田土得財或進宮音與帶土傍姓氏人之財",
+        "body": "艮卦生體主有東北方之財或有山田之喜或因山林田土得財或進宮音與帶土傍姓氏人之財",
+        "connector": null,
+        "closure": null
+      },
+      "witnesses": {
+        "guohui": {
+          "source": "MH-S-2418",
+          "start_locator": "37左·11#15",
+          "end_locator": "38右·1#12",
+          "raw": "艮卦生體主有東北方之財或有〔山？〕〔由？〕之喜或因山林田土得財或進宮音與帶土傍姓氏人之財",
+          "body": "艮卦生體主有東北方之財或有〔山？〕〔由？〕之喜或因山林田土得財或進宮音與帶土傍姓氏人之財",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 38,
+            "witness_length": 44,
+            "edit_segments": 2,
+            "edits": [
+              {
+                "huacheng_start": 13,
+                "witness_start": 13,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 14,
+                "witness_start": 15,
+                "huacheng": "田",
+                "witness": "？〕〔由？〕"
+              }
+            ]
+          }
+        },
+        "jiuzhou": {
+          "source": "MH-S-2416",
+          "start_locator": "37左·11#15",
+          "end_locator": "38右·1#12",
+          "raw": "艮卦生體主有東北方之財或有山〔由？〕之喜或因山林田土得財或進宮音與帶土傍姓氏人之財",
+          "body": "艮卦生體主有東北方之財或有山〔由？〕之喜或因山林田土得財或進宮音與帶土傍姓氏人之財",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 38,
+            "witness_length": 41,
+            "edit_segments": 1,
+            "edits": [
+              {
+                "huacheng_start": 14,
+                "witness_start": 14,
+                "huacheng": "田",
+                "witness": "〔由？〕"
+              }
+            ]
+          }
+        },
+        "keio": {
+          "source": "MH-S-0036",
+          "start_locator": "29右·8#1",
+          "end_locator": "29右·9#17",
+          "raw": "艮卦生体主有東〔北？〕方之財或有山田之喜或〔因？〕山林田土得財或進宮音与〔帶？〕土傍姓氏人之財",
+          "body": "艮卦生体主有東〔北？〕方之財或有山田之喜或〔因？〕山林田土得財或進宮音与〔帶？〕土傍姓氏人之財",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 38,
+            "witness_length": 47,
+            "edit_segments": 7,
+            "edits": [
+              {
+                "huacheng_start": 3,
+                "witness_start": 3,
+                "huacheng": "體",
+                "witness": "体"
+              },
+              {
+                "huacheng_start": 7,
+                "witness_start": 7,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 8,
+                "witness_start": 9,
+                "huacheng": "",
+                "witness": "？〕"
+              },
+              {
+                "huacheng_start": 18,
+                "witness_start": 21,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 19,
+                "witness_start": 23,
+                "huacheng": "",
+                "witness": "？〕"
+              },
+              {
+                "huacheng_start": 29,
+                "witness_start": 35,
+                "huacheng": "與",
+                "witness": "与〔"
+              },
+              {
+                "huacheng_start": 31,
+                "witness_start": 38,
+                "huacheng": "",
+                "witness": "？〕"
+              }
+            ]
+          }
+        },
+        "wenming_previous": {
+          "source": "MH-S-0004",
+          "start_locator": "62·1#1",
+          "end_locator": "62·2#8",
+          "raw": "艮卦生體。有東北方之財。或山田之喜。或因山林田土獲財。或宮音帶土人之財。物當安穩。事有終始。",
+          "body": "艮卦生體。有東北方之財。或山田之喜。或因山林田土獲財。或宮音帶土人之財。物當安穩。事有終始。",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 38,
+            "witness_length": 46,
+            "edit_segments": 10,
+            "edits": [
+              {
+                "huacheng_start": 4,
+                "witness_start": 4,
+                "huacheng": "主",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 11,
+                "witness_start": 11,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 12,
+                "witness_start": 13,
+                "huacheng": "有",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 17,
+                "witness_start": 17,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 23,
+                "witness_start": 24,
+                "huacheng": "得",
+                "witness": "獲"
+              },
+              {
+                "huacheng_start": 25,
+                "witness_start": 26,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 26,
+                "witness_start": 28,
+                "huacheng": "進",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 29,
+                "witness_start": 30,
+                "huacheng": "與",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 32,
+                "witness_start": 32,
+                "huacheng": "傍姓氏",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 38,
+                "witness_start": 35,
+                "huacheng": "",
+                "witness": "。物當安穩。事有終始。"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "relation": "兌卦生體",
+      "huacheng": {
+        "raw": "兌卦生體主有西方之財或有喜悅之事或進飲食之物或五金貨利之流",
+        "body": "兌卦生體主有西方之財或有喜悅之事或進飲食之物或五金貨利之流",
+        "connector": null,
+        "closure": null
+      },
+      "witnesses": {
+        "guohui": {
+          "source": "MH-S-2418",
+          "start_locator": "38右·2#1",
+          "end_locator": "38右·4#15",
+          "raw": "兌卦生體主有西方之財或有喜悦之事或進飲食之物或五金貨利之流又看全卦中有尅體者是何卦尅體如",
+          "body": "兌卦生體主有西方之財或有喜悦之事或進飲食之物或五金貨利之流",
+          "connector": "又看全卦中有尅體者是何卦尅體如",
+          "closure": null,
+          "diff": {
+            "huacheng_length": 29,
+            "witness_length": 29,
+            "edit_segments": 1,
+            "edits": [
+              {
+                "huacheng_start": 13,
+                "witness_start": 13,
+                "huacheng": "悅",
+                "witness": "悦"
+              }
+            ]
+          }
+        },
+        "jiuzhou": {
+          "source": "MH-S-2416",
+          "start_locator": "38右·2#1",
+          "end_locator": "38右·4#15",
+          "raw": "兌卦生體主有西方之財或有喜悦之事或進飲食之物或五金貨利之流又看全卦中有尅體者是何卦尅體如",
+          "body": "兌卦生體主有西方之財或有喜悦之事或進飲食之物或五金貨利之流",
+          "connector": "又看全卦中有尅體者是何卦尅體如",
+          "closure": null,
+          "diff": {
+            "huacheng_length": 29,
+            "witness_length": 29,
+            "edit_segments": 1,
+            "edits": [
+              {
+                "huacheng_start": 13,
+                "witness_start": 13,
+                "huacheng": "悅",
+                "witness": "悦"
+              }
+            ]
+          }
+        },
+        "keio": {
+          "source": "MH-S-0036",
+          "start_locator": "29右·10#1",
+          "end_locator": "29左·2#15",
+          "raw": "兌卦生体主有西方之財或有喜悦之事或進飲食之物或五金貨利之流又看全卦中有尅体者是何卦克体如",
+          "body": "兌卦生体主有西方之財或有喜悦之事或進飲食之物或五金貨利之流",
+          "connector": "又看全卦中有尅体者是何卦克体如",
+          "closure": null,
+          "diff": {
+            "huacheng_length": 29,
+            "witness_length": 29,
+            "edit_segments": 2,
+            "edits": [
+              {
+                "huacheng_start": 3,
+                "witness_start": 3,
+                "huacheng": "體",
+                "witness": "体"
+              },
+              {
+                "huacheng_start": 13,
+                "witness_start": 13,
+                "huacheng": "悅",
+                "witness": "悦"
+              }
+            ]
+          }
+        },
+        "wenming_previous": {
+          "source": "MH-S-0004",
+          "start_locator": "62·3#1",
+          "end_locator": "62·5#18",
+          "raw": "兌卦生體。有西方之財。或喜悅事。或食物金玉貨利之源。或商音之人。或市口之人欣逢。或主賓之樂。或朋友講習之喜。又看卦中。有尅體之卦者。看是何卦。如",
+          "body": "兌卦生體。有西方之財。或喜悅事。或食物金玉貨利之源。或商音之人。或市口之人欣逢。或主賓之樂。或朋友講習之喜。",
+          "connector": "又看卦中。有尅體之卦者。看是何卦。如",
+          "closure": null,
+          "diff": {
+            "huacheng_length": 29,
+            "witness_length": 54,
+            "edit_segments": 10,
+            "edits": [
+              {
+                "huacheng_start": 4,
+                "witness_start": 4,
+                "huacheng": "主",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 10,
+                "witness_start": 10,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 11,
+                "witness_start": 12,
+                "huacheng": "有",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 14,
+                "witness_start": 14,
+                "huacheng": "之",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 16,
+                "witness_start": 15,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 17,
+                "witness_start": 17,
+                "huacheng": "進飲",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 20,
+                "witness_start": 18,
+                "huacheng": "之",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 22,
+                "witness_start": 19,
+                "huacheng": "或五",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 25,
+                "witness_start": 20,
+                "huacheng": "",
+                "witness": "玉"
+              },
+              {
+                "huacheng_start": 28,
+                "witness_start": 24,
+                "huacheng": "流",
+                "witness": "源。或商音之人。或市口之人欣逢。或主賓之樂。或朋友講習之喜。"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "relation": "乾卦尅體",
+      "huacheng": {
+        "raw": "乾卦尅體主有官事之憂或有門戶之憂或財寶之失或有金穀之損或見怒於尊長或得罪於貴人",
+        "body": "乾卦尅體主有官事之憂或有門戶之憂或財寶之失或有金穀之損或見怒於尊長或得罪於貴人",
+        "connector": null,
+        "closure": null
+      },
+      "witnesses": {
+        "guohui": {
+          "source": "MH-S-2418",
+          "start_locator": "38右·4#16",
+          "end_locator": "38右·6#13",
+          "raw": "乾卦剋體主有官事之憂或有門户之憂或財寶之失或金穀之損或見怒於尊長或得罪於貴人",
+          "body": "乾卦剋體主有官事之憂或有門户之憂或財寶之失或金穀之損或見怒於尊長或得罪於貴人",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 39,
+            "witness_length": 38,
+            "edit_segments": 3,
+            "edits": [
+              {
+                "huacheng_start": 2,
+                "witness_start": 2,
+                "huacheng": "尅",
+                "witness": "剋"
+              },
+              {
+                "huacheng_start": 13,
+                "witness_start": 13,
+                "huacheng": "戶",
+                "witness": "户"
+              },
+              {
+                "huacheng_start": 22,
+                "witness_start": 22,
+                "huacheng": "有",
+                "witness": ""
+              }
+            ]
+          }
+        },
+        "jiuzhou": {
+          "source": "MH-S-2416",
+          "start_locator": "38右·4#16",
+          "end_locator": "38右·6#13",
+          "raw": "乾卦剋體主有官事之憂或有門户之憂或財寶之失或金穀之損或見怒於尊長或得罪於貴人",
+          "body": "乾卦剋體主有官事之憂或有門户之憂或財寶之失或金穀之損或見怒於尊長或得罪於貴人",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 39,
+            "witness_length": 38,
+            "edit_segments": 3,
+            "edits": [
+              {
+                "huacheng_start": 2,
+                "witness_start": 2,
+                "huacheng": "尅",
+                "witness": "剋"
+              },
+              {
+                "huacheng_start": 13,
+                "witness_start": 13,
+                "huacheng": "戶",
+                "witness": "户"
+              },
+              {
+                "huacheng_start": 22,
+                "witness_start": 22,
+                "huacheng": "有",
+                "witness": ""
+              }
+            ]
+          }
+        },
+        "keio": {
+          "source": "MH-S-0036",
+          "start_locator": "29左·2#16",
+          "end_locator": "29左·4#4",
+          "raw": "乾卦克体有官事之憂或有门户之憂或財宝之失或金穀之損或見怒於尊長或得罪於貴人",
+          "body": "乾卦克体有官事之憂或有门户之憂或財宝之失或金穀之損或見怒於尊長或得罪於貴人",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 39,
+            "witness_length": 37,
+            "edit_segments": 4,
+            "edits": [
+              {
+                "huacheng_start": 2,
+                "witness_start": 2,
+                "huacheng": "尅體主",
+                "witness": "克体"
+              },
+              {
+                "huacheng_start": 12,
+                "witness_start": 11,
+                "huacheng": "門戶",
+                "witness": "门户"
+              },
+              {
+                "huacheng_start": 18,
+                "witness_start": 17,
+                "huacheng": "寶",
+                "witness": "宝"
+              },
+              {
+                "huacheng_start": 22,
+                "witness_start": 21,
+                "huacheng": "有",
+                "witness": ""
+              }
+            ]
+          }
+        },
+        "wenming_previous": {
+          "source": "MH-S-0004",
+          "start_locator": "62·6#1",
+          "end_locator": "62·7#7",
+          "raw": "乾卦尅體。主有公事之擾。或門戶之擾。或有財寶之失。或於金穀有損。或有怒於尊長。或得罪於貴人。",
+          "body": "乾卦尅體。主有公事之擾。或門戶之擾。或有財寶之失。或於金穀有損。或有怒於尊長。或得罪於貴人。",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 39,
+            "witness_length": 46,
+            "edit_segments": 13,
+            "edits": [
+              {
+                "huacheng_start": 4,
+                "witness_start": 4,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 6,
+                "witness_start": 7,
+                "huacheng": "官",
+                "witness": "公"
+              },
+              {
+                "huacheng_start": 9,
+                "witness_start": 10,
+                "huacheng": "憂",
+                "witness": "擾。"
+              },
+              {
+                "huacheng_start": 11,
+                "witness_start": 13,
+                "huacheng": "有",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 15,
+                "witness_start": 16,
+                "huacheng": "憂",
+                "witness": "擾。"
+              },
+              {
+                "huacheng_start": 17,
+                "witness_start": 19,
+                "huacheng": "",
+                "witness": "有"
+              },
+              {
+                "huacheng_start": 21,
+                "witness_start": 24,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 22,
+                "witness_start": 26,
+                "huacheng": "有",
+                "witness": "於"
+              },
+              {
+                "huacheng_start": 25,
+                "witness_start": 29,
+                "huacheng": "之",
+                "witness": "有"
+              },
+              {
+                "huacheng_start": 27,
+                "witness_start": 31,
+                "huacheng": "",
+                "witness": "。"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "relation": "坤卦尅體",
+      "huacheng": {
+        "raw": "坤卦尅體主有田土之憂或於田土上有損或有小人之害或有陰人之侵或失布帛之財或喪穀粟之利",
+        "body": "坤卦尅體主有田土之憂或於田土上有損或有小人之害或有陰人之侵或失布帛之財或喪穀粟之利",
+        "connector": null,
+        "closure": null
+      },
+      "witnesses": {
+        "guohui": {
+          "source": "MH-S-2418",
+          "start_locator": "38右·7#1",
+          "end_locator": "38右·9#1",
+          "raw": "坤卦尅體主有田土之憂或於田土上有損或有小人之害或有陰人之侵或失布帛之財或喪穀粟之利",
+          "body": "坤卦尅體主有田土之憂或於田土上有損或有小人之害或有陰人之侵或失布帛之財或喪穀粟之利",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 41,
+            "witness_length": 41,
+            "edit_segments": 0,
+            "edits": []
+          }
+        },
+        "jiuzhou": {
+          "source": "MH-S-2416",
+          "start_locator": "38右·7#1",
+          "end_locator": "38右·9#1",
+          "raw": "坤卦尅體主有田土之憂或於田土上有損或有小人之害或有陰人之侵或失布帛之財或喪穀粟之利",
+          "body": "坤卦尅體主有田土之憂或於田土上有損或有小人之害或有陰人之侵或失布帛之財或喪穀粟之利",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 41,
+            "witness_length": 41,
+            "edit_segments": 0,
+            "edits": []
+          }
+        },
+        "keio": {
+          "source": "MH-S-0036",
+          "start_locator": "29左·4#5",
+          "end_locator": "29左·5#23",
+          "raw": "坤卦克体主有田土之憂或於田土上有損或有小人之害或有陰人之侵或失布之財或喪穀〔栗？〕之利",
+          "body": "坤卦克体主有田土之憂或於田土上有損或有小人之害或有陰人之侵或失布之財或喪穀〔栗？〕之利",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 41,
+            "witness_length": 43,
+            "edit_segments": 3,
+            "edits": [
+              {
+                "huacheng_start": 2,
+                "witness_start": 2,
+                "huacheng": "尅體",
+                "witness": "克体"
+              },
+              {
+                "huacheng_start": 32,
+                "witness_start": 32,
+                "huacheng": "帛",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 38,
+                "witness_start": 37,
+                "huacheng": "粟",
+                "witness": "〔栗？〕"
+              }
+            ]
+          }
+        },
+        "wenming_previous": {
+          "source": "MH-S-0004",
+          "start_locator": "62·8#1",
+          "end_locator": "62·9#9",
+          "raw": "坤卦尅體。主有田土之擾。或於田土有損。或有小人之害。或有陰人之侵。或失布帛之財。或喪穀粟之利。",
+          "body": "坤卦尅體。主有田土之擾。或於田土有損。或有小人之害。或有陰人之侵。或失布帛之財。或喪穀粟之利。",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 41,
+            "witness_length": 47,
+            "edit_segments": 8,
+            "edits": [
+              {
+                "huacheng_start": 4,
+                "witness_start": 4,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 9,
+                "witness_start": 10,
+                "huacheng": "憂",
+                "witness": "擾。"
+              },
+              {
+                "huacheng_start": 14,
+                "witness_start": 16,
+                "huacheng": "上",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 17,
+                "witness_start": 18,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 23,
+                "witness_start": 25,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 29,
+                "witness_start": 32,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 35,
+                "witness_start": 39,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 41,
+                "witness_start": 46,
+                "huacheng": "",
+                "witness": "。"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "relation": "震卦尅體",
+      "huacheng": {
+        "raw": "震卦尅體主有虛驚常多恐懼或身心不能安靜或家宅聞見妖災或有草木之人相侵或於山林上有損",
+        "body": "震卦尅體主有虛驚常多恐懼或身心不能安靜或家宅聞見妖災或有草木之人相侵或於山林上有損",
+        "connector": null,
+        "closure": null
+      },
+      "witnesses": {
+        "guohui": {
+          "source": "MH-S-2418",
+          "start_locator": "38右·10#1",
+          "end_locator": "38右·12#1",
+          "raw": "震卦尅體主有虛驚常多恐懼或身心不能安靜或家宅聞見妖灾或有草木之人相侵或於山林上有損",
+          "body": "震卦尅體主有虛驚常多恐懼或身心不能安靜或家宅聞見妖灾或有草木之人相侵或於山林上有損",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 41,
+            "witness_length": 41,
+            "edit_segments": 1,
+            "edits": [
+              {
+                "huacheng_start": 25,
+                "witness_start": 25,
+                "huacheng": "災",
+                "witness": "灾"
+              }
+            ]
+          }
+        },
+        "jiuzhou": {
+          "source": "MH-S-2416",
+          "start_locator": "38右·10#1",
+          "end_locator": "38右·12#1",
+          "raw": "震卦尅體主有虛驚常多恐懼或身心不能安靜或家宅聞見妖灾或有草木之人相侵或於山林上有損",
+          "body": "震卦尅體主有虛驚常多恐懼或身心不能安靜或家宅聞見妖灾或有草木之人相侵或於山林上有損",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 41,
+            "witness_length": 41,
+            "edit_segments": 1,
+            "edits": [
+              {
+                "huacheng_start": 25,
+                "witness_start": 25,
+                "huacheng": "災",
+                "witness": "灾"
+              }
+            ]
+          }
+        },
+        "keio": {
+          "source": "MH-S-0036",
+          "start_locator": "29左·6#1",
+          "end_locator": "29左·7#19",
+          "raw": "震卦尅体主有虚驚常多恐懼或身心不〔自？〕安静或家宅〔間？〕見妖灾或有草木姓氏之人相侵或於山林上有損",
+          "body": "震卦尅体主有虚驚常多恐懼或身心不〔自？〕安静或家宅〔間？〕見妖灾或有草木姓氏之人相侵或於山林上有損",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 41,
+            "witness_length": 49,
+            "edit_segments": 7,
+            "edits": [
+              {
+                "huacheng_start": 3,
+                "witness_start": 3,
+                "huacheng": "體",
+                "witness": "体"
+              },
+              {
+                "huacheng_start": 6,
+                "witness_start": 6,
+                "huacheng": "虛",
+                "witness": "虚"
+              },
+              {
+                "huacheng_start": 16,
+                "witness_start": 16,
+                "huacheng": "能",
+                "witness": "〔自？〕"
+              },
+              {
+                "huacheng_start": 18,
+                "witness_start": 21,
+                "huacheng": "靜",
+                "witness": "静"
+              },
+              {
+                "huacheng_start": 22,
+                "witness_start": 25,
+                "huacheng": "聞",
+                "witness": "〔間？〕"
+              },
+              {
+                "huacheng_start": 25,
+                "witness_start": 31,
+                "huacheng": "災",
+                "witness": "灾"
+              },
+              {
+                "huacheng_start": 30,
+                "witness_start": 36,
+                "huacheng": "",
+                "witness": "姓氏"
+              }
+            ]
+          }
+        },
+        "wenming_previous": {
+          "source": "MH-S-0004",
+          "start_locator": "62·10#1",
+          "end_locator": "62·11#10",
+          "raw": "震卦尅體。主有虛驚。常多恐懼。或身心不能安靜。或家宅見妖災。或草木姓氏之人相侵。或於山林有所失。",
+          "body": "震卦尅體。主有虛驚。常多恐懼。或身心不能安靜。或家宅見妖災。或草木姓氏之人相侵。或於山林有所失。",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 41,
+            "witness_length": 48,
+            "edit_segments": 11,
+            "edits": [
+              {
+                "huacheng_start": 4,
+                "witness_start": 4,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 8,
+                "witness_start": 9,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 12,
+                "witness_start": 14,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 19,
+                "witness_start": 22,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 22,
+                "witness_start": 26,
+                "huacheng": "聞",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 26,
+                "witness_start": 29,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 27,
+                "witness_start": 31,
+                "huacheng": "有",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 30,
+                "witness_start": 33,
+                "huacheng": "",
+                "witness": "姓氏"
+              },
+              {
+                "huacheng_start": 34,
+                "witness_start": 39,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 38,
+                "witness_start": 44,
+                "huacheng": "上",
+                "witness": ""
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "relation": "巽卦尅體",
+      "huacheng": {
+        "raw": "巽卦尅體亦主草木姓氏人相害或於山林墳墓上生憂謀事則忌東南方處家則防陰人小厄",
+        "body": "巽卦尅體亦主草木姓氏人相害或於山林墳墓上生憂謀事則忌東南方處家則防陰人小厄",
+        "connector": null,
+        "closure": null
+      },
+      "witnesses": {
+        "guohui": {
+          "source": "MH-S-2418",
+          "start_locator": "38左·1#1",
+          "end_locator": "38左·2#17",
+          "raw": "巽卦尅體亦主草木姓氏人相害或於山林墳墓上生憂謀事則忌東南方處家則防陰人小厄",
+          "body": "巽卦尅體亦主草木姓氏人相害或於山林墳墓上生憂謀事則忌東南方處家則防陰人小厄",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 37,
+            "witness_length": 37,
+            "edit_segments": 0,
+            "edits": []
+          }
+        },
+        "jiuzhou": {
+          "source": "MH-S-2416",
+          "start_locator": "38左·1#1",
+          "end_locator": "38左·2#17",
+          "raw": "巽卦尅體亦主草木姓氏人相害或於山林墳墓上生憂謀事則忌東南方處家則防陰人小厄",
+          "body": "巽卦尅體亦主草木姓氏人相害或於山林墳墓上生憂謀事則忌東南方處家則防陰人小厄",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 37,
+            "witness_length": 37,
+            "edit_segments": 0,
+            "edits": []
+          }
+        },
+        "keio": {
+          "source": "MH-S-0036",
+          "start_locator": "29左·7#20",
+          "end_locator": "29左·9#8",
+          "raw": "巽卦克体亦主草木姓氏人相害或於山林墓上生憂謀事則忌東南方処家則防陰人心厄",
+          "body": "巽卦克体亦主草木姓氏人相害或於山林墓上生憂謀事則忌東南方処家則防陰人心厄",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 37,
+            "witness_length": 36,
+            "edit_segments": 4,
+            "edits": [
+              {
+                "huacheng_start": 2,
+                "witness_start": 2,
+                "huacheng": "尅體",
+                "witness": "克体"
+              },
+              {
+                "huacheng_start": 17,
+                "witness_start": 17,
+                "huacheng": "墳",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 29,
+                "witness_start": 28,
+                "huacheng": "處",
+                "witness": "処"
+              },
+              {
+                "huacheng_start": 35,
+                "witness_start": 34,
+                "huacheng": "小",
+                "witness": "心"
+              }
+            ]
+          }
+        },
+        "wenming_previous": {
+          "source": "MH-S-0004",
+          "start_locator": "62·12#1",
+          "end_locator": "63·1#3",
+          "raw": "巽卦尅體。亦有草木姓人相害。或於山林上生憂。謀事。乃南方之人。處家。忌陰人小口之厄。",
+          "body": "巽卦尅體。亦有草木姓人相害。或於山林上生憂。謀事。乃南方之人。處家。忌陰人小口之厄。",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 37,
+            "witness_length": 42,
+            "edit_segments": 11,
+            "edits": [
+              {
+                "huacheng_start": 4,
+                "witness_start": 4,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 5,
+                "witness_start": 6,
+                "huacheng": "主",
+                "witness": "有"
+              },
+              {
+                "huacheng_start": 9,
+                "witness_start": 10,
+                "huacheng": "氏",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 13,
+                "witness_start": 13,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 17,
+                "witness_start": 18,
+                "huacheng": "墳墓",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 22,
+                "witness_start": 21,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 24,
+                "witness_start": 24,
+                "huacheng": "則忌東",
+                "witness": "。乃"
+              },
+              {
+                "huacheng_start": 29,
+                "witness_start": 28,
+                "huacheng": "",
+                "witness": "之人。"
+              },
+              {
+                "huacheng_start": 31,
+                "witness_start": 33,
+                "huacheng": "則防",
+                "witness": "。忌"
+              },
+              {
+                "huacheng_start": 36,
+                "witness_start": 38,
+                "huacheng": "",
+                "witness": "口之"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "relation": "坎卦尅體",
+      "huacheng": {
+        "raw": "坎卦尅體主有險陷之事或防盜寇之憂或失意於水邊或生災於酒後或有點水姓氏人相害或居北方之人相殃",
+        "body": "坎卦尅體主有險陷之事或防盜寇之憂或失意於水邊或生災於酒後或有點水姓氏人相害或居北方之人相殃",
+        "connector": null,
+        "closure": null
+      },
+      "witnesses": {
+        "guohui": {
+          "source": "MH-S-2418",
+          "start_locator": "38左·3#1",
+          "end_locator": "38左·5#5",
+          "raw": "坎卦尅体主有險陷之事或防盗寇之憂或失意於水邊或生〔灾？〕於酒後或有點水姓氏人相害或為北方之人相殃",
+          "body": "坎卦尅体主有險陷之事或防盗寇之憂或失意於水邊或生〔灾？〕於酒後或有點水姓氏人相害或為北方之人相殃",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 45,
+            "witness_length": 48,
+            "edit_segments": 4,
+            "edits": [
+              {
+                "huacheng_start": 3,
+                "witness_start": 3,
+                "huacheng": "體",
+                "witness": "体"
+              },
+              {
+                "huacheng_start": 12,
+                "witness_start": 12,
+                "huacheng": "盜",
+                "witness": "盗"
+              },
+              {
+                "huacheng_start": 24,
+                "witness_start": 24,
+                "huacheng": "災",
+                "witness": "〔灾？〕"
+              },
+              {
+                "huacheng_start": 38,
+                "witness_start": 41,
+                "huacheng": "居",
+                "witness": "為"
+              }
+            ]
+          }
+        },
+        "jiuzhou": {
+          "source": "MH-S-2416",
+          "start_locator": "38左·3#1",
+          "end_locator": "38左·5#5",
+          "raw": "坎卦尅体主有險陷之事或防盗寇之憂或失意於水邊或生〔灾？〕於酒後或有點水姓氏人相害或為北方之人相殃",
+          "body": "坎卦尅体主有險陷之事或防盗寇之憂或失意於水邊或生〔灾？〕於酒後或有點水姓氏人相害或為北方之人相殃",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 45,
+            "witness_length": 48,
+            "edit_segments": 4,
+            "edits": [
+              {
+                "huacheng_start": 3,
+                "witness_start": 3,
+                "huacheng": "體",
+                "witness": "体"
+              },
+              {
+                "huacheng_start": 12,
+                "witness_start": 12,
+                "huacheng": "盜",
+                "witness": "盗"
+              },
+              {
+                "huacheng_start": 24,
+                "witness_start": 24,
+                "huacheng": "災",
+                "witness": "〔灾？〕"
+              },
+              {
+                "huacheng_start": 38,
+                "witness_start": 41,
+                "huacheng": "居",
+                "witness": "為"
+              }
+            ]
+          }
+        },
+        "keio": {
+          "source": "MH-S-0036",
+          "start_locator": "29左·9#9",
+          "end_locator": "30右·1#6",
+          "raw": "坎卦克体主有險陷之事或防盗冦之憂或失意於水辺或生灾於酒後或有点水姓氏人相害或居〔北？〕方之",
+          "body": "坎卦克体主有險陷之事或防盗冦之憂或失意於水辺或生灾於酒後或有点水姓氏人相害或居〔北？〕方之",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 45,
+            "witness_length": 45,
+            "edit_segments": 8,
+            "edits": [
+              {
+                "huacheng_start": 2,
+                "witness_start": 2,
+                "huacheng": "尅體",
+                "witness": "克体"
+              },
+              {
+                "huacheng_start": 12,
+                "witness_start": 12,
+                "huacheng": "盜寇",
+                "witness": "盗冦"
+              },
+              {
+                "huacheng_start": 21,
+                "witness_start": 21,
+                "huacheng": "邊",
+                "witness": "辺"
+              },
+              {
+                "huacheng_start": 24,
+                "witness_start": 24,
+                "huacheng": "災",
+                "witness": "灾"
+              },
+              {
+                "huacheng_start": 30,
+                "witness_start": 30,
+                "huacheng": "點",
+                "witness": "点"
+              },
+              {
+                "huacheng_start": 39,
+                "witness_start": 39,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 40,
+                "witness_start": 41,
+                "huacheng": "",
+                "witness": "？〕"
+              },
+              {
+                "huacheng_start": 42,
+                "witness_start": 45,
+                "huacheng": "人相殃",
+                "witness": ""
+              }
+            ]
+          }
+        },
+        "wenming_previous": {
+          "source": "MH-S-0004",
+          "start_locator": "63·2#1",
+          "end_locator": "63·3#9",
+          "raw": "坎卦尅體。主有陰陷之事。或寇盜之憂。或失意於水邊人。或生災於酒後。或點水人相害。或北方人見殃。",
+          "body": "坎卦尅體。主有陰陷之事。或寇盜之憂。或失意於水邊人。或生災於酒後。或點水人相害。或北方人見殃。",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 45,
+            "witness_length": 47,
+            "edit_segments": 15,
+            "edits": [
+              {
+                "huacheng_start": 4,
+                "witness_start": 4,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 6,
+                "witness_start": 7,
+                "huacheng": "險",
+                "witness": "陰"
+              },
+              {
+                "huacheng_start": 10,
+                "witness_start": 11,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 11,
+                "witness_start": 13,
+                "huacheng": "防盜",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 14,
+                "witness_start": 14,
+                "huacheng": "",
+                "witness": "盜"
+              },
+              {
+                "huacheng_start": 16,
+                "witness_start": 17,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 22,
+                "witness_start": 24,
+                "huacheng": "",
+                "witness": "人。"
+              },
+              {
+                "huacheng_start": 28,
+                "witness_start": 32,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 29,
+                "witness_start": 34,
+                "huacheng": "有",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 32,
+                "witness_start": 36,
+                "huacheng": "姓氏",
+                "witness": ""
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "relation": "離卦尅體",
+      "huacheng": {
+        "raw": "離卦尅體主有文書之憂或失火燭之驚或有南方之憂或火土姓人之相害",
+        "body": "離卦尅體主有文書之憂或失火燭之驚或有南方之憂或火土姓人之相害",
+        "connector": null,
+        "closure": null
+      },
+      "witnesses": {
+        "guohui": {
+          "source": "MH-S-2418",
+          "start_locator": "38左·6#1",
+          "end_locator": "38左·7#12",
+          "raw": "离卦尅体主有文書之憂或失火燭之驚或有南方之憂或火土〔人？〕之相害",
+          "body": "离卦尅体主有文書之憂或失火燭之驚或有南方之憂或火土〔人？〕之相害",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 30,
+            "witness_length": 32,
+            "edit_segments": 4,
+            "edits": [
+              {
+                "huacheng_start": 0,
+                "witness_start": 0,
+                "huacheng": "離",
+                "witness": "离"
+              },
+              {
+                "huacheng_start": 3,
+                "witness_start": 3,
+                "huacheng": "體",
+                "witness": "体"
+              },
+              {
+                "huacheng_start": 25,
+                "witness_start": 25,
+                "huacheng": "姓",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 27,
+                "witness_start": 27,
+                "huacheng": "",
+                "witness": "？〕"
+              }
+            ]
+          }
+        },
+        "jiuzhou": {
+          "source": "MH-S-2416",
+          "start_locator": "38左·6#1",
+          "end_locator": "38左·7#9",
+          "raw": "离卦尅体主有文書之憂或失火燭之驚或有南方之憂或火土人之相害",
+          "body": "离卦尅体主有文書之憂或失火燭之驚或有南方之憂或火土人之相害",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 30,
+            "witness_length": 29,
+            "edit_segments": 3,
+            "edits": [
+              {
+                "huacheng_start": 0,
+                "witness_start": 0,
+                "huacheng": "離",
+                "witness": "离"
+              },
+              {
+                "huacheng_start": 3,
+                "witness_start": 3,
+                "huacheng": "體",
+                "witness": "体"
+              },
+              {
+                "huacheng_start": 25,
+                "witness_start": 25,
+                "huacheng": "姓",
+                "witness": ""
+              }
+            ]
+          }
+        },
+        "keio": {
+          "source": "MH-S-0036",
+          "start_locator": "30右·1#7",
+          "end_locator": "30右·2#13",
+          "raw": "人相殃离卦克体主有文〔書？〕之憂或失〔火？〕燭之驚或有南方之憂或〔火？〕土姓人",
+          "body": "人相殃离卦克体主有文〔書？〕之憂或失〔火？〕燭之驚或有南方之憂或〔火？〕土姓人",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 30,
+            "witness_length": 39,
+            "edit_segments": 9,
+            "edits": [
+              {
+                "huacheng_start": 0,
+                "witness_start": 0,
+                "huacheng": "離",
+                "witness": "人相殃离"
+              },
+              {
+                "huacheng_start": 2,
+                "witness_start": 5,
+                "huacheng": "尅體",
+                "witness": "克体"
+              },
+              {
+                "huacheng_start": 7,
+                "witness_start": 10,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 8,
+                "witness_start": 12,
+                "huacheng": "",
+                "witness": "？〕"
+              },
+              {
+                "huacheng_start": 12,
+                "witness_start": 18,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 13,
+                "witness_start": 20,
+                "huacheng": "",
+                "witness": "？〕"
+              },
+              {
+                "huacheng_start": 23,
+                "witness_start": 32,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 24,
+                "witness_start": 34,
+                "huacheng": "",
+                "witness": "？〕"
+              },
+              {
+                "huacheng_start": 27,
+                "witness_start": 39,
+                "huacheng": "之相害",
+                "witness": ""
+              }
+            ]
+          }
+        },
+        "wenming_previous": {
+          "source": "MH-S-0004",
+          "start_locator": "63·4#1",
+          "end_locator": "63·4#30",
+          "raw": "離卦尅體。主文書之擾。或失火之驚。或有南方之憂。或火人相害。",
+          "body": "離卦尅體。主文書之擾。或失火之驚。或有南方之憂。或火人相害。",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 30,
+            "witness_length": 30,
+            "edit_segments": 9,
+            "edits": [
+              {
+                "huacheng_start": 4,
+                "witness_start": 4,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 5,
+                "witness_start": 6,
+                "huacheng": "有",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 9,
+                "witness_start": 9,
+                "huacheng": "憂",
+                "witness": "擾。"
+              },
+              {
+                "huacheng_start": 13,
+                "witness_start": 14,
+                "huacheng": "燭",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 16,
+                "witness_start": 16,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 22,
+                "witness_start": 23,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 24,
+                "witness_start": 26,
+                "huacheng": "土姓",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 27,
+                "witness_start": 27,
+                "huacheng": "之",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 30,
+                "witness_start": 29,
+                "huacheng": "",
+                "witness": "。"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "relation": "艮卦尅體",
+      "huacheng": {
+        "raw": "艮卦尅體諸事多迍百謀有阻或有山林田土之失或因山林田土之憂忌帶土人之相侵欺防東北方之禍害",
+        "body": "艮卦尅體諸事多迍百謀有阻或有山林田土之失或因山林田土之憂忌帶土人之相侵欺防東北方之禍害",
+        "connector": null,
+        "closure": null
+      },
+      "witnesses": {
+        "guohui": {
+          "source": "MH-S-2418",
+          "start_locator": "38左·8#1",
+          "end_locator": "38左·10#3",
+          "raw": "艮卦尅体諸事多迍百謀有阻或有山林田土之失或因山林田土之憂忌帶土人之相侵欺防東北方之禍害",
+          "body": "艮卦尅体諸事多迍百謀有阻或有山林田土之失或因山林田土之憂忌帶土人之相侵欺防東北方之禍害",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 43,
+            "witness_length": 43,
+            "edit_segments": 1,
+            "edits": [
+              {
+                "huacheng_start": 3,
+                "witness_start": 3,
+                "huacheng": "體",
+                "witness": "体"
+              }
+            ]
+          }
+        },
+        "jiuzhou": {
+          "source": "MH-S-2416",
+          "start_locator": "38左·8#1",
+          "end_locator": "38左·10#3",
+          "raw": "艮卦尅体諸事多迍百謀有阻或有山林田土之失或因山林田土之憂忌帶土人之相侵欺防東北方之禍害",
+          "body": "艮卦尅体諸事多迍百謀有阻或有山林田土之失或因山林田土之憂忌帶土人之相侵欺防東北方之禍害",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 43,
+            "witness_length": 43,
+            "edit_segments": 1,
+            "edits": [
+              {
+                "huacheng_start": 3,
+                "witness_start": 3,
+                "huacheng": "體",
+                "witness": "体"
+              }
+            ]
+          }
+        },
+        "keio": {
+          "source": "MH-S-0036",
+          "start_locator": "30右·2#14",
+          "end_locator": "30右·4#12",
+          "raw": "之相害艮卦克体諸事多〔比？〕百謀有阻或有山林田土之失或〔因？〕山林田土之憂忌〔帶？〕土人之相侵欺防東〔北？〕方之禍害",
+          "body": "之相害艮卦克体諸事多〔比？〕百謀有阻或有山林田土之失或〔因？〕山林田土之憂忌〔帶？〕土人之相侵欺防東〔北？〕方之禍害",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 43,
+            "witness_length": 58,
+            "edit_segments": 9,
+            "edits": [
+              {
+                "huacheng_start": 0,
+                "witness_start": 0,
+                "huacheng": "",
+                "witness": "之相害"
+              },
+              {
+                "huacheng_start": 2,
+                "witness_start": 5,
+                "huacheng": "尅體",
+                "witness": "克体"
+              },
+              {
+                "huacheng_start": 7,
+                "witness_start": 10,
+                "huacheng": "迍",
+                "witness": "〔比？〕"
+              },
+              {
+                "huacheng_start": 21,
+                "witness_start": 27,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 22,
+                "witness_start": 29,
+                "huacheng": "",
+                "witness": "？〕"
+              },
+              {
+                "huacheng_start": 29,
+                "witness_start": 38,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 30,
+                "witness_start": 40,
+                "huacheng": "",
+                "witness": "？〕"
+              },
+              {
+                "huacheng_start": 38,
+                "witness_start": 50,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 39,
+                "witness_start": 52,
+                "huacheng": "",
+                "witness": "？〕"
+              }
+            ]
+          }
+        },
+        "wenming_previous": {
+          "source": "MH-S-0004",
+          "start_locator": "63·5#1",
+          "end_locator": "63·6#9",
+          "raw": "艮卦尅體。諸事多迍。百謀中阻。或有山林田土之失。或帶土人相侵。防東北方之禍害。或憂墳墓不甚安穩。",
+          "body": "艮卦尅體。諸事多迍。百謀中阻。或有山林田土之失。或帶土人相侵。防東北方之禍害。或憂墳墓不甚安穩。",
+          "connector": null,
+          "closure": null,
+          "diff": {
+            "huacheng_length": 43,
+            "witness_length": 48,
+            "edit_segments": 9,
+            "edits": [
+              {
+                "huacheng_start": 4,
+                "witness_start": 4,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 8,
+                "witness_start": 9,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 10,
+                "witness_start": 12,
+                "huacheng": "有",
+                "witness": "中"
+              },
+              {
+                "huacheng_start": 12,
+                "witness_start": 14,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 20,
+                "witness_start": 23,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 21,
+                "witness_start": 25,
+                "huacheng": "因山林田土之憂忌",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 32,
+                "witness_start": 28,
+                "huacheng": "之",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 35,
+                "witness_start": 30,
+                "huacheng": "欺",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 43,
+                "witness_start": 38,
+                "huacheng": "",
+                "witness": "。或憂墳墓不甚安穩。"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "relation": "兌卦尅體",
+      "huacheng": {
+        "raw": "兌卦尅體不利西方主口舌之紛紜或帶口傍姓字人之侵侮或有毀折之患或因飲食之憂；末句接「如生尅之卦氣不逢，止須以本卦而斷」",
+        "body": "兌卦尅體不利西方主口舌之紛紜或帶口傍姓字人之侵侮或有毀折之患或因飲食之憂；末句接「如生尅之卦氣不逢，止須以本卦而斷」",
+        "connector": null,
+        "closure": null
+      },
+      "witnesses": {
+        "guohui": {
+          "source": "MH-S-2418",
+          "start_locator": "38左·11#1",
+          "end_locator": "39右·1#14",
+          "raw": "兌卦尅體不利西方主口舌之紛紜或帶口傍姓字人之侵侮或有毀折之患或因飲食之憂如生尅之卦氣不逢止須以〔本？〕卦而斷",
+          "body": "兌卦尅體不利西方主口舌之紛紜或帶口傍姓字人之侵侮或有毀折之患或因飲食之憂",
+          "connector": null,
+          "closure": "如生尅之卦氣不逢止須以〔本？〕卦而斷",
+          "diff": {
+            "huacheng_length": 58,
+            "witness_length": 36,
+            "edit_segments": 1,
+            "edits": [
+              {
+                "huacheng_start": 36,
+                "witness_start": 36,
+                "huacheng": "；末句接「如生尅之卦氣不逢，止須以本卦而斷」",
+                "witness": ""
+              }
+            ]
+          }
+        },
+        "jiuzhou": {
+          "source": "MH-S-2416",
+          "start_locator": "38左·11#1",
+          "end_locator": "39右·1#11",
+          "raw": "兌卦尅體不利西方主口舌之紛紜或帶口傍姓字人之侵侮或有毀折之患或因飲食之憂如生尅之卦氣不逢止須以本卦而斷",
+          "body": "兌卦尅體不利西方主口舌之紛紜或帶口傍姓字人之侵侮或有毀折之患或因飲食之憂",
+          "connector": null,
+          "closure": "如生尅之卦氣不逢止須以本卦而斷",
+          "diff": {
+            "huacheng_length": 58,
+            "witness_length": 36,
+            "edit_segments": 1,
+            "edits": [
+              {
+                "huacheng_start": 36,
+                "witness_start": 36,
+                "huacheng": "；末句接「如生尅之卦氣不逢，止須以本卦而斷」",
+                "witness": ""
+              }
+            ]
+          }
+        },
+        "keio": {
+          "source": "MH-S-0036",
+          "start_locator": "30右·5#1",
+          "end_locator": "30右·7#3",
+          "raw": "兌卦克体不利西方主口舌之紛紜或〔帶？〕口傍姓字人之侵侮或有毀折之患或〔因？〕飲食之憂如生克之卦氣不〔逢？〕止須〔以？〕本卦而斷",
+          "body": "兌卦克体不利西方主口舌之紛紜或〔帶？〕口傍姓字人之侵侮或有毀折之患或〔因？〕飲食之憂",
+          "connector": null,
+          "closure": "如生克之卦氣不〔逢？〕止須〔以？〕本卦而斷",
+          "diff": {
+            "huacheng_length": 58,
+            "witness_length": 42,
+            "edit_segments": 6,
+            "edits": [
+              {
+                "huacheng_start": 2,
+                "witness_start": 2,
+                "huacheng": "尅體",
+                "witness": "克体"
+              },
+              {
+                "huacheng_start": 15,
+                "witness_start": 15,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 16,
+                "witness_start": 17,
+                "huacheng": "",
+                "witness": "？〕"
+              },
+              {
+                "huacheng_start": 31,
+                "witness_start": 34,
+                "huacheng": "",
+                "witness": "〔"
+              },
+              {
+                "huacheng_start": 32,
+                "witness_start": 36,
+                "huacheng": "",
+                "witness": "？〕"
+              },
+              {
+                "huacheng_start": 36,
+                "witness_start": 42,
+                "huacheng": "；末句接「如生尅之卦氣不逢，止須以本卦而斷」",
+                "witness": ""
+              }
+            ]
+          }
+        },
+        "wenming_previous": {
+          "source": "MH-S-0004",
+          "start_locator": "63·7#1",
+          "end_locator": "63·8#15",
+          "raw": "兌卦尅體。不利西方。主口舌事之紛爭。或帶口人侵欺。或有毀折之患。或因飲食而生憂。生尅不逢。止隨本卦而論之。",
+          "body": "兌卦尅體。不利西方。主口舌事之紛爭。或帶口人侵欺。或有毀折之患。或因飲食而生憂。",
+          "connector": null,
+          "closure": "生尅不逢。止隨本卦而論之。",
+          "diff": {
+            "huacheng_length": 58,
+            "witness_length": 40,
+            "edit_segments": 10,
+            "edits": [
+              {
+                "huacheng_start": 4,
+                "witness_start": 4,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 8,
+                "witness_start": 9,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 11,
+                "witness_start": 13,
+                "huacheng": "",
+                "witness": "事"
+              },
+              {
+                "huacheng_start": 13,
+                "witness_start": 16,
+                "huacheng": "紜",
+                "witness": "爭。"
+              },
+              {
+                "huacheng_start": 17,
+                "witness_start": 21,
+                "huacheng": "傍姓字",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 21,
+                "witness_start": 22,
+                "huacheng": "之",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 23,
+                "witness_start": 23,
+                "huacheng": "侮",
+                "witness": "欺。"
+              },
+              {
+                "huacheng_start": 30,
+                "witness_start": 31,
+                "huacheng": "",
+                "witness": "。"
+              },
+              {
+                "huacheng_start": 34,
+                "witness_start": 36,
+                "huacheng": "之憂；末句接「如生尅之卦氣不逢，止須以本卦",
+                "witness": ""
+              },
+              {
+                "huacheng_start": 56,
+                "witness_start": 37,
+                "huacheng": "斷」",
+                "witness": "生憂。"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "item_count": 16,
+    "witnesses": 4,
+    "pairs": 64,
+    "exact_body_matches_by_witness": {
+      "guohui": 5,
+      "jiuzhou": 5,
+      "keio": 0,
+      "wenming_previous": 0
+    },
+    "boundary_rows": [
+      "兌卦生體",
+      "兌卦尅體"
+    ]
+  },
+  "limits": [
+    "All text is from existing working transcriptions, not new image collation.",
+    "Orthographic variants and uncertain readings remain literal differences.",
+    "The final fallback is structurally separated from the 兑克体 item body; this does not decide its logical scope.",
+    "No new source, witness, page coverage, case, rule, or software change."
+  ]
+}
