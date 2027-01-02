@@ -3579,9 +3579,12 @@
     "docs/research/B1481-K3-430-SAME-WITNESS-SHENG-KE-PAIRING-AUDIT-R21.md",
     "docs/research/B1481-K3-430-SIXTEEN-ITEM-CONSOLIDATED-MATRIX-R22.md",
     "docs/research/B1481-K3-430-LI-AND-XUN-LEXICAL-GLYPH-RECHECK-R23.md",
-    "docs/research/B1481-K3-430-GEN-KE-TI-YOU-JI-SYNTAX-RECHECK-R24.md"
+    "docs/research/B1481-K3-430-GEN-KE-TI-YOU-JI-SYNTAX-RECHECK-R24.md",
+    "docs/research/B1481-K3-430-ACCESS-RECOVERY-FINAL-R25.md",
+    "docs/research/B1482-PC9C-2-OFFICIAL-IMAGE-ACCESS-PLAN-R1.md",
+    "docs/B1482-PC9C-2-OFFICIAL-IMAGE-ACCESS-R1.json"
   ],
-  "next": "B1480完成阶段验收：华城家宅回指、人事十六项、文明本关系层次、五见证证据等级及R142/R143附件均已整理；R5与12项Actions通过。 B1481：恢复韩国学中央研究院藏书阁K3-430抄本的合法官方图像访问，定位并核读人事篇、家宅篇原页；若不可访问，按R141顺序转查PC9C-2官方MF-PDF，再查1645/1670日本刊本数字馆藏。未取得原页前不提升见证等级。",
+  "next": "B1481验收：K3-430官方104页PDF取得并核对SHA-256；PDF第82—90页直接目验，完成生体／克体十六项、家宅篇及五见证差异记录；新增历史页覆盖9页，更新既有馆藏记录2项，无新物理见证、独立谱系、规则或预测效验；四个P0仍开放，生产软件冻结。B1482转入PC9C-2独立候选的官方图像访问核验。 B1482：按韩国学中央研究院藏书阁PC9C-2馆藏记录与已知图像ID范围，恢复合法整册MF-PDF或单页图像访问；先核目录、PDF与图像服务记录的身份关系，再以实际字节建立文件哈希、页数和物理页映射，定位人事篇与家宅篇原页。未取得原页前只保留目录候选，不纳入文本校勘或独立谱系计数；若下载需要用户签署同意书，先交用户签署，不代签。",
   "joint_reading": {
     "status": "discussion_started"
   },
@@ -3667,9 +3670,9 @@
     }
   },
   "last_batch": {
-    "id": "B1481",
-    "kind": "k3_430_access_recovery",
-    "public_audit": "docs/B1481-K3-430-ACCESS-RECOVERY-R1.json",
+    "id": "B1482",
+    "kind": "pc9c2_official_image_access",
+    "public_audit": "docs/B1482-PC9C-2-OFFICIAL-IMAGE-ACCESS-R1.json",
     "new_sources": 0,
     "updated_sources": 0,
     "new_questions": 0,
@@ -3685,7 +3688,7 @@
     "schema_modified": false,
     "private_manuscript_read": false,
     "production_software_changed": false,
-    "validation_checks": 5,
+    "validation_checks": 0,
     "ci": "Pending exact-head verification."
   },
   "execution_policy": {
@@ -7900,6 +7903,12 @@
         "audit": "docs/B1481-K3-430-ACCESS-RECOVERY-R1.json",
         "active_sha256": "cea50efa254102ae09f81178d860be41ac2936e65d85421c41b0703bbdbbfe1c",
         "audit_sha256": "48baf2cb278c40fdd39b89fb275b5b5e1cc43f2749c2afeb284892be200178ec"
+      },
+      {
+        "batch": "B1482",
+        "audit": "docs/B1482-PC9C-2-OFFICIAL-IMAGE-ACCESS-R1.json",
+        "active_sha256": "ff021044355f2b0375a7f8ace0e797f9fc4ef2548c09b15800f067e40555f6e8",
+        "audit_sha256": "d9d3f8fab1e0620bf7225b922140fed55a40d1c56a1fd4f3dd8cc5756c049ccd"
       }
     ]
   },

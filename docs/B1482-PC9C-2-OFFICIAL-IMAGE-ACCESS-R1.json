@@ -1,0 +1,61 @@
+{
+  "schema": "MH-BATCH-AUDIT-R1",
+  "batch": "B1482",
+  "parent_batch": "B1481",
+  "date": "2027-01-02",
+  "summary": "B1481验收：K3-430官方104页PDF取得并核对SHA-256；PDF第82—90页直接目验，完成生体／克体十六项、家宅篇及五见证差异记录；新增历史页覆盖9页，更新既有馆藏记录2项，无新物理见证、独立谱系、规则或预测效验；四个P0仍开放，生产软件冻结。B1482转入PC9C-2独立候选的官方图像访问核验。",
+  "next": "B1482：按韩国学中央研究院藏书阁PC9C-2馆藏记录与已知图像ID范围，恢复合法整册MF-PDF或单页图像访问；先核目录、PDF与图像服务记录的身份关系，再以实际字节建立文件哈希、页数和物理页映射，定位人事篇与家宅篇原页。未取得原页前只保留目录候选，不纳入文本校勘或独立谱系计数；若下载需要用户签署同意书，先交用户签署，不代签。",
+  "baseline": {
+    "head": "258dbc9781b45f4d46d9db08c2d5d2c58901878e",
+    "sources": 3203,
+    "open_questions": 89,
+    "p0_open": [
+      "MH-Q-0001",
+      "MH-Q-0064",
+      "MH-Q-0065",
+      "MH-Q-0066"
+    ]
+  },
+  "candidate": {
+    "id": "MH-S-3201",
+    "call_number": "PC9C-2",
+    "title": "家傳邵康節先生心易卦數",
+    "catalogue_url": "https://jsg.aks.ac.kr/dir/view?dataId=ARC_kh2_je_a_vsu_C9C%5E2_000",
+    "pdf_url": "https://jsg.aks.ac.kr/data/serviceFiles/pdf/PC9C-2_001.pdf",
+    "image_id_start": "JE_A_C9C^2_001_000011",
+    "image_id_end": "JE_A_C9C^2_001_000642",
+    "current_access_level": "catalog_metadata_and_image_range_only",
+    "image_verified": false
+  },
+  "official_use": {
+    "guide": "https://jsg.aks.ac.kr/etc/guide",
+    "guide_detail": "https://jsg.aks.ac.kr/etc/guide?type=02",
+    "image_service": "https://jsgimage.aks.ac.kr/",
+    "known_policy": "personal academic/research use is free; image download may require consent in integrated viewer; publication application is separate",
+    "constraint": "do not submit or sign a personal consent form on the user's behalf"
+  },
+  "checks": [
+    "核对PC9C-2馆藏目录、题名、版本著录及图像ID范围",
+    "重试官方PC9C-2_001.pdf端点并记录实际HTTP/工具返回，不以链接存在推断可下载",
+    "按馆方正确图像服务入口及馆藏号检索，不把MF35-157微卷号当唯一作品标识",
+    "若需下载同意书，确认其适用范围和签署主体；需要用户签名时交由用户签署",
+    "取得文件后记录SHA-256、字节数、页数、下载时间和来源",
+    "建立PDF页序、物理页、印页及人事篇/家宅篇定位映射",
+    "只有实际读到原页后才更新来源等级、校勘矩阵或独立见证判断"
+  ],
+  "evidence": {
+    "new_sources": 0,
+    "updated_sources": 0,
+    "new_images": 0,
+    "new_page_coverage": 0,
+    "new_independent_physical_items": 0,
+    "new_independent_lineages": 0,
+    "transcriptions": 0,
+    "collations": 0,
+    "new_rules": 0,
+    "new_cases": 0,
+    "new_predictive_validation": 0,
+    "production_software_changed": false
+  },
+  "status": "PARTIAL"
+}
