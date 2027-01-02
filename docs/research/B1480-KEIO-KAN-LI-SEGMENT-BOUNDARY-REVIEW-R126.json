@@ -1,0 +1,86 @@
+{
+  "schema": "MH-B1480-KEIO-KAN-LI-SEGMENT-BOUNDARY-REVIEW-R126",
+  "batch": "B1480",
+  "date": "2027-01-02",
+  "source": "docs/B1480-HUMAN-AFFAIRS-LOCATOR-MATRIX-R1.json",
+  "source_blob": "6be2b76b7cefec4dff4598279b06fbc4d4ca1f09",
+  "witness": "MH-S-0036",
+  "physical_images": {
+    "page29": {
+      "url": "https://iiif.lib.keio.ac.jp/iipsrv/KAN/132X-32_4-1/tif/029.tif/full/full/0/default.jpg",
+      "bytes": 3908689,
+      "sha256": "75185793d54046fd3124648126e6e5e97f4ee780da1201193636feebbc5feea4",
+      "dimensions": [
+        4501,
+        3252
+      ],
+      "prior_asset_id": "f13"
+    },
+    "page30": {
+      "url": "https://iiif.lib.keio.ac.jp/iipsrv/KAN/132X-32_4-1/tif/030.tif/full/full/0/default.jpg",
+      "bytes": 3627730,
+      "sha256": "ca8a87a2e64d6f8023332413744378e97202cb0a2b0a71fcf029f476e55ac970",
+      "dimensions": [
+        4501,
+        3252
+      ],
+      "prior_asset_id": "f19"
+    }
+  },
+  "original_segments": {
+    "kan": {
+      "start": "29左·9#9",
+      "end": "30右·1#6",
+      "text": "坎卦克体主有險陷之事或防盗冦之憂或失意於水辺或生灾於酒後或有点水姓氏人相害或居〔北？〕方之"
+    },
+    "li": {
+      "start": "30右·1#7",
+      "end": "30右·2#13",
+      "text": "人相殃离卦克体主有文〔書？〕之憂或失〔火？〕燭之驚或有南方之憂或〔火？〕土姓人"
+    }
+  },
+  "observed_textual_continuity": {
+    "adjacent_locator_boundary": {
+      "kan_end": "30右·1#6",
+      "li_start": "30右·1#7",
+      "same_page_same_column": true,
+      "contiguous": true
+    },
+    "kan_segment_suffix": "居〔北？〕方之",
+    "li_segment_prefix": "人相殃",
+    "grammatical_continuation": "居〔北？〕方之人相殃",
+    "assessment": "The adjacent locator split falls between the phrase '之' and its continuation '人相殃'. The latter is likely the sentence-final continuation of the 坎卦尅體 clause, not the beginning of the 離卦尅體 item. The next heading begins after that prefix in the same segment.",
+    "status": "HIGH-CONFIDENCE_SEGMENTATION_CANDIDATE; IMAGE-LEVEL_CONFIRMATION_PENDING"
+  },
+  "proposed_resegmentation": {
+    "kan": {
+      "start": "29左·9#9",
+      "end": "30右·1#7 prefix",
+      "text": "坎卦克体主有險陷之事或防盗冦之憂或失意於水辺或生灾於酒後或有点水姓氏人相害或居〔北？〕方之人相殃"
+    },
+    "li": {
+      "start": "30右·1#7 after leading 人相殃",
+      "end": "30右·2#13",
+      "text": "离卦克体主有文〔書？〕之憂或失〔火？〕燭之驚或有南方之憂或〔火？〕土姓人"
+    },
+    "operation": "Move the leading '人相殃' from the Keio 離卦尅體 segment to the end of the Keio 坎卦尅體 segment. Do not alter the source transcription in place until page 30 image is visually rechecked."
+  },
+  "implications": [
+    "Keio's current locator matrix splits one continuous clause across two adjacent rows.",
+    "The Keio reading therefore supplies a partial independent witness for 居 rather than 為, but the following 北 remains explicitly doubtful: 居〔北？〕方之人相殃.",
+    "This does not establish the correct Huacheng reading; it only shows that the current three-witness contrast is more complex than 'Huacheng 居 versus NDL/Kyushu 為'.",
+    "The corrected Keio 離卦尅體 segment begins with its own heading after the spillover is removed; its final text may still be truncated at the recorded locator boundary and must be checked against the full page.",
+    "The exact-match counts in R119/R120 are unchanged because the resegmented Keio clauses still contain doubtful brackets and non-identical wording."
+  ],
+  "verification_requirements": [
+    "Reopen Keio physical page 30 (4501×3252 prior asset) and inspect 30右第1欄 around character positions 1–13.",
+    "Confirm the continuous sequence from '居〔北？〕方之' through '人相殃' and locate the 離卦尅體 heading after it.",
+    "Check whether the final 離卦尅體 text continues beyond 30右第2欄第13字 or ends there.",
+    "Only after image check, update the Keio entries in the locator matrix using a new immutable revision or an explicit correction overlay."
+  ],
+  "limits": [
+    "This pass compares existing transcription strings and locators only; it does not re-download or visually inspect Keio image pixels.",
+    "No new source, physical item, historical page coverage, independent lineage, or prediction evidence.",
+    "The proposed split is not yet applied to the canonical locator matrix."
+  ]
+}
