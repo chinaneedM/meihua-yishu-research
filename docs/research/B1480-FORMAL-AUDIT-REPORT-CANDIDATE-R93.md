@@ -148,3 +148,11 @@ R95交叉核对R93候选与R84—R92附件，未发现新的实质性事实冲�
 ## 十二、R96关键原页复核记录锚点再核
 
 R96对R93所引用的R42、R44、R81—R84记录逐项核对页码边界：文明本R42为物理65—66页；庆应R44为物理28—30页；华城R81为PDF15—18（印页11—14）同一Commons扫描500px预览复读；R82/R83为印页12—14关键字与人物/方位复读；华城家宅PDF19仍依B1479既有目验；国会、九州人事篇原页本轮未目验。记录与报告的页码及证据等级一致，未发现页码错绑。R96仅为文件引用/范围复核，不构成本轮新原页审读。详见docs/research/B1480-PRIMARY-SOURCE-NOTE-ANCHOR-RECHECK-R96.md。
+
+10. 定稿候选事实一致性审计：docs/research/B1480-REPORT-CANDIDATE-CONSISTENCY-AUDIT-R95.md。
+11. 原页复核记录锚点再核：docs/research/B1480-PRIMARY-SOURCE-NOTE-ANCHOR-RECHECK-R96.md。
+12. 附件路径存在性核验：docs/research/B1480-REPORT-APPENDIX-LINK-AND-ANCHOR-VERIFICATION-R97.md。
+
+## 十三、R97附件路径存在性核验
+
+R97对本报告列出的13个Markdown附件路径逐一读取，13/13均存在并可访问；确认R95、R96独立记录与报告追加章节可追溯。R97同时发现并补正第十节主附件索引未显式列出R95、R96的轻微问题。该核验仅证明当前main路径存在，不证明附件转录或历史陈述正确，也不改变原页证据等级。详见docs/research/B1480-REPORT-APPENDIX-LINK-AND-ANCHOR-VERIFICATION-R97.md。
