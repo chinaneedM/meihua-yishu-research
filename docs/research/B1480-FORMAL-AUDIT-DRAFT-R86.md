@@ -119,3 +119,10 @@ R87对R85差异矩阵所依赖的B956四见证十六项定位起点进行独立�
 该结果只证明B956结构化底稿内部的locator—原栏文本—关系标签一致，不证明底稿转录无误，不替代原页独立复读。华城不在这64项内；其证据仍按R81—R83的500px预览工作读法。国会、九州人事篇原页直接复核缺口仍在，当前IIIF端点访问失败不提升证据等级。
 
 复验记录：docs/research/B1480-FOUR-WITNESS-LOCATOR-BINDING-REVALIDATION-R87.md。R87不改变本报告其他未决项或验收门槛；B1480保持PARTIAL。
+
+
+## 十一、R88附件绑定与验收门槛检查
+
+R88对R85十六项矩阵、R87四见证定位复验、R86草案交叉引用、项目状态登记及当前工作包检查点作结构检查：R85含16项编号行和四见证列；R87计数为国会16/16、九州16/16、庆应16/16、文明前置表16/16；R86对R85及R87的引用存在；R85—R87相关文件已登记，checkpoint绑定R87的blob正确。R88结果不提升原页证据等级。
+
+R88同时确认精确HEAD 8a797a3e47ad4f1b765b12718a7184ded8b2ae80当时的12项Actions均为queued，不能标记PASS。该HEAD之后本轮新增R88文件及状态/检查点提交，故上述CI回执仅对应旧HEAD；新HEAD须重新核验适用Actions。R88记录：docs/research/B1480-AUDIT-ARTIFACT-BINDING-AND-ACCEPTANCE-GATE-CHECK-R88.md。
