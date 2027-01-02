@@ -28,3 +28,17 @@
 当工作包报告候选与 `docs/CURRENT-WORK-PACKAGE-CHECKPOINT-R1.json` 的 `note_blob` 绑定需要同时更新时，必须在**同一个 Git commit** 中原子提交报告文件与检查点文件。禁止先用 Contents API 单独更新报告、再单独更新检查点：两个提交之间会产生一个父提交中“路径存在但 blob 与 checkpoint 指针不一致”的中间状态；R5 的 transition 校验会读取父提交的旧 checkpoint，并因此报 `missing or changed checkpoint note`，即使最终 HEAD 的绑定正确。
 
 执行方式：以已核验 HEAD/tree 为基线，先创建新报告 blob，再用单次 Git tree 构建同时写入报告路径和 checkpoint 路径，创建一个以该 HEAD 为唯一父提交的 commit，最后用 `expected_sha` 非强制更新分支引用。提交前核对并发与最新 HEAD；若 HEAD 已变化，放弃旧 tree/commit 并重新读取、重建。提交后分别读回两文件，核报告 blob 与 `note_blob` 完全相等，并核精确新 HEAD 的 R5 transition 与 Actions。单文件变更且不影响指针时可继续使用普通文件更新。不得用无内容空提交掩盖已经发生的历史中间态；若父提交已不一致，只能从当前一致 HEAD 向前建立新的一致链，并保留旧 CI 失败记录。
+
+
+## 不可变工作包检查点快照（2027-01-02勘误）
+
+检查点笔记是R5 transition链中的不可变快照。当前checkpoint指向的`note_path`/`note_blob`一旦进入父提交，后续提交必须保证该旧路径在新树中仍指向同一blob；不得原位更新旧笔记，即使同时原子更新checkpoint指针也不允许，否则`guard_transition`会以`prior checkpoint note altered`拒绝转换。
+
+需要更新PARTIAL报告时：
+1. 从当前完整报告复制生成新的唯一快照文件，路径满足`docs/research/B<package>-<name>.md`，如B1480-R104；
+2. 旧快照文件保持原路径、原blob，不再修改；
+3. checkpoint的`note_path`与`note_blob`改指新快照；
+4. 新快照、checkpoint指针、协议/索引所需变更在同一个Git commit原子提交；
+5. 提交前核并发和HEAD；提交后读回并核新绑定，同时确认旧快照blob仍未改变；再运行精确HEAD R5 transition。
+
+原子提交解决中间状态不一致；不可变快照解决父提交历史连续性。两项约束必须同时满足。若需要最终完成B1480，按现有批次验收流程更新状态，不得通过覆盖PARTIAL快照来实现。
