@@ -1,0 +1,1425 @@
+{
+  "schema": "MH-B1480-KEIO-RESEGMENTED-LEXICAL-COMPARISON-R131",
+  "batch": "B1480",
+  "date": "2027-01-02",
+  "inputs": {
+    "overlay": "docs/research/B1480-KEIO-LOCATOR-MATRIX-REVISION-CANDIDATE-R130.json",
+    "overlay_blob": "29c91f0c8daf5d3f73ef0a2cf56a82b5b7b3bbcb",
+    "huacheng": "docs/research/B1480-HWASEONG-HUMAN-AFFAIRS-PARTIAL-R5.md",
+    "normalization_source": "docs/research/B1480-EXPANDED-GRAPHIC-NORMALIZATION-MATRIX-R119.json",
+    "normalization_blob": "7903218e457795f4b97eb3bc83888613c675cdbb",
+    "terminal_patch": "docs/research/B1480-CORRECTED-HUACHENG-TERMINAL-ROW-R116.json",
+    "terminal_blob": "0800b0d731ae4418f432c18667f4bd5c3ed1b3ad"
+  },
+  "method": "Character-level LCS between Huacheng item bodies and Keio item bodies after R130 non-destructive boundary resegmentation. The 兌生體 transition connector is excluded; Huacheng 兌克體 editorial note and terminal closure are excluded from item-body comparison. Raw and R119 graphic-only normalized comparisons are both shown.",
+  "rows": [
+    {
+      "relation": "乾卦生體",
+      "keio_start": "28左·6#2",
+      "keio_end": "28左·8#3",
+      "huacheng_codepoints": 49,
+      "keio_codepoints": 56,
+      "raw_exact": false,
+      "normalized_exact": false,
+      "raw_diff": {
+        "huacheng_length": 49,
+        "keio_length": 56,
+        "edit_segments": 7,
+        "edits": [
+          {
+            "huacheng_start": 3,
+            "keio_start": 3,
+            "huacheng": "體",
+            "keio": "体則"
+          },
+          {
+            "huacheng_start": 6,
+            "keio_start": 7,
+            "huacheng": "門",
+            "keio": "门"
+          },
+          {
+            "huacheng_start": 18,
+            "keio_start": 19,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 19,
+            "keio_start": 21,
+            "huacheng": "官",
+            "keio": "？〕宮"
+          },
+          {
+            "huacheng_start": 23,
+            "keio_start": 27,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 24,
+            "keio_start": 29,
+            "huacheng": "",
+            "keio": "？〕"
+          },
+          {
+            "huacheng_start": 30,
+            "keio_start": 37,
+            "huacheng": "寶",
+            "keio": "宝"
+          }
+        ]
+      },
+      "normalized_diff": {
+        "huacheng_length": 49,
+        "keio_length": 54,
+        "edit_segments": 5,
+        "edits": [
+          {
+            "huacheng_start": 4,
+            "keio_start": 4,
+            "huacheng": "",
+            "keio": "則"
+          },
+          {
+            "huacheng_start": 18,
+            "keio_start": 19,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 19,
+            "keio_start": 21,
+            "huacheng": "官",
+            "keio": "〕宮"
+          },
+          {
+            "huacheng_start": 23,
+            "keio_start": 26,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 24,
+            "keio_start": 28,
+            "huacheng": "",
+            "keio": "〕"
+          }
+        ]
+      }
+    },
+    {
+      "relation": "坤卦生體",
+      "keio_start": "28左·8#4",
+      "keio_end": "28左·9#24",
+      "huacheng_codepoints": 41,
+      "keio_codepoints": 44,
+      "raw_exact": false,
+      "normalized_exact": false,
+      "raw_diff": {
+        "huacheng_length": 41,
+        "keio_length": 44,
+        "edit_segments": 2,
+        "edits": [
+          {
+            "huacheng_start": 3,
+            "keio_start": 3,
+            "huacheng": "體",
+            "keio": "体"
+          },
+          {
+            "huacheng_start": 32,
+            "keio_start": 32,
+            "huacheng": "粟",
+            "keio": "〔栗？〕"
+          }
+        ]
+      },
+      "normalized_diff": {
+        "huacheng_length": 41,
+        "keio_length": 43,
+        "edit_segments": 1,
+        "edits": [
+          {
+            "huacheng_start": 32,
+            "keio_start": 32,
+            "huacheng": "粟",
+            "keio": "〔栗〕"
+          }
+        ]
+      }
+    },
+    {
+      "relation": "震卦生體",
+      "keio_start": "28左·9#25",
+      "keio_end": "29右·1#22",
+      "huacheng_codepoints": 46,
+      "keio_codepoints": 55,
+      "raw_exact": false,
+      "normalized_exact": false,
+      "raw_diff": {
+        "huacheng_length": 46,
+        "keio_length": 55,
+        "edit_segments": 8,
+        "edits": [
+          {
+            "huacheng_start": 3,
+            "keio_start": 3,
+            "huacheng": "體",
+            "keio": "体"
+          },
+          {
+            "huacheng_start": 11,
+            "keio_start": 11,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 12,
+            "keio_start": 13,
+            "huacheng": "",
+            "keio": "？〕"
+          },
+          {
+            "huacheng_start": 23,
+            "keio_start": 26,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 24,
+            "keio_start": 28,
+            "huacheng": "",
+            "keio": "？〕"
+          },
+          {
+            "huacheng_start": 37,
+            "keio_start": 43,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 38,
+            "keio_start": 45,
+            "huacheng": "",
+            "keio": "？〕"
+          },
+          {
+            "huacheng_start": 44,
+            "keio_start": 53,
+            "huacheng": "稱",
+            "keio": "称"
+          }
+        ]
+      },
+      "normalized_diff": {
+        "huacheng_length": 46,
+        "keio_length": 52,
+        "edit_segments": 6,
+        "edits": [
+          {
+            "huacheng_start": 11,
+            "keio_start": 11,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 12,
+            "keio_start": 13,
+            "huacheng": "",
+            "keio": "〕"
+          },
+          {
+            "huacheng_start": 23,
+            "keio_start": 25,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 24,
+            "keio_start": 27,
+            "huacheng": "",
+            "keio": "〕"
+          },
+          {
+            "huacheng_start": 37,
+            "keio_start": 41,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 38,
+            "keio_start": 43,
+            "huacheng": "",
+            "keio": "〕"
+          }
+        ]
+      }
+    },
+    {
+      "relation": "巽卦生體",
+      "keio_start": "29右·2#1",
+      "keio_end": "29右·4#4",
+      "huacheng_codepoints": 52,
+      "keio_codepoints": 55,
+      "raw_exact": false,
+      "normalized_exact": false,
+      "raw_diff": {
+        "huacheng_length": 52,
+        "keio_length": 55,
+        "edit_segments": 7,
+        "edits": [
+          {
+            "huacheng_start": 3,
+            "keio_start": 3,
+            "huacheng": "體",
+            "keio": "体"
+          },
+          {
+            "huacheng_start": 18,
+            "keio_start": 18,
+            "huacheng": "東",
+            "keio": ""
+          },
+          {
+            "huacheng_start": 20,
+            "keio_start": 19,
+            "huacheng": "",
+            "keio": "東"
+          },
+          {
+            "huacheng_start": 25,
+            "keio_start": 25,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 26,
+            "keio_start": 27,
+            "huacheng": "",
+            "keio": "？〕"
+          },
+          {
+            "huacheng_start": 38,
+            "keio_start": 41,
+            "huacheng": "屬",
+            "keio": "属"
+          },
+          {
+            "huacheng_start": 45,
+            "keio_start": 48,
+            "huacheng": "菓",
+            "keio": "果"
+          }
+        ]
+      },
+      "normalized_diff": {
+        "huacheng_length": 52,
+        "keio_length": 54,
+        "edit_segments": 6,
+        "edits": [
+          {
+            "huacheng_start": 18,
+            "keio_start": 18,
+            "huacheng": "东",
+            "keio": ""
+          },
+          {
+            "huacheng_start": 20,
+            "keio_start": 19,
+            "huacheng": "",
+            "keio": "东"
+          },
+          {
+            "huacheng_start": 25,
+            "keio_start": 25,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 26,
+            "keio_start": 27,
+            "huacheng": "",
+            "keio": "〕"
+          },
+          {
+            "huacheng_start": 38,
+            "keio_start": 40,
+            "huacheng": "屬",
+            "keio": "属"
+          },
+          {
+            "huacheng_start": 45,
+            "keio_start": 47,
+            "huacheng": "菓",
+            "keio": "果"
+          }
+        ]
+      }
+    },
+    {
+      "relation": "坎卦生體",
+      "keio_start": "29右·4#5",
+      "keio_end": "29右·6#10",
+      "huacheng_codepoints": 53,
+      "keio_codepoints": 59,
+      "raw_exact": false,
+      "normalized_exact": false,
+      "raw_diff": {
+        "huacheng_length": 53,
+        "keio_length": 59,
+        "edit_segments": 10,
+        "edits": [
+          {
+            "huacheng_start": 3,
+            "keio_start": 3,
+            "huacheng": "體",
+            "keio": "体"
+          },
+          {
+            "huacheng_start": 10,
+            "keio_start": 10,
+            "huacheng": "受",
+            "keio": "更"
+          },
+          {
+            "huacheng_start": 16,
+            "keio_start": 16,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 17,
+            "keio_start": 18,
+            "huacheng": "",
+            "keio": "？〕"
+          },
+          {
+            "huacheng_start": 18,
+            "keio_start": 21,
+            "huacheng": "邊",
+            "keio": "辺"
+          },
+          {
+            "huacheng_start": 24,
+            "keio_start": 27,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 25,
+            "keio_start": 29,
+            "huacheng": "",
+            "keio": "？〕"
+          },
+          {
+            "huacheng_start": 31,
+            "keio_start": 37,
+            "huacheng": "稱",
+            "keio": "称"
+          },
+          {
+            "huacheng_start": 36,
+            "keio_start": 42,
+            "huacheng": "鹽",
+            "keio": "塩"
+          },
+          {
+            "huacheng_start": 48,
+            "keio_start": 54,
+            "huacheng": "鹽",
+            "keio": "塩"
+          }
+        ]
+      },
+      "normalized_diff": {
+        "huacheng_length": 53,
+        "keio_length": 57,
+        "edit_segments": 5,
+        "edits": [
+          {
+            "huacheng_start": 10,
+            "keio_start": 10,
+            "huacheng": "受",
+            "keio": "更"
+          },
+          {
+            "huacheng_start": 16,
+            "keio_start": 16,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 17,
+            "keio_start": 18,
+            "huacheng": "",
+            "keio": "〕"
+          },
+          {
+            "huacheng_start": 24,
+            "keio_start": 26,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 25,
+            "keio_start": 28,
+            "huacheng": "",
+            "keio": "〕"
+          }
+        ]
+      }
+    },
+    {
+      "relation": "離卦生體",
+      "keio_start": "29右·6#11",
+      "keio_end": "29右·7#27",
+      "huacheng_codepoints": 34,
+      "keio_codepoints": 40,
+      "raw_exact": false,
+      "normalized_exact": false,
+      "raw_diff": {
+        "huacheng_length": 34,
+        "keio_length": 40,
+        "edit_segments": 7,
+        "edits": [
+          {
+            "huacheng_start": 0,
+            "keio_start": 0,
+            "huacheng": "離",
+            "keio": "离"
+          },
+          {
+            "huacheng_start": 3,
+            "keio_start": 3,
+            "huacheng": "體",
+            "keio": "体"
+          },
+          {
+            "huacheng_start": 18,
+            "keio_start": 18,
+            "huacheng": "爐",
+            "keio": "炉"
+          },
+          {
+            "huacheng_start": 21,
+            "keio_start": 21,
+            "huacheng": "場",
+            "keio": "塲"
+          },
+          {
+            "huacheng_start": 25,
+            "keio_start": 25,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 26,
+            "keio_start": 27,
+            "huacheng": "",
+            "keio": "？〕〔"
+          },
+          {
+            "huacheng_start": 27,
+            "keio_start": 31,
+            "huacheng": "",
+            "keio": "？〕"
+          }
+        ]
+      },
+      "normalized_diff": {
+        "huacheng_length": 34,
+        "keio_length": 38,
+        "edit_segments": 3,
+        "edits": [
+          {
+            "huacheng_start": 25,
+            "keio_start": 25,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 26,
+            "keio_start": 27,
+            "huacheng": "",
+            "keio": "〕〔"
+          },
+          {
+            "huacheng_start": 27,
+            "keio_start": 30,
+            "huacheng": "",
+            "keio": "〕"
+          }
+        ]
+      }
+    },
+    {
+      "relation": "艮卦生體",
+      "keio_start": "29右·8#1",
+      "keio_end": "29右·9#17",
+      "huacheng_codepoints": 38,
+      "keio_codepoints": 47,
+      "raw_exact": false,
+      "normalized_exact": false,
+      "raw_diff": {
+        "huacheng_length": 38,
+        "keio_length": 47,
+        "edit_segments": 7,
+        "edits": [
+          {
+            "huacheng_start": 3,
+            "keio_start": 3,
+            "huacheng": "體",
+            "keio": "体"
+          },
+          {
+            "huacheng_start": 7,
+            "keio_start": 7,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 8,
+            "keio_start": 9,
+            "huacheng": "",
+            "keio": "？〕"
+          },
+          {
+            "huacheng_start": 18,
+            "keio_start": 21,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 19,
+            "keio_start": 23,
+            "huacheng": "",
+            "keio": "？〕"
+          },
+          {
+            "huacheng_start": 29,
+            "keio_start": 35,
+            "huacheng": "與",
+            "keio": "与〔"
+          },
+          {
+            "huacheng_start": 31,
+            "keio_start": 38,
+            "huacheng": "",
+            "keio": "？〕"
+          }
+        ]
+      },
+      "normalized_diff": {
+        "huacheng_length": 38,
+        "keio_length": 44,
+        "edit_segments": 6,
+        "edits": [
+          {
+            "huacheng_start": 7,
+            "keio_start": 7,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 8,
+            "keio_start": 9,
+            "huacheng": "",
+            "keio": "〕"
+          },
+          {
+            "huacheng_start": 18,
+            "keio_start": 20,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 19,
+            "keio_start": 22,
+            "huacheng": "",
+            "keio": "〕"
+          },
+          {
+            "huacheng_start": 30,
+            "keio_start": 34,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 31,
+            "keio_start": 36,
+            "huacheng": "",
+            "keio": "〕"
+          }
+        ]
+      }
+    },
+    {
+      "relation": "兌卦生體",
+      "keio_start": "29右·10#1",
+      "keio_end": "29左·2#15",
+      "huacheng_codepoints": 29,
+      "keio_codepoints": 29,
+      "raw_exact": false,
+      "normalized_exact": true,
+      "raw_diff": {
+        "huacheng_length": 29,
+        "keio_length": 29,
+        "edit_segments": 2,
+        "edits": [
+          {
+            "huacheng_start": 3,
+            "keio_start": 3,
+            "huacheng": "體",
+            "keio": "体"
+          },
+          {
+            "huacheng_start": 13,
+            "keio_start": 13,
+            "huacheng": "悅",
+            "keio": "悦"
+          }
+        ]
+      },
+      "normalized_diff": {
+        "huacheng_length": 29,
+        "keio_length": 29,
+        "edit_segments": 0,
+        "edits": []
+      }
+    },
+    {
+      "relation": "乾卦尅體",
+      "keio_start": "29左·2#16",
+      "keio_end": "29左·4#4",
+      "huacheng_codepoints": 39,
+      "keio_codepoints": 37,
+      "raw_exact": false,
+      "normalized_exact": false,
+      "raw_diff": {
+        "huacheng_length": 39,
+        "keio_length": 37,
+        "edit_segments": 4,
+        "edits": [
+          {
+            "huacheng_start": 2,
+            "keio_start": 2,
+            "huacheng": "尅體主",
+            "keio": "克体"
+          },
+          {
+            "huacheng_start": 12,
+            "keio_start": 11,
+            "huacheng": "門戶",
+            "keio": "门户"
+          },
+          {
+            "huacheng_start": 18,
+            "keio_start": 17,
+            "huacheng": "寶",
+            "keio": "宝"
+          },
+          {
+            "huacheng_start": 22,
+            "keio_start": 21,
+            "huacheng": "有",
+            "keio": ""
+          }
+        ]
+      },
+      "normalized_diff": {
+        "huacheng_length": 39,
+        "keio_length": 37,
+        "edit_segments": 2,
+        "edits": [
+          {
+            "huacheng_start": 4,
+            "keio_start": 4,
+            "huacheng": "主",
+            "keio": ""
+          },
+          {
+            "huacheng_start": 22,
+            "keio_start": 21,
+            "huacheng": "有",
+            "keio": ""
+          }
+        ]
+      }
+    },
+    {
+      "relation": "坤卦尅體",
+      "keio_start": "29左·4#5",
+      "keio_end": "29左·5#23",
+      "huacheng_codepoints": 41,
+      "keio_codepoints": 43,
+      "raw_exact": false,
+      "normalized_exact": false,
+      "raw_diff": {
+        "huacheng_length": 41,
+        "keio_length": 43,
+        "edit_segments": 3,
+        "edits": [
+          {
+            "huacheng_start": 2,
+            "keio_start": 2,
+            "huacheng": "尅體",
+            "keio": "克体"
+          },
+          {
+            "huacheng_start": 32,
+            "keio_start": 32,
+            "huacheng": "帛",
+            "keio": ""
+          },
+          {
+            "huacheng_start": 38,
+            "keio_start": 37,
+            "huacheng": "粟",
+            "keio": "〔栗？〕"
+          }
+        ]
+      },
+      "normalized_diff": {
+        "huacheng_length": 41,
+        "keio_length": 42,
+        "edit_segments": 2,
+        "edits": [
+          {
+            "huacheng_start": 32,
+            "keio_start": 32,
+            "huacheng": "帛",
+            "keio": ""
+          },
+          {
+            "huacheng_start": 38,
+            "keio_start": 37,
+            "huacheng": "粟",
+            "keio": "〔栗〕"
+          }
+        ]
+      }
+    },
+    {
+      "relation": "震卦尅體",
+      "keio_start": "29左·6#1",
+      "keio_end": "29左·7#19",
+      "huacheng_codepoints": 41,
+      "keio_codepoints": 49,
+      "raw_exact": false,
+      "normalized_exact": false,
+      "raw_diff": {
+        "huacheng_length": 41,
+        "keio_length": 49,
+        "edit_segments": 7,
+        "edits": [
+          {
+            "huacheng_start": 3,
+            "keio_start": 3,
+            "huacheng": "體",
+            "keio": "体"
+          },
+          {
+            "huacheng_start": 6,
+            "keio_start": 6,
+            "huacheng": "虛",
+            "keio": "虚"
+          },
+          {
+            "huacheng_start": 16,
+            "keio_start": 16,
+            "huacheng": "能",
+            "keio": "〔自？〕"
+          },
+          {
+            "huacheng_start": 18,
+            "keio_start": 21,
+            "huacheng": "靜",
+            "keio": "静"
+          },
+          {
+            "huacheng_start": 22,
+            "keio_start": 25,
+            "huacheng": "聞",
+            "keio": "〔間？〕"
+          },
+          {
+            "huacheng_start": 25,
+            "keio_start": 31,
+            "huacheng": "災",
+            "keio": "灾"
+          },
+          {
+            "huacheng_start": 30,
+            "keio_start": 36,
+            "huacheng": "",
+            "keio": "姓氏"
+          }
+        ]
+      },
+      "normalized_diff": {
+        "huacheng_length": 41,
+        "keio_length": 47,
+        "edit_segments": 3,
+        "edits": [
+          {
+            "huacheng_start": 16,
+            "keio_start": 16,
+            "huacheng": "能",
+            "keio": "〔自〕"
+          },
+          {
+            "huacheng_start": 22,
+            "keio_start": 24,
+            "huacheng": "闻",
+            "keio": "〔間〕"
+          },
+          {
+            "huacheng_start": 30,
+            "keio_start": 34,
+            "huacheng": "",
+            "keio": "姓氏"
+          }
+        ]
+      }
+    },
+    {
+      "relation": "巽卦尅體",
+      "keio_start": "29左·7#20",
+      "keio_end": "29左·9#8",
+      "huacheng_codepoints": 37,
+      "keio_codepoints": 36,
+      "raw_exact": false,
+      "normalized_exact": false,
+      "raw_diff": {
+        "huacheng_length": 37,
+        "keio_length": 36,
+        "edit_segments": 4,
+        "edits": [
+          {
+            "huacheng_start": 2,
+            "keio_start": 2,
+            "huacheng": "尅體",
+            "keio": "克体"
+          },
+          {
+            "huacheng_start": 17,
+            "keio_start": 17,
+            "huacheng": "墳",
+            "keio": ""
+          },
+          {
+            "huacheng_start": 29,
+            "keio_start": 28,
+            "huacheng": "處",
+            "keio": "処"
+          },
+          {
+            "huacheng_start": 35,
+            "keio_start": 34,
+            "huacheng": "小",
+            "keio": "心"
+          }
+        ]
+      },
+      "normalized_diff": {
+        "huacheng_length": 37,
+        "keio_length": 36,
+        "edit_segments": 3,
+        "edits": [
+          {
+            "huacheng_start": 17,
+            "keio_start": 17,
+            "huacheng": "坟",
+            "keio": ""
+          },
+          {
+            "huacheng_start": 29,
+            "keio_start": 28,
+            "huacheng": "处",
+            "keio": "処"
+          },
+          {
+            "huacheng_start": 35,
+            "keio_start": 34,
+            "huacheng": "小",
+            "keio": "心"
+          }
+        ]
+      }
+    },
+    {
+      "relation": "坎卦尅體",
+      "keio_start": "29左·9#9",
+      "keio_end": "30右·1#9",
+      "huacheng_codepoints": 45,
+      "keio_codepoints": 48,
+      "raw_exact": false,
+      "normalized_exact": false,
+      "raw_diff": {
+        "huacheng_length": 45,
+        "keio_length": 48,
+        "edit_segments": 7,
+        "edits": [
+          {
+            "huacheng_start": 2,
+            "keio_start": 2,
+            "huacheng": "尅體",
+            "keio": "克体"
+          },
+          {
+            "huacheng_start": 12,
+            "keio_start": 12,
+            "huacheng": "盜寇",
+            "keio": "盗冦"
+          },
+          {
+            "huacheng_start": 21,
+            "keio_start": 21,
+            "huacheng": "邊",
+            "keio": "辺"
+          },
+          {
+            "huacheng_start": 24,
+            "keio_start": 24,
+            "huacheng": "災",
+            "keio": "灾"
+          },
+          {
+            "huacheng_start": 30,
+            "keio_start": 30,
+            "huacheng": "點",
+            "keio": "点"
+          },
+          {
+            "huacheng_start": 39,
+            "keio_start": 39,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 40,
+            "keio_start": 41,
+            "huacheng": "",
+            "keio": "？〕"
+          }
+        ]
+      },
+      "normalized_diff": {
+        "huacheng_length": 45,
+        "keio_length": 47,
+        "edit_segments": 3,
+        "edits": [
+          {
+            "huacheng_start": 13,
+            "keio_start": 13,
+            "huacheng": "寇",
+            "keio": "冦"
+          },
+          {
+            "huacheng_start": 39,
+            "keio_start": 39,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 40,
+            "keio_start": 41,
+            "huacheng": "",
+            "keio": "〕"
+          }
+        ]
+      }
+    },
+    {
+      "relation": "離卦尅體",
+      "keio_start": "30右·1#10",
+      "keio_end": "30右·2#16",
+      "huacheng_codepoints": 30,
+      "keio_codepoints": 39,
+      "raw_exact": false,
+      "normalized_exact": false,
+      "raw_diff": {
+        "huacheng_length": 30,
+        "keio_length": 39,
+        "edit_segments": 8,
+        "edits": [
+          {
+            "huacheng_start": 0,
+            "keio_start": 0,
+            "huacheng": "離",
+            "keio": "离"
+          },
+          {
+            "huacheng_start": 2,
+            "keio_start": 2,
+            "huacheng": "尅體",
+            "keio": "克体"
+          },
+          {
+            "huacheng_start": 7,
+            "keio_start": 7,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 8,
+            "keio_start": 9,
+            "huacheng": "",
+            "keio": "？〕"
+          },
+          {
+            "huacheng_start": 12,
+            "keio_start": 15,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 13,
+            "keio_start": 17,
+            "huacheng": "",
+            "keio": "？〕"
+          },
+          {
+            "huacheng_start": 23,
+            "keio_start": 29,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 24,
+            "keio_start": 31,
+            "huacheng": "",
+            "keio": "？〕"
+          }
+        ]
+      },
+      "normalized_diff": {
+        "huacheng_length": 30,
+        "keio_length": 36,
+        "edit_segments": 6,
+        "edits": [
+          {
+            "huacheng_start": 7,
+            "keio_start": 7,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 8,
+            "keio_start": 9,
+            "huacheng": "",
+            "keio": "〕"
+          },
+          {
+            "huacheng_start": 12,
+            "keio_start": 14,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 13,
+            "keio_start": 16,
+            "huacheng": "",
+            "keio": "〕"
+          },
+          {
+            "huacheng_start": 23,
+            "keio_start": 27,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 24,
+            "keio_start": 29,
+            "huacheng": "",
+            "keio": "〕"
+          }
+        ]
+      }
+    },
+    {
+      "relation": "艮卦尅體",
+      "keio_start": "30右·2#17",
+      "keio_end": "30右·4#12",
+      "huacheng_codepoints": 43,
+      "keio_codepoints": 55,
+      "raw_exact": false,
+      "normalized_exact": false,
+      "raw_diff": {
+        "huacheng_length": 43,
+        "keio_length": 55,
+        "edit_segments": 8,
+        "edits": [
+          {
+            "huacheng_start": 2,
+            "keio_start": 2,
+            "huacheng": "尅體",
+            "keio": "克体"
+          },
+          {
+            "huacheng_start": 7,
+            "keio_start": 7,
+            "huacheng": "迍",
+            "keio": "〔比？〕"
+          },
+          {
+            "huacheng_start": 21,
+            "keio_start": 24,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 22,
+            "keio_start": 26,
+            "huacheng": "",
+            "keio": "？〕"
+          },
+          {
+            "huacheng_start": 29,
+            "keio_start": 35,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 30,
+            "keio_start": 37,
+            "huacheng": "",
+            "keio": "？〕"
+          },
+          {
+            "huacheng_start": 38,
+            "keio_start": 47,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 39,
+            "keio_start": 49,
+            "huacheng": "",
+            "keio": "？〕"
+          }
+        ]
+      },
+      "normalized_diff": {
+        "huacheng_length": 43,
+        "keio_length": 51,
+        "edit_segments": 7,
+        "edits": [
+          {
+            "huacheng_start": 7,
+            "keio_start": 7,
+            "huacheng": "迍",
+            "keio": "〔比〕"
+          },
+          {
+            "huacheng_start": 21,
+            "keio_start": 23,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 22,
+            "keio_start": 25,
+            "huacheng": "",
+            "keio": "〕"
+          },
+          {
+            "huacheng_start": 29,
+            "keio_start": 33,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 30,
+            "keio_start": 35,
+            "huacheng": "",
+            "keio": "〕"
+          },
+          {
+            "huacheng_start": 38,
+            "keio_start": 44,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 39,
+            "keio_start": 46,
+            "huacheng": "",
+            "keio": "〕"
+          }
+        ]
+      }
+    },
+    {
+      "relation": "兌卦尅體",
+      "keio_start": "30右·5#1",
+      "keio_end": "30右·7#3",
+      "huacheng_codepoints": 58,
+      "keio_codepoints": 63,
+      "raw_exact": false,
+      "normalized_exact": false,
+      "raw_diff": {
+        "huacheng_length": 58,
+        "keio_length": 63,
+        "edit_segments": 12,
+        "edits": [
+          {
+            "huacheng_start": 2,
+            "keio_start": 2,
+            "huacheng": "尅體",
+            "keio": "克体"
+          },
+          {
+            "huacheng_start": 15,
+            "keio_start": 15,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 16,
+            "keio_start": 17,
+            "huacheng": "",
+            "keio": "？〕"
+          },
+          {
+            "huacheng_start": 31,
+            "keio_start": 34,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 32,
+            "keio_start": 36,
+            "huacheng": "",
+            "keio": "？〕"
+          },
+          {
+            "huacheng_start": 36,
+            "keio_start": 42,
+            "huacheng": "；末句接「",
+            "keio": ""
+          },
+          {
+            "huacheng_start": 43,
+            "keio_start": 44,
+            "huacheng": "尅",
+            "keio": "克"
+          },
+          {
+            "huacheng_start": 48,
+            "keio_start": 49,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 49,
+            "keio_start": 51,
+            "huacheng": "，",
+            "keio": "？〕"
+          },
+          {
+            "huacheng_start": 52,
+            "keio_start": 55,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 53,
+            "keio_start": 57,
+            "huacheng": "",
+            "keio": "？〕"
+          },
+          {
+            "huacheng_start": 57,
+            "keio_start": 63,
+            "huacheng": "」",
+            "keio": ""
+          }
+        ]
+      },
+      "normalized_diff": {
+        "huacheng_length": 56,
+        "keio_length": 59,
+        "edit_segments": 10,
+        "edits": [
+          {
+            "huacheng_start": 15,
+            "keio_start": 15,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 16,
+            "keio_start": 17,
+            "huacheng": "",
+            "keio": "〕"
+          },
+          {
+            "huacheng_start": 31,
+            "keio_start": 33,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 32,
+            "keio_start": 35,
+            "huacheng": "",
+            "keio": "〕"
+          },
+          {
+            "huacheng_start": 36,
+            "keio_start": 40,
+            "huacheng": "末句接「",
+            "keio": ""
+          },
+          {
+            "huacheng_start": 47,
+            "keio_start": 47,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 48,
+            "keio_start": 49,
+            "huacheng": "",
+            "keio": "〕"
+          },
+          {
+            "huacheng_start": 50,
+            "keio_start": 52,
+            "huacheng": "",
+            "keio": "〔"
+          },
+          {
+            "huacheng_start": 51,
+            "keio_start": 54,
+            "huacheng": "",
+            "keio": "〕"
+          },
+          {
+            "huacheng_start": 55,
+            "keio_start": 59,
+            "huacheng": "」",
+            "keio": ""
+          }
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "items": 16,
+    "raw_exact": 0,
+    "normalized_exact": 1,
+    "normalized_exact_relations": [
+      "兌卦生體"
+    ],
+    "previous_R119_keio_normalized_exact": 1,
+    "delta_from_previous": 0
+  },
+  "limits": [
+    "All comparisons remain transcription-level, not proof of original-page reading accuracy.",
+    "R130 is a segmentation candidate; exact image-to-locator pixel binding remains pending.",
+    "No doubtful glyph is resolved and no lineage inference is made."
+  ]
+}
