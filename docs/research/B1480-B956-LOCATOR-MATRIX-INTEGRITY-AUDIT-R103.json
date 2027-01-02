@@ -1,0 +1,42 @@
+{
+  "schema": "MH-B1480-B956-LOCATOR-MATRIX-INTEGRITY-AUDIT-R103",
+  "batch": "B1480",
+  "date": "2027-01-02",
+  "source": "docs/B1480-HUMAN-AFFAIRS-LOCATOR-MATRIX-R1.json",
+  "source_blob": "6be2b76b7cefec4dff4598279b06fbc4d4ca1f09",
+  "checks": {
+    "guohui": {
+      "count": 16,
+      "sequence_matches": true,
+      "all_nonempty": true,
+      "monotonic_start_positions": true
+    },
+    "jiuzhou": {
+      "count": 16,
+      "sequence_matches": true,
+      "all_nonempty": true,
+      "monotonic_start_positions": true
+    },
+    "keio": {
+      "count": 16,
+      "sequence_matches": true,
+      "all_nonempty": true,
+      "monotonic_start_positions": true
+    },
+    "wenming_previous": {
+      "count": 16,
+      "sequence_matches": true,
+      "all_nonempty": true,
+      "monotonic_start_positions": true
+    }
+  },
+  "result": "PASS",
+  "scope": "STRUCTURAL_INTEGRITY_OF_DERIVED_B956_TRANSCRIPT_SEGMENTS_ONLY",
+  "limits": [
+    "No original-page reread.",
+    "Does not validate transcription accuracy or locator correctness against image pixels.",
+    "Does not include Huacheng; does not create independent witness or historical page coverage.",
+    "National Library and Kyushu columns remain derived from B956 transcriptions; Keio and Wenming likewise."
+  ],
+  "next": "Complete Huacheng per-item column locators from the already reviewed PDF pages 16–18; if image-level column boundaries cannot be re-obtained, preserve page-level locator and explicitly mark column locator unresolved. Then independent review and B1480 gate."
+}
